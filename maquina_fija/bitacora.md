@@ -1726,3 +1726,8 @@
 - `planes_documentos UNLP --apply` (42 materias), `verificar_catalogo UNLP` (ninguna `no_lo_dice`), exportación completa. Listo para cargar a producción (UNLP, lote de 1).
 - Ing. Agronómica e Ing. Forestal NO se cargan: la página publica dos planes vigentes a la vez (8i y el Plan 2023/2025, que en 2025 solo implementa el primer año) y no se sabe cuál es el de la carrera.
 - Siguiente: UNLP Trabajo Social (`pdf_con_texto`, 4), FBA y FaHCE (`plan_en_pagina`); luego UNT Lic. Informática/Geodesia.
+
+## 2026-10-30 (309) — UNLP Trabajo Social: Licenciatura cargada por `planes_manuales` (30 materias)
+- El PDF del plan (trabajosocial.unlp.edu.ar, 5 hojas por año con código SIU) tiene los nombres partidos y fuera de orden en el texto, así que no hay lector genérico: hoja `data/planes_manuales_unlp_ts.csv` con el año de cada materia según la hoja del PDF (6/7/6/7/4), sin Trayecto Optativo ni Certificación de Idioma. `planes_manuales` verificó cada nombre literalmente (30 aceptadas), `--apply`, `verificar_catalogo UNLP` (ninguna de las 30 `no_lo_dice`; los 17 son Sistemas/Informática de antes), exportación completa. Listo para cargar a producción (UNLP, lote de 1).
+- Profesorado en Trabajo Social: el PDF es solo de la Licenciatura, sin plan propio; queda sin cargar.
+- Siguiente: UNLP FBA y FaHCE (`plan_en_pagina`); luego UNT Lic. Informática/Geodesia.
