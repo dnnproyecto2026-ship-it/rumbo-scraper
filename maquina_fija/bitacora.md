@@ -1784,3 +1784,8 @@
 - Las 8 ofertas `pdf_con_texto` de UNDelta enlazan el mismo PDF (`plan-desastres-emergencias-sanitarias.pdf`), que solo corresponde a la Tec. en Desastres y Emergencias Sanitarias. En ese PDF la sección 6 "Estructura Curricular" es una imagen (`pdfimages`), sin texto: no se puede cotejar ningún nombre. Registrada en `relevamiento/planes_sin_cargar.json` con el motivo.
 - Las otras 7 (Agua, Gestión Ambiental, Prod. y Gestión de Medios, Cs. Actividad Física, Gestión del Agua, Negocios Digitales, RRII) tienen enlace equivocado en el sondeo: sin plan propio encontrado en la página; siguen pendientes.
 - Siguiente: UNDAV (7 `pdf_con_texto`) o UNJu.
+
+## 2026-10-30 (321) — UNDAV: Guía Universitario de Turismo cargada por `planes_manuales` (39 materias)
+- Los 7 PDF `pdf_con_texto` de UNDAV están en `https://www.undav.edu.ar/...` (el `http://` da 301). Enfermería (71) y Arquitectura (63) ya tenían plan; Diseño Industrial, Informática y otras también. Turismo (Res. CS 114/13, 6 cuatrimestres → 3 años): hoja `data/planes_undav_turismo.csv`, cotejo literal OK (39), `--apply`, `verificar_catalogo UNDAV` (las 39 `verificado`), exportación con `Archivo:`. Listo para cargar a producción (UNDAV, lote de 1).
+- Ing. en Informática UNDAV ya tiene materias en la base; el PDF mezcla tres orientaciones en años 4-5, no se tocó. "Enfermería (7)" y "Arquitectura (2)" son duplicados de nombre sin plan propio.
+- Siguiente: UNJu.
