@@ -1823,3 +1823,10 @@
 - Audiovisual: años 1-3 en la página, 4.º-5.º solo trayectos orientados sin documento; no se carga un plan parcial.
 - Registradas en `relevamiento/planes_sin_cargar.json`. UNVM queda agotada salvo `pdf_escaneado` (Psicopedagogía).
 - Siguiente: `carreras_de_guias` de UNRT/UPE/UNTDF/UNCA y luego otra universidad del sondeo.
+
+## 2026-10-31 (328) — UNRT, UPE y UNTDF: carreras de la guía y planes de documento cargados
+- `carreras_de_guias --apply`: UNRT 5 carreras, UPE 11, UNTDF 17 (UNCA: la guía trajo 0, queda pendiente).
+- `planes_documentos --apply` con lector existente: UNRT 1 plan (17 materias), UPE 6 (188), UNTDF 14 (479). Revisé el plan de Ing. en Agroecología (UNTDF) contra la vista previa: nombres limpios, años 1-5.
+- `verificar_catalogo` por universidad y exportación con `Archivo:`. Listo para cargar a producción (UNRT, UPE, UNTDF: lote de 3).
+- Pendiente: UNCA (guía vacía, reintentar otro día); UNTDF Ciencia Política, Economía y Geología se cargaron, falta revisar duración de las ofertas sin `duracion_anios`.
+- Siguiente: otra universidad del sondeo con `pdf_con_texto`/`plan_en_pagina`.
