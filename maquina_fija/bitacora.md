@@ -1710,3 +1710,8 @@
 - Cotejo: 9/8/8/8 materias en años 1-4 y 3 en el 5º (Administración de Proyectos, Gestión Ambiental, Trabajo de Graduación; las 5 Electivas las filtra el cargador), igual a la tabla. `planes_documentos UNT --apply` (36), `verificar_catalogo UNT`, exportación completa. Listo para cargar a producción (UNT, lote de 1).
 - Ing. en Computación (lector probado en la página: 9/8/8/8/7 = 40): la carrera NO está en la base del scraper para UNT, no hay dónde cargar. Pendiente: `carreras_de_guias UNT` o agregarla, luego `planes_documentos UNT`.
 - Siguiente FACET: Lic. Informática (módulos por código), Geodesia, Ing. Eléctrica (PDF); luego UNLP.
+
+## 2026-10-30 (306) — UNT: Ing. en Computación no se puede agregar desde la guía
+- `carreras_de_guias UNT` (vista previa): guía 90, iguales 90, nuevas 0, retiradas 5. Ing. en Computación no figura en la guía del Ministerio, así que no hay oferta donde cargar el plan (el lector `plan_facet_modulos_unt` ya lo lee: 40 materias). Sin cambios en datos ni código.
+- Pendiente: decisión de una persona sobre agregar la carrera a mano a UNT; mientras, no se carga.
+- Siguiente: UNT Lic. Informática (módulos por código) y Geodesia; luego UNLP (`plan_en_otra_pagina` de agro y fcnym).
