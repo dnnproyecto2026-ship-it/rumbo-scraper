@@ -1711,6 +1711,28 @@ def plan_faz_unt(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_facet_unt(html: str) -> list[tuple[str, int]]:
+    """UNT Exactas y Tecnología, the plan page of Ingeniería en Informática: a
+    table per term, its first cell "Primer año / Primer Cuatrimestre" over the
+    column headings, a row per subject (name, weekly hours, total hours,
+    regime...) and a "Total Cuatrimestre" row closing it.  Tables without a
+    year in their heading (the extra requirements, the areas) are not read."""
+    materias: list[tuple[str, int]] = []
+    for tabla in BeautifulSoup(html or "", "html.parser").find_all("table"):
+        filas = tabla.find_all("tr")
+        encabezado = _texto(filas[0].find(["td", "th"])) if filas and filas[0].find(["td", "th"]) else ""
+        m = re.match(r"(?i)^(primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o\b", encabezado)
+        if not m:
+            continue
+        anio = _ORDINALES[m.group(1).lower()]
+        for fila in filas[1:]:
+            celdas = fila.find_all(["td", "th"])
+            nombre = _texto(celdas[0]) if celdas else ""
+            if nombre and not re.match(r"(?i)total\b", nombre) and len(celdas) > 1:
+                _agregar(materias, nombre, anio)
+    return desde_el_primero(materias)
+
+
 _ANIO_DISENO = re.compile(r"(?i)^(primer|segundo|tercer|cuarto|quinto)\s+a[ñn]o\b(?!\s+de\b)")
 _REGIMEN_DISENO = re.compile(r"(?i)^(anual|cuat(?:rim)?\.?|cuatrimestral|1er\.? cuat\.?|2do\.? cuat\.?)$")
 _NO_ES_UNIDAD = re.compile(r"(?i)^(unidad curricular|campo de la|total\b|r[ée]gi|formato|carga|m[óo]d\.|ch\b|\d|dise[ñn]o curricular$)")

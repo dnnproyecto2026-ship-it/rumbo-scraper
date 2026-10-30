@@ -1699,3 +1699,8 @@
 - Cotejo: los códigos 201-242 (Zootecnista) y 805-850 (Veterinaria, sin orientaciones) de la página coinciden con lo cargado. `planes_documentos UNT --apply` (85 materias), `verificar_catalogo UNT`, exportación completa. Listo para cargar a producción (UNT, lote de 1).
 - Ing. Agronómica (FAZ) no se carga: la página muestra la tabla del Plan 2003 y tiene pestañas "Plan de Estudio 2024" y "Plan Transición" sin contenido en el HTML; no se sabe cuál es el vigente. El lector devuelve [] si la página nombra más de un plan.
 - Siguiente: UNT `plan_en_pagina` restantes (Artes, Psicología, Ciencias Naturales, Filosofía, Escuela de Cine, Música), luego UNLP.
+
+## 2026-10-30 (304) — UNT FACET: lector `plan_facet_unt` (Ing. en Informática, 42 materias)
+- La página de plan de Informática es una tabla por cuatrimestre ("Primer año / Primer Cuatrimestre" + filas con horas); el lector toma las tablas con año en el encabezado y salta "Total Cuatrimestre" y las exigencias adicionales. Registrado en `_PLAN_EN_OTRA_PAGINA` para `/ingenieriainformatica/plan-de-estudios/`; el cargador ahora prueba la siguiente forma de enlace del mismo sitio si la primera no está en la página. +2 pruebas, 988 OK.
+- Cotejo: 9/8/9/9/7 materias por año, igual al texto de la página. `planes_documentos UNT --apply` (42), `verificar_catalogo UNT`, exportación completa. Listo para cargar a producción (UNT, lote de 1).
+- Pendiente FACET: Computación (tabla con columna módulo/año), Electrónica (idem, año "1°"), Geodesia (sin tablas), Lic. Informática (módulos por código): formatos distintos, un lector cada uno. Ing. Eléctrica es PDF; las `js` (Civil, Industrial, Biomédica, Azucarera, Agrimensura) no tienen plan en el HTML.

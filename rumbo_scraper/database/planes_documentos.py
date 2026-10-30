@@ -235,7 +235,9 @@ _PLAN_EN_UN_MARCO = (("fhycs.unju.edu.ar", planes_sitios.plan_list_group),)
 # (after the general reader, which gave both the same plan).
 _PLANES_EN_LA_PAGINA += (("udc.edu.ar", planes_sitios.plan_udc),)
 
-_PLAN_EN_OTRA_PAGINA = (("facet.unt.edu.ar", "programas", planes_sitios.plan_en_lista),
+_PLAN_EN_OTRA_PAGINA = (# UNT Exactas y Tecnología: Informática's plan page, a table per term.
+                        ("facet.unt.edu.ar", re.compile(r"/ingenieriainformatica/plan-de-estudios/?$"), planes_sitios.plan_facet_unt),
+                        ("facet.unt.edu.ar", "programas", planes_sitios.plan_en_lista),
                         ("ucalp.edu.ar", "plan de estudio", planes_sitios.plan_ucalp),
                         # UNSa's Económicas: the career's first plan listed, its newest.
                         ("economicas.unsa.edu.ar", re.compile(r"/carreras/[^/]+/item/\d+$"), planes_sitios.plan_eco_unsa),
@@ -340,7 +342,7 @@ def _plan_del_menu(visitante: Any, html: str, url: str, host: str) -> tuple[list
             sitio = next((urljoin(url, a["href"]) for a in enlaces
                           if clean_text(a.get_text(" ")).lower() == "sitio web de la carrera"), None)
             if not sitio:
-                return None
+                break  # (the site's next way of linking its plan, if it has one)
             url, html = sitio, visitante.get(sitio)
             time.sleep(PAUSA)
     return None

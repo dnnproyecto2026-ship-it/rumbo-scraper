@@ -1239,3 +1239,19 @@ class PlanFazUnt(unittest.TestCase):
 
     def test_una_pagina_con_dos_planes_no_se_lee(self):
         self.assertEqual(p.plan_faz_unt("<p>Plan 2003</p><p>Plan de Estudio 2024</p>" + self._HTML), [])
+
+
+class PlanFacetUntTest(unittest.TestCase):
+    @staticmethod
+    def _tabla(encabezado, *filas):
+        celdas = "".join(f"<tr><td>{n}</td><td>6</td><td>96</td></tr>" for n in filas)
+        return f"<table><tr><td><strong>{encabezado}</strong></td><td>Horas</td><td>Total</td></tr>{celdas}</table>"
+
+    def test_una_tabla_por_cuatrimestre(self):
+        html = (self._tabla("Primer año<p>Primer Cuatrimestre</p>", "Cálculo I", "Física I", "Total Cuatrimestre")
+                + self._tabla("Segundo año<p>Segundo Cuatrimestre</p>", "Cálculo III"))
+        self.assertEqual(p.plan_facet_unt(html), [("Cálculo I", 1), ("Física I", 1), ("Cálculo III", 2)])
+
+    def test_las_tablas_sin_anio_no_son_materias(self):
+        html = self._tabla("Exigencias adicionales", "Proyecto Final") + self._tabla("Primer año", "Cálculo I")
+        self.assertEqual(p.plan_facet_unt(html), [("Cálculo I", 1)])
