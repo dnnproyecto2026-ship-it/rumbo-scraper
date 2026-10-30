@@ -1680,3 +1680,9 @@
 - Salida posible: pedir a UCASAL los planes con nombres completos (entregables/, lo envía una persona) o cargar a mano con `planes_manuales` contra el sitio de la carrera si publica los nombres completos.
 - FCEQyN UNaM: `www.fceqyn.unam.edu.ar` sigue sin responder (curl sin respuesta en 15 s); pendiente igual que en el ciclo 299.
 - Siguiente: UCH (12 `pdf_con_texto`), UNO (12), UNComa (12), UNL/UNLP/UNT `plan_en_pagina`; verificar primero cuáles ya tienen materias en la base antes de leer.
+
+## 2026-10-30 (301) — UCH: Lic. en Diseño Gráfico y Digital (46 materias) con `plan_uch` corregido
+- `plan_uch` descartaba el PDF de Diseño porque las electivas "46 a/b/c" repiten el número 46. Ahora saltea las filas con letra ("46 a   Electiva a. ..."), igual que las optativas. +1 prueba, 983 OK.
+- `planes_documentos UCH --apply` (46 materias, años 13/12/12/9), `verificar_catalogo UCH` (materias 86/86), exportación completa. Listo para cargar a producción (UCH, lote de 1).
+- Razones de las otras 10 de UCH (no cargadas): Relaciones Internacionales tiene nombres cortados ("Metodología y Técnicas de la"), filas perdidas ("Admin. Y Derecho Admin.") y una errata ("Motodología"); Administración, Turismo, Relaciones Públicas/Humanas, Comercio Internacional, Sistemas y Analista Programador tienen filas con fuente que no decodifica (letras ilegibles); Abogacía tiene "Con�lictos" (ligadura perdida); Corredor/Martillero y Profesorado Primaria/Inicial son dos planes en un PDF o no tienen cuatrimestres para contar los años. Un nombre que no se puede comprobar letra por letra no se carga.
+- Siguiente: UNO (12 `pdf_con_texto`), UNComa (12), luego UNL/UNLP/UNT `plan_en_pagina`.

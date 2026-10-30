@@ -33,6 +33,14 @@ class PlanUch(unittest.TestCase):
             ("Derecho Internacional Público y de la Integración", 1),
             ("Práctica Profesional Situada", 1), ("Tecnología Gráfica", 2)])
 
+    def test_electivas_con_letra_no_repiten_el_numero(self):
+        texto = self.TEXTO + (
+            "         46 a   Electiva a. Diseño de Packaging      26-38     Cuatrimestral   A Distancia\n"
+            "         46 b   Electiva b. Desarrollo Multiplataforma  31-41  Cuatrimestral   A Distancia\n"
+            "         47     Proyecto de Diseño                 Todos      Anual           Presencial\n")
+        self.assertEqual(plan_uch(texto)[-1], ("Proyecto de Diseño", 2))
+        self.assertEqual(len(plan_uch(texto)), 6)
+
     def test_numeros_repetidos_o_letras_rotas(self):
         self.assertEqual(plan_uch(self.TEXTO + "          1    Inglés III      11     Anual\n"), [])
         self.assertEqual(plan_uch(self.TEXTO.replace("Filosofía", "Filoso�ía")), [])

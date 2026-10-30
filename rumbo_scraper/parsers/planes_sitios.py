@@ -4599,6 +4599,10 @@ def plan_uch(texto: str) -> list[tuple[str, int]]:
         if re.fullmatch(r"(?i)segundo\s+(?:semestre|cuatrimestre)|otros requisitos", cuerpo):
             ultima = None
             continue
+        # An elective of a choice is a lettered row of its number ("46 a   Electiva a. Diseño de Packaging").
+        if re.match(r"\d{1,2}\s+[a-z]\s+(?:electiva|optativa)\b", cuerpo, re.I):
+            ultima = None
+            continue
         fila = re.match(r"(\d{1,2})\s+(.+?)(?:\s{2,}|$)", cuerpo)
         if fila and anio and re.search(r"(?i)cuatrimestral|anual|semestral", cuerpo):
             # (The "ﬁ" ligature of Diseño's sheets is two letters.)
