@@ -1835,3 +1835,7 @@
 - UNCA: la guía sigue vacía (0 carreras), reintentar otro día. `planes_documentos` en UNRT/UPE/UNTDF da 0 planes más: las ofertas restantes del sondeo necesitan hoja manual o lector.
 - UNRT Enfermería (PDF oficial, tabla 3, años 1-4, 28 materias; sin Electiva I y II). Hoja `data/planes_unrt_enfermeria.csv`, cotejo literal OK, `--apply`, `verificar_catalogo UNRT` (+28 verificadas), exportación con `Archivo:`. Listo para cargar a producción (UNRT, junto con UPE y UNTDF).
 - Siguiente: UNRT TUDAM, UNTDF Industrial y los 4 PDF de UPE.
+
+## 2026-10-31 (330) — UNRT Tecnicatura en Desarrollo de Aplicaciones Multiplataforma cargada por `planes_manuales` (20 materias)
+- PDF oficial (tabla 3, años 1-3: 9/9/2; 5 cuatrimestres, 2,5 años). Hoja `data/planes_unrt_tudam.csv`; nombres de la sección 2 del plan (la tabla trae erratas por el corte de renglón). Cotejo literal OK (20), `--apply`, `verificar_catalogo UNRT`, exportación con `Archivo:`. Listo para cargar a producción (UNRT, junto con UPE y UNTDF).
+- Siguiente: UNTDF Industrial y los 4 PDF de UPE.

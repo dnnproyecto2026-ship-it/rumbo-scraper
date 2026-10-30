@@ -1,0 +1,21 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNRT;Tecnicatura Universitaria en Desarrollo de Aplicaciones Multiplataforma;2.5;;;https://unrt.edu.ar/wp-content/uploads/2025/11/Plan-de-estudio_Tecnicatura-Universitaria-en-Desarrollo-de-Aplicaciones-Multiplataforma_UNRT.pdf;"1 | Desarrollo Web
+1 | Introducción al Diseño de Interfaz
+1 | Conceptos de Programación
+1 | Análisis funcional de aplicaciones
+1 | Gestión de Proyectos
+1 | Sistemas Operativos
+1 | Maquetación y Desarrollo Web I
+1 | Protocolos y Arquitectura WEB
+1 | Desarrollo de Aplicaciones para Dispositivos Móviles
+2 | Inglés Técnico
+2 | Introducción a las Bases de datos
+2 | Diseño Interactivo
+2 | Programación Full Stack
+2 | Maquetación y Desarrollo Web II
+2 | Marketing digital
+2 | Programación Dinámica y Generativa
+2 | Práctica Profesional, Legislación y Ética
+2 | Emprendimiento de Negocios
+3 | Seguridad Informática
+3 | Proyecto Integrador";IA operador máquina fija (cotejo literal);;"Tabla 3 del plan (año 3 = 1.er cuatrimestre del 3.º; 5 cuatrimestres). Nombres de la sección 2; sin Proyecto Final (no es asignatura de la tabla).";Universidad Nacional de Río Tercero;28cd08c4-3f6d-40ec-99d7-bbac7f951ded
