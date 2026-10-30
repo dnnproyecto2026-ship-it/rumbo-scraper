@@ -1839,3 +1839,7 @@
 ## 2026-10-31 (330) — UNRT Tecnicatura en Desarrollo de Aplicaciones Multiplataforma cargada por `planes_manuales` (20 materias)
 - PDF oficial (tabla 3, años 1-3: 9/9/2; 5 cuatrimestres, 2,5 años). Hoja `data/planes_unrt_tudam.csv`; nombres de la sección 2 del plan (la tabla trae erratas por el corte de renglón). Cotejo literal OK (20), `--apply`, `verificar_catalogo UNRT`, exportación con `Archivo:`. Listo para cargar a producción (UNRT, junto con UPE y UNTDF).
 - Siguiente: UNTDF Industrial y los 4 PDF de UPE.
+
+## 2026-10-31 (331) — UNTDF Ingeniería Industrial cargada por `planes_manuales` (51 materias)
+- PDF oficial (Res. CS 163/2024, plan 2024), cuadro por año, 5 años; sin Optativa 1 y 2 ni la Práctica Profesional. Hoja `data/planes_untdf_industrial.csv`, cotejo literal OK, `--apply`, `verificar_catalogo UNTDF`, exportación con `Archivo:`. Listo para cargar a producción (UNTDF, junto con UNRT y UPE).
+- Siguiente: los 4 PDF de UPE (Comercio Internacional, Logística, Seguridad e Higiene, Turismo).
