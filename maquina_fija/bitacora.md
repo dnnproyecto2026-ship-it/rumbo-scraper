@@ -1754,3 +1754,7 @@
 ## 2026-10-30 (314) — UNMdP Producción Animal (30) y Producción Vegetal (32) cargadas por `planes_manuales`
 - Mismos PDF de fca.mdp.edu.ar (Estructura y correlatividades por año). Hojas `data/planes_unmdp_animal.csv` y `data/planes_unmdp_vegetal.csv`: 4 años, sin optativas ni Tesis/Trabajo de Campo/Práctica en Empresa; en Animal figuran Vacunos y Lechera (una es obligatoria). La duración (4) sale de la estructura por años, el PDF no la dice en años. `planes_manuales` cotejó cada nombre literalmente (30 y 32 aceptadas), `--apply`, `verificar_catalogo UNMdP` (no_lo_dice=23, ninguna de estas dos), exportación completa con `Archivo:`. Listo para cargar a producción (UNMdP, lote de 1).
 - Siguiente: UNMdP Alimentos y Geografía (`pdf_con_texto`), luego UNT Lic. Informática/Geodesia.
+
+## 2026-10-30 (315) — UNMdP Ciencia y Tecnología de Alimentos cargada por `planes_manuales` (30 materias)
+- PDF de fca.mdp.edu.ar (Estructura y correlatividades por año). Hoja `data/planes_unmdp_alimentos.csv`: 8/8/7/7 materias (años 1-4), sin optativas, Tesis/Práctica en Empresa ni el nivel de inglés; en 4º figuran las dos de cada par (Carnes o Lácteos, Granos o Frutihortícolas: una de cada par es obligatoria). Cotejo literal OK (30), `--apply`, `verificar_catalogo UNMdP` (no_lo_dice=23, igual que antes: ninguna de esta carrera), exportación completa con `Archivo:`. Listo para cargar a producción (UNMdP, lote de 1).
+- Siguiente: UNMdP Geografía (Licenciatura y Profesorado, mismo PDF), TUPVI y Tec. Gestión Judicial (`pdf_con_texto`); luego UNT Lic. Informática/Geodesia.

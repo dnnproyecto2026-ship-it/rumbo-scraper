@@ -1,0 +1,31 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNMdP;Licenciatura en Ciencia y Tecnología de Alimentos;4;;;https://fca.mdp.edu.ar/wp-content/uploads/2022/07/Plan_de_Estudios_Alimentosmod_5-17.pdf;"1 | Matemática I
+1 | Introducción a la Química
+1 | Biología General
+1 | Producción Primaria de Alimentos
+1 | Matemática II
+1 | Química Analítica General
+1 | Introducción a la Ciencia de los Alimentos
+1 | Química Orgánica de Alimentos
+2 | Estadística y Diseño
+2 | Física General y Biológica
+2 | Bioquímica de Alimentos
+2 | Propiedades Fisicoquímicas y Funcionales de los Alimentos I
+2 | Microbiología General
+2 | Evaluación Sensorial de Alimentos
+2 | Propiedades Fisicoquímicas y Funcionales de los Alimentos II
+2 | Actividad de Verano
+3 | Microbiología de Alimentos
+3 | Aditivos en Alimentos
+3 | Tecnología de Procesos de Alimentos
+3 | Análisis de Alimentos
+3 | Nutrición Humana
+3 | Economía Aplicada a la Producción de Alimentos
+3 | Metodología de la Investigación
+4 | Calidad y Tecnología de Carnes y Productos Cárnicos
+4 | Calidad y Tecnología de Leche y Productos Lácteos
+4 | Calidad y Tecnología de Granos y Productos Derivados
+4 | Calidad y Tecnología de Frutihortícolas y Productos Derivados
+4 | Sistemas de Empaque y Comercialización
+4 | Control de Calidad de Alimentos
+4 | Seminario: Realidad Socioeconómica Contemporánea";IA operador máquina fija (cotejo literal);;"Estructura del plan por año (4 años); sin optativas, Tesis/Práctica en Empresa ni nivel de inglés; Carnes o Lácteos y Granos o Frutihortícolas: una de cada par es obligatoria";;7ccb53e7-13f7-4770-a65c-b62f3e94b732
