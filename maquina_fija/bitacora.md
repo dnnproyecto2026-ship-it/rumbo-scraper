@@ -1800,3 +1800,9 @@
 - NO cargadas, registradas en `relevamiento/planes_sin_cargar.json`: Cs. Biológicas (solo 26 obligatorias de 1.º-3.º; 4.º-5.º son electivas sin año), Tec. Animales de Granja ("ELABOTACIÓN" mal escrito en el PDF) y Tec. Transformación ("DISTRIBUSIÓN" mal escrito).
 - Duración de Desarrollo Rural en la base: 5; el PDF dice 9 cuatrimestres (4,5): a revisar.
 - Siguiente: UNJu FCE (`plan_en_otra_pagina`, fce.unju.edu.ar) y FI (programa-materias); luego otra universidad del sondeo.
+
+## 2026-10-30 (324) — UNJu FCE y FI: cinco ofertas registradas sin plan (nada cargado)
+- FCE: el enlace del sondeo (node/184) es un formulario de reconocimiento de materias; los planes reales están en PDF de fce.unju.edu.ar. Lic. en Economía Política (Res. ME 4360/17, 32 espacios en 4 años): "ITRODUCCIÓN A LAS CIENCIAS SOCIALES" con errata en el PDF y nombres partidos en renglones; no se carga. Lic. en Administración y Contador Público: solo el Plan 2000 (1999, dos columnas, códigos repetidos, erratas), vigencia no confirmable; no se carga.
+- FI: el plan vigente (APU, Perforaciones) está solo en Google Drive, fuera del dominio de la universidad; la página `programa-materias` lista asignaturas sin año. Registradas APU y Perforaciones; PUINF sin `carrera_id` ubicado, queda en el sondeo.
+- Todo en `relevamiento/planes_sin_cargar.json`. Sin cambios en la base ni en producción.
+- Siguiente: otra universidad del sondeo con `pdf_con_texto`/`plan_en_pagina` (UNJu ya está agotada salvo Abogacía y PUINF).

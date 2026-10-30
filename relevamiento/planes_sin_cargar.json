@@ -2678,5 +2678,55 @@
    "https://www.fca.unju.edu.ar/media/carrera/TUTPA_-_V_03-08-2022.pdf"
   ],
   "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNJu",
+  "carrera": "Licenciatura en Economía Política",
+  "carrera_id": "146c07ae-a51d-438f-9826-0271024ca1c4",
+  "motivo": "El PDF oficial (Res. ME 4360/17) escribe mal una materia (\"ITRODUCCIÓN A LAS CIENCIAS SOCIALES\" por Introducción) y parte los nombres en varios renglones; con el nombre correcto el cotejo literal la rechaza y con la errata no se carga. Pendiente hasta que la facultad corrija el documento.",
+  "documentos": [
+   "http://www.fce.unju.edu.ar/sites/default/files/PLAN%20LEP.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNJu",
+  "carrera": "Licenciatura en Administración",
+  "carrera_id": "60d16ce3-aaa7-4f49-9e8a-cf81fe8f9a55",
+  "motivo": "El único plan publicado es el Plan 2000 (Res. CA 119/99), en dos columnas Contador/Licenciado con nombres partidos en renglones, códigos repetidos (A8) y erratas (\"Análisis Sico Social\"); no se puede confirmar que siga vigente. Pendiente de confirmación de la facultad.",
+  "documentos": [
+   "http://www.fce.unju.edu.ar/sites/default/files/PLAN%20DE%20ESTUDIOS%202000%20LA%20CPN.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNJu",
+  "carrera": "Contador Público",
+  "carrera_id": "801cd366-4836-4d15-87c6-57e6eb7c83d2",
+  "motivo": "El único plan publicado es el Plan 2000 (Res. CA 119/99), en dos columnas Contador/Licenciado con nombres partidos en renglones; de 1999, sin forma de confirmar que siga vigente. Pendiente de confirmación de la facultad.",
+  "documentos": [
+   "http://www.fce.unju.edu.ar/sites/default/files/PLAN%20DE%20ESTUDIOS%202000%20LA%20CPN.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNJu",
+  "carrera": "Analista Programador Universitario",
+  "carrera_id": "7d28f65e-ff41-4799-8bda-0f537b64bc74",
+  "motivo": "El plan de estudios vigente de la Facultad de Ingeniería está publicado solo como archivo de Google Drive (fuera del dominio de la universidad, que el cargador no acepta); la página de programas de materias lista asignaturas sin año ni plan por carrera. Pendiente hasta que la facultad lo publique en su dominio.",
+  "documentos": [
+   "https://www.fi.unju.edu.ar/secretarias/sacad/programa-materias.html"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNJu",
+  "carrera": "Tecnicatura Universitaria en Perforaciones",
+  "carrera_id": "b052c603-5b0e-44fd-9a5a-8dc10877087e",
+  "motivo": "El plan de estudios vigente de la Facultad de Ingeniería está publicado solo como archivo de Google Drive (fuera del dominio de la universidad, que el cargador no acepta); la página de programas de materias lista asignaturas sin año ni plan por carrera. Pendiente hasta que la facultad lo publique en su dominio.",
+  "documentos": [
+   "https://www.fi.unju.edu.ar/secretarias/sacad/programa-materias.html"
+  ],
+  "revisado": "2026-10-30"
  }
 ]
