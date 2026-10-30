@@ -1731,3 +1731,7 @@
 - El PDF del plan (trabajosocial.unlp.edu.ar, 5 hojas por año con código SIU) tiene los nombres partidos y fuera de orden en el texto, así que no hay lector genérico: hoja `data/planes_manuales_unlp_ts.csv` con el año de cada materia según la hoja del PDF (6/7/6/7/4), sin Trayecto Optativo ni Certificación de Idioma. `planes_manuales` verificó cada nombre literalmente (30 aceptadas), `--apply`, `verificar_catalogo UNLP` (ninguna de las 30 `no_lo_dice`; los 17 son Sistemas/Informática de antes), exportación completa. Listo para cargar a producción (UNLP, lote de 1).
 - Profesorado en Trabajo Social: el PDF es solo de la Licenciatura, sin plan propio; queda sin cargar.
 - Siguiente: UNLP FBA y FaHCE (`plan_en_pagina`); luego UNT Lic. Informática/Geodesia.
+
+## 2026-10-30 (310) — UNLP FBA y FaHCE: nada nuevo, ya cerradas con motivo
+- `planes_documentos UNLP` (vista previa): 0 planes. FBA ya estaba cerrada con motivo en `relevamiento/planes_sin_cargar.json` (ciclo 86); FaHCE: Humanidades completa (ciclos anteriores), y para Bibliotecología el lector `plan_fahce_unlp` devuelve [] a propósito (tabla de cuatrimestres mal leída). Sin cambios en datos ni código; 993 pruebas OK.
+- Siguiente: UNLP queda con `pdf_con_texto` de Periodismo (familia no cargable), Economía (2) y Microbiología; luego UNT Lic. Informática/Geodesia.
