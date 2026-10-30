@@ -1768,3 +1768,9 @@
 - Tec. en Electrónica NO cargada: el título intermedio de Ing. Electrónica incluye 3 "Asignatura específica de orientación" (Redes/Multimedios/Agro) sin nombre en el PDF; plan incompleto. Biotecnología ya registrada (sin plan propio).
 - Nota: `verificar_catalogo` corrido antes de la segunda exportación no veía las carreras nuevas; hay que exportar y volver a verificar.
 - Siguiente: UNaM (11 pdf_con_texto); el "UNT Lic. Informática/Geodesia" de entradas viejas ya estaba cargado (bitácoras 104 y 107).
+
+## 2026-10-30 (318) — UNaM Ing. Electrónica (38) cargada por `planes_manuales`
+- `planes_documentos UNaM`: 0 planes (la base tuvo un 502 y se reintentó). Bajé los 10 PDF `pdf_con_texto` con el visitante: FCEQyN (Ing. Alimentos, Genética, Celulosa y Papel) dio ConnectTimeout (sitio caído, reintentar otro día). Los PDF de la FIO (Civil, Mecatrónica, Electromecánica) corresponden a carreras que ya tenían materias; TUIT también ya estaba cargada (bitácora 286).
+- Ing. Electrónica (FIO, plan 2013): hoja `data/planes_unam_fio.csv` con año según el encabezado del PDF, sin la Práctica Profesional Supervisada (200 h). Cotejo literal OK (38), `--apply`, `verificar_catalogo UNaM`, exportación con `Archivo:`. Listo para cargar a producción (UNaM, lote de 1).
+- Lic. en Higiene y Seguridad en el Trabajo NO cargada: el PDF repite "HST VI" y "HST XII" (erratas de numeración) y mezcla el plan del técnico (2½) con el de la licenciatura (4). Intérprete de LSA (FHyCS) sin revisar todavía.
+- Siguiente: UNaM FHyCS Intérprete LSA y Guardaparques (`plan_en_pagina`); FCEQyN cuando el sitio responda.
