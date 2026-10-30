@@ -83,3 +83,7 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 ## Actualización ciclo 312 (2026-10-30)
 - Listo para cargar a producción: UNM (lote de 1) — Tecnicaturas de Diseño 2026: Animación Digital, Imagen e Identidad Corporativa, Prototipado Rápido (26 c/u, `plan_unm` con códigos de 6 cifras). Biotecnología tec. NO cargable (solo marcas (*) pre-2019).
 - Próximo: UNM Derecho, Impositivo Contable y Electrónica (cortar en Título Intermedio); luego UNaM (11 pdf_con_texto).
+
+## Actualización ciclo 316 (2026-10-30)
+- Listo para cargar a producción: UNMdP (lote de 1) — Lic. y Prof. en Geografía (20 y 25 materias, sin año por materia). Se suman a Agronomía, Producción Animal/Vegetal y Alimentos (ciclos 313-315).
+- Próximo: UNMdP TUPVI y Tec. Gestión Judicial; luego UNT Lic. Informática/Geodesia.

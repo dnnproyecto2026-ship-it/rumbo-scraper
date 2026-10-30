@@ -1,0 +1,46 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNMdP;Licenciatura en Geografía;5;;;https://humanidades.mdp.edu.ar/wp-content/uploads/2023/06/Plan_de_estudio_para_la_carrera_de_Profesorado_y_Licenciatura_en_Geografi%CC%81a.pdf;"Introducción a la Geografía
+Historia Económica Argentina
+Sociología
+Cartografía
+Principios de Matemática e Informática
+Aerofotointerpretación y Teledetección
+Estadística
+Geomorfología
+Fundamentos de Climatología y Ecología
+Hidrología (Continental y Marina)
+Geografía Social
+Geografía Económica
+Geografía Política
+Política y Economía de los Recursos Naturales
+Geografía Urbana
+Geografía Rural
+Teoría y Método de la Investigación Geográfica
+Seminario de Uso de la Tierra Y Ordenamiento espacial
+Seminario de Recursos Oceánicos
+Elementos de Economía";IA operador máquina fija (cotejo literal);;"Plan 1991: listado numerado sin año por materia; sin optativas, idioma ni Tesina";;db0f1be6-4c99-45ea-88c7-043e871a1a0a
+UNMdP;Profesorado en Geografía;5;;;https://humanidades.mdp.edu.ar/wp-content/uploads/2023/06/Plan_de_estudio_para_la_carrera_de_Profesorado_y_Licenciatura_en_Geografi%CC%81a.pdf;"Introducción a la Geografía
+Historia Económica Argentina
+Sociología
+Cartografía
+Principios de Matemática e Informática
+Aerofotointerpretación Teledetección
+Estadística
+Geomorfología
+Fundamentos de Climatología y Ecología
+Hidrología (Continental y Marina)
+Geografía Social
+Geografía Económica
+Geografía Política
+Política y Economía de los Recursos Naturales
+Geografía Urbana
+Geografía Rural
+Problemática Territorial Argentina
+Problemática Territorial de América Latina
+Área Socio-Territorial l(Oriente)
+Área Socio-Territorial II(Occidente)
+Problemática Educativa
+Adolescencia, Educación y cultura
+Gestión Institucional
+Didáctica General
+Didáctica especial y práctica docente";IA operador máquina fija (cotejo literal);;"Plan 1991: listado numerado sin año por materia; sin optativas ni nivel de idioma; ciclo pedagógico incluido";;e5123ae6-bb70-45ca-ab84-5b67fe98eba2
