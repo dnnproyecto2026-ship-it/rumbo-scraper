@@ -2728,5 +2728,35 @@
    "https://www.fi.unju.edu.ar/secretarias/sacad/programa-materias.html"
   ],
   "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNLaM",
+  "carrera": "Tecnicatura Universitaria en Diseño Gráfico y Digital",
+  "carrera_id": "",
+  "motivo": "El servidor de unlam.edu.ar responde 403 al PDF del plan: es un bloqueo y no se evade. Reintentar otro día.",
+  "documentos": [
+   "https://www.unlam.edu.ar/wp-content/uploads/2024/08/TECNICATURA-EN-DISENO-GRAFICO-Y-DIGITAL-PLAN-DE-ESTUDIOS.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNVM",
+  "carrera": "Licenciatura en Comercio Internacional",
+  "carrera_id": "be0ef3a2-000a-4e46-9007-87079707fac2",
+  "motivo": "El PDF (ciclo de complementación) escribe los nombres en mayúsculas con erratas (\"PLANEACION ESTRATEGIGA GLOBAL\") y partidos en renglones: no pasan el cotejo literal.",
+  "documentos": [
+   "https://sociales.unvm.edu.ar/wp-content/uploads/2025/04/Plan-de-Estudios-Comercio-Internacional.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNVM",
+  "carrera": "Licenciatura en Ciencias de la Educación",
+  "carrera_id": "c55f118a-708f-4715-aa7f-56a4a3b05ad0",
+  "motivo": "El PDF es un escaneo con capa de texto rota (\"Education\", \"PedagOgica\", \"Afio\"): los nombres no se pueden cotejar.",
+  "documentos": [
+   "https://humanas.unvm.edu.ar/wp-content/uploads/2025/11/2023-11-17-1.pdf"
+  ],
+  "revisado": "2026-10-30"
  }
 ]

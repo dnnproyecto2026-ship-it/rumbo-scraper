@@ -1806,3 +1806,9 @@
 - FI: el plan vigente (APU, Perforaciones) está solo en Google Drive, fuera del dominio de la universidad; la página `programa-materias` lista asignaturas sin año. Registradas APU y Perforaciones; PUINF sin `carrera_id` ubicado, queda en el sondeo.
 - Todo en `relevamiento/planes_sin_cargar.json`. Sin cambios en la base ni en producción.
 - Siguiente: otra universidad del sondeo con `pdf_con_texto`/`plan_en_pagina` (UNJu ya está agotada salvo Abogacía y PUINF).
+
+## 2026-10-30 (325) — UNVM: Lic. en Turismo (14) y Lic. en Cs. de la Comunicación (14) cargadas por `planes_manuales`
+- UNLaM: el PDF de Diseño Gráfico y Digital da 403 (bloqueo, no se evade); registrada. UNRT, UNCA, UPE y UNTDF no están en la base del scraper todavía (falta `carreras_de_guias SIGLA --apply`).
+- UNVM Turismo (ciclo de complementación, 2 años, `plan_en_pagina`→PDF): hojas `data/planes_unvm.csv` y `data/planes_unvm_comunicacion.csv`, sin electivas CTFC ni Trabajo Final. Comunicación: las 4 anuales (cuatrim. 2-3) van en año 1 (empiezan en el 2.º); a revisar si se prefiere otro criterio. Cotejo literal OK, `--apply`, `verificar_catalogo UNVM`, exportación con `Archivo:`. Listo para cargar a producción (UNVM, lote de 1).
+- NO cargadas, registradas: Comercio Internacional (mayúsculas con erratas y renglones partidos), Cs. de la Educación (escaneo con OCR roto).
+- Siguiente: UNVM `plan_en_pagina` (Desarrollo Local, Gestión Universitaria, Audiovisual, Ed. Física); luego `carreras_de_guias` de UNRT/UPE/UNTDF/UNCA.
