@@ -237,6 +237,8 @@ _PLANES_EN_LA_PAGINA += (("udc.edu.ar", planes_sitios.plan_udc),)
 
 _PLAN_EN_OTRA_PAGINA = (# UNT Exactas y Tecnología: Informática's plan page, a table per term.
                         ("facet.unt.edu.ar", re.compile(r"/ingenieriainformatica/plan-de-estudios/?$"), planes_sitios.plan_facet_unt),
+                        ("facet.unt.edu.ar", re.compile(r"/(?:ingelectronica/plan-de-estudios|ingcomputacion/carrera/plan-de-estudios[^/]*)/?$"),
+                         planes_sitios.plan_facet_modulos_unt),
                         ("facet.unt.edu.ar", "programas", planes_sitios.plan_en_lista),
                         ("ucalp.edu.ar", "plan de estudio", planes_sitios.plan_ucalp),
                         # UNSa's Económicas: the career's first plan listed, its newest.

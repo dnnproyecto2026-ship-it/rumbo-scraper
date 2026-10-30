@@ -1241,6 +1241,27 @@ class PlanFazUnt(unittest.TestCase):
         self.assertEqual(p.plan_faz_unt("<p>Plan 2003</p><p>Plan de Estudio 2024</p>" + self._HTML), [])
 
 
+class PlanFacetModulosUntTest(unittest.TestCase):
+    _HTML = ("<table><tr><td>AÑO</td><td>MÓDULO</td><td>ASIGNATURA</td><td>HORAS</td></tr>"
+             "<tr><td rowspan='5'>1°</td><td rowspan='2'>I</td><td>Cálculo I</td><td>96</td></tr>"
+             "<tr><td>Física I</td><td>96</td></tr>"
+             "<tr><td rowspan='3'>II</td><td>Cálculo II</td><td>80</td></tr>"
+             "<tr><td>Informática</td><td>64</td></tr>"
+             "<tr><td>Física II</td><td>96</td></tr>"
+             "<tr><td rowspan='2'>2°</td><td rowspan='2'>III</td><td>Cálculo III</td><td>96</td></tr>"
+             "<tr><td>Programación I</td><td>96</td></tr></table>")
+
+    def test_el_anio_y_el_modulo_ocupan_varias_filas(self):
+        self.assertEqual(p.plan_facet_modulos_unt(self._HTML),
+                         [("Cálculo I", 1), ("Física I", 1), ("Cálculo II", 1), ("Informática", 1),
+                          ("Física II", 1), ("Cálculo III", 2), ("Programación I", 2)])
+
+    def test_el_anio_en_cifras_romanas(self):
+        html = ("<table><tr><td>I</td><td>I</td><td>Cálculo I</td><td>6</td></tr>"
+                "<tr><td>II</td><td>8</td><td>III</td><td>Cálculo III</td><td>6</td></tr></table>")
+        self.assertEqual(p.plan_facet_modulos_unt(html), [("Cálculo I", 1), ("Cálculo III", 2)])
+
+
 class PlanFacetUntTest(unittest.TestCase):
     @staticmethod
     def _tabla(encabezado, *filas):

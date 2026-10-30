@@ -1733,6 +1733,38 @@ def plan_facet_unt(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+_ANIO_FACET = {"i": 1, "ii": 2, "iii": 3, "iv": 4, "v": 5, "vi": 6}
+
+
+def plan_facet_modulos_unt(html: str) -> list[tuple[str, int]]:
+    """UNT Exactas y Tecnología, the plan page of Ingeniería Electrónica and
+    Computación: one table (year, module, subject, hours, block) where the
+    year and the module are cells that span their rows, so a row has the year
+    only on the year's first row.  The year is "1°" or a Roman figure; the
+    cells before the subject's name are the year and the module, or the module
+    alone."""
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for tabla in BeautifulSoup(html or "", "html.parser").find_all("table"):
+        for fila in tabla.find_all("tr"):
+            celdas = [_texto(c) for c in fila.find_all(["td", "th"])]
+            # The name is the first cell that is not a year or a module mark.
+            for i, texto in enumerate(celdas):
+                if not re.fullmatch(r"(?i)(?:[ivx]{1,4}|\d\s*[°ºo]?)", texto):
+                    break
+            else:
+                continue
+            if i >= 2 and re.fullmatch(r"(?i)[ivx]{1,4}|\d\s*[°ºo]?", celdas[0]):
+                marca = celdas[0].lower().rstrip("°ºo ")
+                anio = _ANIO_FACET.get(marca) or (int(marca) if marca.isdigit() else anio)
+            elif i == 0 and anio is None:
+                continue
+            if anio and texto and not re.fullmatch(r"(?i)(asignatura|m[oó]dulo|a[ñn]o|asignaturas obligatorias)", texto) \
+                    and len(celdas) > i + 1:
+                _agregar(materias, texto, anio)
+    return desde_el_primero(materias)
+
+
 _ANIO_DISENO = re.compile(r"(?i)^(primer|segundo|tercer|cuarto|quinto)\s+a[ñn]o\b(?!\s+de\b)")
 _REGIMEN_DISENO = re.compile(r"(?i)^(anual|cuat(?:rim)?\.?|cuatrimestral|1er\.? cuat\.?|2do\.? cuat\.?)$")
 _NO_ES_UNIDAD = re.compile(r"(?i)^(unidad curricular|campo de la|total\b|r[ée]gi|formato|carga|m[óo]d\.|ch\b|\d|dise[ñn]o curricular$)")
