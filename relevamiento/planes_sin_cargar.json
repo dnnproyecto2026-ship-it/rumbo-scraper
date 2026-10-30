@@ -2648,5 +2648,35 @@
    "https://undelta.edu.ar/wp-content/uploads/plan-desastres-emergencias-sanitarias.pdf"
   ],
   "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNJu",
+  "carrera": "Licenciatura en Ciencias Biológicas",
+  "carrera_id": "4462ea34-b230-44a6-9d6b-36868070916e",
+  "motivo": "El PDF oficial lista 26 materias obligatorias de 1.º a 3.º año; 4.º y 5.º son 8 electivas de una lista general, Prácticas y Tesina sin año ni nombre propio, así que el plan no se puede cargar entero y `planes_manuales` lo rechaza (plan incompleto).",
+  "documentos": [
+   "https://www.fca.unju.edu.ar/media/carrera/PLAN_DE_ESTUDIOS_DE_LA_LICENCIATURA_EN_CIENCIAS_BIOL%C3%93GICAS_2014_-_CAFCA_672-2024.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNJu",
+  "carrera": "Tecnicatura en Producción de Animales de Granja",
+  "carrera_id": "9cc364a7-3750-4c6a-8952-27fca93d9cc5",
+  "motivo": "El PDF oficial escribe mal una materia (\"ELABOTACIÓN DE PROYECTOS\"); con el nombre correcto el cotejo literal la rechaza y con la errata no se carga. Pendiente hasta que la facultad corrija el documento.",
+  "documentos": [
+   "https://www.fca.unju.edu.ar/media/carrera/TECNICATURA_UNIVERSITARIA_EN_PRODUCCI%C3%93N_DE_ANIMALES_DE_GRANJA_-_V4_-_Res_CAFCA_451-2023.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNJu",
+  "carrera": "Tecnicatura Universitaria en Transformación de la Producción Agropecuaria",
+  "carrera_id": "9059f727-fc86-4632-a113-fa372bf6a133",
+  "motivo": "El PDF oficial escribe mal una materia (\"DISTRIBUSIÓN\" por Distribución); con el nombre correcto el cotejo literal la rechaza y con la errata no se carga. Pendiente hasta que la facultad corrija el documento.",
+  "documentos": [
+   "https://www.fca.unju.edu.ar/media/carrera/TUTPA_-_V_03-08-2022.pdf"
+  ],
+  "revisado": "2026-10-30"
  }
 ]

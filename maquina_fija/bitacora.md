@@ -1794,3 +1794,9 @@
 - PDF Res. CS 155/19 (escuelajuridica.unju.edu.ar), 40 espacios en 8 cuatrimestres (4 años). Hoja `data/planes_unju_cpolitica.csv`, cotejo literal OK (40), `--apply`, `verificar_catalogo UNJu`, exportación con `Archivo:`. Listo para cargar a producción (UNJu, lote de 1).
 - Abogacía (plan 2022) NO cargada: en el PDF la tabla parte los nombres entre renglones; "Derecho público, provincial y municipal" y "Derecho de Concursos, Quiebras y Cambiario" no pasan el cotejo literal. Pendiente (sin plan propio sin esas 2).
 - Siguiente: UNJu FCA (Biología, Desarrollo Rural, Tec. Animales de Granja, Tec. Transformación; `pdf_con_texto`).
+
+## 2026-10-30 (323) — UNJu FCA: Lic. en Desarrollo Rural cargada por `planes_manuales` (26 materias)
+- 4 PDF `pdf_con_texto` de fca.unju.edu.ar (se leen con el agente del repo; `curl` sin él no responde). Desarrollo Rural (Res. CAFCA 561/24): hoja `data/planes_unju_fca.csv`, años 1-4 (8/9/8/1), sin Optativas I-V, Práctica de Campo ni Tesina. Cotejo literal OK (26), `--apply`, `verificar_catalogo UNJu` (materias 744/744), exportación con `Archivo:`. Listo para cargar a producción (UNJu, lote de 1).
+- NO cargadas, registradas en `relevamiento/planes_sin_cargar.json`: Cs. Biológicas (solo 26 obligatorias de 1.º-3.º; 4.º-5.º son electivas sin año), Tec. Animales de Granja ("ELABOTACIÓN" mal escrito en el PDF) y Tec. Transformación ("DISTRIBUSIÓN" mal escrito).
+- Duración de Desarrollo Rural en la base: 5; el PDF dice 9 cuatrimestres (4,5): a revisar.
+- Siguiente: UNJu FCE (`plan_en_otra_pagina`, fce.unju.edu.ar) y FI (programa-materias); luego otra universidad del sondeo.
