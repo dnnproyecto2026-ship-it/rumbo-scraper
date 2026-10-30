@@ -1686,3 +1686,10 @@
 - `planes_documentos UCH --apply` (46 materias, años 13/12/12/9), `verificar_catalogo UCH` (materias 86/86), exportación completa. Listo para cargar a producción (UCH, lote de 1).
 - Razones de las otras 10 de UCH (no cargadas): Relaciones Internacionales tiene nombres cortados ("Metodología y Técnicas de la"), filas perdidas ("Admin. Y Derecho Admin.") y una errata ("Motodología"); Administración, Turismo, Relaciones Públicas/Humanas, Comercio Internacional, Sistemas y Analista Programador tienen filas con fuente que no decodifica (letras ilegibles); Abogacía tiene "Con�lictos" (ligadura perdida); Corredor/Martillero y Profesorado Primaria/Inicial son dos planes en un PDF o no tienen cuatrimestres para contar los años. Un nombre que no se puede comprobar letra por letra no se carga.
 - Siguiente: UNO (12 `pdf_con_texto`), UNComa (12), luego UNL/UNLP/UNT `plan_en_pagina`.
+
+## 2026-10-30 (302) — UNO y UNComa revisadas: nada más cargable, razones registradas
+- `planes_documentos UNO` y `planes_documentos UNComa` (vista previa): 0 planes; sin cambios en datos ni código (UNComa Farmacia ya estaba hecha en el ciclo 280; mi intento de repetir el lector fue deshecho, tests 983 OK).
+- UNO Odontología: tabla limpia de 5 años, pero los nombres de 1.8 y 2.8 no salen del PDF (celdas vacías en el texto), "Introducción a la Clínica General y" e "Inglés Técnico aplicado a las Ciencias" están cortados, el número 5.8 se repite y hay Electiva/Optativas sin nombre. Un nombre que no se puede comprobar no se carga.
+- UNO Enfermería: el PDF trae dos planes juntos (Licenciatura 5 años y Enfermería 3 años, ciclos) y nombres con asterisco; `plan_uno_todos` da []. No cargable sin separar los planes a mano.
+- UNComa: de los 12 `pdf_con_texto`, 5 son ordenanzas con anexo escaneado (casi sin texto: Acuicultura, Planificación Ambiental, Pesquera, Software Libre, Desarrollo Web); las otras son ordenanzas de 10-40 páginas con OCR sucio (ya registrado en el ciclo 280). Nada que cargar.
+- Siguiente: UNL/UNLP/UNT `plan_en_pagina`, luego `plan_en_otra_pagina` y `js`.
