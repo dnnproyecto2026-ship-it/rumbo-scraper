@@ -1,0 +1,37 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNMdP;Ingeniería Agronómica;5;;;https://fca.mdp.edu.ar/wp-content/uploads/2017/05/Plan_de_Estudios_Ingenieria_Agronomicamod_5-17.pdf;"1 | Introducción a las Ciencias Agrarias
+1 | Matemática I
+1 | Introducción a la Química
+1 | Biología General y Botánica Morfológica
+1 | Matemática II
+1 | Química Analítica General
+1 | Bioquímica I
+1 | Nivel de Idioma Inglés
+2 | Estadística y Diseño
+2 | Bioquímica II
+2 | Física General y Biológica
+2 | Introducción a la Economía
+2 | Introducción a los Sistemas de Producción
+2 | Agrometeorología
+2 | Microbiología General
+2 | Botánica Agrícola
+3 | Edafología Agrícola
+3 | Fisiología Vegetal
+3 | Genética
+3 | Anatomía y Fisiología Animal
+3 | Ecología
+3 | Patología Vegetal
+3 | Génesis, Clasificación y Cartografía de Suelos
+3 | Mejoramiento Genético
+4 | Fertilidad y Manejo de Suelos
+4 | Nutrición Animal
+4 | Zoología Agrícola
+4 | Mecanización Agrícola
+4 | Terapéutica Vegetal
+4 | Cereales y Oleaginosas
+4 | Horticultura
+4 | Forrajes
+5 | Economía del Sector Agropecuario
+5 | Producción de Vacunos para Carne
+5 | Producción Lechera
+5 | Economía de la Producción";IA operador máquina fija (cotejo literal);;"Estructura del plan por año; sin optativas (420 h) ni Tesis/Trabajo de Campo. Vacunos o Lechera: una obligatoria de las dos.";;72c62f39-58bb-48f1-9253-d884e0826846

@@ -1746,3 +1746,7 @@
 - Nota: el título intermedio figura "en trámite" en los PDF; duración 3 años puesta en la hoja como en Gestión Ambiental.
 - Biotecnología (tecnicatura) NO cargada: el PDF es la Licenciatura y el título intermedio solo se marca con (*) para ingresantes anteriores a 2019, sin plan propio. Derecho, Impositivo Contable y Electrónica: por mirar.
 - Listo para cargar a producción (UNM, lote de 1).
+
+## 2026-10-30 (313) — UNMdP Ingeniería Agronómica cargada por `planes_manuales` (36 materias)
+- El PDF del plan (fca.mdp.edu.ar, Diseño Curricular) trae la "Estructura y correlatividades" por año y cuatrimestre con código. Hoja `data/planes_unmdp_agronomia.csv`: 8/8/8/8/4 materias (años 1-5), sin las optativas (420 h) ni Tesis/Trabajo de Campo; Vacunos o Lechera figuran las dos (una es obligatoria). `planes_manuales` cotejó cada nombre literalmente (36 aceptadas), `--apply`, `verificar_catalogo UNMdP` (ninguna de Agronomía `no_lo_dice`), exportación completa con `Archivo:`. Listo para cargar a producción (UNMdP, lote de 1).
+- Producción Animal y Producción Vegetal (mismo formato de PDF, descargados): por cargar el próximo ciclo.
