@@ -1774,3 +1774,7 @@
 - Ing. Electrónica (FIO, plan 2013): hoja `data/planes_unam_fio.csv` con año según el encabezado del PDF, sin la Práctica Profesional Supervisada (200 h). Cotejo literal OK (38), `--apply`, `verificar_catalogo UNaM`, exportación con `Archivo:`. Listo para cargar a producción (UNaM, lote de 1).
 - Lic. en Higiene y Seguridad en el Trabajo NO cargada: el PDF repite "HST VI" y "HST XII" (erratas de numeración) y mezcla el plan del técnico (2½) con el de la licenciatura (4). Intérprete de LSA (FHyCS) sin revisar todavía.
 - Siguiente: UNaM FHyCS Intérprete LSA y Guardaparques (`plan_en_pagina`); FCEQyN cuando el sitio responda.
+
+## 2026-10-30 (319) — UNaM Intérprete Universitario en LSA cargada por `planes_manuales` (18 materias)
+- PDF del plan 2020 (fhycs.unam.edu.ar): asignaturas por año (7/8/5). Hoja `data/planes_unam_fhycs.csv`; "Teoría, Técnica y Práctica de la Interpretación en LSA" figura en los 3 años con el mismo nombre y el cargador la deja una vez (20 → 18). Cotejo literal OK, `--apply`, `verificar_catalogo UNaM` (las 18 `verificado`), exportación con `Archivo:`. Listo para cargar a producción (UNaM, lote de 1).
+- Siguiente: UNaM Guardaparques (`plan_en_pagina`).
