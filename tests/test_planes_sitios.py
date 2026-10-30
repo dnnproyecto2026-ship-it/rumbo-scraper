@@ -1220,3 +1220,22 @@ class PlanUcasalCorrelatividades(unittest.TestCase):
             ("Didáctica General", 1), ("Sujeto del Aprendizaje", 1),
             ("Práctica I: Contexto, Comunidad y Escuela", 1),
             ("Psicología del Desarrollo Infantil", 2), ("Práctica II: Currículum", 2)])
+
+
+class PlanFazUnt(unittest.TestCase):
+    _HTML = """<div>Primer Año</div><div>primer cuatrimestre</div>
+    <p>(201) Matemática</p><p>(202) Botánica</p>
+    <p>Segundo Año</p><p>(207) Físico Química</p><p>Correlativas Regulares:</p><p>(202) Botánica; (201) Matemática</p>
+    <p>(--) Electiva 1</p><p>(209) Optativa 2</p>
+    <p>(210) Ecología General (207) Físico Química</p>"""
+
+    def test_las_correlativas_no_son_materias(self):
+        self.assertEqual(p.plan_faz_unt(self._HTML), [
+            ("Matemática", 1), ("Botánica", 1), ("Físico Química", 2), ("Ecología General", 2)])
+
+    def test_las_orientaciones_no_son_del_plan(self):
+        html = self._HTML + "<p>4) Orientaciones - Orientación Salud Pública</p><p>(855) Administración Sanitaria</p>"
+        self.assertEqual(len(p.plan_faz_unt(html)), 4)
+
+    def test_una_pagina_con_dos_planes_no_se_lee(self):
+        self.assertEqual(p.plan_faz_unt("<p>Plan 2003</p><p>Plan de Estudio 2024</p>" + self._HTML), [])

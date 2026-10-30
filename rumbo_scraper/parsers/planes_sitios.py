@@ -1666,6 +1666,51 @@ def plan_fcf_unam(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(sorted(materias, key=lambda m: m[1]))
 
 
+_CODIGO_FAZ = re.compile(r"^\((\d{3})\)\s*(.+)$")
+
+
+def plan_faz_unt(html: str) -> list[tuple[str, int]]:
+    """UNT Agronomía y Zootecnia (Zootecnista, Veterinaria): a heading per year
+    ("Primer Año", "1) Ciclo Básico - Segundo Año") over its subjects, each
+    "(812) Fisiología Animal I" by its code; under a subject, a line
+    "Correlativas Regulares:" and the line of codes it requires, which are not
+    subjects.  The entrance module, the electives and the orientations (one to
+    choose) are not the plan's.  A page with several plans (Agronomía: 2003, 2024) is not read."""
+    texto = unescape(re.sub(r"<[^>]*>", "\n", html or ""))
+    lineas = [clean_text(l).replace("\xa0", " ") for l in texto.split("\n")]
+    if len({m.group(1) for l in lineas if (m := re.match(r"(?i)^plan (?:de estudio )?(\d{4})$", l))}) > 1:
+        return []
+    materias: list[tuple[str, int]] = []
+    vistos: set[str] = set()
+    anio: int | None = None
+    lista_de_correlativas = False
+    for linea in lineas:
+        if not linea:
+            continue
+        encabezado = re.match(r"(?i)^(?:\d\)\s*ciclo\s+\w+\s*-\s*)?(primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o$", linea)
+        if encabezado:
+            anio = anio_de(encabezado.group(1) + " año")
+            lista_de_correlativas = False
+            continue
+        if re.match(r"(?i)^\d\)\s*(?:ciclo\b|orientaci)", linea):
+            anio = None
+            continue
+        if re.match(r"(?i)^correlativas?\b.*:$", linea):
+            lista_de_correlativas = True
+            continue
+        if lista_de_correlativas:
+            lista_de_correlativas = False
+            continue
+        m = _CODIGO_FAZ.match(linea)
+        if anio and m and m.group(1) not in vistos:
+            # A subject and its requirements on one line: the name is up to the next code.
+            nombre = re.split(r"\s+\(\d{3}\)|\s+correlativas?\b", m.group(2), flags=re.I)[0]
+            vistos.add(m.group(1))
+            if not re.match(r"(?i)(optativa|electiva)", nombre):
+                _agregar(materias, nombre, anio)
+    return desde_el_primero(materias)
+
+
 _ANIO_DISENO = re.compile(r"(?i)^(primer|segundo|tercer|cuarto|quinto)\s+a[ñn]o\b(?!\s+de\b)")
 _REGIMEN_DISENO = re.compile(r"(?i)^(anual|cuat(?:rim)?\.?|cuatrimestral|1er\.? cuat\.?|2do\.? cuat\.?)$")
 _NO_ES_UNIDAD = re.compile(r"(?i)^(unidad curricular|campo de la|total\b|r[ée]gi|formato|carga|m[óo]d\.|ch\b|\d|dise[ñn]o curricular$)")

@@ -172,6 +172,7 @@ _PLANES_EN_LA_PAGINA = (("ungs.edu.ar", planes_sitios.plan_ungs), ("unl.edu.ar",
                         ("fcf.unam.edu.ar", planes_sitios.plan_fcf_unam),
                         ("facfor.unam.edu.ar", planes_sitios.plan_fcf_unam),
                         ("csnat.unt.edu.ar", planes_sitios.plan_texto_por_anio),
+                        ("faz.unt.edu.ar", planes_sitios.plan_faz_unt),
                         ("unla.edu.ar", planes_sitios.plan_tabla_por_columna))
 PAUSA = 0.7
 MINIMO_SIN_ANIO = 20

@@ -1693,3 +1693,9 @@
 - UNO Enfermería: el PDF trae dos planes juntos (Licenciatura 5 años y Enfermería 3 años, ciclos) y nombres con asterisco; `plan_uno_todos` da []. No cargable sin separar los planes a mano.
 - UNComa: de los 12 `pdf_con_texto`, 5 son ordenanzas con anexo escaneado (casi sin texto: Acuicultura, Planificación Ambiental, Pesquera, Software Libre, Desarrollo Web); las otras son ordenanzas de 10-40 páginas con OCR sucio (ya registrado en el ciclo 280). Nada que cargar.
 - Siguiente: UNL/UNLP/UNT `plan_en_pagina`, luego `plan_en_otra_pagina` y `js`.
+
+## 2026-10-30 (303) — UNT FAZ: lector `plan_faz_unt` (Ing. Zootecnista 42, Medicina Veterinaria 43)
+- El lector genérico mezclaba las correlativas con materias en las páginas de `faz.unt.edu.ar`. `plan_faz_unt` toma cada `(código) Nombre` bajo su encabezado de año, salta la línea de correlativas, las electivas/optativas, el Módulo de Iniciación (800-804, ingreso) y las orientaciones de Veterinaria (a elegir una). Registrado para `faz.unt.edu.ar`, +3 pruebas, 986 OK.
+- Cotejo: los códigos 201-242 (Zootecnista) y 805-850 (Veterinaria, sin orientaciones) de la página coinciden con lo cargado. `planes_documentos UNT --apply` (85 materias), `verificar_catalogo UNT`, exportación completa. Listo para cargar a producción (UNT, lote de 1).
+- Ing. Agronómica (FAZ) no se carga: la página muestra la tabla del Plan 2003 y tiene pestañas "Plan de Estudio 2024" y "Plan Transición" sin contenido en el HTML; no se sabe cuál es el vigente. El lector devuelve [] si la página nombra más de un plan.
+- Siguiente: UNT `plan_en_pagina` restantes (Artes, Psicología, Ciencias Naturales, Filosofía, Escuela de Cine, Música), luego UNLP.
