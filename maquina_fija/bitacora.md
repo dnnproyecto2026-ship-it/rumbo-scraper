@@ -1789,3 +1789,8 @@
 - Los 7 PDF `pdf_con_texto` de UNDAV están en `https://www.undav.edu.ar/...` (el `http://` da 301). Enfermería (71) y Arquitectura (63) ya tenían plan; Diseño Industrial, Informática y otras también. Turismo (Res. CS 114/13, 6 cuatrimestres → 3 años): hoja `data/planes_undav_turismo.csv`, cotejo literal OK (39), `--apply`, `verificar_catalogo UNDAV` (las 39 `verificado`), exportación con `Archivo:`. Listo para cargar a producción (UNDAV, lote de 1).
 - Ing. en Informática UNDAV ya tiene materias en la base; el PDF mezcla tres orientaciones en años 4-5, no se tocó. "Enfermería (7)" y "Arquitectura (2)" son duplicados de nombre sin plan propio.
 - Siguiente: UNJu.
+
+## 2026-10-30 (322) — UNJu Lic. en Ciencia Política cargada por `planes_manuales` (40 materias)
+- PDF Res. CS 155/19 (escuelajuridica.unju.edu.ar), 40 espacios en 8 cuatrimestres (4 años). Hoja `data/planes_unju_cpolitica.csv`, cotejo literal OK (40), `--apply`, `verificar_catalogo UNJu`, exportación con `Archivo:`. Listo para cargar a producción (UNJu, lote de 1).
+- Abogacía (plan 2022) NO cargada: en el PDF la tabla parte los nombres entre renglones; "Derecho público, provincial y municipal" y "Derecho de Concursos, Quiebras y Cambiario" no pasan el cotejo literal. Pendiente (sin plan propio sin esas 2).
+- Siguiente: UNJu FCA (Biología, Desarrollo Rural, Tec. Animales de Granja, Tec. Transformación; `pdf_con_texto`).
