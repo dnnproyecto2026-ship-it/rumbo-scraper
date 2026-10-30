@@ -1762,3 +1762,9 @@
 ## 2026-10-30 (316) — UNMdP Geografía: Licenciatura (20) y Profesorado (25) cargadas por `planes_manuales`
 - PDF "Plan 1991" de humanidades.mdp.edu.ar (el nombre del archivo lleva la tilde descompuesta: `Geografi%CC%81a`). Listado numerado sin año por materia, así que la hoja `data/planes_unmdp_geografia.csv` va sin año (todas o ninguna); sin optativas, nivel de idioma ni Tesina. Profesorado incluye el ciclo pedagógico (5); "Sistema Educativo y Curriculum" solo figura en correlatividades, no en el listado: no se cargó. Duración 5 ya estaba en la base. Cotejo literal OK (45), `--apply`, `verificar_catalogo UNMdP` (no_lo_dice=23, igual que antes), exportación con `Archivo:`. Listo para cargar a producción (UNMdP, lote de 1).
 - Siguiente: UNMdP TUPVI y Tec. Gestión Judicial (`pdf_con_texto`); luego UNT Lic. Informática/Geodesia.
+
+## 2026-10-30 (317) — UNM: Tecnicaturas en Derecho (23) e Impositivo Contable (20) cargadas por `planes_manuales`
+- Los PDF de Abogacía (Dic 2025) y Contador Público Nacional (2018) traen la tabla "Organización curricular"; `plan_unm` da [] (optativas, nombres en dos renglones), así que hoja `data/planes_unm_derecho_contable.csv` con las filas hasta "Título Intermedio" (años 1-3: 8/8/7 y 6/7/7), sin optativas. Cotejo literal OK (43), `--apply`, exportación, `verificar_catalogo UNM` (las 43 `verificado`), exportación con `Archivo:`. Listo para cargar a producción (UNM, lote de 1).
+- Tec. en Electrónica NO cargada: el título intermedio de Ing. Electrónica incluye 3 "Asignatura específica de orientación" (Redes/Multimedios/Agro) sin nombre en el PDF; plan incompleto. Biotecnología ya registrada (sin plan propio).
+- Nota: `verificar_catalogo` corrido antes de la segunda exportación no veía las carreras nuevas; hay que exportar y volver a verificar.
+- Siguiente: UNaM (11 pdf_con_texto); el "UNT Lic. Informática/Geodesia" de entradas viejas ya estaba cargado (bitácoras 104 y 107).

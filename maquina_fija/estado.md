@@ -87,3 +87,7 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 ## Actualización ciclo 316 (2026-10-30)
 - Listo para cargar a producción: UNMdP (lote de 1) — Lic. y Prof. en Geografía (20 y 25 materias, sin año por materia). Se suman a Agronomía, Producción Animal/Vegetal y Alimentos (ciclos 313-315).
 - Próximo: UNMdP TUPVI y Tec. Gestión Judicial; luego UNT Lic. Informática/Geodesia.
+
+## Actualización ciclo 317 (2026-10-30)
+- Listo para cargar a producción: UNM (lote de 1) — Tec. Universitaria en Derecho (23) e Impositivo Contable (20). Electrónica no cargable (orientaciones sin nombre).
+- Próximo: UNaM (11 pdf_con_texto). Quitar de la cola "UNT Lic. Informática/Geodesia" y "UNMdP TUPVI/Gestión Judicial": ya cargados.
