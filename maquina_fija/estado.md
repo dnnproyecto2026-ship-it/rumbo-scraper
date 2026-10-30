@@ -75,3 +75,7 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 ## Actualización ciclo 295 (2026-10-30)
 - Listo para cargar a producción: UNM (lote de 1) — Tecnicatura Universitaria en Gestión Ambiental, 25 materias (lector `plan_unm`, commit 81c45017).
 - Próximo: tecnicaturas de UNM con título intermedio (Biotecnología, Derecho, Impositivo Contable, Electrónica) cortando el PDF largo en "Título Intermedio"; luego Diseño 2026 (Animación Digital, Imagen e Identidad Corporativa, Prototipado Rápido); luego UNaM (11 pdf_con_texto).
+
+## Actualización ciclo 308 (2026-10-30)
+- Listo para cargar a producción: UNLP (lote de 1) — Tecnicaturas en Agroecología (19) y Cultivos Protegidos (23), lector `plan_agro_unlp` (commit 5af77ffb). Ing. Agronómica/Forestal no cargables (dos planes vigentes a la vez).
+- Próximo: UNLP Trabajo Social (pdf_con_texto), FBA/FaHCE (plan_en_pagina); luego UNT Lic. Informática y Geodesia.
