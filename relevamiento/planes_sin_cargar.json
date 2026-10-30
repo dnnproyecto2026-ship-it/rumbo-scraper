@@ -2768,5 +2768,26 @@
    "http://sociales.unvm.edu.ar/licenciatura-en-desarrollo-local-regional-sede-villa-maria-cordoba/"
   ],
   "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNVM",
+  "carrera": "Licenciatura en Educación Física",
+  "carrera_id": "",
+  "motivo": "La página y el PDF oficial (Res. IAPCH 215/2019) no coinciden: la página lista otras materias (p. ej. \"Problemática Corporal\", \"Seminario sobre Aprendizaje Motor\", \"Dinámica de Grupos\") que el PDF (p. ej. \"Problemáticas Corporales\", \"Neuroplasticidad y Aprendizaje Motor\", \"Procesos Grupales en Educación Física\"); no se sabe cuál plan rige.",
+  "documentos": [
+   "https://humanas.unvm.edu.ar/carreras/educacion/licenciatura-en-educacion-fisica/",
+   "https://humanas.unvm.edu.ar/wp-content/uploads/2021/06/Lic-en-educacion-fisica.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNVM",
+  "carrera": "Licenciatura en Diseño y Producción Audiovisual",
+  "carrera_id": "",
+  "motivo": "La página lista años 1-3 completos, pero del 4.º y 5.º año solo trayectos orientados (Guión, Dirección, etc.) sin documento que los respalde; un plan de 3 de 5 años no se carga.",
+  "documentos": [
+   "https://humanas.unvm.edu.ar/carreras/arte/diseno-y-produccion-audiovisual/"
+  ],
+  "revisado": "2026-10-30"
  }
 ]

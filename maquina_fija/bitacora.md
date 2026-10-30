@@ -1817,3 +1817,9 @@
 - La página solo lista el plan; el PDF "Lic-GESTION-UNIVERSITARIA-Ultima-Version" (RCS 022/2017) trae todos los nombres. Hoja `data/planes_unvm_gestion.csv`, 3 años, sin el CTFC ni el Trabajo Final; "Taller de apoyo al TFG" tal como figura en el cuadro del PDF. Cotejo literal OK, `--apply`, `verificar_catalogo UNVM`, exportación con `Archivo:`. Listo para cargar a producción (UNVM, lote de 1).
 - Desarrollo Local-Regional registrada sin plan: la página mezcla dos planes (2013/2022) en una lista sin documento que la respalde.
 - Siguiente: UNVM Audiovisual y Ed. Física (`plan_en_pagina`); luego `carreras_de_guias` de UNRT/UPE/UNTDF/UNCA.
+
+## 2026-10-30 (327) — UNVM Educación Física y Diseño y Producción Audiovisual: registradas sin plan (nada cargado)
+- Educación Física: la página y el PDF oficial (Res. IAPCH 215/2019) listan materias distintas (p. ej. "Problemática Corporal" vs "Problemáticas Corporales"); no se sabe cuál rige, no se carga.
+- Audiovisual: años 1-3 en la página, 4.º-5.º solo trayectos orientados sin documento; no se carga un plan parcial.
+- Registradas en `relevamiento/planes_sin_cargar.json`. UNVM queda agotada salvo `pdf_escaneado` (Psicopedagogía).
+- Siguiente: `carreras_de_guias` de UNRT/UPE/UNTDF/UNCA y luego otra universidad del sondeo.
