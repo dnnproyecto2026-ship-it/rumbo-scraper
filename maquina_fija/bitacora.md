@@ -1715,3 +1715,8 @@
 - `carreras_de_guias UNT` (vista previa): guía 90, iguales 90, nuevas 0, retiradas 5. Ing. en Computación no figura en la guía del Ministerio, así que no hay oferta donde cargar el plan (el lector `plan_facet_modulos_unt` ya lo lee: 40 materias). Sin cambios en datos ni código.
 - Pendiente: decisión de una persona sobre agregar la carrera a mano a UNT; mientras, no se carga.
 - Siguiente: UNT Lic. Informática (módulos por código) y Geodesia; luego UNLP (`plan_en_otra_pagina` de agro y fcnym).
+
+## 2026-10-30 (307) — UNLP Periodismo: Licenciatura en Comunicación Social no cargable
+- `planes_documentos UNLP` (vista previa): 0 planes. Leí el PDF del Plan 2014/2017 de la Lic. en Comunicación Social (4.351 líneas): es un documento curricular, no una tabla de plan; el ciclo básico va en "niveles" (no años) y las orientaciones agregan 14 materias cada una, con optativas y equivalencias con el Plan 98 mezcladas. No hay un año por materia que se pueda comprobar literalmente, así que no se carga (un plan malo es peor que ninguno). Sin cambios en datos ni código.
+- Los otros PDF de Periodismo (Tecnicaturas, Profesorado) son de la misma familia; no se revisaron uno por uno.
+- Siguiente: UNLP agro (`plan_en_otra_pagina`, 4 ofertas) y Trabajo Social (`pdf_con_texto`).
