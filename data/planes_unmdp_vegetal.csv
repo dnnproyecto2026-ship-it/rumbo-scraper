@@ -1,0 +1,33 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNMdP;Licenciatura en Producción Vegetal;4;;;https://fca.mdp.edu.ar/wp-content/uploads/2022/07/Plan_de_Estudios_Produccion_Vegetalmod_5-17.pdf;"1 | Introducción a las Ciencias Agrarias
+1 | Matemática I
+1 | Introducción a la Química
+1 | Biología General y Botánica Morfológica
+1 | Matemática II
+1 | Química Analítica General
+1 | Bioquímica I
+1 | Nivel de Idioma Inglés
+2 | Estadística y Diseño
+2 | Bioquímica II
+2 | Física General y Biológica
+2 | Introducción a los Sistemas de Producción
+2 | Agrometeorología
+2 | Microbiología General
+2 | Botánica Agrícola
+2 | Introducción a la Economía
+3 | Edafología Agrícola
+3 | Fisiología Vegetal
+3 | Genética
+3 | Economía del Sector Agropecuario
+3 | Ecología
+3 | Patología Vegetal
+3 | Génesis, Clasificación y Cartografía de Suelos
+3 | Mejoramiento Genético
+3 | Metodología de la Investigación
+4 | Fertilidad y Manejo de Suelos
+4 | Zoología Agrícola
+4 | Mecanización Agrícola
+4 | Taller interdisciplinario
+4 | Terapéutica Vegetal
+4 | Cereales y Oleaginosas
+4 | Economía de la Producción";IA operador máquina fija (cotejo literal);;"Estructura del plan por año (4 años); sin optativas ni Tesis/Trabajo de Campo/Práctica en Empresa.";;2364b259-5bcd-47b1-8cda-0959588318df

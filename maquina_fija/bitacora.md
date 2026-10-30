@@ -1750,3 +1750,7 @@
 ## 2026-10-30 (313) — UNMdP Ingeniería Agronómica cargada por `planes_manuales` (36 materias)
 - El PDF del plan (fca.mdp.edu.ar, Diseño Curricular) trae la "Estructura y correlatividades" por año y cuatrimestre con código. Hoja `data/planes_unmdp_agronomia.csv`: 8/8/8/8/4 materias (años 1-5), sin las optativas (420 h) ni Tesis/Trabajo de Campo; Vacunos o Lechera figuran las dos (una es obligatoria). `planes_manuales` cotejó cada nombre literalmente (36 aceptadas), `--apply`, `verificar_catalogo UNMdP` (ninguna de Agronomía `no_lo_dice`), exportación completa con `Archivo:`. Listo para cargar a producción (UNMdP, lote de 1).
 - Producción Animal y Producción Vegetal (mismo formato de PDF, descargados): por cargar el próximo ciclo.
+
+## 2026-10-30 (314) — UNMdP Producción Animal (30) y Producción Vegetal (32) cargadas por `planes_manuales`
+- Mismos PDF de fca.mdp.edu.ar (Estructura y correlatividades por año). Hojas `data/planes_unmdp_animal.csv` y `data/planes_unmdp_vegetal.csv`: 4 años, sin optativas ni Tesis/Trabajo de Campo/Práctica en Empresa; en Animal figuran Vacunos y Lechera (una es obligatoria). La duración (4) sale de la estructura por años, el PDF no la dice en años. `planes_manuales` cotejó cada nombre literalmente (30 y 32 aceptadas), `--apply`, `verificar_catalogo UNMdP` (no_lo_dice=23, ninguna de estas dos), exportación completa con `Archivo:`. Listo para cargar a producción (UNMdP, lote de 1).
+- Siguiente: UNMdP Alimentos y Geografía (`pdf_con_texto`), luego UNT Lic. Informática/Geodesia.
