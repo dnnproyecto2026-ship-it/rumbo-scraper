@@ -7544,3 +7544,55 @@ def plan_fceqyn_unam(ruta: str) -> list[tuple[str, int]]:
 
 plan_fceqyn_unam.ruta = True  # type: ignore[attr-defined]
 plan_fceqyn_unam.respaldo = True
+
+
+_CODIGO_AGRO_UNLP = re.compile(r"^\s*((?:\d\d-)?[A-Z]{1,3}\d{2,4})\s+(.*)$")
+
+
+def plan_agro_unlp(texto: str) -> list[tuple[str, int]]:
+    """UNLP Agrarias' tecnicaturas (``pdftotext -layout``): a row per subject
+    (its SIU code, its name, its régimen and correlatives) under "PRIMER AÑO"...
+    A name the cell wrapped goes on the line after the code's (régimen
+    "Cuatrimestral (1º Cuat.)" on the code's line) or on the line before it
+    (the régimen's "(1ºcuatrimestre)" alone on the code's line); the sheet
+    states its "TOTAL DE MATERIAS DEL PLAN", and a reading that does not count
+    it is not the plan."""
+    lineas = (texto or "").splitlines()
+    filas = [(i, _CODIGO_AGRO_UNLP.match(l)) for i, l in enumerate(lineas)]
+    filas = [(i, m) for i, m in filas if m]
+    total = re.search(r"TOTAL DE MATERIAS DEL PLAN\s+(\d+)", texto or "")
+    if not total or not filas:
+        return []
+
+    def nombre_de(linea: str) -> str:
+        return clean_text(re.sub(r"\s+(?:Cuatrimestral|Bimestral|Anual)\b.*$", "", re.split(r"\s{2,}", linea.strip())[0]))
+
+    def solo_nombre(i: int) -> str:
+        """The name column of a line that has one and no code, régimen or year."""
+        linea = lineas[i] if 0 <= i < len(lineas) else ""
+        if not linea.strip() or _CODIGO_AGRO_UNLP.match(linea) or anio_de(linea) or re.match(r"\s*(TOTAL|\*|C[oó]digo|SIU|Guaran)", linea):
+            return ""
+        if linea.startswith(" " * 20) or not re.search(r"[A-Za-zÁÉÍÓÚáéíóúñ]{3}", nombre_de(linea)):
+            return ""
+        return nombre_de(linea)
+
+    materias: list[tuple[str, int]] = []
+    for i, m in filas:
+        rest = re.split(r"\s{2,}", m.group(2).strip(), maxsplit=1)
+        nombre, regimen = rest[0], (rest[1] if len(rest) > 1 else "")
+        nombre = re.sub(r"\s+(?:Cuatrimestral|Bimestral|Anual)\b.*$", "", nombre)
+        if regimen.startswith("("):
+            # (The name's first part is on the line above, with the régimen's first word.)
+            nombre = f"{solo_nombre(i - 1)} {nombre}"
+        else:
+            j = i + 1
+            while solo_nombre(j) and not re.search(r"Cuatrimestral|Bimestral|Anual", lineas[j]):
+                nombre += " " + solo_nombre(j)
+                j += 1
+        anio = next((anio_de(l) for l in reversed(lineas[:i]) if anio_de(l)), None)
+        if not anio:
+            return []
+        _agregar(materias, nombre, anio)
+    if len(materias) != int(total.group(1)):
+        return []
+    return desde_el_primero(materias)

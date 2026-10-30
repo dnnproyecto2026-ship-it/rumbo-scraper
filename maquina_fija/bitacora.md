@@ -1720,3 +1720,9 @@
 - `planes_documentos UNLP` (vista previa): 0 planes. Leí el PDF del Plan 2014/2017 de la Lic. en Comunicación Social (4.351 líneas): es un documento curricular, no una tabla de plan; el ciclo básico va en "niveles" (no años) y las orientaciones agregan 14 materias cada una, con optativas y equivalencias con el Plan 98 mezcladas. No hay un año por materia que se pueda comprobar literalmente, así que no se carga (un plan malo es peor que ninguno). Sin cambios en datos ni código.
 - Los otros PDF de Periodismo (Tecnicaturas, Profesorado) son de la misma familia; no se revisaron uno por uno.
 - Siguiente: UNLP agro (`plan_en_otra_pagina`, 4 ofertas) y Trabajo Social (`pdf_con_texto`).
+
+## 2026-10-30 (308) — UNLP Agrarias: lector `plan_agro_unlp` (Agroecología 19, Cultivos Protegidos 23)
+- Las hojas de plan de las dos tecnicaturas (PDF en agro.unlp.edu.ar) traen una fila por materia con código SIU; el nombre partido va arriba o abajo del código según la hoja. `plan_agro_unlp` lo arma y exige que la cuenta coincida con "TOTAL DE MATERIAS DEL PLAN" (19 y 23, igual). El cargador ahora sigue el enlace `/planes-de-estudio/` de la carrera (antes tomaba "Materias"). +3 pruebas, 993 OK.
+- `planes_documentos UNLP --apply` (42 materias), `verificar_catalogo UNLP` (ninguna `no_lo_dice`), exportación completa. Listo para cargar a producción (UNLP, lote de 1).
+- Ing. Agronómica e Ing. Forestal NO se cargan: la página publica dos planes vigentes a la vez (8i y el Plan 2023/2025, que en 2025 solo implementa el primer año) y no se sabe cuál es el de la carrera.
+- Siguiente: UNLP Trabajo Social (`pdf_con_texto`, 4), FBA y FaHCE (`plan_en_pagina`); luego UNT Lic. Informática/Geodesia.

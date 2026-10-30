@@ -374,6 +374,8 @@ _DOCUMENTOS_PROPIOS = (("fmed.uba.ar", planes_sitios.plan_fmed_uba), ("dch.unne.
                        # Mendoza's IUCE and IUAS: their career brochures.
                        ("i-uce.edu.ar", planes_sitios.plan_iuce),
                        ("iuas.edu.ar", planes_sitios.plan_iuas),
+                       # UNLP Agrarias' tecnicaturas: the sheet's rows, each with its SIU code.
+                       ("agro.unlp.edu.ar", planes_sitios.plan_agro_unlp),
                        # The YMCA university's career sheets, on Drive.
                        ("drive.google.com", planes_sitios.plan_iuymca))
 # Sites that link the plan's document by a word of their own (UNaM's
@@ -456,6 +458,19 @@ def _documento_por_su_enlace(html: str, url: str, host: str) -> str | None:
                              else texto[0].search(clean_text(a.get_text(" "))) and texto[1].search(a["href"])
                              if isinstance(texto, tuple)
                              else clean_text(a.get_text(" ")).lower() == texto)), None)
+    return None
+
+
+# Sites whose career page links a "Materias" page before its plan page (UNLP
+# Agrarias): the plan page is the one whose address says so.
+_PAGINA_DEL_PLAN_POR_SU_DIRECCION = (("agro.unlp.edu.ar", re.compile(r"/planes-de-estudio/?$")),)
+
+
+def _pagina_del_plan_por_su_direccion(html: str, url: str, host: str) -> str | None:
+    for dominio, patron in _PAGINA_DEL_PLAN_POR_SU_DIRECCION:
+        if host.endswith(dominio):
+            return next((urljoin(url, a["href"]) for a in BeautifulSoup(html or "", "html.parser").find_all("a", href=True)
+                         if patron.search(a["href"])), None)
     return None
 
 
@@ -807,7 +822,7 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
                          or _documento_del_plan(html, url, dominios)
                          or _documento_con_su_nombre(html, url, carrera["nombre_carrera"]))
             if not documento:
-                enlace = _enlace_al_plan(html, url, dominios)
+                enlace = _pagina_del_plan_por_su_direccion(html, url, host) or _enlace_al_plan(html, url, dominios)
                 if enlace:
                     documento = _documento_del_plan(visitante.get(enlace), enlace, dominios)
                     time.sleep(PAUSA)
