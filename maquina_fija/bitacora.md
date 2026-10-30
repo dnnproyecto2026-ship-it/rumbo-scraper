@@ -1673,3 +1673,10 @@
 - Lector por tablas del PDF (`plan_fceqyn_unam` + `tests/test_planes_fceqyn_unam.py`, registrado para `fceqyn.unam.edu.ar`): nombres partidos arriba/abajo de la fila del código (simetría), nombre cortado por salto de página, fin en "OTRO REQUISITO"/pie. Sobre los PDF en caché: Grilla-IA 40 materias y Grilla-LG 36, igual a la cantidad de códigos de cada grilla (cotejado contra el texto). "Optativa I/II" salen como nombre y las filtra el cargador; los 3 "Curso de Orientación Regional" no se toman. 982 tests OK.
 - `planes_documentos UNaM` (vista previa): 0 planes, porque `www.fceqyn.unam.edu.ar` da timeout de conexión (caída desde esta máquina). Nada cargado.
 - Pendiente: reintentar `planes_documentos UNaM` cuando el sitio responda, `--apply`, `verificar_catalogo UNaM`. Grilla-TUCyP es un reporte SIU sin años: no se carga. Siguen FAyD TUIT, FHyCS Lengua de Señas, Lic. Higiene y Seguridad.
+
+## 2026-10-30 (300) — UCASAL: las 15 carreras sin materias no se pueden cargar, razón registrada
+- El sondeo de UCASAL (61 `pdf_con_texto`) está desfasado: en la base del scraper ya tienen materias todas menos 15. `planes_documentos UCASAL` (vista previa): 0 planes; sin cambios en datos ni código.
+- Leí a mano los PDF de las que faltan con `plan_ucasal`: Operaciones Mineras, Secretariado, Adm. Universitaria, Abogacía-like (Dº, PBA.SUF.IDIO.) tienen nombres abreviados o cortados a 20 letras ("GEST. DE MANTENIMIENT"); Relaciones Internacionales y Teología tienen códigos/nombres dibujados como curvas en la tabla; Arquitectura da 0 (formato sin años legibles). Un plan con nombres cortados es peor que ninguno: no se cargan.
+- Salida posible: pedir a UCASAL los planes con nombres completos (entregables/, lo envía una persona) o cargar a mano con `planes_manuales` contra el sitio de la carrera si publica los nombres completos.
+- FCEQyN UNaM: `www.fceqyn.unam.edu.ar` sigue sin responder (curl sin respuesta en 15 s); pendiente igual que en el ciclo 299.
+- Siguiente: UCH (12 `pdf_con_texto`), UNO (12), UNComa (12), UNL/UNLP/UNT `plan_en_pagina`; verificar primero cuáles ya tienen materias en la base antes de leer.
