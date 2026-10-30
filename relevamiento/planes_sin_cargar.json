@@ -2758,5 +2758,15 @@
    "https://humanas.unvm.edu.ar/wp-content/uploads/2025/11/2023-11-17-1.pdf"
   ],
   "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNVM",
+  "carrera": "Licenciatura en Desarrollo Local-Regional",
+  "carrera_id": "",
+  "motivo": "La página mezcla en una sola lista dos planes (RCS 200/2013 modificado por 170/2022, y 263/2022 presencial/264/2022 a distancia) sin PDF propio de la lista: no se puede saber cuál rige ni cotejar los nombres contra un documento.",
+  "documentos": [
+   "http://sociales.unvm.edu.ar/licenciatura-en-desarrollo-local-regional-sede-villa-maria-cordoba/"
+  ],
+  "revisado": "2026-10-30"
  }
 ]

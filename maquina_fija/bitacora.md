@@ -1812,3 +1812,8 @@
 - UNVM Turismo (ciclo de complementación, 2 años, `plan_en_pagina`→PDF): hojas `data/planes_unvm.csv` y `data/planes_unvm_comunicacion.csv`, sin electivas CTFC ni Trabajo Final. Comunicación: las 4 anuales (cuatrim. 2-3) van en año 1 (empiezan en el 2.º); a revisar si se prefiere otro criterio. Cotejo literal OK, `--apply`, `verificar_catalogo UNVM`, exportación con `Archivo:`. Listo para cargar a producción (UNVM, lote de 1).
 - NO cargadas, registradas: Comercio Internacional (mayúsculas con erratas y renglones partidos), Cs. de la Educación (escaneo con OCR roto).
 - Siguiente: UNVM `plan_en_pagina` (Desarrollo Local, Gestión Universitaria, Audiovisual, Ed. Física); luego `carreras_de_guias` de UNRT/UPE/UNTDF/UNCA.
+
+## 2026-10-30 (326) — UNVM Lic. en Gestión Universitaria cargada por `planes_manuales` (10 materias)
+- La página solo lista el plan; el PDF "Lic-GESTION-UNIVERSITARIA-Ultima-Version" (RCS 022/2017) trae todos los nombres. Hoja `data/planes_unvm_gestion.csv`, 3 años, sin el CTFC ni el Trabajo Final; "Taller de apoyo al TFG" tal como figura en el cuadro del PDF. Cotejo literal OK, `--apply`, `verificar_catalogo UNVM`, exportación con `Archivo:`. Listo para cargar a producción (UNVM, lote de 1).
+- Desarrollo Local-Regional registrada sin plan: la página mezcla dos planes (2013/2022) en una lista sin documento que la respalde.
+- Siguiente: UNVM Audiovisual y Ed. Física (`plan_en_pagina`); luego `carreras_de_guias` de UNRT/UPE/UNTDF/UNCA.

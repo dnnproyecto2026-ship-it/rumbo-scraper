@@ -1,0 +1,11 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNVM;Licenciatura en Gestión Universitaria;3;;;https://sociales.unvm.edu.ar/wp-content/uploads/2025/04/Lic-GESTION-UNIVERSITARIA-Ultima-Version-131016.pdf;"1 | Introducción a la Economía Argentina
+1 | Estadística Aplicada
+1 | Políticas Universitarias Comparadas
+1 | Metodología de la Investigación
+1 | Elementos de Contabilidad y Costos Universitarios
+1 | Finanzas y Financiamiento Universitario
+2 | Planeamiento Estratégico
+2 | Gestión de Recursos Humanos
+2 | Taller de apoyo al TFG
+3 | Inglés";IA operador máquina fija (cotejo literal);;Ciclo de complementación, 3 años (RCS 022/2017). Sin el espacio electivo CTFC ni el Trabajo Final de Grado.;Universidad Nacional de Villa María;982e4c7e-adea-4885-a27e-86aa582bc481
