@@ -1,0 +1,29 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNRT;Enfermería Universitaria;3.5;;;https://unrt.edu.ar/wp-content/uploads/2025/11/Plan-de-estudio_Enfermeria-Universitaria_UNRT.pdf;"1 | Biología
+1 | Salud Pública
+1 | Psicología General
+1 | Enfermería Básica I
+1 | Anatomofisiología y Principios Médicos
+1 | Socioantropología
+1 | Enfermería Comunitaria
+1 | Microbiología y Parasitología
+2 | Nutrición y Dietoterapia
+2 | Metodología de la investigación
+2 | Farmacología y Toxicología
+2 | Enfermería del Adulto y Anciano I
+2 | Epidemiología y estadística
+2 | Enfermería del Niño y del Adolescente I
+2 | Enfermería en Salud Mental I
+2 | Enfermería Básica II
+3 | Filosofía
+3 | Ética y Deontología Profesional
+3 | Gestión de Servicios Sanitarios y Hospitalarios
+3 | Intervención comunitaria y recursos sociales
+3 | Enfermería Materno Infantil I
+3 | Aspectos legales de la Práctica Profesional
+3 | Inglés Técnico
+3 | Enfermería del Adulto y Anciano II
+3 | Enfermería del Niño y del Adolescente II
+4 | Enfermería Materno Infantil II
+4 | Enfermería en Salud Mental II
+4 | Práctica integrada";IA operador máquina fija (cotejo literal);;Tabla 3 del plan, años 1-4. Sin Electiva I y II.;Universidad Nacional de Río Tercero;4f9a6bde-4092-41ea-a61f-db2a491179cb

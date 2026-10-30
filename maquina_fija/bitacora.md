@@ -1830,3 +1830,8 @@
 - `verificar_catalogo` por universidad y exportación con `Archivo:`. Listo para cargar a producción (UNRT, UPE, UNTDF: lote de 3).
 - Pendiente: UNCA (guía vacía, reintentar otro día); UNTDF Ciencia Política, Economía y Geología se cargaron, falta revisar duración de las ofertas sin `duracion_anios`.
 - Siguiente: otra universidad del sondeo con `pdf_con_texto`/`plan_en_pagina`.
+
+## 2026-10-31 (329) — UNRT Enfermería Universitaria cargada por `planes_manuales` (28 materias)
+- UNCA: la guía sigue vacía (0 carreras), reintentar otro día. `planes_documentos` en UNRT/UPE/UNTDF da 0 planes más: las ofertas restantes del sondeo necesitan hoja manual o lector.
+- UNRT Enfermería (PDF oficial, tabla 3, años 1-4, 28 materias; sin Electiva I y II). Hoja `data/planes_unrt_enfermeria.csv`, cotejo literal OK, `--apply`, `verificar_catalogo UNRT` (+28 verificadas), exportación con `Archivo:`. Listo para cargar a producción (UNRT, junto con UPE y UNTDF).
+- Siguiente: UNRT TUDAM, UNTDF Industrial y los 4 PDF de UPE.
