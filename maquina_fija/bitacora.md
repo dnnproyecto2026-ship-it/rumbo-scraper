@@ -1843,3 +1843,9 @@
 ## 2026-10-31 (331) — UNTDF Ingeniería Industrial cargada por `planes_manuales` (51 materias)
 - PDF oficial (Res. CS 163/2024, plan 2024), cuadro por año, 5 años; sin Optativa 1 y 2 ni la Práctica Profesional. Hoja `data/planes_untdf_industrial.csv`, cotejo literal OK, `--apply`, `verificar_catalogo UNTDF`, exportación con `Archivo:`. Listo para cargar a producción (UNTDF, junto con UNRT y UPE).
 - Siguiente: los 4 PDF de UPE (Comercio Internacional, Logística, Seguridad e Higiene, Turismo).
+
+## 2026-10-31 (332) — UPE: las 4 licenciaturas ya estaban cargadas (commit c8a53a05); sin cambios
+- Los "4 PDF de UPE" del ciclo 331 ya tenían plan en la base (Comercio Internacional 34, Logística 33, Higiene y Seguridad 32, Turismo 30). Releí los PDF con coordenadas (bbox) y los años coinciden con los cargados; no se escribió nada. El sondeo es de producción y estaba desactualizado para UPE.
+- Siguiente: UCSE (9 `pdf_con_texto`) con `planes_documentos UCSE` en vista previa.
+- UCSE: `planes_documentos UCSE` en vista previa da 0 planes; las 9 `pdf_con_texto` (Periodismo Deportivo, Admin. Empresas Turísticas, Diseño de Interiores, Gestión de Org. del Deporte, Higiene y Seguridad, Prof. Comunicación Social…) necesitan hoja manual por `planes_manuales`. Sin cambios en la base.
+- Siguiente: hojas manuales de UCSE (PDF 2020 con texto), una por ciclo.
