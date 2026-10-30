@@ -1779,3 +1779,8 @@
 - PDF del plan 2020 (fhycs.unam.edu.ar): asignaturas por año (7/8/5). Hoja `data/planes_unam_fhycs.csv`; "Teoría, Técnica y Práctica de la Interpretación en LSA" figura en los 3 años con el mismo nombre y el cargador la deja una vez (20 → 18). Cotejo literal OK, `--apply`, `verificar_catalogo UNaM` (las 18 `verificado`), exportación con `Archivo:`. Listo para cargar a producción (UNaM, lote de 1).
 - Siguiente: UNaM Guardaparques (`plan_en_pagina`).
 - Guardaparques (facfor.unam.edu.ar): el sitio responde con certificado SSL que no coincide con el host (curl error 60). No se usa `-k` ni se evade; queda `caida` para reintentar otro día. FCEQyN sigue sin responder (ver 318).
+
+## 2026-10-30 (320) — UNDelta: Desastres y Emergencias Sanitarias registrada sin plan (estructura en imagen)
+- Las 8 ofertas `pdf_con_texto` de UNDelta enlazan el mismo PDF (`plan-desastres-emergencias-sanitarias.pdf`), que solo corresponde a la Tec. en Desastres y Emergencias Sanitarias. En ese PDF la sección 6 "Estructura Curricular" es una imagen (`pdfimages`), sin texto: no se puede cotejar ningún nombre. Registrada en `relevamiento/planes_sin_cargar.json` con el motivo.
+- Las otras 7 (Agua, Gestión Ambiental, Prod. y Gestión de Medios, Cs. Actividad Física, Gestión del Agua, Negocios Digitales, RRII) tienen enlace equivocado en el sondeo: sin plan propio encontrado en la página; siguen pendientes.
+- Siguiente: UNDAV (7 `pdf_con_texto`) o UNJu.

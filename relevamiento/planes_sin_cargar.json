@@ -2638,5 +2638,15 @@
   "motivo": "El plan de estudios se publica solo como enlace a un archivo de Google Drive desde la ficha de ingresantes.uader.edu.ar (o a un subdominio de facultad que respondió 504); Drive no es el dominio de la universidad y `planes_manuales` solo acepta enlaces del dominio oficial, así que el código no puede leer ni verificar el documento. Pendiente hasta que la UADER lo publique en su dominio.",
   "documentos": [],
   "revisado": "2026-10-25"
+ },
+ {
+  "universidad": "UNDelta",
+  "carrera": "Tecnicatura Universitaria en Desastres y Emergencias Sanitarias",
+  "carrera_id": "c158a92a-499d-4ef2-9f3e-1d8cd41844ab",
+  "motivo": "El PDF oficial del plan (undelta.edu.ar, 6 páginas) tiene texto en los datos generales, objetivos y perfil, pero la sección 6 'Estructura Curricular' (con las materias por año) es una imagen sin texto; el código no puede comprobar los nombres de las materias contra el documento. Pendiente hasta que la UNDelta publique la estructura en texto.",
+  "documentos": [
+   "https://undelta.edu.ar/wp-content/uploads/plan-desastres-emergencias-sanitarias.pdf"
+  ],
+  "revisado": "2026-10-30"
  }
 ]
