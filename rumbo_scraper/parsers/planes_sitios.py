@@ -7429,7 +7429,7 @@ plan_unlu_cuatrimestres.respaldo = True  # the site's other layouts go to the ge
 
 
 # UNM's plan sheets: "year  term  code  name  correlatives  hours".
-_FILA_UNM = re.compile(r"^\s*([1-7])\s+(\d{1,2}(?:\s*-\s*\d{1,2})?)\s+(\d{4})\s+(\S.*?)(?:\s{2,}|$)", re.M)
+_FILA_UNM = re.compile(r"^\s*([1-7])\s+(\d{1,2}(?:\s*-\s*\d{1,2})?)\s+(\d{4,6})\s+(\S.*?)(?:\s{2,}|$)", re.M)
 _NO_NOMBRADA_UNM = re.compile(r"(?i)optativ|espec[íi]fica|a elecci[óo]n|electiv")
 
 

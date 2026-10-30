@@ -1740,3 +1740,9 @@
 - El PDF del plan (econo.unlp.edu.ar, Plan 2024) trae la "Tabla de espacios curriculares" limpia con año, semestre y código. Hoja `data/planes_manuales_unlp_cdo.csv`: 26 materias obligatorias (6/7/7/6 por año), sin la Optativa, la Práctica Profesional Supervisada ni la prueba de inglés. `planes_manuales` verificó cada nombre literalmente (26 aceptadas), `--apply`, `verificar_catalogo UNLP` (materias no_lo_dice=17, los mismos de antes, ninguno de esta carrera), exportación completa con `Archivo:`. Listo para cargar a producción (UNLP, lote de 1).
 - Tecnicatura en Cooperativismo (Plan VII): el PDF es imagen (sin texto salvo la carátula); queda como `pdf_escaneado`, sin cargar.
 - Siguiente: UNLP Microbiología (ya cargada, ciclo 83), luego UNT Lic. Informática/Geodesia.
+
+## 2026-10-30 (312) — UNM: Tecnicaturas de Diseño 2026 (Animación Digital, Imagen e Identidad Corporativa, Prototipado Rápido), 26 materias cada una
+- `plan_unm` ahora acepta códigos de 4 a 6 cifras (los PDF de Diseño usan 240010). Cada tecnicatura = filas del plan hasta "Título Intermedio" (años 1-3, 9/9/8), sin las 3 Asignaturas Electivas sin nombre; hojas `data/planes_unm_animacion_digital.csv` y `data/planes_unm_diseno.csv`. `planes_manuales` cotejo literal OK (78), `--apply`, `verificar_catalogo UNM` (ninguna de las 78 `no_lo_dice`), exportación completa. +1 prueba, 994 OK.
+- Nota: el título intermedio figura "en trámite" en los PDF; duración 3 años puesta en la hoja como en Gestión Ambiental.
+- Biotecnología (tecnicatura) NO cargada: el PDF es la Licenciatura y el título intermedio solo se marca con (*) para ingresantes anteriores a 2019, sin plan propio. Derecho, Impositivo Contable y Electrónica: por mirar.
+- Listo para cargar a producción (UNM, lote de 1).

@@ -23,6 +23,10 @@ class PlanUnm(unittest.TestCase):
             ("Derecho Ambiental", 2), ("Química Ambiental II", 2),
             ("Taller de Práctica Pre-profesional", 5)])
 
+    def test_el_codigo_de_seis_cifras_de_los_planes_de_diseno(self):
+        texto = "   1     1    240010    Taller de Diseño I        80\n   2     2   240628   Dibujo Asistido por PC    64\n"
+        self.assertEqual(plan_unm(texto), [("Taller de Diseño I", 1), ("Dibujo Asistido por PC", 2)])
+
     def test_una_optativa_sin_nombre_no_se_toma(self):
         self.assertEqual(plan_unm(TEXTO.replace("Derecho Ambiental", "Asignatura Optativa")), [])
 

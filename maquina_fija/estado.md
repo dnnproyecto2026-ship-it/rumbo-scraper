@@ -79,3 +79,7 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 ## Actualización ciclo 308 (2026-10-30)
 - Listo para cargar a producción: UNLP (lote de 1) — Tecnicaturas en Agroecología (19) y Cultivos Protegidos (23), lector `plan_agro_unlp` (commit 5af77ffb). Ing. Agronómica/Forestal no cargables (dos planes vigentes a la vez).
 - Próximo: UNLP Trabajo Social (pdf_con_texto), FBA/FaHCE (plan_en_pagina); luego UNT Lic. Informática y Geodesia.
+
+## Actualización ciclo 312 (2026-10-30)
+- Listo para cargar a producción: UNM (lote de 1) — Tecnicaturas de Diseño 2026: Animación Digital, Imagen e Identidad Corporativa, Prototipado Rápido (26 c/u, `plan_unm` con códigos de 6 cifras). Biotecnología tec. NO cargable (solo marcas (*) pre-2019).
+- Próximo: UNM Derecho, Impositivo Contable y Electrónica (cortar en Título Intermedio); luego UNaM (11 pdf_con_texto).

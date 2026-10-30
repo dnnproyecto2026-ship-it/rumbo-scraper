@@ -1,0 +1,27 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNM;Tecnicatura Universitaria en Animación Digital;3;;;https://www.unm.edu.ar/wp-content/uploads/2026/10/DISENO_MULTIMEDIAL_UNM_2026_versin_difusin_20261013.pdf;"1 | Taller de Diseño I
+1 | Tecnología I
+1 | Dibujo
+1 | Matemática
+1 | Física
+1 | Taller de Diseño II
+1 | Tecnología II
+1 | Morfología
+1 | Problemas Socioeconómicos Argentinos
+2 | Taller de Diseño Orientado I (Comunicación Visual-Multimedial)
+2 | Tecnología Diseño Orientado I (Comunicación Visual-Multimedial)
+2 | Sistemas de Representación Orientado I (Com.Visual-Multimedial)
+2 | Química
+2 | Panorama Histórico y Social del Diseño
+2 | Taller de Diseño Orientado II (Comunicación Visual-Multimedial)
+2 | Tecnología de Diseño Orientado II (Comunicación Visual-Multimedial)
+2 | Sistemas de Representación Orientado II (Com.Visual-Multimedial)
+2 | Dibujo Asistido por PC para Diseño Multimedial
+3 | Taller de Diseño Multimedial I
+3 | Tecnología de Diseño Multimedial I
+3 | Sistemas de Representación para Diseño Multimedial I
+3 | Semiótica Aplicada al Diseño I
+3 | Taller de Diseño Multimedial II
+3 | Tecnología de Diseño Multimedial II
+3 | Sistemas de Representación para Diseño Multimedial II
+3 | Semiótica Aplicada al Diseño II";lector plan_unm;;Título intermedio del Diseño Multimedial: filas del plan hasta 'Título Intermedio' (años 1-3), sin las 3 electivas sin nombre;;10168fd3-abe0-408b-9d51-07b5d206cae5

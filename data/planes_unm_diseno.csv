@@ -1,0 +1,53 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNM;Tecnicatura Universitaria en Desarrollo de Imagen e Identidad Corporativa;3;;;https://www.unm.edu.ar/wp-content/uploads/2026/10/DISENO_EN_COMUNICACION_VISUAL_UNM_2026_versin_difusin_20261013.pdf;"1 | Taller de Diseño I
+1 | Tecnología I
+1 | Dibujo
+1 | Matemática
+1 | Física
+1 | Taller de Diseño II
+1 | Tecnología II
+1 | Morfología
+1 | Problemas Socioeconómicos Argentinos
+2 | Taller de Diseño Orientado I (Comunicación Visual-Multimedial)
+2 | Tecnología Diseño Orientado I (Comunicación Visual-Multimedial)
+2 | Sistemas de Representación Orientado I (Com.Visual-Multimedial)
+2 | Química
+2 | Panorama Histórico y Social del Diseño
+2 | Taller de Diseño Orientado II (Comunicación Visual-Multimedial)
+2 | Tecnología de Diseño Orientado II (Comunicación Visual-Multimedial)
+2 | Sistemas de Representación Orientado II (Com.Visual-Multimedial)
+2 | Dibujo Asistido por PC para Diseño en Comunicación Visual
+3 | Taller de Diseño en Comunicación Visual I
+3 | Tecnología de Diseño en Comunicación Visual I
+3 | Sistemas de Representación para Diseño en Comunicación Visual I
+3 | Semiótica Aplicada al Diseño I
+3 | Taller de Diseño en Comunicación Visual II
+3 | Tecnología de Diseño en Comunicación Visual II
+3 | Sistemas de Representación para Diseño en Comunicación Visual II
+3 | Semiótica Aplicada al Diseño II";lector plan_unm;;Título intermedio del Diseño correspondiente: filas del plan hasta 'Título Intermedio' (años 1-3), sin las 3 electivas sin nombre;;45d2687b-f7b0-48ee-b8a1-88271945ed6e
+UNM;Tecnicatura Universitaria en Prototipado Rápido y Renderización;3;;;https://www.unm.edu.ar/wp-content/uploads/2026/10/DISENO_INDUSTRIAL_UNM_2026_versin_difusin_20261013.pdf;"1 | Taller de Diseño I
+1 | Tecnología I
+1 | Dibujo
+1 | Matemática
+1 | Física
+1 | Taller de Diseño II
+1 | Tecnología II
+1 | Morfología
+1 | Problemas Socioeconómicos Argentinos
+2 | Taller de Diseño Orientado I (Industrial–Indumentaria)
+2 | Tecnología Diseño Orientado I (Industrial–Indumentaria)
+2 | Sistemas de Representación Orientado I (Industrial–Indumentaria)
+2 | Química
+2 | Panorama Histórico y Social del Diseño
+2 | Taller de Diseño Orientado II (Industrial–Indumentaria)
+2 | Tecnología de Diseño Orientado II (Industrial–Indumentaria)
+2 | Sistemas de Representación Orientado II (Industrial–Indumentaria)
+2 | Dibujo Asistido por PC para Diseño Industrial
+3 | Taller de Diseño Industrial I
+3 | Tecnología de Diseño Industrial I
+3 | Sistemas de Representación para Diseño Industrial I
+3 | Semiótica Aplicada al Diseño I
+3 | Taller de Diseño Industrial II
+3 | Tecnología de Diseño Industrial II
+3 | Sistemas de Representación para Diseño Industrial II
+3 | Semiótica Aplicada al Diseño II";lector plan_unm;;Título intermedio del Diseño correspondiente: filas del plan hasta 'Título Intermedio' (años 1-3), sin las 3 electivas sin nombre;;4d294924-016b-4810-b3f4-244342843ab0
