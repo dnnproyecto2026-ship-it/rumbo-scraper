@@ -1735,3 +1735,8 @@
 ## 2026-10-30 (310) — UNLP FBA y FaHCE: nada nuevo, ya cerradas con motivo
 - `planes_documentos UNLP` (vista previa): 0 planes. FBA ya estaba cerrada con motivo en `relevamiento/planes_sin_cargar.json` (ciclo 86); FaHCE: Humanidades completa (ciclos anteriores), y para Bibliotecología el lector `plan_fahce_unlp` devuelve [] a propósito (tabla de cuatrimestres mal leída). Sin cambios en datos ni código; 993 pruebas OK.
 - Siguiente: UNLP queda con `pdf_con_texto` de Periodismo (familia no cargable), Economía (2) y Microbiología; luego UNT Lic. Informática/Geodesia.
+
+## 2026-10-30 (311) — UNLP Economía: Ciencia de Datos en Organizaciones cargada por `planes_manuales` (26 materias)
+- El PDF del plan (econo.unlp.edu.ar, Plan 2024) trae la "Tabla de espacios curriculares" limpia con año, semestre y código. Hoja `data/planes_manuales_unlp_cdo.csv`: 26 materias obligatorias (6/7/7/6 por año), sin la Optativa, la Práctica Profesional Supervisada ni la prueba de inglés. `planes_manuales` verificó cada nombre literalmente (26 aceptadas), `--apply`, `verificar_catalogo UNLP` (materias no_lo_dice=17, los mismos de antes, ninguno de esta carrera), exportación completa con `Archivo:`. Listo para cargar a producción (UNLP, lote de 1).
+- Tecnicatura en Cooperativismo (Plan VII): el PDF es imagen (sin texto salvo la carátula); queda como `pdf_escaneado`, sin cargar.
+- Siguiente: UNLP Microbiología (ya cargada, ciclo 83), luego UNT Lic. Informática/Geodesia.
