@@ -1778,3 +1778,4 @@
 ## 2026-10-30 (319) — UNaM Intérprete Universitario en LSA cargada por `planes_manuales` (18 materias)
 - PDF del plan 2020 (fhycs.unam.edu.ar): asignaturas por año (7/8/5). Hoja `data/planes_unam_fhycs.csv`; "Teoría, Técnica y Práctica de la Interpretación en LSA" figura en los 3 años con el mismo nombre y el cargador la deja una vez (20 → 18). Cotejo literal OK, `--apply`, `verificar_catalogo UNaM` (las 18 `verificado`), exportación con `Archivo:`. Listo para cargar a producción (UNaM, lote de 1).
 - Siguiente: UNaM Guardaparques (`plan_en_pagina`).
+- Guardaparques (facfor.unam.edu.ar): el sitio responde con certificado SSL que no coincide con el host (curl error 60). No se usa `-k` ni se evade; queda `caida` para reintentar otro día. FCEQyN sigue sin responder (ver 318).
