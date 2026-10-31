@@ -2315,3 +2315,9 @@
 - Pendiente: que la carrera exista (guía del Ministerio o alta decidida por una persona); entonces `planes_documentos UNLP --apply` y `verificar_catalogo UNLP`.
 - Nota: `planes_documentos UNLP` y `carreras_de_guias UNLP` tardan más de 2 min; correrlos en segundo plano con salida a archivo.
 - Siguiente: UCASAL `pdf_con_texto` (30); UADER nodes sin Drive.
+
+## 2026-10-31 (416) — UCASAL, UNCuyo, UGD: sin trabajo cargable, nada escrito en datos
+- UCASAL: `planes_documentos UCASAL` sigue en 0. Los PDF "Plan de estudio y correlatividades" cortan cada nombre a 20 letras ("FINAN.INTERNAC.", "D° COMERCIAL Y SOCIE") y los folletos (Abogacía, Psicopedagogía) abrevian ("DºPRIV GENERAL"); las infografías (Periodismo) parten los nombres en varios renglones por columna. No se puede comprobar cada nombre: no se carga. Las `pdf_con_texto` de UCASAL quedan registradas con ese motivo.
+- UNCuyo: `www.uncuyo.edu.ar:443` sigue sin conectar (curl 000), tercera vez; reintentar otro día.
+- UGD: las 13 filas son stale (cargadas en el ciclo 341).
+- Siguiente: UNL `plan_en_otra_pagina` (14) / `pdf_con_texto` (11); UNLPam; UNSE.
