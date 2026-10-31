@@ -1,0 +1,46 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNLPam;Tecnicatura en Producción Vegetal Intensiva;2.5;;;https://www.agro.unlpam.edu.ar/images/Tecnicatura_2016_326.pdf;"1|Matemática
+1|Elementos de Química
+1|Informática
+1|Biología Agrícola
+1|Introducción a los Cultivos Intensivos
+1|Estadística
+1|Introducción a la Economía
+1|Botánica Agrícola
+1|Suelos y Fertilizantes
+1|Maquinaria Agrícola
+2|Sistemas de Producción Vegetal Intensivos
+2|Administración de Empresas Agrícolas
+2|Fisiología Vegetal
+2|Climatología
+2|Agroecología y Producción Orgánica
+2|Producción Hortícola
+2|Sanidad Vegetal
+2|Riego y Drenaje
+2|Comercialización
+3|Proyectos Productivos
+3|Viveros y Arboricultura
+3|Floricultura
+3|Fruticultura
+3|Parques y Jardines
+3|Plantas Aromáticas, Medicinales y Condimenticias";lector Res. CS 326/2016 UNLPam;;Año = ceil(cuatrimestre/2) de la tabla 3.3.2 (5 cuatrimestres). Fuera: Actividad Final de Integración y Práctica Comunitaria (sin año);UNLPam;0ebdeb44-e81e-453f-9bc0-6f2399c1ddf3
+UNLPam;Tecnicatura en Gestión y Tecnología de Alimentos;3;;;https://actosresolutivos.unlpam.edu.ar/static_ecs/media/uploads/pdf/4_7_2020_180.pdf;"1|Introducción a la tecnología de los alimentos
+1|Matemática y Física aplicada
+1|Química general
+1|Biología de los alimentos
+1|Introducción a las organizaciones alimentarias
+1|Bioquímica de los alimentos
+1|Introducción a la Estadística
+1|Legislación alimentaria
+2|Sistemas Agroalimentarios
+2|Tecnología de los alimentos de origen vegetal
+2|Microbiología general y de los alimentos
+2|Saneamiento y seguridad industrial
+2|Gestión de Costos
+2|Bromatología I
+2|Tecnología de los alimentos de origen animal
+3|Gestión de la calidad e inocuidad de los alimentos
+3|Evaluación y gestión de proyectos
+3|Diseño y Organización para la producción industrial
+3|Bromatología II
+3|Práctica profesionalizante en industria de alimentos";lector Res. CS 180/2020 UNLPam;;Año según el rótulo de la tabla 3.3.2. Fuera: Actividades curriculares electivas (placeholder) y Prácticas Comunitarias (sin año). Res. 202/23 CD solo cambia correlatividades;UNLPam;1d5abcd2-9685-4157-837e-bc21a7d247e2

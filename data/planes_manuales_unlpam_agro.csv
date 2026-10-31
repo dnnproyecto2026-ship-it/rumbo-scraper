@@ -1,0 +1,47 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNLPam;Ingeniería Agronómica;5;;;https://actosresolutivos.unlpam.edu.ar/static_ecs/media/uploads/pdf/4_7_2024_368.pdf;"1|Introducción a la Química
+1|Matemática I
+1|Introducción a los Sistemas Agropecuarios
+1|Introducción a la Vida Universitaria
+1|Química General
+1|Matemática II
+1|Inglés para propósitos específicos
+1|Biología
+2|Botánica Morfológica
+2|Química Biológica
+2|Física
+2|Agromática
+2|Economía Agraria
+2|Botánica Sistemática
+2|Estadística y Diseño Experimental
+2|Análisis Químico Agronómico
+2|Agrometeorología
+3|Maquinaria Agrícola
+3|Edafología
+3|Microbiología Agrícola
+3|Fisiología Vegetal
+3|Seminario: Gestión de los Impactos Ambientales en los Sistemas Agropecuarios
+3|Genética y Mejoramiento Vegetal y Animal
+3|Ecología de Agroecosistemas
+3|Economía Política
+3|Anatomía y Fisiología Zootécnica
+3|Extensión Rural
+3|Seminario: Pensamiento científico en las Ciencias Agropecuarias
+4|Forrajicultura y Manejo de Pasturas
+4|Zoología Agrícola
+4|Fitopatología
+4|Sistemas de Información Agrogeográfica
+4|Nutrición Animal
+4|Hidrología Agropecuaria
+4|Terapéutica
+4|Manejo de Suelos
+4|Producción Agrícola Extensiva
+5|Bovinos de Carne y Ovinos
+5|Dasonomía
+5|Fruticultura
+5|Monogástricos: Aves y Cerdos
+5|Decisiones Aplicadas a los Sistemas Agropecuarios
+5|Horticultura
+5|Administración Agropecuaria
+5|Producción Lechera
+5|Prácticas en Producción Vegetal Extensiva";lector Res. CS 368/2024 UNLPam;;"Año = ceil(cuatrimestre/2) de la tabla 3.3.2; anuales 7y8 y 9y10 en 4.º y 5.º. Fuera por no tener año ni ser asignatura: Experiencias de Formación Profesional, Espacios Curriculares Optativos, Trabajo Final de Graduación, Práctica Comunitaria";UNLPam;071ddfbf-9541-4922-8765-ad4f933f2627
