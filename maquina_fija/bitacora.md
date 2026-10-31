@@ -2105,3 +2105,9 @@
 - `planes_documentos UNaM` en vista previa: 0 planes tomables. Quedan `pdf_con_texto` en FCEQyN (Ing. Alimentos, Genética, TU Celulosa y Papel) y FIO (Licenciatura 2012, Mecatrónica 2020, Electrónica 2013), más `plan_en_pagina` Guardaparques.
 - La descarga de `Grilla-IA.pdf` (fceqyn.unam.edu.ar) quedó colgada más de 2 min sin respuesta: se cortó. No es bloqueo (no hubo 403), es sitio lento; reintentar otro día.
 - Nada escrito en la base ni commiteado. Siguiente: reintentar UNaM FCEQyN/FIO con hoja manual; si sigue caído, UNNE Artes/Eco `plan_en_pagina` o UNC Artes/Odontología/Económicas.
+
+## 2026-10-31 (379) — UCSF (16 planes, 561 materias) y UAP (17 planes, 844 materias): universidades nuevas en la base con plan leído de la página
+- `carreras_de_guias UCSF` y `UAP --apply` (21 y 22 carreras nuevas) → `planes_documentos` en vista previa: el lector general toma la página de cada carrera ("Primer año"… con las materias). Cotejo al azar contra la página: UCSF Psicopedagogía (11/10/9/8, sin Optativas/Electiva), UAP Medicina (41, incluye erratas de la propia página como "Cínica"). `--apply`, `verificar_catalogo`, `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UCSF y UAP, lote de 2). Sin cambios de código: no hay commit.
+- UCC Ingeniería Mecánica NO cargable: la página agrupa las materias por área (Matemática, Materiales y Procesos…), sin año por materia. UCC Profesorado en Teología sí trae años (1.º–4.º, falta el 5.º en la página): pendiente, verificar por qué el lector no lo toma.
+- UAP Lic. en Comunicación: no salió en la vista previa (nombres de materias partidos en dos renglones); pendiente.
+- Siguiente: UFLO, UCALP, UCongreso, UDA, UDC (`plan_en_pagina`), con el mismo procedimiento.
