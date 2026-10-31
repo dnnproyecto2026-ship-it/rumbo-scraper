@@ -1915,3 +1915,7 @@
 - Técnico Universitario en Desarrollo de Software (25 materias, 3 años) y en Marketing y Ventas (18) no estaban en la guía (28 carreras), pero sus páginas traen el plan limpio y `plan_uda` ya lo lee. `agregar_carrera` dejó la fila en el artefacto pero la inserción en la base no se hizo (cortada por el timeout); se insertaron las dos filas a mano con el mismo contenido (título = nombre, 3 años según el plan impreso). `planes_documentos UDA --apply`, exportar → `verificar_catalogo UDA` → exportar. Listo para cargar a producción (UDA, lote de 1).
 - Pendiente UDA: Enfermería (ciclo; la página lista áreas sin materias), Tec. de la Salud, Criminalística (dos versiones del plan), Calidad/MA/HyS (basura), Contador/Administración/Economía sin revisar.
 - Siguiente: UDC (guía vacía, reintentar), UCCuyo/UADER (`js`).
+
+## 2026-10-31 (346) — UDC: la guía sigue vacía; nada cambia
+- `carreras_de_guias UDC` volvió a dar 0 carreras. Se reintenta otro día.
+- Siguiente: UADER (`js`, muchas páginas de `ingresantes.uader.edu.ar/node/N`): leer una con el navegador (solo para armar el JS), escribir lector con prueba y compararlo con la página antes de cargar. Después UCCuyo.
