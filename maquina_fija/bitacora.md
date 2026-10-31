@@ -2257,3 +2257,8 @@
 ## 2026-10-31 (405) — UNL `plan_en_otra_pagina`: sin plan que leer, nada cargado
 - `planes_documentos UNL` (vista previa): 0 planes. Las 14 ofertas `plan_en_otra_pagina` apuntan todas a la página de asignaturas electivas (`/academica/asignaturas-electivas/`), que no es un plan de estudios; falso positivo del sondeo, ya anotado en ciclos 370 y 398. Nada escrito en la base.
 - Siguiente: UGD (13 `plan_en_otra_pagina`), UNLP `plan_en_pagina` (11); UTN en la Mac (Producción Textil).
+
+## 2026-10-31 (406) — UGD ya cargada; UNLP `plan_en_pagina` sin avance
+- UGD: las 13 `plan_en_otra_pagina` del sondeo son stale; el ciclo 341 ya cargó sus 13 planes (553 materias) con `plan_ugd`. Nada que hacer.
+- UNLP `plan_en_pagina` (11): 10 son Bellas Artes (ya vistas en ciclos 86 y 392: listas compartidas, planes en PNG, orientaciones mezcladas) y 1 Inchausti TUPA. `planes_documentos UNLP` (vista previa) se cortó por tiempo con error de Playwright (EPIPE) antes de dar planes; no se cargó nada.
+- Siguiente: UNLP Inchausti TUPA con lector propio; UNT `plan_en_pagina` (10); UNCuyo si vuelve a conectar.
