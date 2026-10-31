@@ -1881,3 +1881,9 @@
 ## 2026-10-31 (339) — UMendoza Contador Público cargada (42 materias); lector `plan_umendoza_pagina` ahora lee años en párrafo en negrita
 - UCASAL: `planes_documentos` da 0 planes (ya registrado en ciclo 300). UMendoza: la página de Contador (`www.um.edu.ar`, plan 2019) pone los años como `<p><strong>Primer Año</strong></p>`; el lector solo tomaba h2-h4. Arreglo + prueba en `tests/test_planes_upe.py`. 4 años: 7/10/13/12 ("Seminario" lo descarta el filtro común). `--apply`, exportar → `verificar_catalogo UMendoza` → exportar, con `Archivo:`. Listo para cargar a producción (UMendoza, lote de 1).
 - Siguiente: el resto de UMendoza sin plan (Diseño Gráfico, Diseño de Interiores, Arquitectura, Psicología, Indumentaria: `plan_en_pagina`), revisar su HTML con el mismo método.
+
+## 2026-10-31 (340) — UMendoza: resto de las ofertas sin plan, razones registradas (sin cambios en datos)
+- Diseño Gráfico y Diseño de Interiores: el lector lee 17 renglones, pero son nombres agrupados ("Cultura del Diseño I y II", "Taller de Diseño Integral I y II"), no materias sueltas: no se cargan (un plan con nombres que no son los oficiales es peor que ninguno).
+- Arquitectura y Urbanismo: la pestaña "Plan de Estudios" trae el cuadro como imagen (texto solo describe ciclos/áreas); queda como escaneado, solo por `planes_manuales` con cotejo literal.
+- Psicología: la página no tiene pestaña de plan. Indumentaria, Videojuegos, Software, Emprendimientos, Medicina, etc.: sin revisar aún.
+- Siguiente: revisar Indumentaria/Videojuegos/Software de UMendoza, o pasar a UNLP (`plan_en_pagina`, 33).
