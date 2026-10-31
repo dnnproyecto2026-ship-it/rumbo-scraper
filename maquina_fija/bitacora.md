@@ -2027,3 +2027,9 @@
 - Cotejo literal OK (33/33), `--apply`, `verificar_catalogo UNL`, exportado con `Archivo:`. Listo para cargar a producción (UNL, lote de 1; junto con Saneamiento Ambiental, Ing. Ambiental y las dos tecnicaturas FICH).
 - Pendiente UNL: Recursos Hídricos (741_24), Arquitectura, Lic. Química, Perito Topocartógrafo, Software Libre; Videojuegos escaneado; 2 `caida`.
 - Siguiente: UNL Recursos Hídricos, UNC Bioquímica/Farmacia, UNComa Pesquera.
+
+## 2026-10-31 (366) — UNL: Ingeniería en Recursos Hídricos (41 materias) cargada en la base por planes_manuales
+- Res. CS 741/24 (FICH): cuadro "Organización por Cuatrimestre del Currículo" en texto, 41 asignaturas numeradas, 8 por año (año 5: 9 con el Taller de Proyecto Final). Corregidas dos erratas de la fuente ("Obas Hidráulicas I", "Calculo III") con la grafía que el documento usa en otras partes. Sin Optativa/PPS/PFC. Hoja `data/planes_manuales_unl_rh.csv`.
+- Cotejo literal OK (41/41), `--apply`, `verificar_catalogo UNL`, exportado con `Archivo:`. Listo para cargar a producción (UNL, lote de 1 junto con los demás UNL del día).
+- Pendiente UNL: Arquitectura, Lic. Química, Perito Topocartógrafo, Software Libre; Videojuegos escaneado; 2 `caida`.
+- Siguiente: UNL Arquitectura/Lic. Química, UNC Bioquímica/Farmacia, UNComa Pesquera.
