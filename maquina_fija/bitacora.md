@@ -1991,3 +1991,9 @@
 - UNL: el lector general tomaba solo 36 materias sin año y perdía el 5.º año. Lector nuevo `plan_unl_correlatividades` (cuadro "PRIMER AÑO".."QUINTO AÑO", nombre partido con el número en el renglón del medio, sin Optativas/Electiva/Trabajo Final de la tecnicatura), con prueba; tests 1022 OK. 39 materias = filas numeradas del cuadro (la fuente salta el 34) menos 3 optativas/electiva; años 8/9/10/7/5.
 - `--apply`, `verificar_catalogo UNL` (materias 1341/1342; la de nombre partido en dos renglones queda `no_lo_dice`), exportado con `Archivo:`. Listo para cargar a producción (UNL, lote de 1).
 - Siguiente: UNC `pdf_con_texto` (13), UNLu, UNComa ord_1521.
+
+## 2026-10-31 (360) — UNC: Lic. en Química (34 materias) cargada en la base por planes_manuales
+- `planes_documentos UNC` dio 0 planes. El PDF de FCQ (Anexo III, Plan 2024) tiene la tabla por cuatrimestre con nombres partidos: hoja `data/planes_manuales_unc_quimica.csv`, año según el cuatrimestre (1–2=1.º … 9–10=5.º), Practicanato en 5.º ("durante todo el quinto año"). Sin Electivas I–IV, sin la obligatoria optativa Bio-Orgánica/Bio-Inorgánica ni los módulos Inglés e Informática (sin año).
+- Cotejo literal OK (34/34), `--apply`, `verificar_catalogo UNC` (materias 1143/1152), exportado con `Archivo:`. Listo para cargar a producción (UNC, lote de 1).
+- Pendiente UNC: Bioquímica y Farmacia (ORD_5_2014, 12 MB), Artes (Visuales, Coral y Música), Odontología y Cs. Económicas (`plan_en_pagina`), FFyH/FCM (`caida`).
+- Siguiente: UNC Bioquímica/Farmacia, UNLu, UNComa ord_1521.

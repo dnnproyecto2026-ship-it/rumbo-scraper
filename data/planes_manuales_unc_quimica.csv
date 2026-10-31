@@ -1,0 +1,35 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNC;Licenciatura en Química;5;;;https://www.fcq.unc.edu.ar/wp-content/uploads/2024/09/plan-licenciatura-en-quimica-2025.pdf;"1|Introducción al Estudio de las Ciencias Químicas
+1|Química General I
+1|Biología General
+1|Matemática I
+1|Laboratorio I
+1|Química General II
+1|Física I
+1|Matemática II
+1|Laboratorio II
+2|Química Inorgánica
+2|Física II
+2|Química Orgánica I
+2|Laboratorio III
+2|Química Orgánica II
+2|Química Biológica General
+2|Matemática III
+2|Fisicoquímica I
+3|Fisicoquímica II
+3|Biología Celular y Molecular
+3|Métodos Estadísticos
+3|Física III
+3|Fisicoquímica III
+3|Elucidación Estructural de Compuestos Químicos
+3|Química Analítica General
+4|Química Analítica Avanzada I
+4|Química Orgánica Avanzada
+4|Modelado Computacional
+4|Química Analítica Avanzada II
+4|Higiene, Seguridad y Gestión Laboral
+4|Química Industrial
+4|Bioestructuras
+5|Fisicoquímica Ambiental
+5|Elementos de Bromatología, Microbiología y Toxicología
+5|Practicanato Profesional";lector Anexo III FCQ;;"Sin Electivas I-IV, sin la obligatoria optativa Bio-Orgánica/Bio-Inorgánica ni los módulos Inglés e Informática (sin año: 'en algún momento de la carrera'); año por cuatrimestre";UNC;e7971c38-4bd4-48bb-bdba-3466dc418cae
