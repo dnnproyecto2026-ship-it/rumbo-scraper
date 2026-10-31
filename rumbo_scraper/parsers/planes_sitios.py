@@ -1161,6 +1161,27 @@ def plan_unlpam(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(_plan_unlpam(html))
 
 
+def plan_ing_unlpam(html: str) -> list[tuple[str, int]]:
+    """UNLPam, Ingeniería ("planestudio?pk=11"): a table with a header row per
+    year ("Primer Año") and per term, a linked subject per row; the rows after
+    the last year's ("Actividades": English, internships) belong to no year."""
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for fila in BeautifulSoup(html or "", "html.parser").find_all("tr"):
+        encabezado = fila.find("th")
+        if encabezado:
+            clases = encabezado.get("class") or []
+            if "table-danger" in clases:
+                anio = anio_de(_texto(encabezado))
+            elif "table-info" not in clases:
+                anio = None
+            continue
+        celda = fila.find("td")
+        if anio and celda and celda.find("a"):
+            _agregar(materias, _texto(celda), anio)
+    return desde_el_primero(materias)
+
+
 def _plan_list_group(html: str) -> list[tuple[str, int]]:
     """UNJu, Humanidades: a list per year, its first item the year ("Primer
     Año") and the subjects after it; the lists of electives or languages

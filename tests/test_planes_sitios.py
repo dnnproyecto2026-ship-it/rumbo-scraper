@@ -1283,3 +1283,27 @@ class PlanFbaUnlpHuecos(unittest.TestCase):
         html = ("<body><p>Primer año</p><p>Piano I</p><p>Asignatura optable</p>"
                 "<p>Asignatura a elección</p><p>Segundo año</p><p>pasantía</p></body>")
         self.assertEqual(p._plan_fba_unlp(html), [("Piano I", 1), ("Pasantía", 2)])
+
+
+class PlanIngUnlpam(unittest.TestCase):
+    def test_lee_anios_y_deja_las_actividades_sin_anio(self):
+        fila = '<tr><td><a href="javascript:sendData(\'x\',\'n\')">%s</a></td><td>90</td><td><ul></ul></td></tr>'
+        html = ("<table><tr><th>Nombre</th></tr>"
+                '<tr><th class="table-danger">Primer Año</th></tr><tr><th class="table-info">Primer Cuatrimestre</th></tr>'
+                + fila % "Álgebra" + fila % "Física I"
+                + '<tr><th class="table-danger">Segundo Año</th></tr>' + fila % "Estabilidad I"
+                + '<tr><th>Actividades</th></tr><tr><td>Inglés I</td><td>70</td></tr></table>')
+        self.assertEqual(p.plan_ing_unlpam(html), [("Álgebra", 1), ("Física I", 1), ("Estabilidad I", 2)])
+
+    def test_un_plan_sin_primer_anio_no_es_el_plan(self):
+        html = ('<table><tr><th class="table-danger">Segundo Año</th></tr>'
+                '<tr><td><a href="#">Estabilidad I</a></td><td>80</td></tr></table>')
+        self.assertEqual(p.plan_ing_unlpam(html), [])
+
+
+class PlanEnteroConLetraDeMateria(unittest.TestCase):
+    def test_la_letra_de_una_materia_partida_no_es_un_corte(self):
+        from rumbo_scraper.database.planes_documentos import _parece_el_plan_entero
+        materias = [("Análisis Matemático I - a", 1)] + [(f"Materia {n}", 1 + n // 3) for n in range(3, 24)]
+        materias = [(m, min(a, 4)) for m, a in materias]
+        self.assertTrue(_parece_el_plan_entero("Ingeniería en Sistemas", materias, 5))

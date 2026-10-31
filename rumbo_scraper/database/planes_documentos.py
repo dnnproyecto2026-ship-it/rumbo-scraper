@@ -51,7 +51,7 @@ import time
 from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any
-from urllib.parse import urljoin, urlparse
+from urllib.parse import parse_qs, urljoin, urlparse
 
 from bs4 import BeautifulSoup
 
@@ -314,10 +314,25 @@ _PLAN_EN_OTRA_PAGINA += (("barcelo.edu.ar", "plan de estudios", planes_sitios.pl
 _PLAN_POR_SU_DIRECCION = (("favaloro.edu.ar", (r"-admision/?$", "-plan-de-estudio/"), planes_sitios.plan_favaloro),)
 
 
+# UNLPam Ingeniería: the career page ("carreras?p=ingenieriaensistemas") fills
+# its plan link in with a script (carreras.js), each career's newest plan.
+_PLAN_ING_UNLPAM = {"analistaprogramador": "1", "ingenieriaensistemas": "11&pl=22", "ingenieriaindustrial": "12",
+                    "ingenieriaencomputacion": "13", "ingenieriaelectromecanica": "14",
+                    "ingenieriabiomedica": "16", "tecnicatura": "17", "ingenieriamecatronica": "18"}
+
+
 def _plan_del_menu(visitante: Any, html: str, url: str, host: str) -> tuple[list, str] | None:
     """The plan a page of the site's menu lists ("Programas", "Programas
     Analíticos"), from the career's page or from the career's own site it
     links ("Sitio web de la carrera")."""
+    if host == "ing.unlpam.edu.ar":
+        clave = _PLAN_ING_UNLPAM.get((parse_qs(urlparse(url).query).get("p") or [""])[0])
+        if not clave:
+            return None
+        pagina = f"https://www.ing.unlpam.edu.ar/planestudio?pk={clave}"
+        materias = planes_sitios.plan_ing_unlpam(visitante.get(pagina))
+        time.sleep(PAUSA)
+        return (materias, pagina) if materias else None
     for dominio, (patron, reemplazo), lector in _PLAN_POR_SU_DIRECCION:
         if not host.endswith(dominio) or not re.search(patron, url):
             continue
@@ -599,10 +614,11 @@ def _parece_el_plan_entero(carrera: str, materias: list[tuple[str, int | None]],
         return False
     # ("Seminario A", "Optativa B": a capital alone is a label, not a cut "a".)
     # ("e-Business" opens in lower case and is whole.)
+    # ("Análisis Matemático I - a", UNLPam: the letter of a split subject, not a cut "a".)
     # (A name ending on a comma or with a bracket left open goes on in a
     # line that was not read: "Algunas materias optativas: Management Político,".)
     if len(materias) < 10 or any((nombre[:1].islower() and not re.match(r"e-[A-Z]", nombre)) or (_TERMINA_CORTADA.search(nombre)
-                                                          and not re.search(r"\s[A-Z]$", nombre))
+                                                          and not re.search(r"\s[A-Z]$|\s[-–]\s[a-z]$", nombre))
                                  or nombre.endswith(",") or nombre.count("(") > nombre.count(")")
                                  for nombre, _ in materias):
         return False

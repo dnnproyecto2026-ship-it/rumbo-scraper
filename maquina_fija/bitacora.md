@@ -2187,3 +2187,9 @@
 - Aun así `planes_documentos UNLP` da 0: Licenciatura y Profesorado de cada orientación apuntan a la misma página (una sola lista, "Piano IV DPI/DPII"), y el filtro final descarta listas idénticas porque la página no dice a qué título pertenece. Es lo registrado en el ciclo 86; sigue NO cargable sin un documento de plan por título. Nada escrito en la base.
 - Aviso operativo: `planes_documentos UNLP` tarda ~25 min; ver la causa con un script chico (url_de, `_es_de_otra_carrera`, `_parece_el_plan_entero`) antes de repetirlo.
 - Siguiente: UNLPam `ing.unlpam.edu.ar`, UNER Transporte vía los PDF de plan, limpieza de la guía de UPC.
+
+## 2026-10-31 (393) — UNLPam Ingeniería: 7 planes cargados
+- Las páginas `ing.unlpam.edu.ar/carreras?p=…` arman el link al plan con JS (`carreras.js`); el plan está en `/planestudio?pk=N` (tabla por año). Lector nuevo `plan_ing_unlpam` + `_PLAN_ING_UNLPAM` (slug → plan más nuevo; Sistemas `pl=22`). `_parece_el_plan_entero` ya no toma "Análisis Matemático I - a" como nombre cortado.
+- `planes_documentos UNLPam --apply`: Sistemas, Computación, Electromecánica, Mecatrónica, Industrial, Biomédica y Tecnicatura en Telecomunicaciones (272 materias). `verificar_catalogo` y `exportar_catalogo` hechos. Listo para cargar a producción (UNLPam, lote de 1).
+- Pendiente: Analista Programador (plan de 3 años, la regla "grado sin duración con <4 años" lo descarta; falta duración en la base). Agro, Salud, Eco y Vet de UNLPam siguen.
+- Siguiente: UNLPam Analista Programador (duración), Agro SAC, Vet; UNER Transporte; limpieza guía UPC.
