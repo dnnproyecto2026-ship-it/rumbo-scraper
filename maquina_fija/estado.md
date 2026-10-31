@@ -97,3 +97,7 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 ## Actualización ciclo 325 (2026-10-30)
 - Listo para cargar a producción: UNVM (lote de 1) — Lic. Turismo (14) y Lic. Cs. de la Comunicación (14).
 - Próximo: UNVM plan_en_pagina; `carreras_de_guias` UNRT/UPE/UNTDF/UNCA y sus planes.
+
+## Actualización ciclo 357 (2026-10-31)
+- Listo para cargar a producción: UCH (lote de 1) — Lic. en Relaciones Internacionales, 37 materias (`plan_uch` ampliado). Sumar a lo ya listo de UNLP, UCALP, Siglo 21, UNPAZ y UCSE (ciclos 337-356).
+- Próximo: UNComa `pdf_con_texto` (12 ordenanzas), UNL, UNDelta; UCH restante necesita OCR/`planes_manuales` (fuente ilegible).
