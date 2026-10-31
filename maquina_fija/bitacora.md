@@ -2015,3 +2015,9 @@
 - Cotejo literal OK (31/31), `--apply`, `verificar_catalogo UNL` (materias 1380/1381), exportado con `Archivo:`. Listo para cargar a producción (UNL, lote de 1; junto con Saneamiento Ambiental del ciclo 359).
 - Pendiente UNL: Arquitectura, Ing. Ambiental, IA, Recursos Hídricos, Diseño (ya hechos), Lic. Química, Perito Topocartógrafo, Software Libre (`pdf_con_texto`); Videojuegos escaneado; 2 `caida`.
 - Siguiente: UNL Ing. Ambiental/IA/Recursos Hídricos (FICH), UNC Bioquímica/Farmacia, UNComa Pesquera.
+
+## 2026-10-31 (364) — UNL: Ingeniería Ambiental (39 materias) cargada en la base por planes_manuales
+- Res. CS 832/25 (plan 2025, FICH + FIQ): la grilla "Organización del Currículo" es una imagen (p. 21) con 8 asignaturas por cuatrimestre-par y año; leída a ojo contra el listado numerado del texto. Hoja `data/planes_manuales_unl_ambiental.csv` (5 años, 8/8/8/8/7). Sin la Optativa (33) ni PPS/PFC/Taller de Comunicación Efectiva (requisitos sin año).
+- Cotejo literal OK (39/39), `--apply`, `verificar_catalogo UNL` (materias 1411/1412), exportado con `Archivo:`. Listo para cargar a producción (UNL, lote de 1; junto con Saneamiento Ambiental y las dos tecnicaturas FICH).
+- Pendiente UNL: IA (Res. CS 289) y Recursos Hídricos (741_24) (FICH), Arquitectura, Lic. Química, Perito Topocartógrafo, Software Libre; Videojuegos escaneado; 2 `caida`.
+- Siguiente: UNL IA/Recursos Hídricos, UNC Bioquímica/Farmacia, UNComa Pesquera.
