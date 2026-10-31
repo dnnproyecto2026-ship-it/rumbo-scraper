@@ -2021,3 +2021,9 @@
 - Cotejo literal OK (39/39), `--apply`, `verificar_catalogo UNL` (materias 1411/1412), exportado con `Archivo:`. Listo para cargar a producción (UNL, lote de 1; junto con Saneamiento Ambiental y las dos tecnicaturas FICH).
 - Pendiente UNL: IA (Res. CS 289) y Recursos Hídricos (741_24) (FICH), Arquitectura, Lic. Química, Perito Topocartógrafo, Software Libre; Videojuegos escaneado; 2 `caida`.
 - Siguiente: UNL IA/Recursos Hídricos, UNC Bioquímica/Farmacia, UNComa Pesquera.
+
+## 2026-10-31 (365) — UNL: Ingeniería en Inteligencia Artificial (33 materias) cargada en la base por planes_manuales
+- Res. CS 289 (FICH): texto del PDF, cuadro "Organización por cuatrimestre". Ciclo inicial completo (29: 26 asignaturas + 3 talleres, años 1–3) y del ciclo superior solo lo común a los tres trayectos (Economía y emprendedorismo, Ética, Proyecto final, PPS). Sin asignaturas/optativas propias de cada trayecto (orientaciones distintas: no se mezclan). Hoja `data/planes_manuales_unl_ia.csv`.
+- Cotejo literal OK (33/33), `--apply`, `verificar_catalogo UNL`, exportado con `Archivo:`. Listo para cargar a producción (UNL, lote de 1; junto con Saneamiento Ambiental, Ing. Ambiental y las dos tecnicaturas FICH).
+- Pendiente UNL: Recursos Hídricos (741_24), Arquitectura, Lic. Química, Perito Topocartógrafo, Software Libre; Videojuegos escaneado; 2 `caida`.
+- Siguiente: UNL Recursos Hídricos, UNC Bioquímica/Farmacia, UNComa Pesquera.
