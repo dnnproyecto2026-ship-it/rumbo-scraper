@@ -2129,3 +2129,8 @@
 - Locución (3 años, 35 materias) ya está en la base y coincide con lo que da `plan_ucongreso` sobre la página (cotejo: 35/35, año 1–3; la página repite "Locución I/Foniatría I" en ambos semestres, el lector las deja una vez). La vista previa da 0 porque no queda nada por cargar.
 - Sin materias en UCongreso: Ciencias de la Educación (orientaciones, ya anotado), Energías Renovables (2,5 años) y Relaciones Internacionales (4): no tienen oferta/URL en la base, así que `planes_documentos` no tiene de dónde leer. Pendiente: `carreras_de_guias UCongreso` para ver si sus páginas existen.
 - Sin cambios de código ni commit. Siguiente: UDA/UDC `plan_en_pagina` (revisar a fondo), cotejo al azar de UFLO con el visitante.
+
+## 2026-10-31 (383) — UDA: Lic. en Criminalística (38 materias) cargada por planes_manuales
+- `plan_uda` devolvía vacío porque la página imprime el plan dos veces con diferencias de tipeo ("Laboratorio" vs "Laboratorios", "Siniestro" vs "Siniestros") y el lector descarta si no coinciden. Usé la primera impresión (10+9+10+9 = 38, igual al "38 materias" de la página; Taller del 3.º y TFI en Siniestrología Vial como materias del 3.º). Hoja `data/planes_manuales_uda_crim.csv`, duración 4.
+- Cotejo literal OK (38/38), `--apply`, `verificar_catalogo UDA` (materias 751/751), exportado con `Archivo:`. Listo para cargar a producción (UDA, lote de 1).
+- Pendiente UDA: Lic. Enfermería (7 ofertas, ciclo de complementación), Tecnologías de la Salud, Calidad/Medio Ambiente e HyS. Siguiente: esas tres, luego UDC.
