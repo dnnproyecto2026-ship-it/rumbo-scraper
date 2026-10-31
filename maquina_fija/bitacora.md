@@ -2176,3 +2176,8 @@
 - Re-vista previa con el CLI ya corregido: UDA y Palermo dan 0 planes nuevos; UCSF da Veterinaria (43 materias, 10+8+9+10+6), no cargada antes. Cotejada contra la página (las 43 coinciden; "Electiva" de 4.º queda fuera por ser placeholder; "Administración de las / Organizaciones Agropecuarias" viene partida en dos renglones y el lector la une). `--apply`, `verificar_catalogo UCSF` (materias 561/561), exportado con `Archivo:`. Listo para cargar a producción (UCSF, lote de 1).
 - UCU Psicopedagogía: la página repite en 4.º materias de 3.º (Metodología de la Investigación, Clínica II) y parte "Taller de Alfabetización / Académica"; sin documento oficial para desempatar. UCU Nutrición: "1er Cautrimestre" colado como materia, "Optativa de Formación / General I" partida, 4.º con 4 materias. No se cargan: pendientes de documento de plan o de una persona.
 - Siguiente: limpieza de la guía de UPC; UNER Transporte vía los PDF de plan; UNaM FCEQyN cuando responda.
+
+## 2026-10-31 (391) — UNLP Bellas Artes: la vista previa da 0 planes
+- `planes_documentos UNLP` (vista previa, ~20 min; una primera corrida cayó con EPIPE de Playwright al cortar la tubería con `tail`, la segunda terminó): "Planes: 0, materias a cargar: 0". El lector `plan_fba_unlp` existe pero no toma ninguna de las 10 páginas de `fba.unlp.edu.ar` del sondeo (`plan_en_pagina`); probable que las carreras no estén en la base del scraper (requiere `carreras_de_guias UNLP`) o que la página haya cambiado. Sin diagnóstico más fino en este ciclo. Nada escrito.
+- Aviso operativo: no encadenar `| tail` en comandos con Playwright; redirigir a un archivo y esperar el PID.
+- Siguiente: ver por qué `plan_fba_unlp` da 0 (carreras en la base, HTML actual de una página), luego UNLPam `ing.unlpam.edu.ar`.
