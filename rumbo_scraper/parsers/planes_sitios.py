@@ -8312,3 +8312,24 @@ def plan_unlc(html: str) -> list[tuple[str, int]]:
     if sum(1 for _, a in materias if a == ultimo) < 2:
         return []
     return desde_el_primero(materias)
+
+
+_INCHAUSTI_MATERIA = re.compile(r"^[A-Z]{2}\s+\d+\s+[IVX]+\s+--\s+(.+)$")
+
+
+def plan_inchausti(html: str) -> list[tuple[str, int]]:
+    """Escuela Inchausti (inchausti.unlp.edu.ar): one block per year, each
+    opened by a "Código -- Asignatura" header, with a "PA 2 I -- Cría Bovina"
+    line per subject. The year is the block's position: the numeral in the
+    code is not reliable ("PV 8 II" sits in the third year)."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    for parte in soup.find_all(["script", "style", "nav", "footer", "aside"]):
+        parte.decompose()
+    materias: list[tuple[str, int]] = []
+    anio = 0
+    for linea in (clean_text(linea) for linea in soup.get_text("\n").split("\n")):
+        if re.match(r"(?i)^c[óo]digo\s+--\s+asignatura$", linea):
+            anio += 1
+        elif anio and (m := _INCHAUSTI_MATERIA.match(linea)):
+            _agregar(materias, m.group(1), anio)
+    return materias

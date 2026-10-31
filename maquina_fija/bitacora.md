@@ -2308,3 +2308,10 @@
 - El PDF del plan trae una tabla con fila de encabezado "Primer Año - Primer Cuatrimestre"; el lector nuevo lee la tabla con pdfplumber (nombres en varios renglones unidos). No lee idiomas, módulos de informática ni "Seminario / Taller **" (electivas/paquetes de módulos); sale la nota "(incluye tutorías…)". Pruebas en `tests/test_planes_unla.py`; tests 1049 OK.
 - Cotejo literal 37/37 contra el PDF oficial, `--apply`, `verificar_catalogo UNLa` (materias 998/998), `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UNLa, lote de 1; reemplaza al ciclo 413 en el mismo lote). Sacada de `planes_sin_cargar.json`.
 - Nota: la vista previa de UDA/UMendoza dio 0 (UDA a veces da la Lic. Administración ya cargada: el sitio responde de forma intermitente). Siguiente: UNLP Inchausti TUPA; UADER nodes sin Drive; UCASAL `pdf_con_texto`.
+
+## 2026-10-31 (415) — UNLP Inchausti TUPA: lector `plan_inchausti` listo, sin carrera donde cargarlo
+- Lector nuevo `plan_inchausti` (`planes_sitios`, registrado para `inchausti.unlp.edu.ar`): la página no usa tablas; el año es la posición del bloque "Código -- Asignatura" (el numeral del código no sirve: "PV 8 II" está en tercero). Prueba en `tests/test_planes_inchausti.py`. La página trae tres años con texto limpio (15 + 13 + 13 materias aprox.), sin cotejo contra la base todavía.
+- `planes_documentos UNLP` da 0 porque la Tecnicatura Universitaria en Producción Agropecuaria no está en la base del scraper, y `carreras_de_guias UNLP` (vista previa) no la trae: guía 148 · iguales 148 · nuevas 0 · retiradas 2. No se creó la carrera a mano (solo código del repo escribe datos). Nada escrito en datos.
+- Pendiente: que la carrera exista (guía del Ministerio o alta decidida por una persona); entonces `planes_documentos UNLP --apply` y `verificar_catalogo UNLP`.
+- Nota: `planes_documentos UNLP` y `carreras_de_guias UNLP` tardan más de 2 min; correrlos en segundo plano con salida a archivo.
+- Siguiente: UCASAL `pdf_con_texto` (30); UADER nodes sin Drive.
