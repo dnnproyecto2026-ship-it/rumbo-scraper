@@ -2033,3 +2033,9 @@
 - Cotejo literal OK (41/41), `--apply`, `verificar_catalogo UNL`, exportado con `Archivo:`. Listo para cargar a producción (UNL, lote de 1 junto con los demás UNL del día).
 - Pendiente UNL: Arquitectura, Lic. Química, Perito Topocartógrafo, Software Libre; Videojuegos escaneado; 2 `caida`.
 - Siguiente: UNL Arquitectura/Lic. Química, UNC Bioquímica/Farmacia, UNComa Pesquera.
+
+## 2026-10-31 (367) — UNL: Licenciatura en Química (29 materias) cargada en la base por planes_manuales
+- Plan 2022 (FIQ, `LQ-2022.pdf`, última modificación oct. 2025): tabla con texto, 30 asignaturas numeradas, 2 cuatrimestres por año (1–2 = 1.º … 9–10 = 5.º). Hoja `data/planes_manuales_unl_quimica.csv`, duración 5. Sin Optativas (180 h) ni Inglés (acreditación), sin año propio.
+- Cotejo literal OK (29/29), `--apply`, `verificar_catalogo UNL` (materias 1524/1525, el `no_lo_dice` ya estaba), exportado con `Archivo:`. Listo para cargar a producción (UNL, lote de 1; junto con los demás UNL del día).
+- Pendiente UNL: Arquitectura, Perito Topocartógrafo, Software Libre (`pdf_con_texto`); Videojuegos escaneado; 2 `caida`; `plan_en_otra_pagina` (apuntan a una página de electivas, no a un plan).
+- Siguiente: UNL Arquitectura/Perito Topocartógrafo, UNC Bioquímica/Farmacia, UNComa Pesquera.
