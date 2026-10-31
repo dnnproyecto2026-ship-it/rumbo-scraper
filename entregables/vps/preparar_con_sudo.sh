@@ -26,7 +26,7 @@ case "${1:-}" in
   clave)
     # Cambia la contraseña del panel de Postal de hola@rumboi.com (el usuario ya existe). Se tipea acá, sin que se vea ni quede en el historial.
     read -r -s -p "Contraseña nueva para hola@rumboi.com en Postal: " NUEVA; echo
-    sudo docker compose -f "$POSTAL" run --rm -e NUEVA="$NUEVA" runner postal runner 'u = User.find_by!(email_address: "hola@rumboi.com"); u.password = ENV["NUEVA"]; u.password_confirmation = ENV["NUEVA"]; u.save!; puts "Listo: contraseña cambiada"'
+    printf '%s\n' 'u = User.find_by!(email_address: "hola@rumboi.com")' 'u.password = ENV["NUEVA"]' 'u.password_confirmation = ENV["NUEVA"]' 'puts(u.save ? "RESULTADO: contrasena cambiada" : "RESULTADO: fallo " + u.errors.full_messages.join(", "))' 'exit' | sudo docker compose -f "$POSTAL" run --rm -T -e NUEVA="$NUEVA" runner postal console
     ;;
   estado)
     sudo docker compose -f "$POSTAL" --profile sending ps
