@@ -516,6 +516,20 @@ class PlanUcu(unittest.TestCase):
         self.assertEqual(plan_ucu(html), [("Contabilidad I", 1), ("Matemática I", 1),
                                           ("Contabilidad II", 1), ("Contabilidad III", 2)])
 
+    def test_una_materia_que_empieza_como_un_titulo_de_seccion_no_corta_el_plan(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_ucu
+        html = ("<main><h3>Plan de estudios</h3><h4>Primer Año</h4><h5>PRIMER CUATRIMESTRE</h5>"
+                "<p>Psicología General</p><h5>SEGUNDO CUATRIMESTRE</h5>"
+                "<p>Modalidades de Intervención en el Acompañamiento</p><p>Teoría y Técnicas de Grupos</p>"
+                "<p>Modalidad: distancia</p><p>Fuera</p></main>")
+        self.assertEqual(plan_ucu(html), [("Psicología General", 1),
+                                          ("Modalidades de Intervención en el Acompañamiento", 1),
+                                          ("Teoría y Técnicas de Grupos", 1)])
+        # The form after the plan ("Consultas", "Solicitá información…") is not part of it.
+        self.assertEqual(plan_ucu("<main><h3>Plan de estudios</h3><h4>Primer Año</h4><p>Psicología General</p>"
+                                  "<p>Consultas</p><p>Solicitá información sobre la carrera</p></main>"),
+                         [("Psicología General", 1)])
+
 
 class PlanUda(unittest.TestCase):
     def test_el_ultimo_plan_de_la_pagina_y_sin_el_titulo_intermedio_como_fin(self):
