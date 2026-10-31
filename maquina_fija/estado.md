@@ -124,3 +124,5 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 ## Actualización ciclo 386 (2026-10-31)
 - UNaM: `planes_documentos` da 0 planes; sin lector para FCEQyN (Grilla-*) ni FIO (*_resumen). Nada listo para cargar en este ciclo.
 - Próximo: UNaM FCEQyN (Ing. en Alimentos, Lic. en Genética, Celulosa y Papel) por `planes_manuales`; UNNE Artes/Eco; UNC Artes/Odontología/Económicas.
+
+- Ciclo 404 (2026-10-31): UNComa agotada (solo escaneos/OCR sucio, registrados). UTN: lector `plan_utn` + `_documento_utn` listos (commit efe426fc); UTN no está en la base del scraper, correr `planes_documentos UTN` donde esté la base de producción (TS Producción Textil, 30 materias, sale limpia). Nada nuevo listo para cargar. Siguiente: UNL plan_en_otra_pagina, UGD, UNLP plan_en_pagina.
