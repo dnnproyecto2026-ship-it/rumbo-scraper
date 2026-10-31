@@ -2082,3 +2082,10 @@
 - Nota: `verificar_catalogo UNNE` cuenta 766 materias; la bitácora 283 decía 808. No es de este ciclo; a revisar si baja de nuevo.
 - Pendiente UNNE: Arquitectura (Correlatividades 2018, `pdf_con_texto`), Agronomía, Industrial (FCA), Martillero (DCH), Odontología; Biológicas sin separar orientaciones.
 - Siguiente: UNNE Arquitectura/Odontología/Martillero, UNComa Letras con revisión humana.
+
+## 2026-10-31 (375) — UNNE: Martillero Público y Corredor de Comercio (16 materias) cargada por planes_manuales
+- PDF oficial DCH (plan 2019, texto): cuadro con 16 obligatorias numeradas; 1–8 primer año, 9–16 segundo año (rótulos del cuadro). Hoja `data/planes_manuales_unne_martillero.csv`, duración 2.
+- Cotejo literal OK (16/16), `--apply`, exportado → `verificar_catalogo UNNE` → exportado, con `Archivo:`. Listo para cargar a producción (UNNE, lote de 1).
+- Sondeo desactualizado: UNNE Odontología ya tenía 36 materias (no se tocó). UCASAL: `planes_documentos` sigue en 0 (abreviaturas, menús de electivas y nombres cortados); Arquitectura UCASAL no cargable (electivas fusionadas en renglones).
+- Vigilancia: "CAYÓ" en austral, ub, uba, udesa (localidades/sedes) en las corridas del 30 y 31/10; revisar esos sitios antes de confiar.
+- Siguiente: UNNE Arquitectura (Correlatividades 2018), Agronomía e Industrial (FCA); UNaM (38 sin plan).
