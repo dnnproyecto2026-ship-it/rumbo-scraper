@@ -4804,6 +4804,58 @@ def plan_uncoma_listado(texto: str) -> list[tuple[str, int]]:
     return materias
 
 
+def plan_uncoma_ordenanza(texto: str) -> list[tuple[str, int]]:
+    """UNComa's ordenanza annexes (``-layout`` text) that close their
+    "Organización curricular" with "Distribución de materias por año y
+    cuatrimestre": a header per year ("PRIMER AÑO"), a "Primer Cuatrimestre /
+    Segundo Cuatrimestre" line that sets where the second column starts, then
+    numbered rows ("7.  Física General") in two columns, a name wrapped under
+    its own column. The scan leaves "II" as "11" and "10." as "1 O.". The
+    numbers must run 1, 2, 3... without a gap: a plan that skips one lost a
+    row (a name cut by a page break loses its tail, but still counts)."""
+    inicio = re.search(r"(?im)^\s*(?:\d+\.\d+\s+)?distribuci[óo]n de materias por a[ñn]o", texto)
+    if not inicio:
+        return []
+    anios = {"primer": 1, "segundo": 2, "tercer": 3, "cuarto": 4, "quinto": 5}
+    filas: list[list] = []
+    anio = corte = 0
+    ultima: dict[int, list] = {}
+    for linea in texto[inicio.end():].splitlines()[1:]:
+        cuerpo = linea.strip()
+        if not cuerpo:
+            continue
+        titulo = re.fullmatch(r"(?i)(primer|segundo|tercer|cuarto|quinto)\s+a[ñn]o", cuerpo)
+        if titulo:
+            anio = anios[titulo.group(1).lower()]
+            ultima = {}
+            continue
+        if not anio:
+            return []
+        cuatri = re.search(r"(?i)segundo cuatrimestre", linea)
+        if re.match(r"(?i)\s*primer cuatrimestre", linea) and cuatri:
+            corte = cuatri.start()
+            ultima = {}
+            continue
+        if re.match(r"(?i)(?:\d+\.\d+\s+)?carga horaria|prueba de suficiencia|ordenanza", cuerpo):
+            break
+        if not corte:
+            return []
+        for lado, trozo in enumerate((linea[:corte - 2], linea[corte - 2:])):
+            trozo = re.sub(r"^(\s*)1 O\.", r"\g<1>10.", trozo).strip()
+            if not trozo:
+                continue
+            numero = re.match(r"(\d{1,2})\.\s+(\S.*)$", trozo)
+            if numero:
+                ultima[lado] = [int(numero.group(1)), clean_text(numero.group(2)), anio]
+                filas.append(ultima[lado])
+            elif lado in ultima and re.match(r"[\wÁÉÍÓÚáéíóú(]", trozo):
+                ultima[lado][1] = clean_text(f"{ultima[lado][1]} {trozo}")
+    if not filas or sorted(f[0] for f in filas) != list(range(1, len(filas) + 1)):
+        return []
+    return [(re.sub(r"\b(1{2,3})$", lambda m: "I" * len(m.group(1)), nombre), a)
+            for _, nombre, a in sorted(filas)]
+
+
 def plan_unab(cajas: str) -> list[tuple[str, int]]:
     """UNAB's plan sheets (``-bbox-layout``): two years to a column, a row
     per subject (its code, its name, its correlatives and hours), each term

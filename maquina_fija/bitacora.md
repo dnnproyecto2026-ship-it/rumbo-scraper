@@ -1979,3 +1979,9 @@
 - `--apply`, `verificar_catalogo UCH`, exportado con `Archivo:`. Listo para cargar a producción (UCH, lote de 1).
 - Resto de UCH NO cargable: 8 PDF con un nombre en fuente que no extrae ("£ťýŰ…") o con "�" por una "f" (Abogacía "Con�lictos"); Corredor/Martillero son dos planes en una hoja; Analista Programador y Prof. Primaria tienen otro diseño de columnas (sin términos). Quedan para `planes_manuales`/OCR.
 - Siguiente: UNComa `pdf_con_texto` (12 ordenanzas; hay `plan_uncoma_listado` solo para Farmacia), UNL, UNDelta.
+
+## 2026-10-31 (358) — UNComa: Tec. en Control e Higiene de los Alimentos (19 materias) cargada en la base
+- De las 12 ordenanzas `pdf_con_texto` de UNComa, las de 1992–2005 son escaneos con OCR basura (ord_0572, ord_0185…: no se pueden cotejar) y cada una tiene un diseño distinto. Lector nuevo `plan_uncoma_ordenanza` para la sección "Distribución de materias por año y cuatrimestre" (dos columnas, "11"→"II", "1 O."→"10.", numeración sin saltos), con prueba. Tests 1020 OK.
+- Control e Higiene: 19 materias = "19 materias obligatorias" del anexo; 6/6/7 por año. `--apply`, `verificar_catalogo UNComa` (materias 2026/2030), exportado con `Archivo:`. Listo para cargar a producción (UNComa, lote de 1).
+- Pendiente UNComa: Nutrición (ord_1018, tabla con columnas de año al margen), Administración Pública (ord_1521, filas con cuatrimestre), Desarrollo Web/Software Libre/Planificación Ambiental (ordenanzas de 44 líneas: el anexo es imagen), Letras, Pesquera, Acuicultura, Turismo: lector propio o `planes_manuales`.
+- Siguiente: UNComa ord_1521 (Administración Pública) o UNL, UNDelta.
