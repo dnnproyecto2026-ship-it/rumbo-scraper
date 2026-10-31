@@ -2333,3 +2333,7 @@
 
 ## 2026-11-01 (419) — UNR: vista previa da 0, nada escrito en datos
 - `planes_documentos UNR` (vista previa): 0 planes; coincide con el cierre del ciclo 94 (ofertas restantes registradas como no cargables con motivo). Siguiente: UNC (15) y UADER `js` sin Drive.
+
+## 2026-11-01 (420) — UNC: vista previa da 0, nada escrito en datos
+- `planes_documentos UNC` (vista previa): 0 planes. Las filas accionables del sondeo (PDF de Artes, Derecho, FCQ; páginas de Medicina/Nutrición/Fono) no se leen con lectores existentes; las `caida` (ffyh, monserrat, tecnologia.fcm) se reintentan otro día. Sin lector nuevo comprobable este ciclo.
+- Siguiente: UADER `js` sin Drive; UNLPam (19) `plan_en_pagina`/`plan_en_otra_pagina`; UNT `plan_en_pagina` (10).
