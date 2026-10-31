@@ -4838,6 +4838,38 @@ def plan_uch(texto: str) -> list[tuple[str, int]]:
     return [(nombre, anio) for nombre, anio in materias]
 
 
+def plan_utn(texto: str) -> list[tuple[str, int]]:
+    """UTN's Tecnicatura Superior plan sheets (``-layout`` text): a header per
+    year ("Primer Año"), then a row per subject: its code ("1", "T1", "01"),
+    its name, its weekly and total hours and its term. A row whose name the
+    cell wrapped (the code on a line of its own, or hours but no name) puts
+    the rest of the name on a line the reader cannot place without guessing:
+    a sheet with one is not taken."""
+    anios = {"primer": 1, "segundo": 2, "tercer": 3, "cuarto": 4, "quinto": 5}
+    materias: list[tuple[str, int]] = []
+    anio = 0
+    for linea in texto.splitlines():
+        cuerpo = linea.strip()
+        if not cuerpo:
+            continue
+        titulo = re.fullmatch(r"(?i)(primer|segundo|tercer|cuarto|quinto)\s+a[ñn]o", cuerpo)
+        if titulo:
+            anio = anios[titulo.group(1).lower()]
+            continue
+        if not anio:
+            continue
+        if re.fullmatch(r"(?i)(?:anual|[12]\s*[°º]\s*cuatrimestre)", cuerpo):
+            continue
+        fila = re.match(r"(?:[A-Z]\d{1,2}|\d{1,2})\s{2,}(\S.*?)\s{2,}\d{1,2}\s+\d{2,3}\s{2,}\S", linea.strip())
+        if fila:
+            materias.append((clean_text(fila.group(1)), anio))
+            continue
+        if re.match(r"(?i)(?:total|carga horaria|nota\b|pr[áa]ctica profesional)", cuerpo):
+            break
+        return []
+    return materias
+
+
 def plan_uncoma_listado(texto: str) -> list[tuple[str, int]]:
     """UNComa's "Listado de Asignaturas" sheets (``-layout`` text): a header
     per year ("Primer año"), then a row per subject: its term ("1 cuatrimestre"),

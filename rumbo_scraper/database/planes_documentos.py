@@ -424,6 +424,8 @@ _DOCUMENTO_POR_SU_ENLACE = (("fio.unam.edu.ar", "resumido"),
                             ("ingresantes.uader.edu.ar", (re.compile(r"(?i)plan de estudios?"), re.compile(r"drive\.google\.com/file/d/[\w-]+"))))
 
 _DOCUMENTOS_PROPIOS += (("iupa.edu.ar", planes_sitios.plan_iupa),)
+# UTN's Tecnicatura Superior sheets: numbered rows under each "Año" (a wrapped name rejects the sheet).
+_DOCUMENTOS_PROPIOS += (("utn.edu.ar", planes_sitios.plan_utn),)
 # UNL's FADU plans: the subjects of each "Nivel" in one paragraph.
 _DOCUMENTOS_PROPIOS += (("unl.edu.ar", planes_sitios.plan_unl_niveles),)
 # UNL's correlatives table (Saneamiento Ambiental): numbered rows under "PRIMER AÑO".."QUINTO AÑO".
@@ -473,6 +475,24 @@ _DOCUMENTO_POR_SU_ENLACE += (("ude.edu.ar", (re.compile(r"^$"), re.compile(r"/wp
 _DOCUMENTOS_PROPIOS += (("austral.edu.ar", planes_sitios.plan_folleto_columnas),)
 _DOCUMENTO_POR_SU_ENLACE += (("austral.edu.ar", (re.compile(r"(?i)plan de estudios?"), re.compile(r"jet_download="))),)
 _DOCUMENTO_POR_SU_ENLACE += (("unma.edu.ar", re.compile(r"/doc/mapas/[^/]*PLAN[^/]*\.pdf$", re.I)),)
+
+def _documento_utn(visitante: Any, url: str) -> str | None:
+    """UTN's career pages build their documents with JavaScript from the
+    site's own JSON (``web-oferta.php?doc_id_carreras=``): the one typed
+    "Plan de estudio" that is a file on the site."""
+    id_carrera = parse_qs(urlparse(url).query).get("idSeleccion", [""])[0]
+    if not urlparse(url).netloc.endswith("utn.edu.ar") or not id_carrera.isdigit():
+        return None
+    try:
+        documentos = visitante.client.get(
+            f"https://www.utn.edu.ar/modules/mod_oferta_acad/web-oferta.php?tipo_busqueda=carreras&doc_id_carreras={id_carrera}").json()
+    except Exception:
+        return None
+    for d in documentos if isinstance(documentos, list) else []:
+        if d.get("id_tipos_doc_carreras") == "1" and d.get("archivo") and d.get("tipo_archivo") == "pdf":
+            return f"https://www.utn.edu.ar/images/oferta_academica/planes_estudio/{d['archivo']}.pdf"
+    return None
+
 
 def _documento_por_su_enlace(html: str, url: str, host: str) -> str | None:
     for dominio, texto in _DOCUMENTO_POR_SU_ENLACE:
@@ -865,7 +885,8 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
             # A site's own rule for its plan's link goes first: it is the
             # one that knows (UNLP Ingeniería's page also links a PDF named
             # after the career: its profile).
-            documento = ((host.endswith(_DOCUMENTO_POR_SU_NOMBRE) and _documento_con_su_nombre(html, url, carrera["nombre_carrera"]))
+            documento = (_documento_utn(visitante, url)
+                         or (host.endswith(_DOCUMENTO_POR_SU_NOMBRE) and _documento_con_su_nombre(html, url, carrera["nombre_carrera"]))
                          or _documento_por_su_enlace(html, url, host)
                          or _documento_del_plan(html, url, dominios)
                          or _documento_con_su_nombre(html, url, carrera["nombre_carrera"]))

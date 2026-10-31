@@ -2247,3 +2247,9 @@
 - `carreras_de_guias UCSE` (59 iguales, 0 nuevas) y `planes_documentos UCSE` (0 planes): lo que la bitácora 400 daba por "faltante en la base" ya existe; sin lector general para el resto.
 - UNComa Tec. en Planificación Ambiental (Ord. 1054/13): el PDF es imagen salvo la primera página; registrada en `relevamiento/planes_sin_cargar.json`. Nada escrito en la base. (Descargué el PDF con curl solo para mirarlo; no se usó como fuente de datos.)
 - Siguiente: UNComa Acuicultura, Producción Pesquera, Desarrollo Web, Admin. Pública, Software Libre (ordenanzas `pdf_con_texto`); UNC FCQ Ord. 5/2014.
+
+## 2026-10-31 (404) — UNComa sin más lectores; UTN: lector `plan_utn` y descubrimiento del plan por su JSON
+- UNComa: `planes_documentos` 0; de los 12 `pdf_con_texto`, Farmacia (25) y Control e Higiene (19) ya se leen, el resto son escaneos u OCR sucio ya registrados. Nada que hacer.
+- UTN: sus páginas arman los documentos con JavaScript (`web-oferta.php?doc_id_carreras=`). `planes_documentos` ahora toma el "Plan de estudio" PDF de ese JSON (`_documento_utn`) y lo lee con `plan_utn` (Tecnicaturas Superiores: filas numeradas bajo "Primer Año"; un nombre partido rechaza la hoja). Probé 9 PDF de las 11 páginas del sondeo: solo TS en Producción Textil (30) sale limpio; Automotriz y otras traen el nombre partido o cada una su formato (Contabilidad por cuatrimestre, Org. Industrial por nivel, escaneos). Prueba en `tests/test_planes_utn.py`; tests 1032 OK.
+- UTN no está en la base del scraper ni en `carreras_de_guias` (0 carreras): no hay nada que cargar aquí; el lector queda listo para correrlo donde esté la base de producción. Nada escrito en datos.
+- Siguiente: UNL `plan_en_otra_pagina` (14), UGD (13), UNLP `plan_en_pagina` (11); UTN en la Mac (Producción Textil).
