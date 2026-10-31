@@ -1887,3 +1887,8 @@
 - Arquitectura y Urbanismo: la pestaña "Plan de Estudios" trae el cuadro como imagen (texto solo describe ciclos/áreas); queda como escaneado, solo por `planes_manuales` con cotejo literal.
 - Psicología: la página no tiene pestaña de plan. Indumentaria, Videojuegos, Software, Emprendimientos, Medicina, etc.: sin revisar aún.
 - Siguiente: revisar Indumentaria/Videojuegos/Software de UMendoza, o pasar a UNLP (`plan_en_pagina`, 33).
+
+## 2026-10-31 (341) — UGD: 13 planes cargados (553 materias) con el lector nuevo `plan_ugd`
+- La página de cada carrera (`ugd.edu.ar/es/grado/...`) enmarca en un iframe su landing (`/landing-carreras/<carrera>/`), con una columna por año y un bloque por cuatrimestre. `planes_documentos` ahora sigue ese marco (`_pagina_html_del_plan`) y `plan_ugd` lo lee; deja afuera "Optativa I..." y el bloque "Materias Optativas" (opciones, no el plan). El lector genérico cortaba Nutrición 4.º (7 materias, no 4); por eso uno propio. Prueba en `tests/test_planes_upe.py`.
+- `planes_documentos UGD --apply` (13 carreras: Abogacía 40, Corretaje 42, Arquitectura 38, Contador 44, Comercio Int. 47, Kinesiología 54, Informática 57, Ed. Física 44, Nutrición 39, Psicopedagogía 38, Administración 39, Marketing 40, Artes Audiovisuales 31), `verificar_catalogo UGD`, exportación con `Archivo:`. Tests: 1002 OK. Listo para cargar a producción (UGD, lote de 1).
+- Siguiente: UNSE (`plan_en_otra_pagina`, 13), UDA/UDC/UCongreso (`plan_en_pagina`), UCCuyo/UADER (`js`).

@@ -142,6 +142,8 @@ _PLANES_EN_LA_PAGINA = (("ungs.edu.ar", planes_sitios.plan_ungs), ("unl.edu.ar",
                         ("filo.unt.edu.ar", planes_sitios.plan_filo_unt_pagina),
                         # UNCA Agrarias: one page, a window per career.
                         ("agrarias.unca.edu.ar", planes_sitios.plan_agrarias_unca),
+                        # The UGD's career landing pages, a column per year.
+                        ("ugd.edu.ar", planes_sitios.plan_ugd),
                         # The UMendoza's "Plan de estudio" tab.
                         ("um.edu.ar", planes_sitios.plan_umendoza_pagina),
                         ("atlantida.edu.ar", planes_sitios.plan_upso),
@@ -464,6 +466,22 @@ def _documento_por_su_enlace(html: str, url: str, host: str) -> str | None:
 # Sites whose career page links a "Materias" page before its plan page (UNLP
 # Agrarias): the plan page is the one whose address says so.
 _PAGINA_DEL_PLAN_POR_SU_DIRECCION = (("agro.unlp.edu.ar", re.compile(r"/planes-de-estudio/?$")),)
+
+
+# Sites whose career page links, or frames, a landing page that carries the
+# plan (UGD's "<iframe src=.../landing-carreras/contador-publico/>"): the plan
+# page is the one whose address says so.
+_PAGINA_DEL_PLAN_HTML = (("ugd.edu.ar", re.compile(r"/landing-carreras/[\w-]+/?$")),)
+
+
+def _pagina_html_del_plan(html: str, url: str, host: str) -> str | None:
+    for dominio, patron in _PAGINA_DEL_PLAN_HTML:
+        if host.endswith(dominio):
+            soup = BeautifulSoup(html or "", "html.parser")
+            direcciones = [a["href"] for a in soup.find_all("a", href=True)] + [
+                f["src"] for f in soup.find_all("iframe", src=True)]
+            return next((urljoin(url, d) for d in direcciones if patron.search(d)), None)
+    return None
 
 
 def _pagina_del_plan_por_su_direccion(html: str, url: str, host: str) -> str | None:
@@ -800,7 +818,7 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
                         nuevo = otro
                         break
                     time.sleep(PAUSA)
-            nuevo = nuevo or _enlace_al_plan(html, url, dominios)
+            nuevo = nuevo or _pagina_html_del_plan(html, url, host) or _enlace_al_plan(html, url, dominios)
             if nuevo:
                 html_del_plan = visitante.get(nuevo)
                 time.sleep(PAUSA)

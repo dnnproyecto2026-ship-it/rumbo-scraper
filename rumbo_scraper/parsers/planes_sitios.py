@@ -5273,6 +5273,32 @@ def plan_upe_de(cajas: str, reglas: dict[int, list[tuple[float, float, float]]])
     return desde_el_primero(materias)
 
 
+def plan_ugd(html: str) -> list[tuple[str, int]]:
+    """The UGD's career landing pages ("landing-carreras/<carrera>"): a column
+    per year (".anio-header", "1º Año"), a block per term in it with the
+    subjects as list items, an annual one repeated in both terms and marked
+    "(Anual)". The placeholders "Optativa I" and the block "Materias
+    Optativas" (the options on offer) are not subjects of the plan."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    materias: list[tuple[str, int]] = []
+    for columna in soup.select(".anio-col"):
+        encabezado = columna.select_one(".anio-header")
+        anio = anio_de(encabezado.get_text(" ")) if encabezado else None
+        if anio is None:
+            return []
+        for bloque in columna.select(".cuatri-bloque"):
+            etiqueta = bloque.select_one(".cuatri-label")
+            if not etiqueta or not re.search(r"(?i)cuatrimestre", etiqueta.get_text(" ")):
+                continue
+            for item in bloque.find_all("li"):
+                for marca in item.find_all("em"):
+                    marca.decompose()
+                nombre = clean_text(item.get_text(" "))
+                if nombre and not re.match(r"(?i)optativas?\b", nombre):
+                    _agregar(materias, nombre, anio)
+    return desde_el_primero(materias)
+
+
 def plan_umendoza_pagina(html: str) -> list[tuple[str, int]]:
     """The UMendoza's career pages: the "Plan de estudio" tab, a heading per
     year ("1er Año", "2do Año") over a paragraph of its subjects, one a line,

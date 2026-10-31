@@ -557,3 +557,33 @@ class PlanUnvime(unittest.TestCase):
                 '<button class="e-n-tab-title"><span>1° Año</span></button></div>'
                 '<div class="e-n-tabs-content"><div><p>Cálculo I.</p></div><div><p>Otra</p></div></div></div>')
         self.assertEqual(plan_unvime(html), [])
+
+
+class PlanUgdTest(unittest.TestCase):
+    def test_columna_por_anio_y_cuatrimestres(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_ugd
+
+        html = """
+        <div class="anio-col"><div class="anio-header">1º Año</div>
+          <div class="cuatri-bloque"><div class="cuatri-label">Primer cuatrimestre</div>
+            <ul><li>Contabilidad I</li><li>Estadística <em>(Anual)</em></li></ul></div></div>
+        <div class="anio-col"><div class="anio-header">2º Año</div>
+          <div class="cuatri-bloque"><div class="cuatri-label">Primer cuatrimestre</div>
+            <ul><li>Práctica Clínica</li><li>Optativa I</li></ul></div>
+          <div class="cuatri-bloque"><div class="cuatri-label">Segundo cuatrimestre</div>
+            <ul><li>Estadística <em>(Anual)</em></li><li>Dietoterapia II</li></ul></div>
+          <div class="cuatri-bloque"><div class="cuatri-label">Materias Optativas</div>
+            <ul><li>Nutrición Deportiva</li></ul></div></div>
+        """
+        self.assertEqual(plan_ugd(html), [
+            ("Contabilidad I", 1), ("Estadística", 1), ("Práctica Clínica", 2),
+            ("Estadística", 2), ("Dietoterapia II", 2)])
+
+    def test_la_pagina_de_la_carrera_enmarca_su_landing(self):
+        from rumbo_scraper.database.planes_documentos import _pagina_html_del_plan
+
+        html = '<iframe src="https://www.googletagmanager.com/ns.html"></iframe>' \
+               '<iframe src="https://ugd.edu.ar/landing-carreras/contador-publico/"></iframe>'
+        self.assertEqual(_pagina_html_del_plan(html, "https://ugd.edu.ar/es/grado/contador", "ugd.edu.ar"),
+                         "https://ugd.edu.ar/landing-carreras/contador-publico/")
+        self.assertIsNone(_pagina_html_del_plan(html, "https://otra.edu.ar/x", "otra.edu.ar"))
