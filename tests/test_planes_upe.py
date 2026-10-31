@@ -587,3 +587,17 @@ class PlanUgdTest(unittest.TestCase):
         self.assertEqual(_pagina_html_del_plan(html, "https://ugd.edu.ar/es/grado/contador", "ugd.edu.ar"),
                          "https://ugd.edu.ar/landing-carreras/contador-publico/")
         self.assertIsNone(_pagina_html_del_plan(html, "https://otra.edu.ar/x", "otra.edu.ar"))
+
+
+class PlanFhuUnseIntercultural(unittest.TestCase):
+    def test_solo_el_primer_ciclo(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_fhu_unse_intercultural
+
+        html = """<div><p>Asignaturas</p><p>Primer Ciclo:</p><p>Tecnicatura Superior en Educación Intercultural Bilingüe</p>
+<p>Primer año</p><p>Gramática Castellana</p><p>Antropología</p>
+<p>Segundo año</p><p>Antropología de la Educación</p><p>Asignatura Electiva I</p>
+<p>Tercer año</p><p>Práctica Profesional</p><p>Título: Técnico/a Superior</p>
+<p>Segundo Ciclo – Licenciatura</p><p>Cuarto año</p><p>Etnografía Educativa</p></div>"""
+        self.assertEqual(plan_fhu_unse_intercultural(html), [
+            ("Gramática Castellana", 1), ("Antropología", 1), ("Antropología de la Educación", 2),
+            ("Práctica Profesional", 3)])

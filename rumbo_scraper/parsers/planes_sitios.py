@@ -5348,6 +5348,36 @@ def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_fhu_unse_intercultural(html: str) -> list[tuple[str, int]]:
+    """UNSE Humanidades' Tecnicatura Superior en Educación Intercultural
+    Bilingüe: its "Primer Ciclo" (three years, one line per subject) up to its
+    "Título:" line; the Licenciatura's cycle that follows is another career's.
+    The general reader drops names of this page (a lecture hall's "Antropología
+    de la Educación" is a subject here), so the lines are taken as they are,
+    the electives (opciones, no materias) left out."""
+    lineas = BeautifulSoup(html or "", "html.parser").get_text("\n", strip=True).splitlines()
+    materias: list[tuple[str, int]] = []
+    anio = 0
+    dentro = False
+    for linea in lineas:
+        if re.fullmatch(r"(?i)primer ciclo:?", linea):
+            dentro = True
+            continue
+        if not dentro:
+            continue
+        if re.match(r"(?i)t[ií]tulo:", linea):
+            break
+        de_anio = re.fullmatch(r"(?i)(primer|segundo|tercer)\s+a[ñn]o", linea)
+        if de_anio:
+            anio = ["primer", "segundo", "tercer"].index(de_anio.group(1).lower()) + 1
+            continue
+        # (The cycle's name, under its heading, is not a subject.)
+        if not anio or re.match(r"(?i)tecnicatura\b", linea) or re.match(r"(?i)asignatura electiva", linea):
+            continue
+        _agregar(materias, linea, anio)
+    return materias
+
+
 _ANIO_AGRO_UBA = re.compile(r"(?i)\b(primer|segundo|tercer|cuarto|quinto|sexto)\s+año\b")
 
 
