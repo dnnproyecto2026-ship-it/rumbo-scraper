@@ -2242,3 +2242,8 @@
 - `planes_documentos UNLu` (vista previa) dio Lic. (40) y Prof. (39) en Ciencias de la Educación, pero el PDF numera por cuatrimestre y trae tres orientaciones alternativas; el lector las junta en el 5.º año (19 y 17 materias). Plan mezclado: no se carga. Ambas en `relevamiento/planes_sin_cargar.json` con motivo. Nada escrito en la base.
 - Pendiente UNLu: Eduini, Historia, Física, Geografía, Matemática, Prof. Adultos (`pdf_con_texto`, sin lector que dé plan); Biología (escaneado).
 - Siguiente: UNC FCQ Ord. 5/2014 y Artes Visuales; UCSE carreras faltantes en la base.
+
+## 2026-10-31 (403) — UCSE sin nada más para los lectores; UNComa Planificación Ambiental registrada sin plan
+- `carreras_de_guias UCSE` (59 iguales, 0 nuevas) y `planes_documentos UCSE` (0 planes): lo que la bitácora 400 daba por "faltante en la base" ya existe; sin lector general para el resto.
+- UNComa Tec. en Planificación Ambiental (Ord. 1054/13): el PDF es imagen salvo la primera página; registrada en `relevamiento/planes_sin_cargar.json`. Nada escrito en la base. (Descargué el PDF con curl solo para mirarlo; no se usó como fuente de datos.)
+- Siguiente: UNComa Acuicultura, Producción Pesquera, Desarrollo Web, Admin. Pública, Software Libre (ordenanzas `pdf_con_texto`); UNC FCQ Ord. 5/2014.

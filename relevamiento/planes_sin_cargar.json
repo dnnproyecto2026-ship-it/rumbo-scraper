@@ -2849,5 +2849,15 @@
    "https://www.unlu.edu.ar/doc/carg-prof-educacion.pdf"
   ],
   "revisado": "2026-10-31"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Tecnicatura en Planificación Ambiental",
+  "carrera_id": "2556225f-9de8-4428-a22a-6eb547d808ab",
+  "motivo": "La Ordenanza 1054/13 tiene texto solo en la primera página (43 renglones); el Anexo con el plan son 16 páginas de imagen sin texto. No hay nombres que cotejar: no se carga.",
+  "documentos": [
+   "https://uncoma.edu.ar/wp-content/uploads/2022/09/ord_1054_2013_23.pdf"
+  ],
+  "revisado": "2026-10-31"
  }
 ]
