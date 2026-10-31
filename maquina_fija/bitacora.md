@@ -1863,3 +1863,8 @@
 - Folleto PDF con texto (3 años: 7/9/8; sin la Optativa: Complementación de Aprendizajes). Hoja `data/planes_ucse_agroecologicas.csv`, cotejo literal OK (24), `--apply`, exportar → `verificar_catalogo UCSE` (+24 verificadas) → exportar, con `Archivo:`. Listo para cargar a producción (UCSE, lote de 1).
 - Prof. Universitario en Comunicación Social: el PDF trae el plan como imagen/vectores (sin texto); queda para el lector OCR o cotejo por OCR, no se cargó nada.
 - Siguiente: UCSE Comercio Exterior, Gestión de la Seguridad, Admin. Empresas Turísticas (con texto) y Diseño de Interiores.
+
+## 2026-10-31 (336) — UCSE Lic. en Gestión de la Seguridad cargada por `planes_manuales` (16 materias); Comercio Exterior pendiente
+- Folleto PDF con texto, ciclo de complementación (2 años: 8/8). Hoja `data/planes_ucse_seguridad.csv`, cotejo literal OK (16), `--apply`, exportar → `verificar_catalogo UCSE` → exportar, con `Archivo:`. Listo para cargar a producción (UCSE, lote de 1).
+- Lic. en Comercio Exterior: hoja `data/planes_ucse_comercio_exterior.csv` (31 materias, 4 años) rechazada por el cotejo: la extracción del verificador intercala la columna derecha del folleto en 2 nombres partidos en dos renglones ("Operadores del Comercio Internacional y la / Negociación", "Operaciones Bancarias y Financieras del / Comercio Exterior"). No se cargó. Pendiente: que el verificador lea el PDF sin intercalar columnas (pdftotext modo normal) o cotejo por dos personas.
+- Siguiente: UCSE Admin. Empresas Turísticas y Diseño de Interiores (con texto).

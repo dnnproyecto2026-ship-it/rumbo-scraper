@@ -1,0 +1,17 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UCSE;Licenciatura en Gestión de la Seguridad;2;;;http://www.ucse.edu.ar/wp-content/uploads/2022/03/Lic.-Gestion-de-la-Seguridad.pdf;"1 | Políticas Públicas en Seguridad
+1 | Metodología de la Investigación
+1 | Organización y Gestión
+1 | Seguridad Privada y Corporativa
+1 | Sistemas de Seguridad Comparadas
+1 | Planificación Estratégica
+1 | Gestión de la Seguridad
+1 | Servicio Comunitario
+2 | Trabajo Final Integrador
+2 | Análisis de Riesgos
+2 | Legislación de la Seguridad
+2 | Seguridad Ambiental
+2 | Delitos Informáticos
+2 | Grupos y Liderazgo
+2 | Toma de Decisiones
+2 | Deontología Profesional";IA operador máquina fija (cotejo literal);;Folleto del plan (PDF con texto), ciclo de complementación curricular, 2 años: 8/8.;Universidad Católica de Santiago del Estero;7825f980-ead9-4983-9b42-f8a13e022e07
