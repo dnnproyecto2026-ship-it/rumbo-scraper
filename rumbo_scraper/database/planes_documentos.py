@@ -130,7 +130,7 @@ _PLANES_EN_LA_PAGINA = (("ungs.edu.ar", planes_sitios.plan_ungs), ("unl.edu.ar",
                         ("fhumyar.unr.edu.ar", planes_sitios.plan_texto_por_anio),
                         ("fveter.unr.edu.ar", planes_sitios.plan_por_codigo),
                         ("umaza.edu.ar", planes_sitios.plan_titulo_y_lista),
-                        ("21.edu.ar", planes_sitios.plan_ucalp), ("udemm.edu.ar", planes_sitios.plan_ucalp),
+                        ("21.edu.ar", planes_sitios.plan_siglo21), ("udemm.edu.ar", planes_sitios.plan_ucalp),
                         # (After the general ones: theirs ran on into USI's "Contenidos
                         # Mínimos" and UdeMM's electives.)
                         ("usi.edu.ar", planes_sitios.plan_anios_y_renglones),

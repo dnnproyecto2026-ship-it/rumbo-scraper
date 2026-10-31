@@ -1039,6 +1039,47 @@ def plan_unvm(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(_plan_unvm(html))
 
 
+def _plan_siglo21(html: str) -> list[tuple[str, int]]:
+    """Siglo 21, two layouts: a tab per year ("1° año", then "Extras") with a
+    panel per tab, or a heading per year ("Primer año") under "Conocé nuestro
+    plan de estudio". Either way the terms' subjects are bullets, and the
+    extras ("Práctica Solidaria", "Materias electivas") are not subjects.
+    A page that lists a subject twice (Psicología's orientations) is not one
+    plan: nothing."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    materias: list[tuple[str, int]] = []
+    listadas: list[str] = []
+
+    def leer(li: Tag, anio: int) -> None:
+        listadas.append(comparison_key(_texto(li)))
+        # (Where a plan lists it, in a term or at the end, it is the extras' practice.)
+        if not re.match(r"(?i)pr[áa]ctica solidaria\.?$", _texto(li)):
+            _agregar(materias, _texto(li), anio)
+
+    pestanias = [_texto(boton) for boton in soup.select(".study-plan__tab")]
+    if pestanias:
+        for pestania, panel in zip(pestanias, soup.select(".study-plan__panel")):
+            anio = anio_de(pestania)
+            for li in (panel.select(".study-plan__content li") if anio else []):
+                leer(li, anio)
+    else:
+        titulo = next((h for h in soup.find_all("h2") if "plan de estudio" in _texto(h).lower()), None)
+        anio = None
+        for elemento in (titulo.find_all_next(["h2", "h3", "h4", "h5", "h6", "li"]) if titulo else []):
+            if elemento.name == "li":
+                if anio:
+                    leer(elemento, anio)
+            elif elemento.name == "h6" and anio_de(_texto(elemento)):
+                anio = anio_de(_texto(elemento))
+            else:
+                break
+    return materias if len(listadas) == len(set(listadas)) else []
+
+
+def plan_siglo21(html: str) -> list[tuple[str, int]]:
+    return desde_el_primero(_plan_siglo21(html))
+
+
 def _plan_ucalp(html: str) -> list[tuple[str, int]]:
     """UCALP, two layouts: its plan pages (/plan-de-estudio/<slug>/), a fold
     per year ("1er. Año") with each subject in a bullet's span; or a career

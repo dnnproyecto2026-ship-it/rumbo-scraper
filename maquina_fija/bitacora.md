@@ -1959,3 +1959,10 @@
 ## 2026-10-31 (354) — UNNE: vista previa dio 1 plan (Lic. en Ciencias Biológicas); NO cargada
 - `planes_documentos UNNE` (vista previa): único plan Biológicas (44 materias, `exa.unne.edu.ar/r/?page_id=8367`). En 4.º y 5.º el lector junta las materias de las orientaciones (Botánica, Ecología, Genética, Paleontología, Zoología) y repite Ecología Vegetal/Ecología Animal en años distintos. Orientaciones mezcladas: no se aplicó, nada escrito en la base.
 - Siguiente: lector que separe el tronco común (1.º–3.º y 4.º común) de las orientaciones, o UNNE `pdf_con_texto` de Arq. (Diseño Industrial) / Agronomía; UNLPam `ing.unlpam.edu.ar`; UCCuyo (`js`).
+
+## 2026-10-31 (355) — Siglo 21: 11 planes (521 materias) cargados en la base con `plan_siglo21`
+- Lector propio para las páginas de 21.edu.ar (pestaña/panel por año o encabezado por año; las "Materias adicionales" y la "Práctica Solidaria" no son materias; una página con materias repetidas no es un plan). Antes ganaba el lector de UCALP, que metía "Práctica Solidaria" como materia de 4.º. Prueba en `tests/test_plan_siglo21.py`; tests 1011 OK.
+- Cotejo: todos los nombres de las 11 carreras aparecen literal en la página oficial. `--apply`, `verificar_catalogo "Siglo 21"` (materias 2124/2124), exportado con `Archivo:`. Listo para cargar a producción (Siglo 21, lote de 1).
+- Sin cargar: Psicología (materias repetidas entre orientaciones), Psicopedagogía e Higiene/Seguridad (la lectura no pasa el chequeo de plan entero o repite "Grupo y Liderazgo"), Medicina e Informática (sin plan en la página). Revisar de a una.
+- Nota: `planes_documentos` recibe las universidades como argumentos separados por espacio, no por coma ("UCALP,Siglo 21" no encuentra nada).
+- Siguiente: UCALP `plan_en_pagina` (Diseño Visual, Economía, Seguridad, Arquitectura) y UCASAL.
