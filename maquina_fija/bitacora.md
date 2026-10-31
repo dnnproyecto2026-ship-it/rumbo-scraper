@@ -2214,3 +2214,10 @@
 - El plan es la Res. CS 418/2024 (enlace en la página de la carrera). Año tomado de la columna AÑO de la tabla por cuatrimestres (5 cuatrimestres, 3 años). Hoja `data/planes_manuales_unlpam_agro3.csv`; `planes_manuales` cotejó las 22 contra el PDF. `verificar_catalogo UNLPam` y `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UNLPam, lote de 1, junto con 393–396).
 - Pendiente: Lic. en Administración de Negocios Agropecuarios (la página no enlaza el plan; solo dice "ver los tres primeros años", que son los de la TUAA) y las duraciones de las carreras cargadas por planes_manuales.
 - Siguiente: LANA (buscar su resolución en actosresolutivos), UNLPam Analista Programador (duración), Eco (caída); UNER Transporte; guía UPC.
+
+## 2026-10-31 (398) — UNLPam LANA y UNL Software Libre: registradas sin plan, nada cargado
+- UNLPam Agro, Lic. en Administración de Negocios Agropecuarios: la página no enlaza el plan (solo PDF de alcances y calendarios); sin resolución del plan completo para cotejar. Registrada en `relevamiento/planes_sin_cargar.json`.
+- UNL Tec. Univ. en Software Libre (PDF con texto): primer ciclo común de 10 materias, pero el segundo ciclo son tres trayectos alternativos más optativas; no hay lista única por año. Cargar solo el primer ciclo dejaría un plan incompleto: registrada, no cargada.
+- Con esto UNL queda sin ofertas `pdf_con_texto` pendientes y LANA cerrada con motivo. Tests: 1029 OK.
+- Aviso operativo: `python -I` ignora PYTHONPATH; para scripts fuera del repo usar `PYTHONPATH=. .venv/bin/python /tmp/...` desde el repo.
+- Siguiente: UNComa `pdf_con_texto` (12), UCH (11), UCSE (9); UNLPam Analista Programador (duración).

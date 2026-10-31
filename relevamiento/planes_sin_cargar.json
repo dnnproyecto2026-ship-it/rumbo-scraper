@@ -2789,5 +2789,25 @@
    "https://humanas.unvm.edu.ar/carreras/arte/diseno-y-produccion-audiovisual/"
   ],
   "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNL",
+  "carrera": "Tecnicatura Universitaria en Software Libre",
+  "carrera_id": "",
+  "motivo": "El plan oficial tiene un primer ciclo común (10 materias, años 1-2) y un segundo ciclo con tres trayectos alternativos (I, II, III) cuyas materias se eligen entre sí y con optativas; no hay una lista única de materias por año, y cargar solo el primer ciclo dejaría un plan incompleto.",
+  "documentos": [
+   "https://www.unl.edu.ar/wp-content/uploads/2018/05/Tecnicatura_Universitaria_en_Software_Libre_Distancia.pdf"
+  ],
+  "revisado": "2026-10-31"
+ },
+ {
+  "universidad": "UNLPam",
+  "carrera": "Licenciatura en Administración de Negocios Agropecuarios",
+  "carrera_id": "",
+  "motivo": "La página de la carrera no enlaza el plan de estudios (solo el PDF de alcances del título y calendarios); dice que los tres primeros años son los de la Tecnicatura Universitaria en Administración Agropecuaria, sin resolución del plan completo. Sin documento oficial para cotejar cada materia.",
+  "documentos": [
+   "https://www.agro.unlpam.edu.ar/index.php/carreras/licenciatura-en-administracion-de-negocios-agropecuarios"
+  ],
+  "revisado": "2026-10-31"
  }
 ]
