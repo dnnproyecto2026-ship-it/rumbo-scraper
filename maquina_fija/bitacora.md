@@ -1904,3 +1904,9 @@
 - Lic. en Calidad, Medio Ambiente e Higiene y Seguridad: el lector general trae basura ("Asignaturas Anuales", "Talleres", un mail) y "Pasantías Clínicas Esenciales (1)" parece error de plantilla de la página: no se carga. Contador, Administración y Economía: sin revisar aún.
 - UDC: `carreras_de_guias` trae 0 carreras (guía vacía); Enfermería y Acompañamiento Terapéutico siguen sin plan, reintentar.
 - Siguiente: UCongreso (11 sin plan) y las 3 de UDA sin revisar (Contador, Administración, Economía).
+
+## 2026-10-31 (344) — UCongreso: 8 planes (184 materias) cargados en la base; faltaba la duración
+- El lector `plan_ucongreso` ya existía y funcionaba (35/25/27 materias en Locución/Enfermería/Audiovisual); `planes_documentos` daba 0 porque 37 carreras no tenían duración y las tecnicaturas de 3 años no pasan el chequeo "sin duración, un grado llega a 4 años". `completar_duraciones UCongreso` (vista previa → `--apply`) puso 37 duraciones leídas de la página; Energías Renovables corregida a mano a 2,5 (la página dice "2 años y 6 meses"; el lector general daba 2).
+- `planes_documentos UCongreso --apply`: Enfermería (25), Inversiones y Mercados de Capitales (20), Acompañante Terapéutico (21), Laboratorio de Análisis Clínicos (20), Locución (35), Prof. Universitario para Profesionales (16), Dirección y Producción Audiovisual (27), Preparación Física y Entrenamiento Deportivo (20). Cotejo literal de cada nombre contra la página oficial: OK. Listo para cargar a producción (UCongreso, lote de 1; las duraciones también).
+- Sin cargar, con motivo: Ciencias de la Educación (4.º año por orientación, 3 pestañas), Relaciones Internacionales y Energías Renovables (el lector no las dio como plan entero; sin revisar).
+- Siguiente: UDC (guía vacía, reintentar), UDA Contador/Administración/Economía, luego UCCuyo/UADER (`js`).
