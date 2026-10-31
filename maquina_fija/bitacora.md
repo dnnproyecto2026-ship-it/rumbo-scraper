@@ -1936,3 +1936,8 @@
 - Vista previa de `planes_documentos` sobre UNM/UNDAV/UNJu/UNLaM/UNPAZ/UNAJ: solo UNPAZ dio planes (los otros 0; UCASAL y Austral también 0, ya registrados). Cotejadas las 83 materias contra los PDF oficiales (`unpaz.edu.ar/sites/default/files/inline-files/...`): todas están; las que no coincidían son nombres en dos líneas o ligadura "ﬁ".
 - `--apply`, `verificar_catalogo UNPAZ` (materias 175/184), exportado con `Archivo:`. Listo para cargar a producción (UNPAZ, lote de 1).
 - Siguiente: UNLP/UNR/UNNE `plan_en_pagina` o UCCuyo (`js`).
+
+## 2026-10-31 (350) — UNCuyo inaccesible desde esta máquina; UNLP sin resultado
+- `www.uncuyo.edu.ar` rechaza la conexión al puerto 443 (curl: "Couldn't connect"; el DNS resuelve, el resto de internet anda). Es caída o bloqueo de IP: no se evade. `planes_documentos UNCuyo` dio 0 planes por eso, no porque no haya plan. Reintentar otro día.
+- `planes_documentos UNLP` (vista previa) terminó sin línea final: el proceso de Playwright murió con EPIPE. No se cargó nada. Reintentar sola, en segundo plano, sin `| tail`.
+- Siguiente: UNLP de nuevo, luego UNR/UNNE `plan_en_pagina` o UCCuyo (`js`).
