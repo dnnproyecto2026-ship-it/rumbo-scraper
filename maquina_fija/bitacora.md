@@ -2262,3 +2262,8 @@
 - UGD: las 13 `plan_en_otra_pagina` del sondeo son stale; el ciclo 341 ya cargó sus 13 planes (553 materias) con `plan_ugd`. Nada que hacer.
 - UNLP `plan_en_pagina` (11): 10 son Bellas Artes (ya vistas en ciclos 86 y 392: listas compartidas, planes en PNG, orientaciones mezcladas) y 1 Inchausti TUPA. `planes_documentos UNLP` (vista previa) se cortó por tiempo con error de Playwright (EPIPE) antes de dar planes; no se cargó nada.
 - Siguiente: UNLP Inchausti TUPA con lector propio; UNT `plan_en_pagina` (10); UNCuyo si vuelve a conectar.
+
+## 2026-10-31 (407) — UADER Prof. Educación Física: 47 materias cargadas con lector nuevo
+- El anexo de la RM 3478/22 (Drive de `ingresantes.uader.edu.ar/node/113`) trae el código en dos renglones ("31310" / "1") y los nombres centrados: `plan_dngu` no lo tomaba. Lector nuevo `plan_dngu_codigo` (sobre las palabras del PDF: reparte los renglones por fila según el centro de su código; el 4.º dígito del código debe coincidir con el año); prueba en `tests/test_plan_dngu_codigo.py`; tests 1034 OK.
+- `planes_documentos UADER --apply`: Prof. en Educación Física (47: 12/12/13/10), cotejadas con el PDF oficial una por una. `verificar_catalogo UADER` y `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UADER, lote de 1).
+- Siguiente: otros `js` de UADER cuyo Drive sea una RM con el mismo formato (nodes 67, 72, 73, 74…); UNLP Inchausti TUPA.

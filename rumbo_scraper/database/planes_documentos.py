@@ -587,7 +587,12 @@ def _leer(archivo: Path, carrera: str = "") -> list[tuple[str, int | None]]:
                                text=True, timeout=60).stdout
     except Exception:
         texto = ""
+    # (Its rows can start with a five-digit code split over two lines, "31310" / "1".)
     if "DNGU" in texto and "ASIGNATURA" in texto:
+        if len(re.findall(r"(?m)^\s*\d{5}\s*$", texto)) >= 8:
+            leidas = [m for m in planes_sitios.plan_dngu_codigo_pdf(str(archivo)) if not _FUERA_DEL_PLAN.search(m[0])]
+            if leidas:
+                return leidas
         return [m for m in planes_sitios.plan_dngu(texto) if not _FUERA_DEL_PLAN.search(m[0])]
     # UADER's Ciencias de la Gestión documents (on Drive): a row per subject
     # under its six-digit code ("202101"), the tecnicatura and its

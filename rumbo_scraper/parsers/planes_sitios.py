@@ -1742,6 +1742,129 @@ def plan_dngu(texto_con_columnas: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+_REGIMEN_DNGU = re.compile(r"(?i)^(?:cuatrimestral|anual|bimestral|trimestral|semestral|mensual)$")
+
+
+def plan_dngu_codigo(paginas: list[list[dict]]) -> list[tuple[str, int]]:
+    """The Ministry annex whose rows start with a five-digit code split over
+    two lines ("31310" above, the last digit "1" below), UADER's
+    Educación Física: ``paginas`` are the pages' words (``text``, ``x0``,
+    ``x1``, ``top``). Every cell is centred on its row, so the row's centre
+    is the middle of its code's two lines and its name has as many lines
+    above that centre as below it (a line on it, if odd): the lines are
+    dealt out row by row on that count, the above ones being what the
+    previous row left. A row whose digit is on the next page takes that
+    page's first line beside the digit. The code's fourth digit is the year
+    and must agree with the heading ("PRIMER AÑO"); a plan where it does not,
+    or where the lines do not come out even, is not read."""
+    filas: list[dict] = []
+    anio = None
+    for palabras in paginas:
+        encabezado = next((w for w in palabras if w["text"].upper() == "REGIMEN"), None)
+        if not encabezado:
+            continue
+        fondo = max((w["top"] for w in palabras if w["text"] in ("SEMANAL", "TOTAL") and w["top"] < encabezado["top"] + 30),
+                     default=encabezado["top"])
+        palabras = [w for w in palabras if w["top"] > fondo + 3]
+        fin = next((w["top"] for w in palabras if w["text"].upper() == "OTROS"), None)
+        if fin is not None:
+            palabras = [w for w in palabras if w["top"] < fin - 2]
+        regimenes = [w["x0"] for w in palabras if _REGIMEN_DNGU.match(w["text"]) and w["x0"] > encabezado["x0"] - 20]
+        if not regimenes:
+            continue
+        # (The most common left edge: a regimen glued to its name starts earlier.)
+        columna = Counter(round(x) for x in regimenes).most_common(1)[0][0] + 1
+        codigos = sorted((w for w in palabras if re.fullmatch(r"\d{5}", w["text"]) and w["x0"] < 135), key=lambda w: w["top"])
+        digitos = sorted((w for w in palabras if re.fullmatch(r"\d", w["text"]) and w["x1"] < 135), key=lambda w: w["top"])
+        agrupadas: dict[float, list[dict]] = {}
+        for w in sorted(palabras, key=lambda w: (w["top"], w["x0"])):
+            if w["x1"] > columna or (re.fullmatch(r"\d{5}|\d", w["text"]) and w["x0"] < 135):
+                continue
+            clave = next((k for k in agrupadas if abs(k - w["top"]) <= 3), w["top"])
+            agrupadas.setdefault(clave, []).append(w)
+        lineas: list[tuple[float, str]] = []
+        for y, ws in sorted(agrupadas.items()):
+            texto = " ".join(w["text"] for w in sorted(ws, key=lambda w: w["x0"]))
+            titulo = re.match(r"(?i)^(primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o$", texto)
+            lineas.append((y, f"@{_ORDINALES_UHIBA[titulo.group(1).lower()]}" if titulo else texto))
+        # The digit that opens the page ends the row the previous page left open.
+        primero = codigos[0]["top"] if codigos else float("inf")
+        for digito in [d for d in digitos if d["top"] < primero]:
+            resto = [l for l in lineas if abs(l[0] - digito["top"]) <= 3 and not l[1].startswith("@")]
+            if filas and filas[-1]["abierta"]:
+                filas[-1]["lineas"] += [t for _, t in resto]
+                filas[-1]["abierta"] = False
+            lineas = [l for l in lineas if l not in resto]
+        digitos = [d for d in digitos if d["top"] >= primero]
+        pagina: list[dict] = []
+        for numero, codigo in enumerate(codigos):
+            siguiente = codigos[numero + 1]["top"] if numero + 1 < len(codigos) else float("inf")
+            digito = next((d for d in digitos if codigo["top"] < d["top"] < siguiente), None)
+            pagina.append({"codigo": codigo["text"], "y": (codigo["top"] + digito["top"]) / 2 if digito else None,
+                           "abierta": digito is None, "lineas": []})
+        if any(f["abierta"] for f in pagina[:-1]):
+            return []
+        # Year headings and name lines, in the order they sit.
+        restantes = [l for l in lineas if not l[1].startswith("@")]
+        titulos = [(y, int(t[1:])) for y, t in lineas if t.startswith("@")]
+        posicion = 0
+        for fila in pagina:
+            if fila["abierta"]:
+                tomadas = restantes[posicion:]
+                posicion = len(restantes)
+            else:
+                # The page's first row sits at the top of its cell, its name
+                # on the code's own line.
+                if not posicion and restantes and abs(restantes[0][0] - float(codigos[0]["top"])) <= 3:
+                    fila["y"] = restantes[0][0]
+                antes = [l for l in restantes[posicion:] if l[0] < fila["y"] - 3]
+                en = [l for l in restantes[posicion + len(antes):] if abs(l[0] - fila["y"]) <= 3]
+                despues = restantes[posicion + len(antes) + len(en):][:len(antes)]
+                if len(en) > 1 or len(despues) < len(antes) or any(l[0] <= fila["y"] + 3 for l in despues):
+                    return []
+                tomadas = antes + en + despues
+                posicion += len(tomadas)
+            fila["lineas"] = [t for _, t in tomadas]
+            marca = [a for y, a in titulos if y < (fila["y"] if fila["y"] is not None else float("inf"))]
+            if fila["y"] is None:
+                marca = [a for _, a in titulos]
+            anio = marca[-1] if marca else anio
+            fila["anio"] = anio
+        if posicion != len(restantes):
+            return []
+        filas.extend(pagina)
+    materias: list[tuple[str, int]] = []
+    for fila in filas:
+        nombre = clean_text(" ".join(fila["lineas"]))
+        if not nombre or not fila["anio"] or int(fila["codigo"][3]) != fila["anio"]:
+            return []
+        _agregar(materias, nombre, fila["anio"])
+    return desde_el_primero(materias)
+
+
+def plan_dngu_codigo_pdf(ruta: str) -> list[tuple[str, int]]:
+    import pdfplumber
+
+    try:
+        with pdfplumber.open(ruta) as pdf:
+            paginas = [[{"text": w["text"], "x0": w["x0"], "x1": w["x1"], "top": w["top"]}
+                        for w in pagina.extract_words()] for pagina in pdf.pages]
+    except Exception:
+        return []
+    # Words the extraction glued: "31321PRÁCTICAS" (the code to the name's
+    # first word), "DIDÁCTICACuatrimestral" (the name to the regimen).
+    for palabras in paginas:
+        for w in list(palabras):
+            partir = re.match(r"^(\d{5})(\D.*)$", w["text"]) or re.match(
+                r"^(.+?)(Cuatrimestral|Anual|Bimestral|Trimestral|Semestral)$", w["text"])
+            if partir and w["text"] not in {"Cuatrimestral", "Anual"}:
+                ancho = (w["x1"] - w["x0"]) / len(w["text"])
+                corte = w["x0"] + ancho * len(partir.group(1))
+                palabras.append({"text": partir.group(2), "x0": corte, "x1": w["x1"], "top": w["top"]})
+                w["text"], w["x1"] = partir.group(1), corte
+    return plan_dngu_codigo(paginas)
+
+
 def plan_fcf_unam(html: str) -> list[tuple[str, int]]:
     """UNaM Forestales: a table whose rows go in pairs, the years' titles
     ("PRIMER AÑO", "SEGUNDO AÑO") over a cell per year, its subjects a list
