@@ -2118,3 +2118,9 @@
 - `--apply`, `verificar_catalogo UFLO` y `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UFLO, lote de 1). Sin cambios de código: no hay commit.
 - No cotejé UFLO al azar contra la página: el `curl` que probé no devolvió nada y no corresponde usarlo como fuente. Pendiente revisar con el visitante del repo antes de cargar a producción.
 - Siguiente: lector para UCALP, UCongreso, UDA y UDC (`plan_en_pagina`); revisar Ingeniería Ambiental de UFLO.
+
+## 2026-10-31 (381) — UCongreso/UCALP/UDA/UDC: sin carga
+- Corrección a la entrada 380: UCALP no es "sin lector"; ya tiene `plan_ucalp` y sus planes tomables están cargados (ciclo 356), por eso la vista previa dio 0. El sondeo está desactualizado en UCALP.
+- UCongreso Ciencias de la Educación (6 ofertas, `plan_en_pagina`): la página trae pestañas por año con las materias ("+ nombre" y las zonas), pero 4.º año viene en tres orientaciones (Instituciones, Tecnología, RRHH) y hay un 5.º de Profesorado en la misma página. Orientaciones juntas: no se carga. Un lector necesitaría separar pestaña por pestaña y decidir qué oferta lleva cada orientación; pendiente, sin lector escrito.
+- UDA y UDC: no se revisaron a fondo (0 planes en vista previa). Sin cambios de código ni commit.
+- Siguiente: UCongreso Locución (1 oferta, sin orientaciones, probable lector simple); UDA/UDC; cotejo al azar de UFLO con el visitante.
