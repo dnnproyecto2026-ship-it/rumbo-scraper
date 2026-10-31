@@ -109,3 +109,7 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 ## Actualización ciclo 375 (2026-10-31)
 - Listo para cargar a producción: UNNE (lote de 1) — Martillero Público y Corredor de Comercio (16). Se suma a Diseño Industrial (ciclo 374).
 - Próximo: UNNE Arquitectura/Agronomía/Industrial; UNaM. Nota: `sondeo_universidades.csv` está desactualizado (ofertas ya cargadas); filtrar por las que no tienen materias en la base.
+
+## Actualización ciclo 380 (2026-10-31)
+- Listo para cargar a producción: UFLO (lote de 1) — 14 planes, 549 materias, leídos de la página de cada carrera. Falta el cotejo al azar contra la página (bitácora 380). Ingeniería Ambiental quedó afuera (nombres pegados).
+- Próximo: UCALP, UCongreso, UDA, UDC (`plan_en_pagina`, sin lector).

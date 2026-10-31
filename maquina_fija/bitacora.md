@@ -2111,3 +2111,10 @@
 - UCC Ingeniería Mecánica NO cargable: la página agrupa las materias por área (Matemática, Materiales y Procesos…), sin año por materia. UCC Profesorado en Teología sí trae años (1.º–4.º, falta el 5.º en la página): pendiente, verificar por qué el lector no lo toma.
 - UAP Lic. en Comunicación: no salió en la vista previa (nombres de materias partidos en dos renglones); pendiente.
 - Siguiente: UFLO, UCALP, UCongreso, UDA, UDC (`plan_en_pagina`), con el mismo procedimiento.
+
+## 2026-10-31 (380) — UFLO: 14 planes (549 materias) cargados de la página de cada carrera
+- `planes_documentos` en vista previa: UFLO 15 planes (599 materias); UCALP, UCongreso, UDA y UDC 0 (ningún lector toma su página).
+- Se descartó Ingeniería Ambiental: un nombre con dos materias pegadas ("Práctica Profesional SupervisadaBiología Molecular y Celular") y "Práctica Profesional Supervisada" repetida en 2.º y 3.º. Queda pendiente con ese motivo. Las otras 14 no tienen nombres pegados.
+- `--apply`, `verificar_catalogo UFLO` y `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UFLO, lote de 1). Sin cambios de código: no hay commit.
+- No cotejé UFLO al azar contra la página: el `curl` que probé no devolvió nada y no corresponde usarlo como fuente. Pendiente revisar con el visitante del repo antes de cargar a producción.
+- Siguiente: lector para UCALP, UCongreso, UDA y UDC (`plan_en_pagina`); revisar Ingeniería Ambiental de UFLO.
