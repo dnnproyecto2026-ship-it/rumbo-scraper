@@ -2045,3 +2045,9 @@
 - Cotejo literal OK (18/18), `--apply`, `verificar_catalogo UNL` (materias 1553/1554), exportado con `Archivo:`. Listo para cargar a producción (UNL, lote de 1; junto con los demás UNL del día).
 - Pendiente UNL: Arquitectura, Software Libre (`pdf_con_texto`); Videojuegos escaneado; 2 `caida`; `plan_en_otra_pagina` (apuntan a la página de electivas).
 - Siguiente: UNL Arquitectura/Software Libre, UNC Bioquímica/Farmacia, UNComa Pesquera.
+
+## 2026-10-31 (369) — UNL: Arquitectura y Urbanismo (36 materias) cargada en la base por planes_manuales
+- Res. CS 702/25 (FADU, texto ordenado): las 36 asignaturas obligatorias traen "Ciclo - N.º Nivel" en su ficha (10 niveles); año = nivel/2 redondeado hacia arriba (1–2 = 1.º … 9–10 = 5.º). Sin electivas ni trayectos orientados (la caja curricular del Anexo V es imagen y no se usó). Hoja `data/planes_manuales_unl_arq.csv`, duración 5.
+- Cotejo literal OK (36/36), `--apply`, `verificar_catalogo UNL`, exportado con `Archivo:`. Listo para cargar a producción (UNL, lote de 1; junto con los demás UNL del día).
+- Pendiente UNL: Software Libre (`pdf_con_texto`); Videojuegos escaneado; 2 `caida`; `plan_en_otra_pagina` (página de electivas).
+- Siguiente: UNL Software Libre, UNC Bioquímica/Farmacia, UNComa Pesquera.
