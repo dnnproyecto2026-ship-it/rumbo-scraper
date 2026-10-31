@@ -1,24 +1,23 @@
 ﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id;estado;motivo
-UCSE;Tecnicatura Universitaria en Higiene y Seguridad en el Trabajo;3;;;https://www.ucse.edu.ar/wp-content/uploads/2020/07/tec-hig-seg.pdf;"1 | Seguridad en el trabajo I
-1 | Higiene en el trabajo I
-1 | Inglés
-1 | Administración de las organizaciones
-1 | Matemática
-1 | Informática
-1 | Teoría y técnicas de la comunicación
-1 | Química
-2 | Higiene en el trabajo II
-2 | Seguridad en el trabajo II
-2 | Legislación del trabajo
-2 | Ergonomía
-2 | Sociología de las organizaciones
-2 | Física aplicada
-2 | Sistemas de representación
-3 | Análisis de riesgos
-3 | Gestión de la higiene y seguridad laboral
-3 | Seguridad en el trabajo III
-3 | Responsabilidad Social
-3 | Higiene ambiental
-3 | Seguridad en el trabajo IV
-3 | Medicina del trabajo
-3 | Prácticum";IA operador máquina fija (cotejo literal);;Folleto del plan (PDF con texto), 3 años, 23 materias por año.;Universidad Católica de Santiago del Estero;85da5e18-e867-4bf0-8318-f862760cf0a5;aceptada;
+UCSE;Tecnicatura Universitaria en Diseño de Interiores y Equipamiento;3;;;https://www.ucse.edu.ar/wp-content/uploads/2020/07/tec-diseno-inter-equip.pdf;"1 | Diseño proyectual I
+1 | Morfología y composición I
+1 | Procesos proyectuales
+1 | Elementos de matemática y física
+1 | Gráfica digital
+1 | Ergonomía y espacio
+1 | Espacio y materialidad
+1 | Historia, sociedad y diseño I
+2 | Diseño proyectual II
+2 | Morfología y composición II
+2 | Muebles y estilos
+2 | Diseño y producción de equipamiento I
+2 | Historia, sociedad y diseño II
+2 | Psicología, ambiente y estilo
+2 | Responsabilidad social
+3 | Diseño proyectual III
+3 | Acondicionamiento y confort
+3 | Diseño y producción de equipamiento II
+3 | Diseño de jardines
+3 | Gestión, administración y marketing
+3 | Desarrollo y concreción de espacios interiores
+3 | Práctica profesional";IA operador máquina fija (cotejo literal);;"Folleto del plan (PDF con texto), 3 años, 22 materias; sin Optativa I y II (listas de opciones). Se corrige ""Eleméntos"" del folleto.";Universidad Católica de Santiago del Estero;21a7c03b-0437-46b0-9251-589451d2a2d2;aceptada;

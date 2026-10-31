@@ -1872,3 +1872,8 @@
 ## 2026-10-31 (337) — UCSE Tec. Univ. en Administración de Empresas Turísticas cargada por `planes_manuales` (21 materias, sin año)
 - Folleto PDF con texto, lista las materias por área sin año de cursada: cargadas sin año (3 años según el folleto; la duración de la base sigue vacía). Hoja `data/planes_ucse_turismo.csv`, cotejo literal OK (21), `--apply`, exportar → `verificar_catalogo UCSE` → exportar, con `Archivo:`. Listo para cargar a producción (UCSE, lote de 1).
 - Siguiente: UCSE Diseño de Interiores (con texto); Comercio Exterior y Prof. Comunicación Social siguen pendientes.
+
+## 2026-10-31 (338) — UCSE Tec. Univ. en Diseño de Interiores y Equipamiento cargada por `planes_manuales` (22 materias)
+- Folleto PDF con texto (3 años: 8/7/7 sin Optativas I y II, que son listas de opciones). Hoja `data/planes_ucse_interiores.csv`, cotejo literal OK (22), `--apply`, exportar → `verificar_catalogo UCSE` → exportar, con `Archivo:`. Listo para cargar a producción (UCSE, lote de 1).
+- Pendientes UCSE: Comercio Exterior (cotejo rechaza columnas intercaladas) y Prof. Comunicación Social (PDF sin texto).
+- Siguiente: otra universidad de `sondeo_universidades.csv` con `pdf_con_texto`/`plan_en_pagina` sin lector (p. ej. UCASAL Diseño de Interiores, UMendoza).
