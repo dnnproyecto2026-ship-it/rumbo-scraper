@@ -2829,5 +2829,25 @@
    "https://derecho.unc.edu.ar/wp-content/uploads/sites/21/2025/08/plan-de-estudio-notariado-digesto-2001.pdf"
   ],
   "revisado": "2026-10-31"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Licenciatura en Ciencias de la Educación",
+  "carrera_id": "f5d28ba8-7b97-4be5-a5c3-86884a83a8d2",
+  "motivo": "El PDF numera por cuatrimestre (I–X) y trae después las tres orientaciones (Planeamiento, Tecnología Educativa, Educación de Adultos) como tramos alternativos; el lector las junta en el último año (19 materias en el 5.º), mezclando ciclo común y orientaciones. No se carga hasta tener un lector que separe las orientaciones.",
+  "documentos": [
+   "https://www.unlu.edu.ar/doc/carg-educacion.pdf"
+  ],
+  "revisado": "2026-10-31"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Profesorado en Ciencias de la Educación",
+  "carrera_id": "1d936d6c-9d69-473b-9dde-0747ba637435",
+  "motivo": "El PDF numera por cuatrimestre (I–X) y trae después las tres orientaciones (Planeamiento, Tecnología Educativa, Educación de Adultos) como tramos alternativos; el lector las junta en el último año (17 materias en el 5.º), mezclando ciclo común y orientaciones. No se carga hasta tener un lector que separe las orientaciones.",
+  "documentos": [
+   "https://www.unlu.edu.ar/doc/carg-prof-educacion.pdf"
+  ],
+  "revisado": "2026-10-31"
  }
 ]

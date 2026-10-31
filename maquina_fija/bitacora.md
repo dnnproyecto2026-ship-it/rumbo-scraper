@@ -2237,3 +2237,8 @@
 - `planes_documentos UNC` (vista previa): 0 planes con los lectores generales. Leí los PDF de Derecho: Prof. en Ciencias Jurídicas trae el rótulo de semestre centrado en el bloque (no se puede asignar año sin adivinar); Notariado es el Digesto 2001 del Ciclo Notarial en dos columnas mezcladas. Ambas en `relevamiento/planes_sin_cargar.json` con motivo. Nada cargado en la base.
 - Pendiente UNC: Artes (Visuales, Música), Biología (Prof.), FCQ (Bioquímica/Farmacia comparten Ord. 5/2014), Enfermería, Fonoaudiología, Nutrición, Trabajo Social, Tecnología (Bioimágenes/Radiología), Eco (Gestión Universitaria, Prof.), Lenguas, Odontología.
 - Siguiente: UNC FCQ Ord. 5/2014 y Artes Visuales; luego UNLu (10), UCSE carreras faltantes.
+
+## 2026-10-31 (402) — UNLu Ciencias de la Educación: registradas sin plan, nada cargado
+- `planes_documentos UNLu` (vista previa) dio Lic. (40) y Prof. (39) en Ciencias de la Educación, pero el PDF numera por cuatrimestre y trae tres orientaciones alternativas; el lector las junta en el 5.º año (19 y 17 materias). Plan mezclado: no se carga. Ambas en `relevamiento/planes_sin_cargar.json` con motivo. Nada escrito en la base.
+- Pendiente UNLu: Eduini, Historia, Física, Geografía, Matemática, Prof. Adultos (`pdf_con_texto`, sin lector que dé plan); Biología (escaneado).
+- Siguiente: UNC FCQ Ord. 5/2014 y Artes Visuales; UCSE carreras faltantes en la base.
