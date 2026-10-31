@@ -2209,3 +2209,8 @@
 - Cargadas: Ingeniería Agronómica (Res. 368/24, 46 materias), Tec. Producción Vegetal Intensiva (Res. 326/16, 25), Tec. Gestión y Tecnología de Alimentos (Res. 180/20, 20; la 202/23 solo toca correlatividades). Fuera por no tener año o ser placeholder: EFP, Optativos, TFG, Práctica Comunitaria, Actividad Final, Electivas. `verificar_catalogo UNLPam` y `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UNLPam, lote de 1, junto con 393–395).
 - Pendiente: Agro Lic. Administración de Negocios Agropecuarios y Tec. Univ. Administración Agropecuaria (páginas sin enlace "Plan de Estudios" visible en la primera mirada; buscar en "Presencial/A distancia"); duraciones de las 3 no cargadas (planes_manuales no las escribe).
 - Siguiente: Agro LANA y TUAA; UNLPam Analista Programador (duración), Eco (caída); UNER Transporte; guía UPC.
+
+## 2026-10-31 (397) — UNLPam Agronomía: Tec. Universitaria en Administración Agropecuaria, 22 materias cargadas
+- El plan es la Res. CS 418/2024 (enlace en la página de la carrera). Año tomado de la columna AÑO de la tabla por cuatrimestres (5 cuatrimestres, 3 años). Hoja `data/planes_manuales_unlpam_agro3.csv`; `planes_manuales` cotejó las 22 contra el PDF. `verificar_catalogo UNLPam` y `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UNLPam, lote de 1, junto con 393–396).
+- Pendiente: Lic. en Administración de Negocios Agropecuarios (la página no enlaza el plan; solo dice "ver los tres primeros años", que son los de la TUAA) y las duraciones de las carreras cargadas por planes_manuales.
+- Siguiente: LANA (buscar su resolución en actosresolutivos), UNLPam Analista Programador (duración), Eco (caída); UNER Transporte; guía UPC.
