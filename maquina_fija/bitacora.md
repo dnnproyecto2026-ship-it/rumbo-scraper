@@ -2003,3 +2003,9 @@
 - Cotejo literal OK (19/19), `--apply`, `verificar_catalogo UNComa`, exportado con `Archivo:`. Listo para cargar a producción (UNComa, lote de 1; junto con Control e Higiene del ciclo 358).
 - Pendiente UNComa: Nutrición (ord_1018), Desarrollo Web/Software Libre/Planificación Ambiental (anexo imagen), Letras, Pesquera, Acuicultura, Turismo.
 - Siguiente: UNC Bioquímica/Farmacia, UNLu, UNComa Nutrición.
+
+## 2026-10-31 (362) — UNComa: Tec. Auxiliar Univ. en Nutrición (25 materias) cargada en la base por planes_manuales
+- Ordenanza 1018/17 (cuadro por año y cuatrimestre; nombres partidos en renglones). Hoja `data/planes_manuales_uncoma_nutricion.csv` (8/9/8 por año). "Nutrición Normal" (anual) figura en los dos cuatrimestres de 2.º y se carga una vez; sin contenidos mínimos. Sumas de horas por cuatrimestre coinciden con el PDF.
+- Cotejo literal OK (25/25), `--apply`, `verificar_catalogo UNComa`, exportado con `Archivo:`. Listo para cargar a producción (UNComa, lote de 1; junto con Control e Higiene y Adm. Pública).
+- Pendiente UNComa: Desarrollo Web/Software Libre/Planificación Ambiental (anexo imagen), Letras, Pesquera, Acuicultura, Turismo, Farmacia.
+- Siguiente: UNC Bioquímica/Farmacia, UNLu, UNComa Pesquera/Acuicultura.

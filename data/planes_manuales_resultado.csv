@@ -1,23 +1,26 @@
 ﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id;estado;motivo
-UCSE;Tecnicatura Universitaria en Diseño de Interiores y Equipamiento;3;;;https://www.ucse.edu.ar/wp-content/uploads/2020/07/tec-diseno-inter-equip.pdf;"1 | Diseño proyectual I
-1 | Morfología y composición I
-1 | Procesos proyectuales
-1 | Elementos de matemática y física
-1 | Gráfica digital
-1 | Ergonomía y espacio
-1 | Espacio y materialidad
-1 | Historia, sociedad y diseño I
-2 | Diseño proyectual II
-2 | Morfología y composición II
-2 | Muebles y estilos
-2 | Diseño y producción de equipamiento I
-2 | Historia, sociedad y diseño II
-2 | Psicología, ambiente y estilo
-2 | Responsabilidad social
-3 | Diseño proyectual III
-3 | Acondicionamiento y confort
-3 | Diseño y producción de equipamiento II
-3 | Diseño de jardines
-3 | Gestión, administración y marketing
-3 | Desarrollo y concreción de espacios interiores
-3 | Práctica profesional";IA operador máquina fija (cotejo literal);;"Folleto del plan (PDF con texto), 3 años, 22 materias; sin Optativa I y II (listas de opciones). Se corrige ""Eleméntos"" del folleto.";Universidad Católica de Santiago del Estero;21a7c03b-0437-46b0-9251-589451d2a2d2;aceptada;
+UNComa;Tecnicatura Auxiliar Universitario en Nutrición;3;;;https://uncoma.edu.ar/wp-content/uploads/2022/09/ord_1018_20171.pdf;"1|Introducción a la Química
+1|Biología General
+1|Alimentación y Sociedad
+1|Fundamentos de la Alimentación I
+1|Química de los Alimentos
+1|Comunidad y Salud
+1|Fundamentos de la Alimentación II
+1|Estructura y Función Normal I
+2|Estructura y Función Normal II
+2|Microbiología y Parasitología
+2|Estadística General
+2|Bioquímica de la Nutrición
+2|Nutrición Normal
+2|Organización de Servicios Gastronómicos
+2|Inocuidad Alimentaria
+2|Seguridad Alimentaria
+2|Educación Alimentaria I
+3|Educación Alimentaria II
+3|Estadística Aplicada
+3|Técnicas Culinarias
+3|Salud Pública, Salud Colectiva y Alimentación
+3|Trabajo Final Integrador
+3|Políticas Públicas y Legislación
+3|Epidemiología
+3|Nociones de Tecnología y Conservación";lector ord. 1018 UNComa;;"Cuadro por año y cuatrimestre; Nutrición Normal (anual) figura en los dos cuatrimestres de 2.º y se carga una vez. Sin contenidos mínimos.";UNComa;720d2b08-5766-4021-9f3f-31192438295c;aceptada;
