@@ -2171,3 +2171,8 @@
 - Fuera por nombres partidos en la página: Lic. en Psicopedagogía ("Taller de Alfabetización" / "Académica") y Lic. en Nutrición ("Optativa de Formación" / "General I"). Pendiente: planes_manuales con cotejo.
 - Ojo: UDA/UCSF/Palermo corrían sin su lector por CLI en ciclos anteriores; sus cargas ya hechas no cambian, pero conviene re-correr la vista previa de esas tres.
 - Siguiente: UCU Psicopedagogía y Nutrición por planes_manuales; re-vista previa de UDA/UCSF/Palermo; limpieza de la guía de UPC.
+
+## 2026-10-31 (390) — UCSF Veterinaria cargada; UCU Psicopedagogía y Nutrición descartadas
+- Re-vista previa con el CLI ya corregido: UDA y Palermo dan 0 planes nuevos; UCSF da Veterinaria (43 materias, 10+8+9+10+6), no cargada antes. Cotejada contra la página (las 43 coinciden; "Electiva" de 4.º queda fuera por ser placeholder; "Administración de las / Organizaciones Agropecuarias" viene partida en dos renglones y el lector la une). `--apply`, `verificar_catalogo UCSF` (materias 561/561), exportado con `Archivo:`. Listo para cargar a producción (UCSF, lote de 1).
+- UCU Psicopedagogía: la página repite en 4.º materias de 3.º (Metodología de la Investigación, Clínica II) y parte "Taller de Alfabetización / Académica"; sin documento oficial para desempatar. UCU Nutrición: "1er Cautrimestre" colado como materia, "Optativa de Formación / General I" partida, 4.º con 4 materias. No se cargan: pendientes de documento de plan o de una persona.
+- Siguiente: limpieza de la guía de UPC; UNER Transporte vía los PDF de plan; UNaM FCEQyN cuando responda.
