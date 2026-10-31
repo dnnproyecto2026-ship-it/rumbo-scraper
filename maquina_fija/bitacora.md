@@ -2321,3 +2321,8 @@
 - UNCuyo: `www.uncuyo.edu.ar:443` sigue sin conectar (curl 000), tercera vez; reintentar otro día.
 - UGD: las 13 filas son stale (cargadas en el ciclo 341).
 - Siguiente: UNL `plan_en_otra_pagina` (14) / `pdf_con_texto` (11); UNLPam; UNSE.
+
+## 2026-11-01 (417) — UNL, UNJu, UNSE, UNRaf, UNRC: sin plan cargable, nada escrito en datos
+- UNL: `planes_documentos UNL` (vista previa) da 0. Las 11 `pdf_con_texto` del sondeo ya tienen materias en la base; las 29 ofertas de UNL sin materias son Música (orientaciones), Medicina, Física, Terapia Ocupacional, Trabajo Social y tecnicaturas cuyas páginas apuntan a la página de electivas (falso positivo) o sin plan publicado. Sondeo de UNL desactualizado.
+- `planes_documentos UNJu,UNSE,UNRaf,UNRC` (vista previa): 0 planes. Sus filas ya están cerradas con motivo (ciclos 324, 342).
+- Siguiente: UTN `plan_en_otra_pagina` (11), UNR (14), UNC (15); UADER `js` sin Drive.
