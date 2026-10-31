@@ -2809,5 +2809,25 @@
    "https://www.agro.unlpam.edu.ar/index.php/carreras/licenciatura-en-administracion-de-negocios-agropecuarios"
   ],
   "revisado": "2026-10-31"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Profesorado en Ciencias Jurídicas",
+  "carrera_id": "e9417e0d-8c24-4d67-8f48-293d82be333b",
+  "motivo": "El PDF (propuesta de la Facultad de Derecho) da las asignaturas en una tabla por semestre cuyo rótulo (1º…8º) está centrado en el bloque y no en cada renglón, y las repite en otra de correlatividades con los mismos rótulos; no se puede asignar cada materia a su semestre/año sin adivinar, y es un documento de propuesta con \"Opcional\" y \"Derecho Privado VII\" repetidos. No se carga.",
+  "documentos": [
+   "https://derecho.unc.edu.ar/wp-content/uploads/sites/21/2025/08/Plan-de-Estudios-Profesorado-en-Ciencias-Juridicas.pdf"
+  ],
+  "revisado": "2026-10-31"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Notariado",
+  "carrera_id": "3c001aec-3a0a-4a9d-99b3-b5d5d5422846",
+  "motivo": "El PDF es el Digesto 2001 del Ciclo Notarial (510 hs, créditos por asignatura, ciclo posterior a Abogacía) en dos columnas de resoluciones mezcladas con el texto de la tabla; el plan no es una lista de materias por año y las columnas se intercalan. No se carga.",
+  "documentos": [
+   "https://derecho.unc.edu.ar/wp-content/uploads/sites/21/2025/08/plan-de-estudio-notariado-digesto-2001.pdf"
+  ],
+  "revisado": "2026-10-31"
  }
 ]

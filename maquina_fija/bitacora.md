@@ -2232,3 +2232,8 @@
 - `planes_documentos UCSE --apply`: Tec. Universitaria en Periodismo Deportivo (26). `verificar_catalogo UCSE` y `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UCSE, lote de 1).
 - Pendiente UCSE: Agroecología, Diseño de Interiores, Org. del Deporte e Higiene y Seguridad se leen bien (22–25 materias) pero no existen como carreras en la base del scraper (falta `carreras_de_guias`/carrera); Comercio Exterior (viñeta distinta), Gestión de la Seguridad (18, solo 2 años), Prof. Comunicación Social (plan sin leer) y Administración de Empresas Turísticas (áreas sin años) sin lector.
 - Siguiente: UCSE carreras faltantes en la base; UNC (13), UNLu (10).
+
+## 2026-10-31 (401) — UNC: vista previa sin planes; Derecho (Prof. Ciencias Jurídicas, Notariado) registradas sin plan
+- `planes_documentos UNC` (vista previa): 0 planes con los lectores generales. Leí los PDF de Derecho: Prof. en Ciencias Jurídicas trae el rótulo de semestre centrado en el bloque (no se puede asignar año sin adivinar); Notariado es el Digesto 2001 del Ciclo Notarial en dos columnas mezcladas. Ambas en `relevamiento/planes_sin_cargar.json` con motivo. Nada cargado en la base.
+- Pendiente UNC: Artes (Visuales, Música), Biología (Prof.), FCQ (Bioquímica/Farmacia comparten Ord. 5/2014), Enfermería, Fonoaudiología, Nutrición, Trabajo Social, Tecnología (Bioimágenes/Radiología), Eco (Gestión Universitaria, Prof.), Lenguas, Odontología.
+- Siguiente: UNC FCQ Ord. 5/2014 y Artes Visuales; luego UNLu (10), UCSE carreras faltantes.
