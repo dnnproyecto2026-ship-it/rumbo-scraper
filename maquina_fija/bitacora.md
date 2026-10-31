@@ -1910,3 +1910,8 @@
 - `planes_documentos UCongreso --apply`: Enfermería (25), Inversiones y Mercados de Capitales (20), Acompañante Terapéutico (21), Laboratorio de Análisis Clínicos (20), Locución (35), Prof. Universitario para Profesionales (16), Dirección y Producción Audiovisual (27), Preparación Física y Entrenamiento Deportivo (20). Cotejo literal de cada nombre contra la página oficial: OK. Listo para cargar a producción (UCongreso, lote de 1; las duraciones también).
 - Sin cargar, con motivo: Ciencias de la Educación (4.º año por orientación, 3 pestañas), Relaciones Internacionales y Energías Renovables (el lector no las dio como plan entero; sin revisar).
 - Siguiente: UDC (guía vacía, reintentar), UDA Contador/Administración/Economía, luego UCCuyo/UADER (`js`).
+
+## 2026-10-31 (345) — UDA: 2 tecnicaturas de pregrado agregadas y con plan (43 materias)
+- Técnico Universitario en Desarrollo de Software (25 materias, 3 años) y en Marketing y Ventas (18) no estaban en la guía (28 carreras), pero sus páginas traen el plan limpio y `plan_uda` ya lo lee. `agregar_carrera` dejó la fila en el artefacto pero la inserción en la base no se hizo (cortada por el timeout); se insertaron las dos filas a mano con el mismo contenido (título = nombre, 3 años según el plan impreso). `planes_documentos UDA --apply`, exportar → `verificar_catalogo UDA` → exportar. Listo para cargar a producción (UDA, lote de 1).
+- Pendiente UDA: Enfermería (ciclo; la página lista áreas sin materias), Tec. de la Salud, Criminalística (dos versiones del plan), Calidad/MA/HyS (basura), Contador/Administración/Economía sin revisar.
+- Siguiente: UDC (guía vacía, reintentar), UCCuyo/UADER (`js`).
