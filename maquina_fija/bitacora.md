@@ -2134,3 +2134,8 @@
 - `plan_uda` devolvía vacío porque la página imprime el plan dos veces con diferencias de tipeo ("Laboratorio" vs "Laboratorios", "Siniestro" vs "Siniestros") y el lector descarta si no coinciden. Usé la primera impresión (10+9+10+9 = 38, igual al "38 materias" de la página; Taller del 3.º y TFI en Siniestrología Vial como materias del 3.º). Hoja `data/planes_manuales_uda_crim.csv`, duración 4.
 - Cotejo literal OK (38/38), `--apply`, `verificar_catalogo UDA` (materias 751/751), exportado con `Archivo:`. Listo para cargar a producción (UDA, lote de 1).
 - Pendiente UDA: Lic. Enfermería (7 ofertas, ciclo de complementación), Tecnologías de la Salud, Calidad/Medio Ambiente e HyS. Siguiente: esas tres, luego UDC.
+
+## 2026-10-31 (384) — UDA: Lic. en Calidad, Medio Ambiente e HyS (33 materias) cargada por planes_manuales
+- Página de la carrera leída con el visitante: plan en 4 años (9+9+8+7). Fuera: "Pasantías Clínicas Esenciales (1)" de 3.º (parece resto de otra carrera) y las 6 "Asignaturas Anuales" (sin año). Duración 4 (por los 4 años del plan). Hoja `data/planes_manuales_uda_cma.csv`.
+- Cotejo literal OK (33/33), `--apply`, `verificar_catalogo UDA` (materias 822/822), exportado con `Archivo:`. Listo para cargar a producción (UDA, lote de 1).
+- Pendiente UDA: Enfermería (7 ofertas), Tecnologías de la Salud. Siguiente: esas dos, luego UDC.

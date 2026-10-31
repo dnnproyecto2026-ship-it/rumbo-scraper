@@ -1,0 +1,34 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UDA;Licenciatura en Calidad, Medio Ambiente e Higiene y Seguridad en el Trabajo;4;;;https://www.uda.edu.ar/index.php/oferta-educativa-fcm-2025/carreras-de-grado/licenciatura-en-calidad-medio-ambiente-e-higiene-y-seguridad-en-el-trabajo;"1|Física I
+1|Álgebra
+1|Dibujo Técnico
+1|Administración de Empresas y Recursos Humanos
+1|Química I
+1|Física II
+1|Análisis Matemático
+1|Seguridad en el Trabajo I
+1|Química II
+2|Mecánica de los Fluidos
+2|Tecnología de los Materiales
+2|Ergonomía
+2|Termodinámica
+2|Medicina del Trabajo y Medioambiental
+2|Incendio I
+2|Psicología del Trabajo
+2|Máquinas e Instalaciones Térmicas
+2|Higiene I
+3|Principios de Gestión y Liderazgo para la Calidad
+3|Administración General del Ambiente
+3|Seguridad en el Trabajo II
+3|Toxicología y Ecotoxicología
+3|Estadística
+3|Incendio II
+3|Higiene Industrial II
+3|Gestión de la Calidad y Normas ISO 9000
+4|Legislación Laboral y Medioambiental
+4|Planificación y Control de la Calidad de los Productos y los Procedimientos
+4|Los Sistemas de Gestión Ambiental
+4|Estudio del Trabajo
+4|Didáctica de la Educación
+4|Evaluación del Impacto Ambiental
+4|Sociología";lector página de la carrera UDA;;Plan de la página, 4 años (9+9+8+7=33). Fuera: 'Pasantías Clínicas Esenciales (1)' de 3.º (parece resto de otra carrera) y las 6 'Asignaturas Anuales' (sin año).;Universidad del Aconcagua;fd27bfc6-a6dd-440d-aaee-1d8db836bbce
