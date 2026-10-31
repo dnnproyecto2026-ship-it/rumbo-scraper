@@ -2280,3 +2280,8 @@
 - `--apply`: Tec. Laboratorio 31 (11/12/8), Tec. Bioimágenes 30, Lic. Bioimágenes 40, Tec. Higiene y Seguridad 29, Lic. Higiene y Seguridad 38; cada una con tantas materias como filas con código del PDF. `verificar_catalogo UADER`: 1129/1131 (las 2 `no_lo_dice` son las de antes). Una materia de Laboratorio dice "Micriobiología" en el PDF oficial (error de tipeo del Ministerio): se cargó literal. `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UADER, lote de 1; el mismo lote de los ciclos 407-408).
 - Pendiente UADER: node 67 (Artes Visuales, PDF escaneado), nodes 47/49/60/62/63 (sin enlace de Drive en la página), 161 (escaneado).
 - Siguiente: UADER nodes sin Drive (otras fuentes de la facultad); UNLP Inchausti TUPA; UNT `plan_en_pagina` (10).
+
+## 2026-10-31 (410) — UNT `plan_en_pagina`: sin plan nuevo que leer, nada cargado
+- `planes_documentos UNT` (vista previa): 0 planes. Las páginas de csnat (Arqueología, TU Documentación y Museología, Cs. Biológicas) ya fueron vistas: Arqueología/TU Documentación se leen con `plan_texto_por_anio` (36 y 22 materias) pero sus planes oficiales son resoluciones escaneadas con OCR que no se puede comprobar (bitácora 883, registradas en `planes_sin_cargar.json`); Cs. Biológicas trae dos planes (2007 y 2013) con listas planas y optativas mezcladas, sin forma de saber cuál es el vigente: no se carga.
+- Sondeo de UNT en gran parte desactualizado respecto de los ciclos 124-125. Nada escrito en datos.
+- Siguiente: UNLP Inchausti TUPA con lector propio; UADER nodes sin Drive; UTN en la Mac (Producción Textil).
