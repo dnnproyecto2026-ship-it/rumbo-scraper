@@ -1182,6 +1182,33 @@ def plan_ing_unlpam(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+_TERMINO_VET_UNLPAM = re.compile(r"(?i)^(?:primer|segundo) cuatrimestre$|^anuales?$")
+
+
+def plan_vet_unlpam(html: str) -> list[tuple[str, int]]:
+    """UNLPam, Veterinaria ("academico?id=6"): per year ("Primer Año") a
+    list of blocks of three lines (term, subject, teacher). The sixth year's
+    orientations ("Orientación en ...") are not the common segment: the
+    year stops at the first one."""
+    lineas = [clean_text(x).replace("\xa0", " ").strip()
+              for x in BeautifulSoup(html or "", "html.parser").get_text("\n").split("\n")]
+    materias: list[tuple[str, int]] = []
+    anio = None
+    cortado = False
+    for i, linea in enumerate(lineas):
+        if not linea:
+            continue
+        if re.match(r"(?i)^(?:primer|segundo|tercer|cuarto|quinto|sexto) a[ñn]o$", linea):
+            anio, cortado = anio_de(linea), False
+        elif re.match(r"(?i)^orientaci[óo]n\b", linea):
+            cortado = True
+        elif anio and not cortado and _TERMINO_VET_UNLPAM.match(linea):
+            siguiente = next((x for x in lineas[i + 1:] if x), "")
+            if siguiente and not _TERMINO_VET_UNLPAM.match(siguiente):
+                _agregar(materias, siguiente, anio)
+    return desde_el_primero(materias)
+
+
 def _plan_list_group(html: str) -> list[tuple[str, int]]:
     """UNJu, Humanidades: a list per year, its first item the year ("Primer
     Año") and the subjects after it; the lists of electives or languages

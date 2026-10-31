@@ -1015,6 +1015,8 @@ _PLANES_EN_LA_PAGINA += (("uda.edu.ar", planes_sitios.plan_uda),)
 _PLANES_EN_LA_PAGINA += (("ucsf.edu.ar", planes_sitios.plan_ucsf),)
 # The UNViMe's career pages: a tab per year over a panel of its subjects.
 _PLANES_EN_LA_PAGINA += (("unvime.edu.ar", planes_sitios.plan_unvime),)
+# UNLPam Veterinaria: a block per subject under a heading per year; the sixth year's orientations are left out.
+_PLANES_EN_LA_PAGINA += (("vet.unlpam.edu.ar", planes_sitios.plan_vet_unlpam),)
 
 
 if __name__ == "__main__":

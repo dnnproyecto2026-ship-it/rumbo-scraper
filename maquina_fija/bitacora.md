@@ -2198,3 +2198,8 @@
 - `pdf_con_texto` (Res. CS 050/2023): la tabla de obligaciones del PDF trae los nombres cortados en renglones ("Administració / n"); los nombres enteros salen de las tablas por área (misma resolución), con el año = ceil(primer dígito del código / 2). Hoja `data/planes_manuales_unlpam_gestionpublica.csv`; `planes_manuales` cotejó las 19 contra el PDF, Electiva (6.2) fuera por ser placeholder. `--apply`, `verificar_catalogo UNLPam` (materias 1087/1089; 2 en `no_lo_dice` que no pude ubicar en verificaciones.json, probablemente anteriores), `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UNLPam, lote de 1, junto con ciclo 393).
 - Duración de la carrera en la base sigue vacía (el plan dice 3 años); la hoja la trae pero `planes_manuales` solo carga materias.
 - Siguiente: UNLPam Eco Gestión y Administración Privada (`caida`, reintentar), Analista Programador (duración), Agro SAC, Vet; UNER Transporte; limpieza guía UPC.
+
+## 2026-10-31 (395) — UNLPam Medicina Veterinaria: 39 materias cargadas
+- `academico?id=6` (vet.unlpam.edu.ar) lista por año bloques término/materia/docente. Lector nuevo `plan_vet_unlpam` (con prueba): toma el segmento troncal (años 1–5 y las 5 materias del primer cuatrimestre de 6.º) y corta en las "Orientación en …" (el trimestre orientado y sus electivas no son plan común). `planes_documentos UNLPam --apply`: 39 materias, es la única carga nueva. `verificar_catalogo` y `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UNLPam, lote de 1, junto con ciclos 393–394).
+- Pendiente UNLPam: Agro (5 carreras, `plan_en_otra_pagina`), Analista Programador (duración), Eco Gestión y Administración Privada (`caida`), Salud, Exactas Geología.
+- Siguiente: UNLPam Agro; UNER Transporte; limpieza guía UPC.

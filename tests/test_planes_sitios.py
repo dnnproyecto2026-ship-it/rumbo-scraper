@@ -1301,6 +1301,19 @@ class PlanIngUnlpam(unittest.TestCase):
         self.assertEqual(p.plan_ing_unlpam(html), [])
 
 
+class PlanVetUnlpam(unittest.TestCase):
+    def test_lee_los_anios_y_corta_en_las_orientaciones(self):
+        html = ("<div><p>Primer Año</p><p>Primer Cuatrimestre</p><p>Biología general</p><p>Dra. A B</p><p>Ver programa</p>"
+                "<p>Anuales</p><p>Física biológica</p><p>Dr. C D</p>"
+                "<p>Segundo Año</p><p>Segundo Cuatrimestre</p><p>Bioestadística</p><p>Ing. E F</p>"
+                "<p>Orientación en Producción Animal (Obligatorio)</p><p>Director/a: X</p>"
+                "<p>Segundo Cuatrimestre</p><p>Organización profesional</p><p>Mg. G H</p></div>")
+        self.assertEqual(p.plan_vet_unlpam(html), [("Biología general", 1), ("Física biológica", 1), ("Bioestadística", 2)])
+
+    def test_sin_primer_anio_no_es_el_plan(self):
+        self.assertEqual(p.plan_vet_unlpam("<p>Segundo Año</p><p>Anuales</p><p>Fisiología</p>"), [])
+
+
 class PlanEnteroConLetraDeMateria(unittest.TestCase):
     def test_la_letra_de_una_materia_partida_no_es_un_corte(self):
         from rumbo_scraper.database.planes_documentos import _parece_el_plan_entero
