@@ -2150,3 +2150,9 @@
 - Nada escrito en la base ni commiteado. Pendiente: lector propio por facultad (FCEQyN "Grilla", FIO "resumen") o `planes_manuales` con cotejo literal, empezando por los 3 PDF de FCEQyN. FIO TUMI y facfor Producción Agropecuaria siguen `caida`.
 - Aviso operativo: no esperar procesos con `pgrep -f` sobre el mismo texto del comando; matchea el propio `until`. Usar `kill -0 PID`.
 - Siguiente: UNaM FCEQyN con `planes_manuales` (3 PDF con texto), luego UNNE Artes/Eco, UNC Artes/Odontología/Económicas.
+
+## 2026-10-31 (387) — UNaM FCEQyN caída; UNER Ing. en Transporte descartada
+- UNaM `Grilla-IA.pdf` (Ing. en Alimentos): `fceqyn.unam.edu.ar` da `ConnectTimeout` dos veces (30 s y 90 s) con el visitante del repo. No se pudo bajar el PDF; reintentar otro día.
+- UNER Ing. en Transporte (`plan_en_pagina`; `planes_documentos UNER` da 0): la página lista 5 años en una sola lista, pero ofrece dos planes (2025 Res. CS 6/25 y 2015 Res. CS 273/15) sin decir cuál es el que se muestra, hay nombres partidos en dos renglones ("Transporte Aéreo" / "Operativa I") y placeholders ("Optativa II", "Optativo III", sin Optativa I). No se puede comprobar contra el documento oficial: no se carga. Los dos PDF de plan (enlaces "→ Plan de Estudio 2025/2015") son la vía; mirar si tienen texto.
+- Sin cambios de código ni commit.
+- Siguiente: UNER Transporte vía los PDF de plan; UCU Acompañante Terapéutico, UNSL Producción Musical, UPC Actividad Física (`plan_en_pagina`, 1 oferta cada una).
