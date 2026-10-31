@@ -2100,3 +2100,8 @@
 - Cotejo literal OK (41/41 y 38/38), `--apply`, exportado → `verificar_catalogo UNNE` (materias 922/922) → exportado, con `Archivo:`. Listo para cargar a producción (UNNE, lote de 1).
 - Pendiente UNNE: Ing. Civil/Electromecánica/Mecánica (escaneos), Biológicas, Artes/Eco (`plan_en_pagina`), Hum (sin plan publicado), `caida` x3.
 - Siguiente: UNaM (FIO, FCEQyN), UNNE Artes/Eco plan_en_pagina.
+
+## 2026-10-31 (378) — UNaM: sin carga (ningún lector toma los PDF; fceqyn.unam.edu.ar no responde)
+- `planes_documentos UNaM` en vista previa: 0 planes tomables. Quedan `pdf_con_texto` en FCEQyN (Ing. Alimentos, Genética, TU Celulosa y Papel) y FIO (Licenciatura 2012, Mecatrónica 2020, Electrónica 2013), más `plan_en_pagina` Guardaparques.
+- La descarga de `Grilla-IA.pdf` (fceqyn.unam.edu.ar) quedó colgada más de 2 min sin respuesta: se cortó. No es bloqueo (no hubo 403), es sitio lento; reintentar otro día.
+- Nada escrito en la base ni commiteado. Siguiente: reintentar UNaM FCEQyN/FIO con hoja manual; si sigue caído, UNNE Artes/Eco `plan_en_pagina` o UNC Artes/Odontología/Económicas.
