@@ -1,30 +1,19 @@
 ﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id;estado;motivo
-UNL;Licenciatura en Química;5;;;https://fiq.unl.edu.ar/vivilafiq/wp-content/uploads/2017/03/LQ-2022.pdf;"1|Introducción a la química
-1|Química general
-1|Algebra lineal
-1|Química inorgánica I
-1|Química orgánica I
-1|Cálculo I
-2|Química orgánica II
-2|Física I
-2|Cálculo II
-2|Química analítica general
-2|Física II
-2|Probabilidad y estadística
-3|Fisicoquímica I
-3|Química biológica
-3|Química cuántica y espectroscopía
-3|Fisicoquímica II
-3|Microbiología general
-3|Química computacional
-4|Química analítica orgánica
-4|Química analítica instrumental
-4|Bromatología
-4|Separaciones analíticas
-4|Química inorgánica II
-4|Química orgánica avanzada
-5|Elementos de la industria química
-5|Calidad y diseño de laboratorios
-5|Química ambiental
-5|Legislación ambiental
-5|Trabajo final";lector grilla por cuatrimestre Plan 2022 UNL;;"Tabla del PDF (texto), 30 asignaturas numeradas (29 cargadas), 2 cuatrimestres por año (1–2 = 1.º … 9–10 = 5.º; 25–28 en el cuat. 9, Trabajo final en el 10). Sin Optativas (180 h) ni Inglés (acreditación), sin año propio.";UNL;9e0066d5-114f-45ab-b9c1-a44450bf8922;aceptada;
+UNL;Perito Topocartógrafo;3;;;http://wfich1.unl.edu.ar/files/PTC-Plan%20de%20Estudios%202007_mod217-08.pdf;"1|Matemática Básica
+1|Comunicación Técnica I
+1|Topografía General
+1|Introducción a la Cartografía
+1|Comunicación Técnica II
+1|Cálculo con Geometría
+2|Topografía Aplicada I
+2|Geodesia
+2|Geomorfología
+2|Cartografía Digital
+2|Topografía Aplicada II
+2|Introducción a los SIG
+2|Representaciones Cartográficas
+2|Geografía Física
+3|Fotogrametría
+3|Interpretación de Imágenes
+3|Aplicaciones Cartográficas
+3|Trabajo Final";lector grilla por cuatrimestre Plan 2007 UNL;;Estructura curricular del PDF (texto), 18 asignaturas numeradas en 5 cuatrimestres: 1-2 = 1.º, 3-4 = 2.º, 5 = 3.º. Se usa el cuadro del punto 3 (el punto 4 lista otras asignaturas, p. ej. Física, Tratamiento de Datos, que no figuran en el cuadro). Sin Inglés.;UNL;5fa6b200-cdcc-4bf7-aaf6-4c2b1b6ed23a;aceptada;

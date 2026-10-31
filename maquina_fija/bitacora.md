@@ -2039,3 +2039,9 @@
 - Cotejo literal OK (29/29), `--apply`, `verificar_catalogo UNL` (materias 1524/1525, el `no_lo_dice` ya estaba), exportado con `Archivo:`. Listo para cargar a producción (UNL, lote de 1; junto con los demás UNL del día).
 - Pendiente UNL: Arquitectura, Perito Topocartógrafo, Software Libre (`pdf_con_texto`); Videojuegos escaneado; 2 `caida`; `plan_en_otra_pagina` (apuntan a una página de electivas, no a un plan).
 - Siguiente: UNL Arquitectura/Perito Topocartógrafo, UNC Bioquímica/Farmacia, UNComa Pesquera.
+
+## 2026-10-31 (368) — UNL: Perito Topocartógrafo (18 materias) cargada en la base por planes_manuales
+- Plan 2007 mod. (FICH, `PTC-Plan de Estudios 2007_mod217-08.pdf`): cuadro "Estructura curricular" en texto, 18 asignaturas numeradas en 5 cuatrimestres (1–2 = 1.º, 3–4 = 2.º, 5 = 3.º). El punto 4 del PDF lista otras (Física, Tratamiento de Datos, Inglés) que no están en el cuadro: se usó solo el cuadro. Hoja `data/planes_manuales_unl_ptc.csv`, duración 3.
+- Cotejo literal OK (18/18), `--apply`, `verificar_catalogo UNL` (materias 1553/1554), exportado con `Archivo:`. Listo para cargar a producción (UNL, lote de 1; junto con los demás UNL del día).
+- Pendiente UNL: Arquitectura, Software Libre (`pdf_con_texto`); Videojuegos escaneado; 2 `caida`; `plan_en_otra_pagina` (apuntan a la página de electivas).
+- Siguiente: UNL Arquitectura/Software Libre, UNC Bioquímica/Farmacia, UNComa Pesquera.
