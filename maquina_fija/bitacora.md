@@ -2057,3 +2057,9 @@
 - Cotejo literal OK (11/11), `--apply`, `verificar_catalogo UNL`, exportado con `Archivo:`. Listo para cargar a producción (UNL, lote de 1).
 - Pendiente UNL: Videojuegos escaneado; 2 `caida`; `plan_en_otra_pagina` (página de electivas).
 - Siguiente: UNC Bioquímica/Farmacia, UNComa Pesquera.
+
+## 2026-10-31 (371) — UNComa: Tec. en Producción Pesquera y Maricultura, NO cargada (cotejo literal rechazado)
+- Ord. 698/00: el anexo (p. 11) es imagen; lo leí por OCR (tesseract) y lo cotejé a ojo con la página: 14 asignaturas con año (6/7/1; sin los 2 Seminarios Optativos, Inglés, Trabajo Final ni Pasantía, sin año), duración 2,5 años (3.er año solo 1.er cuatrimestre). Las horas cierran con los subtotales del PDF (704/672/288).
+- `planes_manuales` rechazó la fila: "14 no figuran en el documento" (la lectura del verificador no toma los nombres de esa imagen). Un plan imagen solo entra con la palabra de dos personas: no lo fuerzo. Hoja lista en `data/planes_manuales_uncoma_pesquera.csv` (carrera_id 1765e302…, duración vacía en la base) para que una persona la revise y la registre en `planes_revisados_a_mano.json`.
+- Pendiente UNComa: Pesquera (revisión humana), Acuicultura, Desarrollo Web/Software Libre/Planificación Ambiental (anexo imagen), Letras, Turismo, Farmacia.
+- Siguiente: UNComa Acuicultura/Turismo/Letras (pdf_con_texto), UNC Bioquímica/Farmacia.

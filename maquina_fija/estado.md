@@ -104,4 +104,4 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 
 ## Actualización ciclo 363 (2026-10-31)
 - Listo para cargar a producción: UNL (lote de 1) — Tec. Informática de Gestión (16) y Tec. Informática aplicada al Diseño Multimedia y Sitios Web (15), por `planes_manuales` (`data/planes_manuales_unl_fich.csv`). Se suman a Saneamiento Ambiental (ciclo 359).
-- Próximo: UNL FICH (Ing. Ambiental, IA, Recursos Hídricos, Software Libre), UNC Bioquímica/Farmacia, UNComa Pesquera/Acuicultura.
+- Próximo: UNComa Acuicultura/Turismo/Letras/Farmacia (pdf_con_texto), UNC Bioquímica/Farmacia. Pesquera UNComa: hoja lista, rechazada por el cotejo (imagen), espera segunda revisión humana (bitácora 371).
