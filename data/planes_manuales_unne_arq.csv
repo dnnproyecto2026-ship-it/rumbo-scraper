@@ -1,0 +1,34 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNNE;Arquitectura;6;;;http://www.arq.unne.edu.ar/wp-content/uploads/2020/11/Correlatividades-PLAN-DE-ESTUDIOS-2018_P_T_CD-final.pdf;"1|Arquitectura I
+1|Sistemas de Representación y Expresión
+1|Ciencias Básicas Aplicadas al Diseño
+1|Introducción a la Tecnología
+1|Introducción al Diseño
+2|Arquitectura II
+2|Morfología I
+2|Construcciones I
+2|Estructuras I
+2|Instalaciones I
+2|Historia y Crítica I
+2|Teoría del Diseño Arquitectónico I
+3|Arquitectura III
+3|Morfología II
+3|Construcciones II
+3|Estructuras II
+3|Instalaciones II
+3|Historia y Crítica II
+3|Introducción al Urbanismo y al Planeamiento
+4|Arquitectura IV
+4|Construcciones III
+4|Estructuras III
+4|Instalaciones III
+4|Urbanismo
+4|Historia y Crítica III
+4|Teoría del Diseño Arquitectónico II
+5|Arquitectura V
+5|Organización y Producción de Obras
+5|Planeamiento y Ordenamiento Territorial
+5|Gestión y Producción del Hábitat Social
+6|Trabajo Final de Carrera
+6|Práctica Profesional Asistida
+6|Organización, Legislación y Gestión Profesional";IA (Claude);;"Años (niveles) de la página arq.unne.edu.ar/arquitectura; nombres del PDF de correlatividades Plan 2018. Sin Curso de Ingreso, electivas ni Seminario PPA en Tecnología.";UNNE;77b96bb1-bb14-4e69-b53f-ef083f3cb276

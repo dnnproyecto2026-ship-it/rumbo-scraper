@@ -2089,3 +2089,8 @@
 - Sondeo desactualizado: UNNE Odontología ya tenía 36 materias (no se tocó). UCASAL: `planes_documentos` sigue en 0 (abreviaturas, menús de electivas y nombres cortados); Arquitectura UCASAL no cargable (electivas fusionadas en renglones).
 - Vigilancia: "CAYÓ" en austral, ub, uba, udesa (localidades/sedes) en las corridas del 30 y 31/10; revisar esos sitios antes de confiar.
 - Siguiente: UNNE Arquitectura (Correlatividades 2018), Agronomía e Industrial (FCA); UNaM (38 sin plan).
+
+## 2026-10-31 (376) — UNNE: Arquitectura (33 materias) cargada por planes_manuales
+- PDF de correlatividades Plan 2018 (texto) da los nombres; la página de la carrera (arq.unne.edu.ar/arquitectura) da los niveles 1–6 (el PDF pone Teoría del Diseño Arq. II en 3.º, pero su propio cuadro 17.3 y la página la ponen en 4.º: usé el 4.º). Sin Curso de Ingreso, electivas ni Seminario PPA en Tecnología. Hoja `data/planes_manuales_unne_arq.csv`, duración 6.
+- Cotejo literal OK (33/33), `--apply`, `verificar_catalogo UNNE` (materias 810/810), exportado con `Archivo:`. Listo para cargar a producción (UNNE, lote de 1).
+- Siguiente: UNNE Agronomía e Industrial (FCA), UNaM (FIO, FCEQyN).

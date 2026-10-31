@@ -1,18 +1,34 @@
 ﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id;estado;motivo
-UNComa;Guía Universitario en Turismo;2,5;;;https://uncoma.edu.ar/wp-content/uploads/2022/09/ord_1062_20061.pdf;"1|Turismo como Práctica Social
-1|Recursos Naturales Turísticos
-1|Patrimonio Cultural Turístico I
-1|Técnica y Dinámica de Grupos I
-1|Patrimonio Cultural Turístico II
-1|Práctica Profesional I
-1|Servicios de Primeros Auxilios
-2|Recreación
-2|Práctica Profesional II
-2|Inglés I
-2|Organizaciones Turísticas
-2|Técnica y Dinámica de Grupos II
-2|Inglés II
-2|Portugués I
-3|Práctica Profesional III
-3|Inglés III
-3|Portugués II";lector ord. 1062 UNComa;;"Ord. 1062/06, tabla de correlatividades (OCR limpio); 17 asignaturas por año según la organización curricular (sin las 2 Jornadas Académicas).";UNComa;148c8dc5-344b-4f5b-a445-d1a628b5116c;aceptada;
+UNNE;Arquitectura;6;;;http://www.arq.unne.edu.ar/wp-content/uploads/2020/11/Correlatividades-PLAN-DE-ESTUDIOS-2018_P_T_CD-final.pdf;"1|Arquitectura I
+1|Sistemas de Representación y Expresión
+1|Ciencias Básicas Aplicadas al Diseño
+1|Introducción a la Tecnología
+1|Introducción al Diseño
+2|Arquitectura II
+2|Morfología I
+2|Construcciones I
+2|Estructuras I
+2|Instalaciones I
+2|Historia y Crítica I
+2|Teoría del Diseño Arquitectónico I
+3|Arquitectura III
+3|Morfología II
+3|Construcciones II
+3|Estructuras II
+3|Instalaciones II
+3|Historia y Crítica II
+3|Introducción al Urbanismo y al Planeamiento
+4|Arquitectura IV
+4|Construcciones III
+4|Estructuras III
+4|Instalaciones III
+4|Urbanismo
+4|Historia y Crítica III
+4|Teoría del Diseño Arquitectónico II
+5|Arquitectura V
+5|Organización y Producción de Obras
+5|Planeamiento y Ordenamiento Territorial
+5|Gestión y Producción del Hábitat Social
+6|Trabajo Final de Carrera
+6|Práctica Profesional Asistida
+6|Organización, Legislación y Gestión Profesional";IA (Claude);;"Años (niveles) de la página arq.unne.edu.ar/arquitectura; nombres del PDF de correlatividades Plan 2018. Sin Curso de Ingreso, electivas ni Seminario PPA en Tecnología.";UNNE;77b96bb1-bb14-4e69-b53f-ef083f3cb276;aceptada;
