@@ -2326,3 +2326,7 @@
 - UNL: `planes_documentos UNL` (vista previa) da 0. Las 11 `pdf_con_texto` del sondeo ya tienen materias en la base; las 29 ofertas de UNL sin materias son Música (orientaciones), Medicina, Física, Terapia Ocupacional, Trabajo Social y tecnicaturas cuyas páginas apuntan a la página de electivas (falso positivo) o sin plan publicado. Sondeo de UNL desactualizado.
 - `planes_documentos UNJu,UNSE,UNRaf,UNRC` (vista previa): 0 planes. Sus filas ya están cerradas con motivo (ciclos 324, 342).
 - Siguiente: UTN `plan_en_otra_pagina` (11), UNR (14), UNC (15); UADER `js` sin Drive.
+
+## 2026-11-01 (418) — UTN: sin oferta en la base del scraper, nada escrito en datos
+- Tests OK (1050). `planes_documentos UTN` (vista previa) da 0: UTN no está en la base del scraper y `carreras_de_guias` no acepta la sigla UTN (no está entre sus universidades). El lector `plan_utn` (ciclo 404) queda sin donde cargar acá; se prueba donde esté la base de producción.
+- Pendiente: alta de UTN en la base (decisión de una persona o mapeo de la guía en `carreras_de_guias`). Siguiente: UNR (14) y UNC (15) `plan_en_otra_pagina`/`pdf_con_texto`; UADER `js` sin Drive.
