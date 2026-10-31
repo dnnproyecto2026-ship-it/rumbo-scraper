@@ -1,0 +1,25 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UPC;Tecnicatura Universitaria en Actividad Física;3;;;https://www.upc.edu.ar/wp-content/uploads/2025/09/DI-2025-791-APN-SSPUMCH-Tecnicatura-Universitaria-en-Actividad-Fisica-Aprobacion-de-las-modificaciones-de-la-carrera-a-partir-de-la-RR-UPC-2024-0276.pdf;"1|Actividad Física y Salud 1
+1|Anatomía y Fisiología del Movimiento
+1|Entrenamiento 1
+1|Tendencias Actuales de la Actividad Física 1
+1|Práctica Profesional 1
+1|Competencias socio-afectivas y cognitivas para el ámbito profesional
+1|Ética Profesional
+1|Primeros Socorros y RCP
+1|Dinámica de Grupos para la Actividad Física
+2|Evaluación de la Aptitud Física
+2|Análisis del Movimiento
+2|Fisiología del Ejercicio 1
+2|Entrenamiento 2
+2|Tendencias Actuales de la Actividad Física 2
+2|Actividad Física y Salud 2
+2|Práctica Profesional 2
+2|Práctica Profesional 3
+3|Fisiología del Ejercicio 2
+3|Entrenamiento 3
+3|Práctica Profesional 4
+3|Planeamiento y Gestión de Proyectos para la Actividad Física
+3|Tecnología y Equipamiento Aplicado a la Actividad Física
+3|Marketing y Comunicación Digital
+3|Políticas Públicas y Marcos Legales";lector página de la carrera UPC;;"Anexo de la Disposición 791/2025: 24 asignaturas (9+8+7), 1408 h. Nombres del anexo (la página escribe 'Actividad Fiscal y Salud 2' y parte 'Planeamiento y Gestión de / Proyectos'). PENDIENTE: la carrera no está en la base del scraper (UPC sin cargar); completar carrera_id al cargarla.";Universidad Provincial de Córdoba;

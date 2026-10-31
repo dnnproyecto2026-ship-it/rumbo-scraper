@@ -50,6 +50,8 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 7. Resto del país: UADER, UNT, UNSJ, UNCuyo, USPT, UNMdP, UNaM, UNNE…
 
 ## Bloqueadas (relevamiento/instituciones.json)
+- UNSL (carreras.unsl.edu.ar): captcha por acceso desde fuera de Argentina (2026-10-31); no se evade, reintentar otro día.
+- UPC: no está en la base del scraper; guía con nombres sucios (bitácora 388). Hoja del plan de Actividad Física lista en `data/planes_manuales_upc_actfis.csv` (falta `carrera_id`).
 - UNdeC, UNSAM, UNLaR y otras 4: el sitio no deja leer sus carreras (registrado 2026-10-10).
 
 - UB: 10 carreras virtuales (FEDEV) sin ficha en el sitio desde la corrida del 22/10; no re-importar UB desde una corrida nueva sin conservar esas 10. Maestría en Traducción (posgrado) sin leer.

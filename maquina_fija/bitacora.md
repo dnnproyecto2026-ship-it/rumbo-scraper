@@ -2156,3 +2156,10 @@
 - UNER Ing. en Transporte (`plan_en_pagina`; `planes_documentos UNER` da 0): la página lista 5 años en una sola lista, pero ofrece dos planes (2025 Res. CS 6/25 y 2015 Res. CS 273/15) sin decir cuál es el que se muestra, hay nombres partidos en dos renglones ("Transporte Aéreo" / "Operativa I") y placeholders ("Optativa II", "Optativo III", sin Optativa I). No se puede comprobar contra el documento oficial: no se carga. Los dos PDF de plan (enlaces "→ Plan de Estudio 2025/2015") son la vía; mirar si tienen texto.
 - Sin cambios de código ni commit.
 - Siguiente: UNER Transporte vía los PDF de plan; UCU Acompañante Terapéutico, UNSL Producción Musical, UPC Actividad Física (`plan_en_pagina`, 1 oferta cada una).
+
+## 2026-10-31 (388) — UNSL bloqueada por captcha; UPC Actividad Física: plan verificado, falta la carrera en la base
+- UNSL Producción Musical: `carreras.unsl.edu.ar` devuelve "Verificación de acceso" (captcha por acceso desde fuera de Argentina). Es un bloqueo: no se evade. Registrada como bloqueada; reintentar otro día.
+- UCU Acompañante Terapéutico: la página trae el plan y `plan_por_anios` lo lee, pero no se cotejó ni se cargó en este ciclo (pendiente).
+- UPC Actividad Física: `plan_upc` lee 25 renglones de la página, pero con un nombre partido ("Planeamiento y Gestión de / Proyectos…") y un error de tipeo ("Actividad Fiscal y Salud 2"). El anexo de la Disposición 791/2025 (PDF con texto, en upc.edu.ar) trae las 24 asignaturas por año (9+8+7, 1408 h), coincide con la página y corrige ambos nombres. Hoja `data/planes_manuales_upc_actfis.csv` con los nombres del anexo.
+- UPC NO está en la base del scraper (62 universidades); el sondeo viene de producción. `carreras_de_guias UPC` (vista previa) da 66 nuevas con nombres sucios ("Preinscripcione abiertas…") y duplicados: no la apliqué. Nada escrito en la base. Pendiente: limpiar la guía de UPC antes de cargarla, luego completar `carrera_id` de la hoja y correr `planes_manuales`.
+- Siguiente: UCU Acompañante Terapéutico (cotejo y carga); limpieza de la guía de UPC; UNER Transporte vía los PDF de plan.
