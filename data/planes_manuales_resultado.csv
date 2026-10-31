@@ -1,26 +1,32 @@
 ﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id;estado;motivo
-UNComa;Tecnicatura Auxiliar Universitario en Nutrición;3;;;https://uncoma.edu.ar/wp-content/uploads/2022/09/ord_1018_20171.pdf;"1|Introducción a la Química
-1|Biología General
-1|Alimentación y Sociedad
-1|Fundamentos de la Alimentación I
-1|Química de los Alimentos
-1|Comunidad y Salud
-1|Fundamentos de la Alimentación II
-1|Estructura y Función Normal I
-2|Estructura y Función Normal II
-2|Microbiología y Parasitología
-2|Estadística General
-2|Bioquímica de la Nutrición
-2|Nutrición Normal
-2|Organización de Servicios Gastronómicos
-2|Inocuidad Alimentaria
-2|Seguridad Alimentaria
-2|Educación Alimentaria I
-3|Educación Alimentaria II
-3|Estadística Aplicada
-3|Técnicas Culinarias
-3|Salud Pública, Salud Colectiva y Alimentación
-3|Trabajo Final Integrador
-3|Políticas Públicas y Legislación
-3|Epidemiología
-3|Nociones de Tecnología y Conservación";lector ord. 1018 UNComa;;"Cuadro por año y cuatrimestre; Nutrición Normal (anual) figura en los dos cuatrimestres de 2.º y se carga una vez. Sin contenidos mínimos.";UNComa;720d2b08-5766-4021-9f3f-31192438295c;aceptada;
+UNL;Tecnicatura Universitaria en Informática de Gestión;2.5;;;https://www.unl.edu.ar/wp-content/uploads/2018/05/Res-CS-106-20-Plan-de-estudios-TUIG.pdf;"1|Comunicación Digital en las Organizaciones
+1|Elementos Básicos de Álgebra, Lógica y Estadística
+1|Sistemas Operativos
+1|Introducción a la web
+1|Introducción a la programación
+1|Elementos para la comunicación digital
+2|Redes y conectividad de Recursos
+2|Base de datos
+2|Programación I
+2|Economía y Gestión de Empresas
+2|Programación II
+2|Legislación y seguridad en sistemas de gestión
+3|Programación Web
+3|Informática de Gestión
+3|Comercio Electrónico
+3|Proyecto Final de Carrera";lector plan TUIG 2020 UNL;;"Tabla 3.10 por cuatrimestre (1.º 1-3, 2.º 4-6, 3.º 7-9, 4.º 10-12, 5.º 13-16); 5 cuatrimestres, el 5.º va en 3.º año. Contrastada con la imagen de la página.";UNL;5d91aaa8-8507-4dd0-a022-1c71369a632e;aceptada;
+UNL;Tecnicatura Universitaria en Informática aplicada al Diseño Multimedia y de Sitios Web;2.5;;;https://www.unl.edu.ar/wp-content/uploads/2018/05/plan-multimedia-sitios-web.pdf;"1|Elementos de Programación
+1|Organización de computadoras y Sistemas Operativos
+1|Redes de Datos
+1|Internet
+1|Programación Web I
+1|Comunicación Visual y Usabilidad
+2|Tecnología Multimedia
+2|Programación Web II
+2|Sistemas Gestores de Contenidos
+2|Seguridad en Aplicaciones Web
+2|Programación Web III
+2|Tecnologías Web
+3|Comercio Electrónico
+3|Desarrollo de Aplicaciones Móviles
+3|Proyecto Final";lector plan multimedia UNL;;"Tabla 1 por cuatrimestre (3 por cuatrimestre, 5 cuatrimestres: 2 años y medio); el 5.º va en 3.º año. Contrastada con la imagen de la página.";UNL;f013f2fe-7716-4106-a9a2-85275b43956a;aceptada;

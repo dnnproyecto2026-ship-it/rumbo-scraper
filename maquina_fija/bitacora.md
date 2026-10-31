@@ -2009,3 +2009,9 @@
 - Cotejo literal OK (25/25), `--apply`, `verificar_catalogo UNComa`, exportado con `Archivo:`. Listo para cargar a producción (UNComa, lote de 1; junto con Control e Higiene y Adm. Pública).
 - Pendiente UNComa: Desarrollo Web/Software Libre/Planificación Ambiental (anexo imagen), Letras, Pesquera, Acuicultura, Turismo, Farmacia.
 - Siguiente: UNC Bioquímica/Farmacia, UNLu, UNComa Pesquera/Acuicultura.
+
+## 2026-10-31 (363) — UNL: Tec. Informática de Gestión (16) y Tec. Informática aplicada al Diseño Multimedia y Sitios Web (15) cargadas en la base por planes_manuales
+- `planes_documentos UNL` dio 0. Los dos PDF de FICH (Res. CS 106/20 y plan multimedia) traen la tabla por cuatrimestre; hoja `data/planes_manuales_unl_fich.csv`. Cuatrimestres comprobados contra la imagen de cada página (3 por cuatrimestre; TUIG 5.º = 13–16); 5 cuatrimestres = 2,5 años, el 5.º va en 3.º año.
+- Cotejo literal OK (31/31), `--apply`, `verificar_catalogo UNL` (materias 1380/1381), exportado con `Archivo:`. Listo para cargar a producción (UNL, lote de 1; junto con Saneamiento Ambiental del ciclo 359).
+- Pendiente UNL: Arquitectura, Ing. Ambiental, IA, Recursos Hídricos, Diseño (ya hechos), Lic. Química, Perito Topocartógrafo, Software Libre (`pdf_con_texto`); Videojuegos escaneado; 2 `caida`.
+- Siguiente: UNL Ing. Ambiental/IA/Recursos Hídricos (FICH), UNC Bioquímica/Farmacia, UNComa Pesquera.

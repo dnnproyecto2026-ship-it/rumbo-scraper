@@ -101,3 +101,7 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 ## Actualización ciclo 357 (2026-10-31)
 - Listo para cargar a producción: UCH (lote de 1) — Lic. en Relaciones Internacionales, 37 materias (`plan_uch` ampliado). Sumar a lo ya listo de UNLP, UCALP, Siglo 21, UNPAZ y UCSE (ciclos 337-356).
 - Próximo: UNComa `pdf_con_texto` (12 ordenanzas), UNL, UNDelta; UCH restante necesita OCR/`planes_manuales` (fuente ilegible).
+
+## Actualización ciclo 363 (2026-10-31)
+- Listo para cargar a producción: UNL (lote de 1) — Tec. Informática de Gestión (16) y Tec. Informática aplicada al Diseño Multimedia y Sitios Web (15), por `planes_manuales` (`data/planes_manuales_unl_fich.csv`). Se suman a Saneamiento Ambiental (ciclo 359).
+- Próximo: UNL FICH (Ing. Ambiental, IA, Recursos Hídricos, Software Libre), UNC Bioquímica/Farmacia, UNComa Pesquera/Acuicultura.
