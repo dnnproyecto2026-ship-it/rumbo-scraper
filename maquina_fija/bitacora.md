@@ -1898,3 +1898,9 @@
 - En la base del scraper esa tecnicatura ya tiene 26 materias sin año (falta "Práctica Profesional"), por eso la vista previa da 0 aquí; en producción el sondeo la marca sin plan. Listo para correrlo desde donde falte el plan.
 - Resto de UNSE FHU sin cargar, con motivo: Contador (`Finanzas PúblicasIngl`, nombre pegado), Enfermería (años y cuatrimestres mezclados en la página), Historia (plan solo en PDF/adjunto), Trabajo Social sin fetch (0 bytes), Salud/Sociología sin lectura limpia.
 - Siguiente: UDA/UDC/UCongreso (`plan_en_pagina`), UCCuyo/UADER (`js`).
+
+## 2026-10-31 (343) — UDA: lector `plan_uda` entiende los paneles por año con lista "Materias"; nada cargado
+- UDA tiene 5 carreras sin plan en la base. Licenciatura en Criminalística: la página imprime el plan dos veces con nombres y cantidades distintas (2.º año 9 vs 5 materias); no se sabe cuál es el vigente, así que el lector devuelve vacío (un plan dudoso es peor que ninguno). Prueba nueva en `tests/test_planes_upe.py`. Tests: 1004 OK.
+- Lic. en Calidad, Medio Ambiente e Higiene y Seguridad: el lector general trae basura ("Asignaturas Anuales", "Talleres", un mail) y "Pasantías Clínicas Esenciales (1)" parece error de plantilla de la página: no se carga. Contador, Administración y Economía: sin revisar aún.
+- UDC: `carreras_de_guias` trae 0 carreras (guía vacía); Enfermería y Acompañamiento Terapéutico siguen sin plan, reintentar.
+- Siguiente: UCongreso (11 sin plan) y las 3 de UDA sin revisar (Contador, Administración, Economía).

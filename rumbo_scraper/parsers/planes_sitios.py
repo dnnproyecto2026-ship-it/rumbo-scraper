@@ -7188,6 +7188,27 @@ def plan_uda(html: str) -> list[tuple[str, int]]:
     if not primeros:
         return []
     materias: list[tuple[str, int]] = []
+    # (Criminalística's page: a panel per year, its subjects the list under a "Materias" heading.)
+    anio = None
+    impresos: list[list[tuple[str, int]]] = []
+    for elemento in soup.find_all(True):
+        texto = clean_text(elemento.get_text(" ")) if elemento.name in ("button", "h4", "h5", "a", "span") else ""
+        if re.fullmatch(r"(?i)(primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o", texto):
+            # (The page prints the plan twice, the old one and the newest: a year back is the new print.)
+            if anio and anio_de(texto) < anio:
+                impresos.append(materias)
+                materias = []
+            anio = anio_de(texto)
+        elif elemento.name == "h5" and re.fullmatch(r"(?i)materias", texto) and anio:
+            lista = elemento.find_next_sibling()
+            if lista is not None and lista.name in ("ol", "ul"):
+                for item in lista.find_all("li"):
+                    _agregar(materias, clean_text(item.get_text(" ")), anio)
+    if materias:
+        # (Printed twice with different subjects, which one is the plan is not known.)
+        if any({n for n, _ in otro} != {n for n, _ in materias} for otro in impresos):
+            return []
+        return desde_el_primero(materias)
     anio = None
     for linea in lineas[primeros[-1]:]:
         if re.match(r"(?i)t[íi]tulo (?:de grado|de pregrado|universitario|final)\b|t[íi]tulo:", linea):

@@ -530,6 +530,22 @@ class PlanUda(unittest.TestCase):
                                           ("Práctica (Sólo para Título Intermedio)", 2), ("Estrategia", 3)])
 
 
+    def test_paneles_por_anio_con_lista_de_materias(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_uda
+        panel = ("<button>{a}</button><div><h5>Objetivo</h5><p>Algo.</p><h5>Materias</h5><ol>{li}</ol>"
+                 "<h5>Trayecto Curricular</h5><p>Texto.</p></div>")
+        una = (panel.format(a="PRIMER AÑO", li="<li>Dibujo Pericial</li><li>Química Forense I</li>")
+               + panel.format(a="SEGUNDO AÑO", li="<li>Balística Forense</li>"))
+        self.assertEqual(plan_uda("<main>" + una + "</main>"),
+                         [("Dibujo Pericial", 1), ("Química Forense I", 1), ("Balística Forense", 2)])
+        # Printed twice with different subjects: which one is the plan is not known.
+        otra = (panel.format(a="PRIMER AÑO", li="<li>Dibujo Pericial</li>")
+                + panel.format(a="SEGUNDO AÑO", li="<li>Balística Forense</li>"))
+        self.assertEqual(plan_uda("<main>" + una + otra + "</main>"), [])
+        self.assertEqual(plan_uda("<main>" + una + una + "</main>"),
+                         [("Dibujo Pericial", 1), ("Química Forense I", 1), ("Balística Forense", 2)])
+
+
 class PlanUcsf(unittest.TestCase):
     def test_nombre_en_dos_vinetas_se_une(self):
         from rumbo_scraper.parsers.planes_sitios import plan_ucsf
