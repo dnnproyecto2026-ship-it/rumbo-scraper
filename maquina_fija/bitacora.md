@@ -1997,3 +1997,9 @@
 - Cotejo literal OK (34/34), `--apply`, `verificar_catalogo UNC` (materias 1143/1152), exportado con `Archivo:`. Listo para cargar a producción (UNC, lote de 1).
 - Pendiente UNC: Bioquímica y Farmacia (ORD_5_2014, 12 MB), Artes (Visuales, Coral y Música), Odontología y Cs. Económicas (`plan_en_pagina`), FFyH/FCM (`caida`).
 - Siguiente: UNC Bioquímica/Farmacia, UNLu, UNComa ord_1521.
+
+## 2026-10-31 (361) — UNComa: Tec. Univ. en Administración Pública (19 materias) cargada en la base por planes_manuales
+- Ordenanza 1521/14 (cuadro por año, cuatrimestre y horas; el texto tiene un "131" por "13" y un salto de página en 2.º). Hoja `data/planes_manuales_uncoma_admpublica.csv` (6/7/6 materias por año). "Idioma Extranjero" sin la lista de idiomas entre paréntesis.
+- Cotejo literal OK (19/19), `--apply`, `verificar_catalogo UNComa`, exportado con `Archivo:`. Listo para cargar a producción (UNComa, lote de 1; junto con Control e Higiene del ciclo 358).
+- Pendiente UNComa: Nutrición (ord_1018), Desarrollo Web/Software Libre/Planificación Ambiental (anexo imagen), Letras, Pesquera, Acuicultura, Turismo.
+- Siguiente: UNC Bioquímica/Farmacia, UNLu, UNComa Nutrición.

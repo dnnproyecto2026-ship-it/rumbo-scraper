@@ -1,0 +1,20 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNComa;Tecnicatura Universitaria en Administración Pública;3;;;https://uncoma.edu.ar/wp-content/uploads/2022/09/ord_1521_20141.pdf;"1|Derecho Constitucional
+1|Sociología
+1|Administración General
+1|Historia Económica y Social Argentina
+1|Ciencia y Conocimiento Científico
+1|Sociología de las Organizaciones
+1|Matemática y Estadística
+2|Teoría Contable
+2|Economía
+2|Gestión Organizacional
+2|Tecnologías de la Información
+2|Derecho Administrativo
+2|Tecnologías de Gestión
+3|Estado y Sociedad
+3|Idioma Extranjero
+3|Gestión de Recursos Humanos
+3|Teoría de la Administración Pública
+3|Taller de Finanzas Públicas
+3|Seminario de Integración y Aplicación";lector ord. 1521 UNComa;;;UNComa;cf7d2bdc-8410-478c-82a2-19f990700e56
