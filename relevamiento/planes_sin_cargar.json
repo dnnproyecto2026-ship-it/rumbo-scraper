@@ -2879,15 +2879,5 @@
    "https://unlc.edu.ar/licenciatura-en-ciencias-ambientales/"
   ],
   "revisado": "2026-10-31"
- },
- {
-  "universidad": "UNLa",
-  "carrera": "Licenciatura en Trabajo Social",
-  "carrera_id": null,
-  "motivo": "El plan es un PDF con \"Primer Año - Primer Cuatrimestre\" por tabla; el lector general lo toma sin años y con 25 de unas 45 filas (módulos e idiomas con celdas partidas). Falta un lector del PDF con años.",
-  "documentos": [
-   "https://www.unla.edu.ar/documentos/licenciaturas/trabajo_social/Plan%20de%20estudios.pdf"
-  ],
-  "revisado": "2026-10-31"
  }
 ]

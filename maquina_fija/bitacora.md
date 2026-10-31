@@ -2303,3 +2303,8 @@
 - `planes_documentos UNLa --apply`: nuevos Nutrición (34), Gestión Ambiental Urbana (36), Audiovisión (55), Relaciones Internacionales (54); Seguridad Ciudadana 43 y Ciclo 27 (antes 47/30 mal repartidas por año). Se omiten las optativas/electivas (política del cargador). `verificar_catalogo UNLa`: materias 440/440; `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UNLa, lote de 1).
 - Sacada tras cargar: Lic. Trabajo Social (25 materias sin año de un PDF de ~45 filas); registrada en `planes_sin_cargar.json`. Pendiente: lector del PDF con "Año - Cuatrimestre" para Trabajo Social.
 - Siguiente: UNLa Trabajo Social (lector PDF); UNLP Inchausti TUPA; UADER nodes sin Drive.
+
+## 2026-10-31 (414) — UNLa Trabajo Social: 37 materias cargadas con lector nuevo `plan_unla_tabla`
+- El PDF del plan trae una tabla con fila de encabezado "Primer Año - Primer Cuatrimestre"; el lector nuevo lee la tabla con pdfplumber (nombres en varios renglones unidos). No lee idiomas, módulos de informática ni "Seminario / Taller **" (electivas/paquetes de módulos); sale la nota "(incluye tutorías…)". Pruebas en `tests/test_planes_unla.py`; tests 1049 OK.
+- Cotejo literal 37/37 contra el PDF oficial, `--apply`, `verificar_catalogo UNLa` (materias 998/998), `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UNLa, lote de 1; reemplaza al ciclo 413 en el mismo lote). Sacada de `planes_sin_cargar.json`.
+- Nota: la vista previa de UDA/UMendoza dio 0 (UDA a veces da la Lic. Administración ya cargada: el sitio responde de forma intermitente). Siguiente: UNLP Inchausti TUPA; UADER nodes sin Drive; UCASAL `pdf_con_texto`.

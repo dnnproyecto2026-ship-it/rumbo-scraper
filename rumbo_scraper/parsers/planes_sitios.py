@@ -7895,6 +7895,47 @@ plan_unlu_cuatrimestres.ruta = True  # type: ignore[attr-defined]
 plan_unlu_cuatrimestres.respaldo = True  # the site's other layouts go to the general reader
 
 
+_ANIO_UNLA = re.compile(r"^(Primer|Segundo|Tercer|Cuarto|Quinto|Sexto)\s+A[ñn]o\b", re.I)
+_TRANSVERSAL_UNLA = re.compile(r"(?i)^(idioma|m[óo]dulo de inform|inform[áa]tica m[óo]dulo)|\*\*|Seminario\s*/\s*Taller")
+
+
+def plan_unla_tabla(ruta: str) -> list[tuple[str, int]]:
+    """UNLa's plan PDFs ("Primer Año - Primer Cuatrimestre" over a bordered
+    table "Código / Unidad curricular / Régimen / Formato…"): a full-width row
+    with the year and term, then a row per subject whose first cell is its
+    number (a trailing "*" marks an equivalence), its name wrapped over the
+    second cell, and its regime ("Anual", "Cuatrimestral"). The foreign
+    language levels, the computing modules and the "Seminario / Taller **"
+    electives are not read: each stands for a choice or a bundle of modules
+    the plan does not name as one subject. A parenthetical note about the
+    tutoring is not part of the name."""
+    import pdfplumber
+
+    materias: list[tuple[str, int]] = []
+    anio = 0
+    with pdfplumber.open(ruta) as pdf:
+        for pagina in pdf.pages:
+            for tabla in pagina.extract_tables():
+                for fila in tabla:
+                    primera = clean_text(fila[0] or "")
+                    encabezado = _ANIO_UNLA.match(primera)
+                    if encabezado:
+                        anio = _ORDINALES[encabezado.group(1).lower()]
+                        continue
+                    if not anio or len(fila) < 4 or not re.fullmatch(r"\d{1,2}\*?", primera):
+                        continue
+                    if (fila[3] or "").strip() not in ("Anual", "Cuatrimestral", "Bimestral"):
+                        continue
+                    nombre = clean_text(re.sub(r"\(incluye[^)]*\)", "", (fila[1] or "").replace("\n", " ")))
+                    if nombre and not _TRANSVERSAL_UNLA.search(nombre):
+                        _agregar(materias, nombre, anio)
+    return desde_el_primero(materias)
+
+
+plan_unla_tabla.ruta = True  # type: ignore[attr-defined]
+plan_unla_tabla.respaldo = True  # the site's other documents go to the general reader
+
+
 # UNM's plan sheets: "year  term  code  name  correlatives  hours".
 _FILA_UNM = re.compile(r"^\s*([1-7])\s+(\d{1,2}(?:\s*-\s*\d{1,2})?)\s+(\d{4,6})\s+(\S.*?)(?:\s{2,}|$)", re.M)
 _NO_NOMBRADA_UNM = re.compile(r"(?i)optativ|espec[íi]fica|a elecci[óo]n|electiv")
