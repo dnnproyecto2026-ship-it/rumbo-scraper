@@ -130,3 +130,7 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 ## Actualización ciclo 412 (2026-10-31)
 - Listo para cargar a producción: UNAU (lote de 1) — Nutrición (45), Ciencias Ambientales (37), Administración de Negocios (39), Tec. Desarrollo Agropecuario (28), Tec. Instrumentación Quirúrgica (29); lector `plan_unau` (commit 2ced8ac8). Kinesiología sin cargar (la página dice otro nombre de carrera).
 - Próximo: UNLa (4 `plan_en_pagina`), luego UNLP Inchausti TUPA.
+
+## Actualización ciclo 415 (2026-10-31)
+- UNLP Inchausti TUPA: lector `plan_inchausti` commiteado (469de41e), pero la carrera no está en la base del scraper ni en la guía del Ministerio: nada listo para cargar. Pendiente hasta que la carrera exista.
+- Próximo: UCASAL `pdf_con_texto` (30); UADER nodes sin Drive.
