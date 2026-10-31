@@ -35,6 +35,17 @@ class PlanDnguCodigoTest(unittest.TestCase):
         filas = [_fila(200, "31320", "1", "BIOLOGÍA HUMANA")]
         self.assertEqual(plan_dngu_codigo([_pagina(filas, [(180, "PRIMER AÑO")])]), [])
 
+    def test_a_first_row_centred_over_two_lines_and_a_note_under_the_last_row(self):
+        # (Page two of UADER's Actividad Física y Deporte: the first row's name starts on the code's line,
+        # and the last row is followed by a note with no code.)
+        filas = [_fila(200, "31410", "9", "GIMNASIA DEPORTIVA Y/SU DIDÁCTICA I"),
+                 _fila(228, "31411", "0", "PRÁCTICAS EDUCATIVAS/NO FORMALES"),
+                 _fila(256, "31411", "1", "BÁSQUET Y SU/DIDÁCTICA")]
+        nota = [{"text": "PRÁCTICAS", "x0": 134, "x1": 186, "top": 300}, {"text": "TERRITORIALES", "x0": 134, "x1": 205, "top": 311}]
+        pagina = _pagina(filas, [(180, "PRIMER AÑO")]) + nota
+        materias = plan_dngu_codigo([pagina])
+        self.assertEqual([n for n, _ in materias], ["Gimnasia Deportiva y Su Didáctica I", "Prácticas Educativas No Formales", "Básquet y Su Didáctica"])
+
 
 if __name__ == "__main__":
     unittest.main()

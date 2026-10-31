@@ -1804,33 +1804,59 @@ def plan_dngu_codigo(paginas: list[list[dict]]) -> list[tuple[str, int]]:
                            "abierta": digito is None, "lineas": []})
         if any(f["abierta"] for f in pagina[:-1]):
             return []
+        # What hangs under the last row after a gap (a note with no code, the
+        # "TÍTULO:" and total hours footer) is not its name: a name's lines are
+        # no more than a line apart.
+        if pagina and not pagina[-1]["abierta"]:
+            borde = float(pagina[-1]["y"]) + 6
+            for y, texto in sorted(lineas):
+                if y > borde - 6 and not texto.startswith("@"):
+                    if y - borde > 16:
+                        lineas = [l for l in lineas if l[0] < y - 1]
+                        break
+                    borde = y
         # Year headings and name lines, in the order they sit.
         restantes = [l for l in lineas if not l[1].startswith("@")]
         titulos = [(y, int(t[1:])) for y, t in lineas if t.startswith("@")]
-        posicion = 0
-        for fila in pagina:
-            if fila["abierta"]:
-                tomadas = restantes[posicion:]
-                posicion = len(restantes)
-            else:
-                # The page's first row sits at the top of its cell, its name
-                # on the code's own line.
-                if not posicion and restantes and abs(restantes[0][0] - float(codigos[0]["top"])) <= 3:
-                    fila["y"] = restantes[0][0]
-                antes = [l for l in restantes[posicion:] if l[0] < fila["y"] - 3]
-                en = [l for l in restantes[posicion + len(antes):] if abs(l[0] - fila["y"]) <= 3]
-                despues = restantes[posicion + len(antes) + len(en):][:len(antes)]
-                if len(en) > 1 or len(despues) < len(antes) or any(l[0] <= fila["y"] + 3 for l in despues):
-                    return []
-                tomadas = antes + en + despues
-                posicion += len(tomadas)
-            fila["lineas"] = [t for _, t in tomadas]
-            marca = [a for y, a in titulos if y < (fila["y"] if fila["y"] is not None else float("inf"))]
-            if fila["y"] is None:
-                marca = [a for _, a in titulos]
-            anio = marca[-1] if marca else anio
-            fila["anio"] = anio
-        if posicion != len(restantes):
+        anio_inicial = anio
+        for desde_la_linea in (True, False):
+            anio = anio_inicial
+            posicion = 0
+            y_de = [f["y"] for f in pagina]
+            bien = True
+            for fila in pagina:
+                if fila["abierta"]:
+                    tomadas = restantes[posicion:]
+                    posicion = len(restantes)
+                else:
+                    # The page's first row may sit at the top of its cell, its
+                    # name on the code's own line; or be centred like the rest
+                    # (the page where that leaves a row without name is read
+                    # the other way).
+                    if desde_la_linea and not posicion and restantes and abs(restantes[0][0] - float(codigos[0]["top"])) <= 3:
+                        fila["y"] = restantes[0][0]
+                    antes = [l for l in restantes[posicion:] if l[0] < fila["y"] - 3]
+                    en = [l for l in restantes[posicion + len(antes):] if abs(l[0] - fila["y"]) <= 3]
+                    despues = restantes[posicion + len(antes) + len(en):][:len(antes)]
+                    if len(en) > 1 or len(despues) < len(antes) or any(l[0] <= fila["y"] + 3 for l in despues):
+                        bien = False
+                        break
+                    tomadas = antes + en + despues
+                    posicion += len(tomadas)
+                    if not tomadas:
+                        bien = False
+                        break
+                fila["lineas"] = [t for _, t in tomadas]
+                marca = [a for y, a in titulos if y < (fila["y"] if fila["y"] is not None else float("inf"))]
+                if fila["y"] is None:
+                    marca = [a for _, a in titulos]
+                anio = marca[-1] if marca else anio
+                fila["anio"] = anio
+            if bien and posicion == len(restantes):
+                break
+            for fila, y in zip(pagina, y_de):
+                fila["y"] = y
+        else:
             return []
         filas.extend(pagina)
     materias: list[tuple[str, int]] = []
