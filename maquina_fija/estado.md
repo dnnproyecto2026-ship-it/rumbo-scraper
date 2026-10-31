@@ -113,3 +113,8 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 ## Actualización ciclo 380 (2026-10-31)
 - Listo para cargar a producción: UFLO (lote de 1) — 14 planes, 549 materias, leídos de la página de cada carrera. Falta el cotejo al azar contra la página (bitácora 380). Ingeniería Ambiental quedó afuera (nombres pegados).
 - Próximo: UDA (Enfermería, Tec. de la Salud, Calidad-MA-HyS), UDC (`plan_en_pagina`, sin lector). Listo para cargar: UDA Criminalística (ciclo 383, lote de 1).
+
+## Actualización ciclo 385 (2026-10-31)
+- UDC: udc.edu.ar bloqueada (403 Cloudflare), no se evade; reintentar otro día.
+- UDA ciclos de complementación (Enfermería 8 materias legible en la página, Tecnologías de la Salud, Bioimágenes, Ed. Física): no están en la base del scraper (la guía no los lista); necesitan decisión sobre cómo cargarlos.
+- Próximo: UNaM FCEQyN/FIO, UNNE Artes/Eco, UNC Artes/Odontología/Económicas.

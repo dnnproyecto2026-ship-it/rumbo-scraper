@@ -2139,3 +2139,8 @@
 - Página de la carrera leída con el visitante: plan en 4 años (9+9+8+7). Fuera: "Pasantías Clínicas Esenciales (1)" de 3.º (parece resto de otra carrera) y las 6 "Asignaturas Anuales" (sin año). Duración 4 (por los 4 años del plan). Hoja `data/planes_manuales_uda_cma.csv`.
 - Cotejo literal OK (33/33), `--apply`, `verificar_catalogo UDA` (materias 822/822), exportado con `Archivo:`. Listo para cargar a producción (UDA, lote de 1).
 - Pendiente UDA: Enfermería (7 ofertas), Tecnologías de la Salud. Siguiente: esas dos, luego UDC.
+
+## 2026-10-31 (385) — UDA ciclos de complementación y UDC: sin carga
+- UDA Lic. en Enfermería (ciclo, 18 meses): la página trae el plan limpio (1.º: 5 materias, 2.º: 3, total 8 = "8 materias" de la página), pero la carrera NO existe en la base del scraper: la guía de UDA (`carreras_de_guias UDA`: 28 iguales, 0 nuevas) no lista los ciclos de complementación, y `planes_manuales` exige `carrera_id`. Las 7 ofertas (una por sede) están en producción, que esta máquina no lee. Pendiente: decisión de una persona sobre cómo traer los ciclos a la base (lo mismo vale para Tecnologías de la Salud, Producción de Bioimágenes y Educación Física). Nada escrito.
+- UDC (Acompañamiento Terapéutico, Enfermería, Gestión de la Información de Salud): `udc.edu.ar` responde 403 con desafío de Cloudflare. Bloqueada: no se evade. Reintentar otro día; sin plan en vista previa.
+- Sin cambios de código ni commit. Siguiente: UNaM FCEQyN/FIO (si el sitio responde), UNNE Artes/Eco, UNC Artes/Odontología/Económicas.
