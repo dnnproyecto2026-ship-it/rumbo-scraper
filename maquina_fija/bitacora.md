@@ -1950,3 +1950,8 @@
 - Lector nuevo `plan_econo_unlp` (tabla "Año / Nombre de la Asignatura / Régimen", años "º" y "°", nombres partidos arriba y abajo de la fila del año), con prueba. Las 29 materias cotejadas contra el texto del PDF oficial: OK (1:7, 2:7, 3:7, 4:8).
 - `planes_documentos UNLP --apply`, `verificar_catalogo UNLP`, exportado con `Archivo:`. Listo para cargar a producción (UNLP, lote de 1).
 - Siguiente: UNR/UNNE `plan_en_pagina` o UCCuyo (`js`).
+
+## 2026-10-31 (353) — UNR, UNT y UNLPam: la vista previa de `planes_documentos` dio 0 planes
+- `planes_documentos UNR` y `planes_documentos UNT,UNLPam` terminaron con "Planes: 0"; no se escribió nada. Los 6 `plan_en_pagina` de UNR (fhumyar, fcm) y los de UNLPam (`ing.unlpam.edu.ar/carreras?p=...`) necesitan lector propio por facultad.
+- Una inspección con `curl` de `ing.unlpam.edu.ar` no se siguió: los datos salen solo de código del repo; el lector hay que escribirlo con el visitante del repo.
+- Siguiente: lector para `ing.unlpam.edu.ar` (Analista Programador, Ing. Biomédica) con el visitante del repo, o UNNE `pdf_con_texto`; UCCuyo (`js`) y UNCuyo siguen pendientes.
