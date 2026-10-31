@@ -2285,3 +2285,10 @@
 - `planes_documentos UNT` (vista previa): 0 planes. Las páginas de csnat (Arqueología, TU Documentación y Museología, Cs. Biológicas) ya fueron vistas: Arqueología/TU Documentación se leen con `plan_texto_por_anio` (36 y 22 materias) pero sus planes oficiales son resoluciones escaneadas con OCR que no se puede comprobar (bitácora 883, registradas en `planes_sin_cargar.json`); Cs. Biológicas trae dos planes (2007 y 2013) con listas planas y optativas mezcladas, sin forma de saber cuál es el vigente: no se carga.
 - Sondeo de UNT en gran parte desactualizado respecto de los ciclos 124-125. Nada escrito en datos.
 - Siguiente: UNLP Inchausti TUPA con lector propio; UADER nodes sin Drive; UTN en la Mac (Producción Textil).
+
+## 2026-10-31 (411) — UNLC: 14 planes (385 materias) cargados con lector nuevo `plan_unlc`
+- UNLC no estaba en la base del scraper: `carreras_de_guias UNLC --apply` (16 ofertas nuevas, guía del Ministerio). Sus páginas traen "Plan de estudios" con un renglón por año y por materia, pero escriben la "I" mayúscula como "l" ("lntroducción", "Física ll"). Lector `plan_unlc` (`planes_sitios`): corrige solo eso; un plan con otro error de tipeo ("Climatologla") o con un último año de una sola materia (página cortada) no se lee. Prueba en `tests/test_planes_unlc.py`.
+- `planes_documentos UNLC --apply`: 14 planes, 385 materias. `verificar_catalogo UNLC`: 383/385 (las 2 `no_lo_dice` son "Inglés" e "Idioma Inglés" de Ingeniería: la página dice "lnglés"). `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UNLC, lote de 1).
+- Registradas en `planes_sin_cargar.json`: Lic. Ciencias Ambientales (errores de tipeo) y Tec. Planificación y Ordenamiento Territorial (3.º año con una sola materia, "Geoinfromática").
+- A revisar: Tec. Educación Profesional quedó con 19 de 20 materias (falta "La Educación Técnico Profesional" de 1.º, el cargador la descarta por parecerse al nombre de la carrera). Las páginas de UNLC llevan al pie avisos de spam ("escort"): sitio posiblemente vulnerado; no afecta lo leído.
+- Siguiente: duraciones de UNLC (`completar_duraciones` si existe), UNAU (6 `plan_en_pagina`), UNLa (4).

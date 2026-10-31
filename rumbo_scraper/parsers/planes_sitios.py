@@ -8191,3 +8191,47 @@ def plan_econo_unlp(texto: str) -> list[tuple[str, int]]:
 
 
 plan_econo_unlp.respaldo = True
+
+
+_UNLC_INICIO_L = re.compile(r"(?<![\wáéíóúñ])l(?=[nd][a-záéíóúñ])")
+_UNLC_NUMERAL_L = re.compile(r"(?<=\s)[lI]{1,3}$")
+# What the page misspells beyond the capital "I" typed as "l": "Climatologla", "MicrobiologÍa".
+_UNLC_ERRATA = re.compile(r"[a-záéíóúñ][ÁÉÍÓÚ]|logla\b")
+
+
+def _unlc_i(nombre: str) -> str:
+    """UNLC types a capital "I" as a lowercase "l": "lntroducción", "Física ll"."""
+    nombre = _UNLC_INICIO_L.sub("I", nombre)
+    return _UNLC_NUMERAL_L.sub(lambda m: "I" * len(m.group(0)), nombre)
+
+
+def plan_unlc(html: str) -> list[tuple[str, int]]:
+    """UNLC (unlc.edu.ar): under "Plan de estudios", a line per year
+    ("PRIMER AÑO") and one per subject ("· Cálculo I"), up to "OPTATIVAS" or
+    "TÍTULO A OTORGAR". The page types its capital "I" as "l"; a plan with
+    any other misspelling in it, or whose last year has one subject, is not read."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    for parte in soup.find_all(["script", "style", "nav", "footer", "aside"]):
+        parte.decompose()
+    lineas = [clean_text(linea) for linea in soup.get_text("\n").split("\n")]
+    inicios = [i for i, linea in enumerate(lineas) if re.match(r"(?i)^plan de estudios?$", linea)]
+    if not inicios:
+        return []
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for linea in lineas[inicios[-1] + 1:]:
+        if re.match(r"(?i)^(?:optativas|t[íi]tulo a otorgar)\b", linea):
+            break
+        nuevo = anio_de(linea)
+        if nuevo:
+            anio = nuevo
+        elif anio and linea:
+            linea = re.sub(r"^[·.]\s*", "", linea).replace(" · ", " ")
+            if _UNLC_ERRATA.search(linea):
+                return []
+            _agregar(materias, _unlc_i(linea), anio)
+    # (A last year with one subject is a page cut short: Planificación's "Práctica III".)
+    ultimo = max((a for _, a in materias), default=0)
+    if sum(1 for _, a in materias if a == ultimo) < 2:
+        return []
+    return desde_el_primero(materias)

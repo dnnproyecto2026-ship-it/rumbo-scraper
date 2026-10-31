@@ -2859,5 +2859,25 @@
    "https://uncoma.edu.ar/wp-content/uploads/2022/09/ord_1054_2013_23.pdf"
   ],
   "revisado": "2026-10-31"
+ },
+ {
+  "universidad": "UNLC",
+  "carrera": "Tecnicatura en Planificación y Ordenamiento Territorial",
+  "carrera_id": "b06c038f-9d8a-4a11-8a52-afbc401feea7",
+  "motivo": "La página trae el tercer año con una sola materia (\"Práctica III\"), señal de plan cortado, y un error de tipeo en el segundo (\"Geoinfromática Aplicada II\"). No se carga hasta que la universidad publique el plan completo.",
+  "documentos": [
+   "https://unlc.edu.ar/tecnicatura-en-planificacion-y-ordenamiento-territorial/"
+  ],
+  "revisado": "2026-10-31"
+ },
+ {
+  "universidad": "UNLC",
+  "carrera": "Licenciatura en Ciencias Ambientales",
+  "carrera_id": null,
+  "motivo": "La página escribe mal dos nombres además de la \"I\" como \"l\" (\"Climatologla\", \"MicrobiologÍa\"); no se corrige de memoria. Se carga cuando la universidad corrija la página o con `planes_manuales` y chequeo literal.",
+  "documentos": [
+   "https://unlc.edu.ar/licenciatura-en-ciencias-ambientales/"
+  ],
+  "revisado": "2026-10-31"
  }
 ]
