@@ -1919,3 +1919,8 @@
 ## 2026-10-31 (346) — UDC: la guía sigue vacía; nada cambia
 - `carreras_de_guias UDC` volvió a dar 0 carreras. Se reintenta otro día.
 - Siguiente: UADER (`js`, muchas páginas de `ingresantes.uader.edu.ar/node/N`): leer una con el navegador (solo para armar el JS), escribir lector con prueba y compararlo con la página antes de cargar. Después UCCuyo.
+
+## 2026-10-31 (347) — UADER: 95 carreras y 31 planes (1049 materias) cargados en la base
+- UADER no estaba en la base del scraper (por eso `planes_documentos` daba 0). `carreras_de_guias UADER --apply`: 95 carreras nuevas, 143 ofertas. `planes_documentos UADER` (con los lectores que ya existían: `plan_fcyt_uader`, Drive de ingresantes) dio 31 planes; cotejada Tec. en Balística (24 materias, 3 años) literal contra fcyt.uader.edu.ar: OK. `--apply`, `verificar_catalogo UADER`, exportar con `Archivo:`.
+- Listo para cargar a producción (UADER, lote de 1).
+- Pendiente: las otras ~64 carreras de UADER sin plan (páginas `ingresantes.uader.edu.ar` con plan en Drive/PDF; revisar cuáles se leen y cuáles son escaneo). Siguiente: segunda pasada `planes_documentos UADER` revisando motivos, luego UCCuyo (`js`).
