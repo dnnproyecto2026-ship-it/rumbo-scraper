@@ -1849,3 +1849,7 @@
 - Siguiente: UCSE (9 `pdf_con_texto`) con `planes_documentos UCSE` en vista previa.
 - UCSE: `planes_documentos UCSE` en vista previa da 0 planes; las 9 `pdf_con_texto` (Periodismo Deportivo, Admin. Empresas Turísticas, Diseño de Interiores, Gestión de Org. del Deporte, Higiene y Seguridad, Prof. Comunicación Social…) necesitan hoja manual por `planes_manuales`. Sin cambios en la base.
 - Siguiente: hojas manuales de UCSE (PDF 2020 con texto), una por ciclo.
+
+## 2026-10-31 (333) — UCSE Tec. Univ. en Higiene y Seguridad en el Trabajo cargada por `planes_manuales` (23 materias)
+- Folleto PDF con texto (3 años: 8/7/8, incluye Prácticum). Hoja `data/planes_ucse_higiene.csv`, cotejo literal OK, `--apply`, `verificar_catalogo UCSE`, exportación con `Archivo:`. Listo para cargar a producción (UCSE, lote de 1).
+- Siguiente: UCSE restantes con texto (Gestión de Org. del Deporte, Diseño de Interiores, Agroecológicas, Prof. Comunicación Social, Admin. Empresas Turísticas, Comercio Exterior, Gestión de la Seguridad).

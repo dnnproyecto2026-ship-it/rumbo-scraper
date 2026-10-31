@@ -1,0 +1,24 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UCSE;Tecnicatura Universitaria en Higiene y Seguridad en el Trabajo;3;;;https://www.ucse.edu.ar/wp-content/uploads/2020/07/tec-hig-seg.pdf;"1 | Seguridad en el trabajo I
+1 | Higiene en el trabajo I
+1 | Inglés
+1 | Administración de las organizaciones
+1 | Matemática
+1 | Informática
+1 | Teoría y técnicas de la comunicación
+1 | Química
+2 | Higiene en el trabajo II
+2 | Seguridad en el trabajo II
+2 | Legislación del trabajo
+2 | Ergonomía
+2 | Sociología de las organizaciones
+2 | Física aplicada
+2 | Sistemas de representación
+3 | Análisis de riesgos
+3 | Gestión de la higiene y seguridad laboral
+3 | Seguridad en el trabajo III
+3 | Responsabilidad Social
+3 | Higiene ambiental
+3 | Seguridad en el trabajo IV
+3 | Medicina del trabajo
+3 | Prácticum";IA operador máquina fija (cotejo literal);;Folleto del plan (PDF con texto), 3 años, 23 materias por año.;Universidad Católica de Santiago del Estero;85da5e18-e867-4bf0-8318-f862760cf0a5
