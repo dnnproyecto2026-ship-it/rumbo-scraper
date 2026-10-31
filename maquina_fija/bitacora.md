@@ -2063,3 +2063,9 @@
 - `planes_manuales` rechazó la fila: "14 no figuran en el documento" (la lectura del verificador no toma los nombres de esa imagen). Un plan imagen solo entra con la palabra de dos personas: no lo fuerzo. Hoja lista en `data/planes_manuales_uncoma_pesquera.csv` (carrera_id 1765e302…, duración vacía en la base) para que una persona la revise y la registre en `planes_revisados_a_mano.json`.
 - Pendiente UNComa: Pesquera (revisión humana), Acuicultura, Desarrollo Web/Software Libre/Planificación Ambiental (anexo imagen), Letras, Turismo, Farmacia.
 - Siguiente: UNComa Acuicultura/Turismo/Letras (pdf_con_texto), UNC Bioquímica/Farmacia.
+
+## 2026-10-31 (372) — UNComa: Guía Universitario en Turismo (17 materias) cargada en la base por planes_manuales
+- Ord. 1062/06 (PDF escaneado con OCR de Readiris, 40 págs.): la tabla de organización curricular tiene nombres rotos, pero la tabla de correlatividades (p. 31) trae los 17 nombres limpios; año según la organización por año (7/7/3). Sin las 2 Jornadas Académicas. Duración 2,5 ("Dos años y medio"; la base decía 3). Hoja `data/planes_manuales_uncoma_turismo.csv`.
+- Cotejo literal OK (17/17), `--apply`, `verificar_catalogo UNComa`, exportado con `Archivo:`. Listo para cargar a producción (UNComa, lote de 1).
+- UNComa Acuicultura (ord. 890/05) NO cargable: escaneo con OCR ruidoso y solo la tabla de correlatividades, sin año por materia. Profesorado en Letras (ord. 185/98) es solo una modificación (agrega optativas), no trae el plan; Letras (ord. 572/92, 20 págs. OCR) sin estructura por año legible: no leída.
+- Siguiente: UNC Bioquímica/Farmacia (ORD_5_2014), UNComa Letras con revisión humana.
