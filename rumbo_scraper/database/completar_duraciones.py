@@ -47,7 +47,20 @@ def _usal(html: str) -> float | None:
     return duration_years(parse_facts(html).get("duracion"))
 
 
-LECTORES_PROPIOS = {"USAL": _usal}
+def _ucalp(html: str) -> float | None:
+    """UCALP's career header: ``<div class="carrera-header-data">`` with the
+    duration in its own paragraph ("2 Años")."""
+    import re
+    from bs4 import BeautifulSoup
+    caja = BeautifulSoup(html or "", "html.parser").select_one(".carrera-header-data")
+    for parrafo in (caja.find_all("p") if caja else []):
+        anios = re.fullmatch(r"\s*(\d+)\s*a[ñn]os?\s*", parrafo.get_text(), re.I)
+        if anios and 0 < int(anios.group(1)) <= 8:
+            return float(anios.group(1))
+    return None
+
+
+LECTORES_PROPIOS = {"USAL": _usal, "UCALP": _ucalp}
 
 
 def duracion_leida(html: str, universidad: str) -> float | None:

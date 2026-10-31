@@ -1094,19 +1094,26 @@ def _plan_ucalp(html: str) -> list[tuple[str, int]]:
             for li in panel.select("li"):
                 _agregar(materias, _texto(li.find("span") or li), anio)
         return materias
-    titulo = next((h for h in soup.find_all("h2") if "plan de estudio" in _texto(h).lower()), None)
-    anio = None
-    for elemento in (titulo.find_all_next(["h2", "h3", "h4", "h5", "h6", "strong", "li"]) if titulo else []):
-        texto = _texto(elemento)
-        # The electives' pool ("Asignaturas optativas") and, past the plan,
-        # each campus's address and mail under an h3 ("La Plata").
-        if elemento.name in ("h2", "h3") or (elemento.name == "strong" and re.match(r"(?i)asignaturas optativas|optativas$", texto)):
+    # Every heading that names the plan, the first with subjects under it: a
+    # page's tagline ("Plan de estudio innovador") can come before the plan's
+    # own "Plan de Estudios" (the Auxiliar Odontológico's).
+    for titulo in [h for h in soup.find_all("h2") if "plan de estudio" in _texto(h).lower()]:
+        anio = None
+        for elemento in titulo.find_all_next(["h2", "h3", "h4", "h5", "h6", "strong", "li"]):
+            texto = _texto(elemento)
+            # The electives' pool ("Asignaturas optativas") and, past the plan,
+            # each campus's address and mail under an h3 ("La Plata").
+            if elemento.name in ("h2", "h3") or (elemento.name in ("strong", "h6") and re.match(
+                    r"(?i)asignaturas optativas|optativas$|electivas$", texto)):
+                break
+            nuevo = anio_de(texto)
+            if nuevo:
+                anio = nuevo
+            elif elemento.name == "li":
+                # ("Física Aplicada Semestral": its term, as the "(A)" and "(C)" of other pages.)
+                _agregar(materias, re.sub(r"\s*\((?:A|C|\d)\)\s*$|\s+Semestral$", "", texto), anio)
+        if materias:
             break
-        nuevo = anio_de(texto)
-        if nuevo:
-            anio = nuevo
-        elif elemento.name == "li":
-            _agregar(materias, re.sub(r"\s*\((?:A|C|\d)\)\s*$", "", texto), anio)
     return materias
 
 

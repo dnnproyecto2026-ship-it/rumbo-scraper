@@ -1966,3 +1966,10 @@
 - Sin cargar: Psicología (materias repetidas entre orientaciones), Psicopedagogía e Higiene/Seguridad (la lectura no pasa el chequeo de plan entero o repite "Grupo y Liderazgo"), Medicina e Informática (sin plan en la página). Revisar de a una.
 - Nota: `planes_documentos` recibe las universidades como argumentos separados por espacio, no por coma ("UCALP,Siglo 21" no encuentra nada).
 - Siguiente: UCALP `plan_en_pagina` (Diseño Visual, Economía, Seguridad, Arquitectura) y UCASAL.
+
+## 2026-10-31 (356) — UCALP: 4 planes (81 materias) y 44 duraciones cargados en la base
+- Causa del "0 planes": las carreras de UCALP no tenían duración y el chequeo de plan entero rechaza una carrera de 2 años sin duración; además el lector tomaba el h2 "Plan de estudio innovador" (eslogan) como encabezado del plan y cortaba en "Perfil de título".
+- Lector de duración propio de UCALP (`.carrera-header-data`, "N Años") en `completar_duraciones`: 44 duraciones. `plan_ucalp`: prueba cada h2 que nombra el plan, quita "Semestral" y corta en "ELECTIVAS". Pruebas en `tests/test_plan_ucalp.py`; tests 1016 OK.
+- Planes cargados (todos los nombres literales en la página oficial): Aux. Asistencia Odontológica (12), Téc. Gobernanza de Datos (21), Téc. Negocios Digitales (19), Téc. Arquitectura (29, sin "Electiva N" ni el pool de electivas). `verificar_catalogo UCALP` (materias 1271/1297), exportado con `Archivo:`. Listo para cargar a producción (UCALP, lote de 1).
+- NO cargadas: Economía (orientaciones de 4.º mezcladas + título intermedio), Diseño Visual (orientaciones de 4.º), Seguridad (3 nombres partidos en dos renglones por la página), Filosofía (`pdf_con_texto`, sin lector probado).
+- Siguiente: UCALP Filosofía (PDF) y Seguridad; luego UCCuyo (`js`) o UNLPam `ing.unlpam.edu.ar`.
