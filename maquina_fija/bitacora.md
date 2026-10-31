@@ -2069,3 +2069,9 @@
 - Cotejo literal OK (17/17), `--apply`, `verificar_catalogo UNComa`, exportado con `Archivo:`. Listo para cargar a producción (UNComa, lote de 1).
 - UNComa Acuicultura (ord. 890/05) NO cargable: escaneo con OCR ruidoso y solo la tabla de correlatividades, sin año por materia. Profesorado en Letras (ord. 185/98) es solo una modificación (agrega optativas), no trae el plan; Letras (ord. 572/92, 20 págs. OCR) sin estructura por año legible: no leída.
 - Siguiente: UNC Bioquímica/Farmacia (ORD_5_2014), UNComa Letras con revisión humana.
+
+## 2026-10-31 (373) — UNC: Bioquímica y Farmacia NO cargadas (ORD_5_2014 con capa de texto corrupta)
+- ORD_5_2014 (FCQ, 12 MB, un solo PDF para las dos carreras): las tablas por cuatrimestre están en texto, pero es un escaneo con OCR defectuoso ("í"→"f": "Qufmica", "Ffsica", "Farmacologfa"; "ó"→"6"; espacios partidos). El verificador no encuentra ni "Matemática I" ni "Química General I" en esa lectura, así que el cotejo literal es imposible y escribir los nombres como salen sería cargar erratas. No se cargó nada.
+- `planes_documentos UNComa` sigue en 0 (Farmacia de UNComa ya no la toma ningún lector pendiente).
+- Pendiente UNC Bioquímica/Farmacia: necesitan segunda lectura (OCR propio del PDF a mayor resolución) o revisión humana; no bloquea otras.
+- Siguiente: UNComa Letras con revisión humana, UNC Artes/Odontología/Económicas (`plan_en_pagina`), UCASAL (30 `pdf_con_texto`).
