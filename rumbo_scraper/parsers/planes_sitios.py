@@ -7716,3 +7716,46 @@ def plan_unl_niveles(texto: str) -> list[tuple[str, int]]:
 
 
 plan_unl_niveles.respaldo = True  # the other UNL documents go to the general reader
+
+
+def plan_econo_unlp(texto: str) -> list[tuple[str, int]]:
+    """UNLP, Ciencias Económicas (Lic. en Turismo): the plan's table, "Año |
+    Nombre de la Asignatura | Régimen de Cursada | Semestre | Carácter", as
+    ``pdftotext -layout`` gives it. The year is "1°" or "1º"; a name that
+    wraps is centred on the row: its first line sits above the line that holds
+    the year and the rest below it."""
+    materias: list[tuple[str, int]] = []
+    previa = ""
+    abierta: tuple[int, str] | None = None
+    dentro = False
+    regimen = r"(?:Semestral|Mensual|Anual|Cuatrimestral|Bimestral)\b"
+    for renglon in texto.splitlines():
+        if re.search(r"(?i)nombre de la asignatura", renglon):
+            dentro, previa, abierta = True, "", None
+            continue
+        if not dentro:
+            continue
+        if renglon.strip().startswith("*"):
+            if materias:
+                break
+            continue
+        fila = re.match(rf"\s*([1-6])\s*[°º]\s+(\S.*?)\s{{2,}}{regimen}", renglon)
+        vacia = re.match(rf"\s*([1-6])\s*[°º]\s{{2,}}{regimen}", renglon)
+        if fila:
+            _agregar(materias, clean_text(f"{previa} {fila.group(2)}").rstrip("*").strip(), int(fila.group(1)))
+            previa = ""
+        elif vacia:
+            abierta = (int(vacia.group(1)), previa)
+            previa = ""
+        elif renglon.strip() and not re.search(r"\s{2,}\S+\s{2,}", renglon.strip()):
+            if abierta:
+                _agregar(materias, clean_text(f"{abierta[1]} {renglon}").rstrip("*").strip(), abierta[0])
+                abierta = None
+            else:
+                previa = renglon.strip()
+        else:
+            previa = ""
+    return desde_el_primero(materias) if len(materias) >= 15 else []
+
+
+plan_econo_unlp.respaldo = True

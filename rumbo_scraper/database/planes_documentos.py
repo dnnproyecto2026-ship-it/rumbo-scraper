@@ -411,6 +411,8 @@ _DOCUMENTO_POR_SU_ENLACE = (("fio.unam.edu.ar", "resumido"),
 _DOCUMENTOS_PROPIOS += (("iupa.edu.ar", planes_sitios.plan_iupa),)
 # UNL's FADU plans: the subjects of each "Nivel" in one paragraph.
 _DOCUMENTOS_PROPIOS += (("unl.edu.ar", planes_sitios.plan_unl_niveles),)
+# UNLP's Económicas (Turismo): "Año | Nombre de la Asignatura | Régimen" with "º" and "°" years.
+_DOCUMENTOS_PROPIOS += (("econo.unlp.edu.ar", planes_sitios.plan_econo_unlp),)
 # UPLaB's plans: the table goes on in another shape after each page break.
 _DOCUMENTOS_PROPIOS += (("uplab.edu.ar", plan_por_columnas.leer_pdf_partido),)
 # UPE's plan sheets: the terms' cells closed by the table's rules.

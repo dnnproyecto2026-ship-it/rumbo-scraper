@@ -661,3 +661,19 @@ class PlanUnlNivelesTest(unittest.TestCase):
         from rumbo_scraper.parsers.planes_sitios import plan_unl_niveles
 
         self.assertEqual(plan_unl_niveles("Nivel 1\nA; B.\nNivel 2\nC."), [])
+
+    def test_econo_unlp_anios_con_ordinal_y_nombres_partidos(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_econo_unlp
+
+        filas = ["Año              Nombre de la Asignatura                             Semestre    Carácter",
+                 "       Introducción a los estudios universitarios",
+                 "1°                                                       Mensual        1°      Obligatoria    12   48",
+                 "       en turismo"]
+        for n in range(14):
+            filas.append(f"{1 + n // 4}º     Materia numero {chr(65 + n)}                    Semestral       1º      Obligatoria    4   64")
+        filas.append("       * Los estudiantes eligen 1")
+        plan = plan_econo_unlp("\n".join(filas))
+        self.assertEqual(plan[0], ("Introducción a los estudios universitarios en turismo", 1))
+        self.assertEqual(plan[1], ("Materia numero A", 1))
+        self.assertEqual(plan[-1], ("Materia numero N", 4))
+        self.assertEqual(plan_econo_unlp("\n".join(filas[:6])), [])
