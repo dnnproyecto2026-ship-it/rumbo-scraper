@@ -2221,3 +2221,8 @@
 - Con esto UNL queda sin ofertas `pdf_con_texto` pendientes y LANA cerrada con motivo. Tests: 1029 OK.
 - Aviso operativo: `python -I` ignora PYTHONPATH; para scripts fuera del repo usar `PYTHONPATH=. .venv/bin/python /tmp/...` desde el repo.
 - Siguiente: UNComa `pdf_con_texto` (12), UCH (11), UCSE (9); UNLPam Analista Programador (duración).
+
+## 2026-10-31 (399) — UNLPam: 28 duraciones desde el plan; UNCuyo sigue inaccesible
+- `completar_duraciones --desde-el-plan --apply UNLPam`: 28 carreras sin duración ahora la tienen (el año más alto del plan: 4–6). `verificar_catalogo UNLPam` y `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UNLPam, lote de 1, junto con 393–397).
+- UNCuyo: `www.uncuyo.edu.ar:443` sigue sin conectar (igual que el ciclo 350); no se evade, reintentar otro día. UCH: las 10 restantes ya revisadas en el ciclo 357, siguen no cargables (fuente que no extrae).
+- Siguiente: UCSE (9 `pdf_con_texto`), UNC (13), UNLu (10); UNComa Letras con revisión humana.
