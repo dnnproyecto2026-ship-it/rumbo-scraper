@@ -2075,3 +2075,10 @@
 - `planes_documentos UNComa` sigue en 0 (Farmacia de UNComa ya no la toma ningún lector pendiente).
 - Pendiente UNC Bioquímica/Farmacia: necesitan segunda lectura (OCR propio del PDF a mayor resolución) o revisión humana; no bloquea otras.
 - Siguiente: UNComa Letras con revisión humana, UNC Artes/Odontología/Económicas (`plan_en_pagina`), UCASAL (30 `pdf_con_texto`).
+
+## 2026-10-31 (374) — UNNE: Lic. en Diseño Industrial (28 materias) cargada en la base por planes_manuales
+- Plan de estudios FAU (`Plan_diseno_industrial.pdf`, texto): cuadro 14 con 29 asignaturas numeradas por año (1–5 = 1.º, 6–12 = 2.º, 13–19 = 3.º, 20–24 = 4.º, 25–29 = 5.º); las cargas por año cierran con los subtotales (630/690/710/630/600). Sin la Electiva (sin año propio). Duración 5 (coincide con la base). Hoja `data/planes_manuales_unne_di.csv`.
+- Cotejo literal OK (28/28), `--apply`, `verificar_catalogo UNNE` (materias 766/766), exportado con `Archivo:`. Listo para cargar a producción (UNNE, lote de 1).
+- Nota: `verificar_catalogo UNNE` cuenta 766 materias; la bitácora 283 decía 808. No es de este ciclo; a revisar si baja de nuevo.
+- Pendiente UNNE: Arquitectura (Correlatividades 2018, `pdf_con_texto`), Agronomía, Industrial (FCA), Martillero (DCH), Odontología; Biológicas sin separar orientaciones.
+- Siguiente: UNNE Arquitectura/Odontología/Martillero, UNComa Letras con revisión humana.
