@@ -1276,3 +1276,10 @@ class PlanFacetUntTest(unittest.TestCase):
     def test_las_tablas_sin_anio_no_son_materias(self):
         html = self._tabla("Exigencias adicionales", "Proyecto Final") + self._tabla("Primer año", "Cálculo I")
         self.assertEqual(p.plan_facet_unt(html), [("Cálculo I", 1)])
+
+
+class PlanFbaUnlpHuecos(unittest.TestCase):
+    def test_electives_slots_are_left_out_and_lowercase_name_is_kept(self):
+        html = ("<body><p>Primer año</p><p>Piano I</p><p>Asignatura optable</p>"
+                "<p>Asignatura a elección</p><p>Segundo año</p><p>pasantía</p></body>")
+        self.assertEqual(p._plan_fba_unlp(html), [("Piano I", 1), ("Pasantía", 2)])

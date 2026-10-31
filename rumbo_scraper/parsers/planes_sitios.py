@@ -2917,7 +2917,12 @@ def _plan_fba_unlp(html: str) -> list[tuple[str, int]]:
         if re.match(r"(?i)^(?:una|dos|tres)\s+(?:materias?\s+)?(?:optativas?|capacitaci)", linea) \
                 or re.search(r"(?i)\ba\s+elegir\b", linea):
             continue
-        _agregar(materias, linea, anio)
+        # A slot for an elective ("Asignatura optable", "Asignatura a elección")
+        # names no subject.
+        if re.match(r"(?i)^asignatura\s+(?:optable|optativa|a\s+elecci[óo]n)\b", linea):
+            continue
+        # ("pasantía" is written in lower case on the page: a name, not a cut line.)
+        _agregar(materias, linea[:1].upper() + linea[1:], anio)
     return materias
 
 
