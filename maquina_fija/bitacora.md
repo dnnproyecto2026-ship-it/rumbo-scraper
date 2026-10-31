@@ -1973,3 +1973,9 @@
 - Planes cargados (todos los nombres literales en la página oficial): Aux. Asistencia Odontológica (12), Téc. Gobernanza de Datos (21), Téc. Negocios Digitales (19), Téc. Arquitectura (29, sin "Electiva N" ni el pool de electivas). `verificar_catalogo UCALP` (materias 1271/1297), exportado con `Archivo:`. Listo para cargar a producción (UCALP, lote de 1).
 - NO cargadas: Economía (orientaciones de 4.º mezcladas + título intermedio), Diseño Visual (orientaciones de 4.º), Seguridad (3 nombres partidos en dos renglones por la página), Filosofía (`pdf_con_texto`, sin lector probado).
 - Siguiente: UCALP Filosofía (PDF) y Seguridad; luego UCCuyo (`js`) o UNLPam `ing.unlpam.edu.ar`.
+
+## 2026-10-31 (357) — UCH: Lic. en Relaciones Internacionales (37 materias) cargada en la base
+- UCH/UNComa/UCSE: `planes_documentos` dio 0. En UCH el lector `plan_uch` ya existía; no tomaba Relaciones Internacionales (dejaba "Metodología y Técnicas de la" sin su segunda línea, que trae las columnas, y perdía "Seminario III" con "Última Oblig. Académica"). Ampliado con prueba; tests 1017 OK. Los 37 nombres están literales en el PDF oficial (incluida la errata de la fuente "Motodología y Técnicas de la Investigación Social I").
+- `--apply`, `verificar_catalogo UCH`, exportado con `Archivo:`. Listo para cargar a producción (UCH, lote de 1).
+- Resto de UCH NO cargable: 8 PDF con un nombre en fuente que no extrae ("£ťýŰ…") o con "�" por una "f" (Abogacía "Con�lictos"); Corredor/Martillero son dos planes en una hoja; Analista Programador y Prof. Primaria tienen otro diseño de columnas (sin términos). Quedan para `planes_manuales`/OCR.
+- Siguiente: UNComa `pdf_con_texto` (12 ordenanzas; hay `plan_uncoma_listado` solo para Farmacia), UNL, UNDelta.

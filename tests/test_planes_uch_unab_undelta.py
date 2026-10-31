@@ -27,6 +27,22 @@ class PlanUch(unittest.TestCase):
                Derecho Notarial
 """
 
+    def test_columnas_en_la_segunda_linea_del_nombre(self):
+        # Relaciones Internacionales: "Investigación Social II" carries the
+        # row's columns, and the next row has none; the last row's term is
+        # "Última Oblig. Académica".
+        texto = "\n".join([
+            "         Primer Semestre",
+            "          1   Sociologia                          -         Anual",
+            "          2   Metodología y Técnicas de la        -         Semestral",
+            "              Investigación Social I              -         Semestral",
+            "          3   Teoría de la Admin. Y Derecho Admin.",
+            "          4   Seminario III                  1 a 3 Última Oblig. Académica",
+        ])
+        self.assertEqual(plan_uch(texto), [
+            ("Sociologia", 1), ("Metodología y Técnicas de la Investigación Social I", 1),
+            ("Teoría de la Admin. Y Derecho Admin.", 1), ("Seminario III", 1)])
+
     def test_anio_por_los_terminos(self):
         self.assertEqual(plan_uch(self.TEXTO), [
             ("Derecho Privado Parte General", 1), ("Filosofía y Ética", 1),

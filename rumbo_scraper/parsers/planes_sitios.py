@@ -4737,6 +4737,9 @@ def plan_uch(texto: str) -> list[tuple[str, int]]:
     decode ("so\ufffdtware", Sistemas' "SŰŁĨŰō...") cannot be read: neither is taken."""
     materias: list[list] = []
     anio, ultima, numeros, columna = 0, None, set(), 0
+    # The row after a wrapped name whose second line carried the columns
+    # ("Investigación Social II   -   Semestral") has them on that line.
+    suelta = False
     for linea in texto.splitlines():
         cuerpo = re.sub(r"^\s*\d\s*[°º]\s*AÑO\b", "", linea).strip()
         sangria = len(linea) - len(linea.lstrip())
@@ -4751,7 +4754,8 @@ def plan_uch(texto: str) -> list[tuple[str, int]]:
             ultima = None
             continue
         fila = re.match(r"(\d{1,2})\s+(.+?)(?:\s{2,}|$)", cuerpo)
-        if fila and anio and re.search(r"(?i)cuatrimestral|anual|semestral", cuerpo):
+        if fila and anio and (re.search(r"(?i)cuatrimestral|anual|semestral|oblig\. acad", cuerpo) or suelta):
+            suelta = False
             # (The "ﬁ" ligature of Diseño's sheets is two letters.)
             nombre = clean_text(unicodedata.normalize("NFKC", fila.group(2)))
             if fila.group(1) in numeros:
@@ -4764,9 +4768,13 @@ def plan_uch(texto: str) -> list[tuple[str, int]]:
             materias.append(ultima)
             columna = linea.index(fila.group(2), linea.index(fila.group(1)) + len(fila.group(1)))
         # (A name's next piece starts under it, not under the correlatives: "Todos los espacios" / "curriculares".)
-        elif ultima and cuerpo and abs(sangria - columna) <= 3 and not re.search(r"\s{3,}", cuerpo) and (re.search(
+        elif ultima and cuerpo and abs(sangria - columna) <= 3 and (re.search(
                 r"(?i)\b(?:de|del|la|las|los|y|e|en|a|con|para)$", ultima[0]) or cuerpo[0].islower()):
-            ultima[0] = clean_text(f"{ultima[0]} {cuerpo}")
+            pieza, *columnas = re.split(r"\s{3,}", cuerpo, maxsplit=1)
+            if columnas and not re.search(r"(?i)^(?:[\d, a-z-]{1,12}\s+)?(?:cuatrimestral|anual|semestral)\b", columnas[0]):
+                continue
+            suelta = bool(columnas)
+            ultima[0] = clean_text(f"{ultima[0]} {pieza}")
             ultima = None
     if any(re.search(r"[^\w\s.,;:()/'\"-]|[^\x00-\xff]", nombre) for nombre, _ in materias):
         return []
