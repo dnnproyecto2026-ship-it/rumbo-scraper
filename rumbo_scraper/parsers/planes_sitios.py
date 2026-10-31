@@ -8193,6 +8193,33 @@ def plan_econo_unlp(texto: str) -> list[tuple[str, int]]:
 plan_econo_unlp.respaldo = True
 
 
+def plan_unau(html: str) -> list[tuple[str, int]]:
+    """UNAU (unau.edu.ar): under "Plan de Estudios | 4 años de Duración", a
+    line per year ("Primer Año"), one per term ("Primer Cuatrimestre") and a
+    "› " line per subject; an annual subject is listed in both terms. It ends
+    at the "Ver Plan de Estudio" links: past them comes the teaching staff."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    for parte in soup.find_all(["script", "style", "nav", "footer", "aside"]):
+        parte.decompose()
+    lineas = [clean_text(linea) for linea in soup.get_text("\n").split("\n")]
+    inicios = [i for i, linea in enumerate(lineas) if re.search(r"(?i)duraci[óo]n$", linea) and "|" in linea]
+    if not inicios:
+        return []
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for linea in lineas[inicios[-1] + 1:]:
+        if re.match(r"(?i)^(?:ver plan de estudio|mensaje del coordinador|claustro)", linea):
+            break
+        if re.match(r"(?i)^(?:primer|segundo)\s+cuatrimestre$", linea):
+            continue
+        nuevo = anio_de(linea)
+        if nuevo:
+            anio = nuevo
+        elif anio and linea.startswith("›"):
+            _agregar(materias, linea, anio)
+    return desde_el_primero(materias)
+
+
 _UNLC_INICIO_L = re.compile(r"(?<![\wáéíóúñ])l(?=[nd][a-záéíóúñ])")
 _UNLC_NUMERAL_L = re.compile(r"(?<=\s)[lI]{1,3}$")
 # What the page misspells beyond the capital "I" typed as "l": "Climatologla", "MicrobiologÍa".

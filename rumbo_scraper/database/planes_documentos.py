@@ -164,7 +164,7 @@ _PLANES_EN_LA_PAGINA = (("ungs.edu.ar", planes_sitios.plan_ungs), ("unl.edu.ar",
                         ("usi.edu.ar", planes_sitios.plan_texto_por_anio),
                         ("uap.edu.ar", planes_sitios.plan_texto_por_anio),
                         ("musicalesysonoras.una.edu.ar", planes_sitios.plan_en_lista),
-                        ("unau.edu.ar", planes_sitios.plan_titulo_y_lista),
+                        ("unau.edu.ar", planes_sitios.plan_unau),
                         ("ucema.edu.ar", planes_sitios.plan_texto_por_anio),
                         ("barcelo.edu.ar", planes_sitios.plan_texto_por_anio),
                         ("fono.fcm.unc.edu.ar", planes_sitios.plan_en_lista),
@@ -225,6 +225,10 @@ def _es_de_otra_carrera(html: str, carrera: str) -> bool:
     # (UNC's Lenguas titles its pages with an <h1-parallax>.)
     titulo = BeautifulSoup(html or "", "html.parser").find(re.compile(r"^h1"))
     texto = clean_text(titulo.get_text(" ")) if titulo else ""
+    # (UNAU's title is two headings: "Licenciatura en" and "Nutrición".)
+    if titulo and _TERMINA_CORTADA.search(texto):
+        siguiente = titulo.find_next(re.compile(r"^h1"))
+        texto = clean_text(f"{texto} {siguiente.get_text(' ')}") if siguiente else texto
     return bool(_TITULO_DE_CARRERA.match(texto) and len(texto) < 120 and not _nombra(texto, carrera))
 
 

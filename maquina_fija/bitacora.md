@@ -2292,3 +2292,8 @@
 - Registradas en `planes_sin_cargar.json`: Lic. Ciencias Ambientales (errores de tipeo) y Tec. Planificación y Ordenamiento Territorial (3.º año con una sola materia, "Geoinfromática").
 - A revisar: Tec. Educación Profesional quedó con 19 de 20 materias (falta "La Educación Técnico Profesional" de 1.º, el cargador la descarta por parecerse al nombre de la carrera). Las páginas de UNLC llevan al pie avisos de spam ("escort"): sitio posiblemente vulnerado; no afecta lo leído.
 - Siguiente: duraciones de UNLC (`completar_duraciones` si existe), UNAU (6 `plan_en_pagina`), UNLa (4).
+
+## 2026-10-31 (412) — UNAU: 5 planes (178 materias) cargados con lector nuevo `plan_unau`
+- `planes_documentos UNAU` daba 0 por dos causas: (1) `_es_de_otra_carrera` leía solo el primer `<h1>` ("Licenciatura en") y descartaba las 6 páginas; ahora une el siguiente `<h1>` si el título quedó cortado; (2) el lector general tomaba el claustro docente como materias de último año. Lector `plan_unau` (corta en "Ver Plan de Estudio", la materia anual sale una vez). Pruebas en `tests/test_planes_unau.py`.
+- `--apply`: Nutrición 45, Ciencias Ambientales 37, Administración de Negocios 39, Tec. Desarrollo Agropecuario 28, Tec. Instrumentación Quirúrgica 29. `verificar_catalogo UNAU` y `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UNAU, lote de 1).
+- Pendiente: Kinesiología (la página dice otro nombre de carrera; el lector da 44 materias, no se cargó sin comprobar). Siguiente: UNLa (4 `plan_en_pagina`).
