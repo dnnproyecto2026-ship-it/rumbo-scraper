@@ -1945,3 +1945,8 @@
 ## 2026-10-31 (351) — UNLP: vista previa terminó; Lic. en Turismo (24 materias) NO cargada
 - `planes_documentos UNLP` terminó esta vez: un solo plan, Lic. en Turismo (24 materias, doc `econo.unlp.edu.ar/...a286146c...pdf`). Cotejado contra el texto del PDF: el lector pierde las filas cuyo año viene con "º" (1º/2º/4º) en vez de "°": faltan Introducción al turismo, Gestión de las organizaciones turísticas, Territorio turístico argentino, Inglés II y Estrategia y dirección general (electiva); el plan tiene 29. Un plan incompleto es peor que ninguno: NO se aplicó (nada escrito en la base).
 - Siguiente: arreglar el lector de tablas "Año / Asignatura / Semestre" para aceptar "º" y "°" (con prueba), recorrer de nuevo UNLP; después UNR/UNNE `plan_en_pagina` o UCCuyo (`js`).
+
+## 2026-10-31 (352) — UNLP: Lic. en Turismo (29 materias) cargada en la base
+- Lector nuevo `plan_econo_unlp` (tabla "Año / Nombre de la Asignatura / Régimen", años "º" y "°", nombres partidos arriba y abajo de la fila del año), con prueba. Las 29 materias cotejadas contra el texto del PDF oficial: OK (1:7, 2:7, 3:7, 4:8).
+- `planes_documentos UNLP --apply`, `verificar_catalogo UNLP`, exportado con `Archivo:`. Listo para cargar a producción (UNLP, lote de 1).
+- Siguiente: UNR/UNNE `plan_en_pagina` o UCCuyo (`js`).
