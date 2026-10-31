@@ -1931,3 +1931,8 @@
 - Lic. Saneamiento Ambiental apareció con 36 materias sin año (tecnicatura + licenciatura mezcladas, "Optativa I"): NO cargada.
 - `--apply` (52 materias), `verificar_catalogo UNL` (materias 1289/1290), exportado con `Archivo:`. Tests: 1006 OK. Listo para cargar a producción (UNL, lote de 1).
 - Pendiente UNL: Arquitectura, Ing. Ambiental, IA, Recursos Hídricos, Química, Perito Topocartógrafo, Multimedia, Informática de Gestión, Software Libre (PDF de otro formato, sin lector); 14 `plan_en_otra_pagina` (la página de electivas no es plan: ver si tienen plan propio). Siguiente: PDFs de Ingeniería de UNL (FICH) o UNCuyo `plan_en_pagina`.
+
+## 2026-10-31 (349) — UNPAZ: Lic. Gestión de TI (41) y Lic. Producción y Gestión Audiovisual (42) cargadas en la base
+- Vista previa de `planes_documentos` sobre UNM/UNDAV/UNJu/UNLaM/UNPAZ/UNAJ: solo UNPAZ dio planes (los otros 0; UCASAL y Austral también 0, ya registrados). Cotejadas las 83 materias contra los PDF oficiales (`unpaz.edu.ar/sites/default/files/inline-files/...`): todas están; las que no coincidían son nombres en dos líneas o ligadura "ﬁ".
+- `--apply`, `verificar_catalogo UNPAZ` (materias 175/184), exportado con `Archivo:`. Listo para cargar a producción (UNPAZ, lote de 1).
+- Siguiente: UNLP/UNR/UNNE `plan_en_pagina` o UCCuyo (`js`).
