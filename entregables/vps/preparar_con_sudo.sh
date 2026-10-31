@@ -2,6 +2,7 @@
 # Lo que en el VPS necesita sudo y no puede hacer el operador. Se corre a mano, un paso por vez:
 #   bash ~/rumbo-scraper/entregables/vps/preparar_con_sudo.sh swap      # 4 GB de memoria de respaldo
 #   bash ~/rumbo-scraper/entregables/vps/preparar_con_sudo.sh usuario   # crea tu usuario del panel de Postal
+#   bash ~/rumbo-scraper/entregables/vps/preparar_con_sudo.sh clave     # cambia la contraseña de hola@rumboi.com en Postal
 #   bash ~/rumbo-scraper/entregables/vps/preparar_con_sudo.sh estado    # qué corre en Postal y qué puertos escuchan
 # sudo pide la contraseña de agustin; nada de acá la guarda ni la imprime.
 set -euo pipefail
@@ -21,6 +22,11 @@ case "${1:-}" in
     # Pregunta mail, nombre, apellido y contraseña. La contraseña de Postal es solo del panel: inventá una nueva.
     sudo docker compose -f "$POSTAL" run --rm runner postal make-user
     echo "Listo. Entrá en https://smtp.rumboi.com con ese mail y esa contraseña."
+    ;;
+  clave)
+    # Cambia la contraseña del panel de Postal de hola@rumboi.com (el usuario ya existe). Se tipea acá, sin que se vea ni quede en el historial.
+    read -r -s -p "Contraseña nueva para hola@rumboi.com en Postal: " NUEVA; echo
+    sudo docker compose -f "$POSTAL" run --rm -e NUEVA="$NUEVA" runner postal runner 'u = User.find_by!(email_address: "hola@rumboi.com"); u.password = ENV["NUEVA"]; u.password_confirmation = ENV["NUEVA"]; u.save!; puts "Listo: contraseña cambiada"'
     ;;
   estado)
     sudo docker compose -f "$POSTAL" --profile sending ps
