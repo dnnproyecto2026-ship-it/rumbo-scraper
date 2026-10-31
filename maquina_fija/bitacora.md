@@ -2226,3 +2226,9 @@
 - `completar_duraciones --desde-el-plan --apply UNLPam`: 28 carreras sin duración ahora la tienen (el año más alto del plan: 4–6). `verificar_catalogo UNLPam` y `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UNLPam, lote de 1, junto con 393–397).
 - UNCuyo: `www.uncuyo.edu.ar:443` sigue sin conectar (igual que el ciclo 350); no se evade, reintentar otro día. UCH: las 10 restantes ya revisadas en el ciclo 357, siguen no cargables (fuente que no extrae).
 - Siguiente: UCSE (9 `pdf_con_texto`), UNC (13), UNLu (10); UNComa Letras con revisión humana.
+
+## 2026-10-31 (400) — UCSE Periodismo Deportivo: 26 materias cargadas
+- `plan_ucse` no tomaba el plan: un nombre en dos renglones al margen ("Pensamiento político, económico" / "y social contemporáneo") y uno en minúscula ("antropología…") hacían fallar `_parece_el_plan_entero`. Ahora une las continuaciones al margen y abre con mayúscula; prueba en `tests/test_planes_sitios.py`.
+- `planes_documentos UCSE --apply`: Tec. Universitaria en Periodismo Deportivo (26). `verificar_catalogo UCSE` y `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UCSE, lote de 1).
+- Pendiente UCSE: Agroecología, Diseño de Interiores, Org. del Deporte e Higiene y Seguridad se leen bien (22–25 materias) pero no existen como carreras en la base del scraper (falta `carreras_de_guias`/carrera); Comercio Exterior (viñeta distinta), Gestión de la Seguridad (18, solo 2 años), Prof. Comunicación Social (plan sin leer) y Administración de Empresas Turísticas (áreas sin años) sin lector.
+- Siguiente: UCSE carreras faltantes en la base; UNC (13), UNLu (10).

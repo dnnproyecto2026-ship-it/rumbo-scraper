@@ -460,11 +460,15 @@ def plan_ucse(texto_con_columnas: str) -> list[tuple[str, int]]:
             continue
         if texto.startswith("£") and anio:
             renglones.append([texto.lstrip("£ ").strip(), anio])
-        elif izquierda.startswith("  ") and renglones and renglones[-1][1] == anio:
+        elif renglones and renglones[-1][1] == anio and (
+                izquierda.startswith("  ") or texto[0].islower() or renglones[-1][0].endswith(",")):
+            # (A wrapped name may also go on at the bullets' own margin:
+            # "Pensamiento político, económico" / "y social contemporáneo".)
             renglones[-1][0] += " " + texto
     for nombre, anio_ in renglones:
         # The brochure's "fi" ligature comes out split: "Áf rica", "suf iciente".
-        _agregar(materias, re.sub(r"(?<=\w)f (?=[a-záéíóúñ]{2,})", "f", nombre), anio_)
+        nombre = re.sub(r"(?<=\w)f (?=[a-záéíóúñ]{2,})", "f", nombre)
+        _agregar(materias, nombre[:1].upper() + nombre[1:], anio_)
     return desde_el_primero(materias)
 
 

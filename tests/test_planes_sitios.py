@@ -1320,3 +1320,21 @@ class PlanEnteroConLetraDeMateria(unittest.TestCase):
         materias = [("Análisis Matemático I - a", 1)] + [(f"Materia {n}", 1 + n // 3) for n in range(3, 24)]
         materias = [(m, min(a, 4)) for m, a in materias]
         self.assertTrue(_parece_el_plan_entero("Ingeniería en Sistemas", materias, 5))
+
+
+class PlanUcseNombreEnDosRenglones(unittest.TestCase):
+    TEXTO = (
+        "PLAN DE ESTUDIOS                          ALCANCES DEL TÍTULO\n\n"
+        "Primer año                                El Técnico está habilitado para:\n"
+        "£ Semiótica\n"
+        "£ antropología filosófica y cultural\n"
+        "Segundo año\n"
+        "£ Pensamiento político, económico\n"
+        "y social contemporáneo\n"
+        "£ Radio\n"
+    )
+
+    def test_el_nombre_que_sigue_en_el_margen_se_une_y_se_abre_con_mayuscula(self):
+        self.assertEqual(p.plan_ucse(self.TEXTO), [
+            ("Semiótica", 1), ("Antropología filosófica y cultural", 1),
+            ("Pensamiento político, económico y social contemporáneo", 2), ("Radio", 2)])
