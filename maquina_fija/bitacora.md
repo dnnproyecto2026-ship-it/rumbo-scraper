@@ -2193,3 +2193,8 @@
 - `planes_documentos UNLPam --apply`: Sistemas, Computación, Electromecánica, Mecatrónica, Industrial, Biomédica y Tecnicatura en Telecomunicaciones (272 materias). `verificar_catalogo` y `exportar_catalogo` hechos. Listo para cargar a producción (UNLPam, lote de 1).
 - Pendiente: Analista Programador (plan de 3 años, la regla "grado sin duración con <4 años" lo descarta; falta duración en la base). Agro, Salud, Eco y Vet de UNLPam siguen.
 - Siguiente: UNLPam Analista Programador (duración), Agro SAC, Vet; UNER Transporte; limpieza guía UPC.
+
+## 2026-10-31 (394) — UNLPam Tec. en Administración y Gestión Pública: 19 materias cargadas
+- `pdf_con_texto` (Res. CS 050/2023): la tabla de obligaciones del PDF trae los nombres cortados en renglones ("Administració / n"); los nombres enteros salen de las tablas por área (misma resolución), con el año = ceil(primer dígito del código / 2). Hoja `data/planes_manuales_unlpam_gestionpublica.csv`; `planes_manuales` cotejó las 19 contra el PDF, Electiva (6.2) fuera por ser placeholder. `--apply`, `verificar_catalogo UNLPam` (materias 1087/1089; 2 en `no_lo_dice` que no pude ubicar en verificaciones.json, probablemente anteriores), `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UNLPam, lote de 1, junto con ciclo 393).
+- Duración de la carrera en la base sigue vacía (el plan dice 3 años); la hoja la trae pero `planes_manuales` solo carga materias.
+- Siguiente: UNLPam Eco Gestión y Administración Privada (`caida`, reintentar), Analista Programador (duración), Agro SAC, Vet; UNER Transporte; limpieza guía UPC.
