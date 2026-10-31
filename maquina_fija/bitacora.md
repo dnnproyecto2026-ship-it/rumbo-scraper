@@ -2181,3 +2181,9 @@
 - `planes_documentos UNLP` (vista previa, ~20 min; una primera corrida cayó con EPIPE de Playwright al cortar la tubería con `tail`, la segunda terminó): "Planes: 0, materias a cargar: 0". El lector `plan_fba_unlp` existe pero no toma ninguna de las 10 páginas de `fba.unlp.edu.ar` del sondeo (`plan_en_pagina`); probable que las carreras no estén en la base del scraper (requiere `carreras_de_guias UNLP`) o que la página haya cambiado. Sin diagnóstico más fino en este ciclo. Nada escrito.
 - Aviso operativo: no encadenar `| tail` en comandos con Playwright; redirigir a un archivo y esperar el PID.
 - Siguiente: ver por qué `plan_fba_unlp` da 0 (carreras en la base, HTML actual de una página), luego UNLPam `ing.unlpam.edu.ar`.
+
+## 2026-10-31 (392) — UNLP Bellas Artes: el 0 es por diseño, no por falta de lector
+- Diagnóstico: las carreras de Bellas Artes sí están en la base (150 iguales en la guía) y `plan_fba_unlp` lee la página de Piano (52 materias). Dos cosas lo frenaban: "pasantía" en minúscula y los huecos "Asignatura optable / a elección" contaban como plan cortado. Arreglado en `_plan_fba_unlp` con su prueba (commit d617ca0e).
+- Aun así `planes_documentos UNLP` da 0: Licenciatura y Profesorado de cada orientación apuntan a la misma página (una sola lista, "Piano IV DPI/DPII"), y el filtro final descarta listas idénticas porque la página no dice a qué título pertenece. Es lo registrado en el ciclo 86; sigue NO cargable sin un documento de plan por título. Nada escrito en la base.
+- Aviso operativo: `planes_documentos UNLP` tarda ~25 min; ver la causa con un script chico (url_de, `_es_de_otra_carrera`, `_parece_el_plan_entero`) antes de repetirlo.
+- Siguiente: UNLPam `ing.unlpam.edu.ar`, UNER Transporte vía los PDF de plan, limpieza de la guía de UPC.
