@@ -2253,3 +2253,7 @@
 - UTN: sus páginas arman los documentos con JavaScript (`web-oferta.php?doc_id_carreras=`). `planes_documentos` ahora toma el "Plan de estudio" PDF de ese JSON (`_documento_utn`) y lo lee con `plan_utn` (Tecnicaturas Superiores: filas numeradas bajo "Primer Año"; un nombre partido rechaza la hoja). Probé 9 PDF de las 11 páginas del sondeo: solo TS en Producción Textil (30) sale limpio; Automotriz y otras traen el nombre partido o cada una su formato (Contabilidad por cuatrimestre, Org. Industrial por nivel, escaneos). Prueba en `tests/test_planes_utn.py`; tests 1032 OK.
 - UTN no está en la base del scraper ni en `carreras_de_guias` (0 carreras): no hay nada que cargar aquí; el lector queda listo para correrlo donde esté la base de producción. Nada escrito en datos.
 - Siguiente: UNL `plan_en_otra_pagina` (14), UGD (13), UNLP `plan_en_pagina` (11); UTN en la Mac (Producción Textil).
+
+## 2026-10-31 (405) — UNL `plan_en_otra_pagina`: sin plan que leer, nada cargado
+- `planes_documentos UNL` (vista previa): 0 planes. Las 14 ofertas `plan_en_otra_pagina` apuntan todas a la página de asignaturas electivas (`/academica/asignaturas-electivas/`), que no es un plan de estudios; falso positivo del sondeo, ya anotado en ciclos 370 y 398. Nada escrito en la base.
+- Siguiente: UGD (13 `plan_en_otra_pagina`), UNLP `plan_en_pagina` (11); UTN en la Mac (Producción Textil).
