@@ -298,6 +298,16 @@ Código   Asignatura                 Régimen         Horas
         <tr><td colspan="3">Segundo año</td></tr><tr><td>09</td><td>Teoría Política II</td><td>Cuatrimestral</td></tr></table>"""
         self.assertEqual(p.plan_tabla_por_columna(html), [("Sociología Política", 1), ("Teoría Política II", 2)])
 
+    def test_tabla_por_columna_con_cuatrimestres_dentro_del_anio(self):
+        html = """<table><tr><td>Código</td><td>Unidad curricular</td><td>Modalidad</td></tr>
+        <tr><td colspan="3">Primer Año</td></tr><tr><td colspan="3">Primer cuatrimestre</td></tr>
+        <tr><td>01</td><td>Salud Colectiva</td><td>Cuatrimestral</td></tr>
+        <tr><td colspan="3">Segundo cuatrimestre</td></tr><tr><td>05</td><td>Nutrición I</td><td>Cuatrimestral</td></tr>
+        <tr><td colspan="3">Segundo Año</td></tr><tr><td colspan="3">Primer cuatrimestre</td></tr>
+        <tr><td>08</td><td>Nutrición II</td><td>Cuatrimestral</td></tr>
+        <tr><td colspan="3">Materias obligatorias comunes</td></tr><tr><td>-</td><td>Idioma</td><td>-</td></tr></table>"""
+        self.assertEqual(p.plan_tabla_por_columna(html), [("Salud Colectiva", 1), ("Nutrición I", 1), ("Nutrición II", 2)])
+
     def test_sin_la_numeracion_romana(self):
         html = """<p><strong>Primer año</strong></p><ul><li>VI.- Derecho del Trabajo I</li><li>XI. Inglés I</li></ul>"""
         self.assertEqual(p.plan_titulo_y_lista(html), [("Derecho del Trabajo I", 1), ("Inglés I", 1)])

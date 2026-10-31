@@ -2297,3 +2297,9 @@
 - `planes_documentos UNAU` daba 0 por dos causas: (1) `_es_de_otra_carrera` leía solo el primer `<h1>` ("Licenciatura en") y descartaba las 6 páginas; ahora une el siguiente `<h1>` si el título quedó cortado; (2) el lector general tomaba el claustro docente como materias de último año. Lector `plan_unau` (corta en "Ver Plan de Estudio", la materia anual sale una vez). Pruebas en `tests/test_planes_unau.py`.
 - `--apply`: Nutrición 45, Ciencias Ambientales 37, Administración de Negocios 39, Tec. Desarrollo Agropecuario 28, Tec. Instrumentación Quirúrgica 29. `verificar_catalogo UNAU` y `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UNAU, lote de 1).
 - Pendiente: Kinesiología (la página dice otro nombre de carrera; el lector da 44 materias, no se cargó sin comprobar). Siguiente: UNLa (4 `plan_en_pagina`).
+
+## 2026-10-31 (413) — UNLa: 16 planes de las páginas (630 materias), 4 nuevos
+- `planes_tabla_por_columna` (UNLa) perdía el año con las filas de una celda "Primer/Segundo… cuatrimestre" y con filas sueltas ("Portugués I", "Título Intermedio") dentro de la tabla: ahora solo los cierres ("Otros requisitos", "Materias obligatorias", "Título obtenido", "Carga horaria") terminan el año. Prueba en `tests/test_planes_sitios.py`; tests OK.
+- `planes_documentos UNLa --apply`: nuevos Nutrición (34), Gestión Ambiental Urbana (36), Audiovisión (55), Relaciones Internacionales (54); Seguridad Ciudadana 43 y Ciclo 27 (antes 47/30 mal repartidas por año). Se omiten las optativas/electivas (política del cargador). `verificar_catalogo UNLa`: materias 440/440; `exportar_catalogo` con `Archivo:`. Listo para cargar a producción (UNLa, lote de 1).
+- Sacada tras cargar: Lic. Trabajo Social (25 materias sin año de un PDF de ~45 filas); registrada en `planes_sin_cargar.json`. Pendiente: lector del PDF con "Año - Cuatrimestre" para Trabajo Social.
+- Siguiente: UNLa Trabajo Social (lector PDF); UNLP Inchausti TUPA; UADER nodes sin Drive.

@@ -536,6 +536,9 @@ def plan_unnoba(html: str) -> list[tuple[str, int]]:
 _COLUMNA_DEL_NOMBRE = re.compile(r"(?i)^(unidad(es)? curricular(es)?|asignaturas?|materias?|espacios? curriculares?)$")
 
 
+_FIN_DE_LA_TABLA = re.compile(r"(?i)^(otros requisitos|materias obligatorias|t[ií]tulos? (obtenido|final)|carga horaria|observaciones|requisitos)")
+
+
 def plan_tabla_por_columna(html: str) -> list[tuple[str, int]]:
     materias: list[tuple[str, int]] = []
     for tabla in BeautifulSoup(html or "", "html.parser").find_all("table"):
@@ -546,8 +549,14 @@ def plan_tabla_por_columna(html: str) -> list[tuple[str, int]]:
                 columna = next((i for i, c in enumerate(celdas) if _COLUMNA_DEL_NOMBRE.match(c)), None)
                 continue
             if len(celdas) == 1 or (celdas and all(not c for c in celdas[1:])):
-                # Another heading ("Otros requisitos") ends the year's rows.
-                anio = anio_de(celdas[0])
+                # A term heading ("Primer cuatrimestre") stays inside its year,
+                # and so does a stray one-cell row ("Portugués I" under an
+                # exam); a closing heading ("Otros requisitos") ends the
+                # year's rows.
+                if _FIN_DE_LA_TABLA.match(celdas[0]):
+                    anio = None
+                elif anio_de(celdas[0]):
+                    anio = anio_de(celdas[0])
                 continue
             if anio and columna < len(celdas):
                 _agregar(materias, celdas[columna].rstrip("*").strip(), anio)
