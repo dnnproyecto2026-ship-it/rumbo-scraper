@@ -1868,3 +1868,7 @@
 - Folleto PDF con texto, ciclo de complementación (2 años: 8/8). Hoja `data/planes_ucse_seguridad.csv`, cotejo literal OK (16), `--apply`, exportar → `verificar_catalogo UCSE` → exportar, con `Archivo:`. Listo para cargar a producción (UCSE, lote de 1).
 - Lic. en Comercio Exterior: hoja `data/planes_ucse_comercio_exterior.csv` (31 materias, 4 años) rechazada por el cotejo: la extracción del verificador intercala la columna derecha del folleto en 2 nombres partidos en dos renglones ("Operadores del Comercio Internacional y la / Negociación", "Operaciones Bancarias y Financieras del / Comercio Exterior"). No se cargó. Pendiente: que el verificador lea el PDF sin intercalar columnas (pdftotext modo normal) o cotejo por dos personas.
 - Siguiente: UCSE Admin. Empresas Turísticas y Diseño de Interiores (con texto).
+
+## 2026-10-31 (337) — UCSE Tec. Univ. en Administración de Empresas Turísticas cargada por `planes_manuales` (21 materias, sin año)
+- Folleto PDF con texto, lista las materias por área sin año de cursada: cargadas sin año (3 años según el folleto; la duración de la base sigue vacía). Hoja `data/planes_ucse_turismo.csv`, cotejo literal OK (21), `--apply`, exportar → `verificar_catalogo UCSE` → exportar, con `Archivo:`. Listo para cargar a producción (UCSE, lote de 1).
+- Siguiente: UCSE Diseño de Interiores (con texto); Comercio Exterior y Prof. Comunicación Social siguen pendientes.
