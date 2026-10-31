@@ -1853,3 +1853,8 @@
 ## 2026-10-31 (333) — UCSE Tec. Univ. en Higiene y Seguridad en el Trabajo cargada por `planes_manuales` (23 materias)
 - Folleto PDF con texto (3 años: 8/7/8, incluye Prácticum). Hoja `data/planes_ucse_higiene.csv`, cotejo literal OK, `--apply`, `verificar_catalogo UCSE`, exportación con `Archivo:`. Listo para cargar a producción (UCSE, lote de 1).
 - Siguiente: UCSE restantes con texto (Gestión de Org. del Deporte, Diseño de Interiores, Agroecológicas, Prof. Comunicación Social, Admin. Empresas Turísticas, Comercio Exterior, Gestión de la Seguridad).
+
+## 2026-10-31 (334) — UCSE Tec. Univ. en Gestión de Organizaciones del Deporte cargada por `planes_manuales` (20 materias)
+- Había otro operador (`planes_ia` piloto 3) escribiendo; esperé a que terminara su PID antes de tocar la base. Tests: 999 OK.
+- Folleto PDF con texto (3 años: 7/7/6, incluye Prácticum). Hoja `data/planes_ucse_deporte.csv`, cotejo literal OK (20), `--apply`, `verificar_catalogo UCSE`, exportación con `Archivo:`. Listo para cargar a producción (UCSE, lote de 1).
+- Siguiente: UCSE Diseño de Interiores, Agroecológicas, Prof. Comunicación Social, Admin. Empresas Turísticas, Comercio Exterior, Gestión de la Seguridad.
