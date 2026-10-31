@@ -2051,3 +2051,9 @@
 - Cotejo literal OK (36/36), `--apply`, `verificar_catalogo UNL`, exportado con `Archivo:`. Listo para cargar a producción (UNL, lote de 1; junto con los demás UNL del día).
 - Pendiente UNL: Software Libre (`pdf_con_texto`); Videojuegos escaneado; 2 `caida`; `plan_en_otra_pagina` (página de electivas).
 - Siguiente: UNL Software Libre, UNC Bioquímica/Farmacia, UNComa Pesquera.
+
+## 2026-10-31 (370) — UNL: Tecnicatura en Software Libre (11 materias) cargada en la base por planes_manuales
+- PDF oficial (texto): primer ciclo (10 asignaturas, 6 cuatrimestres = 3 años) + Trabajo Final (3.º). El segundo ciclo son 3 trayectos alternativos con optativas: no se cargaron (plan parcial, solo lo comprobable). Hoja `data/planes_manuales_unl_swlibre.csv`, duración 3.
+- Cotejo literal OK (11/11), `--apply`, `verificar_catalogo UNL`, exportado con `Archivo:`. Listo para cargar a producción (UNL, lote de 1).
+- Pendiente UNL: Videojuegos escaneado; 2 `caida`; `plan_en_otra_pagina` (página de electivas).
+- Siguiente: UNC Bioquímica/Farmacia, UNComa Pesquera.

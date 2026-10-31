@@ -1,0 +1,12 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNL;Tecnicatura Universitaria en Software Libre;3;;;https://www.unl.edu.ar/wp-content/uploads/2018/05/Tecnicatura_Universitaria_en_Software_Libre_Distancia.pdf;"1|Introducción al Software Libre
+1|Software libre: Ofimática en las organizaciones
+1|Introducción al Desarrollo de Software
+1|Software Libre y Sociedad
+1|Redes
+1|Administración GNU/Linux I
+2|Comunidades de Software Libre
+2|Base de Datos
+2|Tecnologías WEB
+2|Culturas digitales libres
+3|Trabajo Final";lector grilla por cuatrimestre Plan UNL;;Primer ciclo (10 asignaturas, cuadro 'Organización del Primer Ciclo', texto del PDF) y Trabajo Final (6.º cuatrimestre = 3.º año). El segundo ciclo son tres trayectos alternativos con optativas: no se cargan. 1.º-2.º cuatrimestre = 1.º, 3.º-4.º = 2.º.;UNL;6d303d32-cbf8-4db8-bcea-e7d42508a436
