@@ -2094,3 +2094,9 @@
 - PDF de correlatividades Plan 2018 (texto) da los nombres; la página de la carrera (arq.unne.edu.ar/arquitectura) da los niveles 1–6 (el PDF pone Teoría del Diseño Arq. II en 3.º, pero su propio cuadro 17.3 y la página la ponen en 4.º: usé el 4.º). Sin Curso de Ingreso, electivas ni Seminario PPA en Tecnología. Hoja `data/planes_manuales_unne_arq.csv`, duración 6.
 - Cotejo literal OK (33/33), `--apply`, `verificar_catalogo UNNE` (materias 810/810), exportado con `Archivo:`. Listo para cargar a producción (UNNE, lote de 1).
 - Siguiente: UNNE Agronomía e Industrial (FCA), UNaM (FIO, FCEQyN).
+
+## 2026-10-31 (377) — UNNE: Ing. Industrial (41) e Ing. Agronómica (38) cargadas por planes_manuales
+- FCA, cuadro 14 de cada resolución (texto, nombres limpios; año y cuatrimestre del cuadro). Industrial: Res. 340/23, 41 obligatorias (con Seminarios, PPS y Proyecto Industrial; sin optativas). Agronómica: Res. 356/26 (plan nuevo), 38 de 43 renglones (sin las 5 Optativas). Hojas `data/planes_manuales_unne_ind.csv` y `_agro.csv`, duración 5.
+- Cotejo literal OK (41/41 y 38/38), `--apply`, exportado → `verificar_catalogo UNNE` (materias 922/922) → exportado, con `Archivo:`. Listo para cargar a producción (UNNE, lote de 1).
+- Pendiente UNNE: Ing. Civil/Electromecánica/Mecánica (escaneos), Biológicas, Artes/Eco (`plan_en_pagina`), Hum (sin plan publicado), `caida` x3.
+- Siguiente: UNaM (FIO, FCEQyN), UNNE Artes/Eco plan_en_pagina.

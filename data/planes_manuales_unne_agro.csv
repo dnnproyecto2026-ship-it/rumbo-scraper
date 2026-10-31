@@ -1,0 +1,39 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNNE;Ingeniería Agronómica;5;;;https://www.agr.unne.edu.ar/images/Documentos/DocumentosAgronomica/Res_356-26_CS_-_Aprobar_modificatoria_de_120-25_CS_Plan_nuevo_-_Ing_Agronomica.pdf;"1|Introducción a las Ciencias Agrarias
+1|Química General
+1|Álgebra
+1|Botánica Morfológica
+1|Agroecología
+1|Análisis Matemático
+1|Agroclimatología
+2|Química Orgánica y Biológica
+2|Estadística y Biometría
+2|Sociología y Extensión Rural
+2|Física
+2|Genética y Mejoramiento
+2|Botánica Sistemática
+2|Anatomía y Fisiología Animal
+2|Edafología
+3|Fisiología vegetal
+3|Microbiología Agrícola
+3|Hidrología Agrícola
+3|Mecanización Agraria
+3|Química Analítica y Agrícola
+3|Zoología Agrícola
+3|Fitopatología
+3|Ecofisiología de Cultivos
+4|Forrajicultura
+4|Manejo y Conservación de Suelos
+4|Terapéutica Vegetal
+4|Recursos Naturales
+4|Economía de los Sistemas de Producción
+4|Nutrición Animal
+4|Fruticultura
+5|Producción Bovina para carne
+5|Producción de Granos
+5|Silvicultura
+5|Horticultura
+5|Administración y Gestión de la Empresa Agropecuaria
+5|Gestión y Valoración de Proyectos Agropecuarios
+5|Cultivos Industriales Regionales
+5|Trabajo Profesionalizante";lector cuadro 14 plan de estudios UNNE;;"Cuadro 14 (43 renglones; sin las 5 Optativas). Año según el cuadro.";UNNE;04340586-e699-45fb-acd0-fe577d2b4856
