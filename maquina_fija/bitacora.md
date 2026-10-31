@@ -2124,3 +2124,8 @@
 - UCongreso Ciencias de la Educación (6 ofertas, `plan_en_pagina`): la página trae pestañas por año con las materias ("+ nombre" y las zonas), pero 4.º año viene en tres orientaciones (Instituciones, Tecnología, RRHH) y hay un 5.º de Profesorado en la misma página. Orientaciones juntas: no se carga. Un lector necesitaría separar pestaña por pestaña y decidir qué oferta lleva cada orientación; pendiente, sin lector escrito.
 - UDA y UDC: no se revisaron a fondo (0 planes en vista previa). Sin cambios de código ni commit.
 - Siguiente: UCongreso Locución (1 oferta, sin orientaciones, probable lector simple); UDA/UDC; cotejo al azar de UFLO con el visitante.
+
+## 2026-10-31 (382) — UCongreso: Locución ya estaba cargada; sondeo desactualizado
+- Locución (3 años, 35 materias) ya está en la base y coincide con lo que da `plan_ucongreso` sobre la página (cotejo: 35/35, año 1–3; la página repite "Locución I/Foniatría I" en ambos semestres, el lector las deja una vez). La vista previa da 0 porque no queda nada por cargar.
+- Sin materias en UCongreso: Ciencias de la Educación (orientaciones, ya anotado), Energías Renovables (2,5 años) y Relaciones Internacionales (4): no tienen oferta/URL en la base, así que `planes_documentos` no tiene de dónde leer. Pendiente: `carreras_de_guias UCongreso` para ver si sus páginas existen.
+- Sin cambios de código ni commit. Siguiente: UDA/UDC `plan_en_pagina` (revisar a fondo), cotejo al azar de UFLO con el visitante.
