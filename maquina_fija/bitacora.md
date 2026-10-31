@@ -1941,3 +1941,7 @@
 - `www.uncuyo.edu.ar` rechaza la conexión al puerto 443 (curl: "Couldn't connect"; el DNS resuelve, el resto de internet anda). Es caída o bloqueo de IP: no se evade. `planes_documentos UNCuyo` dio 0 planes por eso, no porque no haya plan. Reintentar otro día.
 - `planes_documentos UNLP` (vista previa) terminó sin línea final: el proceso de Playwright murió con EPIPE. No se cargó nada. Reintentar sola, en segundo plano, sin `| tail`.
 - Siguiente: UNLP de nuevo, luego UNR/UNNE `plan_en_pagina` o UCCuyo (`js`).
+
+## 2026-10-31 (351) — UNLP: vista previa terminó; Lic. en Turismo (24 materias) NO cargada
+- `planes_documentos UNLP` terminó esta vez: un solo plan, Lic. en Turismo (24 materias, doc `econo.unlp.edu.ar/...a286146c...pdf`). Cotejado contra el texto del PDF: el lector pierde las filas cuyo año viene con "º" (1º/2º/4º) en vez de "°": faltan Introducción al turismo, Gestión de las organizaciones turísticas, Territorio turístico argentino, Inglés II y Estrategia y dirección general (electiva); el plan tiene 29. Un plan incompleto es peor que ninguno: NO se aplicó (nada escrito en la base).
+- Siguiente: arreglar el lector de tablas "Año / Asignatura / Semestre" para aceptar "º" y "°" (con prueba), recorrer de nuevo UNLP; después UNR/UNNE `plan_en_pagina` o UCCuyo (`js`).
