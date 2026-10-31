@@ -1858,3 +1858,8 @@
 - Había otro operador (`planes_ia` piloto 3) escribiendo; esperé a que terminara su PID antes de tocar la base. Tests: 999 OK.
 - Folleto PDF con texto (3 años: 7/7/6, incluye Prácticum). Hoja `data/planes_ucse_deporte.csv`, cotejo literal OK (20), `--apply`, `verificar_catalogo UCSE`, exportación con `Archivo:`. Listo para cargar a producción (UCSE, lote de 1).
 - Siguiente: UCSE Diseño de Interiores, Agroecológicas, Prof. Comunicación Social, Admin. Empresas Turísticas, Comercio Exterior, Gestión de la Seguridad.
+
+## 2026-10-31 (335) — UCSE Tec. en Producciones Agroecológicas y Orgánicas cargada por `planes_manuales` (24 materias)
+- Folleto PDF con texto (3 años: 7/9/8; sin la Optativa: Complementación de Aprendizajes). Hoja `data/planes_ucse_agroecologicas.csv`, cotejo literal OK (24), `--apply`, exportar → `verificar_catalogo UCSE` (+24 verificadas) → exportar, con `Archivo:`. Listo para cargar a producción (UCSE, lote de 1).
+- Prof. Universitario en Comunicación Social: el PDF trae el plan como imagen/vectores (sin texto); queda para el lector OCR o cotejo por OCR, no se cargó nada.
+- Siguiente: UCSE Comercio Exterior, Gestión de la Seguridad, Admin. Empresas Turísticas (con texto) y Diseño de Interiores.
