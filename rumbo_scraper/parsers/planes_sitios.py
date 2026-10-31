@@ -7675,3 +7675,44 @@ def plan_agro_unlp(texto: str) -> list[tuple[str, int]]:
     if len(materias) != int(total.group(1)):
         return []
     return desde_el_primero(materias)
+
+
+def plan_unl_niveles(texto: str) -> list[tuple[str, int]]:
+    """UNL's FADU plans (Diseño Industrial, Comunicación Visual): the text of
+    the PDF lists, under "Nivel 1".."Nivel 8", the subjects of each level
+    separated by ";" (a level is half a year: levels 1-2 are the first year).
+    The first complete run of levels is the plan; its optional subjects are
+    not listed there."""
+    lineas = [renglon.strip() for renglon in texto.splitlines()
+              if not re.match(r"(?i)\s*plan de estudios\b.*-\s*\d+\s*$", renglon)]
+    niveles: dict[int, str] = {}
+    i = 0
+    while i < len(lineas):
+        marca = re.fullmatch(r"(?i)nivel\s+(\d)", lineas[i])
+        if not marca:
+            i += 1
+            continue
+        numero = int(marca.group(1))
+        if numero != len(niveles) + 1:
+            if numero == 1 and niveles:
+                break
+            i += 1
+            continue
+        i += 1
+        while i < len(lineas) and not lineas[i]:
+            i += 1
+        partes: list[str] = []
+        while i < len(lineas) and lineas[i] and not re.fullmatch(r"(?i)nivel\s+\d", lineas[i]):
+            partes.append(lineas[i])
+            i += 1
+        niveles[numero] = " ".join(partes)
+    if len(niveles) < 6:
+        return []
+    materias: list[tuple[str, int]] = []
+    for numero, renglon in niveles.items():
+        for nombre in renglon.split(";"):
+            _agregar(materias, clean_text(nombre).rstrip("."), (numero + 1) // 2)
+    return desde_el_primero(materias)
+
+
+plan_unl_niveles.respaldo = True  # the other UNL documents go to the general reader

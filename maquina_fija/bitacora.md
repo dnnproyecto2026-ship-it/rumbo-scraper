@@ -1924,3 +1924,10 @@
 - UADER no estaba en la base del scraper (por eso `planes_documentos` daba 0). `carreras_de_guias UADER --apply`: 95 carreras nuevas, 143 ofertas. `planes_documentos UADER` (con los lectores que ya existían: `plan_fcyt_uader`, Drive de ingresantes) dio 31 planes; cotejada Tec. en Balística (24 materias, 3 años) literal contra fcyt.uader.edu.ar: OK. `--apply`, `verificar_catalogo UADER`, exportar con `Archivo:`.
 - Listo para cargar a producción (UADER, lote de 1).
 - Pendiente: las otras ~64 carreras de UADER sin plan (páginas `ingresantes.uader.edu.ar` con plan en Drive/PDF; revisar cuáles se leen y cuáles son escaneo). Siguiente: segunda pasada `planes_documentos UADER` revisando motivos, luego UCCuyo (`js`).
+
+## 2026-10-31 (348) — UNL: lector `plan_unl_niveles`; Diseño Industrial (27) y Comunicación Visual (25) cargadas en la base
+- Los PDF de FADU (Diseño Industrial y Comunicación Visual) listan "Nivel 1..8" con las materias separadas por ";" (2 niveles = 1 año); el Anexo V (caja curricular) es imagen. Lector propio + prueba en `tests/test_planes_upe.py`. Cotejadas ambas listas con el texto del PDF oficial: OK (sin optativas, que el plan no lista).
+- `planes_documentos` no llegaba al PDF de UNL: la lectura de la página (respaldo por años) devolvía líneas sueltas y cortaba la búsqueda, y `_enlace_al_plan` devolvía la página de electivas. Ahora una lectura que no es el plan entero no frena la búsqueda y la página de electivas no cuenta como plan.
+- Lic. Saneamiento Ambiental apareció con 36 materias sin año (tecnicatura + licenciatura mezcladas, "Optativa I"): NO cargada.
+- `--apply` (52 materias), `verificar_catalogo UNL` (materias 1289/1290), exportado con `Archivo:`. Tests: 1006 OK. Listo para cargar a producción (UNL, lote de 1).
+- Pendiente UNL: Arquitectura, Ing. Ambiental, IA, Recursos Hídricos, Química, Perito Topocartógrafo, Multimedia, Informática de Gestión, Software Libre (PDF de otro formato, sin lector); 14 `plan_en_otra_pagina` (la página de electivas no es plan: ver si tienen plan propio). Siguiente: PDFs de Ingeniería de UNL (FICH) o UNCuyo `plan_en_pagina`.

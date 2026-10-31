@@ -617,3 +617,47 @@ class PlanFhuUnseIntercultural(unittest.TestCase):
         self.assertEqual(plan_fhu_unse_intercultural(html), [
             ("Gramática Castellana", 1), ("Antropología", 1), ("Antropología de la Educación", 2),
             ("Práctica Profesional", 3)])
+
+
+class PlanUnlNivelesTest(unittest.TestCase):
+    TEXTO = """
+    Ciclo Básico
+    Nivel 1
+    Proyecto y Representación; Diseño, Ciencia y Cultura.
+
+    Nivel 2
+    Proyecto de Diseño I; Morfología I.
+    Nivel 3
+    Proyecto II; Física aplicada al
+    Diseño.
+    Nivel 4
+    Proyecto III.
+    Nivel 5
+    Proyecto IV.
+    Nivel 6
+    Proyecto V.
+    Nivel 7
+    Economía y Costos.
+    Nivel 8
+
+
+    Plan de Estudios LDI - 27
+    Legislación y Práctica Profesional; Trabajo Final de Carrera.
+    Nivel 1
+    Otra cosa.
+    """
+
+    def test_niveles_a_anios_y_pie_de_pagina(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_unl_niveles
+
+        self.assertEqual(plan_unl_niveles(self.TEXTO), [
+            ("Proyecto y Representación", 1), ("Diseño, Ciencia y Cultura", 1),
+            ("Proyecto de Diseño I", 1), ("Morfología I", 1),
+            ("Proyecto II", 2), ("Física aplicada al Diseño", 2), ("Proyecto III", 2),
+            ("Proyecto IV", 3), ("Proyecto V", 3), ("Economía y Costos", 4),
+            ("Legislación y Práctica Profesional", 4), ("Trabajo Final de Carrera", 4)])
+
+    def test_sin_los_niveles_completos_no_hay_plan(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_unl_niveles
+
+        self.assertEqual(plan_unl_niveles("Nivel 1\nA; B.\nNivel 2\nC."), [])

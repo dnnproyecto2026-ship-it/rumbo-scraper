@@ -409,6 +409,8 @@ _DOCUMENTO_POR_SU_ENLACE = (("fio.unam.edu.ar", "resumido"),
                             ("ingresantes.uader.edu.ar", (re.compile(r"(?i)plan de estudios?"), re.compile(r"drive\.google\.com/file/d/[\w-]+"))))
 
 _DOCUMENTOS_PROPIOS += (("iupa.edu.ar", planes_sitios.plan_iupa),)
+# UNL's FADU plans: the subjects of each "Nivel" in one paragraph.
+_DOCUMENTOS_PROPIOS += (("unl.edu.ar", planes_sitios.plan_unl_niveles),)
 # UPLaB's plans: the table goes on in another shape after each page break.
 _DOCUMENTOS_PROPIOS += (("uplab.edu.ar", plan_por_columnas.leer_pdf_partido),)
 # UPE's plan sheets: the terms' cells closed by the table's rules.
@@ -798,7 +800,10 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
             # by year, on the sites it was checked on.
             if not en_la_pagina and any(host.endswith(d) for d in _RESPALDO_POR_ANIOS):
                 en_la_pagina = planes_sitios.plan_por_anios(html)
-            if en_la_pagina:
+            # (A reading that is not the whole plan does not stop the search:
+            # the UNL's page gives a few lines, its plan is the document.)
+            if en_la_pagina and _parece_el_plan_entero(carrera["nombre_carrera"], en_la_pagina,
+                                                       carrera.get("duracion_anios")):
                 de_la_pagina[carrera["id"]] = en_la_pagina
                 continue
             # A page that links its plans as pages of their own, by year
@@ -821,6 +826,9 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
                         break
                     time.sleep(PAUSA)
             nuevo = nuevo or _pagina_html_del_plan(html, url, host) or _enlace_al_plan(html, url, dominios)
+            # (The UNL's "asignaturas electivas" page is the electives on offer, not a plan.)
+            if nuevo and "/asignaturas-electivas" in nuevo:
+                nuevo = None
             if nuevo:
                 html_del_plan = visitante.get(nuevo)
                 time.sleep(PAUSA)
