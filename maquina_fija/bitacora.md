@@ -1985,3 +1985,9 @@
 - Control e Higiene: 19 materias = "19 materias obligatorias" del anexo; 6/6/7 por año. `--apply`, `verificar_catalogo UNComa` (materias 2026/2030), exportado con `Archivo:`. Listo para cargar a producción (UNComa, lote de 1).
 - Pendiente UNComa: Nutrición (ord_1018, tabla con columnas de año al margen), Administración Pública (ord_1521, filas con cuatrimestre), Desarrollo Web/Software Libre/Planificación Ambiental (ordenanzas de 44 líneas: el anexo es imagen), Letras, Pesquera, Acuicultura, Turismo: lector propio o `planes_manuales`.
 - Siguiente: UNComa ord_1521 (Administración Pública) o UNL, UNDelta.
+
+## 2026-10-31 (359) — UNL: Lic. en Saneamiento Ambiental (39 materias) cargada en la base; UNDelta no cargable
+- UNDelta: las 8 ofertas enlazan el mismo PDF (plan de Desastres y Emergencias Sanitarias) y su "Estructura Curricular" es imagen (sin texto): `planes_documentos` dio 0, no hay nada que cotejar. Pendiente `planes_manuales`/OCR.
+- UNL: el lector general tomaba solo 36 materias sin año y perdía el 5.º año. Lector nuevo `plan_unl_correlatividades` (cuadro "PRIMER AÑO".."QUINTO AÑO", nombre partido con el número en el renglón del medio, sin Optativas/Electiva/Trabajo Final de la tecnicatura), con prueba; tests 1022 OK. 39 materias = filas numeradas del cuadro (la fuente salta el 34) menos 3 optativas/electiva; años 8/9/10/7/5.
+- `--apply`, `verificar_catalogo UNL` (materias 1341/1342; la de nombre partido en dos renglones queda `no_lo_dice`), exportado con `Archivo:`. Listo para cargar a producción (UNL, lote de 1).
+- Siguiente: UNC `pdf_con_texto` (13), UNLu, UNComa ord_1521.
