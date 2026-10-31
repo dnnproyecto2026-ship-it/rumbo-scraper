@@ -118,3 +118,7 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - UDC: udc.edu.ar bloqueada (403 Cloudflare), no se evade; reintentar otro día.
 - UDA ciclos de complementación (Enfermería 8 materias legible en la página, Tecnologías de la Salud, Bioimágenes, Ed. Física): no están en la base del scraper (la guía no los lista); necesitan decisión sobre cómo cargarlos.
 - Próximo: UNaM FCEQyN/FIO, UNNE Artes/Eco, UNC Artes/Odontología/Económicas.
+
+## Actualización ciclo 386 (2026-10-31)
+- UNaM: `planes_documentos` da 0 planes; sin lector para FCEQyN (Grilla-*) ni FIO (*_resumen). Nada listo para cargar en este ciclo.
+- Próximo: UNaM FCEQyN (Ing. en Alimentos, Lic. en Genética, Celulosa y Papel) por `planes_manuales`; UNNE Artes/Eco; UNC Artes/Odontología/Económicas.

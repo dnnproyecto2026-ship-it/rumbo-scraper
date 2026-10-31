@@ -2144,3 +2144,9 @@
 - UDA Lic. en Enfermería (ciclo, 18 meses): la página trae el plan limpio (1.º: 5 materias, 2.º: 3, total 8 = "8 materias" de la página), pero la carrera NO existe en la base del scraper: la guía de UDA (`carreras_de_guias UDA`: 28 iguales, 0 nuevas) no lista los ciclos de complementación, y `planes_manuales` exige `carrera_id`. Las 7 ofertas (una por sede) están en producción, que esta máquina no lee. Pendiente: decisión de una persona sobre cómo traer los ciclos a la base (lo mismo vale para Tecnologías de la Salud, Producción de Bioimágenes y Educación Física). Nada escrito.
 - UDC (Acompañamiento Terapéutico, Enfermería, Gestión de la Información de Salud): `udc.edu.ar` responde 403 con desafío de Cloudflare. Bloqueada: no se evade. Reintentar otro día; sin plan en vista previa.
 - Sin cambios de código ni commit. Siguiente: UNaM FCEQyN/FIO (si el sitio responde), UNNE Artes/Eco, UNC Artes/Odontología/Económicas.
+
+## 2026-10-31 (386) — UNaM: sin carga, el lector general da 0 planes
+- `planes_documentos UNaM` (vista previa, tardó ~15 min por los sitios lentos): 0 planes, 0 materias. Ningún lector toma los PDF con texto de FCEQyN (Grilla-IA Ing. en Alimentos, Grilla-LG Lic. en Genética, plan_tucyp Celulosa y Papel) ni los resúmenes de FIO (Lic. 2012, Mecatrónica 2020, Ing. Electrónica 2013).
+- Nada escrito en la base ni commiteado. Pendiente: lector propio por facultad (FCEQyN "Grilla", FIO "resumen") o `planes_manuales` con cotejo literal, empezando por los 3 PDF de FCEQyN. FIO TUMI y facfor Producción Agropecuaria siguen `caida`.
+- Aviso operativo: no esperar procesos con `pgrep -f` sobre el mismo texto del comando; matchea el propio `until`. Usar `kill -0 PID`.
+- Siguiente: UNaM FCEQyN con `planes_manuales` (3 PDF con texto), luego UNNE Artes/Eco, UNC Artes/Odontología/Económicas.
