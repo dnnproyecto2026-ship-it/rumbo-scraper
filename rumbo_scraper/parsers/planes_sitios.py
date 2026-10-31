@@ -7826,6 +7826,59 @@ def plan_unl_niveles(texto: str) -> list[tuple[str, int]]:
 plan_unl_niveles.respaldo = True  # the other UNL documents go to the general reader
 
 
+def plan_unl_correlatividades(texto: str) -> list[tuple[str, int]]:
+    """UNL's "Cuadro del Plan de Correlatividades" (Lic. en Saneamiento
+    Ambiental): a numbered row per subject under "PRIMER AÑO".."QUINTO AÑO",
+    the name first and then the columns of correlatives, set apart by wide
+    gaps. A name wrapped over two lines has its number alone on the line
+    between them ("...Ambiental y" / "4" / "Salud Ocupacional"). The optional
+    and elective rows and the unnumbered "Trabajo Final (Tecnicatura)" are not
+    the plan's sequence."""
+    if not re.search(r"(?i)cuadro del plan de correlatividades", texto):
+        return []
+    anios = {"PRIMER": 1, "SEGUNDO": 2, "TERCER": 3, "CUARTO": 4, "QUINTO": 5}
+    materias: list[tuple[str, int]] = []
+    anio = 0
+    suelto = ""
+    pendiente = False
+    for renglon in texto.splitlines():
+        encabezado = re.fullmatch(r"\s*(PRIMER|SEGUNDO|TERCER|CUARTO|QUINTO)\s+AÑO\s*", renglon)
+        if encabezado:
+            anio = anios[encabezado.group(1)]
+            suelto = ""
+            pendiente = False
+            continue
+        if not anio:
+            continue
+        if re.match(r"\s*Los cursos de articulaci", renglon):
+            break
+        fila = re.match(r"\s*(?:(?:\d{1,2}º|Cuatrimestre)\s+)?(\d{1,2})(?:\s{2,}(\S.*))?$", renglon)
+        if fila and not fila.group(2) and suelto:
+            pendiente = True  # the number sits between the two halves of the name
+            continue
+        if fila and fila.group(2):
+            nombre = re.split(r"\s{2,}", fila.group(2).strip())[0]
+            if suelto:
+                nombre = f"{suelto} {nombre}"
+            suelto = ""
+            if not re.match(r"(?i)(optativa|electiva)\b", nombre):
+                _agregar(materias, clean_text(nombre), anio)
+            continue
+        trozo = re.split(r"\s{2,}", renglon.strip())
+        if pendiente and len(trozo) >= 1 and trozo[0]:
+            _agregar(materias, clean_text(f"{suelto} {trozo[0]}"), anio)
+            suelto = ""
+            pendiente = False
+            continue
+        suelto = trozo[0] if len(trozo) == 1 and re.search(r"\b(y|de|del|la|el|en|al|e)$", trozo[0]) else ""
+    if not materias or materias[-1][1] < 4:
+        return []
+    return desde_el_primero(materias)
+
+
+plan_unl_correlatividades.respaldo = True  # the other UNL documents go to the general reader
+
+
 def plan_econo_unlp(texto: str) -> list[tuple[str, int]]:
     """UNLP, Ciencias Económicas (Lic. en Turismo): the plan's table, "Año |
     Nombre de la Asignatura | Régimen de Cursada | Semestre | Carácter", as
