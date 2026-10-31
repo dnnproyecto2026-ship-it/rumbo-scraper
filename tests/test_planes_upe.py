@@ -466,6 +466,14 @@ class PlanUpSemestres(unittest.TestCase):
 
 
 class PlanUMendoza(unittest.TestCase):
+    def test_anios_en_parrafo_en_negrita(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_umendoza_pagina
+        html = ("<div class='fl-tabs-panel-content'><h2>Plan de estudios 2019</h2>"
+                "<p><strong>Primer Año</strong></p><p>Matemáticas I<br />Economía</p>"
+                "<p><strong>Segundo Año</strong></p><p>Inglés I (s)<br />Costos</p></div>")
+        self.assertEqual(plan_umendoza_pagina(html), [
+            ("Matemáticas I", 1), ("Economía", 1), ("Inglés I", 2), ("Costos", 2)])
+
     def test_filas_con_nombre_partido_en_dos_renglones(self):
         from rumbo_scraper.parsers.planes_sitios import plan_um_filas
         texto = "\n".join([

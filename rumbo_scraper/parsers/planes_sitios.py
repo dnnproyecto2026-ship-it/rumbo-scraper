@@ -5284,7 +5284,9 @@ def plan_umendoza_pagina(html: str) -> list[tuple[str, int]]:
         anio = None
         for elemento in panel.find_all(["h2", "h3", "h4", "p"]):
             texto = clean_text(elemento.get_text(" "))
-            if elemento.name != "p":
+            # (The Contador's years are a bold paragraph, "<p><strong>Primer Año</strong></p>".)
+            de_negrita = elemento.name == "p" and elemento.find(["strong", "b"]) and not elemento.find("br")
+            if elemento.name != "p" or (de_negrita and anio_de(texto) is not None):
                 if re.match(r"(?i)plan de estudios?\b", texto) and anio is None:
                     continue
                 anio = anio_de(texto)

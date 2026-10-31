@@ -1877,3 +1877,7 @@
 - Folleto PDF con texto (3 años: 8/7/7 sin Optativas I y II, que son listas de opciones). Hoja `data/planes_ucse_interiores.csv`, cotejo literal OK (22), `--apply`, exportar → `verificar_catalogo UCSE` → exportar, con `Archivo:`. Listo para cargar a producción (UCSE, lote de 1).
 - Pendientes UCSE: Comercio Exterior (cotejo rechaza columnas intercaladas) y Prof. Comunicación Social (PDF sin texto).
 - Siguiente: otra universidad de `sondeo_universidades.csv` con `pdf_con_texto`/`plan_en_pagina` sin lector (p. ej. UCASAL Diseño de Interiores, UMendoza).
+
+## 2026-10-31 (339) — UMendoza Contador Público cargada (42 materias); lector `plan_umendoza_pagina` ahora lee años en párrafo en negrita
+- UCASAL: `planes_documentos` da 0 planes (ya registrado en ciclo 300). UMendoza: la página de Contador (`www.um.edu.ar`, plan 2019) pone los años como `<p><strong>Primer Año</strong></p>`; el lector solo tomaba h2-h4. Arreglo + prueba en `tests/test_planes_upe.py`. 4 años: 7/10/13/12 ("Seminario" lo descarta el filtro común). `--apply`, exportar → `verificar_catalogo UMendoza` → exportar, con `Archivo:`. Listo para cargar a producción (UMendoza, lote de 1).
+- Siguiente: el resto de UMendoza sin plan (Diseño Gráfico, Diseño de Interiores, Arquitectura, Psicología, Indumentaria: `plan_en_pagina`), revisar su HTML con el mismo método.
