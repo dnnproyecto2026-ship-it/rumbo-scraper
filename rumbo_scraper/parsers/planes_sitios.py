@@ -1742,6 +1742,7 @@ def plan_dngu(texto_con_columnas: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+_TITULO_ANIO_DNGU = re.compile(r"(?i)^(?:(?:primer|segundo)\s+ciclo\.?\s*)?(primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o$")
 _REGIMEN_DNGU = re.compile(r"(?i)^(?:cuatrimestral|anual|bimestral|trimestral|semestral|mensual)$")
 
 
@@ -1768,7 +1769,10 @@ def plan_dngu_codigo(paginas: list[list[dict]]) -> list[tuple[str, int]]:
         palabras = [w for w in palabras if w["top"] > fondo + 3]
         fin = next((w["top"] for w in palabras if w["text"].upper() == "OTROS"), None)
         if fin is not None:
-            palabras = [w for w in palabras if w["top"] < fin - 2]
+            # "OTROS REQUISITOS" run to the footer ("CARGA HORARIA TOTAL: 2430
+            # HORAS") when a second cycle goes on below it.
+            total = next((w["top"] for w in palabras if w["text"] == "TOTAL:" and w["top"] > fin), None)
+            palabras = [w for w in palabras if w["top"] < fin - 2 or (total is not None and w["top"] > total + 3)]
         regimenes = [w["x0"] for w in palabras if _REGIMEN_DNGU.match(w["text"]) and w["x0"] > encabezado["x0"] - 20]
         if not regimenes:
             continue
@@ -1777,7 +1781,20 @@ def plan_dngu_codigo(paginas: list[list[dict]]) -> list[tuple[str, int]]:
         codigos = sorted((w for w in palabras if re.fullmatch(r"\d{5}", w["text"]) and w["x0"] < 135), key=lambda w: w["top"])
         digitos = sorted((w for w in palabras if re.fullmatch(r"\d", w["text"]) and w["x1"] < 135), key=lambda w: w["top"])
         agrupadas: dict[float, list[dict]] = {}
+        # A year's heading may run past the regimen column ("PRIMER CICLO. PRIMER AÑO"):
+        # its line is read whole.
+        titulos_enteros: dict[float, str] = {}
         for w in sorted(palabras, key=lambda w: (w["top"], w["x0"])):
+            if w["x0"] < 135 and w["text"].upper() in ("PRIMER", "SEGUNDO"):
+                linea = " ".join(v["text"] for v in sorted(palabras, key=lambda v: v["x0"]) if abs(v["top"] - w["top"]) <= 3)
+                if re.match(_TITULO_ANIO_DNGU, linea):
+                    titulos_enteros[w["top"]] = linea
+        for w in sorted(palabras, key=lambda w: (w["top"], w["x0"])):
+            if any(abs(y - w["top"]) <= 3 for y in titulos_enteros):
+                if not any(abs(y - w["top"]) <= 3 and w["x0"] < 135 and w["text"].upper() in ("PRIMER", "SEGUNDO") for y in titulos_enteros):
+                    continue
+                agrupadas.setdefault(w["top"], []).append({**w, "text": titulos_enteros[w["top"]]})
+                continue
             if w["x1"] > columna or (re.fullmatch(r"\d{5}|\d", w["text"]) and w["x0"] < 135):
                 continue
             clave = next((k for k in agrupadas if abs(k - w["top"]) <= 3), w["top"])
@@ -1785,8 +1802,20 @@ def plan_dngu_codigo(paginas: list[list[dict]]) -> list[tuple[str, int]]:
         lineas: list[tuple[float, str]] = []
         for y, ws in sorted(agrupadas.items()):
             texto = " ".join(w["text"] for w in sorted(ws, key=lambda w: w["x0"]))
-            titulo = re.match(r"(?i)^(primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o$", texto)
+            titulo = re.match(_TITULO_ANIO_DNGU, texto)
             lineas.append((y, f"@{_ORDINALES_UHIBA[titulo.group(1).lower()]}" if titulo else texto))
+        # The footer between two cycles ("TÍTULO: …" and "CARGA HORARIA TOTAL: …") is not a name.
+        pie = next((n for n, (_, t) in enumerate(lineas) if re.match(r"(?i)^t[ií]tulo:", t)), None)
+        if pie is not None:
+            hasta = next((n for n in range(pie, len(lineas)) if "TOTAL:" in lineas[n][1].upper()), None)
+            if hasta is not None:
+                lineas = lineas[:pie] + lineas[hasta + 1:]
+        # A row with no code and no regimen ("---": "Prácticas Educativas
+        # Territoriales", "Introducción al Campo Profesional", the hours the
+        # plan's notes explain) is not a subject: its lines are left out.
+        for guion in [w["top"] for w in palabras if w["text"] == "---" and abs(w["x0"] - regimenes[0]) < 60]:
+            if not any(abs(c["top"] - guion) <= 14 for c in codigos + digitos):
+                lineas = [l for l in lineas if abs(l[0] - guion) > 14 or l[1].startswith("@")]
         # The digit that opens the page ends the row the previous page left open.
         primero = codigos[0]["top"] if codigos else float("inf")
         for digito in [d for d in digitos if d["top"] < primero]:
@@ -1842,6 +1871,10 @@ def plan_dngu_codigo(paginas: list[list[dict]]) -> list[tuple[str, int]]:
                         bien = False
                         break
                     tomadas = antes + en + despues
+                    # The last row of a page, its name pushed down by the page's end (read the second way).
+                    if not desde_la_linea and not tomadas and fila is pagina[-1] and len(restantes[posicion:]) == 1 \
+                            and 3 < restantes[posicion][0] - fila["y"] <= 8:
+                        tomadas = restantes[posicion:]
                     posicion += len(tomadas)
                     if not tomadas:
                         bien = False

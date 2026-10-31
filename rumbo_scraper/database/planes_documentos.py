@@ -572,6 +572,28 @@ def _de_cada_carrera(archivo: Path) -> bool:
     return bool(re.match(r"(?i)\s*tecnicatura y licenciatura", texto)) and len(re.findall(r"\b20\d{4}\b", texto)) >= 8
 
 
+def _primer_ciclo(archivo: Path) -> int | None:
+    """The last year of a Ministry annex's first cycle, when the annex has two
+    ("PRIMER CICLO" over the tecnicatura's years, its "TÍTULO: TÉCNICO/A …"
+    footer, then the "SEGUNDO CICLO" of the licenciatura): the highest year
+    heading above that footer. A year's heading can carry the wrong cycle
+    (UADER's Higiene y Seguridad Laboral prints "PRIMER CICLO. CUARTO AÑO"
+    below the footer), so the footer is the boundary."""
+    import subprocess
+
+    try:
+        texto = subprocess.run(["pdftotext", "-layout", str(archivo), "-"], capture_output=True,
+                               text=True, timeout=60).stdout
+    except Exception:
+        return None
+    pie = re.search(r"(?im)^\s*T[ÍI]TULO:\s*T[ÉE]CNIC[OA]/?A?\b.*\n\s*CARGA HORARIA TOTAL", texto)
+    if not pie or not re.search(r"(?im)^\s*SEGUNDO CICLO\b", texto[pie.end():]):
+        return None
+    anios = [planes_sitios._ORDINALES_UHIBA[o.lower()] for o in re.findall(
+        r"(?im)^\s*PRIMER CICLO\.\s*(primer|segundo|tercer|cuarto|quinto|sexto)\s+A[ÑN]O\s*$", texto[:pie.start()])]
+    return max(anios) if anios else None
+
+
 def _lo_titula(archivo: Path, carrera: str) -> bool:
     """A document headed "Plan de estudios" and the career's whole name."""
     return f" plan de estudios {comparison_key(carrera)} " in f" {comparison_key(_texto(archivo))} "
@@ -943,8 +965,13 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
         # Nor does one titled with one career's name ("Plan de estudios
         # Licenciatura en Logística", which UPE's Tecnicatura en Logística
         # links too): that one takes it.
+        # Or one with two cycles (a Ministry annex whose first is the
+        # tecnicatura's): the tecnicatura takes the first cycle's years, the
+        # licenciatura all of them.
+        ciclo = _primer_ciclo(archivo) if archivo.exists() and re.match(
+            r"(?i)(tecnicatura|licenciatura)\b", carrera["nombre_carrera"]) else None
         if usos[documento] > 1 and not (archivo.exists() and (
-                _de_cada_carrera(archivo) or _lo_titula(archivo, carrera["nombre_carrera"]))):
+                _de_cada_carrera(archivo) or _lo_titula(archivo, carrera["nombre_carrera"]) or ciclo)):
             continue
         # (A site whose plan sheets name no career, each linked by its own
         # career's page only, is believed: UNLP Veterinarias' "PLAN DE ESTUDIOS".)
@@ -952,6 +979,8 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
         if archivo.stat().st_size < 1000 or not (sin_nombre or _nombra(_texto(archivo), carrera["nombre_carrera"])):
             continue
         materias = _leer_documento(archivo, documento, carrera["nombre_carrera"])
+        if ciclo and usos[documento] > 1 and carrera["nombre_carrera"].lower().startswith("tecnicatura"):
+            materias = [m for m in materias if m[1] and m[1] <= ciclo]
         if _parece_el_plan_entero(carrera["nombre_carrera"], materias,
                                   carrera.get("duracion_anios")):
             planes[carrera["id"]] = {

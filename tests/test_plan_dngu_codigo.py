@@ -46,6 +46,18 @@ class PlanDnguCodigoTest(unittest.TestCase):
         materias = plan_dngu_codigo([pagina])
         self.assertEqual([n for n, _ in materias], ["Gimnasia Deportiva y Su Didáctica I", "Prácticas Educativas No Formales", "Básquet y Su Didáctica"])
 
+    def test_a_heading_past_the_regimen_column_and_a_row_with_no_code_or_regimen(self):
+        # (UADER's Laboratorio / Bioimágenes: "PRIMER CICLO. PRIMER AÑO" runs past the regimen column, and
+        # "Introducción al Campo Profesional" has a "---" regimen and no code: a requirement, not a subject.)
+        filas = [_fila(200, "31510", "1", "DERECHOS HUMANOS"),
+                 [{"text": "---", "x0": 270, "x1": 280, "top": 228},
+                  {"text": "EXPLORACIÓN", "x0": 150, "x1": 220, "top": 222}, {"text": "CAMPO", "x0": 150, "x1": 220, "top": 233}],
+                 _fila(260, "31510", "2", "MATEMÁTICA I")]
+        titulo = [{"text": "PRIMER", "x0": 108, "x1": 140, "top": 180}, {"text": "CICLO.", "x0": 145, "x1": 180, "top": 180},
+                  {"text": "PRIMER", "x0": 185, "x1": 220, "top": 180}, {"text": "AÑO", "x0": 225, "x1": 262, "top": 180}]
+        materias = plan_dngu_codigo([_pagina(filas) + titulo])
+        self.assertEqual(materias, [("Derechos Humanos", 1), ("Matemática I", 1)])
+
 
 if __name__ == "__main__":
     unittest.main()
