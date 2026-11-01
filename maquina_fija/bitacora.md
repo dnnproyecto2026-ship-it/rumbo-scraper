@@ -2776,3 +2776,14 @@
 - Registro: `relevamiento/planes_sin_cargar.json` (+1, carrera_id `e85c1a78…`, motivo con esta causa).
 - Nada escrito en la base. Nada listo para cargar. Producción: sin credenciales.
 - Siguiente: ODO nuevo plan (`plan_en_pagina`), Artes (`pdf_con_texto`), Prof. Cs. Biológicas (fcefyn); luego UNR (19 pendientes) y UNSa.
+
+## 2026-11-01 (469) — UNC Odontología (plan 2025 en página): registrada con motivo; no se carga
+
+- Arranque: sin `PARAR`, sin otro operador (`ps` vacío). Tests: 1086, 1 falla ajena (UCASAL "Currículum", no tocada). `planes_documentos UNC` (vista previa): 0 planes.
+- Cola de `estado.md`: ODO nuevo plan (`plan_en_pagina`, `odo.unc.edu.ar/carrera/nuevo-plan-de-estudio`). Sin lector para ese sitio. Página leída con `Visitante` (cliente del repo) a `/tmp`, no a `data/`.
+- Lo que la página dice: "Plan de Estudios 2025, se implementará gradualmente a partir del año 2025". Tiene un Ciclo de Nivelación (CiNFO, 4 materias), cinco años (8, 11, 11, 9 y 8 materias), optativas sin nombre (solo "al menos dos asignaturas optativas") y el enlace "Cambio de Plan 2011 → 2025". Ciclo de nivelación, años y plan en transición juntos: no es un plan que se pueda cargar entero.
+- Base (lectura): carrera `c1050d4a…` Odontología, grado, 5 años, 0 materias.
+- Registro: `relevamiento/planes_sin_cargar.json` (+1, commit `843391d3` en `maquina-fija`). Sin lector nuevo: no hay un plan limpio que tomar.
+- Nada escrito en la base. Nada listo para cargar. Producción: sin credenciales.
+- Vigilancia (`vigilancia.md`, cambios de 2026-11-01): caídas a revisar antes de confiar en esas corridas: UB carreras 37→25 (CAYÓ, dos corridas), UBA materias 336→124 y posgrados 592→443 (CAYÓ), Austral materias 1375→843 (CAYÓ), UdeSA localidades 3→2 y sedes 4→3 (CAYÓ), UTDT materias 839→755. No se tocaron. Anotado en `estado.md`.
+- Siguiente: UNC Artes (`pdf_con_texto`: Visuales, Música/Dirección Coral), Prof. Cs. Biológicas (`fcefyn`); luego UNR (19) y UNSa.
