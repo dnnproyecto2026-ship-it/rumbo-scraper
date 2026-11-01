@@ -3,6 +3,28 @@ import unittest
 from rumbo_scraper.parsers import planes_sitios as p
 
 
+class PlanPlanificacionPorAnio(unittest.TestCase):
+    def test_una_tabla_con_fila_por_anio_y_cuatrimestre(self):
+        html = """<table><tr><th>Asignatura</th><th>Planificación</th></tr>
+        <tr><td>Primer año</td></tr><tr><td>1° cuatrimestre</td></tr>
+        <tr><td>Programación I</td><td>Descargar</td></tr>
+        <tr><td>2° cuatrimestre</td></tr>
+        <tr><td>Lógica</td><td>Descargar</td></tr>
+        <tr><td>Segundo año</td></tr><tr><td>1° cuatrimestre</td></tr>
+        <tr><td>Arquitectura del Computador</td><td>Descargar</td></tr>
+        <tr><td>Electivas</td></tr>
+        <tr><td>Robótica Móvil</td><td>Descargar</td></tr></table>"""
+        self.assertEqual(p.plan_planificacion_por_anio(html), [
+            ("Programación I", 1), ("Lógica", 1), ("Arquitectura del Computador", 2)])
+
+    def test_una_fila_de_otra_forma_deja_el_plan_sin_leer(self):
+        html = """<table><tr><td>Primer año</td></tr>
+        <tr><td>Programación I</td><td>Descargar</td></tr>
+        <tr><td>Materia suelta sin enlace</td><td>Programa</td></tr>
+        <tr><td>Segundo año</td></tr><tr><td>Lógica</td><td>Descargar</td></tr></table>"""
+        self.assertEqual(p.plan_planificacion_por_anio(html), [])
+
+
 class PlanesSitios(unittest.TestCase):
     def test_upc_un_acordeon_por_anio(self):
         html = """<div class="jet-accordion__item"><span class="jet-toggle__label-text">Primer Año</span>

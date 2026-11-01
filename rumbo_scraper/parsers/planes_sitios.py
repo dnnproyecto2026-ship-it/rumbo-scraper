@@ -8481,3 +8481,30 @@ def plan_ucc(html: str) -> list[tuple[str, int]]:
         for item in tarjeta.select("li"):
             _agregar(materias, _texto(item), anio)
     return desde_el_primero(materias)
+
+
+# The faculty's "Planificación de asignaturas" (FCEIA's Ciencias de la
+# Computación): one table, a row per year ("Primer año"), a row per term
+# ("1° cuatrimestre") and a subject row whose second cell is its "Descargar"
+# link. The electives under "Electivas" are not the plan's. A row of any other
+# shape, or a subject with no year before it, leaves the plan unread.
+def plan_planificacion_por_anio(html: str) -> list[tuple[str, int]]:
+    soup = BeautifulSoup(html or "", "html.parser")
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for fila in soup.find_all("tr"):
+        celdas = [_texto(celda) for celda in fila.find_all(["td", "th"])]
+        if not celdas or (len(celdas) == 2 and celdas[0] == "Asignatura"):
+            continue
+        if re.match(r"(?i)^(electivas?|optativas?)$", celdas[0]):
+            break
+        if len(celdas) == 1 and re.match(r"(?i)^[12]\s*[°º]?\s*cuatrimestre$", celdas[0]):
+            continue
+        if len(celdas) == 1 and anio_de(celdas[0]):
+            anio = anio_de(celdas[0])
+            continue
+        if len(celdas) == 2 and celdas[1] == "Descargar" and anio is not None:
+            _agregar(materias, celdas[0], anio)
+            continue
+        return []
+    return desde_el_primero(materias)
