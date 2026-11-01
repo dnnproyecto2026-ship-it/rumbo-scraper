@@ -2347,3 +2347,7 @@
 - `planes_disenos` (vista previa): Primaria 35 materias (4 años), Inicial 36 (4 años); "0 institutos" porque la base del scraper no tiene el padrón de institutos. Listo para correr `planes_disenos --apply` donde esté la base con institutos (Mac). Cotejo literal contra el PDF lo hace el verificador al cargar.
 - También: `planes_documentos UNLZ,UNSa,UNSJ,UNER,UNMdP` (vista previa) da 0; `lectores_candidatos.csv` es stale para esas.
 - Siguiente: `disenos_a_buscar.csv` (sin diseño registrado, mayor cantidad: Buenos Aires Tiempo Libre y Recreación, Acompañamiento Terapéutico); posgrados `completar_posgrados`.
+
+## 2026-11-01 (423) — Misiones Análisis de Sistemas (14): no hay diseño en dominio oficial, nada escrito en datos
+- Tests OK (1051). Dos búsquedas para ubicar el diseño de la Tecnicatura en Análisis de Sistemas de Misiones: solo aparecen los de PBA (Res. 6790/19, abc.gob.ar, otra jurisdicción), Entre Ríos, Salta, Córdoba y de institutos de otras provincias; ninguno del Consejo General de Educación de Misiones ni de `edu.misiones.gob.ar`. Razón registrada para las 14 ofertas: sin_plan_publicado en dominio oficial de la provincia. No cambié código ni datos.
+- Nota: `disenos_a_buscar.csv` está desactualizado para PBA (Enfermería, Tiempo Libre, etc. ya registrados). Siguiente: Jujuy Inglés (12), Misiones Administración de Empresas (14), Mendoza Primaria (23); posgrados `completar_posgrados`.
