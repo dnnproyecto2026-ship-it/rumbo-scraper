@@ -2364,3 +2364,8 @@
 - Trabajo Social (43): lector da 32 con basura mezclada ("Abogado ESPACIO DE LA FORMACIÓN ESPECÍFICA...", "Profesor de Inglés. ESPACIO..."). No se carga.
 - Servicios Gastronómicos (31): el lector da 0 sobre 311 KB de texto (106 páginas, ciclos y orientaciones juntos); sin lector.
 - Siguiente: lector de grilla por año para Psicopedagogía y Trabajo Social (PBA, URLs arriba, con prueba); posgrados `completar_posgrados`.
+
+## 2026-11-01 (426) — Posgrados: `completar_posgrados` aplicado a la base del scraper
+- Tests OK (1051). Vista previa sobre todas las universidades: 605 posgrados con datos (título 228, modalidad 397, duración 299), guardada en `data/posgrados_datos_hallados.json`. Cotejo al azar contra la página de 4 (UNC Farmacia Hospitalaria 3 años, Favaloro Gestión de Servicios de Salud Ocupacional 1 año a distancia, UNAJ Neurofisiología 7 meses, UNPAZ Desarrollo Económico Regional título): coinciden.
+- `--apply`: escritos título 97, modalidad 88, duración 109 (solo campos vacíos). Sin exportar/verificar aún: queda para el próximo ciclo (`exportar_catalogo` → `verificar_catalogo` → `exportar_catalogo`); todavía no está listo para cargar a producción.
+- Siguiente: exportar y verificar posgrados; lector de grilla por año para Psicopedagogía y Trabajo Social (PBA).

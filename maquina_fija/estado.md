@@ -134,3 +134,7 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 ## Actualización ciclo 415 (2026-10-31)
 - UNLP Inchausti TUPA: lector `plan_inchausti` commiteado (469de41e), pero la carrera no está en la base del scraper ni en la guía del Ministerio: nada listo para cargar. Pendiente hasta que la carrera exista.
 - Próximo: UCASAL `pdf_con_texto` (30); UADER nodes sin Drive.
+
+## Actualización ciclo 426 (2026-11-01)
+- Posgrados: `completar_posgrados --apply` escrito en la base del scraper (título 97, modalidad 88, duración 109). Falta exportar + verificar antes de marcar "listo para cargar".
+- Próximo: exportar/verificar; lector de grilla PBA Psicopedagogía/Trabajo Social.
