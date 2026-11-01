@@ -2469,7 +2469,7 @@
 - Siguiente: lector de UNDAV para las tablas por cuatrimestre (Diseño Industrial, Informática, Enfermería, Turismo) con prueba; luego lector de anexo para FCQ Química (UNC).
 
 ## 2026-11-01 (443) — UNDAV Diseño Industrial: lector `plan_por_codigo`, 38 materias cargadas en la base
-- Tests: 1061 corridos, 1 falla ajena (UCASAL "Currículum" vs "Currícu lum", por `data/vocabulario_materias.txt` sin commitear). No se tocó.
+- Tests: 1061 corridos, 1 falla ajena (UCASAL "Currículum" vs "Currículum", por `data/vocabulario_materias.txt` sin commitear). No se tocó.
 - Lector nuevo `parsers/plan_por_codigo.py` (tabla con código antes de cada materia y encabezado de cuatrimestre, "PRIMER AÑO / PRIMER CUATRIMESTRE" en una celda). Solo da plan si los códigos van completos de 1 a N; si falta uno, no da nada. Prueba en `tests/test_plan_por_codigo.py` (4 casos). Enganchado en `planes_documentos._leer` solo si el texto trae encabezado COD.
 - Diseño Industrial (7124): 38 materias (10/11/11/6 por año), igual que los códigos del documento. Las 38 son literales de celdas de la tabla. `planes_documentos UNDAV` (vista previa) dio además Arquitectura (60): NO se aplicó (nombres con "Cuatrimestral" pegado, de 26030). Filtré la vista previa a Diseño Industrial y `--apply` cargó 38. `exportar_catalogo` → `verificar_catalogo UNDAV` → `exportar_catalogo` (`Archivo:`): las 38 quedan `verificado`.
 - Sin cargar: Enfermería (29680): falta el código 20 en la tabla, su nombre cruza el corte de página ("Enfermería del Adulto y adulto mayor", visible en pdftotext). Informática (14396): tres orientaciones mezcladas, ya marcado. Turismo (5176): texto, no tabla.
