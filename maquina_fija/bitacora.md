@@ -2351,3 +2351,8 @@
 ## 2026-11-01 (423) — Misiones Análisis de Sistemas (14): no hay diseño en dominio oficial, nada escrito en datos
 - Tests OK (1051). Dos búsquedas para ubicar el diseño de la Tecnicatura en Análisis de Sistemas de Misiones: solo aparecen los de PBA (Res. 6790/19, abc.gob.ar, otra jurisdicción), Entre Ríos, Salta, Córdoba y de institutos de otras provincias; ninguno del Consejo General de Educación de Misiones ni de `edu.misiones.gob.ar`. Razón registrada para las 14 ofertas: sin_plan_publicado en dominio oficial de la provincia. No cambié código ni datos.
 - Nota: `disenos_a_buscar.csv` está desactualizado para PBA (Enfermería, Tiempo Libre, etc. ya registrados). Siguiente: Jujuy Inglés (12), Misiones Administración de Empresas (14), Mendoza Primaria (23); posgrados `completar_posgrados`.
+
+## 2026-11-01 (424) — PBA Enfermería (86 ofertas): el diseño es un escaneo ilegible, nada escrito en datos
+- Tests OK (1051). El diseño vigente de la Tecnicatura Superior en Enfermería de PBA es la Res. 854/16 (abc.gob.ar, `2021-06/TS en Enfermeria - Res. 854_16_compressed.pdf`, 8 MB). Descargado con el visitante del repo: es un escaneo con OCR roto ("CargahbÉr¡a", "Enfemefa", palabras pegadas). No se puede comprobar cada nombre de materia: no se carga.
+- Razón registrada para las 86 ofertas: diseño de la provincia solo como PDF escaneado (pdf_escaneado). Solo entraría por `planes_manuales` con chequeo literal contra el documento, o con un OCR propio comprobable.
+- Siguiente: Acompañamiento Terapéutico, Psicopedagogía, Trabajo Social, Analista de Sistemas (PBA; ver si su PDF tiene texto antes de escribir lector); posgrados `completar_posgrados`.
