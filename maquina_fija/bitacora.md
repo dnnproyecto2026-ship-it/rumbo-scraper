@@ -2392,3 +2392,9 @@
 - Tests OK (1052). Índice de diseños del ENS 9001 (`/sitio/curriculas/`): Geografía y Biología tienen plan 2025; Lengua solo 2012 y 2023; Matemática no figura. El lector da 40 materias en 4 años (7/10/12/11) para Geografía 2025, igual que las "Denominación: N." del documento (41 con una unidad de formación complementaria fuera del plan). Registrado en `DISENOS["Mendoza"]`. Ajuste: los números romanos en minúscula ("física ii") vuelven a mayúscula; prueba ampliada.
 - Biología 2025 y Lengua 2023: el lector da 0 (otro formato), sin registrar. Nada escrito en datos (el padrón de institutos no está en esta máquina): listo para `planes_disenos --apply` en la Mac.
 - Siguiente: lector para Biología 2025 / Lengua 2023 de Mendoza (formato distinto); lector de grilla por año para Psicopedagogía y Trabajo Social (PBA).
+
+## 2026-11-01 (431) — Mendoza Biología 2025 y Lengua 2023: sin plan comprobable, nada escrito en datos
+- Tests OK (1052). Austral `pdf_con_texto`: `planes_documentos AUSTRAL` sigue dando 0 (ya registrada).
+- Biología 2025: el PDF listado en el índice del ENS 9001 (`.../2025/03/Profesorado-de-Biología-PLAN-2025.pdf`) da 404 (enlace roto del sitio). Solo está el plan 2011, que no es el vigente. Sin plan publicado accesible.
+- Lengua y Literatura 2023: PDF con texto (43 "Denominación:" sin número). Probé `plan_denominacion_ubicacion` con el número opcional: da 42 materias, pero las PPD salen con nombres largos del encabezado ("PPD II: Focalización…", "Ppd IV") distintos del mapa curricular ("Práctica Profesional Docente I-IV"), falta PPD III, quedan puntos finales y unidades de 4.º que no están en el mapa. Plan dudoso: no se registra ni se deja el cambio en el lector.
+- Siguiente: lector de grilla por año para Psicopedagogía y Trabajo Social (PBA); Lengua 2023 de Mendoza si se resuelven los nombres de PPD contra el mapa.
