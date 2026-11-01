@@ -16,6 +16,7 @@ Actualizado: 2026-11-01 (ciclo 441: UNaM Ing. Mecatrónica (39) cargada en la ba
 - Esta máquina no tiene credenciales de GitHub ni identidad de git: los commits quedan locales en la rama `maquina-fija` (autor del historial pasado con `-c user.name/-c user.email`). Hace falta que una persona haga `git push -u origin maquina-fija`.
 
 ## Listo para cargar (cuando haya credenciales, 01:00–08:00, lotes ≤ 8)
+- UNDAV (ciclo 443): Lic. en Diseño Industrial (38 materias, 4 años), leída con `plan_por_codigo` del PDF 7124 y verificada (38/38 literales en celdas). Lote de 1.
 - UNLP (ciclo 352): Lic. en Turismo, 29 materias (lote de 1).
 - UNPAZ (ciclo 349): 2 planes (83 materias) listos para cargar, lote de 1.
 - UNLZ: Contador Público (36), Lic. Administración (37), Tec. Contable (23), Tec. Adm. y Gestión (23), Tec. Agroecología (21), Procesamiento Agroalimentario (21), Arboricultura y Vivericultura (10), Espacios Verdes (10); Lic. Periodismo (30), Publicidad (31), Relaciones Públicas (31), Relaciones Laborales (30), Psicopedagogía (33), Trabajo Social (32), Letras (29), Comunicación Social (30), Ciencias de la Educación (30)
@@ -151,3 +152,8 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 
 ## Actualización ciclo 442 (2026-11-01)
 - UNC FCQ Química (PDF de ordenanza con anexos) y UNDAV (4 planes con tablas por cuatrimestre): el lector general no los lee limpios. Nada listo para cargar. Motivos y lectores pendientes en la bitácora (442).
+
+## Actualización ciclo 443 (2026-11-01)
+- UNDAV: Diseño Industrial cargada en la base (lector nuevo `plan_por_codigo`, commit 7ccaa473). Arquitectura (26030) NO se aplicó: el lector viejo sacó "Física Cuatrimestral", "Taller de Matemática Cuatrimestral" (etiqueta pegada al nombre). Enfermería (29680) no entra: falta el código 20 ("Enfermería del Adulto y adulto mayor", el nombre se pierde al cruzar página); Informática (14396) mezcla orientaciones; Turismo (5176) no es tabla.
+- Pendiente de limpieza (base del scraper, no tocado): 18 materias `no_lo_dice` de UNDAV en carreras que no son Diseño ("er AÑO", "ºCuatrimestre", "Secretaría ACADÉMICA España" en carrera "Diseño Industrial", "Oc orientacion en sistemas distribuidos", etc.). Hay que decidir si se borran.
+- Siguiente: lector de nombre partido entre páginas para Enfermería (código 20); Arquitectura con etiqueta "Cuatrimestral" (quitarla antes de cargar, o lector por tabla de Arquitectura); UGD y UNL `plan_en_otra_pagina`.
