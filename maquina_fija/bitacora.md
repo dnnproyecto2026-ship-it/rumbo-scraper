@@ -2505,3 +2505,12 @@
 - UNR fcm fonoaudiología y fder secretaría académica: 0 renglones con los lectores de texto. Sin revisar a fondo.
 - Sin cambios en datos ni en `sondeo_universidades.csv`. Nada nuevo listo para cargar.
 - Siguiente: UNC FCQ Química (anexo, lector nuevo); UNDAV Enfermería (código 20); UCH `pdf_con_texto` (11 filas).
+
+## 2026-11-01 (447) — UCH (11 PDFs), UNDelta y UPE revisadas: ningún plan cargable, nada escrito en datos
+- Tests: 1062 corridos, 1 falla ajena (UCASAL "Currículum", por `data/vocabulario_materias.txt` sin commitear). No se tocó.
+- `planes_documentos UCH`, `UNDelta`, `UPE` (vista previa): 0 planes cada una. `data/planes_documentos.json` quedó en `{}`; nada que aplicar.
+- UCH (`uch.edu.ar/docs/*.pdf`, 11 carreras, sondeo `pdf_con_texto`): no tienen líneas de tabla, así que `plan_por_codigo` (pdfplumber) y `plan_por_columnas`/`plan_por_cuatrimestre` dan 0. El formato es texto "Cód. Asignatura / Correlativas / Cursado" con encabezados "Primer/Segundo Semestre" (año = ceil(semestre/2)). Probé un lector de semestres (`pdftotext -layout`): descartado sin commitear porque en casi todos los PDFs hay nombres con glifos no decodificados ("ťýƩōǽĚ…", "SŰŁťĩƩ", "Con�lictos") y en otros, filas sin correlativas o con rango "1 a 30". Un nombre así no se puede leer literal, así que el plan entero no se carga. Educación Primaria y Abogacía además tienen optativas en el medio del plan (las excluiría como en UNDAV). Pendiente: OCR de la página renderizada para los nombres rotos, y verificación visual de cada nombre contra la imagen; o registrar UCH como "fuente con glifos ilegibles".
+- UNDelta (8 filas, mismo PDF `plan-desastres-emergencias-sanitarias.pdf` para varias carreras): 0 con `plan_undelta`. Pendiente de revisar a mano.
+- UPE (4 PDFs, `2026/07/Plan-Estudio-*.pdf`): 0. Pendiente de revisar a mano el formato.
+- Sin cambios en código ni en `sondeo_universidades.csv`. Nada nuevo listo para cargar.
+- Siguiente: UNDelta y UPE a mano (`pdftotext -layout`); UNDAV Enfermería (código 20); UNC FCQ Química (anexo); UCH con OCR.
