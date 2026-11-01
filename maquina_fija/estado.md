@@ -250,3 +250,9 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - Corrección: Notariado y Prof. Cs. Jurídicas (bitácora 462, "UNR") son de UNC (`derecho.unc.edu.ar`).
 - Tests: 1 falla ajena (UCASAL "Currículum"), no tocada.
 - Siguiente: UNC Derecho Notariado y Prof. Cs. Jurídicas (PDF de texto); luego UNC Fonoaudiología y Tecnología; UNDelta/UPE a mano.
+
+## Actualización ciclo 464 (2026-11-01)
+- UNC (Córdoba): Licenciatura en Fonoaudiología (`plan_en_otra_pagina`). El plan 2021 está en "Malla Académica" con las materias por año. Lector nuevo `plan_malla_por_anio` con su prueba. 36 materias nombradas, pero dos espacios de 5.º año son solo "Optativa" sin opciones publicadas. No se carga; registrada en `planes_sin_cargar.json` (bitácora 464).
+- Commit local `a7319dbd` en `maquina-fija`.
+- Tests: 1 falla ajena (UCASAL "Currículum"), no tocada.
+- Siguiente: UNC Tecnología (Bio-imágenes, Radiología, Laboratorio), Trabajo Social, Eco (Gestión Universitaria, Prof. Cs. Económicas), ODO nuevo plan, Artes (`pdf_con_texto`), Prof. Cs. Biológicas (fcefyn).

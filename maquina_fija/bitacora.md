@@ -2705,3 +2705,16 @@
 - Corrección de la bitácora 462: Notariado y Prof. Cs. Jurídicas son de UNC (`derecho.unc.edu.ar`), no de UNR.
 - Sin lectores nuevos ni cambios en la base. Nada listo para cargar. Producción: sin credenciales, nada cargado.
 - Siguiente: UNC Derecho Notariado (digesto 2001, PDF de texto) y Prof. Cs. Jurídicas; luego UNC Fonoaudiología (`fono.fcm.unc.edu.ar`) y Tecnología (`plan_en_otra_pagina`); UNDelta/UPE a mano.
+
+## 2026-11-01 (464) — UNC (Córdoba, prioridad): Fonoaudiología (`plan_en_otra_pagina`) con lector nuevo; no se carga, registrada con motivo
+
+- Arranque: sin `PARAR`, sin otro operador. Tests: 1 falla ajena (UCASAL "Currículum", ya en HEAD), no tocada.
+- Notariado y Prof. Cs. Jurídicas (UNC) ya tenían motivo registrado (bitácora 460 y `planes_sin_cargar.json`); no son pendientes. La bitácora 463 las listaba como pendientes por error.
+- Fonoaudiología (`fono.fcm.unc.edu.ar`): el plan 2021 no está en la página del plan (`plan-de-estudio-2/`), sino en "Malla Académica" (`malla-academica/`), con un encabezado por año ("1° Año") y un párrafo por materia.
+  - Lector nuevo `planes_sitios.plan_malla_por_anio` con 3 pruebas en `tests/test_planes_sitios.py` (pasan).
+  - En la página real: 36 materias nombradas (8, 9, 9, 8 y 2 en 5.º año). Dos espacios de 5.º año se llaman solo "Optativa" y la página no enumera sus opciones. El lector devuelve vacío por esa regla, igual que Corretaje (bitácora 462): no se carga.
+  - Lector enganchado en `planes_documentos` (`_PLAN_EN_OTRA_PAGINA`, enlace "Malla académica"). Como devuelve vacío, no cambia ninguna carga.
+- Registro: `relevamiento/planes_sin_cargar.json` (+1 entrada, carrera_id de la base actual `d1f46bec…`).
+- Commit local `a7319dbd` (rama `maquina-fija`): lector, prueba, enganche y registro. Sin push (sin GitHub).
+- Nada listo para cargar. Producción: sin credenciales, nada cargado. Base sin cambios.
+- Siguiente: UNC Tecnología (Bio-imágenes, Radiología y Laboratorio comparten página `plan_en_otra_pagina`); Trabajo Social (`sociales.unc.edu.ar`); Eco Gestión Universitaria y Prof. Cs. Económicas; ODO nuevo plan; Artes (Visuales y Música, `pdf_con_texto`); Prof. Cs. Biológicas (fcefyn).
