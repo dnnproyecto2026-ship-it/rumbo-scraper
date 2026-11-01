@@ -284,3 +284,8 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 
 - UNC Artes: Lic. en Artes Visuales (`4af20206…`) y Lic. en Dirección Coral (`abd1f099…`) registradas en `relevamiento/planes_sin_cargar.json` con motivo (bitácora 470). No se cargan: el plan 2014 de Visuales mezcla orientaciones y electivos sin nombre; la tabla de Coral llega rota por OCR.
 - Cola: UNC Prof. Cs. Biológicas (`fcefyn`, `archivo_90.pdf`), luego UNR (19) y UNSa.
+
+## Actualización ciclo 471 (2026-11-01)
+
+- UNC Prof. Cs. Biológicas (`de559156…`): el PDF `archivo_90.pdf` es un reporte de correlativas del plan 1990 mezclado con un ciclo de nivelación 2013 y bloques por cuatrimestre; sin año por materia. Registrada en `relevamiento/planes_sin_cargar.json` con motivo (bitácora 471). No se carga.
+- Cola: UNR (19 pendientes), luego UNSa.

@@ -3064,5 +3064,15 @@
   "https://artes.unc.edu.ar/files/Plan-estudios-Lic-Direccion-Coral.pdf"
  ],
  "revisado": "2026-11-01"
+},
+{
+ "universidad": "UNC",
+ "carrera": "Profesorado en Ciencias Biológicas",
+ "carrera_id": "de559156-54d7-4274-986a-527fbed491e8",
+ "motivo": "El documento es un reporte de correlativas de SIU Guaraní (fcefyn.unc.edu.ar/documents/575/archivo_90.pdf, 10 páginas), no un plan año por año. Dice 'Raíz del plan 1990' y, en el mismo listado, ciclos por cuatrimestre (6.º, 5.º, 4.º, 3.º y 2.º) junto a bloques 'Profesorado en Ciencias Biológicas (4TO AÑO)' y un 'Ciclo de nivelación 2013'. Plan viejo y nivelación nueva mezclados, sin año de cada materia que se pueda tomar del documento. No hay forma de saber qué materias van en qué año de los 4 de la base. No se carga: un plan malo es peor que ninguno. Pendiente: confirmar en la facultad cuál es el plan vigente y si publica un plan de estudios con año por materia. Bitácora 471.",
+ "documentos": [
+  "https://fcefyn.unc.edu.ar/documents/575/archivo_90.pdf"
+ ],
+ "revisado": "2026-11-01"
 }
 ]

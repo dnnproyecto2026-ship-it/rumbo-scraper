@@ -2798,3 +2798,13 @@
 - Nada escrito en la base. Nada listo para cargar. Producción: sin credenciales. Lector nuevo: no (ninguno de los dos PDF tiene un plan limpio que leer).
 - Vigilancia: sin cambios nuevos para revisar en este ciclo; las caídas de 2026-11-01 (UB, UBA, Austral, UdeSA) siguen anotadas en `estado.md`.
 - Siguiente: UNC Prof. Cs. Biológicas (`fcefyn`, `archivo_90.pdf`); luego UNR (19) y UNSa.
+
+## 2026-11-01 (471) — UNC Prof. Cs. Biológicas (archivo_90.pdf): registrada con motivo; no se carga
+
+- Arranque: sin `PARAR`. `ps`: solo mi propio proceso (el lanzador `correr.sh`, PPID del shell); ningún otro operador. Tests: 1086, 1 falla ajena (UCASAL "Currículum", no tocada). `planes_documentos UNC` (vista previa): 0 planes.
+- Cola de `estado.md`: UNC Prof. Cs. Biológicas (`pdf_con_texto`, `fcefyn.unc.edu.ar/documents/575/archivo_90.pdf`, en caché `data/planes_documentos/382d7a3a….pdf`). Leído con `pdftotext -layout` a `/tmp`, sin escribir en `data/`.
+- Lo que el PDF es: un reporte de correlativas de SIU Guaraní ("Raíz del plan 1990", 10 páginas). Los ciclos están por cuatrimestre (6.º a 2.º) y en el mismo listado aparece un bloque "Profesorado en Ciencias Biológicas (4TO AÑO)" y un "Ciclo de nivelación 2013". Plan viejo y nivelación mezclados, sin año por materia que se pueda tomar del documento. No se carga.
+- Base (lectura): carrera `de559156…` Profesorado en Ciencias Biológicas, grado, 4 años, 0 materias.
+- Registro: `relevamiento/planes_sin_cargar.json` (+1, commit en `maquina-fija`). Editado agregando la entrada al final; el resto del archivo quedó igual (diff de 10 líneas).
+- Nada escrito en la base. Nada listo para cargar. Producción: sin credenciales.
+- Siguiente: UNR (19 pendientes: `pdf_con_texto`, `plan_en_pagina`, `plan_en_otra_pagina`, `pdf_escaneado`); luego UNSa.
