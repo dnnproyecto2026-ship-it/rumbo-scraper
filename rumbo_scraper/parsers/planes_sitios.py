@@ -8463,3 +8463,21 @@ def plan_inchausti(html: str) -> list[tuple[str, int]]:
         elif anio and (m := _INCHAUSTI_MATERIA.match(linea)):
             _agregar(materias, m.group(1), anio)
     return materias
+
+
+def plan_ucc(html: str) -> list[tuple[str, int]]:
+    """The UCC's career pages (ucc.edu.ar/carreras/...): one accordion card per
+    year ("Primer año" ... "Quinto año") whose list holds the year's subjects.
+    A page that groups its subjects by area and names the year only in some
+    of the groups (Ingeniería Mecánica) has no card per year, so it gives
+    nothing: a subject without its year is not the plan."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    materias: list[tuple[str, int]] = []
+    for tarjeta in soup.select("div.card"):
+        encabezado = tarjeta.select_one("div.card-header-text")
+        anio = anio_de(_texto(encabezado)) if encabezado else None
+        if anio is None:
+            continue
+        for item in tarjeta.select("li"):
+            _agregar(materias, _texto(item), anio)
+    return desde_el_primero(materias)

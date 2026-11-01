@@ -395,6 +395,28 @@ LICENCIATURA EN CRIMINOLOGÍA                                    CIENCIAS JURÍD
         <tr><td>Lógica</td><td>6</td><td>12</td></tr></table>"""), [])
 
 
+class PlanUcc(unittest.TestCase):
+    def _tarjeta(self, anio, nombres):
+        return (f'<div class="card"><div class="card-header"><div class="card-header-text">{anio}</div></div>'
+                '<div class="collapse"><div class="card-body"><ul>'
+                + "".join(f"<li>{n}</li>" for n in nombres) + "</ul></div></div></div>")
+
+    def test_una_tarjeta_por_anio(self):
+        html = ('<div class="card-header"><div class="card-header-text">Contacto</div></div>'
+                + self._tarjeta("Primer año", ["Filosofía de la naturaleza", "Latin I"])
+                + self._tarjeta("Segundo año", ["Ética"]))
+        self.assertEqual(p.plan_ucc(html), [("Filosofía de la naturaleza", 1), ("Latin I", 1), ("Ética", 2)])
+
+    def test_sin_tarjeta_por_anio_no_hay_plan(self):
+        # Ingeniería Mecánica: the subjects grouped by area, the year named in some groups only.
+        html = '<div class="text-white">Primer año</div><ul><li>MATERIALES I</li><li>MECÁNICA</li></ul>'
+        self.assertEqual(p.plan_ucc(html), [])
+
+    def test_un_anio_que_falta_no_es_el_plan_entero(self):
+        html = self._tarjeta("Primer año", ["Lógica"]) + self._tarjeta("Tercer año", ["Metafísica"])
+        self.assertEqual(p.plan_ucc(html), [])
+
+
 if __name__ == "__main__":
     unittest.main()
 
