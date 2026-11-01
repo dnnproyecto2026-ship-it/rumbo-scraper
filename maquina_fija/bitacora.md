@@ -2756,3 +2756,12 @@
 - Registro: `relevamiento/planes_sin_cargar.json` (+1 entrada, `carrera_id` `dd433c55…` leído de la base del scraper con consulta de solo lectura).
 - Nada escrito en la base. Nada listo para cargar. Producción: sin credenciales, nada cargado.
 - Siguiente: UNC Prof. Cs. Económicas (`plan_en_pagina`, `eco.unc.edu.ar/carreras-de-grado-estudios/profesorado-en-cs-economicas`), ODO nuevo plan (`plan_en_pagina`), Artes (`pdf_con_texto`), Prof. Cs. Biológicas (`fcefyn`); luego UNR y UNSa.
+
+## 2026-11-01 (467) — UNC Prof. Cs. Económicas: lector nuevo, plan sin enganchar todavía
+
+- Página `eco.unc.edu.ar/.../profesorado-en-cs-economicas`: plan en la página por año y semestre, con cada materia como línea repetida una vez y sus docentes debajo. `plan_por_semestres` no leía nada (espera viñetas). Le agregué el fallback `_plan_por_semestres_en_lineas` (solo si no hay viñetas) con prueba en `tests/test_planes_unc.py`. Sobre la página real: 12 materias (7 en 1.º, 5 en 2.º), coincide con los 12 programas enlazados.
+- Commit local `275fa40f` en `maquina-fija`. Sin push.
+- Sin enganchar: la vista previa `planes_documentos UNC` dio "Planes: 0" dos veces. Causa probable: el nombre de la guía es «Profesorado en Ciencias Económicas» y la base «Profesorado en Cs. Económicas». Agregué la URL en `data/urls_propias.json` (no versionado) y la vista previa sigue en 0. Falta mirar por qué ese mapeo no llega al plan (no lo confirmé).
+- Accento: el lector devuelve «Enseñanzas y Curriculum» (la página dice CURRÍCULUM). Viene de `con_tildes` para nombres en mayúsculas; no lo corregí.
+- No se carga: nada listo para cargar. Base sin cambios. Producción: sin credenciales.
+- Siguiente: diagnosticar por qué `planes_documentos` no toma la URL mapeada; luego ODO nuevo plan, Artes (`pdf_con_texto`), Prof. Cs. Biológicas (fcefyn).

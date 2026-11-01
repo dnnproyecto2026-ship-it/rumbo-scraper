@@ -267,3 +267,9 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - UNC (Córdoba): Licenciatura en Gestión Universitaria (`plan_en_otra_pagina`). El enlace del sondeo lleva a la página de diseño de "nuevos planes", no a un plan. El plan está en el PDF OHCD 00555/2018 (anexo de la Ordenanza 555) con dos orientaciones mezcladas y correlatividades por orientación. No se carga; registrada en `planes_sin_cargar.json` (bitácora 466).
 - Tests: 1 falla ajena (UCASAL "Currículum"), no tocada.
 - Siguiente: UNC Prof. Cs. Económicas (`plan_en_pagina`), ODO nuevo plan (`plan_en_pagina`), Artes (`pdf_con_texto`), Prof. Cs. Biológicas (`fcefyn`); luego UNR y UNSa.
+
+## Actualización ciclo 467 (2026-11-01)
+- UNC: Profesorado en Cs. Económicas. Lector `plan_por_semestres` con fallback de líneas (commit 275fa40f, 12 materias en la página). Sin enganchar a `planes_documentos` (vista previa 0 dos veces); nada cargado ni listo para cargar. Ver bitácora 467.
+- Tests: no corridos completos en este ciclo; la falla ajena de UCASAL ("Currículum") sigue igual.
+- Siguiente: diagnosticar el enganche de Prof. Cs. Económicas; luego ODO nuevo plan, Artes, Prof. Cs. Biológicas.
+
