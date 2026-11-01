@@ -2494,3 +2494,14 @@
 - UNDAV Enfermería (29680): sigue sin cargar (código 20 perdido al cruzar página). Recuperarlo implica tocar la extracción de pdfplumber; no se hizo.
 - Sin cambios de código ni de datos; nada que exportar ni cargar.
 - Siguiente: UNT csnat (Arqueología, Cs. Biológicas, Tec. Documentación); UNL y UGD `plan_en_otra_pagina`; UNC FCQ Química (anexo); UNDAV Enfermería (código 20).
+
+## 2026-11-01 (446) — UNT csnat (Arqueología, Tec. Documentación, Cs. Biológicas) y UNR Letras/Bellas Artes revisadas: nada cargable, nada escrito en datos
+- Tests: 1062 corridos, 1 falla ajena (UCASAL "Currículum", por `data/vocabulario_materias.txt` sin commitear). No se tocó.
+- `planes_documentos UNT` (vista previa): 0 planes. Sobrescribió `data/planes_documentos.json` con `{}`; no hay nada que aplicar.
+- Arqueología (`csnat.unt.edu.ar/arqueologia/`): `plan_texto_por_anio` da 37 renglones para un plan de 34 numerados. No cargable: "Metodología y Técnicas de la / Investigación Arqueológica" queda partido en dos materias; "(cuatrimestral o anual)" sale como materia; "Materia de Especialidad I/II/III" son casillas de electiva con nombre genérico. Pendiente: lector que una el renglón partido y no tome las casillas, o registrar el plan con electivas sin nombre.
+- Tec. Documentación y Museología Arqueológica: 22 renglones; "Taller de Especialización I/II/III" y "Pasantía Institucional" llevan "Cuatrimestral o" pegado (nombre truncado). No cargable.
+- Cs. Biológicas (`csnat.unt.edu.ar/licenciatura-en-ciencias-biologicas/`): ningún lector la toma (`plan_texto_por_anio` y tablas: 0). Cuatro años en tablas por columna y un 5.º año que la página lista como "Materias Optativas" por paquetes, más Tesina. Leer solo el ciclo básico daría un plan parcial (la página dice 26 obligatorias en el ciclo básico): no se carga. Pendiente: decidir cómo se registran las optativas y escribir el lector de tablas por año.
+- UNR fhumyar Letras y Bellas Artes: `plan_texto_por_anio` da 54 y 60 renglones, pero mezclan orientaciones (Letras: Lingüística, Clásicas, Teoría Crítica, Iberoamericana y Argentina, Románicas, Anglogermánicas; Bellas Artes: Pintura, Escultura, Grabado, Teoría Crítica, Tecnodigital, con 4.º y 5.º repetidos por orientación). Confirma el motivo de la bitácora 37. Sin cambios.
+- UNR fcm fonoaudiología y fder secretaría académica: 0 renglones con los lectores de texto. Sin revisar a fondo.
+- Sin cambios en datos ni en `sondeo_universidades.csv`. Nada nuevo listo para cargar.
+- Siguiente: UNC FCQ Química (anexo, lector nuevo); UNDAV Enfermería (código 20); UCH `pdf_con_texto` (11 filas).
