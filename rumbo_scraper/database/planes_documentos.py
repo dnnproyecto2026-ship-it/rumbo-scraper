@@ -59,7 +59,7 @@ from rumbo_scraper.database.exportar_catalogo import _urls_de_los_artefactos
 from rumbo_scraper.normalizers.text import clean_text, comparison_key
 import math
 
-from rumbo_scraper.parsers import plan_por_ciclos, plan_por_columnas, plan_por_cuatrimestre, planes_sitios
+from rumbo_scraper.parsers import plan_por_ciclos, plan_por_codigo, plan_por_columnas, plan_por_cuatrimestre, planes_sitios
 from rumbo_scraper.parsers import uncuyo, unl
 from rumbo_scraper.parsers.unc import leer_plan_fcefyn, plan_mas_nuevo, planes_con_anio
 from rumbo_scraper.parsers.unidad import es_la_pagina_de
@@ -638,6 +638,15 @@ def _leer(archivo: Path, carrera: str = "") -> list[tuple[str, int | None]]:
     # read as the annex, or by the general readers if it is not one.
     if re.search(r"(?m)^\s*[1-6]\s*[º°]\s*Año\s*$", texto) and "asignatura" in texto.lower():
         leidas = [m for m in planes_sitios.plan_dngu(texto) if not _FUERA_DEL_PLAN.search(m[0])]
+        if leidas:
+            return leidas
+    # A table with a code before each subject ("01", "Introducción al Diseño"),
+    # as UNDAV's Diseño Industrial: read only when the codes run whole.
+    if re.search(r"(?m)^\s*(?:COD|CÓD)\b", texto):
+        try:
+            leidas = [m for m in plan_por_codigo.leer_pdf(str(archivo)) if not _FUERA_DEL_PLAN.search(m[0])]
+        except Exception:
+            leidas = []
         if leidas:
             return leidas
     try:
