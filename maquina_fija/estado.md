@@ -299,3 +299,9 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - Tests: 1094, 1 falla ajena (UCASAL "Currículum"), no tocada.
 - Riesgo antes de importar: 67 carreras nuevas de la guía (ver "Listo para cargar").
 - Siguiente: UNT (10 `plan_en_pagina`), comparando contra `unt.py` antes de escribir un lector nuevo; luego UNR (`js` y `plan_en_otra_pagina`).
+
+## Actualización ciclo 474 (2026-11-01)
+
+- UNT: `www.unt.edu.ar/expount/facultades-y-escuelas/` no responde (timeout de lectura, 2026-11-01; la vista previa de la guía había dado 55 carreras, mínimo 60). Caída: reintentar otro día; nada aplicado (bitácora 474).
+- Siguiente: reintentar UNT; si sigue caída, UNR (`plan_en_otra_pagina` 8, `plan_en_pagina` 6, `js` 1).
+

@@ -2838,3 +2838,11 @@
 - Antes de importar (la Mac): las 67 carreras nuevas de la guía. La base del scraper solo tiene carreras sin plan; si producción ya tiene alguna de esas carreras completa, la importación podría duplicarla. Cruzar con producción antes de cargar.
 - Vigilancia: sin cambios nuevos para revisar en este ciclo; las caídas del 2026-11-01 (UB, UBA, Austral, UdeSA) siguen anotadas en `estado.md`.
 - Siguiente: UNT (10 `plan_en_pagina`), comparando contra `unt.py` antes de escribir un lector nuevo; luego UNR (`js` y `plan_en_otra_pagina`).
+
+## 2026-11-01 (474) — UNT: sitio caído; no se aplicó nada
+
+- Arranque: sin `PARAR`, `ps` sin otro operador. Tests: 1094, 1 falla ajena (UCASAL "Currículum"), no tocada.
+- Cola de `estado.md`: UNT (10 `plan_en_pagina`, 1 `js`, 2 `pdf_con_texto`/`pdf_escaneado` en Derecho y FACE).
+- `carreras_de_guias UNT` (vista previa, sin `--apply`): primero trajo 55 carreras (mínimo 60: no se aplica). Después, `www.unt.edu.ar/expount/facultades-y-escuelas/` no responde (timeout de lectura con el cliente del repo; la página entera vuelve vacía) y el conteo por unidad dio 0 de 18. Es una caída: se reintenta otro día. No es bloqueo (no hay 403 ni desafío).
+- Nada escrito en la base. Nada listo para cargar. Producción: sin credenciales.
+- Siguiente: reintentar UNT. Si sigue caída, UNR (`plan_en_otra_pagina` 8, `plan_en_pagina` 6, `js` 1), que no depende de UNT.
