@@ -2438,3 +2438,10 @@
 - Córdoba: la búsqueda no halló el diseño oficial de la Tecnicatura en Enfermería (solo otras carreras en `dges-cba.infd.edu.ar`). Sin fuente.
 - Sin cambios de código ni de datos; nada que exportar ni cargar.
 - Siguiente: reintentar Santa Fe Enfermería (`plan_carga_horaria`); Instrumentación Quirúrgica PBA (lector "Módulo:" por año); Santa Fe profesorados (Matemática, Lengua, Historia, Biología).
+
+## 2026-11-01 (438) — Santa Fe Enfermería (reintento) y UNDelta: sin plan cargable, nada escrito en datos
+- Tests OK (1057). Santa Fe: `santafe.gob.ar` sigue sin responder desde esta máquina (sin cabeceras en 30 s); además el diseño no está en el dominio de ningún instituto, así que `planes_disenos` no lo atribuiría (`es_oficial`). Reintentar solo si aparece una copia en un sitio INFoD de la provincia.
+- UNDelta: la página `/carreras/` no trae el plan; cada carrera enlaza "Descargar el plan de estudios" a Google Drive (fuera del dominio de la universidad, no aceptado por `planes_manuales`) y el único PDF propio es imagen. Sin cambios en el sondeo.
+- Las demás filas accionables de `sondeo_universidades.csv` (UNL, UNComa, UCH, UNLu, UNDAV, UNSE, UGD, UNJu) ya tienen entrada previa con motivo en esta bitácora.
+- Sin cambios de código ni de datos; nada que exportar ni cargar.
+- Siguiente: lector de "Módulo:" por año para Instrumentación Quirúrgica PBA solo si el PDF marca el año; UNDAV y UGD `plan_en_otra_pagina` (revisar la entrada previa antes); Misiones Administración.
