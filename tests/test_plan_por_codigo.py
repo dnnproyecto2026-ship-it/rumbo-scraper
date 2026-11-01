@@ -39,6 +39,14 @@ class LeerElPlan(unittest.TestCase):
         filas = PRIMER_ANIO[:4] + [["04", "Historia del Arte", "16", "3", "48"]]
         self.assertEqual(leer_filas(filas), [])
 
+    def test_el_regimen_pegado_al_nombre_no_forma_parte_de_la_materia(self):
+        filas = [
+            ["", "PRIMER AÑO\nPRIMER CUATRIMESTRE", None, None, None],
+            ["01", "Física Cuatrimestral", "16", "4", "64"],
+            ["02", "Taller de Matemática", "16", "4", "64", "Anual"],
+        ]
+        self.assertEqual(leer_filas(filas), [("Física", 1), ("Taller de Matemática", 1)])
+
     def test_las_optativas_y_lo_que_sigue_al_total_de_la_carrera_no_se_leen(self):
         filas = PRIMER_ANIO[:4] + [
             ["03", "Itinerario de Asignaturas Optativas", "-", "144", "12"],

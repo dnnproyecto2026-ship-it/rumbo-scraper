@@ -31,6 +31,8 @@ _CODIGO = re.compile(r"^\d{1,2}$")
 _NUMERO = re.compile(r"^[\d\s\-–.,]*$")
 _FIN = re.compile(r"^total\b.*\bde la carrera")
 _OPTATIVA = re.compile(r"optativ|itinerario", re.I)
+# The table's "Régimen" column, glued to the name when the cell is extracted ("Física Cuatrimestral").
+_REGIMEN = re.compile(r"\s+(cuatrimestral|anual)$", re.I)
 
 
 def _plano(texto: str) -> str:
@@ -63,6 +65,7 @@ def leer_filas(filas: Iterable[list[str | None]]) -> list[tuple[str, int]]:
             continue
         codigos.append(int(celdas[0]))
         nombre = " ".join(c for c in celdas[1:] if c and not _NUMERO.match(c))
+        nombre = _REGIMEN.sub("", nombre)
         if nombre and not _OPTATIVA.search(nombre):
             materias.append((nombre, anio))
 
