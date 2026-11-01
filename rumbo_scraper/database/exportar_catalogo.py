@@ -309,7 +309,8 @@ _NO_ES_UN_NOMBRE = re.compile(
     # A publisher is "Editorial" and its name ("Editorial Paidós"); a subject
     # may end in the adjective ("Diseño Editorial", "Taller Editorial I").
     r"|\beditorial (?-i:(?!(?:I|II|III|IV|V|VI)\b)[A-ZÁÉÍÓÚ][a-záéíóúñ])"
-    r"|\b(?:ed|pp|vol)\.|recuperado de|\bet al\b|(?:\b\w\b\s+){3}"
+    # (Letters only: a subject's "2 y 3 Año" is three one-character words too.)
+    r"|\b(?:ed|pp|vol)\.|recuperado de|\bet al\b|(?:\b[^\W\d_]\b\s+){3}"
     # A page's banners, videos, address and notes read as a plan's lines ("A
     # cincuenta años del Golpe Nunca Más", "▶ Ver video en YouTube", "Paseo del
     # Bosque s/n", "Computación se podrá acreditar en cualquier momento ...").
