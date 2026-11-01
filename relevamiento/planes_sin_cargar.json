@@ -3414,5 +3414,16 @@
     "Plan de Estudio 2024 - Ingeniería en Energía Eléctrica.pdf (29 págs.)"
   ],
   "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Enfermería",
+  "carrera_id": "e1fc731a-33a1-4c23-8cf8-412750f76dad",
+  "motivo": "El plan (Plan 2018, RHCD 785/18) está en el adjunto embebido de un PDF de Drive (RHCD-2023-995, 2 págs.; el adjunto \"TEXTO ORDENADO plan de estudios 2018\" tiene 67 págs.). Ningún lector del repo abre adjuntos embebidos, y su Anexo IV se titula \"Propuesta de reforma curricular\": hay que confirmar cuál es el plan vigente antes de copiar sus materias por planes_manuales (que no puede verificarlas contra el PDF de 2 págs.). Pendiente: lector de adjuntos o decisión humana. Bitácora 482.",
+  "documentos": [
+    "https://enfermeria.fcm.unc.edu.ar/plan-de-estudios-18/",
+    "https://drive.google.com/file/d/1iBLJyohxKwKsL1QqVN7aVUeyEgYRvD7A/view?usp=drive_link"
+  ],
+  "revisado": "2026-11-01"
 }
 ]

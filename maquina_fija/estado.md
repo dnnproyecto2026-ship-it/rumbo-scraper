@@ -332,3 +332,9 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 ## Actualización ciclo 480 (2026-11-01)
 - UNSJ Facultad de Ingeniería: Ingeniería Mecánica (46 materias) e Ingeniería en Metalurgia Extractiva (43) cargadas en la base del scraper desde sus PDF con capa de texto (`data/planes_manuales_unsj_fi.csv`), verificadas literales. Listo para cargar a producción desde la Mac (`importar_scraper.py --solo=UNSJ`, lote de 1 universidad).
 - Pendiente UNSJ: Ing. Química (lector propio), Exactas, FFHA, FACSO, EUCS, Valle y Arquitectura. Bitácora 480.
+
+## Actualización ciclo 482 (2026-11-01)
+- UNC Lic. en Enfermería (FCM): el plan está en un adjunto embebido de un PDF de Drive; el adjunto se titula "Propuesta de reforma curricular", no se puede confirmar que sea el vigente. Registrada como pendiente en `relevamiento/planes_sin_cargar.json`. Bitácora 482.
+- `cola_sin_motivo UNC`: 41 → 40 (la de Enfermería ya tiene motivo). Pendientes: FFyH (caídas), Monserrat, Música/Teatro y Psicología (nombres distintos en el registro), Laboratorio (nivelación).
+- Vigilancia: CAYÓ sin revisar en ub, uba, austral, udesa, umsa, utdt, palermo y uai (lista en bitácora 482). Antes de confiar en esas corridas.
+- Nada cargado; nada listo para cargar.
