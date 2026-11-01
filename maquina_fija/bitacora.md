@@ -2556,3 +2556,14 @@
 - **Producción:** no cargado. Queda en `estado.md` como "listo para cargar" (lote de 1).
 - **Incidente:** la vista previa de `planes_manuales` sobrescribió `data/planes_manuales_resultado.csv` (cambios sin commitear de otra sesión). Restaurado desde `/tmp/planes_manuales_resultado.bak.csv` (07:46). El `--apply` lo volvió a escribir; restaurado de nuevo.
 - **Commits:** ver abajo.
+
+## 2026-11-01 (452) — UNR: sin planes nuevos; bug en `carreras_de_guias` corregido
+
+- Tests: 1067 corridos, 1 falla ajena (UCASAL "Currículum"). No tocada.
+- Elegida UNR (Rosario, prioridad) por tener 15 filas abiertas del sondeo sin lector propio. Pdf_con_texto candidatos: Medicina (FCM), Lic. Cs. de la Computación (FCEIA), Arquitectura (FAPyD).
+- `planes_documentos UNR` (vista previa): 0 planes. Los 3 PDFs no pasan el lector general. Sin lector propio todavía.
+- `carreras_de_guias UNR` NO aplicada. La vista previa daba `iguales 0` porque la comparación de nivel distinguía mayúsculas: la base guarda `grado`/`pregrado` y la guía busca `Grado`/`Pregrado`. Con esa corrección: iguales 17, nuevas 46, retiradas 11 (entre ellas Abogacía y Psicología, por diferencias de nombre con la guía). Aplicarla borraría carreras con materias: no.
+- Corrección: `rumbo_scraper/database/carreras_de_guias.py:629`, comparación de nivel en minúsculas. Commit local `0e36714a`. Pendiente aparte: los `--apply` insertan `nivel` como `Grado`/`Pregrado` (con mayúscula), y la base usa minúsculas; decidir antes de la próxima aplicación.
+- Incidente mío: un `pkill -f` demasiado amplio cortó la vista previa de UCSE (no hizo daño, solo proceso mío). Después maté por PID dos vistas previas duplicadas de UNR que había lanzado yo.
+- Hallazgo: `sondeo_universidades.csv` está desactualizado (UCSE tiene lector `plan_ucse` en `_DOCUMENTOS_PROPIOS`). Filtrar por dominio registrado antes de elegir.
+- Siguiente: lector propio para UNR FCEIA Lic. Cs. de la Computación (`plan_estudios_lcc.pdf`) y FCM Medicina; luego Arquitectura (transición, bitácora 30).
