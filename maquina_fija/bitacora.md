@@ -2425,3 +2425,9 @@
 - Enfermería: lo publicado en Mendoza (Res. 6679/24) es "Enfermero/a Profesional", otra carrera que la Tecnicatura. No se registra. Enología: sin buscar todavía.
 - Sin cambios de código ni de datos; nada que exportar ni cargar.
 - Siguiente: Enología (9) Mendoza; Instrumentación Quirúrgica PBA (lector de "Módulo:" por año); universidades `pdf_con_texto` de `sondeo_universidades.csv`.
+
+## 2026-11-01 (436) — Mendoza Tecnicatura Superior en Enología e Industrias Frutihortícolas (9 ofertas): lector `plan_descriptores_en_mayusculas`, registrado en `DISENOS`
+- Tests OK (1057). Res. DGE 6286/25, anexo publicado por el IES 9-029 (`ies9029.edu.ar`, ubicado con búsqueda, leído con el visitante del repo). La tabla de unidades parte los nombres en varias líneas; el lector toma los títulos numerados de los descriptores ("N. NOMBRE") bajo "PRIMER/SEGUNDO/TERCER AÑO", sin saltos de numeración, y corta en el régimen de correlatividades.
+- 34 materias en 3 años (11/12/11), igual que los 34 códigos de la tabla 2 del documento. Los nombres son los títulos literales del documento en minúscula con inicial mayúscula.
+- Nada escrito en datos (el padrón de institutos no está en esta máquina). Listo para `planes_disenos --apply` en la Mac (commit de este ciclo).
+- Siguiente: Enología de otras provincias (Salta, Entre Ríos, Tucumán, Río Negro, San Juan) y la variante "Industrias de los Alimentos" de Mendoza (Res. 432/19, expoeducativa.mendoza.edu.ar); Instrumentación Quirúrgica PBA; Lengua/Matemática Mendoza.
