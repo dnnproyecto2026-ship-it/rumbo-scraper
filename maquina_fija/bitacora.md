@@ -2960,3 +2960,11 @@
 - Nota de método: reescribí el registro con `json.dump` y el diff salió de 7.000 líneas; lo restauré desde HEAD y agregué las entradas como texto. El diff final son 110 líneas insertadas.
 - Nada escrito en la base ni en producción.
 - Siguiente: las 12 restantes de UNLP (Farmacia, Biotecnología, Ciencia y Tecnología de Alimentos, Física Médica, Gestión de Recursos, Matemática, Química y Tecnología Ambiental, Óptica, Tec. Alimentos, Tec. Química, Traductorado Inglés, Profesorado de Psicología) necesitan ver cuáles tienen página con plan; después UNC y UNSJ.
+
+## 2026-11-01 (486) — UNLP: Traductorado en Inglés y Profesorado de Psicología registradas; Exactas sigue caída
+
+- Tick autónomo: sin `PARAR`; `ps` sin otro operador.
+- Exactas (9 carreras, sondeo `caida`): reintento con el visitante (solo lectura), las 4 páginas probadas responden vacías. Reintentar otro día; no se registra.
+- Traductorado Público en Lengua Inglesa (FaHCE) y Profesorado de Psicología (psico.unlp.edu.ar/carreras): sondeo `sin_plan_publicado`, ya cerrado; registradas como pendientes en `relevamiento/planes_sin_cargar.json` con ese motivo (diff de 20 líneas, sin reformatear).
+- Pendiente en la cola UNLP: Exactas (9, caídas) y Lic. en Gestión de Recursos para Instituciones Universitarias (no tiene fila en el sondeo; falta ubicar su página oficial con búsqueda y leer con el visitante). `cola_sin_motivo UNLP`: 10.
+- Nada escrito en la base ni en producción.

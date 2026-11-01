@@ -3559,5 +3559,25 @@
     "https://fba.unlp.edu.ar/musica-popular/"
   ],
   "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Traductorado Público Nacional en Lengua Inglesa",
+  "carrera_id": "ed283bd4-7d4b-46cd-911c-8e85fa1112d4",
+  "motivo": "El sondeo de universidades marca la página de la carrera (FaHCE, Lenguas y Literaturas Modernas) como sin plan publicado: no hay plan de estudios en la página ni enlace a un documento. Bitácora 485.",
+  "documentos": [
+    "https://www.fahce.unlp.edu.ar/facultad/secretarias-y-prosecretarias/academica/deptos/lenguas-y-literaturas-modernas/carreras/traductorado-publico-nacional-en-lengua-inglesa"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Profesorado de Psicología",
+  "carrera_id": "c0fefd77-d8eb-4f8f-8a06-bdc0fc8c58d4",
+  "motivo": "El sondeo de universidades marca la página de carreras de la Facultad de Psicología como sin plan publicado: ninguna página de la carrera enlaza un plan de estudios. Bitácora 485.",
+  "documentos": [
+    "https://www.psico.unlp.edu.ar/carreras"
+  ],
+  "revisado": "2026-11-01"
 }
 ]
