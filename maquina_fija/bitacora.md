@@ -2718,3 +2718,4 @@
 - Commit local `a7319dbd` (rama `maquina-fija`): lector, prueba, enganche y registro. Sin push (sin GitHub).
 - Nada listo para cargar. Producción: sin credenciales, nada cargado. Base sin cambios.
 - Siguiente: UNC Tecnología (Bio-imágenes, Radiología y Laboratorio comparten página `plan_en_otra_pagina`); Trabajo Social (`sociales.unc.edu.ar`); Eco Gestión Universitaria y Prof. Cs. Económicas; ODO nuevo plan; Artes (Visuales y Música, `pdf_con_texto`); Prof. Cs. Biológicas (fcefyn).
+- Cierre: `planes_documentos UNC` (vista previa, sin `--apply`) terminó con "Planes: 0; materias a cargar: 0". Nada escrito en la base.
