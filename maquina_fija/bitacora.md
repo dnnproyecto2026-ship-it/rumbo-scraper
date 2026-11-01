@@ -2455,3 +2455,8 @@
 - Tests: 1056 OK, 1 falla ajena (`test_planes_sitios.PlanUcasalCorrelatividades`: "Curriculum" vs "Currículum"; depende de `data/vocabulario_materias.txt`, sin commitear y no mío). No se tocó.
 - Sin cambios de código ni de datos; nada que exportar ni cargar.
 - Siguiente: UNR y UNaM una por una con tiempo largo; UCH y UNC `pdf_con_texto`; Instrumentación Quirúrgica PBA.
+
+## 2026-11-01 (441) — UNaM Ing. Mecatrónica: plan cargado (39 materias, 5 años)
+- Tests: 1056 OK, 1 falla ajena (UCASAL "Currículum"). `planes_documentos UNR`: 0 planes (446 s). `planes_documentos UNaM`: 1 plan, Ingeniería Mecatrónica, leído del PDF de la FIO (`fio.unam.edu.ar/.../mecatronica_plan_2020_resumen.pdf`).
+- Comprobé los 39 nombres contra el PDF: 38 literales; "Robótica Industrial" figura sin tilde en el documento. `--apply` cargó 39 materias (6/8/9/9/7 por año). `verificar_catalogo UNaM` marca esas materias `no_lo_dice` porque compara con la página de la carrera, no con el PDF. Exportación con `Archivo:`. Listo para cargar a producción (UNaM, lote de 1).
+- Siguiente: UCH y UNC `pdf_con_texto`; Instrumentación Quirúrgica PBA; UNDAV y UGD `plan_en_otra_pagina`.
