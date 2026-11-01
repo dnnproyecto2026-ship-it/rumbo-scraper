@@ -3034,5 +3034,15 @@
    "https://www.eco.unc.edu.ar/carreras-de-grado-estudios/profesorado-en-cs-economicas"
   ],
   "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Odontología",
+  "carrera_id": "c1050d4a-ec7d-4dc7-8431-3cba18a487e9",
+  "motivo": "El plan está en la página https://www.odo.unc.edu.ar/carrera/nuevo-plan-de-estudio (Plan de Estudios 2025, \"se implementará gradualmente a partir del año 2025\"). La página mezcla un Ciclo de Nivelación (CiNFO, 4 materias) con cinco años de cursada, deja las optativas sin nombre (\"deberán acreditar al menos dos asignaturas optativas\") y convive con el plan 2011 en transición (\"Cambio de Plan 2011 → 2025\"). No se carga: ciclos y planes distintos juntos, y la base no dice cuál plan representa. Pendiente: decidir si el registro es el plan 2025 completo (con el nivelación aparte) o el de transición, y nombrar las optativas desde la fuente. Bitácora 469.",
+  "documentos": [
+   "https://www.odo.unc.edu.ar/carrera/nuevo-plan-de-estudio"
+  ],
+  "revisado": "2026-11-01"
  }
 ]
