@@ -232,6 +232,11 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
             "https://institutodelbicentenario-infd.mendoza.edu.ar/sitio/wp-content/uploads/2025/07/"
             "RESOL-2023-6867-GDEMZA-DGE-Profesorado-de-Educacion-Inicial.pdf",
             planes_sitios.plan_mapa_curricular_numerado),
+        # The 2025 update (Res. DGE 2025), as the ENS 9001 publishes it.
+        _SECUNDARIA + "Historia": (
+            "https://ens9001-infd.mendoza.edu.ar/sitio/wp-content/uploads/2025/03/"
+            "Profesorado-de-Educacion-Secundaria-en-HISTORIA-PLAN-2025.pdf",
+            planes_sitios.plan_denominacion_ubicacion),
     },
     # Córdoba's (the ones in force), as its Dirección General de Educación
     # Superior publishes them on its INFoD site, linked from its own.

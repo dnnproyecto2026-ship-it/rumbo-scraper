@@ -3650,6 +3650,40 @@ def plan_indice_por_anio(texto: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_denominacion_ubicacion(texto: str) -> list[tuple[str, int]]:
+    """Mendoza's 2025 designs: each unit opens "Denominación: 7. Name" (the name
+    may run on to the next line) and, a few lines on, gives "Ubicación en el
+    mapa curricular" (or "… en el diseño curricular", "Localización …"): the
+    year. Unlike `plan_formato_ubicacion` it does not rely on the "Formato"
+    line, which a page break can push far from the heading."""
+    lineas = [clean_text(l.replace("\f", "")) for l in texto.splitlines()]
+    materias: list[tuple[str, int]] = []
+    for i, linea in enumerate(lineas):
+        cabeza = re.match(r"(?i)^denominaci[óo]n\s*:\s*(\d{1,2})\s*[-–.]\s*(\D.*)$", linea)
+        if not cabeza:
+            continue
+        nombre = cabeza.group(2).strip()
+        siguientes = [l for l in lineas[i + 1:i + 14] if l and not re.fullmatch(r"\d{1,3}", l)]
+        # The name continues until the first labelled line.
+        if siguientes and not re.match(r"(?i)^[\w ]+:\s", siguientes[0]):
+            nombre += " " + siguientes[0]
+        ano = next((re.search(r"(?i)\b(primer|segundo|tercer|cuarto|quinto)\s+a[ñn]o\b", l) for l in siguientes
+                    if re.match(r"(?i)^(?:ubicaci[óo]n|localizaci[óo]n) en el (?:mapa|dise[ñn]o) curricular\s*:", l)), None)
+        letras = [c for c in nombre if c.isalpha()]
+        if not ano or len(letras) < 4:
+            continue
+        if sum(c.isupper() for c in letras) >= 0.8 * len(letras):
+            nombre = nombre[:1] + nombre[1:].lower()
+        materias.append((nombre, _ANIO_INDICE[ano.group(1).lower()]))
+    vistas: set[str] = set()
+    unicas = []
+    for nombre, anio in materias:
+        if comparison_key(nombre) not in vistas:
+            vistas.add(comparison_key(nombre))
+            unicas.append((nombre, anio))
+    return unicas
+
+
 def plan_formato_ubicacion(texto: str) -> list[tuple[str, int]]:
     """A Province of Buenos Aires design of 2017 on (Profesorado de Inglés;
     the Técnico Profesional ones of 2023): each unit a heading ("Pedagogía",

@@ -555,6 +555,33 @@ Formato: módulo - taller
             ("Ciencias Sociales y su didáctica I", 2)])
 
 
+class PlanDenominacionUbicacion(unittest.TestCase):
+    def test_mendoza_2025_unidades_con_salto_de_pagina(self):
+        texto = """
+Denominación: 3. Historia Universal I
+
+Ubicación en el mapa curricular: primer año
+Régimen de cursado: anual
+
+                                  74
+\fFormato curricular: asignatura
+Denominación: 4. PROCESOS DEMOGRÁFICOS EN EL TIEMPO Y EN
+ESPACIO
+Ubicación en el mapa curricular: primer año
+Denominación: 9. Epistemología de las Ciencias Sociales
+ Ubicación en el diseño curricular: segundo año
+Denominación: 10. Historia Argentina I
+ Localización en el diseño curricular: Segundo año
+Denominación: 11. Sin ubicación
+Régimen de cursado: anual
+"""
+        self.assertEqual(p.plan_denominacion_ubicacion(texto), [
+            ("Historia Universal I", 1),
+            ("Procesos demográficos en el tiempo y en espacio", 1),
+            ("Epistemología de las Ciencias Sociales", 2),
+            ("Historia Argentina I", 2)])
+
+
 class PlanCordoba(unittest.TestCase):
     TEXTO = """
                     PROFESORADO DE EDUCACIÓN INICIAL: 1º AÑO

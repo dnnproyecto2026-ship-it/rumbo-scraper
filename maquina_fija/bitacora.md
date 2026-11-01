@@ -2381,3 +2381,9 @@
 - Razón registrada para las 12 ofertas: estructura curricular publicada solo como imagen/escaneo (pdf_escaneado); no se puede comprobar cada materia literalmente. Solo entraría por `planes_manuales` con chequeo contra el documento.
 - Sin cambios de código ni de datos; nada que exportar ni cargar.
 - Siguiente: Misiones Administración de Empresas (14), Mendoza Inicial/Lengua/Matemática (`disenos_a_buscar.csv`); lector de grilla por año para Psicopedagogía y Trabajo Social (PBA).
+
+## 2026-11-01 (429) — Mendoza Profesorado de Educación Secundaria en Historia: lector `plan_denominacion_ubicacion`
+- Tests OK (1052). Diseño 2025 (ens9001-infd.mendoza.edu.ar, `...HISTORIA-PLAN-2025.pdf`). `plan_formato_ubicacion` leía 33 de 39 unidades (el salto de página aleja "Formato" de su encabezado). Nuevo lector anclado en "Denominación: N. Nombre" + "Ubicación/Localización en el mapa/diseño curricular": 39 materias en 4 años (7/10/11/11), igual que el mapa curricular del documento. Registrado en `DISENOS["Mendoza"]`; prueba en `tests/test_planes_sitios.py`.
+- No se escribió en datos: la base del scraper no tiene el padrón de institutos (0 destinos). Listo para correr `planes_disenos --apply` en la Mac, donde están los institutos.
+- Nota: `disenos_a_buscar.csv` marca Mendoza Inicial como "no" pero ya está registrado. Otros profesorados de Mendoza 2025 (Lengua, Matemática, Geografía, Ed. Física) usan el mismo formato: ubicar su PDF y registrarlo con este lector.
+- Siguiente: URLs de Mendoza Lengua y Matemática 2025 (mendoza.edu.ar/disenos-curriculares); lector de grilla por año para Psicopedagogía y Trabajo Social (PBA).
