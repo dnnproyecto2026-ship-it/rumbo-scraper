@@ -16,6 +16,7 @@ Actualizado: 2026-11-01 (ciclo 453: UNR FCEIA Lic. en Ciencias de la Computació
 - Esta máquina no tiene credenciales de GitHub ni identidad de git: los commits quedan locales en la rama `maquina-fija` (autor del historial pasado con `-c user.name/-c user.email`). Hace falta que una persona haga `git push -u origin maquina-fija`.
 
 ## Listo para cargar (cuando haya credenciales, 01:00–08:00, lotes ≤ 8)
+- UNR (ciclo 454): Arquitectura (30 materias, 6 años), leída con el lector nuevo `planes_sitios.plan_codigo_y_anio` del PDF del plan 2008 (Res. 713/08, texto ordenado 849/09); cargada en la base del scraper por `planes_documentos`, exportada, UNR verificada 59/59 materias (incluye las 29 de LCC). Lote de 1.
 - UNR (ciclo 453): Lic. en Ciencias de la Computación (29 materias, 5 años), leída con `plan_planificacion_por_anio` de la página "Planificación de asignaturas" (plan TO 2024; el PDF de 2010 no se usa); cargada en la base del scraper por `planes_manuales` (hoja `entregables/avance/planes_manuales_unr_fceia.csv`), oferta verificada. Lote de 1.
 - UNISUD (ciclo 451): Lic. en Higiene y Seguridad en el Trabajo (30 materias, 4 años), leída con `plan_titulo_y_lista` de la página de la carrera, 30/30 literales en la página; cargada en la base del scraper por `planes_manuales` (hoja `entregables/avance/planes_manuales_unisud.csv`). Lote de 1.
 - UCC (ciclo 450): Profesorado en Teología (61 materias, 5 años), leído con `plan_ucc`, 61/61 literales en la página, verificado (ofertas 13/13, materias 61/61). Lote de 1.

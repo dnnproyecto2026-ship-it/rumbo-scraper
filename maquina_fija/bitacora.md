@@ -2580,3 +2580,14 @@
 - **Tests:** 1069 corridos; 1 falla ajena (UCASAL "Currículum"), no tocada.
 - **Commits:** `105f2746` (lector y prueba). Hoja, `estado.md` y bitácora en el commit siguiente. Push falló (sin GitHub).
 - **Siguiente:** UNR FCM Medicina (`PLAN_DE_ESTUDIOS_MEDICINA.pdf`, pdf_con_texto) y FAPyD Arquitectura (bitácora 30).
+
+## 2026-11-01 (454) — UNR FAPyD Arquitectura (30 materias, 6 años): leída, cargada en la base del scraper, lista para cargar. UNR FCM Medicina: pendiente
+
+- **Arquitectura, lector nuevo:** `planes_sitios.plan_codigo_y_anio` (registrado en `_DOCUMENTOS_PROPIOS` para `fapyd.unr.edu.ar`, `respaldo` activo). Lee las filas "NN.NN  Nombre  ANUAL./CUAT." bajo "Primer Año"…"Sexto Año" hasta "V.3.5 Áreas de Conocimientos". Si el código de una fila no coincide con su año, no lee el plan. Prueba en `tests/test_planes_sitios.py` (clase `PlanCodigoYAnio`, 4 casos).
+- **Fuente:** plan 2008 (Res. 713/08 CS, texto ordenado 849/09 CS), PDF `plan_de_estudios_081.pdf` del mismo enlace "Plan de Estudios 2008" de la página. Resultado: 30 materias (6/6/6/5/4/3), cuadra con los códigos 01.01–06.30 del documento.
+- **Carga:** `planes_documentos UNR` (vista previa) halló solo este plan; `--apply` escribió 30 materias en la base del scraper. `exportar_catalogo` → `verificar_catalogo UNR` (UNR materias 59/59, ofertas 52/53; la que no sale es Lic. en Interpretación, de antes) → `exportar_catalogo` (`Archivo: data/catalogo_depurado.json`).
+- **Producción:** no cargado. Queda en `estado.md` como "listo para cargar" (lote de 1).
+- **Medicina (FCM, `pdf_con_texto`): no cargada, pendiente.** El PDF del sondeo (`PLAN_DE_ESTUDIOS_MEDICINA.pdf`) es el plan 2001 (Res. CS 158/2001). La página de la carrera publica además el plan vigente 2024 (Res. CS 31/2024, texto ordenado de 307/2023, `CS-31-24.pdf`). El 2024 organiza el plan por ciclos y áreas integradas (Promoción de la Salud, Prevención, Diagnóstico-Tratamiento-Recuperación, Práctica Final), con tabla de carga horaria por área, no por materia. Los años de las áreas instrumentales (Inglés, Informática y TICs, Metodología) no se leen en el texto, así que no se puede comprobar un plan de materias por año. Pendiente con ese motivo; el sondeo debería apuntar al plan 2024, no al 2001.
+- **Tests:** 1073 corridos; 1 falla ajena (UCASAL "Currículum", ya estaba), no tocada.
+- **Commits:** ver abajo.
+- **Siguiente:** UNR FCM Medicina (decidir con el plan 2024, o registrarlo como pendiente en el sondeo) y lo que siga en `sondeo_universidades.csv` (`pdf_con_texto` de UNR sin lector: FCEIA/UCASAL/UCSE y demás).

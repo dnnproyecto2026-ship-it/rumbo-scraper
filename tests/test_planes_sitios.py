@@ -1554,3 +1554,38 @@ class PlanTablasPdfPorAnio(unittest.TestCase):
         # (Santiago del Estero's designs read 0 units).
         self.assertTrue(getattr(p.plan_tablas_pdf_por_anio, "ruta", False))
         self.assertFalse(getattr(p.plan_tablas_por_anio, "ruta", False))
+
+
+class PlanCodigoYAnio(unittest.TestCase):
+    TEXTO = """                                  Primer Año
+01.01   Introducción a la Arquitectura          ANUAL.                  9          30              270            27
+01.05   Matemáticas I                           CUAT.                 2,5          16               40             4
+                                                                     22,5                          680            68
+
+                      Segundo año
+02.07   Análisis Proyectual I                   ANUAL.                 9           30              270            27
+02.11   Geometría Descriptiva                   ANUAL.                 3           30               90             9
+Carga horaria de asignaturas obligatorias Ciclo Básico              2190          219
+V.3.3. Ciclo Superior
+                    Cuarto año
+4.19    Proyecto Arquitectónico I             ANUAL.                   9            30               270            27
+                    Sexto año
+06.30 Idioma Moderno
+V.3.5. Áreas de Conocimientos
+07.01   Esto ya no es del plan                 ANUAL.                   9            30               270            27
+"""
+
+    def test_filas_numeradas_por_anio_hasta_las_areas(self):
+        self.assertEqual(p.plan_codigo_y_anio(self.TEXTO), [
+            ("Introducción a la Arquitectura", 1), ("Matemáticas I", 1),
+            ("Análisis Proyectual I", 2), ("Geometría Descriptiva", 2),
+            ("Proyecto Arquitectónico I", 4), ("Idioma Moderno", 6)])
+
+    def test_un_codigo_de_otro_anio_no_deja_leer_el_plan(self):
+        self.assertEqual(p.plan_codigo_y_anio("Primer Año\n02.07   Análisis Proyectual I   ANUAL.   9\n"), [])
+
+    def test_sin_encabezado_de_anio_no_hay_filas(self):
+        self.assertEqual(p.plan_codigo_y_anio("01.01   Introducción a la Arquitectura   ANUAL.   9\n"), [])
+
+    def test_el_lector_vuelve_al_general_si_no_reconoce_el_formato(self):
+        self.assertTrue(getattr(p.plan_codigo_y_anio, "respaldo", False))

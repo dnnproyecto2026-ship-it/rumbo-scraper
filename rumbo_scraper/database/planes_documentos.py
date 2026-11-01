@@ -447,6 +447,8 @@ _DOCUMENTOS_PROPIOS += (("upe.edu.ar", planes_sitios.plan_upe),)
 _DOCUMENTOS_PROPIOS += (("agro.uba.ar", planes_sitios.plan_agro_uba),)
 # UNRN's career sheets: SIU code, order number and name, a name wrapped beside its row.
 _DOCUMENTOS_PROPIOS += (("unrn.edu.ar", planes_sitios.plan_unrn),)
+# FAPyD's plan PDFs (UNR Arquitectura, Res. 713/08): numbered rows ("01.01 …  ANUAL.") under each year.
+_DOCUMENTOS_PROPIOS += (("fapyd.unr.edu.ar", planes_sitios.plan_codigo_y_anio),)
 # UNMa's plan maps (doc/mapas/…PLAN…pdf, "Descargar Plan Completo"): coded boxes under each year.
 _DOCUMENTOS_PROPIOS += (("unma.edu.ar", planes_sitios.plan_unma),)
 # CEMIC's plan sheets ("Plan de estudios_<Carrera>.pdf"), all linked from one page: coded rows under each year.

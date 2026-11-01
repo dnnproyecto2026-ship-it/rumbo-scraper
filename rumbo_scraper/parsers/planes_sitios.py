@@ -513,6 +513,40 @@ def plan_por_codigo_en_texto(texto_con_columnas: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+# A plan's year headings as ``pdftotext -layout`` gives them ("Primer Año"),
+# and its rows numbered by year ("01.01   Introducción a la Arquitectura
+# ANUAL.", "4.19 Proyecto Arquitectónico I", "06.30 Idioma Moderno").
+_ANIO_DEL_PLAN = re.compile(r"(?i)^\s*(primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o\s*$")
+_NUMERO_DE_ANIO = {"primer": 1, "segundo": 2, "tercer": 3, "cuarto": 4, "quinto": 5, "sexto": 6}
+_FILA_CON_CODIGO_DE_ANIO = re.compile(r"^\s*(\d{1,2})\.(\d{2})\s+(\S.*?)(?:\s{2,}(?:ANUAL|CUAT)\.?(?:\s|$)|\s*$)")
+_FIN_DE_LAS_ASIGNATURAS = re.compile(r"(?i)^\s*(?:[IVX]+(?:\.\d+)+\.?\s*)?Áreas de Conocimientos\b")
+
+
+def plan_codigo_y_anio(texto_con_columnas: str) -> list[tuple[str, int]]:
+    """A plan that numbers each subject by its year under a heading per year
+    (UNR Arquitectura, Res. 713/08), as ``pdftotext -layout`` gives it: the
+    code's first figure is the year and must be the heading's, else the
+    plan is not read. The subjects end where the plan's areas begin."""
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for linea in (texto_con_columnas or "").splitlines():
+        if _FIN_DE_LAS_ASIGNATURAS.match(linea):
+            break
+        encabezado = _ANIO_DEL_PLAN.match(linea)
+        if encabezado:
+            anio = _NUMERO_DE_ANIO[encabezado.group(1).lower()]
+            continue
+        fila = _FILA_CON_CODIGO_DE_ANIO.match(linea)
+        if fila and anio is not None:
+            if int(fila.group(1)) != anio:
+                return []
+            _agregar(materias, fila.group(3), anio)
+    return materias
+
+
+plan_codigo_y_anio.respaldo = True  # its other layouts go to the general reader
+
+
 # UNNOBA's plans site (planesdeestudio.unnoba.edu.ar): a heading per year
 # ("1º Año"), a button per subject (class "subject") with its code after it
 # ("Física I (00131)"); an elective's possible subjects are in a <dialog>
