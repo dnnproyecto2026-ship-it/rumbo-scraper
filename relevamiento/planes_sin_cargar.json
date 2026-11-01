@@ -2994,5 +2994,15 @@
    "https://tecnologia.fcm.unc.edu.ar/laboratorio-clinico-e-histopatologia/plan-de-estudio-laboratorio-nuevo/"
   ],
   "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Producción de Bioimágenes",
+  "carrera_id": "9cb6589a-3b5a-43e0-ba4c-ce1ca5ddc3f6",
+  "motivo": "El plan (produccion-de-bio-imagenes/plan-de-estudio-lic-en-bio-imagenes/) está por año, con 24 ítems. Dos no son materias del mismo tipo que las demás: 'Ciclo Introductorio' (1.º año, igual que la nivelación de Laboratorio) y 'Presentación Oficial de Trabajo Final' (4.º). Además 'Radiología I (Ósea)' viene partida en dos líneas. Sin decidir el ciclo no se carga. Bitácora 464.",
+  "documentos": [
+   "https://tecnologia.fcm.unc.edu.ar/produccion-de-bio-imagenes/plan-de-estudio-lic-en-bio-imagenes/"
+  ],
+  "revisado": "2026-11-01"
  }
 ]

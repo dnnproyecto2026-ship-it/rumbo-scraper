@@ -2727,3 +2727,9 @@
 - Bioimágenes: la página enlaza su propio plan (`produccion-de-bio-imagenes/plan-de-estudio-lic-en-bio-imagenes/`), que no leí todavía. No registrada.
 - Sin lectores nuevos ni cambios en la base. Nada listo para cargar.
 - Siguiente: leer el plan de Bioimágenes; luego Trabajo Social (`sociales.unc.edu.ar`), Eco y Prof. Cs. Económicas, ODO nuevo plan, Artes, Prof. Cs. Biológicas.
+
+## 2026-11-01 (464, tick autónomo 2) — UNC Bioimágenes: plan leído, no se carga
+
+- Lic. en Producción de Bioimágenes (`plan-de-estudio-lic-en-bio-imagenes/`): plan por año con 24 ítems. "Ciclo Introductorio" (1.º año) y "Presentación Oficial de Trabajo Final" (4.º) no son materias del mismo tipo que las demás, y "Radiología I (Ósea)" viene partida en dos líneas. No se carga. Registrada en `planes_sin_cargar.json`.
+- Nota: hay otro operador corriendo (`planes_ia`, PIDs 3470963 y 3494555). No es mío; no lo toqué ni lancé otra cosa.
+- Siguiente: Trabajo Social (`sociales.unc.edu.ar`), Eco (Gestión Universitaria y Prof. Cs. Económicas), ODO nuevo plan, Artes, Prof. Cs. Biológicas.
