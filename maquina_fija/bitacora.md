@@ -2431,3 +2431,10 @@
 - 34 materias en 3 años (11/12/11), igual que los 34 códigos de la tabla 2 del documento. Los nombres son los títulos literales del documento en minúscula con inicial mayúscula.
 - Nada escrito en datos (el padrón de institutos no está en esta máquina). Listo para `planes_disenos --apply` en la Mac (commit de este ciclo).
 - Siguiente: Enología de otras provincias (Salta, Entre Ríos, Tucumán, Río Negro, San Juan) y la variante "Industrias de los Alimentos" de Mendoza (Res. 432/19, expoeducativa.mendoza.edu.ar); Instrumentación Quirúrgica PBA; Lengua/Matemática Mendoza.
+
+## 2026-11-01 (437) — Santa Fe Enfermería (18) y Córdoba Enfermería (30): sin plan leído, nada escrito en datos
+- Tests OK (1057). Sondeo: UCASAL ya cerrada con motivo (ciclo 416); UNLP FBA tiene lector y las filas del sondeo son stale.
+- Santa Fe: el diseño "Técnico Superior en Enfermería" está en `santafe.gob.ar/.../file/Diseño Curricular - Técnico Superior en Enfermería.pdf` (hallado con búsqueda). El visitante del repo da `ConnectTimeout` (el host no responde desde esta máquina; no es un bloqueo 403). Sin PDF no se lee; reintentar otro día.
+- Córdoba: la búsqueda no halló el diseño oficial de la Tecnicatura en Enfermería (solo otras carreras en `dges-cba.infd.edu.ar`). Sin fuente.
+- Sin cambios de código ni de datos; nada que exportar ni cargar.
+- Siguiente: reintentar Santa Fe Enfermería (`plan_carga_horaria`); Instrumentación Quirúrgica PBA (lector "Módulo:" por año); Santa Fe profesorados (Matemática, Lengua, Historia, Biología).
