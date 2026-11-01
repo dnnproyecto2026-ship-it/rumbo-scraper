@@ -3074,5 +3074,175 @@
   "https://fcefyn.unc.edu.ar/documents/575/archivo_90.pdf"
  ],
  "revisado": "2026-11-01"
-}
+},
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Licenciatura en Artes Plásticas",
+  "carrera_id": "d46384ea-8273-443b-bb31-ce4a69992afb",
+  "motivo": "La tabla del plan no trae año en ninguna fila (las materias van sin rótulo de año) y el pie nombra un 5.º año: no se puede asignar año a cada materia. No se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-artes-plasticas"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Licenciatura en Comunicación Social",
+  "carrera_id": "76f3be89-ba29-495e-a000-a54f5698c035",
+  "motivo": "El plan trae tres trayectos finales de tres materias cada uno, además de optativas y electivas: no es una sola lista. No se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-comunicacion-social"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Profesorado de Grado Universitario en Ciencias Básicas con Orientación en Matemática",
+  "carrera_id": "bb0a01d1-6dc1-4277-80bb-66ba78494481",
+  "motivo": "La tabla de la página trae nombres rotos ('Preparacio?n de Pra?cticas de Gabinete en Matema?tica'). El respaldo por años leía el mismo nombre roto y la optativa de 5.º año mezclada: no se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/profesorado-de-grado-universitario-en-ciencias-basicas-con-orientacion-en-matematica"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Medicina",
+  "carrera_id": "52f1ef79-1943-4f34-8e97-5a6daa1f791f",
+  "motivo": "La tabla agrupa filas bajo encabezados ('Cursos Longitudinales:', 'Rotaciones clínicas:', 'Cursos fijos:') sin decir cuáles son obligatorias y cuáles elegibles; 56 renglones en seis años. No se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/medicina_8869"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Licenciatura en Geografía",
+  "carrera_id": "36195534-bcca-49d9-9679-d26e5b360506",
+  "motivo": "'Optativa 1:' con sus alternativas debajo, en la lista de 3.º año: no se distingue de las obligatorias. No se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-geografia_4879"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Tecnicatura Universitaria en Gestión de Políticas Públicas",
+  "carrera_id": "6732123e-15a0-451e-9a46-07eaef1eb9ff",
+  "motivo": "'Optativa 1- Podrán optar por:' y 'Optativa 2- Podrán optar por:' con sus opciones debajo: no se distingue de las obligatorias. No se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/tecnicatura-universitaria-en-gestion-de-politicas-publicas"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Tecnicatura Universitaria en Geotecnologías",
+  "carrera_id": "b674311d-8101-4ed3-a48e-5c2c786b95dc",
+  "motivo": "'Optativa 1:' seguido de obligatorias y de alternativas en la misma lista: no se distingue. No se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/tecnicatura-universitaria-en-geotecnologias"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Licenciatura en Filología Inglesa",
+  "carrera_id": "521866e1-ca9b-4e3b-b487-a17ee79e7d36",
+  "motivo": "Encabezado 'Espacios curriculares que se pueden acreditar en cualquier momento de la carrera:' sin año: no se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-filologia-inglesa"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Traductorado Público en Inglés",
+  "carrera_id": "a9636872-ec29-4f00-adca-a1ec2693d28c",
+  "motivo": "Encabezado 'Espacios curriculares que se pueden acreditar en cualquier momento de la carrera:' sin año: no se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/traductorado-publico-en-ingles"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Profesorado Universitario en Lengua Inglesa",
+  "carrera_id": "4df3cb7d-5120-4a5e-8997-aca31e6b17b3",
+  "motivo": "Encabezado 'Espacios Curriculares que pueden realizarse en cualquier momento de la carrera:' sin año: no se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/profesorado-universitario-en-lengua-inglesa_9721"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Licenciatura en Física",
+  "carrera_id": "75112062-566a-4b7a-8d90-030e863a4eaf",
+  "motivo": "El plan se publica por cuatrimestre ('Primer Semestre:', 'Segundo Semestre:') sin año por materia: no se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-fisica_3653"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Ingeniería Nuclear",
+  "carrera_id": "94b65bba-e5a5-4838-a45a-af344b1ec786",
+  "motivo": "El plan se publica por semestre ('Primer Semestre:' a 'Tercer Semestre:') sin año por materia: no se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/ingenieria-nuclear_3277"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Ingeniería en Telecomunicaciones",
+  "carrera_id": "df7fed5a-8ead-4696-b736-f70fc59fe5e0",
+  "motivo": "El plan se publica por semestre ('Primer Semestre:' a 'Tercer Semestre:') sin año por materia: no se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/ingenieria-en-telecomunicaciones"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Licenciatura en Bromatología",
+  "carrera_id": "d5e172ca-3cca-433c-8d13-7c0e56f7a66c",
+  "motivo": "La página trae 41 renglones sin año ni cuatrimestre por materia: no se puede asignar año. No se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-bromatologia_1681"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Abogacía",
+  "carrera_id": "aef8f120-750b-49b4-a327-76bc3ca65eec",
+  "motivo": "El 5.º año tiene 33 renglones (la base acepta hasta 20 por año) y la página no dice cuáles son obligatorios. No se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/abogacia"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Profesorado de Grado Universitario de Teorías Musicales",
+  "carrera_id": "6471383e-f3bd-4ae7-a505-55a9f48571fa",
+  "motivo": "El plan está en un PDF de estudiar.uncuyo.edu.ar (ocs00292005.pdf), que no se leyó en este ciclo; la página estaba caída en el sondeo. Pendiente de lectura.",
+  "documentos": [
+   "http://estudiar.uncuyo.edu.ar/upload/ocs00292005.pdf"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Profesorado de Grado Universitario en Artes Visuales",
+  "carrera_id": "30aaebbe-8239-470d-b8f9-960326a947f9",
+  "motivo": "El plan está en un PDF de estudiar.uncuyo.edu.ar (ocs008020051.pdf), que no se leyó en este ciclo; la página estaba caída en el sondeo. Pendiente de lectura.",
+  "documentos": [
+   "http://estudiar.uncuyo.edu.ar/upload/ocs008020051.pdf"
+  ],
+  "revisado": "2026-11-01"
+ }
 ]
