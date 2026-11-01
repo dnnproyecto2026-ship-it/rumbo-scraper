@@ -2745,3 +2745,14 @@
 - Commits locales en `maquina-fija`: `66c6e6cd` (lector, enganche y pruebas) y `eb8e8cb3` (registro). Sin push (sin GitHub).
 - Nada listo para cargar. Producción: sin credenciales, nada cargado.
 - Siguiente: UNC Eco (Gestión Universitaria y Prof. Cs. Económicas, `plan_en_otra_pagina`/`plan_en_pagina`), ODO nuevo plan, Artes (`pdf_con_texto`), Prof. Cs. Biológicas (`fcefyn`); luego UNR (Rosario, 19 pendientes) y UNSa.
+
+## 2026-11-01 (466) — UNC (Córdoba, prioridad): Gestión Universitaria, plan mezclado; no se carga, registrada con motivo
+
+- Arranque: sin `PARAR`, sin otro operador (`ps` vacío). Tests: 1 falla ajena (UCASAL "Currículum", en HEAD), no tocada.
+- Siguiendo la cola de `estado.md` (bitácora 465), tomé Eco UNC Licenciatura en Gestión Universitaria (sondeo: `plan_en_otra_pagina`).
+  - El enlace del sondeo ("Nuevos planes de estudio", `eco.unc.edu.ar/nuevos-planes-de-estudio/`) es la página de diseño del proceso "Valor Futuro", sin planes publicados. No es un plan: no hay lector que enganchar ahí.
+  - El plan está en la sección "PLAN, NORMATIVAS, EQUIVALENCIAS" de la carrera: PDF `2018OC00555-creacionLGU.pdf` (Ordenanza HCD 555, anexo, complementa RD 20-2021). Lo bajé con el cliente del repo al caché de `planes_documentos` y lo leí con `pdftotext -layout`.
+  - El PDF tiene dos orientaciones (Administración de Instituciones Universitarias y Administración de Instituciones Universitarias de Salud) con ciclo básico común, ciclos de orientación y correlatividades separadas por orientación. Un lector solo tomaría una de las dos o las mezclaría: no se carga.
+- Registro: `relevamiento/planes_sin_cargar.json` (+1 entrada, `carrera_id` `dd433c55…` leído de la base del scraper con consulta de solo lectura).
+- Nada escrito en la base. Nada listo para cargar. Producción: sin credenciales, nada cargado.
+- Siguiente: UNC Prof. Cs. Económicas (`plan_en_pagina`, `eco.unc.edu.ar/carreras-de-grado-estudios/profesorado-en-cs-economicas`), ODO nuevo plan (`plan_en_pagina`), Artes (`pdf_con_texto`), Prof. Cs. Biológicas (`fcefyn`); luego UNR y UNSa.

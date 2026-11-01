@@ -3014,5 +3014,15 @@
    "https://sociales.unc.edu.ar/content/plan-de-estudio"
   ],
   "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Gestión Universitaria",
+  "carrera_id": "dd433c55-8915-445a-8e8e-79094578c79d",
+  "motivo": "El plan está en el PDF OHCD 00555/2018 (anexo de la Ordenanza HCD 555, complementa RD 20-2021), enlazado desde la página de la carrera; el enlace \"Nuevos planes de estudio\" de la página lleva al proceso de diseño de nuevos planes, no a un plan. El PDF tiene dos orientaciones (Administración de Instituciones Universitarias y Administración de Instituciones Universitarias de Salud) con ciclo básico común, ciclos de orientación y correlatividades separadas por orientación: no se carga un plan que mezcla orientaciones. Además, \"Ciclo de Nivelación\" es el primer ítem del plan. Bitácora 466.",
+  "documentos": [
+   "https://www.eco.unc.edu.ar/files/comunicacion/PDFs/2018OC00555-creacionLGU.pdf"
+  ],
+  "revisado": "2026-11-01"
  }
 ]

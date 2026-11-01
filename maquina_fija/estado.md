@@ -262,3 +262,8 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - Commits locales en `maquina-fija`: `66c6e6cd` (lector y enganche) y `eb8e8cb3` (registro).
 - Tests: 1 falla ajena (`PlanUcasalCorrelatividades`, UCASAL), no tocada.
 - Siguiente: UNC Eco (Gestión Universitaria y Prof. Cs. Económicas), ODO nuevo plan, Artes (`pdf_con_texto`), Prof. Cs. Biológicas (`fcefyn`); luego UNR y UNSa.
+
+## Actualización ciclo 466 (2026-11-01)
+- UNC (Córdoba): Licenciatura en Gestión Universitaria (`plan_en_otra_pagina`). El enlace del sondeo lleva a la página de diseño de "nuevos planes", no a un plan. El plan está en el PDF OHCD 00555/2018 (anexo de la Ordenanza 555) con dos orientaciones mezcladas y correlatividades por orientación. No se carga; registrada en `planes_sin_cargar.json` (bitácora 466).
+- Tests: 1 falla ajena (UCASAL "Currículum"), no tocada.
+- Siguiente: UNC Prof. Cs. Económicas (`plan_en_pagina`), ODO nuevo plan (`plan_en_pagina`), Artes (`pdf_con_texto`), Prof. Cs. Biológicas (`fcefyn`); luego UNR y UNSa.
