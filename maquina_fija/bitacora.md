@@ -2868,3 +2868,12 @@
 - Enfermería, EKyF, Fonoaudiología y Nutrición (FCM) responden bien; sus carreras ya tienen plan o motivo registrado.
 - Nada escrito en datos. Nada listo para cargar. Producción: sin credenciales.
 - Siguiente: reintentar Tecnología FCM; revisar en `cola_sin_motivo` si las carreras de Música y Teatro de UNC (`sin_plan_publicado` en el sondeo) tienen motivo con otro nombre; después FFyH cuando responda.
+
+## 2026-11-01 (477) — UNC: reintento de caídas; Diseño del Paisaje bloqueada; nada cargado
+
+- Arranque: sin `PARAR`; `ps` sin otro operador (solo el lanzador). Tests: 1097, 1 falla ajena (UCASAL, "Currículum"), no tocada.
+- UNC Tecnología FCM responde otra vez (la caída del 476 ya no está). Plan de Laboratorio Clínico e Histopatología: sigue sin cargar por la decisión pendiente sobre "Ciclo de Nivelación" (bitácora 464). Radiología y Bioimágenes siguen registradas.
+- Reintento de las filas `caida` de UNC en el sondeo (16 URLs con el visitante del repo): FFyH (Bibliotecología, Antropología, Archivología, Geografía, Ciencias de la Educación, Filosofía, Historia, Letras), Monserrat (3), FCEFyN Técnico Mecánico Electricista, y las tres de Tecnología (Instrumentación Quirúrgica, Laboratorio y Hemoterapia, Tec. en Laboratorio) devuelven cuerpo vacío: se tratan como caída, se reintentan otro día.
+- FAUD Diseño del Paisaje (`faud.unc.edu.ar/carrera-de-diseno-del-paisaje/`): responde con el desafío de bot ("Making sure you're not a bot!"). Es bloqueo: no se evade. Registrada en `relevamiento/planes_sin_cargar.json` como "Licenciatura en Diseño del Paisaje" (carrera_id 943e4015…).
+- Nada escrito en la base ni en `data/`. Nada listo para cargar. Producción: sin credenciales.
+- Siguiente: reintentar FFyH y Monserrat (siguen vacías); revisar en `cola_sin_motivo UNC` las carreras de Música/Teatro y Psicología; la decisión de nivelación de Laboratorio sigue pendiente de una persona o de una regla del lector.

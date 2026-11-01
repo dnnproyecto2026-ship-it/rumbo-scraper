@@ -2997,6 +2997,16 @@
  },
  {
   "universidad": "UNC",
+  "carrera": "Licenciatura en Diseño del Paisaje",
+  "carrera_id": "943e4015-ca15-4070-9b2e-d78ddbab6e04",
+  "motivo": "Bloqueada: faud.unc.edu.ar/carrera-de-diseno-del-paisaje/ responde con el desafío de bot ('Making sure you're not a bot!') en vez de la página de la carrera. No se evade. Se reintenta otro día; si el desafío sigue, queda bloqueada. Bitácora 477.",
+  "documentos": [
+   "https://faud.unc.edu.ar/carrera-de-diseno-del-paisaje/"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNC",
   "carrera": "Licenciatura en Producción de Bioimágenes",
   "carrera_id": "9cb6589a-3b5a-43e0-ba4c-ce1ca5ddc3f6",
   "motivo": "El plan (produccion-de-bio-imagenes/plan-de-estudio-lic-en-bio-imagenes/) está por año, con 24 ítems. Dos no son materias del mismo tipo que las demás: 'Ciclo Introductorio' (1.º año, igual que la nivelación de Laboratorio) y 'Presentación Oficial de Trabajo Final' (4.º). Además 'Radiología I (Ósea)' viene partida en dos líneas. Sin decidir el ciclo no se carga. Bitácora 464.",
