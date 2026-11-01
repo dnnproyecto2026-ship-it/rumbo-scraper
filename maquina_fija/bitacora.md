@@ -2591,3 +2591,14 @@
 - **Tests:** 1073 corridos; 1 falla ajena (UCASAL "Currículum", ya estaba), no tocada.
 - **Commits:** ver abajo.
 - **Siguiente:** UNR FCM Medicina (decidir con el plan 2024, o registrarlo como pendiente en el sondeo) y lo que siga en `sondeo_universidades.csv` (`pdf_con_texto` de UNR sin lector: FCEIA/UCASAL/UCSE y demás).
+
+## 2026-11-01 (455) — UNR Fonoaudiología (plan 2024) y Medicina: sin plan cargable, ambas pendientes
+
+- Tests: 1073 corridos; 1 falla ajena (UCASAL "Currículum"), no tocada.
+- Elegida UNR (Rosario, prioridad) por ser la universidad con más filas `pdf_con_texto`/`plan_en_pagina` abiertas.
+- `planes_documentos UNR` (vista previa): 0 planes. Ningún lector general toma los planes de UNR.
+- **Fonoaudiología (FCM):** la página `fcm.unr.edu.ar/fonoaudiologia-informacion/` enlaza `fonoaudiologia-plan-2024/`, que tiene los planes en Google Drive (`uc?export=download`). El de 2024 (Res. CS 607/2024, 38 págs.) tiene solo texto en las 2 primeras; el anexo (págs. 2–37) es imagen. El OCR (`parsers.ocr.texto`, en `/tmp/fono_pdf_455/`, fuera del repo) sale con la malla por año con columnas mezcladas ("hánaa d", bloques "Trayecto Epistemológico" pegados a materias de otros ejes). No se puede comprobar cada materia contra el documento: **no cargada, pendiente** (motivo: OCR desordenado de la malla por año). El plan de transición 2017→2024 sí tiene texto, pero no es el plan vigente: no se usa.
+- **Medicina (FCM):** sigue pendiente (bitácora 454): el plan vigente 2024 se organiza por áreas integradas, sin plan de materias por año.
+- Vigilancia, para revisar antes de confiar en esas corridas (no bloquea Argentina): `uba` materias 336→124 y posgrados 592→443; `austral` materias 1375→843; `ub` carreras 37→25; `udesa` sedes 4→3 y localidades 3→2. Se reportan en `vigilancia.md` como CAYÓ.
+- Producción: nada nuevo para cargar. Sin credenciales.
+- Siguiente: revisar la vigilancia CAYÓ de UBA y Austral antes de su próxima importación; luego UNR `pdf_con_texto` de FCEIA/UCASAL/UCSE y lo que siga en `sondeo_universidades.csv`, eligiendo primero las de CABA/GBA/Córdoba/Salta.
