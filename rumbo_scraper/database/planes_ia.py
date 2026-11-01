@@ -48,6 +48,7 @@ TEXTO:
 
 
 TAREAS = Path("data/planes_ia_tareas.csv")
+VEREDICTOS = Path("data/planes_ia_veredictos.csv")
 
 
 def _clave(nombre: str) -> str:
@@ -72,15 +73,15 @@ def preparar(siglas: list[str]) -> None:
         conexion.execute("set statement_timeout = 120000")
         sql = """select u.nombre_corto, c.nombre, o.url_oficial from ofertas_publicadas op join ofertas o on o.id = op.oferta_id
             join carreras c on c.id = o.carrera_id join universidades u on u.id = o.universidad_id
-            where c.nivel in ('grado', 'pregrado') and u.nombre_corto = any(%s) and coalesce(o.url_oficial, '') <> ''
+            where c.nivel in ('grado', 'pregrado') and (u.nombre_corto = any(%s) or cardinality(%s::text[]) = 0) and coalesce(o.url_oficial, '') <> ''
               and not exists (select 1 from planes_estudio pe join planes_materias pm on pm.plan_id = pe.id
                               where pe.oferta_id = o.id and pe.vigente)"""
         with conexion.cursor() as cursor:
-            cursor.execute(sql, (siglas,))
+            cursor.execute(sql, (siglas, siglas))
             sin_plan = cursor.fetchall()
     cliente = get_supabase_client()
     universidades = {u["id"]: u for u in select_all(cliente.table("universidades").select("id,nombre_corto,nombre_oficial"))
-                     if u.get("nombre_corto") in set(siglas)}
+                     if not siglas or u.get("nombre_corto") in set(siglas)}
     por_nombre = {(universidades[c["universidad_id"]]["nombre_corto"], _clave(c["nombre_carrera"])): c
                   for c in select_all(cliente.table("carreras").select("id,universidad_id,nombre_carrera,duracion_anios"))
                   if c["universidad_id"] in universidades}
@@ -152,9 +153,10 @@ def _preguntar(tarea: dict[str, Any]) -> dict[str, Any]:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Planes propuestos por una IA, para verificar con planes_manuales")
-    parser.add_argument("siglas", nargs="+")
+    parser.add_argument("siglas", nargs="*", help="sin siglas: todas las universidades")
     parser.add_argument("--paralelo", type=int, default=3)
     parser.add_argument("--limite", type=int, default=60)
+    parser.add_argument("--desde", type=int, default=0)
     parser.add_argument("--preparar", action="store_true", help="arma la lista de tareas desde producción")
     args = parser.parse_args()
     if args.preparar:
@@ -169,8 +171,8 @@ def main() -> None:
     with TAREAS.open(encoding="utf-8-sig") as archivo:
         tareas = [{**t, "duracion": float(t["duracion"]) if t["duracion"] else None, "sitio": universidades[t["universidad"]]["sitio_web"]}
                   for t in csv.DictReader(archivo, delimiter=";")
-                  if t["universidad"] in set(args.siglas) and t["carrera_id"] not in con_materias
-                  and t["universidad"] in universidades][:args.limite]
+                  if (not args.siglas or t["universidad"] in set(args.siglas)) and t["carrera_id"] not in con_materias
+                  and t["universidad"] in universidades][args.desde:args.desde + args.limite]
     print(f"{len(tareas)} carreras con documento para leer", flush=True)
 
     fuentes: dict[str, Any] = {}
@@ -188,6 +190,10 @@ def main() -> None:
         respuestas = list(pool.map(_preguntar, legibles))
 
     SALIDA.parent.mkdir(parents=True, exist_ok=True)
+    with VEREDICTOS.open("a", newline="", encoding="utf-8-sig") as archivo:
+        veredictos = csv.writer(archivo, delimiter=";")
+        for r in respuestas:
+            veredictos.writerow([r["universidad"], r["carrera"], r["link"], len(r["materias"]), r["motivo"]])
     with SALIDA.open("w", newline="", encoding="utf-8-sig") as archivo:
         escritor = csv.DictWriter(archivo, fieldnames=CAMPOS, delimiter=";")
         escritor.writeheader()
