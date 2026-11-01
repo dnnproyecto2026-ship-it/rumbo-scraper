@@ -2567,3 +2567,16 @@
 - Incidente mío: un `pkill -f` demasiado amplio cortó la vista previa de UCSE (no hizo daño, solo proceso mío). Después maté por PID dos vistas previas duplicadas de UNR que había lanzado yo.
 - Hallazgo: `sondeo_universidades.csv` está desactualizado (UCSE tiene lector `plan_ucse` en `_DOCUMENTOS_PROPIOS`). Filtrar por dominio registrado antes de elegir.
 - Siguiente: lector propio para UNR FCEIA Lic. Cs. de la Computación (`plan_estudios_lcc.pdf`) y FCM Medicina; luego Arquitectura (transición, bitácora 30).
+
+## 2026-11-01 (453) — UNR FCEIA Lic. en Ciencias de la Computación (29 materias, 5 años): leída, verificada en la base del scraper, lista para cargar
+
+- **Fuente:** el PDF que dejó el sondeo (`plan_estudios_lcc.pdf`) es el plan 2010. La página de la carrera dice "Plan de Estudio TO 2024", y su PDF (`Plan_LCC_CD_41043_2023_2.pdf`) es un escaneado sin texto. El plan vigente está en la página "Planificación de asignaturas" (HTML): una tabla con fila por año, por cuatrimestre y por materia con enlace "Descargar". No se usa el PDF de 2010 para esta carrera.
+- **Lector nuevo:** `planes_sitios.plan_planificacion_por_anio` (commit `105f2746`, con 2 pruebas). Estricto: cualquier fila que no sea año, cuatrimestre, materia con "Descargar" o el bloque "Electivas" deja el plan sin leer.
+- **Materias:** 6 / 7 / 7 / 6 / 3 por año (29). Las electivas (8, bloque "Electivas") no son del plan obligatorio. "Examen de Suficiencia de Inglés" no entra: `_agregar` lo descarta como requisito, igual que en el resto del repo. Cuadra con el texto de la página: "28 materias obligatorias" = 27 materias + Taller de Tesina; Inglés, Práctica Profesional y Tesina aparecen aparte.
+- **Carga en la base del scraper:** hoja `entregables/avance/planes_manuales_unr_fceia.csv` (`cargado_por` lector `plan_planificacion_por_anio`). Vista previa OK, `--apply` 29 materias. La carrera ya existía (`d134393b-…`, 5 años, grado).
+- **Verificación:** `verificar_catalogo UNR`: la oferta de LCC verificada. Las ofertas de UNR quedan 52/53; la que no sale es Lic. en Interpretación (`fhumyar.unr.edu.ar/carreras`), de antes de este ciclo. Exportación hecha (`Archivo: data/catalogo_depurado.json`).
+- **Incidente mío:** `planes_manuales` reescribe `data/planes_manuales_resultado.csv` tanto en la vista previa como en `--apply`. Ese archivo tenía filas sin commitear de otras sesiones (UNDAV Enfermería). Lo reescribí dos veces sin copia previa. Lo restauré desde `/tmp/planes_manuales_resultado.bak.csv` (07:46, la misma restauración de la bitácora 451) más la fila de esta corrida. Si hubo filas posteriores a las 07:46 se perdieron: revisar. El archivo queda sin commitear (tiene cambios ajenos; no lo commiteé).
+- **Producción:** no cargado. Queda en `estado.md` como "listo para cargar" (lote de 1).
+- **Tests:** 1069 corridos; 1 falla ajena (UCASAL "Currículum"), no tocada.
+- **Commits:** `105f2746` (lector y prueba). Hoja, `estado.md` y bitácora en el commit siguiente. Push falló (sin GitHub).
+- **Siguiente:** UNR FCM Medicina (`PLAN_DE_ESTUDIOS_MEDICINA.pdf`, pdf_con_texto) y FAPyD Arquitectura (bitácora 30).

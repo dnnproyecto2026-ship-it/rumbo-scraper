@@ -1,0 +1,30 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNR;Licenciatura en Ciencias de la Computación;5;https://web.fceia.unr.edu.ar/es/licenciatura-en-ciencias-de-la-computaci%C3%B3n.html;Planificación de asignaturas de la carrera, plan TO 2024 (lector planes_sitios.plan_planificacion_por_anio);https://web.fceia.unr.edu.ar/es/licenciatura-en-ciencias-de-la-computaci%C3%B3n/125-ps/2690-planificaci%C3%B3n-de-asignaturas-lic-en-ciencias-de-la-computaci%C3%B3n.html;"1 | Algebra y Geometría Analítica I
+1 | Análisis Matemático I
+1 | Programación I
+1 | Algebra y Geometría Analítica II
+1 | Análisis Matemático II
+1 | Programación II
+2 | Algebra Lineal
+2 | Estructuras de Datos y Algoritmos I
+2 | Lenguajes Formales y Computabilidad
+2 | Complementos de Matemática I
+2 | Arquitectura del Computador
+2 | Lógica
+2 | Métodos Numéricos
+3 | Probabilidad y Estadística
+3 | Estructuras de Datos y Algoritmos II
+3 | Sistemas Operativos I
+3 | Modelos Físicos
+3 | Análisis de Lenguajes de Programación
+3 | Comunicaciones
+3 | Teoría de Base de Datos
+4 | Ingeniería de Software I
+4 | Sistemas Operativos II
+4 | Introducción a la Inteligencia Artificial
+4 | Ingeniería de Software II
+4 | Compiladores
+4 | Complementos de Matemática II
+5 | Seguridad Informática
+5 | Práctica Profesional
+5 | Taller de Tesina";lector planes_sitios.plan_planificacion_por_anio;;Plan vigente TO 2024 (la página de la carrera lo nombra). El PDF plan_estudios_lcc.pdf es el plan 2010 y no se usa. El PDF TO 2024 es un escaneado. Sin Examen de Suficiencia de Inglés (requisito, no materia). 28 obligatorias + Práctica Profesional, como dice la página.;Universidad Nacional de Rosario;d134393b-9d01-48dc-8c3a-07fbaab0f0b5
