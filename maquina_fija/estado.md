@@ -148,3 +148,6 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - Ciclo 433 (2026-11-01): PBA Acomp. Terapéutico y Análisis de Sistemas = escaneados; Instrumentación Quirúrgica (módulos sin año) y Servicios Gastronómicos (texto roto) sin lector confiable. Nada listo para cargar. Cola: lector "Módulo:" por año (Instrumentación Quirúrgica), Misiones Administración, Mendoza Primaria.
 
 - Ciclo 434 (2026-11-01): Mendoza Tec. Sup. en Administración de Empresas (26 materias) registrada en `DISENOS` (lector `plan_campos_y_descriptores`); listo para `planes_disenos --apply` desde la Mac. Cola: otras tecnicaturas de Mendoza en el Boletín Oficial (Higiene y Seguridad, Enología, Enfermería).
+
+## Actualización ciclo 442 (2026-11-01)
+- UNC FCQ Química (PDF de ordenanza con anexos) y UNDAV (4 planes con tablas por cuatrimestre): el lector general no los lee limpios. Nada listo para cargar. Motivos y lectores pendientes en la bitácora (442).
