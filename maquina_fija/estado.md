@@ -144,3 +144,5 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - Ciclo 429 (2026-11-01): lector `plan_denominacion_ubicacion` + diseño Mendoza Historia 2025 registrado en `DISENOS` (39 materias); listo para `planes_disenos --apply` desde la Mac (necesita el padrón de institutos). Cola: Mendoza Lengua/Matemática 2025 (mismo formato), PBA Psicopedagogía/Trabajo Social.
 
 - Ciclo 430 (2026-11-01): Mendoza Geografía 2025 (40 materias) registrado en `DISENOS`; listo para `planes_disenos --apply` desde la Mac junto con Historia. Cola: Mendoza Biología 2025 y Lengua 2023 (formato distinto), PBA Psicopedagogía/Trabajo Social.
+
+- Ciclo 433 (2026-11-01): PBA Acomp. Terapéutico y Análisis de Sistemas = escaneados; Instrumentación Quirúrgica (módulos sin año) y Servicios Gastronómicos (texto roto) sin lector confiable. Nada listo para cargar. Cola: lector "Módulo:" por año (Instrumentación Quirúrgica), Misiones Administración, Mendoza Primaria.

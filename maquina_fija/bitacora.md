@@ -2405,3 +2405,11 @@
 - Resultado: Psicopedagogía 39 materias (9/11/11/8 más las prácticas, 4 años), Trabajo Social 32 en 4 años. Cotejados los 71 nombres contra el texto del documento: todos aparecen. `_parece_el_plan_entero` ahora admite 4 años para estas dos tecnicaturas (`_ANIOS_DE_TECNICATURA`).
 - Nada escrito en datos: el padrón de institutos no está en esta máquina. Listo para `planes_disenos --apply` en la Mac (commit 2cb90224).
 - Siguiente: Servicios Gastronómicos PBA (lector da 0, 106 págs.); Analista de Sistemas PBA; `disenos_a_buscar.csv` (Misiones Administración, Mendoza Primaria). La página oficial lista muchos más diseños PBA (Alimentos, Bibliotecología, Fonoaudiología, Hemoterapia, Instrumentación Quirúrgica…): probarlos con `plan_carga_horaria`.
+
+## 2026-11-01 (433) — PBA Acompañamiento Terapéutico, Analista de Sistemas, Instrumentación Quirúrgica, Servicios Gastronómicos: sin plan comprobable, nada escrito en datos
+- Tests OK (1054). Índice oficial de diseños técnicos: `abc.gob.ar/.../dir-de-ed-sup-de-form-tec/disenos` (PDF `2026-06/DC Tecnicatura Superior en ...`).
+- Acompañamiento Terapéutico (Res. 1221/15, 78 ofertas) y Análisis de Sistemas (Res. 6790/19, 34 ofertas): PDF sin capa de texto (52 y 36 caracteres) → `pdf_escaneado`. La versión 2021 es el mismo archivo.
+- Instrumentación Quirúrgica (Res. 5620/19, 30): `plan_carga_horaria_con_tildes` da 17 unidades "Módulo: …" todas en 1.º año; el plan tiene 3 años. No se registra.
+- Servicios Gastronómicos (Res. 6176/25, 31): texto con kerning roto ("COM PRAS", "Gast ronomía", "8 ."), unidades sin número o partidas entre líneas y años no explícitos; no se puede cotejar literal. No se registra.
+- Sin cambios de código ni de datos; nada que exportar ni cargar.
+- Siguiente: lector de "Módulo:" por año para Instrumentación Quirúrgica; Misiones Administración, Mendoza Primaria; universidades `pdf_con_texto` restantes de `sondeo_universidades.csv`.
