@@ -3425,5 +3425,29 @@
     "https://drive.google.com/file/d/1iBLJyohxKwKsL1QqVN7aVUeyEgYRvD7A/view?usp=drive_link"
   ],
   "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Ingeniería Agronómica",
+  "carrera_id": "8c7a95e1-b6d5-4511-baa9-2e81a70e1d9e",
+  "motivo": "La página de planes (agro.unlp.edu.ar, planes-de-estudio) dice que hay dos planes en vigencia: el 8i (PDF 2025/05, tabla legible, 2005i/8i) y el Plan de Estudios 2023, que se implementa en 2025 para el primer año (PDF 2025/05 'ingreso2025', no leído). Ningún lector elige entre los dos. El lector plan_agro_unlp tampoco toma el 8i: busca 'TOTAL DE MATERIAS DEL PLAN' en mayúsculas y la hoja dice 'Total de materias del Plan 43'. Pendiente: decisión humana sobre cuál plan se carga y lector para el otro. Bitácora 484.",
+  "documentos": [
+    "https://www.agro.unlp.edu.ar/ensenanza/carreras/ingenieria-agronomica/planes-de-estudio/",
+    "https://web-dev.agro.unlp.edu.ar/wp-content/uploads/2025/05/plan_de_estudios_ingenieria_agronomica_2005i_8i.pdf",
+    "https://web-dev.agro.unlp.edu.ar/wp-content/uploads/2025/05/plan_de_estudios_ingenieria_agronomica_ingreso2025.pdf"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Ingeniería Forestal",
+  "carrera_id": "c1cc6e35-7101-4acb-8e45-f3cbbb25c0b3",
+  "motivo": "La página de planes (agro.unlp.edu.ar, planes-de-estudio) enlaza el plan 8i (PDF 2025/05, tabla legible: 41 materias en las filas más TFC e idioma, total 43 en la hoja) y un expediente 'PE-IF con aprobación CS' (PDF 2025/10, no leído) que es un plan aprobado por el Consejo Superior en 2025. No está dicho cuál rige para ingresantes. Ningún lector elige entre los dos, y plan_agro_unlp no toma el 8i (mismo motivo de 'TOTAL DE MATERIAS DEL PLAN' en mayúsculas). Pendiente: decisión humana y lector. Bitácora 484.",
+  "documentos": [
+    "https://www.agro.unlp.edu.ar/ensenanza/carreras/ingenieria-forestal/planes-de-estudio/",
+    "https://web-dev.agro.unlp.edu.ar/wp-content/uploads/2025/05/plan_de_estudios_ingenieria_forestal_1.pdf",
+    "https://www.agro.unlp.edu.ar/wp-content/uploads/2025/10/Expediente-PE-IF-con-aprobacion-CS.pdf"
+  ],
+  "revisado": "2026-11-01"
 }
 ]

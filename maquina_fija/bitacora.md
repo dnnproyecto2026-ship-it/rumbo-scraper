@@ -2936,3 +2936,17 @@
 - Nada escrito en producción. Listo para cargar: UNLP (lote de 1, `importar_scraper.py --solo=UNLP`), desde la Mac.
 - Sin cambios de código: no hay commit de código en este ciclo; los datos viven en la base y en exportaciones ignoradas por git.
 - Siguiente: UNLP Ingeniería Agronómica y Forestal (`plan_en_otra_pagina`, `agro.unlp.edu.ar/.../planes-de-estudio/`); Música de FBA (páginas `plan_en_pagina`, lector `plan_fba_unlp` revisar por qué no toma estas); después UNC (40 en cola) y UNSJ.
+
+## 2026-11-01 (484) — UNLP Ingeniería Agronómica y Forestal: dos planes vigentes por carrera; registradas como pendientes; nada cargado
+
+- Arranque: sin `PARAR`; `ps` sin otro operador. Tests: 1097, 1 falla ajena (UCASAL, "Currículum"), no tocada.
+- Cola: `cola_sin_motivo UNLP` da 25 carreras; elegidas las dos de `agro.unlp.edu.ar` (sondeo: `plan_en_otra_pagina`, bitácora 483 las dejó como siguiente).
+- `planes_documentos UNLP` (vista previa): 0 planes, 0 materias. Causa: `plan_agro_unlp` busca "TOTAL DE MATERIAS DEL PLAN" en mayúsculas y las hojas dicen "Total de materias del Plan 43" (no toma ningún plan de estas hojas).
+- Lectura de las dos páginas `planes-de-estudio` (visitante, solo lectura): cada carrera tiene dos planes que la página presenta como vigentes:
+  - Ingeniería Agronómica: plan 8i (PDF 2025/05, tabla legible, 2005i/8i) y el Plan de Estudios 2023, que se implementa en 2025 para el primer año (PDF `ingreso2025`, no leído).
+  - Ingeniería Forestal: plan 8i (PDF 2025/05, tabla legible, 41 materias en filas y 43 en la hoja) y un expediente "PE-IF con aprobación CS" (PDF 2025/10, no leído), que es un plan aprobado por el Consejo Superior.
+- No se elige entre los planes: no lo dice el documento y cargar uno sería decidir por una persona. Ninguno se carga ni se registra como plan.
+- Registradas como pendientes en `relevamiento/planes_sin_cargar.json` (con su motivo, documentos y `revisado` 2026-11-01): Ingeniería Agronómica y Ingeniería Forestal (UNLP). `cola_sin_motivo UNLP`: 23 carreras.
+- Nada escrito en la base ni en producción. Sin listo-para-cargar nuevo.
+- Pendiente para otra vez: el lector `plan_agro_unlp` debería aceptar "Total de materias del Plan" en cualquier mayúscula y contar las filas del total; eso solo no basta para el 8i de Forestal (41 filas contra 43 de la hoja, que suma idioma y TFC). Decidir la vigencia de cada plan con una persona.
+- Siguiente: UNLP Música de FBA (`plan_en_pagina`, lector `plan_fba_unlp`); después UNC (40 en cola) y UNSJ (36).
