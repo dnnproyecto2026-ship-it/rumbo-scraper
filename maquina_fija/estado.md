@@ -157,3 +157,7 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - UNDAV: Diseño Industrial cargada en la base (lector nuevo `plan_por_codigo`, commit 7ccaa473). Arquitectura (26030) NO se aplicó: el lector viejo sacó "Física Cuatrimestral", "Taller de Matemática Cuatrimestral" (etiqueta pegada al nombre). Enfermería (29680) no entra: falta el código 20 ("Enfermería del Adulto y adulto mayor", el nombre se pierde al cruzar página); Informática (14396) mezcla orientaciones; Turismo (5176) no es tabla.
 - Pendiente de limpieza (base del scraper, no tocado): 18 materias `no_lo_dice` de UNDAV en carreras que no son Diseño ("er AÑO", "ºCuatrimestre", "Secretaría ACADÉMICA España" en carrera "Diseño Industrial", "Oc orientacion en sistemas distribuidos", etc.). Hay que decidir si se borran.
 - Siguiente: lector de nombre partido entre páginas para Enfermería (código 20); Arquitectura con etiqueta "Cuatrimestral" (quitarla antes de cargar, o lector por tabla de Arquitectura); UGD y UNL `plan_en_otra_pagina`.
+
+## Actualización ciclo 444 (2026-11-01)
+- UNDAV Arquitectura: lector `plan_por_codigo` corregido (commit 2591b8ff, local). Plan NO cargado: el PDF oficial repite nombres ("Taller … VI", "Práctica Profesional Supervisada I") y tiene "Práctica de Obra Ii". Pendiente de decisión (bitácora 444). Nada listo para cargar en este ciclo.
+- Siguiente: decidir Arquitectura; Enfermería (código 20); UNC FCQ Química (anexo); UGD y UNL `plan_en_otra_pagina`.

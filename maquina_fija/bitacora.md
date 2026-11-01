@@ -2476,3 +2476,11 @@
 - Pendiente de decisión: 18 materias `no_lo_dice` de UNDAV en la base de otras carreras (basura de pie de página y encabezados: "er AÑO", "ºCuatrimestre", "Secretaría ACADÉMICA España"). Ya estaban antes de este ciclo; no las borré.
 - Commit local 7ccaa473 (push falla: sin GitHub). Listo para cargar a producción (UNDAV, lote de 1).
 - Siguiente: nombre partido entre páginas (código 20 de Enfermería); quitar "Cuatrimestral" de Arquitectura antes de cargarla; UNC FCQ Química (anexo).
+
+## 2026-11-01 (444) — UNDAV Arquitectura: lector corregido, plan NO cargado (nombres repetidos en el PDF)
+- Tests: 1062 corridos, 1 falla ajena (UCASAL "Currículum"). Sin tocar.
+- Lector `plan_por_codigo`: la columna "Cuatrimestral"/"Anual" quedaba pegada al nombre ("Física Cuatrimestral"). Regla nueva que la saca, con prueba. Commit local 2591b8ff (push falla: sin GitHub).
+- `planes_documentos UNDAV` (vista previa): Arquitectura (26030), 60 materias, 57 por cargar. NO se aplicó: el PDF oficial repite "Taller de Proyecto Arquitectónico VI" (códigos 32 y 37), "Práctica Profesional Supervisada I" (49 y 56), trae "Práctica de Obra Ii" y una fila "Taller de Proyecto Arquitectónico" sin número. Cada nombre es literal al documento, pero el plan copiaría los errores de tipeo. Pendiente de decisión (cargar tal cual o registrar con motivo).
+- La vista previa quedó en `data/planes_documentos.json` y la borré para que no se aplique por accidente.
+- Sin cargar: Enfermería (29680, código 20 perdido al cruzar página), Informática (14396, orientaciones mezcladas), Turismo (5176, texto). Sin cambios en el sondeo.
+- Siguiente: decidir Arquitectura; nombre partido de Enfermería; UNC FCQ Química (anexo); UGD y UNL `plan_en_otra_pagina`.
