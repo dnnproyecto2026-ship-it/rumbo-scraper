@@ -2877,3 +2877,11 @@
 - FAUD Diseño del Paisaje (`faud.unc.edu.ar/carrera-de-diseno-del-paisaje/`): responde con el desafío de bot ("Making sure you're not a bot!"). Es bloqueo: no se evade. Registrada en `relevamiento/planes_sin_cargar.json` como "Licenciatura en Diseño del Paisaje" (carrera_id 943e4015…).
 - Nada escrito en la base ni en `data/`. Nada listo para cargar. Producción: sin credenciales.
 - Siguiente: reintentar FFyH y Monserrat (siguen vacías); revisar en `cola_sin_motivo UNC` las carreras de Música/Teatro y Psicología; la decisión de nivelación de Laboratorio sigue pendiente de una persona o de una regla del lector.
+
+## 2026-11-01 (478) — UNC FCA: sitio con desafío Anubis; 5 carreras registradas como bloqueadas; nada cargado
+
+- Arranque: sin `PARAR`; `ps` sin otro operador. Tests: 1097, 1 falla ajena (UCASAL, "Currículum"), no tocada.
+- `cola_sin_motivo UNC`: 46 carreras sin plan ni motivo. Las de FCA (Ing. Agronómica, Ing. Zootecnista, Lic. y Tec. en Agroalimentos, Tec. en Jardinería y Floricultura) no tenían motivo registrado.
+- `agro.unc.edu.ar/estudios/carreras-de-grado/` con el visitante del repo devuelve el desafío Anubis ("Making sure you are not a bot"). Es bloqueo: no se evade (no se probaron otras URLs del mismo host). Las 5 carreras quedan en `relevamiento/planes_sin_cargar.json` con el motivo y la fecha de revisión; el `carrera_id` sale de la base del scraper.
+- Nada escrito en la base ni en `data/`. Nada listo para cargar. Producción: sin credenciales.
+- Siguiente: reintentar FFyH y Monserrat; revisar en `cola_sin_motivo UNC` Música/Teatro y Psicología (nombres distintos en el registro); la decisión de nivelación de Laboratorio sigue pendiente.

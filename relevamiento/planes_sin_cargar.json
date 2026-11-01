@@ -3254,5 +3254,55 @@
    "http://estudiar.uncuyo.edu.ar/upload/ocs008020051.pdf"
   ],
   "revisado": "2026-11-01"
+ },
+ {
+   "universidad": "UNC",
+   "carrera": "Ingeniería Agronómica",
+   "carrera_id": "3ac1a8b3-5fc0-47ce-9ec7-13dc7814f3fd",
+   "motivo": "La FCA (agro.unc.edu.ar) responde con el desafío de bot de Anubis (\"Making sure you are not a bot\") en la página de carreras de grado: es bloqueo, no se evade. Carrera sin plan leído; reintentar solo si el sitio deja de pedir el desafío.",
+   "documentos": [
+     "https://agro.unc.edu.ar/estudios/carreras-de-grado/"
+   ],
+   "revisado": "2026-11-01"
+ },
+ {
+   "universidad": "UNC",
+   "carrera": "Ingeniería Zootecnista",
+   "carrera_id": "81e34ab6-b69d-4a44-98cc-687579e845b5",
+   "motivo": "La FCA (agro.unc.edu.ar) responde con el desafío de bot de Anubis (\"Making sure you are not a bot\") en la página de carreras de grado: es bloqueo, no se evade. Carrera sin plan leído; reintentar solo si el sitio deja de pedir el desafío.",
+   "documentos": [
+     "https://agro.unc.edu.ar/estudios/carreras-de-grado/"
+   ],
+   "revisado": "2026-11-01"
+ },
+ {
+   "universidad": "UNC",
+   "carrera": "Licenciatura Universitaria en Agroalimentos",
+   "carrera_id": "ea070c19-2ffb-43b2-90de-ca0c7326adfd",
+   "motivo": "La FCA (agro.unc.edu.ar) responde con el desafío de bot de Anubis (\"Making sure you are not a bot\") en la página de carreras de grado: es bloqueo, no se evade. Carrera sin plan leído; reintentar solo si el sitio deja de pedir el desafío.",
+   "documentos": [
+     "https://agro.unc.edu.ar/estudios/carreras-de-grado/"
+   ],
+   "revisado": "2026-11-01"
+ },
+ {
+   "universidad": "UNC",
+   "carrera": "Tecnicatura Universitaria en Agroalimentos",
+   "carrera_id": "1cbdb35a-680c-444f-a2b0-50ae6ca7593c",
+   "motivo": "La FCA (agro.unc.edu.ar) responde con el desafío de bot de Anubis (\"Making sure you are not a bot\") en la página de carreras de grado: es bloqueo, no se evade. Carrera sin plan leído; reintentar solo si el sitio deja de pedir el desafío.",
+   "documentos": [
+     "https://agro.unc.edu.ar/estudios/carreras-de-grado/"
+   ],
+   "revisado": "2026-11-01"
+ },
+ {
+   "universidad": "UNC",
+   "carrera": "Tecnicatura en Jardinería y Floricultura",
+   "carrera_id": "3e34ddbc-c275-4bd6-b26f-24dbc8078477",
+   "motivo": "La FCA (agro.unc.edu.ar) responde con el desafío de bot de Anubis (\"Making sure you are not a bot\") en la página de carreras de grado: es bloqueo, no se evade. Carrera sin plan leído; reintentar solo si el sitio deja de pedir el desafío.",
+   "documentos": [
+     "https://agro.unc.edu.ar/estudios/carreras-de-grado/"
+   ],
+   "revisado": "2026-11-01"
  }
 ]
