@@ -107,8 +107,8 @@ def _agregar(materias: list[tuple[str, int]], nombre: str, anio: int | None) -> 
     # Its term as UM writes it: "Procesamiento de Imágenes (s2)", "(un semestre)".
     nombre = re.sub(r"(?i)\s*\((?:s\d|un semestre|anual)\)$", "", nombre)
     nombre = re.sub(r"(?i)\s+(?:anual|cuatrimestral|\d\s*[°º]\s*c)$", "", nombre)
-    # (An acronym stays one: "TFG", "PPS".)
-    if nombre.isupper() and len(nombre) > 5:
+    # (An acronym stays one: "TFG", "PPS", "A.L.G.A" as UNSa writes its algebra.)
+    if nombre.isupper() and len(nombre) > 5 and not re.fullmatch(r"(?:[A-ZÁÉÍÓÚÑ]\.){2,}[A-ZÁÉÍÓÚÑ]?", nombre):
         from rumbo_scraper.parsers.guias_nacionales import con_tildes
 
         nombre = con_tildes(nombre)

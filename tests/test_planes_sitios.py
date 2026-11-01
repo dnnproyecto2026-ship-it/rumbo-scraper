@@ -26,6 +26,12 @@ class PlanPlanificacionPorAnio(unittest.TestCase):
 
 
 class PlanesSitios(unittest.TestCase):
+    def test_una_sigla_con_puntos_conserva_sus_mayusculas(self):
+        materias = []
+        p._agregar(materias, "A.L.G.A.", 1)
+        p._agregar(materias, "ALGEBRA Y GEOMETRIA ANALITICA", 1)
+        self.assertEqual(materias, [("A.L.G.A", 1), ("Álgebra y Geometría Analítica", 1)])
+
     def test_upc_un_acordeon_por_anio(self):
         html = """<div class="jet-accordion__item"><span class="jet-toggle__label-text">Primer Año</span>
         <div class="jet-toggle__content"><ul><li>Pedagogía</li><li>Optativa 1</li></ul></div></div>
