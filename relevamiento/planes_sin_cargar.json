@@ -1432,12 +1432,13 @@
  {
   "universidad": "UNR",
   "carrera": "Abogacía",
-  "carrera_id": "cceb6c9a-9a31-4da6-a7f0-3d74a8c9c678",
-  "motivo": "El plan enlazado (PLAN_2012-1.pdf, Res. CS 447/2011) es un escaneo sin texto con OCR ruidoso, y la misma página publica un plan de transición 2011-2015 (Res. CD 728/18): el plan 2012 puede no ser el vigente (bitácora 25).",
+  "carrera_id": "7715c8a7-add9-406f-a45d-966acaca3393",
+  "motivo": "El texto ordenado del plan (Res. CS 841/2018, 40 páginas) es un escaneado: el OCR lee los nombres de las materias pero la lista del CFC sale sin semestre (el cuadro de correlatividades usa códigos 16.N.k sin una columna de semestre legible). El Ciclo de Formación Especial (12.º semestre) son 12 orientaciones que elige el alumno: decidir cómo se registran. Plan 2012 (Res. CS 447/2011, PLAN_2012-1.pdf) también escaneado, sin revisar (bitácora 462).",
   "documentos": [
-   "https://www.fder.unr.edu.ar/secretaria-academica/carreras-de-grado/"
+   "https://www.fder.unr.edu.ar/wp-content/uploads/2019/02/RCS-841-18.pdf",
+   "https://www.fder.unr.edu.ar/wp-content/uploads/2021/03/PLAN_2012-1.pdf"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-11-01"
  },
  {
   "universidad": "UNR",
@@ -1452,8 +1453,8 @@
  {
   "universidad": "UNR",
   "carrera": "Medicina",
-  "carrera_id": "3f500804-8b95-4b9a-8faa-899c173a6bce",
-  "motivo": "El plan (Res. CS 158/2001, fcm.unr.edu.ar) es un mapa curricular por áreas y ciclos vitales, sin materias por año; además hay una resolución posterior (CS-31-24) sin revisar (bitácora 31).",
+  "carrera_id": "ff4995a0-aa80-4ddc-9eb5-b1bbb87372c6",
+  "motivo": "El plan (Res. CS 158/2001, fcm.unr.edu.ar) es un mapa curricular por áreas y ciclos vitales, sin materias por año (reconfirmado en la bitácora 462: módulos con dedicación en semanas y horas, sin lista por año); además hay una resolución posterior (CS-31-24) sin revisar (bitácora 31).",
   "documentos": [
    "https://fcm.unr.edu.ar/medicina-informacion/"
   ],
@@ -1732,12 +1733,12 @@
  {
   "universidad": "UNR",
   "carrera": "Corretaje Inmobiliario",
-  "carrera_id": "2d4ea6d6-ac31-4a00-adf9-2e12e71a675d",
-  "motivo": "La página de la facultad solo trae las fechas y pasos de ingreso; el plan de estudios no está publicado (solo el reglamento de cursado, CD 448/2023).",
+  "carrera_id": "d8992e37-738c-4372-bf64-728e3f91b72b",
+  "motivo": "El plan sí está publicado: Anexo de la Res. CS 151/2023 (fder.unr.edu.ar, página de carreras de grado), texto legible, 4 años, 42 asignaturas. No se carga porque 4 de ellas son espacios sin nombre en el documento (Asignatura Optativa 1, 2 y 3, \"debe elegir 1\", y Asignatura Electiva de otra carrera): el documento no enumera sus opciones. Cargar 38 nombres daría un plan que no coincide con sus 42. Decisión pendiente: cómo registrar esos espacios (bitácora 462).",
   "documentos": [
-   "https://www.fder.unr.edu.ar/portfolio-item/ingreso-2024-corretaje-inmobiliario/"
+   "https://www.fder.unr.edu.ar/wp-content/uploads/2023/11/Res.-CS-151-23-Creacion-y-Plan-de-Estudios.pdf"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-11-01"
  },
  {
   "universidad": "UNR",
@@ -2937,6 +2938,16 @@
   "motivo": "Plan 33.01 (Res. HCS 130/21): el cuadro trae un taller integrador con correlatividades \"30601+otra asignatura\", didácticas especiales alternativas (\"u\" 30611 y siguientes / 30630) y un taller abierto de área (4). Cargar el plan implicaría elegir por la institución. No se carga hasta tener una hoja con esa decisión.",
   "documentos": [
    "https://www.unlu.edu.ar/doc/carg-prof-adultos.pdf"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNR",
+  "carrera": "Profesorado en Arquitectura (plan 1999, Res. CS 112/99)",
+  "carrera_id": "",
+  "motivo": "El plan (Res. CS 112/99, copia textual de 2009) está en profesorados-de-grado de unr.edu.ar y es legible: 3 años, 5 asignaturas. Pero no hay carrera de Profesorado en Arquitectura en la base de UNR, así que no hay oferta a la que cargarlo. No se crea carrera: falta confirmar si la oferta sigue vigente. Bitácora 462.",
+  "documentos": [
+   "https://www.fapyd.unr.edu.ar/wp-content/uploads/2013/02/resoluci%C3%B3n-Profesorado-en-Arquitectura.pdf"
   ],
   "revisado": "2026-11-01"
  }
