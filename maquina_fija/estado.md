@@ -313,3 +313,6 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - UTN: fuera de la base del scraper (decisión de una persona, bitácora 418).
 - Siguiente: UNC (47 sin motivo). Revisar la bitácora por FFyH y Monserrat antes de escribir lectores.
 
+
+## Actualización ciclo 476 (2026-11-01)
+- UNC: Medicina sigue bloqueada (desafío Anubis en `fcm.unc.edu.ar`, bitácora 476). Tecnología FCM (instrumentación quirúrgica, laboratorio y hemoterapia) devuelve cuerpo vacío: caída, reintentar. Nada cargado; nada listo para cargar. Bitácora 476.

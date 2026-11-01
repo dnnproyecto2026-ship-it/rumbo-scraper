@@ -2858,3 +2858,13 @@
 - Tests al cierre: 1097, 1 falla ajena (la misma).
 - Nada escrito en datos. Nada listo para cargar. Producción: sin credenciales.
 - Siguiente: UNC (47 sin motivo registrado: FFyH, Monserrat, Agronomía, FCM, FAUD, Artes, FCEFyN, Psicología, Comunicación). Antes de escribir un lector, revisar en la bitácora si ya hay motivo con otro formato (FFyH y Monserrat se registraron en la bitácora 9 y 17). Después, la cola de `cola_sin_motivo` por universidad.
+
+## 2026-11-01 (476) — UNC: Medicina bloqueada (Anubis) confirmada; sin trabajo nuevo
+
+- Arranque: sin `PARAR`; `ps` sin otro operador. Tests: 1097, 1 falla ajena (UCASAL, `test_nombres_partidos_en_varias_lineas_y_correlativas_a_la_derecha`), no tocada.
+- `cola_sin_motivo UNC`: 47 carreras sin plan ni motivo por nombre (cota superior: "Licenciatura en Enfermería" y otras están registradas con otro nombre).
+- UNC Medicina (`fcm.unc.edu.ar/carrera-de-medicina/`): el visitante del repo recibe el desafío Anubis ("Making sure you're not a bot"). Es bloqueo: no se evade. Ya estaba anotado en `estado.md` para las FCM de UNC.
+- UNC Tecnología FCM (instrumentación quirúrgica, laboratorio y hemoterapia): el visitante devuelve cuerpo vacío. Se trata como caída: se reintenta otro día.
+- Enfermería, EKyF, Fonoaudiología y Nutrición (FCM) responden bien; sus carreras ya tienen plan o motivo registrado.
+- Nada escrito en datos. Nada listo para cargar. Producción: sin credenciales.
+- Siguiente: reintentar Tecnología FCM; revisar en `cola_sin_motivo` si las carreras de Música y Teatro de UNC (`sin_plan_publicado` en el sondeo) tienen motivo con otro nombre; después FFyH cuando responda.
