@@ -2659,3 +2659,11 @@
 - Código: 1 commit local (`a7c9e744`: lector, registro y prueba). Push no hecho (sin GitHub).
 - Producción: nada cargado. Sin credenciales. Listo para cargar: UNC, lote de 1 (Nutrición).
 - Siguiente: UNC `plan_en_otra_pagina` de Enfermería (PDF del plan 2018) y de Fono/Tecnología; `pdf_con_texto` de Derecho (Notariado 2001 y Prof. Cs. Jurídicas).
+
+## 2026-11-01 (460) — UNC: vista previa sin planes nuevos (0 leídos); Derecho UNC pendiente, sin cambios de datos
+
+- Arranque: sin `PARAR` ni otro operador. Tests: 1077 corridos; 1 falla ajena (UCASAL "Currículum", ya en HEAD), no tocada.
+- Elegida UNC (Córdoba, prioridad, con filas abiertas). `planes_documentos UNC` (vista previa): 0 planes, 0 materias a cargar. Tardó más de 10 min por red y terminó sin salida útil más allá de ese conteo.
+- Pendiente, sin lector: Derecho UNC Notariado (digesto 2001, `pdf_con_texto`) y Prof. en Cs. Jurídicas (`pdf_con_texto`). El PDF no está en caché del repo; no lo leí ni escribí datos a partir de él. Próximo paso: leerlo con el visitante del repo, escribir lector o hoja para `planes_manuales` con verificación literal.
+- Otras filas UNC abiertas (sin cambios): enfermería FCM (PDF 2018, sin lista en la página), fono y tecnología (`plan_en_otra_pagina`), artes (Visuales, Dirección Coral), fcefyn Prof. Cs. Biológicas.
+- Sin código nuevo, sin base modificada, nada listo para cargar. Producción: sin credenciales, nada cargado.
