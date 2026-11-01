@@ -2514,3 +2514,12 @@
 - UPE (4 PDFs, `2026/07/Plan-Estudio-*.pdf`): 0. Pendiente de revisar a mano el formato.
 - Sin cambios en código ni en `sondeo_universidades.csv`. Nada nuevo listo para cargar.
 - Siguiente: UNDelta y UPE a mano (`pdftotext -layout`); UNDAV Enfermería (código 20); UNC FCQ Química (anexo); UCH con OCR.
+
+## 2026-11-01 (448) — UNDAV Enfermería (29680) registrada sin plan: 3 nombres cruzan el pie de página; nada cargado
+- Tests: 1062 corridos, 1 falla ajena (UCASAL "Currículum", por `data/vocabulario_materias.txt` sin commitear). Sin tocar.
+- Fuente: `http://undav.edu.ar/general/recursos/adjuntos/29680.pdf` (el enlace relativo de `index.php?idcateg=66`; el caché `a27b303229583a7cf55c6e9e336be34a.pdf` coincide por md5). Carrera `019866b9-…` (Licenciatura en Enfermería, 4 años en la base; el documento dice "Total de Horas de la Carrera en Cinco Años", 10 cuatrimestres, 320 créditos).
+- `plan_por_codigo` no lo lee: pdfplumber no entrega la fila del código 20 en ninguna tabla (queda en el pie de la página 5, con "LICENCIATURA EN ENFERMERÍA" entre sus dos partes del nombre).
+- Hoja `data/planes_manuales_undav_enfermeria.csv` (59 obligatorias, optativas fuera; año = ceil(cuatrimestre/2)), `planes_manuales` en vista previa: 56 nombres literales; 3 no figuran porque el texto del PDF los parte con el pie de página y la fila de números: "Enfermería del Adulto y adulto mayor" (código 20), "Organización y Gestión de Servicios de Enfermería" (35) y "Enfermería y Prácticas Comunitaria" (51). Confirmado con `pdftotext -raw`. Rechazada, no se aplicó. Un plan con 3 materias que no se pueden comprobar literal no se carga.
+- INCIDENTE: `planes_manuales` reescribe `data/planes_manuales_resultado.csv` entero con las filas de la hoja que corre. Mi vista previa lo pisó y se perdió el estado sin commitear que tenía (de una corrida anterior, no mía; no lo puedo recuperar desde git). Lo dejé como HEAD + la fila de esta hoja, sin `git checkout`. Los veredictos sin commitear de antes hay que regenerarlos re-corriendo sus hojas. Antes de correr `planes_manuales` otra vez, hacer una copia de `data/planes_manuales_resultado.csv`.
+- Para la Mac: la base tiene 4 años para esta carrera y el documento dice 5. Confirmar antes de cualquier carga.
+- Siguiente: lector o regla para nombres partidos por el pie de página (tomar el texto sin el pie, siempre que el nombre quede literal); UNC FCQ Química (anexo); UCH con OCR; UNT filo Letras/Inglés (lector por título).

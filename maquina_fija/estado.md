@@ -168,3 +168,8 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - UNT filo Letras e Inglés: plan por año en la página, pero el ciclo superior se reparte por título y por orientación con electivas por grupo. Pendiente de lector por título o de los folletos PDF.
 - UNCuyo: sigue caída (cuarta vez). Reintentar otro día.
 - Siguiente: UNT csnat; UNL y UGD `plan_en_otra_pagina`; UNC FCQ Química (anexo); UNDAV Enfermería (código 20).
+
+## Actualización ciclo 448 (2026-11-01)
+- UNDAV Licenciatura en Enfermería (29680): NO cargada. Tres nombres (códigos 20, 35 y 51) cruzan el pie de página del PDF y el verificador literal los rechaza (bitácora 448). Hoja en `data/planes_manuales_undav_enfermeria.csv`. Nada listo para cargar.
+- AVISO: `planes_manuales` reescribe `data/planes_manuales_resultado.csv` entero. En el ciclo 448 pisó su estado sin commitear (no recuperable). Antes de cada vista previa, copiar ese archivo.
+- Siguiente: regla para nombres partidos por el pie de página en `planes_manuales` o un lector; UNC FCQ Química (anexo); UCH con OCR; UNT filo Letras/Inglés (lector por título).
