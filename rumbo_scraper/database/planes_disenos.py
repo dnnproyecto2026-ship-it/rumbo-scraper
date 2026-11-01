@@ -205,10 +205,10 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
         "Profesorado de Educación Primaria": (
             "https://isjem-sgo.infd.edu.ar/sitio/wp-content/uploads/2020/04/"
             "ESTRUCTURA-CURRICULAR-PARA-EL-PROFESORADO-DE-EDUCACI%C3%93N-PRIMARIA.pdf",
-            planes_sitios.plan_tablas_por_anio),
+            planes_sitios.plan_tablas_pdf_por_anio),
         "Profesorado de Educación Inicial": (
             "https://ensbelgrano-sgo.infd.edu.ar/sitio/wp-content/uploads/sitio/2015-DISEN_O_Educacion_Inicial_v1.pdf",
-            planes_sitios.plan_tablas_por_anio),
+            planes_sitios.plan_tablas_pdf_por_anio),
     },
     # Corrientes' Primaria, its structure as the ISFD "Ernesto Sábato" publishes it.
     "Corrientes": {

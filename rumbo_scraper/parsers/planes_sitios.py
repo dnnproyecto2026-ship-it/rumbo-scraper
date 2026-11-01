@@ -2401,11 +2401,11 @@ def _filas_con_codigo(texto_con_columnas: str, anio_de: Any, corte: re.Pattern, 
     return desde_el_primero(materias)
 
 
-_ANIO_DE_TABLA = re.compile(r"(?i)^\s*(primer|segundo|tercer|cuarto|quinto|sexto)\s+año\b")
+_ANIO_DE_TABLA_PDF = re.compile(r"(?i)^\s*(primer|segundo|tercer|cuarto|quinto|sexto)\s+año\b")
 _COLUMNA_DE_UNIDADES = re.compile(r"(?i)^(unidades?|espacios?)\s+curricular(es)?$|^asignaturas?$")
 
 
-def plan_tablas_por_anio(ruta: str) -> list[tuple[str, int]]:
+def plan_tablas_pdf_por_anio(ruta: str) -> list[tuple[str, int]]:
     """A design laid out as a table per year (``pdfplumber``), the year in
     its first row ("PRIMER AÑO (1056 horas cátedras – 704 horas reloj)") and
     a column of its units ("UNIDADES CURRICULARES"; Santiago del Estero's
@@ -2419,7 +2419,7 @@ def plan_tablas_por_anio(ruta: str) -> list[tuple[str, int]]:
             for tabla in pagina.extract_tables():
                 filas = [[" ".join((c or "").split()) for c in fila] for fila in tabla]
                 anio = next((_ORDINALES[m.group(1).lower()] for fila in filas[:1] for c in fila
-                             if (m := _ANIO_DE_TABLA.match(c))), None)
+                             if (m := _ANIO_DE_TABLA_PDF.match(c))), None)
                 columna = next(((i, j) for i, fila in enumerate(filas[:4]) for j, c in enumerate(fila)
                                 if _COLUMNA_DE_UNIDADES.match(c)), None)
                 if not anio or not columna:
@@ -2431,7 +2431,7 @@ def plan_tablas_por_anio(ruta: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
-plan_tablas_por_anio.ruta = True  # type: ignore[attr-defined]
+plan_tablas_pdf_por_anio.ruta = True  # type: ignore[attr-defined]
 
 
 _ANIO_UHIBA = re.compile(r"(?i)^\s+(primer|segundo|tercer|cuarto|quinto|sexto)\s+año\s*$")

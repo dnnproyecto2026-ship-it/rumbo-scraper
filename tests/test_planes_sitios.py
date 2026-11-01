@@ -1348,3 +1348,12 @@ class PlanUcseNombreEnDosRenglones(unittest.TestCase):
         self.assertEqual(p.plan_ucse(self.TEXTO), [
             ("Semiótica", 1), ("Antropología filosófica y cultural", 1),
             ("Pensamiento político, económico y social contemporáneo", 2), ("Radio", 2)])
+
+
+class PlanTablasPdfPorAnio(unittest.TestCase):
+    def test_el_lector_del_pdf_no_se_pisa_con_el_de_paginas(self):
+        # Both read "tables per year"; the PDF's takes a path, the page's an
+        # HTML text. A later definition of the same name once hid the PDF's
+        # (Santiago del Estero's designs read 0 units).
+        self.assertTrue(getattr(p.plan_tablas_pdf_por_anio, "ruta", False))
+        self.assertFalse(getattr(p.plan_tablas_por_anio, "ruta", False))

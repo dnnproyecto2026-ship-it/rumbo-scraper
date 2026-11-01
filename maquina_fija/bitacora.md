@@ -2341,3 +2341,9 @@
 ## 2026-11-01 (421) — UNLPam, UNT: vista previa da 0, nada escrito en datos
 - `planes_documentos UNLPam` y `planes_documentos UNT` (vista previa): 0 planes. UNLPam ya tiene lectores de Ingeniería y Veterinaria (`plan_ing_unlpam`, `plan_vet_unlpam`) y sus planes cargados; las filas del sondeo son stale. Los `pdf_escaneado` (Económicas, Derecho UNT) solo van por `planes_manuales` con chequeo literal.
 - Siguiente: UADER `js` sin Drive; UNT `plan_en_pagina` (filo, csnat) con lector nuevo si la página trae el plan limpio.
+
+## 2026-11-01 (422) — Diseños de Santiago del Estero: arreglado el lector `plan_tablas_pdf_por_anio`
+- `plan_tablas_por_anio` (lector del PDF de tablas por año) estaba pisado por otras dos definiciones del mismo nombre (lectores de páginas HTML) en `planes_sitios.py`, y `_ANIO_DE_TABLA` también: los diseños de Primaria e Inicial de Santiago del Estero leían 0 materias. Renombrado a `plan_tablas_pdf_por_anio` (y `_ANIO_DE_TABLA_PDF`), registrado así en `DISENOS`; prueba contra la colisión. Tests 1051 OK.
+- `planes_disenos` (vista previa): Primaria 35 materias (4 años), Inicial 36 (4 años); "0 institutos" porque la base del scraper no tiene el padrón de institutos. Listo para correr `planes_disenos --apply` donde esté la base con institutos (Mac). Cotejo literal contra el PDF lo hace el verificador al cargar.
+- También: `planes_documentos UNLZ,UNSa,UNSJ,UNER,UNMdP` (vista previa) da 0; `lectores_candidatos.csv` es stale para esas.
+- Siguiente: `disenos_a_buscar.csv` (sin diseño registrado, mayor cantidad: Buenos Aires Tiempo Libre y Recreación, Acompañamiento Terapéutico); posgrados `completar_posgrados`.
