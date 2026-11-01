@@ -3304,5 +3304,115 @@
      "https://agro.unc.edu.ar/estudios/carreras-de-grado/"
    ],
    "revisado": "2026-11-01"
- }
+ },
+{
+  "universidad": "UNSJ",
+  "carrera": "Bioingeniería",
+  "carrera_id": "163fceca-8cfd-4b13-ad88-2f88bfbade72",
+  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "documentos": [
+    "https://www.fi.unsj.edu.ar/carreras/carrera/26",
+    "Plan de Estudios 2025 - Bioingeniería.pdf (51 págs.)"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNSJ",
+  "carrera": "Ingeniería Agronómica",
+  "carrera_id": "2f37651a-739d-432c-9f7e-da828ba22527",
+  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "documentos": [
+    "https://www.fi.unsj.edu.ar/carreras/carrera/25",
+    "Plan de Estudios 2007 - Ingeniería Agronómica.pdf (31 págs.)"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNSJ",
+  "carrera": "Ingeniería Civil",
+  "carrera_id": "29a86972-7e65-467e-a7fb-b7880837295e",
+  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "documentos": [
+    "https://www.fi.unsj.edu.ar/carreras/carrera/29",
+    "Plan de Estudios 2025 - Ingeniería Civil.pdf (42 págs.)"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNSJ",
+  "carrera": "Ingeniería Electromecánica",
+  "carrera_id": "4e61c1c9-56ff-4956-95a3-b9c94240a27a",
+  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "documentos": [
+    "https://www.fi.unsj.edu.ar/carreras/carrera/31",
+    "Plan de Estudios 2025 - Ingeniería Electromecánica.pdf (26 págs.)"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNSJ",
+  "carrera": "Ingeniería Electrónica",
+  "carrera_id": "ae8bae67-1055-479a-a863-022752e03c4e",
+  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "documentos": [
+    "https://www.fi.unsj.edu.ar/carreras/carrera/30",
+    "Plan de Estudios 2023 - Ingeniería Electrónica.pdf (57 págs.)"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNSJ",
+  "carrera": "Ingeniería Industrial",
+  "carrera_id": "6ce28b61-fd0b-4de5-8920-a121ec17f671",
+  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "documentos": [
+    "https://www.fi.unsj.edu.ar/carreras/carrera/32",
+    "Plan de Estudios 2025 - Ingeniería Industrial.pdf (26 págs.)"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNSJ",
+  "carrera": "Ingeniería de Minas",
+  "carrera_id": "2c5a4318-936f-4784-ae40-5e9dd9c3d690",
+  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "documentos": [
+    "https://www.fi.unsj.edu.ar/carreras/carrera/35",
+    "Plan de Estudios 2024 - Ingeniería de Minas.pdf (18 págs.)"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNSJ",
+  "carrera": "Ingeniería en Agrimensura",
+  "carrera_id": "d1a0a44a-ebb4-4fdf-b33b-107ec2708987",
+  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "documentos": [
+    "https://www.fi.unsj.edu.ar/carreras/carrera/24",
+    "Plan de Estudios 2004 - Ingeniería en Agrimensura.pdf (19 págs.)"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNSJ",
+  "carrera": "Ingeniería en Alimentos",
+  "carrera_id": "19d1e71d-e698-41f9-96c4-9a1a429f564c",
+  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "documentos": [
+    "https://www.fi.unsj.edu.ar/carreras/carrera/27",
+    "Plan de Estudios 2024 - Ingeniería en Alimentos.pdf (26 págs.)"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNSJ",
+  "carrera": "Ingeniería en Energía Eléctrica",
+  "carrera_id": "62a2a5e2-a5e0-4e4b-8a52-eebe7048a28d",
+  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "documentos": [
+    "https://www.fi.unsj.edu.ar/carreras/carrera/28",
+    "Plan de Estudio 2024 - Ingeniería en Energía Eléctrica.pdf (29 págs.)"
+  ],
+  "revisado": "2026-11-01"
+}
 ]

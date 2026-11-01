@@ -2885,3 +2885,14 @@
 - `agro.unc.edu.ar/estudios/carreras-de-grado/` con el visitante del repo devuelve el desafío Anubis ("Making sure you are not a bot"). Es bloqueo: no se evade (no se probaron otras URLs del mismo host). Las 5 carreras quedan en `relevamiento/planes_sin_cargar.json` con el motivo y la fecha de revisión; el `carrera_id` sale de la base del scraper.
 - Nada escrito en la base ni en `data/`. Nada listo para cargar. Producción: sin credenciales.
 - Siguiente: reintentar FFyH y Monserrat; revisar en `cola_sin_motivo UNC` Música/Teatro y Psicología (nombres distintos en el registro); la decisión de nivelación de Laboratorio sigue pendiente.
+
+## 2026-11-01 (479) — UNSJ Facultad de Ingeniería: 10 planes escaneados registrados; nada cargado
+
+- Arranque: sin `PARAR`; `ps` sin otro operador. Tests: 1097, 1 falla ajena (UCASAL, "Currículum"), no tocada.
+- `cola_sin_motivo UNSJ`: 48 carreras sin plan ni motivo; el sondeo solo tiene 20 filas de UNSJ y no cubre las de Ingeniería.
+- Las 14 carreras de la Facultad de Ingeniería (`fi.unsj.edu.ar/carreras/carrera/N`, enlazadas desde la guía de `unsj.edu.ar/facultades/facultadingenieria`) tienen su plan como PDF enlazado desde la página de la carrera. Relevado con el visitante del repo (solo lectura; los PDF se bajaron a `/tmp`, nada en el repo):
+  - Escaneados, sin capa de texto (pdftotext vacío; HP Scan): Bioingeniería (51 págs.), Ing. Agronómica 2007 (31), Ing. Civil 2025 (42), Ing. de Minas 2024 (18), Ing. en Energía Eléctrica 2024 (29), Ing. Electromecánica 2025 (26), Ing. Electrónica 2023 (57), Ing. en Agrimensura 2004 (19), Ing. en Alimentos 2024 (26), Ing. Industrial 2025 (26). Ningún lector del repo los toma; solo cabe `planes_manuales` con dos personas. Registradas en `relevamiento/planes_sin_cargar.json` como bloqueadas por ese motivo (10 entradas, `revisado` 2026-11-01).
+  - Con capa de texto, sin cargar: Ing. Química (ORD 34/23-CS, 35 págs.; el texto tiene mayúsculas y caracteres rotos, hace falta un lector propio y chequeo literal), Ing. Mecánica (2 págs., no revisado en detalle) e Ing. en Metalurgia Extractiva (2 págs. + 1 pág. de resumen, no revisado).
+- Sitio con el que se trabajó: el visitante del repo recibe 200 en todas las páginas de la Facultad; ningún bloqueo.
+- Nada escrito en la base ni en `data/`. Nada listo para cargar. Producción: sin credenciales.
+- Siguiente: lector para Ing. Química (texto de la ordenanza) o revisar Mecánica y Metalurgia; después Exactas (`exactas.unsj.edu.ar`), FFHA (`ffha.unsj.edu.ar`), FACSO y EUCS (las 38 carreras que quedan en `cola_sin_motivo UNSJ`).
