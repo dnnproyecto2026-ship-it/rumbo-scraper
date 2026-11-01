@@ -2449,3 +2449,9 @@
 ## 2026-11-01 (439) — UNLPam: 2 planes cargados (Ing. Mecatrónica 42, Analista Programador 22)
 - Tests OK (1057). `planes_documentos UNLPam` (vista previa) dio 2 planes con los lectores existentes (el ciclo 421 había dado 0; la página cambió o la base se resembró). `--apply` cargó 64 materias; `verificar_catalogo UNLPam`: las 2 `no_lo_dice` son de Lic. en Matemática e Hist. (ya existentes), no de los planes nuevos. Exportación con `Archivo:`. Listo para cargar a producción (UNLPam, lote de 1).
 - Siguiente: UNLPam Salud (Medicina, Enfermería) `plan_en_otra_pagina`; UNDAV, Misiones Administración.
+
+## 2026-11-01 (440) — Vista previa de `planes_documentos` sobre 10 universidades: 0 planes, nada escrito en datos
+- UNLPam, UNNE, UDE, UNT, UDA, UDC, UCongreso y UMendoza: `Planes: 0`. UNR, UNaM y UNRC no terminaron dentro del tope de 300 s por universidad (sin salida); reintentar de a una con más tiempo.
+- Tests: 1056 OK, 1 falla ajena (`test_planes_sitios.PlanUcasalCorrelatividades`: "Curriculum" vs "Currículum"; depende de `data/vocabulario_materias.txt`, sin commitear y no mío). No se tocó.
+- Sin cambios de código ni de datos; nada que exportar ni cargar.
+- Siguiente: UNR/UNaM/UNRC una por una con tiempo largo; UCH y UNC `pdf_con_texto`; Instrumentación Quirúrgica PBA.
