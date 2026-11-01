@@ -2419,3 +2419,9 @@
 - Lector: nombres de la tabla "Organización curricular por campos de formación", año de los descriptores ("PRIMER AÑO" → "N. Nombre"). 26 materias en 3 años (11/9/6), igual que la grilla 5.2 del documento; los 26 nombres salen literalmente de la tabla del documento.
 - Nada escrito en datos (el padrón de institutos no está en esta máquina). Listo para `planes_disenos --apply` en la Mac.
 - Siguiente: Mendoza Higiene y Seguridad (9), Enología (9), Enfermería (8) con el mismo tipo de anexo del Boletín Oficial; Lengua/Matemática 2025.
+
+## 2026-11-01 (435) — Mendoza Higiene y Seguridad (9) y Enfermería (8): sin plan que corresponda a la oferta, nada escrito en datos
+- Tests OK (1056). Higiene: el diseño 2026 hallado (Res. DGE 393/26, anexo en iesvu.edu.ar) es de la "Tecnicatura Superior en Higiene, Seguridad y Ambiente" (2,5 años, otro nombre y título); `plan_campos_y_descriptores` da 0 y no se puede afirmar que sea el plan de las 9 ofertas "Higiene y Seguridad en el Trabajo" (plan 2012). No se registra.
+- Enfermería: lo publicado en Mendoza (Res. 6679/24) es "Enfermero/a Profesional", otra carrera que la Tecnicatura. No se registra. Enología: sin buscar todavía.
+- Sin cambios de código ni de datos; nada que exportar ni cargar.
+- Siguiente: Enología (9) Mendoza; Instrumentación Quirúrgica PBA (lector de "Módulo:" por año); universidades `pdf_con_texto` de `sondeo_universidades.csv`.
