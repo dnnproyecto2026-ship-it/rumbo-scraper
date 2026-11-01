@@ -2694,3 +2694,14 @@
 - Registro: `relevamiento/planes_sin_cargar.json` (298 entradas, JSON válido): 3 entradas nuevas o corregidas (Abogacía, Corretaje, Medicina por id). Las de UNR de este ciclo tienen ids actuales de la base reconstruida; las de antes tenían ids de la base anterior y varias quedan así.
 - Sin código nuevo, sin lectores nuevos, base sin cambios. Nada listo para cargar. Producción: sin credenciales, nada cargado.
 - Siguiente: UNR Notariado (PDF no cacheado, digesto 2001 de Derecho) y Fonoaudiología (escaneado, ciclo 455); luego UNC enfermería FCM (PDF 2018 sin lista en la página) y UNDelta/UPE a mano.
+
+## 2026-11-01 (463) — UNC (Córdoba, prioridad): Enfermería FCM (`plan_en_otra_pagina`) revisada; no se carga, registrada con motivo
+
+- Arranque: sin `PARAR` ni otro operador (`ps` vacío). Tests: 1 falla ajena (UCASAL "Currículum", ya en HEAD), no tocada. `planes_documentos UNC` (vista previa): 0 planes; nada escrito en la base.
+- Enfermería (`enfermeria.fcm.unc.edu.ar/plan-de-estudios-18/`): la página no tiene la lista del plan; los PDF son de Drive (descargados con el mismo criterio que `planes_documentos`, a la caché `data/planes_documentos/`, no versionada).
+  - RHCD 785/2018 (plan vigente según la página): sin texto, imagen.
+  - RHCD 995/2023 "Adecuaciones y Texto Ordenado" del plan 2018: texto legible, pero el anexo embebido se titula "PROPUESTA de REFORMA CURRICULAR", mezcla primer y segundo ciclo y las dos modalidades. No hay un documento que cotejar contra el plan vigente. No se carga.
+- Registro: `relevamiento/planes_sin_cargar.json` (+1 entrada, carrera_id de la base actual, 12 líneas nuevas; JSON válido).
+- Corrección de la bitácora 462: Notariado y Prof. Cs. Jurídicas son de UNC (`derecho.unc.edu.ar`), no de UNR.
+- Sin lectores nuevos ni cambios en la base. Nada listo para cargar. Producción: sin credenciales, nada cargado.
+- Siguiente: UNC Derecho Notariado (digesto 2001, PDF de texto) y Prof. Cs. Jurídicas; luego UNC Fonoaudiología (`fono.fcm.unc.edu.ar`) y Tecnología (`plan_en_otra_pagina`); UNDelta/UPE a mano.

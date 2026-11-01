@@ -2950,5 +2950,17 @@
    "https://www.fapyd.unr.edu.ar/wp-content/uploads/2013/02/resoluci%C3%B3n-Profesorado-en-Arquitectura.pdf"
   ],
   "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Enfermería (Plan 2018, presencial y a distancia)",
+  "carrera_id": "e1fc731a-33a1-4c23-8cf8-412750f76dad",
+  "motivo": "La página del plan (enfermeria.fcm.unc.edu.ar/plan-de-estudios-18/) no tiene la lista; los PDF están en Drive. El Res. HCD 785/2018 (plan vigente según la página) es imagen sin texto. El Anexo del Texto Ordenado (RHCD 995/2023, adecuaciones del plan 2018) sí tiene texto, pero se titula 'Propuesta de reforma curricular', mezcla primer y segundo ciclo y las dos modalidades (presencial y a distancia) en un mismo texto. No hay forma de cotejar el plan vigente contra un solo documento: no se carga. Bitácora 463.",
+  "documentos": [
+   "https://enfermeria.fcm.unc.edu.ar/plan-de-estudios-18/",
+   "https://drive.google.com/file/d/1iBLJyohxKwKsL1QqVN7aVUeyEgYRvD7A/view?usp=drive_link",
+   "https://drive.google.com/file/d/1byeSykGRl45qQH0qkgzLcajPRgYSatMO/view?usp=drive_link"
+  ],
+  "revisado": "2026-11-01"
  }
 ]

@@ -244,3 +244,9 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - Corretaje Inmobiliario (Res. CS 151/2023, texto legible, 42 asignaturas): 4 espacios optativos/electivos sin nombre en el documento. No se carga; registro corregido (antes decía "plan no publicado").
 - Tests: 1077 corridos; 1 falla ajena (UCASAL "Currículum"), no tocada.
 - Siguiente: UNR Notariado (PDF del digesto 2001, no cacheado) y Fonoaudiología (escaneado); luego UNC enfermería FCM y UNDelta/UPE a mano. Decidir con una persona cómo se registran los espacios optativos sin nombre (Corretaje, Abogacía CFE).
+
+## Actualización ciclo 463 (2026-11-01)
+- UNC (Córdoba): Licenciatura en Enfermería FCM (`plan_en_otra_pagina`). Los PDF del plan están en Drive; el plan vigente (RHCD 785/2018) es imagen. El texto ordenado (RHCD 995/2023) se titula "Propuesta de reforma" y mezcla ciclos y modalidades. No se carga; registrada en `planes_sin_cargar.json` (bitácora 463).
+- Corrección: Notariado y Prof. Cs. Jurídicas (bitácora 462, "UNR") son de UNC (`derecho.unc.edu.ar`).
+- Tests: 1 falla ajena (UCASAL "Currículum"), no tocada.
+- Siguiente: UNC Derecho Notariado y Prof. Cs. Jurídicas (PDF de texto); luego UNC Fonoaudiología y Tecnología; UNDelta/UPE a mano.
