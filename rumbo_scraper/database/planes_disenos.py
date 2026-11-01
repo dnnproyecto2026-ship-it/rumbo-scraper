@@ -237,6 +237,10 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
             "https://ens9001-infd.mendoza.edu.ar/sitio/wp-content/uploads/2025/03/"
             "Profesorado-de-Educacion-Secundaria-en-HISTORIA-PLAN-2025.pdf",
             planes_sitios.plan_denominacion_ubicacion),
+        _SECUNDARIA + "Geografía": (
+            "https://ens9001-infd.mendoza.edu.ar/sitio/wp-content/uploads/2025/03/"
+            "Profesorado-de-Educacion-Secundaria-en-GEOGRAFIA-PLAN-2025.pdf",
+            planes_sitios.plan_denominacion_ubicacion),
     },
     # Córdoba's (the ones in force), as its Dirección General de Educación
     # Superior publishes them on its INFoD site, linked from its own.

@@ -572,6 +572,8 @@ Denominación: 9. Epistemología de las Ciencias Sociales
  Ubicación en el diseño curricular: segundo año
 Denominación: 10. Historia Argentina I
  Localización en el diseño curricular: Segundo año
+Denominación: 12. GEOGRAFÍA FÍSICA II
+Ubicación en el mapa curricular: segundo año
 Denominación: 11. Sin ubicación
 Régimen de cursado: anual
 """
@@ -579,7 +581,8 @@ Régimen de cursado: anual
             ("Historia Universal I", 1),
             ("Procesos demográficos en el tiempo y en espacio", 1),
             ("Epistemología de las Ciencias Sociales", 2),
-            ("Historia Argentina I", 2)])
+            ("Historia Argentina I", 2),
+            ("Geografía física II", 2)])
 
 
 class PlanCordoba(unittest.TestCase):

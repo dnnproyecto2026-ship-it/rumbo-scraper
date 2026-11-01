@@ -3674,6 +3674,8 @@ def plan_denominacion_ubicacion(texto: str) -> list[tuple[str, int]]:
             continue
         if sum(c.isupper() for c in letras) >= 0.8 * len(letras):
             nombre = nombre[:1] + nombre[1:].lower()
+            # A lowered numeral ("Geografía física ii") is still a numeral.
+            nombre = re.sub(r"(?<=\s)(?:i{1,3}|iv|v)$", lambda m: m.group().upper(), nombre)
         materias.append((nombre, _ANIO_INDICE[ano.group(1).lower()]))
     vistas: set[str] = set()
     unicas = []

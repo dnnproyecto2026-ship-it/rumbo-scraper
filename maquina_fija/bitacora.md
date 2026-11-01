@@ -2387,3 +2387,8 @@
 - No se escribió en datos: la base del scraper no tiene el padrón de institutos (0 destinos). Listo para correr `planes_disenos --apply` en la Mac, donde están los institutos.
 - Nota: `disenos_a_buscar.csv` marca Mendoza Inicial como "no" pero ya está registrado. Otros profesorados de Mendoza 2025 (Lengua, Matemática, Geografía, Ed. Física) usan el mismo formato: ubicar su PDF y registrarlo con este lector.
 - Siguiente: URLs de Mendoza Lengua y Matemática 2025 (mendoza.edu.ar/disenos-curriculares); lector de grilla por año para Psicopedagogía y Trabajo Social (PBA).
+
+## 2026-11-01 (430) — Mendoza Profesorado de Educación Secundaria en Geografía (plan 2025): registrado con `plan_denominacion_ubicacion`
+- Tests OK (1052). Índice de diseños del ENS 9001 (`/sitio/curriculas/`): Geografía y Biología tienen plan 2025; Lengua solo 2012 y 2023; Matemática no figura. El lector da 40 materias en 4 años (7/10/12/11) para Geografía 2025, igual que las "Denominación: N." del documento (41 con una unidad de formación complementaria fuera del plan). Registrado en `DISENOS["Mendoza"]`. Ajuste: los números romanos en minúscula ("física ii") vuelven a mayúscula; prueba ampliada.
+- Biología 2025 y Lengua 2023: el lector da 0 (otro formato), sin registrar. Nada escrito en datos (el padrón de institutos no está en esta máquina): listo para `planes_disenos --apply` en la Mac.
+- Siguiente: lector para Biología 2025 / Lengua 2023 de Mendoza (formato distinto); lector de grilla por año para Psicopedagogía y Trabajo Social (PBA).
