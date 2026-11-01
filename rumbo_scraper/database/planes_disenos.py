@@ -244,6 +244,11 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
         "Tecnicatura Superior en Administración de Empresas": (
             "https://boe.mendoza.gov.ar/default/public/publico/verpdf/7e81ae38cdf0ca340f5cbd1a0c6b3450da221ab459/anexo",
             planes_sitios.plan_campos_y_descriptores),
+        # Res. DGE 6286/25, its Anexo, as the IES 9-029 publishes it.
+        "Tecnicatura Superior en Enología e Industrias Frutihortícolas": (
+            "https://www.ies9029.edu.ar/wp-content/uploads/"
+            "2025-RES-06286-Tecnicatura-Superior-en-Enologia-e-Industrias-Frutihorticolas.pdf",
+            planes_sitios.plan_descriptores_en_mayusculas),
         # The 2025 update (Res. DGE 2025), as the ENS 9001 publishes it.
         _SECUNDARIA + "Historia": (
             "https://ens9001-infd.mendoza.edu.ar/sitio/wp-content/uploads/2025/03/"

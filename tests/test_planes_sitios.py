@@ -626,6 +626,29 @@ Contabilidad                                   Módulo   120           80
         self.assertEqual(p.plan_campos_y_descriptores(texto), [])
 
 
+class PlanDescriptoresEnMayusculas(unittest.TestCase):
+    def test_nombres_de_los_titulos_numerados_por_anio(self):
+        texto = """
+Primer año
+ 1 Química General e   Asignatura   3   45
+PRIMER AÑO
+
+   1. QUÍMICA GENERAL E INORGÁNICA
+Materia. Sistemas materiales.
+   2. ANÁLISIS SENSORIAL I
+SEGUNDO AÑO
+   3. ANÁLISIS SENSORIAL II
+   5. TITULO FUERA DE ORDEN
+   4. QUÍMICA, FÍSICA
+RÉGIMEN DE CORRELATIVIDADES
+TERCER AÑO
+   5. NO ENTRA
+"""
+        self.assertEqual(p.plan_descriptores_en_mayusculas(texto), [
+            ("Química general e inorgánica", 1), ("Análisis sensorial I", 1),
+            ("Análisis sensorial II", 2), ("Química, física", 2)])
+
+
 class PlanCordoba(unittest.TestCase):
     TEXTO = """
                     PROFESORADO DE EDUCACIÓN INICIAL: 1º AÑO

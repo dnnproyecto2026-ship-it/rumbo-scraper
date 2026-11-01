@@ -3756,6 +3756,30 @@ def plan_campos_y_descriptores(texto: str) -> list[tuple[str, int]]:
     return materias if len(materias) == len(nombres) else []
 
 
+def plan_descriptores_en_mayusculas(texto: str) -> list[tuple[str, int]]:
+    """Mendoza's Técnico Profesional designs of 2025 (Tecnicatura en Enología e
+    Industrias Frutihortícolas): the table of units wraps its names over
+    several lines, so the names come from the descriptors, whose headings
+    are "7. QUÍMICA ORGÁNICA" under "PRIMER AÑO" / "SEGUNDO AÑO" /
+    "TERCER AÑO"; they are written in sentence case. The units are numbered
+    from 1 without gaps, and the reading stops at the correlativities."""
+    anio, materias, esperado = 0, [], 1
+    for linea in (clean_text(l.replace("\f", "")) for l in texto.splitlines()):
+        if re.match(r"(?i)^(?:\d+\.\s*)?R[ÉE]GIMEN DE CORRELATIVIDADES", linea):
+            break
+        cabeza = re.fullmatch(r"(primer|segundo|tercer|cuarto)\s+AÑO", linea, re.I)
+        if cabeza and linea.isupper():
+            anio = _ANIO_INDICE[cabeza.group(1).lower()]
+            continue
+        titulo = re.fullmatch(r"(\d{1,2})\s*\.\s*([A-ZÁÉÍÓÚÑ][A-ZÁÉÍÓÚÑ ,]{3,})", linea)
+        if anio and titulo and int(titulo.group(1)) == esperado:
+            palabras = titulo.group(2).lower().split()
+            nombre = " ".join(w.upper() if re.fullmatch(r"i{1,3}|iv", w) else w for w in palabras)
+            materias.append((nombre[0].upper() + nombre[1:], anio))
+            esperado += 1
+    return materias
+
+
 def plan_formato_ubicacion(texto: str) -> list[tuple[str, int]]:
     """A Province of Buenos Aires design of 2017 on (Profesorado de Inglés;
     the Técnico Profesional ones of 2023): each unit a heading ("Pedagogía",
