@@ -326,3 +326,7 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - UNSJ Facultad de Ingeniería: 10 carreras con plan escaneado (PDF sin capa de texto) registradas como bloqueadas (copia a mano con dos personas, `planes_manuales`). Pendientes: Ing. Química (texto de la ordenanza, lector propio), Ing. Mecánica y Metalurgia Extractiva (documentos de 2 págs.; no revisados).
 - `cola_sin_motivo UNSJ`: 48 → 38. Quedan Exactas, FFHA, FACSO, EUCS, Valle y Arquitectura por revisar.
 - Nada cargado; nada listo para cargar. Bitácora 479.
+
+## Actualización ciclo 480 (2026-11-01)
+- UNSJ Facultad de Ingeniería: Ingeniería Mecánica (46 materias) e Ingeniería en Metalurgia Extractiva (43) cargadas en la base del scraper desde sus PDF con capa de texto (`data/planes_manuales_unsj_fi.csv`), verificadas literales. Listo para cargar a producción desde la Mac (`importar_scraper.py --solo=UNSJ`, lote de 1 universidad).
+- Pendiente UNSJ: Ing. Química (lector propio), Exactas, FFHA, FACSO, EUCS, Valle y Arquitectura. Bitácora 480.

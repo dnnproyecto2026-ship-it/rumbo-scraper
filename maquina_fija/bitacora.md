@@ -2896,3 +2896,13 @@
 - Sitio con el que se trabajó: el visitante del repo recibe 200 en todas las páginas de la Facultad; ningún bloqueo.
 - Nada escrito en la base ni en `data/`. Nada listo para cargar. Producción: sin credenciales.
 - Siguiente: lector para Ing. Química (texto de la ordenanza) o revisar Mecánica y Metalurgia; después Exactas (`exactas.unsj.edu.ar`), FFHA (`ffha.unsj.edu.ar`), FACSO y EUCS (las 38 carreras que quedan en `cola_sin_motivo UNSJ`).
+
+## 2026-11-01 (480) — UNSJ Facultad de Ingeniería: Mecánica y Metalurgia Extractiva con plan en texto; cargadas en la base del scraper
+
+- Arranque: sin `PARAR`; `ps` sin otro operador. Tests: 1097, 1 falla ajena (UCASAL, "Currículum"), no tocada.
+- Los dos planes de la bitácora 479 con capa de texto: Ingeniería Mecánica (PDF `panel_fi/archivos/carreras_grado/25120712-…pdf`, 2 págs., 46 materias en 10 semestres) e Ingeniería en Metalurgia Extractiva (PDF `4c358e01-…pdf`, 2 págs., 40 numeradas + 3 seminarios = 43). Leídos a mano desde el PDF; las electivas de área (0 créditos, sin año) no se cargan.
+- Hoja `data/planes_manuales_unsj_fi.csv` (cargado_por "IA Haiku 5.5"): `planes_manuales` vista previa 2/2 OK (89 materias), después `--apply`. El verificador lee el PDF y cada nombre figura literal.
+- `verificar_catalogo UNSJ`: 47/48 ofertas; las 4 materias sin verificar son de Profesorados de Historia, Física, Química y Lic. en Educación Musical, no de estos planes. Quedan fuera de este ciclo.
+- Exportación: `exportar_catalogo` con línea `Archivo: data/catalogo_depurado.json`.
+- Nada escrito en producción. Listo para cargar: UNSJ Mecánica y Metalurgia (lote de 1 universidad; se carga desde la Mac con `importar_scraper.py --solo=UNSJ`).
+- Siguiente: Ing. Química UNSJ (texto de la ordenanza, lector propio con chequeo literal); después Exactas, FFHA, FACSO y EUCS (38 carreras en `cola_sin_motivo UNSJ` menos las dos cargadas).
