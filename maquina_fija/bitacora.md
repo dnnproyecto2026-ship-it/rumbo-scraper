@@ -2808,3 +2808,15 @@
 - Registro: `relevamiento/planes_sin_cargar.json` (+1, commit en `maquina-fija`). Editado agregando la entrada al final; el resto del archivo quedó igual (diff de 10 líneas).
 - Nada escrito en la base. Nada listo para cargar. Producción: sin credenciales.
 - Siguiente: UNR (19 pendientes: `pdf_con_texto`, `plan_en_pagina`, `plan_en_otra_pagina`, `pdf_escaneado`); luego UNSa.
+
+## 2026-11-01 (472) — UNSa: 20 planes cargados en la base; un parser corregido; no es producción
+
+- Arranque: sin `PARAR`, `ps` sin otro operador. Tests: 1086, 1 falla ajena (UCASAL "Currículum", no tocada). UNR ya tenía registrados con motivo casi todos sus documentos del sondeo (`planes_sin_cargar.json`); no hacía falta otra pasada.
+- `carreras_de_guias UNSa --apply`: 30 carreras nuevas de la guía, 22 iguales, 0 retiradas.
+- `planes_documentos UNSa` (vista previa): 20 planes, 507 materias, todos leídos de las páginas `exactas.unsa.edu.ar`, `ing.unsa.edu.ar` y `economicas.unsa.edu.ar` con los lectores existentes (`plan_exa_unsa`, `plan_ing_unsa`, `plan_eco_unsa`).
+- Verificación literal contra las páginas (cliente del repo, a memoria): 507 de 507 nombres, con una excepción corregida abajo. Antes de aplicar, la vista previa tenía "A.l.g.a" en Física: la página dice "A.L.G.A.".
+- Causa: `planes_sitios._agregar` pasaba toda sigla en mayúsculas de más de 5 caracteres por `con_tildes`, que la baja a minúsculas. Corregido (commit `01029810`, con prueba). Ninguna otra materia cambió.
+- `planes_documentos UNSa --apply`: 20 planes escritos. `verificar_catalogo UNSa`: ofertas 11/22 con la fuente caída (11 sitios que no respondieron; se reintentan), sin discrepancias. `exportar_catalogo`: `Archivo: data/catalogo_depurado.json`.
+- Quedan 32 carreras de UNSa sin plan. Causas: fuentes caídas (`sroweb`, `natura`, `hum`, `fsalud`: en el sondeo como `caida`, reintentar otro día), PDF escaneados (ya registrados con motivo, 2026-10-24) e Ingeniería Química: la grilla `aps.ing.unsa.edu.ar` (pidplan=11) responde, pero sus filas se llenan con JavaScript y el HTML estático no trae materias. Motivo actualizado en `planes_sin_cargar.json`. No hay lector para eso.
+- Nada listo para cargar a producción sin credenciales: UNSa queda en `estado.md` como "listo para cargar" (lote de 1).
+- Siguiente: UNCuyo (12 `plan_en_pagina`) y UNT (10 `plan_en_pagina`), comparando contra `uncuyo.py` y `unt.py` antes de escribir un lector nuevo; las caídas de UNSa, en la próxima rotación.

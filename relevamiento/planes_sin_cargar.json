@@ -1173,7 +1173,7 @@
   "universidad": "UNSa",
   "carrera": "Ingeniería Química",
   "carrera_id": "3bee7bf1-1850-4624-84e6-b319c730ec60",
-  "motivo": "La página de la carrera (ing.unsa.edu.ar) trae los contenidos sintéticos por área (básica, tecnologías), sin año por materia; la grilla del plan por año (aps.ing.unsa.edu.ar, pidplan=11) no responde: no se carga.",
+  "motivo": "La página de la carrera (ing.unsa.edu.ar) trae los contenidos sintéticos por área (básica, tecnologías), sin año por materia; la grilla del plan por año (aps.ing.unsa.edu.ar, pidplan=11) responde, pero sus filas se llenan con JavaScript y el HTML estático no trae materias (2026-11-01): no hay lector que la tome, no se carga.",
   "documentos": [
    "https://ing.unsa.edu.ar/ingenieria-quimica"
   ],
