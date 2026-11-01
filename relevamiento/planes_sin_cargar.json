@@ -3590,5 +3590,105 @@
     "https://www.jursoc.unlp.edu.ar/documentos/no_docentes/concursotecni/plandeestudios-modificado2018.2Licenciatura.pdf"
   ],
   "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Medicina",
+  "carrera_id": "0a1947e7-7c71-4dfd-9236-99759a47d647",
+  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "documentos": [
+    "https://fcm.unc.edu.ar/carrera-de-medicina/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Tecnicatura Universitaria en Matemática Aplicada",
+  "carrera_id": "17fc8da1-d9b5-439f-921c-d3dbaaff3c30",
+  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "documentos": [
+    "https://famaf.unc.edu.ar/academica/grado/tecnicatura-universitaria-en-matem%C3%A1tica-aplicada"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Tecnicatura Universitaria en Astronomía",
+  "carrera_id": "41761f2f-397c-4bbc-9500-9d0d53028ef5",
+  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "documentos": [
+    "https://famaf.unc.edu.ar/academica/grado/tecnicatura-universitaria-en-astronom%C3%ADa"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Diseño Industrial",
+  "carrera_id": "494cebfd-bbc7-473f-ab36-3f0432c8e858",
+  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "documentos": [
+    "https://faud.unc.edu.ar/carrera-de-diseno-industrial/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Comunicación Social",
+  "carrera_id": "7fd3010b-04cf-4f8f-b6a4-fd7c6df7edd4",
+  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "documentos": [
+    "https://fcc.unc.edu.ar/oferta-academica/carreras/licenciatura-en-comunicacion-social/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Kinesiología y Fisioterapia",
+  "carrera_id": "8010aca4-c590-4106-ab90-3cb496e4c4d3",
+  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "documentos": [
+    "https://ekyf.fcm.unc.edu.ar/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Profesorado de Psicología",
+  "carrera_id": "95828e36-3b13-4067-8c9c-f2fd59743271",
+  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "documentos": [
+    "https://psicologia.unc.edu.ar/carreras/profesorado-en-psicologia/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Arquitectura",
+  "carrera_id": "9c1e247b-0aa2-4126-bdb1-44b1d4ad1d2e",
+  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "documentos": [
+    "https://faud.unc.edu.ar/carrera-de-arquitectura/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Psicología",
+  "carrera_id": "e0d0a0f7-7494-4491-ad9b-bac8c0c40f4b",
+  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "documentos": [
+    "https://psicologia.unc.edu.ar/carreras/licenciatura-en-psicologia/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Profesorado en Comunicación Social",
+  "carrera_id": "f43f948d-c788-4d9d-a7db-36985baa94ae",
+  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "documentos": [
+    "https://fcc.unc.edu.ar/oferta-academica/carreras/profesorado-en-comunicacion-social/"
+  ],
+  "revisado": "2026-11-01"
 }
 ]

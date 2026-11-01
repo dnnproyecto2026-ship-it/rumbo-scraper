@@ -2976,3 +2976,13 @@
 - Lic. en Gestión de Recursos para Instituciones Universitarias: la página oficial (unlp.edu.ar/gestion, capacitación laboral) vino vacía con el visitante. El único plan hallado es un PDF de 2018 de un concurso docente de Jurídicas, sin confirmación de vigencia; un anuncio de Instagram habla de un plan nuevo. Registrada como pendiente en `relevamiento/planes_sin_cargar.json` con ambas fuentes; no se carga.
 - `cola_sin_motivo UNLP`: 9 (las 9 de Exactas, caídas).
 - Nada escrito en la base ni en producción.
+
+## 2026-11-01 (488) — UNC: 10 carreras registradas con el motivo de "sin plan publicado" del sondeo; Exactas (UNLP) sigue caída
+
+- Tick autónomo: sin `PARAR`; `ps` sin otro operador. Exactas (UNLP): reintento de 2 páginas, siguen vacías.
+- `cola_sin_motivo UNC`: 40. Cruce con el sondeo: las filas `sin_plan_publicado` de páginas de facultad que coinciden con una carrera de la cola ya están cerradas en el sondeo; se registran como pendientes con ese motivo en `relevamiento/planes_sin_cargar.json` (diff de 100 líneas, sin reformatear).
+- Registradas (10): Medicina (FCM), Tec. Matemática Aplicada y Tec. Astronomía (FaMAF), Lic. Diseño Industrial, Arquitectura (FAUD), Lic. Comunicación Social y Prof. Comunicación Social (FCC), Lic. Kinesiología y Fisioterapia (EKyF), Lic. Psicología y Prof. Psicología (Psicología).
+- Dejadas fuera a propósito: Lic. Teatro (ciclo 14 ya documentó un plan escaneado; el sondeo dice otra cosa) y Tec. Diseño del Paisaje (bitácora 477 la registró como bloqueada por desafío de bot, pero la entrada no está en el registro: revisar antes de registrar).
+- `cola_sin_motivo UNC`: 30.
+- Pendiente en UNC: filas accionables del sondeo (`pdf_con_texto`/`plan_en_pagina`/`plan_en_otra_pagina`) de Música (departamento de música), Derecho (Notariado, Prof. Ciencias Jurídicas: ciclo 11 y 460 las dejaron sin lector), FCQ (Bioquímica, Farmacia, Química: ciclo 82 y 33) y Lic. Gestión Universitaria (`eco.unc.edu.ar/nuevos-planes-de-estudio`). Nada de eso cambió en este tick.
+- Nada escrito en la base ni en producción.
