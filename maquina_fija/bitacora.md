@@ -2733,3 +2733,15 @@
 - Lic. en Producción de Bioimágenes (`plan-de-estudio-lic-en-bio-imagenes/`): plan por año con 24 ítems. "Ciclo Introductorio" (1.º año) y "Presentación Oficial de Trabajo Final" (4.º) no son materias del mismo tipo que las demás, y "Radiología I (Ósea)" viene partida en dos líneas. No se carga. Registrada en `planes_sin_cargar.json`.
 - Nota: hay otro operador corriendo (`planes_ia`, PIDs 3470963 y 3494555). No es mío; no lo toqué ni lancé otra cosa.
 - Siguiente: Trabajo Social (`sociales.unc.edu.ar`), Eco (Gestión Universitaria y Prof. Cs. Económicas), ODO nuevo plan, Artes, Prof. Cs. Biológicas.
+
+## 2026-11-01 (465) — UNC (Córdoba, prioridad): Trabajo Social (`plan_en_otra_pagina`) con lector nuevo; no se carga, registrada con motivo
+
+- Arranque: sin `PARAR`, sin exportación ni carga en curso (solo el lanzador). Tests: 1 falla ajena (`PlanUcasalCorrelatividades`, UCASAL), no tocada.
+- Trabajo Social (`sociales.unc.edu.ar/content/plan-de-estudio`): plan por año en párrafos. Lector nuevo `planes_sitios.plan_parrafo_por_anio` con 5 pruebas en `tests/test_planes_sitios.py` (pasan). Sobre la página real lee 36 materias (8, 8, 7, 8 y 5 por año), todas literales en el texto de la página.
+- El párrafo siguiente, "Materias que pueden cursarse durante toda la carrera", son casillas sin nombre (Computación, Idioma, Cursos Libres I y II, Seminarios Optativos I y II). El lector devuelve vacío en ese caso, mismo criterio que Fonoaudiología (bitácora 464): el plan no queda entero sin ellas. No se carga.
+- Enganche en `planes_documentos` (`_PLAN_EN_OTRA_PAGINA`, enlace "plan de estudio"). El lector solo lee la página si su `h2.titulo-carrera` es "trabajo social", así no se aplica a otras carreras de Sociales.
+- Registro: `relevamiento/planes_sin_cargar.json` (+1 entrada, carrera_id `c11823aa…`).
+- Vista previa `planes_documentos UNC` (sin `--apply`): planes 0; nada escrito en la base.
+- Commits locales en `maquina-fija`: `66c6e6cd` (lector, enganche y pruebas) y `eb8e8cb3` (registro). Sin push (sin GitHub).
+- Nada listo para cargar. Producción: sin credenciales, nada cargado.
+- Siguiente: UNC Eco (Gestión Universitaria y Prof. Cs. Económicas, `plan_en_otra_pagina`/`plan_en_pagina`), ODO nuevo plan, Artes (`pdf_con_texto`), Prof. Cs. Biológicas (`fcefyn`); luego UNR (Rosario, 19 pendientes) y UNSa.
