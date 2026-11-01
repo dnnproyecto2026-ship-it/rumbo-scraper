@@ -2846,3 +2846,15 @@
 - `carreras_de_guias UNT` (vista previa, sin `--apply`): primero trajo 55 carreras (mínimo 60: no se aplica). Después, `www.unt.edu.ar/expount/facultades-y-escuelas/` no responde (timeout de lectura con el cliente del repo; la página entera vuelve vacía) y el conteo por unidad dio 0 de 18. Es una caída: se reintenta otro día. No es bloqueo (no hay 403 ni desafío).
 - Nada escrito en la base. Nada listo para cargar. Producción: sin credenciales.
 - Siguiente: reintentar UNT. Si sigue caída, UNR (`plan_en_otra_pagina` 8, `plan_en_pagina` 6, `js` 1), que no depende de UNT.
+
+## 2026-11-01 (475) — Cola real desde la base (`cola_sin_motivo`); UNT con guía de 54; UNR sin planes nuevos; nada cargado
+
+- Arranque: sin `PARAR`; el único `claude -p` en `ps` es esta sesión. Tests al arrancar: 1094, 1 falla ajena (UCASAL "Currículum"), no tocada.
+- UNT: el sitio responde (ya no hay timeout) pero `carreras_de_guias UNT` (vista previa) trae 54 carreras: mínimo 60, no se aplica. Queda para otro día: no se sabe si la guía está incompleta o el mínimo está mal.
+- UNR: `planes_documentos UNR` (vista previa): 0 planes nuevos. Al cruzar el sondeo con `relevamiento/planes_sin_cargar.json`, casi todo está cubierto. Quedan sin plan y sin motivo registrado: 15 diplomaturas de pregrado (en el sondeo como `sin_plan_publicado`, que es motivo cerrado), Tec. Tecnología Alimentaria de Baigorria (retirada, bitácora 45) y Lic. en Gestión Universitaria (su página apunta al ciclo de complementación: revisar si es carrera de grado). Psicología, Fonoaudiología y Ciencia de Datos tienen motivo, pero registrado con otro nombre (sin "Licenciatura en").
+- UGD: las 23 filas `plan_en_otra_pagina` del sondeo son stale: las carreras ya tienen plan (bitácora 341 y 406). `planes_documentos UGD` (vista previa): 0.
+- UTN: sigue fuera de la base del scraper (bitácora 418): no es accionable acá.
+- Hallazgo: el sondeo (`entregables/avance/sondeo_universidades.csv`) está desactualizado y los ciclos anteriores volvieron a trabajar filas ya hechas. Nuevo `rumbo_scraper/database/cola_sin_motivo.py`, con `tests/test_cola_sin_motivo.py` (3 pruebas OK): lee la base del scraper (solo lectura) y saca las carreras de grado y pregrado sin materias ni motivo en `planes_sin_cargar.json`, por universidad y nombre. Resultado: 962 carreras (UNSJ 48, UNC 47, USPT 45, UNNE 34, UNQ 33, UNaM 32, UNR 20, UNT 6, ...). Es una cota superior: no lee los motivos del sondeo (`sin_plan_publicado`) ni los de la bitácora.
+- Tests al cierre: 1097, 1 falla ajena (la misma).
+- Nada escrito en datos. Nada listo para cargar. Producción: sin credenciales.
+- Siguiente: UNC (47 sin motivo registrado: FFyH, Monserrat, Agronomía, FCM, FAUD, Artes, FCEFyN, Psicología, Comunicación). Antes de escribir un lector, revisar en la bitácora si ya hay motivo con otro formato (FFyH y Monserrat se registraron en la bitácora 9 y 17). Después, la cola de `cola_sin_motivo` por universidad.

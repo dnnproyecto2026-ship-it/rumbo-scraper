@@ -305,3 +305,11 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - UNT: `www.unt.edu.ar/expount/facultades-y-escuelas/` no responde (timeout de lectura, 2026-11-01; la vista previa de la guía había dado 55 carreras, mínimo 60). Caída: reintentar otro día; nada aplicado (bitácora 474).
 - Siguiente: reintentar UNT; si sigue caída, UNR (`plan_en_otra_pagina` 8, `plan_en_pagina` 6, `js` 1).
 
+## Actualización ciclo 475 (2026-11-01)
+
+- Cola nueva, de la base y no del sondeo: `python -m rumbo_scraper.database.cola_sin_motivo [SIGLA ...]` (solo lectura). Saca las carreras de grado y pregrado sin materias ni motivo en `relevamiento/planes_sin_cargar.json`. Hoy: 962 carreras (UNSJ 48, UNC 47, USPT 45, UNNE 34, UNQ 33, UNaM 32, UNR 20, UNT 6, ...). Cota superior: no lee los motivos del sondeo (`sin_plan_publicado`) ni de la bitácora. Usar esta lista, no `sondeo_universidades.csv` (quedó desactualizado: UGD, UNL y UNR tenían filas ya hechas).
+- UNT: la guía trae 54 carreras (mínimo 60): no se aplicó. Reintentar.
+- UNR: sin planes nuevos (`planes_documentos` vista previa: 0). Quedan 20 en la cola: 15 diplomaturas de pregrado (`sin_plan_publicado`), Baigorria (retirada), Lic. en Gestión Universitaria (revisar: ¿ciclo o carrera de grado?), y Psicología, Fonoaudiología y Ciencia de Datos (motivo registrado con otro nombre).
+- UTN: fuera de la base del scraper (decisión de una persona, bitácora 418).
+- Siguiente: UNC (47 sin motivo). Revisar la bitácora por FFyH y Monserrat antes de escribir lectores.
+
