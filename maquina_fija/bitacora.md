@@ -2356,3 +2356,11 @@
 - Tests OK (1051). El diseño vigente de la Tecnicatura Superior en Enfermería de PBA es la Res. 854/16 (abc.gob.ar, `2021-06/TS en Enfermeria - Res. 854_16_compressed.pdf`, 8 MB). Descargado con el visitante del repo: es un escaneo con OCR roto ("CargahbÉr¡a", "Enfemefa", palabras pegadas). No se puede comprobar cada nombre de materia: no se carga.
 - Razón registrada para las 86 ofertas: diseño de la provincia solo como PDF escaneado (pdf_escaneado). Solo entraría por `planes_manuales` con chequeo literal contra el documento, o con un OCR propio comprobable.
 - Siguiente: Acompañamiento Terapéutico, Psicopedagogía, Trabajo Social, Analista de Sistemas (PBA; ver si su PDF tiene texto antes de escribir lector); posgrados `completar_posgrados`.
+
+## 2026-11-01 (425) — PBA Acompañamiento Terapéutico, Psicopedagogía, Trabajo Social, Servicios Gastronómicos: sin lector comprobable, nada escrito en datos
+- Tests OK (1051). Diseños ubicados en la página oficial `abc.gob.ar/.../dir-de-ed-sup-de-form-tec/disenos` (2026-06): Res. 1221/15, 2460/11, 1666/06, 6176-25. Descargados con el visitante del repo y leídos con `plan_carga_horaria`.
+- Acompañamiento Terapéutico (78 ofertas): PDF de 52 páginas escaneado, sin capa de texto (pdf_escaneado). No se carga.
+- Psicopedagogía (53): lector da 32 materias, incompletas (4.º año sin Taller de Alfabetización, Prevención/Diagnóstico y Tratamiento, Psicopedagogía Laboral/Institucional, Práctica IV; sin EDI) y sin tildes. Plan malo: no se registra. Haría falta un lector de la grilla por año (columnas por campo).
+- Trabajo Social (43): lector da 32 con basura mezclada ("Abogado ESPACIO DE LA FORMACIÓN ESPECÍFICA...", "Profesor de Inglés. ESPACIO..."). No se carga.
+- Servicios Gastronómicos (31): el lector da 0 sobre 311 KB de texto (106 páginas, ciclos y orientaciones juntos); sin lector.
+- Siguiente: lector de grilla por año para Psicopedagogía y Trabajo Social (PBA, URLs arriba, con prueba); posgrados `completar_posgrados`.
