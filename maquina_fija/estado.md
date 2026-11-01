@@ -16,6 +16,7 @@ Actualizado: 2026-11-01 (ciclo 450: UCC Profesorado en Teología (61) leída, ve
 - Esta máquina no tiene credenciales de GitHub ni identidad de git: los commits quedan locales en la rama `maquina-fija` (autor del historial pasado con `-c user.name/-c user.email`). Hace falta que una persona haga `git push -u origin maquina-fija`.
 
 ## Listo para cargar (cuando haya credenciales, 01:00–08:00, lotes ≤ 8)
+- UNISUD (ciclo 451): Lic. en Higiene y Seguridad en el Trabajo (30 materias, 4 años), leída con `plan_titulo_y_lista` de la página de la carrera, 30/30 literales en la página; cargada en la base del scraper por `planes_manuales` (hoja `entregables/avance/planes_manuales_unisud.csv`). Lote de 1.
 - UCC (ciclo 450): Profesorado en Teología (61 materias, 5 años), leído con `plan_ucc`, 61/61 literales en la página, verificado (ofertas 13/13, materias 61/61). Lote de 1.
 - UNDAV (ciclo 443): Lic. en Diseño Industrial (38 materias, 4 años), leída con `plan_por_codigo` del PDF 7124 y verificada (38/38 literales en celdas). Lote de 1.
 - UNLP (ciclo 352): Lic. en Turismo, 29 materias (lote de 1).
@@ -186,3 +187,9 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - UNCuyo: caída hoy (conexión rechazada). Reintentar.
 - Caché del verificador: una página puede quedar cacheada incompleta (Teología). Si una carrera sale `sin_fuente` con texto literal, revisar `data/verificacion/` antes que el lector.
 - Siguiente: UNISUD Lic. Higiene y Seguridad (`plan_en_pagina`, 1); UNC FCQ Química (anexo); UNL/UGD `plan_en_otra_pagina`; UCASAL Prof. Educación Física y Lic. Fonoaudiología; UCC Ing. Mecánica (registro); UNCuyo (reintentar).
+
+## Actualización ciclo 451 (2026-11-01)
+- UNISUD Lic. en Higiene y Seguridad en el Trabajo: 30 materias cargadas en la base del scraper y en listo-para-cargar (ver arriba). Su página titula "Higiene y Seguridad Laboral" y `planes_documentos` la descarta por el nombre (`_es_de_otra_carrera`); se cargó por `planes_manuales` con cargado_por "lector". Tecnicatura en Higiene y Seguridad en el Trabajo: la página no tiene plan (sondeo: sin_plan_publicado).
+- Incidente: la vista previa de `planes_manuales` sobrescribió `data/planes_manuales_resultado.csv`, que tenía cambios sin commitear de otra sesión. Se restauró desde `/tmp/planes_manuales_resultado.bak.csv` (copia de 07:46; puede no ser la última versión). Revisar con quien lo tenga. Antes de cualquier `planes_manuales`, copiar ese archivo.
+- Pendiente: el sondeo sigue con la fila de la Licenciatura como `plan_en_pagina`; no se cambió su motivo.
+- Siguiente: UNC FCQ Química (anexo); UNL/UGD `plan_en_otra_pagina`; UCASAL Prof. Educación Física y Lic. Fonoaudiología; UCC Ing. Mecánica (registro); UNCuyo (reintentar).

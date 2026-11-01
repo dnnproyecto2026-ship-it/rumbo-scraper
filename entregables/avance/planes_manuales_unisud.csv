@@ -1,0 +1,31 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNISUD;Licenciatura en Higiene y Seguridad en el Trabajo;;https://unisud.edu.ar/avada_portfolio/licenciatura-en-higiene-y-seguridad-laboral/;Plan de estudio en la página de la carrera (lector plan_titulo_y_lista);https://unisud.edu.ar/avada_portfolio/licenciatura-en-higiene-y-seguridad-laboral/;"1 | Psicología Social
+1 | Química General
+1 | Física General
+1 | Matemática
+1 | Organizaciones y Principios de la Administración
+1 | Historia de América Latina e Integración
+1 | Anatomía y Fisiología Humana
+1 | Sistemas de Representación
+2 | Química Ambiental
+2 | Medicina Laboral
+2 | Desarrollo Regional Sustentable
+2 | Estadística Aplicada
+2 | Derecho Laboral y de la Seguridad Social
+2 | Seguridad I
+2 | Toxicología Ocupacional
+3 | Estudio del Trabajo
+3 | Ergonomía
+3 | Sistemas Integrados de Gestión
+3 | Seguridad II
+3 | Higiene Laboral
+3 | Metodología de la Investigación
+3 | Análisis de Riesgos
+3 | Actuación Profesional I
+4 | Enfermedades Laborales
+4 | Capacitación del Personal
+4 | Seguridad III
+4 | Auditoría
+4 | Actuación Profesional II
+4 | Taller de Tesis
+4 | Trabajo Final Integrador";lector planes_sitios.plan_titulo_y_lista;;"Su título de página dice Higiene y Seguridad Laboral; el cuerpo dice en el Trabajo (mismo plan). planes_documentos la rechaza por el nombre.";Universidad de la Integración Sudamericana;1efbcb50-cc85-4b38-a37c-cba0785a82fa

@@ -2545,3 +2545,14 @@
 - Commit local `18e318bb` (`planes_sitios.py`, `planes_documentos.py`, `tests/test_planes_sitios.py`). Push falló (sin GitHub); la Mac lo trae con `git bundle`.
 - `data/planes_manuales_resultado.csv` y `entregables/maquina_fija/prompt.md` tienen cambios sin commitear que no son de este ciclo: no tocados, no commiteados.
 - Siguiente: UCC Ing. Mecánica (decidir el registro); UNISUD Lic. Higiene y Seguridad (`plan_en_pagina`, 1); UNC FCQ Química (anexo); UNL/UGD `plan_en_otra_pagina`; UCASAL Prof. Educación Física y Lic. Fonoaudiología (encabezado en el PDF); UNCuyo (reintentar).
+
+## 2026-11-01 (451) — UNISUD Lic. en Higiene y Seguridad en el Trabajo (30 materias, 4 años): leída, verificada en la base del scraper, lista para cargar
+
+- **Lector:** `plan_titulo_y_lista` (ya registrado para `unisud.edu.ar` en `planes_documentos`). Lee 30 materias en 4 años de la página de la carrera; todos los nombres figuran literales en el texto de la página (30/30).
+- **Por qué no entró por `planes_documentos`:** la página titula la carrera "Licenciatura en Higiene y Seguridad Laboral" y la base dice "… en el Trabajo". `_es_de_otra_carrera` la toma por otra carrera. El cuerpo sí dice "Higiene y Seguridad en el Trabajo". No cambié el filtro general. Se cargó por `planes_manuales` con `cargado_por` "lector planes_sitios.plan_titulo_y_lista" (hoja `entregables/avance/planes_manuales_unisud.csv`), que comprueba cada nombre contra el documento.
+- **Tecnicatura en Higiene y Seguridad en el Trabajo:** la página no tiene plan (el lector devuelve 0). Queda como `sin_plan_publicado`, según el sondeo.
+- **Carreras de la guía:** `carreras_de_guias UNISUD --apply` falló con clave duplicada (las dos carreras ya están en la base). No escribió nada. Las 2 que la guía lista como nuevas (Ciencia Política, Administración de RR. HH.) siguen sin registrarse; revisar por qué la comparación las marca como nuevas.
+- **Verificación:** `verificar_catalogo UNISUD` corrió sin error. Su salida es un total global, no por carrera. Las 30 materias se comprobaron literales contra la página. Exportación hecha (`data/catalogo_depurado.json`, UNISUD incluida).
+- **Producción:** no cargado. Queda en `estado.md` como "listo para cargar" (lote de 1).
+- **Incidente:** la vista previa de `planes_manuales` sobrescribió `data/planes_manuales_resultado.csv` (cambios sin commitear de otra sesión). Restaurado desde `/tmp/planes_manuales_resultado.bak.csv` (07:46). El `--apply` lo volvió a escribir; restaurado de nuevo.
+- **Commits:** ver abajo.
