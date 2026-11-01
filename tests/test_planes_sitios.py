@@ -1627,3 +1627,40 @@ class PlanMallaPorAnio(unittest.TestCase):
         html = """<div class="fusion-column-wrapper"><div class="fusion-text-5"><h2>2° Año</h2></div>
         <div class="fusion-text-6"><p>Fonación I</p></div></div>"""
         self.assertEqual(p.plan_malla_por_anio(html), [])
+
+
+class PlanParrafoPorAnio(unittest.TestCase):
+    CABECERA = '<h2 class="titulo-carrera"><a href="/licenciaturatrabajosocial">trabajo social</a></h2>'
+
+    def pagina(self, cuerpo, cabecera=CABECERA):
+        return f'<div class="field-name-body"><div class="field-item">{cabecera}{cuerpo}</div></div>'
+
+    def test_un_parrafo_por_anio_con_su_cuatrimestre_y_anuales(self):
+        html = self.pagina("""<p><span>Primer año</span><br /><em>Primer cuatrimestre</em><br />
+        Introducción al Trabajo Social<br />(<b>Son 2 asignaturas</b>)</p>
+        <p><em>Segundo cuatrimestre</em><br />Concepciones Filosóficas<br /><strong><em>Materias anuales</em></strong><br />
+        Desarrollo Económico - Social</p>
+        <p><span>Segundo año</span><br />Teoría Social Contemporánea</p>""")
+        self.assertEqual(p.plan_parrafo_por_anio(html), [("Introducción al Trabajo Social", 1), ("Concepciones Filosóficas", 1),
+                                                          ("Desarrollo Económico - Social", 1), ("Teoría Social Contemporánea", 2)])
+
+    def test_una_materia_partida_en_dos_lineas_es_una_sola(self):
+        html = self.pagina("""<p><span>Primer año</span><br />Seminario de Sistematización y<br />Redacción de tesina</p>
+        <p><span>Segundo año</span><br />Teoría Social Contemporánea</p>""")
+        self.assertEqual(p.plan_parrafo_por_anio(html), [("Seminario de Sistematización y Redacción de tesina", 1),
+                                                          ("Teoría Social Contemporánea", 2)])
+
+    def test_las_casillas_que_pueden_cursarse_toda_la_carrera_no_dejan_leer_el_plan(self):
+        html = self.pagina("""<p><span>Primer año</span><br />Concepciones Filosóficas</p>
+        <p><strong><em>Materias que pueden cursarse durante toda la carrera</em></strong><br />
+        Computación, Idioma, Cursos Libres (I y II),<br />Seminarios Optativos (I y II).</p>""")
+        self.assertEqual(p.plan_parrafo_por_anio(html), [])
+
+    def test_otra_carrera_de_la_facultad_no_se_lee(self):
+        html = self.pagina("""<p><span>Primer año</span><br />Sociología General</p>""",
+                           cabecera='<h2 class="titulo-carrera">sociologia</h2>')
+        self.assertEqual(p.plan_parrafo_por_anio(html), [])
+
+    def test_sin_primer_anio_no_es_el_plan(self):
+        html = self.pagina("""<p><span>Segundo año</span><br />Teoría Social Contemporánea</p>""")
+        self.assertEqual(p.plan_parrafo_por_anio(html), [])

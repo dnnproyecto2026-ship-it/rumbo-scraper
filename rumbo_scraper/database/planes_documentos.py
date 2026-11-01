@@ -267,7 +267,10 @@ _PLAN_EN_OTRA_PAGINA = (# UNT Exactas y Tecnología: Informática's plan page, a
                         ("nutricion.fcm.unc.edu.ar", "plan de estudio 2024", planes_sitios.plan_nutricion_fcm),
                         # UNC Fonoaudiología: the "Malla Académica" of the 2021 plan, a list per year. Its two
                         # unnamed "Optativa" slots make the reader give nothing (the plan is not whole).
-                        ("fono.fcm.unc.edu.ar", "malla académica", planes_sitios.plan_malla_por_anio))
+                        ("fono.fcm.unc.edu.ar", "malla académica", planes_sitios.plan_malla_por_anio),
+                        # UNC Trabajo Social: its "plan de estudio" page, a paragraph per year (the reader
+                        # reads only that career's page).
+                        ("sociales.unc.edu.ar", "plan de estudio", planes_sitios.plan_parrafo_por_anio))
 
 
 # Universities that link every resolution of a career's plan (the

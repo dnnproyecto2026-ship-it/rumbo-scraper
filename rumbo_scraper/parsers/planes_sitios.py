@@ -1014,6 +1014,66 @@ def plan_malla_por_anio(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+_CUATRIMESTRE_O_ANUALES = re.compile(r"(?i)^(?:primer|segundo)\s+cuatrimestre$|^materias anuales$")
+
+
+def _lineas_del_parrafo(parrafo: Tag) -> list[str]:
+    """The paragraph's lines, one per line break. A subject that goes on to a
+    second line ("Seminario de Sistematización y" / "Redacción de tesina") is
+    one: a line that ends in "y" goes on."""
+    lineas: list[str] = [""]
+    for nodo in parrafo.children:
+        if getattr(nodo, "name", None) == "br":
+            lineas.append("")
+        else:
+            lineas[-1] += nodo.get_text(" ") if isinstance(nodo, Tag) else str(nodo)
+    unidas: list[str] = []
+    for linea in (clean_text(l).replace("\xa0", " ").strip() for l in lineas):
+        if not linea:
+            continue
+        if unidas and unidas[-1].endswith(" y"):
+            unidas[-1] += " " + linea
+        else:
+            unidas.append(linea)
+    return unidas
+
+
+def plan_parrafo_por_anio(html: str) -> list[tuple[str, int]]:
+    """The UNC Trabajo Social's "plan de estudio" page: a paragraph per year
+    ("Primer año", then its terms and "Materias anuales" in italics, and the
+    subjects one per line). The paragraph after the last year ("Materias que
+    pueden cursarse durante toda la carrera") lists slots, not subjects: the
+    plan is not whole, so the page gives nothing. Only that career's page is
+    read (its title is "trabajo social")."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    if "trabajo social" not in _texto(soup.select_one("h2.titulo-carrera")).lower():
+        return []
+    cuerpo = soup.select_one(".field-name-body .field-item")
+    if cuerpo is None:
+        return []
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for parrafo in cuerpo.find_all("p"):
+        lineas = _lineas_del_parrafo(parrafo)
+        if not lineas:
+            continue
+        if re.fullmatch(r"(?i)(?:primer|segundo|tercer|cuarto|quinto)\s+año", lineas[0]):
+            anio = anio_de(lineas.pop(0))
+        elif anio is None:
+            continue
+        elif not _CUATRIMESTRE_O_ANUALES.match(lineas[0]):
+            # (A year's second paragraph starts with its term.) What can be taken any time ("Computación, Idioma,
+            # Cursos Libres", "Seminarios Optativos") is slots, not subjects: the plan is not whole (as Fonoaudiología's).
+            if re.match(r"(?i)materias que pueden cursarse", lineas[0]):
+                return []
+            break
+        for linea in lineas:
+            if _CUATRIMESTRE_O_ANUALES.match(linea) or linea.startswith("("):
+                continue
+            _agregar(materias, linea, anio)
+    return desde_el_primero(materias)
+
+
 def _plan_tablas_por_anio(html: str) -> list[tuple[str, int]]:
     """A heading per year ("Primer Año") and, under it, a table of one
     subject per row (the UNR's Ciencia Política): a table under any other
