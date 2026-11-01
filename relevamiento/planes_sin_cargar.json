@@ -3004,5 +3004,15 @@
    "https://tecnologia.fcm.unc.edu.ar/produccion-de-bio-imagenes/plan-de-estudio-lic-en-bio-imagenes/"
   ],
   "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Trabajo Social",
+  "carrera_id": "c11823aa-fcc3-475e-9401-056a01eabe2d",
+  "motivo": "El plan (sociales.unc.edu.ar/content/plan-de-estudio) está por año: 36 materias nombradas con su cuatrimestre, y se leen con el lector nuevo plan_parrafo_por_anio. Pero el párrafo siguiente, 'Materias que pueden cursarse durante toda la carrera', son casillas sin nombre (Computación, Idioma, Cursos Libres I y II, Seminarios Optativos I y II): no son materias, y el plan no queda entero sin ellas (mismo criterio que Fonoaudiología, bitácora 464). Sin decidir cómo cargarlas no se carga. Bitácora 465.",
+  "documentos": [
+   "https://sociales.unc.edu.ar/content/plan-de-estudio"
+  ],
+  "revisado": "2026-11-01"
  }
 ]
