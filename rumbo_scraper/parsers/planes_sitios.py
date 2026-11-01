@@ -5129,6 +5129,27 @@ def plan_por_semestres(html: str) -> list[tuple[str, int]]:
             _agregar(materias, viñeta.group(1).rstrip("."), anio)
         elif materias and re.match(r"(?i)^(diálogo|dialogo|requisitos|título|titulo)", linea):
             break
+    return desde_el_primero(materias) or _plan_por_semestres_en_lineas(soup)
+
+
+def _plan_por_semestres_en_lineas(soup: BeautifulSoup) -> list[tuple[str, int]]:
+    """UNC Profesorado en Cs. Económicas: a heading per year and per term
+    ("PRIMER SEMESTRE"), and each subject as a line repeated once, then its
+    "Descargar programa" and its staff. A line that is not followed by its
+    own repetition is not a subject."""
+    lineas = [clean_text(linea).replace("\xa0", " ").strip() for linea in soup.get_text("\n").split("\n")]
+    lineas = [linea for linea in lineas if linea]
+    materias: list[tuple[str, int]] = []
+    anio: int | None = None
+    for i, linea in enumerate(lineas[:-1]):
+        semestre = re.fullmatch(r"(?i)(\w+)\s+semestre", linea)
+        if semestre:
+            numero = _SEMESTRES.get(semestre.group(1).lower())
+            anio = (numero + 1) // 2 if numero else None
+            continue
+        if not anio or _ANIO.match(linea) or lineas[i + 1] != linea:
+            continue
+        _agregar(materias, linea, anio)
     return desde_el_primero(materias)
 
 
