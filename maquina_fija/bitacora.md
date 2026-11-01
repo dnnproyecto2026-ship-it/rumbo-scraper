@@ -2719,3 +2719,11 @@
 - Nada listo para cargar. Producción: sin credenciales, nada cargado. Base sin cambios.
 - Siguiente: UNC Tecnología (Bio-imágenes, Radiología y Laboratorio comparten página `plan_en_otra_pagina`); Trabajo Social (`sociales.unc.edu.ar`); Eco Gestión Universitaria y Prof. Cs. Económicas; ODO nuevo plan; Artes (Visuales y Música, `pdf_con_texto`); Prof. Cs. Biológicas (fcefyn).
 - Cierre: `planes_documentos UNC` (vista previa, sin `--apply`) terminó con "Planes: 0; materias a cargar: 0". Nada escrito en la base.
+
+## 2026-11-01 (464, tick autónomo) — UNC Tecnología: registro, sin lector nuevo
+
+- Laboratorio Clínico e Histopatológico (`tecnologia.fcm.unc.edu.ar/laboratorio-clinico-e-histopatologia/plan-de-estudio-laboratorio-nuevo/`): plan completo en la página por año (22 materias más "Ciclo de Nivelación", con PDF de programa por cada una). No se carga: "Ciclo de Nivelación" es un curso de 1.º año con su PDF, pero `unc.py` la trata como curso de ingreso. Hay que decidir eso antes. Registrada en `planes_sin_cargar.json`.
+- Radiología (`radiologia/`): la página no tiene plan propio; su único enlace de plan apunta al de Laboratorio. Registrada.
+- Bioimágenes: la página enlaza su propio plan (`produccion-de-bio-imagenes/plan-de-estudio-lic-en-bio-imagenes/`), que no leí todavía. No registrada.
+- Sin lectores nuevos ni cambios en la base. Nada listo para cargar.
+- Siguiente: leer el plan de Bioimágenes; luego Trabajo Social (`sociales.unc.edu.ar`), Eco y Prof. Cs. Económicas, ODO nuevo plan, Artes, Prof. Cs. Biológicas.

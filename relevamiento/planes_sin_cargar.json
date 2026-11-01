@@ -2973,5 +2973,26 @@
    "https://fono.fcm.unc.edu.ar/plan-de-estudio-2/"
   ],
   "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Tecnicatura en Laboratorio Clínico e Histopatológico",
+  "carrera_id": "6060c581-99b4-4dd8-849a-86109bf411d5",
+  "motivo": "La página del plan (tecnologia.fcm.unc.edu.ar, 'plan de estudio laboratorio nuevo') lista 3 años con 22 materias nombradas (más la nivelación) y un PDF de programa por cada una (RHCD-2024-94). Pero 'Ciclo de Nivelación' figura como primer ítem de 1.º año y el lector de UNC (unc.py) trata la nivelación como curso de ingreso, no como materia de año. Sin decidir eso no se carga. Bitácora 464.",
+  "documentos": [
+   "https://tecnologia.fcm.unc.edu.ar/laboratorio-clinico-e-histopatologia/plan-de-estudio-laboratorio-nuevo/"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Tecnicatura en Radiología",
+  "carrera_id": "f14991e1-5c1c-413b-8975-d19ff54849ea",
+  "motivo": "La página de la carrera (tecnologia.fcm.unc.edu.ar/radiologia/) no tiene la lista del plan: su único enlace de plan es el de Laboratorio Clínico e Histopatológico, que es otra carrera. No hay plan propio de Radiología en esa página. No se carga. Bitácora 464.",
+  "documentos": [
+   "https://tecnologia.fcm.unc.edu.ar/radiologia/",
+   "https://tecnologia.fcm.unc.edu.ar/laboratorio-clinico-e-histopatologia/plan-de-estudio-laboratorio-nuevo/"
+  ],
+  "revisado": "2026-11-01"
  }
 ]
