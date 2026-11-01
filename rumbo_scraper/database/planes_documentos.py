@@ -262,7 +262,9 @@ _PLAN_EN_OTRA_PAGINA = (# UNT Exactas y Tecnología: Informática's plan page, a
                         # UNSE Humanidades: the career's menu links its "Asignaturas".
                         ("fhu.unse.edu.ar", "asignaturas", planes_sitios.plan_fhu_unse),
                         # (Its Tecnicatura en Educación Intercultural Bilingüe: the plan page of its menu.)
-                        ("fhu.unse.edu.ar", "plan de estudios", planes_sitios.plan_fhu_unse_intercultural))
+                        ("fhu.unse.edu.ar", "plan de estudios", planes_sitios.plan_fhu_unse_intercultural),
+                        # UNC Nutrición: the career's "Plan de Estudio 2024" (not the 1986 one, nor the Drive copies).
+                        ("nutricion.fcm.unc.edu.ar", "plan de estudio 2024", planes_sitios.plan_nutricion_fcm))
 
 
 # Universities that link every resolution of a career's plan (the

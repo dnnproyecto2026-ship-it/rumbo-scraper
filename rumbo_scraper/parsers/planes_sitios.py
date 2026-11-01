@@ -962,6 +962,34 @@ def plan_en_lista(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(_plan_en_lista(html))
 
 
+def plan_nutricion_fcm(html: str) -> list[tuple[str, int]]:
+    """The UNC Nutrición's "Plan de Estudio 2024" page: a heading per year
+    ("1° año") with its subjects under terms ("1° cuatrimestre", not subjects).
+    The Ingreso's Ciclo is the first year's own list, and the "Optativa I:"
+    label is not a subject: its three choices are, under the year they sit in.
+    The page's correlatividades end the plan."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    for parte in soup.find_all(["script", "style", "nav", "header", "footer", "aside"]):
+        parte.decompose()
+    contenido = soup.find("article") or soup.find("main") or soup
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for linea in contenido.get_text("\n").split("\n"):
+        linea = clean_text(linea)
+        if linea.startswith("Plan de Correlatividades"):
+            break
+        if not linea:
+            continue
+        if m := re.fullmatch(r"([1-5])° año", linea):
+            anio = int(m.group(1))
+        elif (anio is None or re.fullmatch(r"[12]° cuatrimestre", linea) or linea in ("ASIGNATURAS", "Ingreso")
+              or linea.startswith("Ciclo de Iniciación") or linea.endswith(":")):
+            continue
+        else:
+            materias.append((linea, anio))
+    return desde_el_primero(materias)
+
+
 def _plan_tablas_por_anio(html: str) -> list[tuple[str, int]]:
     """A heading per year ("Primer Año") and, under it, a table of one
     subject per row (the UNR's Ciencia Política): a table under any other
