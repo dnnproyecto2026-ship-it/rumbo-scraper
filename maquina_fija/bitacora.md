@@ -2906,3 +2906,13 @@
 - Exportación: `exportar_catalogo` con línea `Archivo: data/catalogo_depurado.json`.
 - Nada escrito en producción. Listo para cargar: UNSJ Mecánica y Metalurgia (lote de 1 universidad; se carga desde la Mac con `importar_scraper.py --solo=UNSJ`).
 - Siguiente: Ing. Química UNSJ (texto de la ordenanza, lector propio con chequeo literal); después Exactas, FFHA, FACSO y EUCS (38 carreras en `cola_sin_motivo UNSJ` menos las dos cargadas).
+
+## 2026-11-01 (481) — UADER Prof. Educación Física (46 materias) cargada en la base; `carreras_de_guias` NO aplicada
+
+- Arranque: sin `PARAR`; `ps` sin otro operador. Tests: 1097, 1 falla ajena (UCASAL, "Currículum"), no tocada.
+- `cola_sin_motivo UADER`: 19 carreras sin plan ni motivo (la mayoría profesorados en `ingresantes.uader.edu.ar`, páginas `js`).
+- `planes_documentos UADER`: vista previa con 1 plan, Prof. Educación Física (47 materias, 4 años), leído del Drive del plan que linkea la página `ingresantes.uader.edu.ar/node/113`. `--apply` cargó 47 materias en la base.
+- `carreras_de_guias UADER` (vista previa, no aplicada): propone 38 carreras nuevas y retirar 1 (Lic. en Interpretación Instrumental, sin plan). Las 38 no están en la base, que solo tiene carreras sin plan en producción: pueden tener plan completo allí y aplicarlo las duplicaría. Hace falta cruzarlas con producción antes de aplicar.
+- Primera verificación contra la exportación anterior (stale): no contaba las 47 nuevas. Se exportó, se verificó y se volvió a exportar. Resultado: materias 46/49 en UADER (Prof. EF 46/47); la materia no verificada, "Práctica Educativa de Nivel Primario", no figura en el plan oficial y el exportador la deja fuera. Exportada: 46 materias de Prof. EF.
+- Nada escrito en producción. Listo para cargar: UADER Prof. Educación Física (46 materias; lote de 1, con `importar_scraper.py --solo=UADER`).
+- Siguiente: UNC (Córdoba, 41 carreras sin plan ni motivo en `cola_sin_motivo`; FFyH y Monserrat siguen vacías, reintentar); después UNR y UNLP (CABA/GBA y Rosario por prioridad). En UADER: lector para las páginas `js` de los profesorados, y decidir `carreras_de_guias` con producción.
