@@ -2602,3 +2602,16 @@
 - Vigilancia, para revisar antes de confiar en esas corridas (no bloquea Argentina): `uba` materias 336→124 y posgrados 592→443; `austral` materias 1375→843; `ub` carreras 37→25; `udesa` sedes 4→3 y localidades 3→2. Se reportan en `vigilancia.md` como CAYÓ.
 - Producción: nada nuevo para cargar. Sin credenciales.
 - Siguiente: revisar la vigilancia CAYÓ de UBA y Austral antes de su próxima importación; luego UNR `pdf_con_texto` de FCEIA/UCASAL/UCSE y lo que siga en `sondeo_universidades.csv`, eligiendo primero las de CABA/GBA/Córdoba/Salta.
+
+## 2026-11-01 (456) — UNC Lic. en Lengua y Literatura Inglesa (30 materias) y Tec. en Sistemas Digitales (15): leídas, verificadas, listas para cargar
+
+- Tests de arranque: ver `/tmp/tests_455b.log` (corridos al inicio del ciclo).
+- Elegida UNC (Córdoba, prioridad) por tener filas `pdf_con_texto` y `plan_en_otra_pagina` abiertas.
+- `planes_documentos UNC` (vista previa): 2 planes con lectores existentes. Lengua y Literatura Inglesa desde `lenguas.unc.edu.ar` (`plan_titulo_y_lista`), 30 materias en 5 años. Tec. en Sistemas Digitales desde `fcefyn.unc.edu.ar` (plan 2025), 15 materias en 3 años.
+- `planes_documentos UNC --apply`: escrito en la base del scraper. Fuentes en `data/unc_planes.json`.
+- Exportado y `verificar_catalogo UNC`: materias 45 de 45 verificadas (literales en la fuente). Quedan 2 `no_lo_dice` de Astronomía (Astron. de Posición y Métodos Numéricos), de antes, no de este ciclo.
+- Exportado de nuevo al final.
+- **No aplicada: `carreras_de_guias UNC --apply`.** La vista previa marca 7 carreras de la base como "retiradas" (guía 112, iguales 58, nuevas 54, retiradas 7). `--apply` borra esas carreras y sus materias. Dos de ellas son estas dos (la guía las nombra "Licenciatura en Lengua y Literatura Inglesas" y "Tecnicatura Universitaria en Sistemas Digitales" con otro encabezado). Aplicarla las borraría después de cargarlas. Las otras 5 (Matemática Aplicada, Astronomía, Diseño Industrial, Ingeniería Mecánica e Ingeniería Electromecánica, Diseño del Paisaje) hay que revisarlas a mano antes de cualquier `--apply`.
+- Código: sin cambios (lectores existentes). Nada que commitear salvo `maquina_fija/`.
+- Producción: nada cargado. Sin credenciales. Listo para cargar: UNC, lote de 1.
+- Siguiente: UCASAL (Salta, 30 `pdf_con_texto`) o UNC FCQ `pdf_con_texto`.
