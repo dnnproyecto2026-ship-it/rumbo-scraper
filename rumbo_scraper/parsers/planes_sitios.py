@@ -3730,6 +3730,32 @@ def plan_denominacion_ubicacion(texto: str) -> list[tuple[str, int]]:
     return unicas
 
 
+def plan_campos_y_descriptores(texto: str) -> list[tuple[str, int]]:
+    """Mendoza's Técnico Profesional designs of 2026 (Tecnicatura en
+    Administración de Empresas): the names come from the table "Organización
+    curricular por campos de formación" (one unit per line, then its format and
+    hours), the year from the descriptors, where each unit opens a line
+    "7. Name:" under "PRIMER AÑO" / "SEGUNDO AÑO" / "TERCER AÑO"."""
+    lineas = [clean_text(l.replace("\f", "")) for l in texto.splitlines()]
+    nombres: dict[str, str] = {}
+    for linea in lineas:
+        fila = re.match(r"^(?:[A-ZÁÉÍÓÚ]{4,}\s+)?(\D{6,}?)\s+(?:M[óo]dulo|Taller|Seminario|Asignatura|Pr[áa]ctica)\s+\d+\s+\d+$", linea)
+        if fila:
+            nombres.setdefault(comparison_key(fila.group(1)), fila.group(1).strip())
+    anio, materias, vistas = 0, [], set()
+    for linea in lineas:
+        cabeza = re.fullmatch(r"(?i)(primer|segundo|tercer|cuarto)\s+a[ñn]o", linea)
+        if cabeza:
+            anio = _ANIO_INDICE[cabeza.group(1).lower()]
+            continue
+        titulo = re.match(r"^\d{1,2}\s*\.\s*(\D+?)\s*:?$", linea)
+        clave = comparison_key(titulo.group(1)) if titulo else ""
+        if anio and clave in nombres and clave not in vistas:
+            vistas.add(clave)
+            materias.append((nombres[clave], anio))
+    return materias if len(materias) == len(nombres) else []
+
+
 def plan_formato_ubicacion(texto: str) -> list[tuple[str, int]]:
     """A Province of Buenos Aires design of 2017 on (Profesorado de Inglés;
     the Técnico Profesional ones of 2023): each unit a heading ("Pedagogía",

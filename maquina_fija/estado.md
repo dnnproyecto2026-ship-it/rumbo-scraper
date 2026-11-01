@@ -146,3 +146,5 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - Ciclo 430 (2026-11-01): Mendoza Geografía 2025 (40 materias) registrado en `DISENOS`; listo para `planes_disenos --apply` desde la Mac junto con Historia. Cola: Mendoza Biología 2025 y Lengua 2023 (formato distinto), PBA Psicopedagogía/Trabajo Social.
 
 - Ciclo 433 (2026-11-01): PBA Acomp. Terapéutico y Análisis de Sistemas = escaneados; Instrumentación Quirúrgica (módulos sin año) y Servicios Gastronómicos (texto roto) sin lector confiable. Nada listo para cargar. Cola: lector "Módulo:" por año (Instrumentación Quirúrgica), Misiones Administración, Mendoza Primaria.
+
+- Ciclo 434 (2026-11-01): Mendoza Tec. Sup. en Administración de Empresas (26 materias) registrada en `DISENOS` (lector `plan_campos_y_descriptores`); listo para `planes_disenos --apply` desde la Mac. Cola: otras tecnicaturas de Mendoza en el Boletín Oficial (Higiene y Seguridad, Enología, Enfermería).

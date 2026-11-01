@@ -585,6 +585,47 @@ Régimen de cursado: anual
             ("Geografía física II", 2)])
 
 
+class PlanCamposYDescriptores(unittest.TestCase):
+    def test_nombres_de_la_tabla_y_anio_de_los_descriptores(self):
+        texto = """
+  Campo                               Nombre                           Formato     HCS        HCC
+
+                       Matemática Aplicada                                  Módulo       60            40
+
+  GENERAL              Inglés Técnico                                       Taller       90            60
+
+Subtotal General                                                                       150       100
+
+                     Contabilidad                                   Módulo   120           80
+PRÁCTICAS
+PROFESIONALIZ Práctica Profesionalizante I                   Taller   120           80
+ANTES
+5.3 Descriptores por espacio curricular
+    PRIMER AÑO
+
+   1. Matemática aplicada:
+Conjuntos numéricos.
+   2. Inglés técnico
+Finalidades formativas (A1–A2):
+   3. Práctica profesionalizante I
+1. Un punto numerado dentro del texto.
+       SEGUNDO AÑO
+   4. Contabilidad:
+"""
+        self.assertEqual(p.plan_campos_y_descriptores(texto), [
+            ("Matemática Aplicada", 1), ("Inglés Técnico", 1), ("Práctica Profesionalizante I", 1),
+            ("Contabilidad", 2)])
+
+    def test_sin_el_anio_de_alguna_unidad_no_hay_plan(self):
+        texto = """
+Matemática Aplicada                                  Módulo       60            40
+Contabilidad                                   Módulo   120           80
+    PRIMER AÑO
+   1. Matemática aplicada:
+"""
+        self.assertEqual(p.plan_campos_y_descriptores(texto), [])
+
+
 class PlanCordoba(unittest.TestCase):
     TEXTO = """
                     PROFESORADO DE EDUCACIÓN INICIAL: 1º AÑO

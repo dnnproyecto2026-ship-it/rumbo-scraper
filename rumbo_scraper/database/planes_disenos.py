@@ -240,6 +240,10 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
             "https://institutodelbicentenario-infd.mendoza.edu.ar/sitio/wp-content/uploads/2025/07/"
             "RESOL-2023-6867-GDEMZA-DGE-Profesorado-de-Educacion-Inicial.pdf",
             planes_sitios.plan_mapa_curricular_numerado),
+        # Res. DGE 57/26 (Boletín Oficial de Mendoza, 19/01/2026), its Anexo.
+        "Tecnicatura Superior en Administración de Empresas": (
+            "https://boe.mendoza.gov.ar/default/public/publico/verpdf/7e81ae38cdf0ca340f5cbd1a0c6b3450da221ab459/anexo",
+            planes_sitios.plan_campos_y_descriptores),
         # The 2025 update (Res. DGE 2025), as the ENS 9001 publishes it.
         _SECUNDARIA + "Historia": (
             "https://ens9001-infd.mendoza.edu.ar/sitio/wp-content/uploads/2025/03/"

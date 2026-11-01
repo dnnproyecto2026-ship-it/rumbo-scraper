@@ -2413,3 +2413,9 @@
 - Servicios Gastronómicos (Res. 6176/25, 31): texto con kerning roto ("COM PRAS", "Gast ronomía", "8 ."), unidades sin número o partidas entre líneas y años no explícitos; no se puede cotejar literal. No se registra.
 - Sin cambios de código ni de datos; nada que exportar ni cargar.
 - Siguiente: lector de "Módulo:" por año para Instrumentación Quirúrgica; Misiones Administración, Mendoza Primaria; universidades `pdf_con_texto` restantes de `sondeo_universidades.csv`.
+
+## 2026-11-01 (434) — Mendoza Tecnicatura Superior en Administración de Empresas (10 ofertas): lector `plan_campos_y_descriptores`, registrado en `DISENOS`
+- Tests OK (1056). Res. DGE 57/26 (Boletín Oficial de Mendoza, 19/01/2026); el plan está en el Anexo (enlace dentro del PDF de la resolución, `boe.mendoza.gov.ar/.../anexo`, leído con el visitante del repo). Misiones: sin diseño ubicable (la búsqueda solo trae otras provincias).
+- Lector: nombres de la tabla "Organización curricular por campos de formación", año de los descriptores ("PRIMER AÑO" → "N. Nombre"). 26 materias en 3 años (11/9/6), igual que la grilla 5.2 del documento; los 26 nombres salen literalmente de la tabla del documento.
+- Nada escrito en datos (el padrón de institutos no está en esta máquina). Listo para `planes_disenos --apply` en la Mac.
+- Siguiente: Mendoza Higiene y Seguridad (9), Enología (9), Enfermería (8) con el mismo tipo de anexo del Boletín Oficial; Lengua/Matemática 2025.
