@@ -2484,3 +2484,13 @@
 - La vista previa quedó en `data/planes_documentos.json` y la borré para que no se aplique por accidente.
 - Sin cargar: Enfermería (29680, código 20 perdido al cruzar página), Informática (14396, orientaciones mezcladas), Turismo (5176, texto). Sin cambios en el sondeo.
 - Siguiente: decidir Arquitectura; nombre partido de Enfermería; UNC FCQ Química (anexo); UGD y UNL `plan_en_otra_pagina`.
+
+## 2026-11-01 (445) — UNDAV Arquitectura decidida (no se carga); UNT filo Letras/Inglés registradas; UNCuyo sigue caída. Nada escrito en datos
+- Tests: 1062 corridos, 1 falla ajena (UCASAL "Currículum", por `data/vocabulario_materias.txt` sin commitear). No se tocó.
+- UNDAV Arquitectura (26030), decisión: NO se carga. Revisé el PDF (`pdftotext -layout`): los códigos 32 y 37 son ambos "Taller de Proyecto Arquitectónico VI", el 49 y el 56 son ambos "Práctica Profesional Supervisada I", el 29 es "Práctica de Obra Ii" y el 43 tiene el nombre partido ("…Arquitectónico" / "VIII" en la línea siguiente). Los nombres son literales al documento, pero el plan copiaría errores evidentes de tipeo. Pendiente: pedir a UNDAV la versión corregida (pedido para `entregables/`, lo envía una persona) o registrar como "documento con errores" y cerrar.
+- UNT filo Letras (`filo.unt.edu.ar/letras/`) e Inglés (`/ingles/`): la página publica el plan por año como texto (sí es `plan_en_pagina`), pero el ciclo superior se reparte por título (Profesorado y Licenciatura, y en Inglés además tres orientaciones) con grupos de electivas por cantidad ("2 Electivas de Formación Disciplinar del Grupo A"). Un solo plan por carrera mezclaría planes. Pendiente: lector por título que tome las electivas por grupo, o los folletos PDF ("Descargá el folleto con los dos planes") con su lector. No cargado.
+- UNT csnat (Arqueología, Cs. Biológicas): no revisado a fondo en este ciclo: Arqueología trae cuatrimestres en texto y Cs. Biológicas tiene dos tablas (sin leer). Siguiente.
+- UNCuyo: `www.uncuyo.edu.ar` sigue sin conectar (`planes_documentos UNCuyo`: 0 planes en 48 s). Cuarta vez (350, 399, 416, 445). Reintentar otro día; no se evade.
+- UNDAV Enfermería (29680): sigue sin cargar (código 20 perdido al cruzar página). Recuperarlo implica tocar la extracción de pdfplumber; no se hizo.
+- Sin cambios de código ni de datos; nada que exportar ni cargar.
+- Siguiente: UNT csnat (Arqueología, Cs. Biológicas, Tec. Documentación); UNL y UGD `plan_en_otra_pagina`; UNC FCQ Química (anexo); UNDAV Enfermería (código 20).

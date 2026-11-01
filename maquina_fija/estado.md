@@ -161,3 +161,10 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 ## Actualización ciclo 444 (2026-11-01)
 - UNDAV Arquitectura: lector `plan_por_codigo` corregido (commit 2591b8ff, local). Plan NO cargado: el PDF oficial repite nombres ("Taller … VI", "Práctica Profesional Supervisada I") y tiene "Práctica de Obra Ii". Pendiente de decisión (bitácora 444). Nada listo para cargar en este ciclo.
 - Siguiente: decidir Arquitectura; Enfermería (código 20); UNC FCQ Química (anexo); UGD y UNL `plan_en_otra_pagina`.
+
+## Actualización ciclo 445 (2026-11-01)
+- Nada nuevo listo para cargar en este ciclo. Sin cambios en datos ni en código.
+- UNDAV Arquitectura (26030): decidida como NO cargada. El PDF oficial repite nombres ("Taller de Proyecto Arquitectónico VI" en códigos 32 y 37; "Práctica Profesional Supervisada I" en 49 y 56) y trae "Práctica de Obra Ii" (bitácora 445).
+- UNT filo Letras e Inglés: plan por año en la página, pero el ciclo superior se reparte por título y por orientación con electivas por grupo. Pendiente de lector por título o de los folletos PDF.
+- UNCuyo: sigue caída (cuarta vez). Reintentar otro día.
+- Siguiente: UNT csnat; UNL y UGD `plan_en_otra_pagina`; UNC FCQ Química (anexo); UNDAV Enfermería (código 20).
