@@ -2787,3 +2787,14 @@
 - Nada escrito en la base. Nada listo para cargar. Producción: sin credenciales.
 - Vigilancia (`vigilancia.md`, cambios de 2026-11-01): caídas a revisar antes de confiar en esas corridas: UB carreras 37→25 (CAYÓ, dos corridas), UBA materias 336→124 y posgrados 592→443 (CAYÓ), Austral materias 1375→843 (CAYÓ), UdeSA localidades 3→2 y sedes 4→3 (CAYÓ), UTDT materias 839→755. No se tocaron. Anotado en `estado.md`.
 - Siguiente: UNC Artes (`pdf_con_texto`: Visuales, Música/Dirección Coral), Prof. Cs. Biológicas (`fcefyn`); luego UNR (19) y UNSa.
+
+## 2026-11-01 (470) — UNC Artes (Visuales y Dirección Coral): registradas con motivo; no se cargan
+
+- Arranque: sin `PARAR`, sin otro operador (`ps` vacío). Tests: 1086, 1 falla ajena (UCASAL "Currículum", no tocada). `planes_documentos UNC` (vista previa): 0 planes, sin cambios en la base.
+- Cola de `estado.md`: UNC Artes (`pdf_con_texto`, dos documentos en `artes.unc.edu.ar`). Los dos PDF están en caché (`data/planes_documentos/`); se leyeron con `pdftotext`, sin escribir en `data/`.
+- Lic. en Artes Visuales (base: `4af20206…`, grado, 5 años): el PDF es el "Plan de Implementación" del plan 2014. Mezcla el plan nuevo con cuatro orientaciones en las mismas filas, electivos y optativos sin nombre, y el plan 1985 en transición. No se carga.
+- Lic. en Dirección Coral (base: `abd1f099…`, grado, 5 años): el PDF (Res. ME 481/2012, 24 páginas) tiene la tabla por año con capa de texto de OCR rota ("~ig~~tura", códigos y cargas mezclados). Los años 2.º a 5.º no se pueden comprobar nombre por nombre. No se carga.
+- Registro: `relevamiento/planes_sin_cargar.json` (+2, con motivo y documento). El archivo se editó en un solo punto (se agregaron las entradas al final; formato original intacto).
+- Nada escrito en la base. Nada listo para cargar. Producción: sin credenciales. Lector nuevo: no (ninguno de los dos PDF tiene un plan limpio que leer).
+- Vigilancia: sin cambios nuevos para revisar en este ciclo; las caídas de 2026-11-01 (UB, UBA, Austral, UdeSA) siguen anotadas en `estado.md`.
+- Siguiente: UNC Prof. Cs. Biológicas (`fcefyn`, `archivo_90.pdf`); luego UNR (19) y UNSa.

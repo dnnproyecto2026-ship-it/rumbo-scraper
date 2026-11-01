@@ -3044,5 +3044,25 @@
    "https://www.odo.unc.edu.ar/carrera/nuevo-plan-de-estudio"
   ],
   "revisado": "2026-11-01"
- }
+ },
+{
+ "universidad": "UNC",
+ "carrera": "Licenciatura en Artes Visuales",
+ "carrera_id": "4af20206-2a79-4f00-8b93-f360c1b194fa",
+ "motivo": "El documento es el 'Plan de Implementación' del plan 2014 (artes.unc.edu.ar/files/presentacion-plan-de-estudios-2014.pdf, texto con capas). Mezcla tres cosas: el plan nuevo de cinco años con cuatro orientaciones (Pintura, Grabado, Escultura, Medios Múltiples) en las mismas filas (p. ej. 'Procesos de Producción y Análisis II (con orientación en a) Escultura ... d) Medios Múltiples'), seminarios electivos y optativos sin nombre (dos 'Seminario electivo' en 2.º año, uno en 4.º y otros en 5.º), y el plan 1985 en transición ('Los planes de las Licenciaturas 1985 estarán vigentes hasta el año 2021'). No se carga: ciclos, orientaciones y planes juntos, y las electivas no tienen nombre en la fuente. Pendiente: elegir la orientación (o cargar el tronco común) y nombrar los electivos desde la fuente. Bitácora 470.",
+ "documentos": [
+  "https://artes.unc.edu.ar/files/presentacion-plan-de-estudios-2014.pdf"
+ ],
+ "revisado": "2026-11-01"
+},
+{
+ "universidad": "UNC",
+ "carrera": "Licenciatura en Dirección Coral",
+ "carrera_id": "abd1f099-6cac-4d9d-bfa3-a689a1430886",
+ "motivo": "El documento es el texto ordenado del plan (Res. ME 481/2012, 24 páginas, artes.unc.edu.ar/files/Plan-estudios-Lic-Direccion-Coral.pdf). La capa de texto de la tabla 'Organización de las materias por año' llega rota por OCR ('~ig~~tura', 'Instrumento Aplicado I (Piano)' mezclado con códigos y cargas horarias, '+100'), y los años 2.º a 5.º no se pueden comprobar nombre por nombre contra el documento. No se carga: un plan malo es peor que ninguno. Pendiente: lector del cuadro (o transcripción de la tabla desde el PDF escaneado) y verificación de cada materia. Bitácora 470.",
+ "documentos": [
+  "https://artes.unc.edu.ar/files/Plan-estudios-Lic-Direccion-Coral.pdf"
+ ],
+ "revisado": "2026-11-01"
+}
 ]
