@@ -2451,7 +2451,7 @@
 - Siguiente: UNLPam Salud (Medicina, Enfermería) `plan_en_otra_pagina`; UNDAV, Misiones Administración.
 
 ## 2026-11-01 (440) — Vista previa de `planes_documentos` sobre 10 universidades: 0 planes, nada escrito en datos
-- UNLPam, UNNE, UDE, UNT, UDA, UDC, UCongreso y UMendoza: `Planes: 0`. UNR, UNaM y UNRC no terminaron dentro del tope de 300 s por universidad (sin salida); reintentar de a una con más tiempo.
+- UNLPam, UNNE, UDE, UNT, UDA, UDC, UCongreso, UMendoza y UNRC: `Planes: 0`. UNR y UNaM no terminaron dentro del tope de 300 s por universidad (sin salida); reintentar de a una con más tiempo.
 - Tests: 1056 OK, 1 falla ajena (`test_planes_sitios.PlanUcasalCorrelatividades`: "Curriculum" vs "Currículum"; depende de `data/vocabulario_materias.txt`, sin commitear y no mío). No se tocó.
 - Sin cambios de código ni de datos; nada que exportar ni cargar.
-- Siguiente: UNR/UNaM/UNRC una por una con tiempo largo; UCH y UNC `pdf_con_texto`; Instrumentación Quirúrgica PBA.
+- Siguiente: UNR y UNaM una por una con tiempo largo; UCH y UNC `pdf_con_texto`; Instrumentación Quirúrgica PBA.
