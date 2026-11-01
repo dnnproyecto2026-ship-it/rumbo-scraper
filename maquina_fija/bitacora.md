@@ -2667,3 +2667,18 @@
 - Pendiente, sin lector: Derecho UNC Notariado (digesto 2001, `pdf_con_texto`) y Prof. en Cs. Jurídicas (`pdf_con_texto`). El PDF no está en caché del repo; no lo leí ni escribí datos a partir de él. Próximo paso: leerlo con el visitante del repo, escribir lector o hoja para `planes_manuales` con verificación literal.
 - Otras filas UNC abiertas (sin cambios): enfermería FCM (PDF 2018, sin lista en la página), fono y tecnología (`plan_en_otra_pagina`), artes (Visuales, Dirección Coral), fcefyn Prof. Cs. Biológicas.
 - Sin código nuevo, sin base modificada, nada listo para cargar. Producción: sin credenciales, nada cargado.
+
+## 2026-11-01 (461) — UNLu: los 8 PDF `pdf_con_texto` revisados; 6 registrados pendientes con motivo, nada cargado
+
+- Arranque: sin `PARAR` ni otro operador (solo mi lanzador). Tests: 1077 corridos; 1 falla ajena (UCASAL "Currículum", ya en HEAD), no tocada.
+- Elegida UNLu (GBA, con filas abiertas). Lo cerrado antes no se reabre: Ing. Química UNSa ya tiene motivo (bitácora 731-732), UNDAV ya tiene su trabajo (443-448).
+- Descargados con el `Visitante` del repo a `data/planes_documentos/` (caché, no versionada): Educación Física (Res. HCS 418-25), Geografía (531-25), Matemática (248-24), Eduini, Historia, Prof. Adultos. Leídos con `pdftotext -layout`.
+  - Lic. en Educación Física (418-25): plan 15.09 a distancia con alternativas de idioma ("o") y optativos. No se elige por la institución.
+  - Lic. en Geografía (531-25): el enlace es el reglamento de tesis, no el plan.
+  - Lic. en Matemática (248-24): solo cambia los requisitos de ingreso del CCC; el plan está en la Res. 0407-23, que el enlace no nombra.
+  - Lic. en Historia (06.10), Lic. en Educación Inicial (26.04), Prof. en Enseñanza Media de Adultos (33.01): cuadros con optativos marcados y alternativas (`o`, `u`). No se carga sin elegir.
+- Lic. y Prof. en Ciencias de la Educación ya estaban en el registro (bitácora 402).
+- Escribí 6 entradas nuevas en `relevamiento/planes_sin_cargar.json` (con carrera_id de la base actual, motivo y documento). El registro es seguimiento para personas: no lo lee ningún código.
+- Sin lectores nuevos ni datos nuevos en la base. `verificar_catalogo` y exportación no hacen falta: no cambió ningún dato.
+- Producción: sin credenciales, nada cargado. Nada listo para cargar.
+- Siguiente: UNR Medicina FCM (`pdf_con_texto`, pendiente desde 454) y el profesorado de Arquitectura (resolución 2013, `pdf_con_texto`); o UNDelta/UPE a mano.

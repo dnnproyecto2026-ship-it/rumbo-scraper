@@ -2879,5 +2879,65 @@
    "https://unlc.edu.ar/licenciatura-en-ciencias-ambientales/"
   ],
   "revisado": "2026-10-31"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Licenciatura en Educación Física",
+  "carrera_id": "8ac386c7-b4c5-46df-98e6-3df121802eb9",
+  "motivo": "Res. HCS 418-25, Anexo I (plan 15.09, a distancia, 4 cuatrimestres): el plan trae alternativas de idioma (Inglés I/II, Francés I/II o Portugués I/II, marcadas con \"o\"), dos seminarios optativos y un seminario con equivalencia por otro optativo. Cargarlo implicaría elegir por la institución qué materias entran. No se carga hasta que la universidad defina el recorrido o haya una hoja con esa decisión.",
+  "documentos": [
+   "https://www.planesdeestudio.unlu.edu.ar/sites/www.planesdeestudio.unlu.edu.ar/files/site/RES%20HCS%20418-25.pdf"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Licenciatura en Geografía",
+  "carrera_id": "9d43a490-9f6e-4060-837d-b9da65afd4a4",
+  "motivo": "El enlace de la carrera (Res. HCS 531-25) es el reglamento del trabajo final de investigación (9 páginas): no tiene plan de estudios. El plan no está en el enlace; queda pendiente de ubicar la página o el anexo del plan.",
+  "documentos": [
+   "https://www.planesdeestudio.unlu.edu.ar/sites/www.planesdeestudio.unlu.edu.ar/files/site/res%20hcs%20531-25.pdf"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Licenciatura en Matemática",
+  "carrera_id": "912a010f-d40a-4312-9190-25bf2629335e",
+  "motivo": "El enlace (Res. HCS 248/2024, 30-SCAN) solo cambia los requisitos de ingreso del ciclo de complementación curricular; no trae el plan. El plan está en la Res. HCS-LUJ 0000407-23, que el enlace no nombra. Pendiente de ubicar ese documento.",
+  "documentos": [
+   "https://www.planesdeestudio.unlu.edu.ar/sites/www.planesdeestudio.unlu.edu.ar/files/site/30-SCAN/RES%20HCS%20248-24.pdf"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Licenciatura en Historia",
+  "carrera_id": "627b7a64-7ae1-4240-84cc-eb37655ae03b",
+  "motivo": "Plan 06.10 (Res. HCS 899/22): el ciclo de nivelación trae optativos marcados (3) y alternativas de idioma (Inglés I / Portugués I, con \"o\"). Cargar el plan implicaría elegir por la institución. No se carga hasta tener una hoja con esa decisión.",
+  "documentos": [
+   "https://www.unlu.edu.ar/doc/carg-historia.pdf"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Licenciatura en Educación Inicial",
+  "carrera_id": "a3e908d3-c7f9-4dd3-8f93-9efa5bc4c57e",
+  "motivo": "Plan 26.04 (Res. HCS 1032/23): el cuadro trae \"Optativas Módulo 1\" con alternativas, además de la tesina y de correlatividades por código. Cargar el plan implicaría elegir por la institución. No se carga hasta tener una hoja con esa decisión.",
+  "documentos": [
+   "https://www.unlu.edu.ar/doc/carg-eduini.pdf"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Profesorado en Enseñanza Media de Adultos",
+  "carrera_id": "5d8d474c-67d0-4d92-a68c-c109a8d56e4a",
+  "motivo": "Plan 33.01 (Res. HCS 130/21): el cuadro trae un taller integrador con correlatividades \"30601+otra asignatura\", didácticas especiales alternativas (\"u\" 30611 y siguientes / 30630) y un taller abierto de área (4). Cargar el plan implicaría elegir por la institución. No se carga hasta tener una hoja con esa decisión.",
+  "documentos": [
+   "https://www.unlu.edu.ar/doc/carg-prof-adultos.pdf"
+  ],
+  "revisado": "2026-11-01"
  }
 ]
