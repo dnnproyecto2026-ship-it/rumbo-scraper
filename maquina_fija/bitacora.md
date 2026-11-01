@@ -2636,3 +2636,13 @@
 - Código: 2 commits locales (`734bb8e3`, `dde0e678`), cada uno con su prueba. Push no hecho (sin GitHub).
 - Producción: nada cargado. Sin credenciales. Listo para cargar: UCASAL, lote de 1 (Educación Inicial).
 - Siguiente: UNC FCQ `pdf_con_texto` o UNCuyo/UNLP `plan_en_pagina` (CABA/GBA/Córdoba/Salta primero: UNLP y UNC tienen filas abiertas).
+
+## 2026-11-01 (458) — UNC: sin planes nuevos (0 leídos); Bioquímica y Farmacia (FCQ) pendientes con motivo
+
+- Tests de arranque: 1075 corridos; 1 falla ajena (UCASAL "Currículum", ya en HEAD), no tocada.
+- Elegida UNC (Córdoba, prioridad). `planes_documentos UNC` (vista previa): 0 planes. Ningún lector existente toma las filas abiertas de UNC.
+- Química (FCQ) ya tiene plan a mano (`data/planes_manuales_unc_quimica.csv`, mismo PDF 2025): no es trabajo nuevo.
+- **FCQ Bioquímica y FCQ Farmacia** (sondeo `pdf_con_texto`, mismo PDF `ORD_5_2014.pdf`): es una ordenanza de 2014 que compara los planes 2007 de las dos carreras, con las materias en columnas y ciclos mezclados en el texto (`pdftotext -layout` deja "Bioffsica Qufmica", "Bioqufmica de Macromoleculas", orientaciones juntas con materias de la otra carrera). No se puede comprobar cada nombre contra el documento, y no queda claro cuál es el plan vigente. **No cargadas, pendientes** (motivo: columnas mezcladas de dos carreras en un documento de 2007/2014).
+- Sin cambios de código ni de base. Nada listo para cargar. Producción: sin credenciales, nada cargado.
+- Otras filas abiertas de UNC (sin lector, a revisar): artes `pdf_con_texto` (Visuales, Música/Dirección Coral), derecho (Notariado, Prof. Cs. Jurídicas), fcefyn Prof. Cs. Biológicas, FCQ ya citadas; `plan_en_otra_pagina` de enfermería, fono, nutrición, tecnología, eco, sociales, odontología; `plan_en_pagina` de lenguas (ya leída en 456), eco Prof. Cs. Económicas y ODO nuevo plan. Las `caida` se reintentan otro día.
+- Siguiente: UNC `plan_en_pagina`/`plan_en_otra_pagina` (enfermería FCM y nutrición FCM, con página de plan propia) y `pdf_con_texto` de Derecho (Notariado 2001 y Prof. Cs. Jurídicas), que son PDFs de texto simple.
