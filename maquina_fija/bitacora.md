@@ -2375,3 +2375,9 @@
 - Totales: ofertas verificado 13362 / no_lo_dice 501 / fuente_caida 182 / fuente_no_oficial 1953; materias verificado 169552 / no_lo_dice 803 / sin_fuente 1749.
 - Listo para cargar (desde la Mac): posgrados con título/modalidad/duración del ciclo 426. Sin cambios de código; nada que commitear salvo estas notas.
 - Siguiente: lector de grilla por año para Psicopedagogía y Trabajo Social (PBA); `disenos_a_buscar.csv` (Jujuy Inglés, Misiones Administración, Mendoza Primaria).
+
+## 2026-11-01 (428) — Jujuy Profesorado de Inglés (12 ofertas): el diseño solo está como imagen/escaneo, nada escrito en datos
+- Tests OK (1051). Res. 13942-E/19. `ies9-juj.infd.edu.ar/sitio/upload/DC_INGLES.pdf` da 404 (movido). `ies5tello-juj.infd.edu.ar/.../13942-INGLES-20.pdf` es un PDF de 1 página sin capa de texto; `ifdc4-juj.infd.edu.ar` publica la estructura como imagen PNG; `ifdc6m-juj` trae solo correlatividades escaneadas (3 páginas, sin texto).
+- Razón registrada para las 12 ofertas: estructura curricular publicada solo como imagen/escaneo (pdf_escaneado); no se puede comprobar cada materia literalmente. Solo entraría por `planes_manuales` con chequeo contra el documento.
+- Sin cambios de código ni de datos; nada que exportar ni cargar.
+- Siguiente: Misiones Administración de Empresas (14), Mendoza Inicial/Lengua/Matemática (`disenos_a_buscar.csv`); lector de grilla por año para Psicopedagogía y Trabajo Social (PBA).
