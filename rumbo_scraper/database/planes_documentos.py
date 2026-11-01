@@ -264,7 +264,10 @@ _PLAN_EN_OTRA_PAGINA = (# UNT Exactas y Tecnología: Informática's plan page, a
                         # (Its Tecnicatura en Educación Intercultural Bilingüe: the plan page of its menu.)
                         ("fhu.unse.edu.ar", "plan de estudios", planes_sitios.plan_fhu_unse_intercultural),
                         # UNC Nutrición: the career's "Plan de Estudio 2024" (not the 1986 one, nor the Drive copies).
-                        ("nutricion.fcm.unc.edu.ar", "plan de estudio 2024", planes_sitios.plan_nutricion_fcm))
+                        ("nutricion.fcm.unc.edu.ar", "plan de estudio 2024", planes_sitios.plan_nutricion_fcm),
+                        # UNC Fonoaudiología: the "Malla Académica" of the 2021 plan, a list per year. Its two
+                        # unnamed "Optativa" slots make the reader give nothing (the plan is not whole).
+                        ("fono.fcm.unc.edu.ar", "malla académica", planes_sitios.plan_malla_por_anio))
 
 
 # Universities that link every resolution of a career's plan (the

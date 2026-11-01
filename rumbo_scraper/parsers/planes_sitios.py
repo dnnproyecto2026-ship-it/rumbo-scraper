@@ -990,6 +990,30 @@ def plan_nutricion_fcm(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_malla_por_anio(html: str) -> list[tuple[str, int]]:
+    """The UNC Fonoaudiología's "Malla Académica" page: a heading per year
+    ("1° Año") and, in the column after it, a paragraph per subject. A slot
+    with no name ("Optativa") is not a subject, and a plan that has one is not
+    the whole plan: the electives the Facultad offers are not on the page
+    (the same as Corretaje's, bitácora 462). So the page gives nothing then."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    materias: list[tuple[str, int]] = []
+    for titulo in soup.find_all(["h2", "h3", "h4"]):
+        anio = anio_de(_texto(titulo))
+        if not anio:
+            continue
+        columna = titulo.find_parent("div")
+        bloque = columna.find_next_sibling("div") if columna else None
+        if bloque is None:
+            return []
+        for parrafo in bloque.find_all("p"):
+            texto = _texto(parrafo)
+            if re.fullmatch(r"(?i)(?:asignaturas?\s+)?(?:optativas?|electivas?)", texto):
+                return []
+            _agregar(materias, texto, anio)
+    return desde_el_primero(materias)
+
+
 def _plan_tablas_por_anio(html: str) -> list[tuple[str, int]]:
     """A heading per year ("Primer Año") and, under it, a table of one
     subject per row (the UNR's Ciencia Política): a table under any other

@@ -1606,3 +1606,24 @@ V.3.5. Áreas de Conocimientos
 
     def test_el_lector_vuelve_al_general_si_no_reconoce_el_formato(self):
         self.assertTrue(getattr(p.plan_codigo_y_anio, "respaldo", False))
+
+
+class PlanMallaPorAnio(unittest.TestCase):
+    def test_un_encabezado_por_anio_y_un_parrafo_por_materia(self):
+        html = """<div class="fusion-column-wrapper"><div class="fusion-text-3"><h2><span>1° Año</span></h2></div>
+        <div class="fusion-text-4"><p><a href="x.pdf">Lingüística</a></p><p>Eufonía</p></div></div>
+        <div class="fusion-column-wrapper"><div class="fusion-text-5"><h2><span>2° Año</span></h2></div>
+        <div class="fusion-text-6"><p>Fonación I</p></div></div>"""
+        self.assertEqual(p.plan_malla_por_anio(html), [("Lingüística", 1), ("Eufonía", 1), ("Fonación I", 2)])
+
+    def test_una_optativa_sin_nombre_no_deja_leer_el_plan(self):
+        html = """<div class="fusion-column-wrapper"><div class="fusion-text-3"><h2>1° Año</h2></div>
+        <div class="fusion-text-4"><p>Eufonía</p></div></div>
+        <div class="fusion-column-wrapper"><div class="fusion-text-5"><h2>2° Año</h2></div>
+        <div class="fusion-text-6"><p>Optativa</p><p>Fonación I</p></div></div>"""
+        self.assertEqual(p.plan_malla_por_anio(html), [])
+
+    def test_sin_primer_anio_no_es_el_plan(self):
+        html = """<div class="fusion-column-wrapper"><div class="fusion-text-5"><h2>2° Año</h2></div>
+        <div class="fusion-text-6"><p>Fonación I</p></div></div>"""
+        self.assertEqual(p.plan_malla_por_anio(html), [])

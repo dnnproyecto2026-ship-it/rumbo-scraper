@@ -2962,5 +2962,16 @@
    "https://drive.google.com/file/d/1byeSykGRl45qQH0qkgzLcajPRgYSatMO/view?usp=drive_link"
   ],
   "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Fonoaudiología",
+  "carrera_id": "d1f46bec-2e0b-4d26-9caf-470b3de03b02",
+  "motivo": "El plan 2021 está en la 'Malla Académica' de la carrera, con las materias por año (36 nombradas: 8, 9, 9, 8 y 2 en 5.º año). Pero dos espacios de 5.º año se llaman solo 'Optativa' y la página no enumera sus opciones (las ofrece la Facultad de Ciencias Médicas). Un plan sin esos dos espacios no es el plan: no se carga. Lector plan_malla_por_anio (devuelve vacío por esa regla) con su prueba. Bitácora 464.",
+  "documentos": [
+   "https://fono.fcm.unc.edu.ar/malla-academica/",
+   "https://fono.fcm.unc.edu.ar/plan-de-estudio-2/"
+  ],
+  "revisado": "2026-11-01"
  }
 ]
