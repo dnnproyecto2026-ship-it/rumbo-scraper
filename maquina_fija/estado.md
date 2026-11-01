@@ -140,3 +140,5 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - Próximo: exportar/verificar; lector de grilla PBA Psicopedagogía/Trabajo Social.
 
 - [427] Listo para cargar: posgrados completados (ciclo 426), exportados y verificados.
+
+- Ciclo 429 (2026-11-01): lector `plan_denominacion_ubicacion` + diseño Mendoza Historia 2025 registrado en `DISENOS` (39 materias); listo para `planes_disenos --apply` desde la Mac (necesita el padrón de institutos). Cola: Mendoza Lengua/Matemática 2025 (mismo formato), PBA Psicopedagogía/Trabajo Social.
