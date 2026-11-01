@@ -2986,3 +2986,11 @@
 - `cola_sin_motivo UNC`: 30.
 - Pendiente en UNC: filas accionables del sondeo (`pdf_con_texto`/`plan_en_pagina`/`plan_en_otra_pagina`) de Música (departamento de música), Derecho (Notariado, Prof. Ciencias Jurídicas: ciclo 11 y 460 las dejaron sin lector), FCQ (Bioquímica, Farmacia, Química: ciclo 82 y 33) y Lic. Gestión Universitaria (`eco.unc.edu.ar/nuevos-planes-de-estudio`). Nada de eso cambió en este tick.
 - Nada escrito en la base ni en producción.
+
+## 2026-11-01 (489) — UNC: vista previa de `planes_documentos` sin planes nuevos; Exactas (UNLP) sigue caída
+
+- Tick autónomo: sin `PARAR`; `ps` sin otro operador.
+- `planes_documentos UNC` (vista previa, sin `--apply`): 0 planes, 0 materias. Los pendientes de UNC (Notariado y Prof. Cs. Jurídicas, Música, FCQ) siguen sin lector; no se escribe ninguno en este tick.
+- Exactas (UNLP): reintento, la página sigue vacía.
+- Cola sin cambios: UNC 30, UNLP 9 (las de Exactas).
+- Nada escrito en la base ni en producción.
