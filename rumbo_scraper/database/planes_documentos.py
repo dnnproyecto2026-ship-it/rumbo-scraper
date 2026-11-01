@@ -235,6 +235,7 @@ def _es_de_otra_carrera(html: str, carrera: str) -> bool:
 
 # A word the PDF broke at the end of a line: "Alimen- tos".
 _PALABRA_PARTIDA = re.compile(r"(\w)- (?=[a-záéíóúñ])")
+_ENCABEZADO_DEL_DOCUMENTO = re.compile(r"(?i)correlatividades detalladas|modalidad:\s*presencial")
 _TERMINA_CORTADA = re.compile(r"(?i)\s(de|del|la|las|los|el|y|e|o|u|en|con|para|por|a|al)$")
 
 
@@ -551,7 +552,7 @@ def _leer_documento(archivo: Path, documento: str, carrera: str = "") -> list[tu
             # A reader of the PDF's own tables takes the file.
             if getattr(lector, "ruta", False):
                 try:
-                    leidas = [m for m in lector(str(archivo)) if not _FUERA_DEL_PLAN.search(m[0])]
+                    leidas = _sin_encabezado([m for m in lector(str(archivo)) if not _FUERA_DEL_PLAN.search(m[0])])
                 except Exception:
                     return []
                 if leidas or not getattr(lector, "respaldo", False):
@@ -564,7 +565,7 @@ def _leer_documento(archivo: Path, documento: str, carrera: str = "") -> list[tu
                                        text=True, timeout=60).stdout
             except Exception:
                 return []
-            leidas = [m for m in lector(texto) if not _FUERA_DEL_PLAN.search(m[0])]
+            leidas = _sin_encabezado([m for m in lector(texto) if not _FUERA_DEL_PLAN.search(m[0])])
             # A site whose documents come in several layouts (UBA's Medicina):
             # the ones its reader does not know go to the general reader.
             if leidas or not getattr(lector, "respaldo", False):
@@ -655,8 +656,17 @@ def _leer(archivo: Path, carrera: str = "") -> list[tuple[str, int | None]]:
             materias = plan_por_cuatrimestre.leer_pdf(str(archivo))
     except Exception:
         return []
-    return [(_PALABRA_PARTIDA.sub(r"\1", nombre), anio) for nombre, anio in materias
-            if not _FUERA_DEL_PLAN.search(nombre)]
+    return _sin_encabezado([(_PALABRA_PARTIDA.sub(r"\1", nombre), anio) for nombre, anio in materias
+                            if not _FUERA_DEL_PLAN.search(nombre)])
+
+
+def _sin_encabezado(materias: list[tuple[str, int | None]]) -> list[tuple[str, int | None]]:
+    # UCASAL's tables run the page header ("Plan de Estudio y Correlatividades
+    # Detalladas / Carrera: / Modalidad: Presencial") into a subject's name. That
+    # name is not the document's, so the whole reading is left out, not trimmed.
+    if any(_ENCABEZADO_DEL_DOCUMENTO.search(nombre) for nombre, _ in materias):
+        return []
+    return materias
 
 
 def _texto(archivo: Path) -> str:

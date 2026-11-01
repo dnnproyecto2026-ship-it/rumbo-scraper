@@ -169,6 +169,11 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - UNCuyo: sigue caída (cuarta vez). Reintentar otro día.
 - Siguiente: UNT csnat; UNL y UGD `plan_en_otra_pagina`; UNC FCQ Química (anexo); UNDAV Enfermería (código 20).
 
+## Actualización ciclo 449 (2026-11-01)
+- UCASAL: Guía Universitario de Turismo (30) y Prof. Filosofía (31) verificadas y exportadas: **listo para cargar** (UCASAL, lote de 1). Perito en Accidentología (25) en la base pero sin fuente verificable: NO cargar hasta resolverlo.
+- Prof. Educación Física y Lic. Fonoaudiología: PDF con el encabezado pegado a un nombre; descartadas, no cargadas (bitácora 449).
+- Código: `_sin_encabezado` en `planes_documentos.py` (commit pendiente).
+
 ## Actualización ciclo 448 (2026-11-01)
 - UNDAV Licenciatura en Enfermería (29680): NO cargada. Tres nombres (códigos 20, 35 y 51) cruzan el pie de página del PDF y el verificador literal los rechaza (bitácora 448). Hoja en `data/planes_manuales_undav_enfermeria.csv`. Nada listo para cargar.
 - AVISO: `planes_manuales` reescribe `data/planes_manuales_resultado.csv` entero. En el ciclo 448 pisó su estado sin commitear (no recuperable). Antes de cada vista previa, copiar ese archivo.
