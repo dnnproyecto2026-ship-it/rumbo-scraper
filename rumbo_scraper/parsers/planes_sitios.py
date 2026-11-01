@@ -654,8 +654,11 @@ def plan_ucasal_correlatividades(texto_con_columnas: str) -> list[tuple[str, int
         if abierta is not None:
             # The name's next line: indented, in capitals, before the prerequisites' columns.
             trozo = re.split(r"\s{2,}", crudo.strip())[0] if crudo.startswith("        ") else ""
+            # (A name cut after a connecting word goes on whatever the line starts with:
+            # "… JARDÍN MATERNAL, 2 Y" / "3 AÑO", where the 3 is the name's.)
+            sigue_el_nombre = bool(abierta) and bool(re.search(r"\s(?:Y|E|O|DE|DEL|LA|EL|LOS|LAS|EN|CON)$", " ".join(abierta)))
             if trozo and not re.match(r"^(?:Aprob|Reg|\.)", trozo) and trozo == trozo.upper() \
-                    and re.search(r"[A-ZÁÉÍÓÚÑ]", trozo) and not re.search(r"\d", trozo[:3]):
+                    and re.search(r"[A-ZÁÉÍÓÚÑ]", trozo) and (sigue_el_nombre or not re.search(r"\d", trozo[:3])):
                 abierta.append(trozo)
             elif not crudo.strip() or re.match(r"^\s*P[áa]gina\b", crudo):
                 continue

@@ -1428,6 +1428,23 @@ class PlanUcasalCorrelatividades(unittest.TestCase):
             ("Práctica I: Contexto, Comunidad y Escuela", 1),
             ("Psicología del Desarrollo Infantil", 2), ("Práctica II: Currículum", 2)])
 
+    def test_nombre_cortado_tras_un_conector_sigue_en_la_linea_que_empieza_con_un_numero(self):
+        texto = """                    PLAN DE ESTUDIO Y CORRELATIVIDADES DETALLADAS
+ 1° Año
+08 0100 DIDÁCTICA GENERAL        4    0 Anual
+ 2° Año
+08 0200 DIDÁCTICA ESPECIAL       4    0 Anual
+ 3° Año
+08 2040 PRÁCTICA III:            7    0 Anual
+        PRÁCTICA DE LA
+        ENSEÑANZA EN EL
+        JARDÍN MATERNAL, 2 Y
+        3 AÑO
+"""
+        self.assertEqual(p.plan_ucasal(texto), [
+            ("Didáctica General", 1), ("Didáctica Especial", 2),
+            ("Práctica III: Práctica de la Enseñanza en el Jardín Maternal, 2 y 3 Año", 3)])
+
 
 class PlanFazUnt(unittest.TestCase):
     _HTML = """<div>Primer Año</div><div>primer cuatrimestre</div>
