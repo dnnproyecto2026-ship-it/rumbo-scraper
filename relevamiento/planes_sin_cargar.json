@@ -3024,5 +3024,15 @@
    "https://www.eco.unc.edu.ar/files/comunicacion/PDFs/2018OC00555-creacionLGU.pdf"
   ],
   "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Profesorado en Ciencias Económicas",
+  "carrera_id": "e85c1a78-808f-4975-ad47-a8e223bf752d",
+  "motivo": "El plan está en la página de la carrera (eco.unc.edu.ar/carreras-de-grado-estudios/profesorado-en-cs-economicas): 12 materias en 2 años (7 y 5) leídas con plan_por_semestres. La página dice \"La carrera tiene una duración de dos años\" y tiene cuatro cuatrimestres, así que el plan está completo, pero la base no tiene duración (duracion_anios nulo) y parsers.duracion no reconoce esa frase; sin duración, _parece_el_plan_entero rechaza un profesorado que llega solo a 2.º año. No se carga hasta que la duración quede registrada desde la fuente (decidir si el parser debe leer \"duración de dos años\" o si se completa a mano con la cita). Bitácora 468.",
+  "documentos": [
+   "https://www.eco.unc.edu.ar/carreras-de-grado-estudios/profesorado-en-cs-economicas"
+  ],
+  "revisado": "2026-11-01"
  }
 ]

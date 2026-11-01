@@ -2765,3 +2765,14 @@
 - Accento: el lector devuelve «Enseñanzas y Curriculum» (la página dice CURRÍCULUM). Viene de `con_tildes` para nombres en mayúsculas; no lo corregí.
 - No se carga: nada listo para cargar. Base sin cambios. Producción: sin credenciales.
 - Siguiente: diagnosticar por qué `planes_documentos` no toma la URL mapeada; luego ODO nuevo plan, Artes (`pdf_con_texto`), Prof. Cs. Biológicas (fcefyn).
+
+## 2026-11-01 (468) — UNC Prof. en Ciencias Económicas: diagnóstico, registrada con motivo; no se carga
+
+- Arranque: sin `PARAR`, sin otro operador. Tests: 1086, 1 falla ajena (UCASAL "Currículum", no tocada).
+- Causa de "Planes: 0" (pendiente de bitácora 467), en dos partes:
+  1. La clave de `data/urls_propias.json` decía «Profesorado en Cs. Económicas» y la base dice «Profesorado en Ciencias Económicas» (`e85c1a78…`). La exportación no atribuía la URL. Corregida la clave (archivo no versionado).
+  2. El plan sí se lee entero: `plan_por_semestres` da 12 materias (7 en 1.º y 5 en 2.º). La página dice «La carrera tiene una duración de dos años» y tiene cuatro cuatrimestres. Pero la base tiene `duracion_anios` nulo y `parsers.duracion` no reconoce esa frase (`duracion_de_la_pagina` → None). Sin duración, `_parece_el_plan_entero` rechaza un profesorado que llega solo a 2.º año. `completar_duraciones UNC` (vista previa): 0 duraciones.
+- No cambié el parser ni el validador: la frase "duración de dos años" está excluida a propósito (UNQ, duración por ciclo). Decidir si se lee o se completa con cita es para una persona o para un ciclo con prueba propia.
+- Registro: `relevamiento/planes_sin_cargar.json` (+1, carrera_id `e85c1a78…`, motivo con esta causa).
+- Nada escrito en la base. Nada listo para cargar. Producción: sin credenciales.
+- Siguiente: ODO nuevo plan (`plan_en_pagina`), Artes (`pdf_con_texto`), Prof. Cs. Biológicas (fcefyn); luego UNR (19 pendientes) y UNSa.
