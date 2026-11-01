@@ -3449,5 +3449,115 @@
     "https://www.agro.unlp.edu.ar/wp-content/uploads/2025/10/Expediente-PE-IF-con-aprobacion-CS.pdf"
   ],
   "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Licenciatura en Música con orientación en Composición",
+  "carrera_id": "bb12a3fd-8562-41cd-b2ae-3d380341670d",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/composicion/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Profesorado en Música con Orientación Composición",
+  "carrera_id": "b4a6f354-aa52-48b4-b101-64be60dfaf37",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/composicion/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Licenciatura en Música con orientación en Dirección Coral",
+  "carrera_id": "adf7c281-930d-4fc4-9423-0675f056efba",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/direccion-coral/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Profesorado de Música con orientación en Dirección Coral",
+  "carrera_id": "8a7c22a4-4a61-4d0c-9f78-6392ed3065e0",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/direccion-coral/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Licenciatura en Música con orientación en Dirección Orquestal",
+  "carrera_id": "98a722b1-7781-474b-8802-c9d5adca0012",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/direccion-orquestal/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Licenciatura en Música con orientación en Guitarra",
+  "carrera_id": "3f163424-c56a-4700-a1ef-4d522e72fb10",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/guitarra/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Profesorado de Música con orientación en Guitarra",
+  "carrera_id": "5d089c0c-3a60-4f02-ae88-af65af63275b",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/guitarra/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Licenciatura en Música con orientación en Piano",
+  "carrera_id": "e1e2663a-a51c-433d-afa8-31628c4e2cb8",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/piano/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Profesorado de Música con orientación en Piano",
+  "carrera_id": "443ae08c-4496-4eda-8d99-e385e69faf4d",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/piano/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Profesorado de Música con orientación en Educación Musical",
+  "carrera_id": "0733f299-43e6-4941-a8ff-2538c1c6cc96",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/educacion-musical/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Profesorado de Música con Orientación en Música Popular",
+  "carrera_id": "799f9ea7-e18e-48bb-a73a-d83bd3e36010",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/musica-popular/"
+  ],
+  "revisado": "2026-11-01"
 }
 ]

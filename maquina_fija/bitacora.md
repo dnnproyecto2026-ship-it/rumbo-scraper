@@ -2950,3 +2950,13 @@
 - Nada escrito en la base ni en producción. Sin listo-para-cargar nuevo.
 - Pendiente para otra vez: el lector `plan_agro_unlp` debería aceptar "Total de materias del Plan" en cualquier mayúscula y contar las filas del total; eso solo no basta para el 8i de Forestal (41 filas contra 43 de la hoja, que suma idioma y TFC). Decidir la vigencia de cada plan con una persona.
 - Siguiente: UNLP Música de FBA (`plan_en_pagina`, lector `plan_fba_unlp`); después UNC (40 en cola) y UNSJ (36).
+
+## 2026-11-01 (485) — UNLP Música de FBA: 11 carreras registradas como pendientes (una lista por orientación); nada cargado
+
+- Tick autónomo: sin `PARAR`; `ps` sin otro operador. Continuidad de la bitácora 484 (siguiente: Música FBA).
+- Lector `plan_fba_unlp` sobre las páginas de orientación (composicion, direccion-coral, direccion-orquestal, educacion-musical, guitarra, musica-popular, piano; visitante, solo lectura): lee 36–52 materias por página y todos los nombres figuran literales en la página. Así y todo, la vista previa de `planes_documentos` no las tomó.
+- Motivo: ninguna de esas páginas nombra el título (ni "Licenciatura" ni "Profesorado"). La misma lista sirve a la Licenciatura y al Profesorado de cada orientación, igual que en los ciclos 86 y 392. No se puede asignar a una carrera sin decidirlo.
+- Registradas como pendientes en `relevamiento/planes_sin_cargar.json` (11 entradas, con `carrera_id` de la base y la página como documento): Lic. Composición, Prof. Composición, Lic. y Prof. Dirección Coral, Lic. Dirección Orquestal, Lic. y Prof. Guitarra, Lic. y Prof. Piano, Prof. Educación Musical, Prof. Música Popular. `cola_sin_motivo UNLP`: 12.
+- Nota de método: reescribí el registro con `json.dump` y el diff salió de 7.000 líneas; lo restauré desde HEAD y agregué las entradas como texto. El diff final son 110 líneas insertadas.
+- Nada escrito en la base ni en producción.
+- Siguiente: las 12 restantes de UNLP (Farmacia, Biotecnología, Ciencia y Tecnología de Alimentos, Física Médica, Gestión de Recursos, Matemática, Química y Tecnología Ambiental, Óptica, Tec. Alimentos, Tec. Química, Traductorado Inglés, Profesorado de Psicología) necesitan ver cuáles tienen página con plan; después UNC y UNSJ.
