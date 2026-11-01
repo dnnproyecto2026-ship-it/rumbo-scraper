@@ -2646,3 +2646,16 @@
 - Sin cambios de código ni de base. Nada listo para cargar. Producción: sin credenciales, nada cargado.
 - Otras filas abiertas de UNC (sin lector, a revisar): artes `pdf_con_texto` (Visuales, Música/Dirección Coral), derecho (Notariado, Prof. Cs. Jurídicas), fcefyn Prof. Cs. Biológicas, FCQ ya citadas; `plan_en_otra_pagina` de enfermería, fono, nutrición, tecnología, eco, sociales, odontología; `plan_en_pagina` de lenguas (ya leída en 456), eco Prof. Cs. Económicas y ODO nuevo plan. Las `caida` se reintentan otro día.
 - Siguiente: UNC `plan_en_pagina`/`plan_en_otra_pagina` (enfermería FCM y nutrición FCM, con página de plan propia) y `pdf_con_texto` de Derecho (Notariado 2001 y Prof. Cs. Jurídicas), que son PDFs de texto simple.
+
+## 2026-11-01 (459) — UNC Licenciatura en Nutrición (51 materias, 5 años): leída con lector nuevo, cargada en la base, verificada 51/51, lista para cargar. Resto de UNC: pendiente con motivo
+
+- Tests de arranque: 1075 corridos; 1 falla ajena (UCASAL "Currículum", ya en HEAD), no tocada. Sin `PARAR` ni otro operador.
+- Elegida UNC (Córdoba, prioridad) por la fila `plan_en_otra_pagina` de `nutricion.fcm.unc.edu.ar` (sondeo). El plan está en la página "Plan de Estudio 2024" de la carrera (lista por año con cuatrimestres). `planes_documentos UNC` (vista previa) dio 0, porque no había lector para esa forma de página. Lector nuevo `plan_nutricion_fcm` (`rumbo_scraper/parsers/planes_sitios.py`), registrado en `_PLAN_EN_OTRA_PAGINA` por el texto del enlace "plan de estudio 2024" (no por el de 1986 ni por las copias en Drive). Prueba en `tests/test_plan_nutricion_fcm.py` (commit `a7c9e744`).
+- Decisión: el rótulo "Optativa I:" no es materia, pero sus tres opciones (Estrategias Psico-nutricionales…, Iniciativa Emprendedora, Nutrición Aplicada a la Actividad Física y el Deporte) sí están en la lista del plan, en 3.º año. Quedaron cargadas así. Si la persona prefiere no contarlas como materias del plan, hay que sacarlas en la base.
+- Vista previa: 1 plan, 51 materias {1:10, 2:12, 3:15, 4:11, 5:3}, igual que la página. `planes_documentos UNC --apply` escribió en la base del scraper (51 filas).
+- `exportar_catalogo` → `verificar_catalogo UNC`: materias 96/98 (las 2 `no_lo_dice` son de Astronomía, de antes). Nutrición: 51/51 `verificado` (fuente `nuevo-plan-de-estudios/`). Exportación final: `Archivo: data/catalogo_depurado.json`.
+- **No aplicada: `carreras_de_guias UNC --apply`.** Sigue pendiente lo de la bitácora 456 (retiraría carreras de UNC con sus materias). Esta carrera ya estaba en la base; no hacía falta.
+- Enfermería FCM (`plan_en_otra_pagina`, `/plan-de-estudios-18/`): la página no tiene la lista del plan, solo los PDF (RHCD 785/2018, texto ordenado 995/2023). Sin lector nuevo en este ciclo; pendiente.
+- Código: 1 commit local (`a7c9e744`: lector, registro y prueba). Push no hecho (sin GitHub).
+- Producción: nada cargado. Sin credenciales. Listo para cargar: UNC, lote de 1 (Nutrición).
+- Siguiente: UNC `plan_en_otra_pagina` de Enfermería (PDF del plan 2018) y de Fono/Tecnología; `pdf_con_texto` de Derecho (Notariado 2001 y Prof. Cs. Jurídicas).
