@@ -2369,3 +2369,9 @@
 - Tests OK (1051). Vista previa sobre todas las universidades: 605 posgrados con datos (título 228, modalidad 397, duración 299), guardada en `data/posgrados_datos_hallados.json`. Cotejo al azar contra la página de 4 (UNC Farmacia Hospitalaria 3 años, Favaloro Gestión de Servicios de Salud Ocupacional 1 año a distancia, UNAJ Neurofisiología 7 meses, UNPAZ Desarrollo Económico Regional título): coinciden.
 - `--apply`: escritos título 97, modalidad 88, duración 109 (solo campos vacíos). Sin exportar/verificar aún: queda para el próximo ciclo (`exportar_catalogo` → `verificar_catalogo` → `exportar_catalogo`); todavía no está listo para cargar a producción.
 - Siguiente: exportar y verificar posgrados; lector de grilla por año para Psicopedagogía y Trabajo Social (PBA).
+
+## 2026-11-01 (427) — Exportado y verificado el catálogo tras `completar_posgrados`
+- Tests OK (1051). `exportar_catalogo` → `verificar_catalogo` (la primera corrida se cortó por el límite de 10 min en segundo plano; relanzada completa, terminó bien) → `exportar_catalogo` (`Archivo: data/catalogo_depurado.json`). `data/verificaciones.json` intacto y válido.
+- Totales: ofertas verificado 13362 / no_lo_dice 501 / fuente_caida 182 / fuente_no_oficial 1953; materias verificado 169552 / no_lo_dice 803 / sin_fuente 1749.
+- Listo para cargar (desde la Mac): posgrados con título/modalidad/duración del ciclo 426. Sin cambios de código; nada que commitear salvo estas notas.
+- Siguiente: lector de grilla por año para Psicopedagogía y Trabajo Social (PBA); `disenos_a_buscar.csv` (Jujuy Inglés, Misiones Administración, Mendoza Primaria).

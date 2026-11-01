@@ -138,3 +138,5 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 ## Actualización ciclo 426 (2026-11-01)
 - Posgrados: `completar_posgrados --apply` escrito en la base del scraper (título 97, modalidad 88, duración 109). Falta exportar + verificar antes de marcar "listo para cargar".
 - Próximo: exportar/verificar; lector de grilla PBA Psicopedagogía/Trabajo Social.
+
+- [427] Listo para cargar: posgrados completados (ciclo 426), exportados y verificados.
