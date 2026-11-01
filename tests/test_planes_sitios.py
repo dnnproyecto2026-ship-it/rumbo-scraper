@@ -1167,6 +1167,65 @@ TERCER AÑO
             ("Práctica profesionalizante 2: intervenciones en el campo profesional", 2),
             ("Comunicación, tecnología y sociedad", 3)])
 
+    def test_carga_horaria_en_hs_y_nombres_con_las_tildes_del_documento(self):
+        # Psicopedagogía (PBA): headings in capitals without accents, "Carga Horaria: 64 HS", and the
+        # practice units named with their axis; the structure tables carry the accents.
+        texto = """PRIMER AÑO
+
+PSICOLOGIA DEL DESARROLLO I
+
+                    Carga horaria: 64 Horas
+
+PRACTICA PROFESIONAL II- EJE INTRODUCCION AL DIAGNOSTICO
+PSICOPEDAGOGICO
+
+                    Carga horaria: 96 Horas
+
+SEGUNDO AÑO
+
+TALLER DE EVALUACIÓN
+
+                    Carga horaria: 32 Horas
+
+TERCER AÑO
+
+PSICOPATOLOGIA
+
+                    Carga horaria: 64 Horas
+
+CUARTO AÑO
+
+PREVENCION, DIAGNOSTICO Y TRATAMIENTO PSICOPEDAGOGICO
+
+                    Carga Horaria: 96HS
+
+PRACTICA PROFESIONAL IV
+
+                    Carga Horaria: 192 hs.
+
+Psicología del desarrollo I. Diagnóstico y prevención. Psicopatología. Práctica Psicopedagógico
+"""
+        self.assertEqual(p.plan_carga_horaria_con_tildes(texto), [
+            ("Psicología del desarrollo I", 1), ("Práctica Profesional II", 1),
+            ("Taller de evaluación", 2), ("Psicopatología", 3),
+            ("Prevención, diagnóstico y tratamiento psicopedagógico", 4), ("Práctica Profesional IV", 4)])
+
+    def test_rotulo_de_seccion_y_perfil_docente_no_son_del_titulo(self):
+        # Trabajo Social (PBA): the unit that opens a section has its label, and the previous unit's profile, above it.
+        texto = """PRIMER AÑO
+
+DERECHO
+
+                    Carga horaria: 64 horas
+
+Perfil Docente:
+Abogado
+ESPACIO DE LA FORMACIÓN ESPECÍFICA
+TRABAJO SOCIAL I
+                    Carga horaria: 96 horas
+"""
+        self.assertEqual(p.plan_carga_horaria(texto), [("Derecho", 1), ("Trabajo social I", 1)])
+
     def test_unidad_en_mayusculas_partida_antes_o_dentro_del_titulo(self):
         texto = """PRIMER AÑO
 SUJETOS DE LA RECREACIÓN - Carga horaria: 2 horas reloj por semana

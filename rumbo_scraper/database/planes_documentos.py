@@ -661,7 +661,7 @@ def _texto(archivo: Path) -> str:
 
 
 def _parece_el_plan_entero(carrera: str, materias: list[tuple[str, int | None]],
-                           duracion: float | None = None) -> bool:
+                           duracion: float | None = None, anios_de_tecnicatura: int = 3) -> bool:
     # A completion cycle ("Licenciatura en Administración (CCC)") is part of
     # a degree: UNQ's page for it shows the whole degree's plan.
     if re.search(r"(?i)\(ccc\)|complementaci[óo]n curricular", carrera):
@@ -687,7 +687,8 @@ def _parece_el_plan_entero(carrera: str, materias: list[tuple[str, int | None]],
     # under the last year (Río Cuarto's Psicopedagogía: 52 in the fourth).
     if max(Counter(anios).values()) > MAS_POR_ANIO:
         return False
-    if comparison_key(carrera).startswith("tecnicatura") and max(anios) > 3:
+    # (The province's four-year tecnicaturas, Psicopedagogía and Trabajo Social, say so in their design.)
+    if comparison_key(carrera).startswith("tecnicatura") and max(anios) > anios_de_tecnicatura:
         return False
     # Terms counted as years: UNL's design pages run to a "seventh year" of
     # a four-year degree. No degree here runs past six (Medicina).

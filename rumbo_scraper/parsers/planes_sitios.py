@@ -3400,6 +3400,12 @@ def _titulo_de_unidad(lineas: list[str], i: int) -> str:
             r"(?i)^(?:ubicaci[óo]n|r[ée]gimen|carga horaria|formato)\b", l)), None)
         if otro:
             bloque = bloque[:otro]
+    # The label of the section the unit opens ("ESPACIO DE LA FORMACIÓN ESPECÍFICA") is not its heading,
+    # nor is the previous unit's "Perfil Docente" above it.
+    rotulo_de_seccion = max((k for k, l in enumerate(bloque[:-1]) if re.match(
+        r"(?i)^(?:espacio|campo) de la (?:formaci[óo]n|pr[áa]ctica)\b", l)), default=None)
+    if rotulo_de_seccion is not None:
+        bloque = bloque[rotulo_de_seccion + 1:]
     # A heading set in capitals over two lines ("TALLER DE JUEGOS Y MATERIALES"
     # / "LÚDICOS") is one.
     mayusculas = len(bloque) > 1 and all(l.isupper() for l in bloque[-2:])
@@ -3520,7 +3526,8 @@ def plan_carga_horaria(texto: str, solo_numeradas: bool = False) -> list[tuple[s
         if not mismo:
             # (A numbered unit may drop the colon: "13. Derecho Comercial – Carga horaria 2 (dos) módulos".)
             mismo = re.match(r"^(\d{1,2}\.\s+.+?)\s*[-–]\s*carga horaria\s+\d", linea, re.I)
-        if not anio or not (mismo or re.match(r"(?i)^carga horaria\s*:\s*\d+\s*horas?\b", linea)):
+        # (Psicopedagogía writes "Carga Horaria: 64 HS" and "96HS" in its fourth year.)
+        if not anio or not (mismo or re.match(r"(?i)^carga horaria\s*:\s*\d+\s*(?:horas?|hs)\b", linea)):
             continue
         # (A heading wrapped over two lines leaves its tail, "Recreativos - Carga horaria: 4", alone.)
         # (Numbered units, "1. Fundamentos de Matemática para Seguridad - Carga horaria: ...", are whole.)
@@ -3543,6 +3550,43 @@ def plan_carga_horaria(texto: str, solo_numeradas: bool = False) -> list[tuple[s
             vistas.add(comparison_key(nombre))
             unicas.append((nombre, a))
     return desde_el_primero(unicas)
+
+
+def _con_tilde(palabra: str, acentuadas: dict[str, str]) -> str:
+    """The word with the accent the document gives it, keeping its first letter's case
+    (and its Roman figure and punctuation)."""
+    partes = re.fullmatch(r"(\W*)(\w+)(\W*)", palabra)
+    if not partes or re.fullmatch(r"[IVX]+", partes.group(2)) or partes.group(2).lower() != comparison_key(partes.group(2)):
+        return palabra
+    nucleo = partes.group(2)
+    acentuada = acentuadas.get(comparison_key(nucleo), nucleo.lower()).lower()
+    if nucleo[:1].isupper():
+        acentuada = acentuada.capitalize()
+    return partes.group(1) + acentuada + partes.group(3)
+
+
+def plan_carga_horaria_con_tildes(texto: str) -> list[tuple[str, int]]:
+    """A Province of Buenos Aires design of a tecnicatura superior whose unit
+    headings are set in capitals without accents ("PSICOLOGIA DEL DESARROLLO I"),
+    read as `plan_carga_horaria` does, with the accents the document itself gives
+    the same words elsewhere (its structure tables: "Psicología del desarrollo I"),
+    and the practice units under their plain names: "PRACTICA PROFESIONAL II- EJE
+    INTRODUCCION AL DIAGNOSTICO PSICOPEDAGOGICO" is the structure's "Práctica
+    Profesional II"."""
+    acentuadas: dict[str, str] = {}
+    for palabra in re.findall(r"[A-Za-zÁÉÍÓÚÑáéíóúñÜü]+", texto or ""):
+        if re.search("[áéíóúü]", palabra):
+            acentuadas.setdefault(comparison_key(palabra), palabra)
+    materias = []
+    for nombre, anio in plan_carga_horaria(texto):
+        practica = re.match(r"(?i)^pr[aá]ctica profesional\s+(\d|[ivx]+)\b", nombre)
+        if practica:
+            numero = {"1": "I", "2": "II", "3": "III", "4": "IV"}.get(practica.group(1), practica.group(1).upper())
+            nombre = f"Pr\u00e1ctica Profesional {numero}"
+        else:
+            nombre = " ".join(_con_tilde(palabra, acentuadas) for palabra in nombre.split())
+        materias.append((nombre[:1].upper() + nombre[1:], anio))
+    return materias
 
 
 def plan_estructura_numerada(texto: str) -> list[tuple[str, int]]:
