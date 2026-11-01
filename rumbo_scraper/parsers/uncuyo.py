@@ -40,7 +40,7 @@ def nombre_de_la_unidad(texto: str) -> str:
 def leer_catalogo(html: str, pagina: str = CATALOGO) -> list[CarreraDeLaGuia]:
     carreras = []
     for tarjeta in BeautifulSoup(html or "", "html.parser").select("div.card-estudio"):
-        enlace = tarjeta.select_one("h3.card-title a[href]")
+        enlace = tarjeta.select_one(".card-title a[href]")
         corto = tarjeta.select_one("span.nombre_corto")
         oficial = tarjeta.select_one("span.nombre")
         facultad = tarjeta.select_one("span.facultad")
@@ -102,5 +102,70 @@ def leer_plan(html: str) -> list[tuple[str, int]]:
         if re.fullmatch(r"(?i)optativas?\s*\**", linea):
             continue
         if linea not in [m for m, _ in materias]:
+            materias.append((linea, anio))
+    return materias
+
+
+# The same plan as a table, one cell a row: a row for each year, a row for
+# each term ("Anual:", "Primer Semestre:") and one for each subject. The
+# electives are not the plan's subjects here: a heading of them ("Optativas:")
+# skips the rows under it until the next year, an elective row ("Optativa:
+# Inglés") skips only itself. The notes after the plan end it.
+_FIN_DE_LA_TABLA = re.compile(r"(?i)^(?:para obtener|al finalizar)")
+# Rows of trajectories ("Trayecto Periodismo…"): the student takes one of
+# them, so the table is not one plan.
+_TRAYECTOS = re.compile(r"(?i)^(?:trayecto\b|materias \d)")
+_TITULO_DE_OPTATIVAS = re.compile(r"(?i)^(?:espacios curriculares )?optativ(?:as|os)"
+                                  r"(?:\s+(?:anual(?:es)?|primer\s+semestre|segundo\s+semestre|cuatrimestral))?\s*:?$")
+_OPTATIVA_DE_UNA_FILA = re.compile(r"(?i)^(?:optativas?|electivas?)(?:\s+[IVX\d]+)?\s*:\s*\S")
+_SUBTITULO_DE_TERMINO = re.compile(r"(?i)^(?:anual(?:es)?|(?:primer|segundo)\s+(?:semestre|cuatrimestre))\s*[:;]?$")
+# A row that is a rule or a slot, not a subject: "Optativa/Electiva I", "2 Electivas",
+# "Espacio curricular optativo", "Idioma: Inglés o Francés se podrá acreditar…", "NOTA: (*)…".
+_NO_ES_UNA_MATERIA = re.compile(r"(?i)\b(?:optativ|electiv)|^espacio\s+(?:curricular\s+)?(?:optativo|electivo)"
+                                r"|^idioma\s*(?::|$)|^nota\b|^\(\*\)|\bacreditar\b"
+                                r"|\bsolo examen\b|\bEC de\b|\(se cursa\b")
+
+
+def leer_plan_tabla(html: str) -> list[tuple[str, int]] | None:
+    """The plan of a page whose table has one cell a row. ``None`` when the
+    page has no such table; ``[]`` when a subject's name is broken on the page
+    ("Preparacio?n"): a name not written as the document has it is not loaded."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    filas = []
+    for fila in soup.find_all("tr"):
+        celdas = [clean_text(c.get_text(" ")) for c in fila.find_all(["td", "th"])]
+        celdas = [c for c in celdas if c]
+        if len(celdas) == 1:
+            filas.append(celdas[0])
+    if not any(_ANIO.match(linea) for linea in filas):
+        return None
+    materias: list[tuple[str, int]] = []
+    anio, bloque_optativo = None, False
+    for linea in filas:
+        if _FIN_DE_LA_TABLA.match(linea):
+            break
+        if _TRAYECTOS.match(linea):
+            return []
+        encabezado = _ANIO.match(linea)
+        if encabezado:
+            clave = encabezado.group(1).lower()
+            anio, bloque_optativo = _ANIOS.get(clave) or int(clave), False
+            continue
+        if _TITULO_DE_OPTATIVAS.match(linea):
+            bloque_optativo = True
+            continue
+        if bloque_optativo or not anio or _SUBTITULO_DE_TERMINO.match(linea):
+            continue
+        # A heading that groups the rows under it ("Rotaciones clínicas:", "Optativa 1:"
+        # with its options): whether those rows are the plan's or its choices is not
+        # on the page, so the plan is not read.
+        if linea.endswith(":") and not _OPTATIVA_DE_UNA_FILA.match(linea):
+            return []
+        # (A row of a whole sentence, a seminar's list of areas, is no subject's name.)
+        if _OPTATIVA_DE_UNA_FILA.match(linea) or len(linea) > 150 or _NO_ES_UNA_MATERIA.search(linea):
+            continue
+        if re.search(r"\w\?\w", linea):
+            return []
+        if (linea, anio) not in materias:
             materias.append((linea, anio))
     return materias

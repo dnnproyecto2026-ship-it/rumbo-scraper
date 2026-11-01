@@ -854,7 +854,10 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
             # Licenciatura en Lengua y Literatura Italianas to the Inglesas'):
             # the page's own title names the other one, and its plan is not
             # this career's.
-            if _es_de_otra_carrera(html, carrera["nombre_carrera"]):
+            # (UNCuyo gives each career its own page, whose title may be the
+            # short name: its "Licenciatura en Biología" is the Ciencias
+            # Básicas' orientation in Biología, with that plan.)
+            if not host.endswith("uncuyo.edu.ar") and _es_de_otra_carrera(html, carrera["nombre_carrera"]):
                 continue
             # A page that shows the plan in a frame of another page (UNJu's
             # Humanidades: <iframe src="carreras/LicLetras.html">).
@@ -882,8 +885,10 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
             if not en_la_pagina and host.endswith("unl.edu.ar"):
                 en_la_pagina = [(materia, None) for materia in unl.leer_plan(html)]
             # The UNCuyo, year by year and term by term.
+            # (Its table of one cell a row first: a page with a broken name reads as none.)
             if not en_la_pagina and host.endswith("uncuyo.edu.ar"):
-                en_la_pagina = uncuyo.leer_plan(html)
+                tabla = uncuyo.leer_plan_tabla(html)
+                en_la_pagina = uncuyo.leer_plan(html) if tabla is None else tabla
             # Universities that lay the plan out their own way on the page:
             # their reader knows it better than the general one (which read
             # UNLZ Derecho's hours as a plan).
@@ -902,7 +907,9 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
             en_la_pagina = (enteras or lecturas or [en_la_pagina])[-1]
             # Where the site's own reader finds nothing, the general one, year
             # by year, on the sites it was checked on.
-            if not en_la_pagina and any(host.endswith(d) for d in _RESPALDO_POR_ANIOS):
+            # (A UNCuyo page whose table does not read as a plan is not read year by year, either.)
+            if not en_la_pagina and any(host.endswith(d) for d in _RESPALDO_POR_ANIOS) \
+                    and not (host.endswith("uncuyo.edu.ar") and uncuyo.leer_plan_tabla(html) is not None):
                 en_la_pagina = planes_sitios.plan_por_anios(html)
             # (A reading that is not the whole plan does not stop the search:
             # the UNL's page gives a few lines, its plan is the document.)
