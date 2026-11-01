@@ -3579,5 +3579,16 @@
     "https://www.psico.unlp.edu.ar/carreras"
   ],
   "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Licenciatura en Gestión de Recursos para Instituciones Universitarias (sólo para trabajadores no docentes)",
+  "carrera_id": "e30cf58d-21ed-435a-89df-7bca47e2ecbe",
+  "motivo": "Sin plan vigente confirmado. La página oficial de la Licenciatura (unlp.edu.ar/gestion, capacitación laboral) vino vacía al leerla con el visitante. El único plan encontrado es un PDF de 2018 de un concurso docente de Jurídicas (jursoc.unlp.edu.ar, 'plandeestudios-modificado2018'), que no dice si rige, y un anuncio de Instagram habla de 'un nuevo plan de estudios'. No se carga: hay que confirmar con la UNLP cuál rige y de dónde sale. Bitácora 487.",
+  "documentos": [
+    "https://unlp.edu.ar/gestion/administracion_y_finanzas/planificacionygestion/capacitacionlaboral/licenciatura_en_gestion_de_recursos_para_instituciones",
+    "https://www.jursoc.unlp.edu.ar/documentos/no_docentes/concursotecni/plandeestudios-modificado2018.2Licenciatura.pdf"
+  ],
+  "revisado": "2026-11-01"
 }
 ]

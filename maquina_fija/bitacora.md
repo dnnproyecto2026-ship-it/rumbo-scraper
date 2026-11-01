@@ -2968,3 +2968,11 @@
 - Traductorado Público en Lengua Inglesa (FaHCE) y Profesorado de Psicología (psico.unlp.edu.ar/carreras): sondeo `sin_plan_publicado`, ya cerrado; registradas como pendientes en `relevamiento/planes_sin_cargar.json` con ese motivo (diff de 20 líneas, sin reformatear).
 - Pendiente en la cola UNLP: Exactas (9, caídas) y Lic. en Gestión de Recursos para Instituciones Universitarias (no tiene fila en el sondeo; falta ubicar su página oficial con búsqueda y leer con el visitante). `cola_sin_motivo UNLP`: 10.
 - Nada escrito en la base ni en producción.
+
+## 2026-11-01 (487) — UNLP: Gestión de Recursos registrada como pendiente; Exactas sigue caída
+
+- Tick autónomo: sin `PARAR`; `ps` sin otro operador.
+- Exactas: reintento de dos páginas (alimentos, matemáticas), siguen vacías. Queda para otro día.
+- Lic. en Gestión de Recursos para Instituciones Universitarias: la página oficial (unlp.edu.ar/gestion, capacitación laboral) vino vacía con el visitante. El único plan hallado es un PDF de 2018 de un concurso docente de Jurídicas, sin confirmación de vigencia; un anuncio de Instagram habla de un plan nuevo. Registrada como pendiente en `relevamiento/planes_sin_cargar.json` con ambas fuentes; no se carga.
+- `cola_sin_motivo UNLP`: 9 (las 9 de Exactas, caídas).
+- Nada escrito en la base ni en producción.
