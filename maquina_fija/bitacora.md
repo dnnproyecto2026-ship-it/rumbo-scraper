@@ -2925,3 +2925,14 @@
 - La página no tiene las materias: son PDF de Drive. Resolución RHCD-2023-995 (2 págs.) con un adjunto embebido "TEXTO ORDENADO plan de estudios 2018" (67 págs., extraído con `pdfdetach` a `/tmp`, nada en el repo). El adjunto trae el Anexo IV (materias por año) pero su título dice "PROPUESTA de REFORMA CURRICULAR": no se puede afirmar que sea el plan vigente sin una decisión humana. Ningún lector del repo abre adjuntos embebidos (`grep` sin resultados), y `planes_manuales` no podría verificar los nombres contra el PDF de 2 págs.
 - Registrada como bloqueada/pendiente en `relevamiento/planes_sin_cargar.json` (motivo y documentos, `revisado` 2026-11-01). Nada escrito en la base ni en `data/`. Nada listo para cargar. Producción: sin credenciales.
 - Siguiente: reintentar FFyH y Monserrat (vacías); revisar Música/Teatro y Psicología en `cola_sin_motivo UNC` (nombres distintos en el registro); decidir si se escribe un lector de adjuntos embebidos (serviría a otros planes en Drive) o si Enfermería espera a una persona.
+
+## 2026-11-01 (483) — UNLP Tec. en Producción Agropecuaria (Inchausti): 41 materias en la base; listo para cargar
+
+- Arranque: sin `PARAR`; `ps` sin otro operador. Tests: 1097, 1 falla ajena (UCASAL, "Currículum"), no tocada.
+- Cola: `cola_sin_motivo` (base del scraper) da 943 carreras sin plan ni motivo; UNC 40, UNSJ 36, UNLP 26, UNR 20 (ya trabajada en 475). Elegida UNLP (GBA, prioridad).
+- `planes_documentos UNLP` (vista previa): 1 plan nuevo, Tec. Universitaria en Producción Agropecuaria (3 años, 41 materias), leído con el lector `plan_inchausti` de `inchausti.unlp.edu.ar/academico/estudios-terciarios/...`.
+- Chequeo literal: los 41 nombres figuran en la página fuente (visitante del repo, solo lectura).
+- `--apply` cargó 41 materias en la base del scraper. Exportación, `verificar_catalogo UNLP` (materias 41/58: las 41 nuevas verificadas; las 17 restantes son de planes anteriores y no tienen fuente verificada) y re-exportación con `Archivo: data/catalogo_depurado.json`.
+- Nada escrito en producción. Listo para cargar: UNLP (lote de 1, `importar_scraper.py --solo=UNLP`), desde la Mac.
+- Sin cambios de código: no hay commit de código en este ciclo; los datos viven en la base y en exportaciones ignoradas por git.
+- Siguiente: UNLP Ingeniería Agronómica y Forestal (`plan_en_otra_pagina`, `agro.unlp.edu.ar/.../planes-de-estudio/`); Música de FBA (páginas `plan_en_pagina`, lector `plan_fba_unlp` revisar por qué no toma estas); después UNC (40 en cola) y UNSJ.
