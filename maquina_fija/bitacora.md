@@ -3003,3 +3003,12 @@
 - `cola_sin_motivo UNQ`: 33 carreras sin plan ni motivo. Siguientes filas accionables de UNQ: Ing. en Alimentos ya cerrada; quedan Lic. en Biotecnología (PDF migración 5d2f7a7c…) y Prof. de Historia (RCS 359/22).
 - Otras candidatas sin lector de dominio (para los próximos ciclos): UNM Ing. Electrónica (PDF no en caché, `unm.edu.ar/files/Plan-de-estudios-Ingeniera-en-Electrnica.pdf`), UNSTA Prof. en Inglés (`plan_en_pagina`), UNCA Prof. en Letras (PDF en `huma.unca.edu.ar`).
 - Nada escrito en la base ni en producción.
+
+## 2026-11-02 (491) — UNQ Licenciatura en Biotecnología registrada como pendiente; nada cargado
+
+- Tick autónomo: sin `PARAR`; `ps` sin otro operador. Tests: 1097, 1 falla ajena (`test_planes_sitios`, UCASAL "Currículum"), no tocada.
+- Corrijo la bitácora 490: Música de UNC (Dirección Coral) ya estaba registrada desde el ciclo 470, y Lic. en Lengua y Literatura Inglesa figura como listo para cargar desde el 456. La cola de UNC no tiene filas accionables sin motivo en `pdf_con_texto` de Artes, Derecho ni FCQ salvo las ya citadas.
+- UNQ, Lic. en Biotecnología (sondeo `pdf_con_texto`, PDF de migración en caché, 8 páginas con capa de texto): tres ciclos (introductorio, inicial, superior) con horas, créditos y correlativas, sin año de cursada. Misma regla que Ingeniería en Alimentos (bitácora 490). Registrada en `relevamiento/planes_sin_cargar.json` con `carrera_id` 8432a5f5 (grado, de la base). Edición de texto, diff de 10 líneas.
+- Siguientes filas de UNQ: Profesorado de Historia (RCS 359/22, `pdf_con_texto`, sin leer todavía). UNM Ing. Electrónica y UNSTA Prof. en Inglés siguen como candidatas.
+- Vigilancia: sin cambios nuevos en `vigilancia.md`; las caídas de 2026-11-01 (UB, UBA, Austral, UdeSA, UMSA, UTDT, Palermo) siguen anotadas en `estado.md`, sin revisar.
+- Nada escrito en la base ni en producción. Los archivos sin commitear que no son míos (`data/planes_manuales_resultado.csv`, `entregables/maquina_fija/prompt.md`) no se tocaron ni se commitearon.

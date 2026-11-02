@@ -3700,5 +3700,15 @@
       "https://www.unq.edu.ar/wp-content/uploads/2024/02/plan_de_estudio_ing._en_alimentos_rcs_no_424_22.pdf"
     ],
     "revisado": "2026-11-02"
+  },
+  {
+    "universidad": "UNQ",
+    "carrera": "Licenciatura en Biotecnología",
+    "carrera_id": "8432a5f5-a0f0-4eb2-8d0e-a26dcfff5234",
+    "motivo": "Plan vigente (PDF de migración, 8 páginas, con capa de texto): tres ciclos (introductorio, inicial y superior) con horas, créditos y correlativas, sin año de cursada. Cargarlas obligaría a inferir el año: no se carga (misma regla que Ingeniería en Alimentos, bitácora 490, y Lic. en Química por ciclos, bitácora 12). Pendiente de decisión humana o de un lector por ciclo. Bitácora 491.",
+    "documentos": [
+      "https://www.unq.edu.ar/wp-content/uploads/migracion/documentos/5d2f7a7c4f96a.pdf"
+    ],
+    "revisado": "2026-11-02"
   }
 ]
