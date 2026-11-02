@@ -104,6 +104,27 @@ def preparar(siglas: list[str]) -> None:
     print(f"{len(filas)} carreras de {len(set(f['universidad'] for f in filas))} universidades -> {TAREAS}")
 
 
+def texto_original(fuente: Any, link: str) -> str:
+    """The document's text with its case and accents. ``Fuentes.leer`` gives the plain text the verifier compares
+    with (lower case, no accents), and an AI that copies names from it writes them that way: the page's HTML or
+    the PDF's own text is what it reads. A document known only by its plain text (a picture) gives nothing."""
+    from rumbo_scraper import verificacion as v
+    from rumbo_scraper.database.verificar_catalogo import _texto_del_pdf
+
+    leido = fuente.leer(link)
+    if not leido["ok"]:
+        return ""
+    if leido.get("html"):
+        return v.texto_de_html(leido["html"])
+    try:
+        respuesta = fuente.visitante.client.get(link)
+    except Exception:
+        return ""
+    if respuesta.status_code == 200 and (respuesta.content[:5] == b"%PDF-" or link.lower().split("?")[0].endswith(".pdf")):
+        return _texto_del_pdf(respuesta.content)
+    return ""
+
+
 def respuesta_a_materias(salida: str) -> tuple[list[tuple[str, int | None]], str]:
     """The subjects of the JSON an AI session answered, or the reason it gave none."""
     cuerpo = re.search(r"\{.*\}", salida, re.S)
@@ -178,9 +199,9 @@ def main() -> None:
     fuentes: dict[str, Any] = {}
     legibles = []
     for t in tareas:
-        leido = fuentes.setdefault(t["sitio"], Fuentes(t["sitio"])).leer(t["link"])
-        if leido["ok"] and len(leido["texto"]) > 800:
-            legibles.append({**t, "texto": leido["texto"]})
+        texto = texto_original(fuentes.setdefault(t["sitio"], Fuentes(t["sitio"])), t["link"])
+        if len(texto) > 800:
+            legibles.append({**t, "texto": texto})
         else:
             print(f"  sin texto: {t['universidad']} {t['carrera'][:50]}", flush=True)
     for f in fuentes.values():
