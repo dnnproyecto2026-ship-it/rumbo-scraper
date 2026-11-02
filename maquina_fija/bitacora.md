@@ -3066,3 +3066,14 @@
 - Local, sin versionar: `data/urls_propias.json` tiene la URL de fcpolit para esta carrera (lo lee `planes_documentos`).
 - `cola_sin_motivo UNR`: 19 → 18. Quedan Psicología (PDF escaneado), Ciencia de Datos (`js`), Tec. en Tecnología Alimentaria en Baigorria (retirada) y las diplomaturas de pregrado.
 - Preview `planes_documentos UNR` completo: corrió más de una hora sin terminar; lo corté. No se escribió nada en la base ni en producción.
+
+## 2026-11-02 (497) — lector de Ciencia Política (fcpolit.unr.edu.ar) corregido; nada cargado
+
+- Arranque: sin `PARAR`, sin otro operador en `ps`. Tests antes: 1097, 1 falla ajena (`test_planes_sitios`, UCASAL "Currículum"), no tocada.
+- Pendiente del ciclo 496: `planes_sitios.plan_tablas_por_anio` daba 0 en la página de la LGU y `_plan_tablas_por_anio` daba 30.
+- Causa: `plan_tablas_por_anio` estaba definida dos veces en `planes_sitios.py`. La de la línea ~1096 (la de fcpolit) la pisaba la de IUA (~7647), que es la que usa `planes_documentos`. Por eso daba 0.
+- Cambio: la de fcpolit pasa a `plan_fcpolit_por_anio` (mismo cuerpo) y `planes_documentos` la mapea al dominio `fcpolit.unr.edu.ar`. Prueba nueva `PlanFcpolitPorAnio` con la estructura de la página (h4 por año y una tabla por año).
+- Verificación contra la página real (bajada una vez con el `Visitante` del repo a `/tmp`, no a la caché del repo): el lector da 30 materias en 4 años, igual que antes con el privado.
+- LGU (`carrera_id` 1d441a85) sigue registrada como pendiente: las 2 electivas sin nombre y la duración (base 5, plan 4) no cambiaron. Esto solo corrige el lector.
+- Commit local `a14e14fb` (3 archivos). Tests: 1098, 1 falla ajena (UCASAL), no tocada. Push no intentado (sin GitHub).
+- Nada escrito en la base ni en producción.
