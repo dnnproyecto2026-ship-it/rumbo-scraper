@@ -189,20 +189,27 @@ def main() -> None:
     cliente = get_supabase_client()
     universidades = {u["nombre_corto"]: u for u in select_all(cliente.table("universidades").select("nombre_corto,sitio_web"))}
     con_materias = {m["carrera_id"] for m in select_all(cliente.table("materias").select("carrera_id")) if m["carrera_id"]}
+    intentadas = set()
+    if VEREDICTOS.exists():
+        with VEREDICTOS.open(encoding="utf-8-sig") as archivo:
+            intentadas = {(f[0], f[1]) for f in csv.reader(archivo, delimiter=";") if len(f) > 1}
     with TAREAS.open(encoding="utf-8-sig") as archivo:
         tareas = [{**t, "duracion": float(t["duracion"]) if t["duracion"] else None, "sitio": universidades[t["universidad"]]["sitio_web"]}
                   for t in csv.DictReader(archivo, delimiter=";")
                   if (not args.siglas or t["universidad"] in set(args.siglas)) and t["carrera_id"] not in con_materias
-                  and t["universidad"] in universidades][args.desde:args.desde + args.limite]
+                  and t["universidad"] in universidades
+                  and (t["universidad"], t["carrera"]) not in intentadas][args.desde:args.desde + args.limite]
     print(f"{len(tareas)} carreras con documento para leer", flush=True)
 
     fuentes: dict[str, Any] = {}
     legibles = []
+    sin_texto: list[dict[str, Any]] = []
     for t in tareas:
         texto = texto_original(fuentes.setdefault(t["sitio"], Fuentes(t["sitio"])), t["link"])
         if len(texto) > 800:
             legibles.append({**t, "texto": texto})
         else:
+            sin_texto.append(t)
             print(f"  sin texto: {t['universidad']} {t['carrera'][:50]}", flush=True)
     for f in fuentes.values():
         f.close()
@@ -215,6 +222,8 @@ def main() -> None:
         veredictos = csv.writer(archivo, delimiter=";")
         for r in respuestas:
             veredictos.writerow([r["universidad"], r["carrera"], r["link"], len(r["materias"]), r["motivo"]])
+        for t in sin_texto:
+            veredictos.writerow([t["universidad"], t["carrera"], t["link"], 0, "sin texto legible (imagen, caída o muy corto)"])
     with SALIDA.open("w", newline="", encoding="utf-8-sig") as archivo:
         escritor = csv.DictWriter(archivo, fieldnames=CAMPOS, delimiter=";")
         escritor.writeheader()
