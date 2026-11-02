@@ -3134,3 +3134,14 @@
 - Vista previa `planes_documentos UNDAV`: solo Arquitectura (ya pendiente). No se aplicó nada. `data/planes_documentos.json` volvió a tener esa entrada: lo dejé en `{}`.
 - `cola_sin_motivo UNDAV`: 6 → 4 (Turismo, Enfermería, Mantenimiento Industrial, Seguridad e Higiene).
 - Nada escrito en la base ni en producción. Commit local con `relevamiento/planes_sin_cargar.json`, esta bitácora y `estado.md`. Push no intentado (sin GitHub).
+
+## 2026-11-02 (502) — UNRC (Córdoba): Veterinaria y Agronómica registradas como pendientes; nada cargado
+
+- Arranque: sin `PARAR`. `ps`: sigue `planes_ia` ajeno (PID 3952087, y su bucle 3952085); no lo toqué ni lancé otro. Tests: 1098, 1 falla ajena (`test_planes_sitios`, UCASAL), no tocada.
+- Elegí UNRC (Córdoba, prioridad): su cola tenía 12 carreras sin plan ni motivo. Los lectores de UNRC existen para Económicas, Exactas y Humanas; Ingeniería y Agronomía/Veterinaria (`ayv`) no tienen.
+- `planes_documentos UNRC` (vista previa): 0 planes, como antes.
+- Medicina Veterinaria (`ayv`, PDF 2022 "Listado del Plan de Estudio con Correlativas", SIAL): plan 1998 V5, vigente, 11 cuatrimestres (5,5 años) y 754 filas de código. El núcleo obligatorio viene seguido de bloques de optativas y orientaciones (Producción Animal, Salud Pública). La base dice 5 años y 0 materias. No hay lector para este listado, y separar el núcleo de los bloques queda para decidirlo después. Registrada como pendiente por la duración y los bloques.
+- Ingeniería Agronómica (`ayv`): la página tiene el plan 1998 V3 (folleto 2022), la transición al plan 2026 (Res. CD 018/25) y el plan nuevo aprobado (RCS 448/24 y RCD 385/24, subido en 2026/09). No se sabe cuál aplica a la cohorte de la base (5 años). Registrada como pendiente.
+- Ingeniería Mecánica (`ing.unrc`, pendiente): la página `grado-mecanica_plan.php` lista cinco versiones del plan (1994 v6, 2005 v0, anexos de 2004 y 2012, texto ordenado 2018) y muestra una grilla por cuatrimestre sin decir cuál rige. El sondeo la marca `plan_en_otra_pagina` y su enlace es el de extracurriculares (equivocado). Queda para el próximo ciclo; no la registré porque no confirmé cuál rige.
+- `cola_sin_motivo UNRC`: 12 → 10 (quedan Eléctrica, Mecánica, Química, Energías Renovables, Telecomunicaciones de `ing.unrc`, Periodismo, Prof. Geografía, Tec. Gestión Agropecuaria, Tec. Gestión Empresarial, Tec. Lenguas).
+- Nada escrito en la base ni en producción; `data/planes_documentos.json` sigue en `{}`. Commit local con `relevamiento/planes_sin_cargar.json`, esta bitácora y `estado.md`. Push no intentado (sin GitHub).

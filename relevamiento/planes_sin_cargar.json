@@ -3974,5 +3974,27 @@
       "http://undav.edu.ar/general/recursos/adjuntos/41248.pdf"
     ],
     "revisado": "2026-11-02"
+  },
+  {
+    "universidad": "UNRC",
+    "carrera": "Medicina Veterinaria",
+    "carrera_id": "7bb5ff27-bc7a-415e-866b-e0f7a29f02c9",
+    "motivo": "Listado SIAL del plan 1998 V5 (Vigente, 11 cuatrimestres = 5,5 años) con correlativas, 754 filas de código: el núcleo obligatorio y, después, bloques de optativas y orientaciones (Producción Animal, Salud Pública, etc.). La base dice 5 años y 0 materias. No se carga: falta decidir la duración (5 o 5,5) y no hay lector para este listado; el núcleo no se separa limpio de los bloques de orientación.",
+    "documentos": [
+      "https://www.ayv.unrc.edu.ar/wp-content/uploads/2022/09/Plan-de-estudio-MED.-VET.-con-correlativas.pdf"
+    ],
+    "revisado": "2026-11-02"
+  },
+  {
+    "universidad": "UNRC",
+    "carrera": "Ingeniería Agronómica",
+    "carrera_id": "ad1422ff-f850-4dae-9fb3-dcb44f44bb46",
+    "motivo": "La página tiene tres documentos del plan: el plan 1998 V3 (folleto de 2022), la transición del plan 1998 V3 al plan 2026 (Res. CD 018/25) y el plan nuevo aprobado (RCS 448/24 y RCD 385/24, subido en 2026/09) con una propuesta de equivalencias (Res. CD 193/26). No se sabe cuál aplica a la cohorte que la base guarda; no se carga hasta confirmarlo. La base dice 5 años.",
+    "documentos": [
+      "https://www.ayv.unrc.edu.ar/wp-content/uploads/2022/08/Plan-de-Estudio-Ingenieria-Agonomica.pdf",
+      "https://www.ayv.unrc.edu.ar/wp-content/uploads/2026/02/Res.-CD.-018-25-Transicion-plan-de-estudio-1998-V3-al-nuevo-plan.pdf",
+      "https://www.ayv.unrc.edu.ar/wp-content/uploads/2026/09/RCS-N°-448-24-y-RCD-N°-385-24-Plan-Nuevo-de-Ing.-Agronomia.pdf"
+    ],
+    "revisado": "2026-11-02"
   }
 ]
