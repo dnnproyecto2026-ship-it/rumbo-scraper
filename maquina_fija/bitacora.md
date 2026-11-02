@@ -3123,3 +3123,14 @@
   - PDF 5176 (Res CS 114/13): sin identificar.
   - Guía Universitario de Turismo y Tec. Mantenimiento Industrial: docx 39316 y 39317, sin caché (la vista previa no los bajó).
 - Nada escrito en la base ni en producción. Commit local (2 archivos + bitácora y estado). Push no intentado (sin GitHub).
+
+## 2026-11-02 (501) — UNDAV: Informática, Abogacía y Materiales registradas como pendientes; nada cargado
+
+- Arranque: sin `PARAR`. `ps`: sigue `planes_ia` ajeno (PID 3952087, y su bucle 3952085); no lo toqué ni lancé otro. Tests: 1098, 1 falla ajena (`test_planes_sitios`, UCASAL), no tocada.
+- Elegí UNDAV: la bitácora 500 la dejó abierta con 6 carreras sin plan ni motivo.
+- Ingeniería en Informática (PDF 14396, 5 años, coincide con la base): tres orientaciones con materias comunes y módulos por cuatrimestre (7.º a 10.º) con códigos y porcentajes TA/TB/C; el año de las materias del ciclo superior depende de la orientación. Registrada como pendiente, sin mezclarlas.
+- Abogacía (PDF 31115): es el Plan de Transición con la matriz de equivalencias (Res. CS 308/2021), no el plan de estudios. El plan 2021 es la Res. CS 128/2021 y no está en ese PDF. Registrada como pendiente; falta ubicar la 128/2021 en la página de la carrera.
+- Ingeniería en Materiales (PDF 41248, Res. CS 13/2023, Anexos I y II): plan por año y cuatrimestre, pero el PDF dice 5 años y la base 6. La resolución además deja sin efecto la Res. CS 672/2022. Registrada como pendiente por la duración.
+- Vista previa `planes_documentos UNDAV`: solo Arquitectura (ya pendiente). No se aplicó nada. `data/planes_documentos.json` volvió a tener esa entrada: lo dejé en `{}`.
+- `cola_sin_motivo UNDAV`: 6 → 4 (Turismo, Enfermería, Mantenimiento Industrial, Seguridad e Higiene).
+- Nada escrito en la base ni en producción. Commit local con `relevamiento/planes_sin_cargar.json`, esta bitácora y `estado.md`. Push no intentado (sin GitHub).

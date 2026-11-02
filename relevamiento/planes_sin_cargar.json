@@ -3944,5 +3944,35 @@
       "http://undav.edu.ar/general/recursos/adjuntos/26030.pdf"
     ],
     "revisado": "2026-11-02"
+  },
+  {
+    "universidad": "UNDAV",
+    "carrera": "Ingeniería en Informática",
+    "carrera_id": "3e34a91e-799d-4c15-a6f9-79ddace68164",
+    "motivo": "Plan en el PDF 14396 (5 años, coincide con la base). Tres orientaciones (Sistemas de Información y Gestión Empresarial, Producción y Automatización Industrial, Sistemas Distribuidos) con materias en común y módulos por cuatrimestre (7.º a 10.º) con códigos y porcentajes TA/TB/C; el año de cada materia del ciclo superior depende de la orientación. No se puede cargar un plan único sin mezclar orientaciones: no se carga.",
+    "documentos": [
+      "http://undav.edu.ar/general/recursos/adjuntos/14396.pdf"
+    ],
+    "revisado": "2026-11-02"
+  },
+  {
+    "universidad": "UNDAV",
+    "carrera": "Abogacía",
+    "carrera_id": "aa38273b-1781-46f3-8ae1-098af58522b1",
+    "motivo": "El PDF 31115 es el Plan de Transición (Res. CS 308/2021) con la matriz de equivalencias, no el plan de estudios: el plan 2021 (Res. CS 128/2021) no está en ese documento. No se carga; hay que ubicar la Res. CS 128/2021 en la página de la carrera.",
+    "documentos": [
+      "http://undav.edu.ar/general/recursos/adjuntos/31115.pdf"
+    ],
+    "revisado": "2026-11-02"
+  },
+  {
+    "universidad": "UNDAV",
+    "carrera": "Ingeniería en Materiales",
+    "carrera_id": "f6d3702a-3f76-4bbb-ba28-338fc78ead66",
+    "motivo": "Plan en el PDF 41248 (Res. CS 13/2023, Anexo I y II, por año y cuatrimestre). El PDF dice 5 años y la base dice 6: no se carga hasta saber cuál es la duración vigente. La resolución también deja sin efecto la Res. CS 672/2022 y corrige la carga horaria de dos materias del 1.er año.",
+    "documentos": [
+      "http://undav.edu.ar/general/recursos/adjuntos/41248.pdf"
+    ],
+    "revisado": "2026-11-02"
   }
 ]
