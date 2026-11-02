@@ -3053,3 +3053,16 @@
 - Sin listado completo y comprobable no hay plan: registrada en `relevamiento/planes_sin_cargar.json` (`carrera_id` b0565251, de la base). Inserción textual de una entrada.
 - `cola_sin_motivo UNR`: 20 → 19. Quedan Diplomaturas de pregrado (su plan vive en la página del ciclo de complementación), Ciencia de Datos (`js`, FCEcon), Gestión Universitaria (`plan_en_otra_pagina`), Psicología (PDF escaneado), Tec. en Tecnología Alimentaria en Baigorria (retirada, bitácora 45).
 - Nada escrito en la base ni en producción.
+
+## 2026-11-02 (496) — UNR Licenciatura en Gestión Universitaria registrada como pendiente; nada cargado
+
+- Arranque: sin `PARAR`, sin otro operador en `ps`. Tests: 1097, 1 falla ajena (`test_planes_sitios`, UCASAL "Currículum"), no tocada.
+- Elegí UNR (Rosario, prioridad) por la cola: Lic. en Gestión Universitaria, `plan_en_otra_pagina` del sondeo (apuntaba al ciclo de complementación, que no la menciona).
+- La página de la carrera (`unr.edu.ar/licenciatura-en-gestion-universitaria/`) manda a `fcpolit.unr.edu.ar/escuelacienciapolitica/lgu/`, que tiene el plan por año en 4 tablas. El PDF oficial es RES CS 398/2026 (30/07/2026, Anexo Único): 32 asignaturas, 4 años, 2100 h. Lo leí con `pdftotext -layout` desde la caché del repo.
+- Cruce con el PDF: 30 nombres de la tabla coinciden con el PDF; quedan 2 electivas sin nombre («Electiva I», «Electiva II») que el PDF no detalla. Mismo criterio que UNM Ingeniería Electrónica.
+- El lector público `planes_sitios.plan_tablas_por_anio` da 0 en esa página; el privado `_plan_tablas_por_anio` da 30. No lo arreglé en este ciclo: queda anotado en estado como próximo paso.
+- Duración: la base tiene la carrera con 5 años; el plan vigente dice 4. No la toqué (es del registro de carreras): revisar antes de cargar.
+- Registrada en `relevamiento/planes_sin_cargar.json` (`carrera_id` 1d441a85, leído de la base con consulta de solo lectura). Inserción textual de una entrada.
+- Local, sin versionar: `data/urls_propias.json` tiene la URL de fcpolit para esta carrera (lo lee `planes_documentos`).
+- `cola_sin_motivo UNR`: 19 → 18. Quedan Psicología (PDF escaneado), Ciencia de Datos (`js`), Tec. en Tecnología Alimentaria en Baigorria (retirada) y las diplomaturas de pregrado.
+- Preview `planes_documentos UNR` completo: corrió más de una hora sin terminar; lo corté. No se escribió nada en la base ni en producción.

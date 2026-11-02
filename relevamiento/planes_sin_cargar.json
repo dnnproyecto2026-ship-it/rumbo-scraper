@@ -3743,5 +3743,16 @@
      "https://fcm.unr.edu.ar/fonoaudiologia-plan-2024/"
    ],
    "revisado": "2026-11-02"
- }
+ },
+  {
+    "universidad": "UNR",
+    "carrera": "Licenciatura en Gestión Universitaria",
+    "carrera_id": "1d441a85-bd28-4548-ae07-241a6161c43b",
+    "motivo": "Plan vigente: RES CS 398/2026 (30/07/2026), Anexo Único en el PDF de la Facultad (fcpolit.unr.edu.ar/wp-content/uploads/2026/08/LGU-Plan-de-estudio-RES.CS-398-2026.pdf): 32 asignaturas en 4 años (2100 h). La página de la carrera (fcpolit.unr.edu.ar/escuelacienciapolitica/lgu/) las trae en tablas por año: se leen 30 nombres; las 2 electivas («Electiva I» y «Electiva II») son slots sin nombre, como en UNM Ingeniería Electrónica. El lector `plan_tablas_por_anio` da 0 en esa página (`_plan_tablas_por_anio` da 30). La base tiene la carrera con 5 años y el plan dice 4: revisar duración antes de cargar. Bitácora 496.",
+    "documentos": [
+      "https://fcpolit.unr.edu.ar/escuelacienciapolitica/lgu/",
+      "https://fcpolit.unr.edu.ar/wp-content/uploads/2026/08/LGU-Plan-de-estudio-RES.CS-398-2026.pdf"
+    ],
+    "revisado": "2026-11-02"
+  }
 ]
