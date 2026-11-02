@@ -3025,3 +3025,12 @@
 - Siguientes candidatas de UNQ, sin lector: pdf_escaneado de Higiene y Seguridad, Automatización y Control (`planes_manuales` con chequeo literal, no hecho), Ciencias Empresariales y Medios Comunitarios. Sin `pdf_con_texto` pendientes en UNQ.
 - Vigilancia: sin cambios; las caídas de 2026-10-31 y 2026-11-01 (UB, UBA, Austral, UdeSA, Palermo) siguen sin revisar.
 - Nada escrito en la base ni en producción. No se tocaron `data/planes_manuales_resultado.csv` ni `entregables/maquina_fija/prompt.md`.
+
+## 2026-11-02 (493) — UNM Ingeniería Electrónica registrada como pendiente; nada cargado
+
+- Tick autónomo: sin `PARAR`; `ps` sin otro operador. Tests: 1097, 1 falla ajena (`test_planes_sitios`, UCASAL "Currículum"), no tocada.
+- UNQ: la cola accionable (`pdf_con_texto`) quedó cerrada con los ciclos 490–492. Lo que queda son `pdf_escaneado` (Higiene y Seguridad, Automatización y Control, Ciencias Empresariales, Medios Comunitarios, Tec. Tecnología Ambiental y Petroquímica) y `caida`/`js`/`plan_en_otra_pagina`: no se tocaron en este ciclo.
+- UNM (sin registro en `planes_sin_cargar.json`, cola de 5): elegí Ingeniería Electrónica (sondeo `pdf_con_texto`). `planes_documentos UNM` (vista previa): 0 planes. El PDF es el plan de Dic. 2017 (Texto Ordenado RUNM 395/17, en caché). La organización curricular tiene la «Asignatura específica de orient.» y la «electiva de orient.» sin nombre (dependen de Redes, Multimedios o Aplicaciones Agropecuarias) y el código 2070 en dos renglones. `plan_unm` lo rechaza, y la regla de no cargar lo que no se puede comprobar literal aplica.
+- Registrada en `relevamiento/planes_sin_cargar.json` (`carrera_id` b242b7cc, de la base, por lectura). Inserción textual de una entrada; el archivo conserva el resto sin cambios.
+- `cola_sin_motivo UNM`: 5 → 4. Quedan Tec. Biotecnología, Tec. Electrónica (PDF de 3 orientaciones, 2017), Tec. Indumentaria y Prof. Educación Secundaria (plan modificado de 2026).
+- Nada escrito en la base ni en producción.

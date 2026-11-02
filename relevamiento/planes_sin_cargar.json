@@ -3722,5 +3722,15 @@
       "https://www.unq.edu.ar/wp-content/uploads/2023/09/RCS-359-22-profesorados-1.pdf"
     ],
     "revisado": "2026-11-02"
-  }
+  },
+ {
+   "universidad": "UNM",
+   "carrera": "Ingeniería Electrónica",
+   "carrera_id": "b242b7cc-5558-415b-a50b-d9ac7ac0a0a4",
+   "motivo": "Plan de estudios Dic. 2017 (Texto Ordenado RUNM 395/17, PDF en caché): la organización curricular tiene la «Asignatura específica de orient.» y la «electiva de orient.» (años 2 a 6) sin nombre, según la orientación (Redes, Multimedios, Aplicaciones Agropecuarias), y el código 2070 aparece en dos renglones. `plan_unm` no la lee (correcto: tiene filas sin nombre y códigos repetidos). No se carga: sin nombre no se verifica literal. Pendiente de decidir si se carga el núcleo sin orientaciones o se registra una hoja por orientación. Bitácora 493.",
+   "documentos": [
+     "https://www.unm.edu.ar/files/Plan-de-estudios-Ingeniera-en-Electrnica.pdf"
+   ],
+   "revisado": "2026-11-02"
+ }
 ]
