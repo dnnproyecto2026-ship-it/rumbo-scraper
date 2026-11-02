@@ -3012,3 +3012,16 @@
 - Siguientes filas de UNQ: Profesorado de Historia (RCS 359/22, `pdf_con_texto`, sin leer todavía). UNM Ing. Electrónica y UNSTA Prof. en Inglés siguen como candidatas.
 - Vigilancia: sin cambios nuevos en `vigilancia.md`; las caídas de 2026-11-01 (UB, UBA, Austral, UdeSA, UMSA, UTDT, Palermo) siguen anotadas en `estado.md`, sin revisar.
 - Nada escrito en la base ni en producción. Los archivos sin commitear que no son míos (`data/planes_manuales_resultado.csv`, `entregables/maquina_fija/prompt.md`) no se tocaron ni se commitearon.
+
+## 2026-11-02 (492) — UNQ Profesorado de Historia registrado como pendiente; nada cargado
+
+- Tick autónomo: sin `PARAR`; `ps` sin otro operador. Tests: 1097, 1 falla ajena (`test_planes_sitios`, UCASAL "Currículum"), no tocada.
+- `planes_documentos UNQ` (vista previa): 0 planes, 0 materias. Sin cambios en la base ni en `data/`.
+- UNQ, Profesorado de Historia (sondeo `pdf_con_texto`, RCS 359/22): el PDF no es el plan. Es el anexo de reconocimiento de asignaturas para egresados de la Licenciatura en Historia (leído completo, sin plan de la carrera). Descartado como fuente.
+- La página de la carrera (`/carrera/95-profesorado-de-historia/`) sí trae el plan en 8 tablas HTML: tres ciclos (introductorio, inicial, superior) con horas, créditos y correlativas, sin año de cursada; electivas "Curso Electivo 1-3" sin nombre; y listas de electivas de formación específica en otra tabla. El lector `plan_unq_cursos` devuelve 0 (no lo toma). Mismo caso que Ingeniería en Alimentos (490) y Biotecnología (491): no se carga.
+- El PDF de la Res. CS 584/17 (plan en la nube de la UNQ, `nube.unq.edu.ar/s/xTL9bBBrZ3BYP6G`) es escaneado sin capa de texto (5,9 MB, 4 páginas de imagen). No se hizo OCR: no se puede comprobar nombre por nombre contra el documento.
+- Registrada en `relevamiento/planes_sin_cargar.json` con `carrera_id` 6623e477 (grado, de la base). Edición de texto, diff de 13 líneas.
+- `cola_sin_motivo UNQ`: 31 → 30.
+- Siguientes candidatas de UNQ, sin lector: pdf_escaneado de Higiene y Seguridad, Automatización y Control (`planes_manuales` con chequeo literal, no hecho), Ciencias Empresariales y Medios Comunitarios. Sin `pdf_con_texto` pendientes en UNQ.
+- Vigilancia: sin cambios; las caídas de 2026-10-31 y 2026-11-01 (UB, UBA, Austral, UdeSA, Palermo) siguen sin revisar.
+- Nada escrito en la base ni en producción. No se tocaron `data/planes_manuales_resultado.csv` ni `entregables/maquina_fija/prompt.md`.
