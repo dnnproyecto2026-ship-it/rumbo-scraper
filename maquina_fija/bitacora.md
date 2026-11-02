@@ -3034,3 +3034,12 @@
 - Registrada en `relevamiento/planes_sin_cargar.json` (`carrera_id` b242b7cc, de la base, por lectura). Inserción textual de una entrada; el archivo conserva el resto sin cambios.
 - `cola_sin_motivo UNM`: 5 → 4. Quedan Tec. Biotecnología, Tec. Electrónica (PDF de 3 orientaciones, 2017), Tec. Indumentaria y Prof. Educación Secundaria (plan modificado de 2026).
 - Nada escrito en la base ni en producción.
+
+## 2026-11-02 (494) — UNC: sin cambios; ningún lector existente toma su cola
+
+- Tests: 1097, 1 falla ajena (`test_planes_sitios`, UCASAL), no tocada. Sin otro operador en `ps`.
+- `cola_sin_motivo UNC`: 30 carreras sin plan ni motivo (Artes Plásticas, Música, Ciencias de la Educación, Filosofía, Historia, Teatro, Técnicos Superiores, etc.).
+- `planes_documentos UNC` (vista previa): 0 planes, 0 materias. Ningún lector de dominio cubre estas carreras con lo que hay en caché.
+- Sitios UNC de `plan_en_otra_pagina` (Enfermería, Fonoaudiología, Nutrición, Trabajo Social, Tecnología Médica, Gestión Universitaria) ya tienen lector en `planes_documentos`: no se reintentan sin cambios de página.
+- Próximo paso concreto: elegir una carrera de la cola de UNC y escribir su lector (o registrarla con motivo tras comprobar el PDF).
+- Nada escrito en la base ni en producción.
