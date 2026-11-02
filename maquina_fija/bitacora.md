@@ -3088,3 +3088,15 @@
 - `cola_sin_motivo UNAJ`: 18 → 16. Quedan las escaneadas (Bioquímica, Enfermería, Kinesiología, Quirófanos, Emergencias, Farmacia Hospitalaria, Información Clínica, Administración, Economía, Gestión Ambiental, Relaciones del Trabajo, Trabajo Social, Ingeniería en Transporte, Ciencias Agrarias, Emprendimientos Agropecuarios, Producción Vegetal Intensiva). Sin OCR en el repo no se leen con `planes_documentos`; pasan a `planes_ia` o a `planes_manuales` con chequeo literal.
 - Tests: 1098, 1 falla: `test_planes_sitios.PlanUcasalCorrelatividades.test_nombres_partidos_en_varias_lineas_y_correlativas_a_la_derecha` (UCASAL). Módulo sin cambios en este ciclo; no tocada.
 - Commit local del registro, bitácora y estado. Push no intentado (sin GitHub).
+
+## 2026-11-02 (499) — UNR: 16 carreras registradas con motivo; cola UNR en 0; nada cargado
+
+- Arranque: sin `PARAR`. `ps`: sigue `planes_ia` ajeno (PID 3952087); no lo toqué. Tests antes del ciclo: 1098, 1 falla ajena (`test_planes_sitios`, UCASAL), no tocada.
+- Elegí UNR (prioridad Rosario). `cola_sin_motivo UNR`: 18 → 0.
+- Diplomaturas de pregrado (13 del sondeo con `sin_plan_publicado`): registradas con ese motivo. Leí la página del ciclo de complementación (`unr.edu.ar/ciclo-de-complementacion-curricular/`): no trae plan de ninguna diplomatura. La bitácora 2854 decía que el plan «vive» ahí; esa afirmación no se sostiene y queda corregida acá.
+- Gestión de Entidades Deportivas (5 meses, 150 h, sin materias por año) y Gestión de Seguros (página con modalidad y un enlace «PROGRAMA» que no leí): registradas.
+- Tec. en Tecnología Alimentaria en Baigorria: no es educación superior (bitácora 45); registrada. La fila sigue en la base.
+- Dos entradas viejas de UNR no cruzaban con la base por nombre (la cola compara por nombre): «Psicología» pasa a «Licenciatura en Psicología» (id 22f59f91) y «Ciencia de Datos» a «Licenciatura en Ciencia de Datos» (id 9552989a). Motivos sin cambios.
+- Ciencia de Datos (`fcecon.unr.edu.ar/.../pagina-en-construccion`): el HTML es una app Next.js y el visitante recibe «Cargando», sin contenido. Sin plan a la vista; queda con el motivo anterior (plan 2024 solo en Drive).
+- Nada escrito en la base ni en producción. No hizo falta lector nuevo: los motivos son de sondeo o de lectura directa.
+- Commit local del registro, bitácora y estado. Push no intentado (sin GitHub).

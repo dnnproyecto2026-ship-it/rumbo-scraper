@@ -1462,8 +1462,8 @@
  },
  {
   "universidad": "UNR",
-  "carrera": "Psicología",
-  "carrera_id": "d01b7141-dc4a-4ba4-af07-44b86a33ffc6",
+  "carrera": "Licenciatura en Psicología",
+  "carrera_id": "22f59f91-3cf7-4273-82e9-62d32a227710",
   "motivo": "El plan 2014 (Res. CS 437) es un PDF escaneado sin texto; la página de la carrera solo trae las asignaturas por área y sus contenidos mínimos, sin año por materia (bitácora 31, releído en el ciclo 92).",
   "documentos": [
    "https://fpsico.unr.edu.ar/carreras/psicologia/"
@@ -1482,8 +1482,8 @@
  },
  {
   "universidad": "UNR",
-  "carrera": "Ciencia de Datos",
-  "carrera_id": "0a1810cb-4279-4073-909e-d6c66503a7cf",
+  "carrera": "Licenciatura en Ciencia de Datos",
+  "carrera_id": "9552989a-b5f5-4489-a7f9-6d802fa8ea91",
   "motivo": "La tabla de la página («en construcción») está vacía y el plan 2024 está solo en Google Drive; la página muestra 5 años y el catálogo dice 4 (bitácora 43).",
   "documentos": [
    "https://www.fcecon.unr.edu.ar/carreras/grado/licenciatura-en-ciencia-de-datos-pagina-en-construccion"
@@ -3774,5 +3774,165 @@
       "https://www.unaj.edu.ar/wp-content/uploads/2023/05/Res-CS-N°-171-22-Plan-Lic-Adm-Agraria-a-distancia-.pdf"
     ],
     "revisado": "2026-11-02"
-  }
+  },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Análisis Económico Forense",
+   "carrera_id": "f87e3b9d-48fb-4cee-93e7-4ac9f38e0813",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-analisis-economico-forense-2/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Culturas Queer",
+   "carrera_id": "e6514df0-080f-4efa-a56f-a7423c8fbcc4",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-culturas-queer/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Dirección Estratégica de Pequeñas y Medianas Empresas Industriales",
+   "carrera_id": "a07a3d0d-69f9-4c44-b709-3d83ea388fca",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-direccion-estrategica-de-pequenas-y-medianas-empresas-industriales-2/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Economía Social, Solidaria, Popular y Comunitaria",
+   "carrera_id": "dbe9e418-743f-4abf-8d91-6fa5f9dbe144",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-economia-social-solidaria-popular-y-comunitaria/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Gestión Fiscal Subnacional",
+   "carrera_id": "b8857a63-aaa7-4a5c-a9d4-50861f17fa31",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-gestion-fiscal-subnacional/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Gestión Operativa de Pequeñas y Medianas Empresas Industriales",
+   "carrera_id": "25b9a79d-9d06-4bd9-aa75-c4b7cbe43b36",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-gestion-operativa-de-pequenas-y-medianas-empresas-industriales-2/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Gestión de Puertos y Vías Navegables",
+   "carrera_id": "85927e39-46e2-4398-8b74-d09ddcd5d982",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-gestion-de-puertos-y-vias-navegables/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Gestión de la Innovación y la Vinculación Tecnológica",
+   "carrera_id": "90a161fe-5639-4c16-a91f-8ba6a4d4a6c4",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-gestion-de-la-innovacion-y-la-vinculacion-tecnologica/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Gestión del Desarrollo Regional",
+   "carrera_id": "9b32c424-c69c-4db7-ba90-5efacf4462e0",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-gestion-del-desarrollo-regional/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Nutrición y Servicios de Alimentación",
+   "carrera_id": "aeb510d7-9790-46e2-8394-9528f0a38716",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-nutricion-y-servicios-de-alimentacion/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Problemáticas Ambientales y de la Salud",
+   "carrera_id": "2c962bf0-2eb3-4b9b-9629-1faafff08b81",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-problematicas-ambientales-y-de-la-salud/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Prácticas Alfabetizadoras en Contextos no Formales",
+   "carrera_id": "67f540a6-50bf-4279-baaf-c9dd6a73b832",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-practicas-alfabetizadoras-en-contextos-no-formales/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Prácticas Cartográficas en América Latina",
+   "carrera_id": "84012b96-1300-40ec-841c-4d1798c7fd2f",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-practicas-cartograficas-en-america-latina/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Gestión de Entidades Deportivas",
+   "carrera_id": "74773198-6397-4a2a-b97c-0f9f72b43142",
+   "motivo": "Diplomatura de 5 meses (150 h): la página publica duración y carga horaria, sin materias por año. Su enlace de plan apunta al ciclo de complementación, que no trae el plan.",
+   "documentos": [
+     "https://unr.edu.ar/agenda/diplomatura-de-pregrado-en-gestion-de-entidades-deportivas/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Gestión de Seguros",
+   "carrera_id": "e8c5748c-8747-4699-ab74-77998fb8e6d7",
+   "motivo": "Diplomatura: la página trae modalidad y un enlace «PROGRAMA» de contenidos, sin materias por año. Ese enlace no se leyó.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-gestion-de-seguros/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Tecnicatura en Tecnología Alimentaria en Baigorria",
+   "carrera_id": "604c5e34-1ea1-4fe1-857d-aac94f3c1bb9",
+   "motivo": "No es educación superior: sede Baigorria del Politécnico (nivel secundario). La fila salió de una noticia (bitácora 45).",
+   "documentos": [
+     "https://unr.edu.ar/tecnicatura-en-tecnologia-alimentaria-en-granadero-baigorria/"
+   ],
+   "revisado": "2026-11-02"
+ }
 ]
