@@ -3732,5 +3732,16 @@
      "https://www.unm.edu.ar/files/Plan-de-estudios-Ingeniera-en-Electrnica.pdf"
    ],
    "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Licenciatura en Fonoaudiología",
+   "carrera_id": "b0565251-dcf9-44d6-92b7-a56394c6780c",
+   "motivo": "La página de la FCM (fcm.unr.edu.ar/fonoaudiologia-informacion/) es una ficha por materia, no el plan: trae solo 1.º año completo, parte del 2.º y 3.º año (26 encabezados «N.N - Nombre», sin orden de cursada ni año en el 2.º y 3.º) y mezcla docentes y horarios. Los planes 2017 y 2024 son PDF en Google Drive (enlaces «Descargar») que el visitante no lee; el plan 2024 (5 años, 2882 h) tampoco está en la página, solo su descripción. Sin el listado completo y comprobable no se carga. Bitácora 495.",
+   "documentos": [
+     "https://fcm.unr.edu.ar/fonoaudiologia-informacion/",
+     "https://fcm.unr.edu.ar/fonoaudiologia-plan-2024/"
+   ],
+   "revisado": "2026-11-02"
  }
 ]

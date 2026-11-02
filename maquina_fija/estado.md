@@ -361,3 +361,10 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - Candidatas de otras universidades sin lector: UNM Ing. Electrónica (PDF no en caché), UNCA Prof. en Letras.
 - Vigilancia: sin cambios nuevos; las caídas de 2026-10-31 y 2026-11-01 (UB, UBA, Austral, UdeSA, Palermo) siguen sin revisar.
 - Nada cargado; nada listo para cargar en este ciclo. Tests: 1097, 1 falla ajena (UCASAL "Currículum").
+
+## Actualización ciclo 495 (2026-11-02)
+- UNR Licenciatura en Fonoaudiología (`carrera_id` b0565251): registrada como pendiente en `relevamiento/planes_sin_cargar.json`. La página de la FCM es una ficha por materia (1.º completo, parte del 2.º y 3.º, sin año), y los planes 2017 y 2024 son PDF en Drive que el visitante no lee. Bitácora 495.
+- `cola_sin_motivo UNR`: 19. Próximas candidatas de UNR sin lector: Gestión Universitaria y Diplomaturas (`plan_en_otra_pagina`, ciclo de complementación), Ciencia de Datos (FCEcon `js`).
+- Otras candidatas sin lector: UNCA Prof. en Letras, UNSTA Prof. en Inglés (`plan_en_pagina`).
+- Vigilancia: sin correr en este ciclo (hubo trabajo accionable). Las caídas de 2026-10-31 y 2026-11-01 (UB, UBA, Austral, UdeSA, Palermo) siguen sin revisar.
+- Nada cargado; nada listo para cargar en este ciclo. Tests: 1097, 1 falla ajena (`test_planes_sitios`, UCASAL "Currículum").

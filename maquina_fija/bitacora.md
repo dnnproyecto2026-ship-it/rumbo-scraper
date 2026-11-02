@@ -3043,3 +3043,13 @@
 - Sitios UNC de `plan_en_otra_pagina` (Enfermería, Fonoaudiología, Nutrición, Trabajo Social, Tecnología Médica, Gestión Universitaria) ya tienen lector en `planes_documentos`: no se reintentan sin cambios de página.
 - Próximo paso concreto: elegir una carrera de la cola de UNC y escribir su lector (o registrarla con motivo tras comprobar el PDF).
 - Nada escrito en la base ni en producción.
+
+## 2026-11-02 (495) — UNR Licenciatura en Fonoaudiología registrada como pendiente; nada cargado
+
+- Tick autónomo: sin `PARAR`; `ps` sin otro operador. Tests: 1097, 1 falla ajena (`test_planes_sitios`, UCASAL "Currículum"), no tocada.
+- Elegí UNR (prioridad Rosario) por `plan_en_pagina` del sondeo: Fonoaudiología, `fcm.unr.edu.ar/fonoaudiologia-informacion/`.
+- La página es una ficha por materia: 26 encabezados «N.N - Nombre», que cubren el 1.º año completo, parte del 2.º y 3.º. Sin orden de cursada en esos años y mezclada con docentes y horarios. No hay tablas.
+- El plan 2017 y el 2024 son PDF en Google Drive («Descargar»). El visitante no los lee. La página de `fonoaudiologia-plan-2024` tiene la descripción del plan (5 años, 2882 h) y no el listado de materias.
+- Sin listado completo y comprobable no hay plan: registrada en `relevamiento/planes_sin_cargar.json` (`carrera_id` b0565251, de la base). Inserción textual de una entrada.
+- `cola_sin_motivo UNR`: 20 → 19. Quedan Diplomaturas de pregrado (su plan vive en la página del ciclo de complementación), Ciencia de Datos (`js`, FCEcon), Gestión Universitaria (`plan_en_otra_pagina`), Psicología (PDF escaneado), Tec. en Tecnología Alimentaria en Baigorria (retirada, bitácora 45).
+- Nada escrito en la base ni en producción.
