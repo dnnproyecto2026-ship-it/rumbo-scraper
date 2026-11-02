@@ -985,6 +985,22 @@ class PlanTablasPorAnio(unittest.TestCase):
         self.assertEqual(p.plan_tablas_por_anio("<html><body><table><tr><td>Nombre</td></tr></table></body></html>"), [])
 
 
+class PlanFcpolitPorAnio(unittest.TestCase):
+    # UNR's Ciencia Política pages: an h4 per year, one subject per table row.
+    HTML = ("<html><head><title>Licenciatura en Gestión Universitaria - Facultad de Ciencia Política y RRII - UNR</title></head><body>"
+            "<h3>Plan de Estudios</h3><h4>Primer Año</h4>"
+            "<table><tr><td>Historia social del sistema universitario argentino</td></tr>"
+            "<tr><td>Economía</td></tr></table>"
+            "<h4>Segundo Año</h4>"
+            "<table><tr><td>Administración y Gestión Universitaria</td></tr></table>"
+            "</body></html>")
+
+    def test_lee_las_materias_por_anio_de_la_pagina(self):
+        self.assertEqual(p.plan_fcpolit_por_anio(self.HTML), [
+            ("Historia social del sistema universitario argentino", 1), ("Economía", 1),
+            ("Administración y Gestión Universitaria", 2)])
+
+
 class PlanUpDyc(unittest.TestCase):
     def test_materias_con_codigo_por_anio_hasta_el_titulo_final(self):
         from rumbo_scraper.parsers.planes_sitios import plan_up_dyc

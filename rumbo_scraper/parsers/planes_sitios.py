@@ -1093,7 +1093,10 @@ def _plan_tablas_por_anio(html: str) -> list[tuple[str, int]]:
     return materias
 
 
-def plan_tablas_por_anio(html: str) -> list[tuple[str, int]]:
+def plan_fcpolit_por_anio(html: str) -> list[tuple[str, int]]:
+    """UNR's Ciencia Política faculty pages (fcpolit.unr.edu.ar). Named apart
+    from ``plan_tablas_por_anio``: a later definition of that name hid this one
+    and the faculty's plans read 0."""
     return desde_el_primero(_plan_tablas_por_anio(html))
 
 
