@@ -3754,5 +3754,25 @@
       "https://fcpolit.unr.edu.ar/wp-content/uploads/2026/08/LGU-Plan-de-estudio-RES.CS-398-2026.pdf"
     ],
     "revisado": "2026-11-02"
+  },
+  {
+    "universidad": "UNAJ",
+    "carrera": "Licenciatura en Obstetricia",
+    "carrera_id": "3b907baf-0b07-4f3c-a033-f54087bb2c32",
+    "motivo": "Plan vigente RES CS 87/22 (Exp. 1302-22), 5 años. El anexo trae las asignaturas por año en tablas, pero el año 5 tiene una materia electiva sin nombre y la Práctica Final Obligatoria (960 h) como renglón aparte. Las demás asignaturas se leen, pero con una electiva sin nombre el plan no está completo: no se carga (mismo criterio que UNM Ingeniería Electrónica). Bitácora 498.",
+    "documentos": [
+      "https://www.unaj.edu.ar/wp-content/uploads/2024/02/Resolucion-CS-N°-87-22-Exp.-N°-1302-22-Lic-en-Obstetricia.pdf"
+    ],
+    "revisado": "2026-11-02"
+  },
+  {
+    "universidad": "UNAJ",
+    "carrera": "Licenciatura en Administración Agraria",
+    "carrera_id": "3c881953-910f-443c-bb27-443ad2cb56e5",
+    "motivo": "El PDF es el plan de la modalidad a distancia (RES CS 171/22, 4 años). En el anexo la extracción mezcla las columnas (nombres partidos entre renglones: «sistemas de produccion agropecuaria», «tributos agrarios y agroindustriales»), el renglón 31 no tiene nombre y la base dice 4,5 años. No se carga. Bitácora 498.",
+    "documentos": [
+      "https://www.unaj.edu.ar/wp-content/uploads/2023/05/Res-CS-N°-171-22-Plan-Lic-Adm-Agraria-a-distancia-.pdf"
+    ],
+    "revisado": "2026-11-02"
   }
 ]

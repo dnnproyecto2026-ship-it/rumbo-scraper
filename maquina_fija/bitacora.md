@@ -3077,3 +3077,14 @@
 - LGU (`carrera_id` 1d441a85) sigue registrada como pendiente: las 2 electivas sin nombre y la duración (base 5, plan 4) no cambiaron. Esto solo corrige el lector.
 - Commit local `a14e14fb` (3 archivos). Tests: 1098, 1 falla ajena (UCASAL), no tocada. Push no intentado (sin GitHub).
 - Nada escrito en la base ni en producción.
+
+## 2026-11-02 (498) — UNAJ: Obstetricia y Adm. Agraria registradas como pendientes; nada cargado
+
+- Arranque: sin `PARAR`. `ps`: otro operador ajeno corre `planes_ia` (PID 3952087, lote de 50 desde 03:53); solo lee producción y escribe `data/planes_ia.csv`, no la base del scraper: no lo toqué. Tests antes del ciclo: 1097 (de la bitácora 497, sin cambios en el código).
+- Elegí UNAJ (GBA) por `cola_sin_motivo`: 18 sin plan ni motivo. El sondeo está desactualizado para esta universidad, y `carreras_de_guias` no aplica (UNAJ no tiene guía). Las 18 son en su mayoría `pdf_escaneado`; `pdf_con_texto` quedan 2.
+- Obstetricia (`carrera_id` 3b907baf, base 5 años): Res. CS 87/22. Texto leído con `Fuentes.leer` (caché del repo, copia en /tmp). Tablas de 1.º a 5.º año. El año 5 tiene una «materia electiva» sin nombre y la Práctica Final Obligatoria como renglón aparte: pendiente, igual que UNM Ingeniería Electrónica.
+- Adm. Agraria (`carrera_id` 3c881953, base 4,5 años): el PDF es la modalidad a distancia, RES CS 171/22, 4 años. El anexo mezcla columnas (nombres partidos entre renglones) y el renglón 31 no tiene nombre: pendiente.
+- Registradas en `relevamiento/planes_sin_cargar.json` (inserción textual, 378 entradas). Nada escrito en la base ni en producción.
+- `cola_sin_motivo UNAJ`: 18 → 16. Quedan las escaneadas (Bioquímica, Enfermería, Kinesiología, Quirófanos, Emergencias, Farmacia Hospitalaria, Información Clínica, Administración, Economía, Gestión Ambiental, Relaciones del Trabajo, Trabajo Social, Ingeniería en Transporte, Ciencias Agrarias, Emprendimientos Agropecuarios, Producción Vegetal Intensiva). Sin OCR en el repo no se leen con `planes_documentos`; pasan a `planes_ia` o a `planes_manuales` con chequeo literal.
+- Tests: 1098, 1 falla: `test_planes_sitios.PlanUcasalCorrelatividades.test_nombres_partidos_en_varias_lineas_y_correlativas_a_la_derecha` (UCASAL). Módulo sin cambios en este ciclo; no tocada.
+- Commit local del registro, bitácora y estado. Push no intentado (sin GitHub).

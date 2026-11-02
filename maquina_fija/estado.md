@@ -377,6 +377,14 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - `planes_documentos UNR` completo tarda más de una hora: no volver a correrlo entero para una sola carrera.
 - Nada cargado; nada listo para cargar en este ciclo. Tests: 1097, 1 falla ajena (`test_planes_sitios`, UCASAL "Currículum").
 
+## Actualización ciclo 498 (2026-11-02)
+- UNAJ (GBA): Lic. en Obstetricia (`carrera_id` 3b907baf) y Lic. en Adm. Agraria (`carrera_id` 3c881953) registradas como pendientes en `relevamiento/planes_sin_cargar.json`. Obstetricia: materia electiva sin nombre en el año 5. Agraria: columnas mezcladas en el anexo y un renglón sin nombre. Bitácora 498.
+- DURACIÓN: la base dice 4,5 años para Adm. Agraria; la resolución (modalidad a distancia) dice 4. Revisar al cargar cualquier plan de esa carrera.
+- `cola_sin_motivo UNAJ`: 16, todas `pdf_escaneado` (sin texto en el repo). Siguiente candidata GBA con texto: revisar `cola_sin_motivo UNDAV UNLaM UNPAZ UNLZ`.
+- Sondeo desactualizado: UNLu (`pdf_con_texto`) ya tiene su revisión del ciclo 461; no reabrir por el sondeo. Tomar la cola real.
+- Proceso ajeno: `planes_ia` (PID 3952087) corre desde 03:53; no se lanzó ningún otro operador.
+- Nada cargado; nada listo para cargar en este ciclo. Tests: 1098, 1 falla de `test_planes_sitios` (UCASAL, caso de correlatividades), no tocada.
+
 ## Actualización ciclo 497 (2026-11-02)
 - Lector de fcpolit (UNR Ciencia Política) corregido: `plan_tablas_por_anio` estaba pisada por la de IUA; ahora es `plan_fcpolit_por_anio`, mapeada en `planes_documentos`. Commit local `a14e14fb` con prueba. Bitácora 497.
 - LGU UNR (`carrera_id` 1d441a85): sigue pendiente (2 electivas sin nombre; duración 5 vs 4 años en la base). El lector ya no es el problema.
