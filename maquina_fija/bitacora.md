@@ -3100,3 +3100,26 @@
 - Ciencia de Datos (`fcecon.unr.edu.ar/.../pagina-en-construccion`): el HTML es una app Next.js y el visitante recibe «Cargando», sin contenido. Sin plan a la vista; queda con el motivo anterior (plan 2024 solo en Drive).
 - Nada escrito en la base ni en producción. No hizo falta lector nuevo: los motivos son de sondeo o de lectura directa.
 - Commit local del registro, bitácora y estado. Push no intentado (sin GitHub).
+
+## 2026-11-02 (500) — UNDAV: Arquitectura registrada como pendiente; nada cargado
+
+- Arranque: sin `PARAR`. `ps`: sigue `planes_ia` ajeno (PID 3952087); no lo toqué. Tests antes del ciclo: 1098, 1 falla ajena (`test_planes_sitios`, UCASAL), no tocada.
+- Incidente: un `pkill -f` mío (con un id de tarea como patrón) cortó mi propio shell. No mató ningún proceso ajeno: `planes_ia` sigue vivo. El loop de `pdftotext` que yo había lanzado en segundo plano lo corté por PID.
+- Elegí UNDAV (GBA, la cola más chica): `cola_sin_motivo` UNDAV 8, UNPAZ 7, UNLZ 15, UNLaM 0.
+- Vista previa `planes_documentos UNDAV`: 1 plan, Arquitectura (`carrera_id` 6d6612a6), 60 materias. Verificado contra el PDF 26030 (caché `cbf0b6a8…`):
+  - El PDF dice 5 años y medio; la base dice 6.
+  - El 7.º cuatrimestre dice «CUTRIMESTRE» en el encabezado; el lector lo deja en el año 3 (deberían ser 5 materias del año 4).
+  - «Taller de Proyecto Arquitectónico VI» aparece en los renglones 32 y 37; «Práctica Profesional Supervisada I» en 49 y 56. Están así en el texto del PDF, pero el plan no es confiable.
+  - «Práctica de Obra Ii» (typo del PDF).
+  - No hay resolución ni año identificado en el documento.
+- Decisión: no se carga. Registrada como pendiente en `relevamiento/planes_sin_cargar.json` (inserción textual, 395 entradas).
+- Vista previa vaciada: `data/planes_documentos.json` tenía solo esa entrada (y está ignorado por git). Lo dejé en `{}` para que un `--apply` no la cargue.
+- `cola_sin_motivo UNDAV`: 8 → 7.
+- Pendientes de UNDAV (7), sin leer todavía:
+  - Ing. en Informática: PDF 14396, 5 años.
+  - Lic. en Enfermería: PDF 29680, plan por años con horas.
+  - Ing. en Materiales: PDF 41248, Res CS 13/2023, plan por cuatrimestre con códigos.
+  - Abogacía: PDF 31115, Res CS 308/2021.
+  - PDF 5176 (Res CS 114/13): sin identificar.
+  - Guía Universitario de Turismo y Tec. Mantenimiento Industrial: docx 39316 y 39317, sin caché (la vista previa no los bajó).
+- Nada escrito en la base ni en producción. Commit local (2 archivos + bitácora y estado). Push no intentado (sin GitHub).

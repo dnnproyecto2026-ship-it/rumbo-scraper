@@ -3934,5 +3934,15 @@
      "https://unr.edu.ar/tecnicatura-en-tecnologia-alimentaria-en-granadero-baigorria/"
    ],
    "revisado": "2026-11-02"
- }
+ },
+  {
+    "universidad": "UNDAV",
+    "carrera": "Arquitectura",
+    "carrera_id": "6d6612a6-1e34-44a6-a14a-a30aea53f2b9",
+    "motivo": "Plan en el PDF 26030 (sin resolución ni año a la vista). El PDF dice 5 años y medio y la base dice 6. El 7.º cuatrimestre está escrito «CUTRIMESTRE» y el lector lo deja en el año 3 (debería ser el 4). El texto repite «Taller de Proyecto Arquitectónico VI» (renglones 32 y 37) y «Práctica Profesional Supervisada I» (49 y 56), y tiene «Práctica de Obra Ii». Sin cargar hasta saber el año del plan y la duración.",
+    "documentos": [
+      "http://undav.edu.ar/general/recursos/adjuntos/26030.pdf"
+    ],
+    "revisado": "2026-11-02"
+  }
 ]
