@@ -3690,5 +3690,15 @@
     "https://fcc.unc.edu.ar/oferta-academica/carreras/profesorado-en-comunicacion-social/"
   ],
   "revisado": "2026-11-01"
-}
+},
+{
+    "universidad": "UNQ",
+    "carrera": "Ingeniería en Alimentos",
+    "carrera_id": "a02d4b3a-347e-4107-8506-92eac22d09d6",
+    "motivo": "Plan vigente RCS 424/22 (anexo en PDF con texto): las 46 asignaturas vienen agrupadas por ciclo (introductorio, inicial, superior) con horas, créditos y correlativas, sin año de cursada. Cargarlas obligaría a inferir el año: no se carga (misma regla que Lic. en Química por ciclos, bitácora 12). Además, el anexo parte los nombres en varios renglones. Pendiente de decisión humana o de un lector por ciclo. Bitácora 490.",
+    "documentos": [
+      "https://www.unq.edu.ar/wp-content/uploads/2024/02/plan_de_estudio_ing._en_alimentos_rcs_no_424_22.pdf"
+    ],
+    "revisado": "2026-11-02"
+  }
 ]

@@ -2994,3 +2994,12 @@
 - Exactas (UNLP): reintento, la página sigue vacía.
 - Cola sin cambios: UNC 30, UNLP 9 (las de Exactas).
 - Nada escrito en la base ni en producción.
+
+## 2026-11-02 (490) — UNQ Ingeniería en Alimentos registrada como pendiente; nada cargado
+
+- Tick autónomo: sin `PARAR`; `ps` sin otro operador. Tests: 1097, 1 falla ajena (`test_planes_sitios`, UCASAL "Currículum"), no tocada.
+- Revisé la cola de UNC del ciclo 489 contra el registro: Gestión Universitaria ya estaba cerrada (bitácora 466, plan mezclado; `eco.unc.edu.ar/nuevos-planes-de-estudio` es la discusión del plan nuevo, no un plan); las filas de Química, Bioquímica, Farmacia, Notariado, Prof. Cs. Jurídicas, Artes Visuales, Odontología y Prof. Cs. Biológicas ya tienen motivo en el registro. **Siguen sin motivo dos filas accionables de UNC:** Música (`artes.unc.edu.ar`, PDF de Dirección Coral, 5 ofertas) y Lic. Lengua y Literatura Inglesas (`lenguas.unc.edu.ar`, `plan_en_pagina`). Quedan para el próximo ciclo; no se tocaron.
+- UNQ, Ingeniería en Alimentos (sondeo `pdf_con_texto`, PDF en caché): anexo de la RCS 424/22 con 46 asignaturas agrupadas por ciclo (introductorio, inicial, superior), con horas, créditos y correlativas, sin año de cursada. Cargarlas obligaría a inferir el año: no se cargan. Registrada en `relevamiento/planes_sin_cargar.json` (carrera_id de la base). Mismo criterio que Lic. en Química por ciclos (bitácora 12).
+- `cola_sin_motivo UNQ`: 33 carreras sin plan ni motivo. Siguientes filas accionables de UNQ: Ing. en Alimentos ya cerrada; quedan Lic. en Biotecnología (PDF migración 5d2f7a7c…) y Prof. de Historia (RCS 359/22).
+- Otras candidatas sin lector de dominio (para los próximos ciclos): UNM Ing. Electrónica (PDF no en caché, `unm.edu.ar/files/Plan-de-estudios-Ingeniera-en-Electrnica.pdf`), UNSTA Prof. en Inglés (`plan_en_pagina`), UNCA Prof. en Letras (PDF en `huma.unca.edu.ar`).
+- Nada escrito en la base ni en producción.
