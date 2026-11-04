@@ -4751,5 +4751,93 @@
   "motivo": "No hay página de la carrera: la oferta sale del buscador de cursos de la Escuela de Formación Técnica y Profesional (sondeo: plan_en_otra_pagina apunta al plan de Medicina) y `planes_documentos Favaloro` da 0 planes. Sin plan propio publicado; no se carga.",
   "documentos": [],
   "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Guía Universitario de Turismo",
+  "carrera_id": null,
+  "motivo": "La tabla del anexo de la Ord. 1062/06 tiene OCR dañado (materias 14 y 15 en blanco, «Tunsticos», «Turlstices»): los nombres no son comprobables; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Licenciatura en Ciencias Geológicas",
+  "carrera_id": null,
+  "motivo": "La página lista las materias pero numera dos veces la 17 (Idioma Inglés), salta la 33 y tiene cuatro «Optativa» sin nombre: no es el plan entero comprobable; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Licenciatura en Letras",
+  "carrera_id": null,
+  "motivo": "El PDF de la ordenanza tiene el anexo con OCR ilegible (nombres cortados o en blanco, columnas mezcladas): los nombres de materias no se pueden comprobar literalmente; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Profesorado en Letras",
+  "carrera_id": null,
+  "motivo": "El PDF de la ordenanza tiene el anexo con OCR ilegible (nombres cortados o en blanco, columnas mezcladas): los nombres de materias no se pueden comprobar literalmente; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Profesorado de Ciencias de la Educación",
+  "carrera_id": null,
+  "motivo": "La página de la carrera no publica el plan de estudios (sondeo: sin_plan_publicado); no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Profesorado de Filosofía",
+  "carrera_id": null,
+  "motivo": "El PDF de la ordenanza es un escaneo: las páginas del anexo no tienen texto legible, no se puede comprobar ninguna materia contra el documento; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Tecnicatura Universitaria en Administración de Sistemas y Software Libre",
+  "carrera_id": null,
+  "motivo": "El PDF de la ordenanza es un escaneo: las páginas del anexo no tienen texto legible, no se puede comprobar ninguna materia contra el documento; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Tecnicatura Universitaria en Desarrollo Web",
+  "carrera_id": null,
+  "motivo": "El PDF de la ordenanza es un escaneo: las páginas del anexo no tienen texto legible, no se puede comprobar ninguna materia contra el documento; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Tecnicatura en Plantas y Análisis de Menas",
+  "carrera_id": null,
+  "motivo": "El PDF de la ordenanza es un escaneo: las páginas del anexo no tienen texto legible, no se puede comprobar ninguna materia contra el documento; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Tecnicatura en Producción Pesquera y Maricultura",
+  "carrera_id": null,
+  "motivo": "El PDF de la ordenanza es un escaneo: las páginas del anexo no tienen texto legible, no se puede comprobar ninguna materia contra el documento; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Técnico Universitario en Acuicultura",
+  "carrera_id": null,
+  "motivo": "El único documento enlazado es una ordenanza que solo modifica el plan anterior; el plan completo no está publicado; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
  }
 ]

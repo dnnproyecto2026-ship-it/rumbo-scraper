@@ -3302,3 +3302,9 @@
 - UNComa (`pdf_con_texto`, 12 sin motivo): `planes_documentos UNComa` da 1 plan: Farmacia, 25 materias (8/9/8 por año), numeradas 1–25 en el PDF de la Facultad de Medicina y comparadas con él. Cargadas en la base del scraper; `verificar_catalogo UNComa`: materias `no_lo_dice` (el plan vive en el PDF). Exportado (`Archivo: data/catalogo_depurado.json`).
 - Pendiente: las otras 11 de UNComa (PDFs de ordenanzas sin lector; Letras, Geología, etc.) siguen sin motivo registrado; cola_sin_motivo UNComa 11.
 - Listo para cargar en producción: UNComa Tecnicatura Universitaria en Farmacia. Sin credenciales aquí. Push: falla sin GitHub.
+
+## 2026-11-05 (520) — UNComa: cola en 0 (once carreras registradas como pendientes)
+
+- Arranque: sin `PARAR`; sin procesos ajenos.
+- UNComa: leí los PDFs de ordenanzas con `pdftotext`. Escaneados sin texto en el anexo: Prof. de Filosofía, TU en Administración de Sistemas y Software Libre, TU en Desarrollo Web, Tec. en Plantas y Análisis de Menas, Tec. en Producción Pesquera. Letras y Prof. en Letras: OCR ilegible. Guía de Turismo: tabla con OCR dañado (materias 14 y 15 en blanco). Acuicultura: la ordenanza solo modifica el plan. Geología: la página numera dos veces la 17, salta la 33 y tiene «Optativa» sin nombre. Prof. de Ciencias de la Educación: sin plan publicado.
+- Registradas en `relevamiento/planes_sin_cargar.json`; `cola_sin_motivo UNComa` = 0. Nada cargado, nada en producción. Push: falla sin GitHub.
