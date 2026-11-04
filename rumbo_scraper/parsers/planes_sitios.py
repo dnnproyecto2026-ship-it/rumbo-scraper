@@ -618,6 +618,10 @@ _UCASAL_NO_ES = re.compile(r"(?i)^(prueba de suficiencia|plan de estudio|carrera
 
 
 _UCASAL_UNIDAD = re.compile(r"^\d{2} \d{4} (.+?)(?:\s{2,}|\s+)(\d+)\s+\d\s+(?:Anual|Sem\.)")
+# The heading each page of the detailed plan repeats ("PLAN DE ESTUDIO Y
+# CORRELATIVIDADES DETALLADAS", "CARRERA: 31 - …", "MODALIDAD: PRESENCIAL … PLAN: 2010",
+# "Página 2 de 2"): it ends the subject before it, and is no part of any name.
+_UCASAL_ENCABEZADO_DE_PAGINA = re.compile(r"^(?:PLAN DE ESTUDIO Y CORRELATIVIDADES|CARRERA:|MODALIDAD:|P[áa]gina\s+\d+\s+de\s+\d+)")
 
 
 def plan_ucasal_correlatividades(texto_con_columnas: str) -> list[tuple[str, int]]:
@@ -633,7 +637,10 @@ def plan_ucasal_correlatividades(texto_con_columnas: str) -> list[tuple[str, int
 
     def cerrar() -> None:
         nonlocal abierta
-        nombre = " ".join(abierta or [])
+        # (A name wrapped on a hyphen, "DESARROLLO PSICO-" / "MOTRIZ", is one word.)
+        nombre = ""
+        for trozo in abierta or []:
+            nombre = nombre + trozo if nombre.endswith("-") else f"{nombre} {trozo}".strip()
         # (A name cut short, "PSICOLOGÍA EDUCAC.", is the prerequisites' column, not the unit's.)
         if abierta is not None and anio and not re.search(r"\b[A-Za-zÁÉÍÓÚÑáéíóúñ]{3,}\.(?:\s|$)", nombre):
             _agregar(materias, nombre, anio)
@@ -641,7 +648,11 @@ def plan_ucasal_correlatividades(texto_con_columnas: str) -> list[tuple[str, int
 
     for linea in (texto_con_columnas or "").replace("\f", "\n").splitlines():
         crudo = linea.replace("\xa0", " ").rstrip()
-        ano = re.match(r"^\s*(\d)\s*[°º]\s*A[ñn]o\s*$", crudo)
+        # (A later page repeats the heading, and some years are "3   Año" with no degree sign.)
+        if _UCASAL_ENCABEZADO_DE_PAGINA.match(crudo.strip()):
+            cerrar()
+            continue
+        ano = re.match(r"^\s*(\d)\s*[°º]?\s*A[ñn]o\s*$", crudo)
         if ano:
             cerrar()
             anio = int(ano.group(1))

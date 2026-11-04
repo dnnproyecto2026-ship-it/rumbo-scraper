@@ -197,6 +197,25 @@ ANUAL     QUÍMICA LEGAL"""
                          [("Análisis Matemático I", 1), ("Filosofía", 1), ("Derecho Procesal Penal", 2),
                           ("Química Legal", 3)])
 
+    def test_ucasal_plan_detallado_con_encabezado_en_cada_hoja(self):
+        # The second page repeats the heading, and its year reads "3   Año" with no degree sign.
+        texto = """                                  PLAN DE ESTUDIO Y CORRELATIVIDADES DETALLADAS
+            CARRERA:   31    - PROFESORADO EN EDUCACIÓN FÍSICA
+ 1° Año
+01 0490    GIMNASIA FORMATIVA         4    0 Anual
+07 0850    DESARROLLO PSICO-          3    0 Anual
+           MOTRIZ
+                                                                                   Página 1 de 2
+\f                                  PLAN DE ESTUDIO Y CORRELATIVIDADES DETALLADAS
+            CARRERA:   31    - PROFESORADO EN EDUCACIÓN FÍSICA
+ 2° Año
+97 0130    PRÁCTICA I                 2    0 Anual
+3   Año
+97 0131    PRÁCTICA II                2    0 Anual    Reg.      97 0130   PRÁCTICA I
+                                                                                   Página 2 de 2"""
+        self.assertEqual(p.plan_ucasal(texto), [("Gimnasia Formativa", 1), ("Desarrollo Psico-motriz", 1),
+                                                ("Práctica I", 2), ("Práctica II", 3)])
+
     def test_ucasal_nombres_abreviados_o_cortados_no_se_leen(self):
         self.assertEqual(p.plan_ucasal("  AÑO\n1° SEM.   Dº PROC CIVIL I\n          FILOSOFÍA"), [])
         # (The detailed-prerequisites sheets name each unit whole, wrapped over lines; a name cut short is dropped.)
