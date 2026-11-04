@@ -3328,3 +3328,9 @@
 - Vista previa: TU en Contabilidad y Tributación, 22 materias (7/8/7), numeradas 1–22 en el PDF (Ordenanza 1805). Cargadas en la base del scraper; `verificar_catalogo UTN`: 22 materias verificadas. Exportado (`Archivo: data/catalogo_depurado.json`). Saqué a mano de la vista previa Producción Textil (plan de la Tecnicatura Superior, ya registrada) antes del `--apply`.
 - Registradas como pendientes (9): Org. Industrial (OCR dañado), Comercio Electrónico y Acompañamiento Terapéutico (nombres partidos en celdas), Sindicales y Diseño Gráfico Digital (PDF sin texto), Automotriz y Moldes (plan de la Tecnicatura Superior), Industrias Alimentarias e Ing. en Energía (solo ordenanzas). `cola_sin_motivo UTN` = 0.
 - Listo para cargar en producción: UTN Contabilidad y Tributación (lote de 1). Sin credenciales aquí. Push: falla sin GitHub.
+
+## 2026-11-05 (524) — UNNE: dos tecnicaturas registradas como pendientes
+
+- Arranque: sin `PARAR`; sin procesos ajenos. `planes_documentos UNNE` da 0 planes (las páginas con plan ya las toma `plan_titulo_y_lista`; el resto son escaneadas, sin plan publicado o caídas).
+- UNNE: la Facultad de Artes publica solo el plan de cinco años de la Licenciatura en Turismo y de la de Gestión y Desarrollo Cultural; las tecnicaturas son el título intermedio (3.er año) y no tienen plan propio. Atribuirles los tres primeros años sería inferir: registradas en `planes_sin_cargar.json`. `cola_sin_motivo UNNE` 32 (antes 34).
+- Diseño Industrial (FAU) tiene PDF limpio, pero no está en la cola de la base. Nada cargado, nada en producción. Push: falla sin GitHub.

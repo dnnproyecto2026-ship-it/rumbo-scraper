@@ -4945,5 +4945,21 @@
  "motivo": "La página de la carrera solo enlaza la Ordenanza CS 1837, sin archivo de plan de estudio; no hay plan publicado que leer; no se carga.",
  "documentos": [],
  "revisado": "2026-11-05"
-}
+},
+ {
+  "universidad": "UNNE",
+  "carrera": "Tecnicatura en Turismo",
+  "carrera_id": null,
+  "motivo": "La Facultad de Artes (artes.unne.edu.ar/.../licenciatura-en-turismo) publica solo el plan de la Licenciatura de cinco años; la tecnicatura es su título intermedio al terminar el tercer año y no tiene plan propio. Atribuirle los tres primeros años sería inferir, no leer; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNNE",
+  "carrera": "Tecnicatura en Gestión y Desarrollo Cultural",
+  "carrera_id": null,
+  "motivo": "La Facultad de Artes (artes.unne.edu.ar/.../licenciatura-en-gestion-y-desarrollo-cultural) publica solo el plan de la Licenciatura de cinco años; la tecnicatura es su título intermedio al terminar el tercer año y no tiene plan propio. Atribuirle los tres primeros años sería inferir, no leer; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ }
 ]
