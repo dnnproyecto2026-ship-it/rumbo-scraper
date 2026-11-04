@@ -4626,5 +4626,15 @@
      "https://www.cemic.edu.ar/archivos/IUC/Carreras/Planes%20de%20estudio%20-%20Pregrado%20y%20Grado/Plan%20de%20estudios_Citotecnologia.pdf"
    ],
    "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNER",
+  "carrera": "Ingeniería en Transporte",
+  "carrera_id": "485195a3-5751-4679-b846-553dcd9e52be",
+  "motivo": "La página (sondeo: plan_en_pagina) enlaza dos planes, 2025 (Res. CS 6/25) y 2015 (Res. CS 273/15), y lista un solo juego de materias sin decir de cuál es; «Operativa I» queda suelto tras Transporte Aéreo (renglón cortado) y las optativas II y III no tienen nombre. planes_documentos UNER da 0 planes. No se carga.",
+  "documentos": [
+   "https://digesto.uner.edu.ar/documento.frame.php?cod=168544"
+  ],
+  "revisado": "2026-11-04"
  }
 ]

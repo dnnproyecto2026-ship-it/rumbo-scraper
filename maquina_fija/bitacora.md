@@ -3262,3 +3262,9 @@
 - Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1106 OK.
 - CEMIC (`pdf_con_texto`): `planes_documentos CEMIC` dio 0 planes. El único documento enlazado es el plan de Citotecnología, no el de la Lic. en Tecnología de Datos con Orientación en Salud Digital. Registrada en `planes_sin_cargar.json` (sin plan propio publicado); `cola_sin_motivo CEMIC` = 0.
 - Vigilancia: sin revisar (Austral, UBA, UB, UdeSA, UMSA, UTDT con caídas por mirar). Nada en producción. Push: falla sin GitHub.
+
+## 2026-11-04 (514) — UNER: Ingeniería en Transporte registrada como pendiente
+
+- Arranque: sin `PARAR`; sin procesos ajenos.
+- UNER (`plan_en_pagina`, 1 fila): la página de la Facultad de Ingeniería enlaza dos planes (2025, Res. CS 6/25, y 2015, Res. CS 273/15) y lista un solo juego de materias sin decir de cuál es; «Operativa I» quedó suelto tras Transporte Aéreo y las optativas II y III no tienen nombre. `planes_documentos UNER` da 0 planes. Registrada en `planes_sin_cargar.json`; cola total 800 (antes 801).
+- Las otras 29 filas de UNER son `sin_plan_publicado` (ya cerradas). Nada cargado, nada en producción. Push: falla sin GitHub.
