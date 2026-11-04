@@ -3213,3 +3213,13 @@
 - Vigilancia 2026-11-03 y 2026-11-04 (`data/vigilancia/`, sin cargar): sin revisar en este ciclo. Caídas a revisar antes de confiar en ellas: Austral materias 1375→843, UBA materias 336→124 y posgrados 592→443, UB carreras 37→25 y ofertas 37→25, UdeSA localidades 3→2 y sedes 4→3.
 - Cola total sin plan ni motivo: 818 carreras (antes 823). Siguientes universidades con filas accionables sin cubrir: UNISAL (1 `plan_en_otra_pagina`, Psicología, una página de electivas), UNLaM (`pdf_con_texto` y `plan_en_otra_pagina`), UDE ya en 0.
 - Nada en producción. Commit local con `relevamiento/planes_sin_cargar.json`, esta bitácora y `estado.md`. Push intentado: falla sin credenciales de GitHub.
+
+## 2026-11-04 (508) — UNLaM: plan leído, no cargado (PDF bloqueado por Cloudflare); UNPAZ sin planes en la vista previa
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1105, 1 falla (`test_planes_sitios`, `PlanUcasalCorrelatividades`). Corregida: el fixture dice «CURRICULUM» y el lector devuelve «Curriculum», que es el nombre literal; la expectativa decía «Currículum». Test corregido; 130/130 en `test_planes_sitios`.
+- Elegí UNLaM (GBA): `planes_documentos UNLaM` (vista previa) leyó «Diseño Gráfico y Digital», 21 materias, 2,5 años, desde el PDF de la Tecnicatura. `carreras_de_guias` no aplica (UNLaM no está en su lista). Se hizo `--apply`: se insertaron 21 materias.
+- `verificar_catalogo UNLaM` dio `materias no_lo_dice=7`. Al cotejar, el PDF oficial responde 403 con desafío de Cloudflare desde esta máquina (`curl`: HTML «Attention Required!»), así que el verificador no pudo leer el documento. Un plan sin cotejar no se carga: **borré las 21 materias** de esa carrera (`carrera_id` 9e518511…; conteo 21 antes, 0 después), quité la entrada de `data/unlam_planes.json` y la carrera vuelve a estar sin plan. Registrado como bloqueo en `estado.md`.
+- Pendiente UNLaM: `pdf_con_texto` de la página de Diseño Gráfico y Digital; reintentar con el PDF accesible, o desde la Mac.
+- UNPAZ (`pdf_con_texto`: Biotecnología, Administración, Puericultura): `planes_documentos UNPAZ` (vista previa) dio 0 planes. No se investigó la causa en este ciclo; revisar si el lector `plan_unpaz` cubre esas páginas.
+- Vigilancia: sin revisar en este ciclo (se priorizó el trabajo accionable).
+- Commit local con el test corregido, esta bitácora y `estado.md`. Push: falla sin credenciales de GitHub.
