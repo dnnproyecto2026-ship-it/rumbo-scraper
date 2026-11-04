@@ -3201,3 +3201,15 @@
 - Vigilancia: no revisé las caídas del 3 y 4 de noviembre (Austral, UBA, UB, UdeSA). Siguen para revisar antes de confiar en esos conteos.
 - `data/planes_manuales_resultado.csv` lo regeneró la vista previa de `planes_manuales`; ya venía modificado de antes y no se commitea en este ciclo.
 - Nada en producción. Commits locales (lector + prueba; registro, hojas, estado y bitácora). Push intentado: falla sin credenciales de GitHub.
+
+## 2026-11-04 (507) — UPE: cola en 0 (cinco tecnicaturas registradas como pendientes); nada en producción
+
+- Arranque: sin `PARAR`; sin procesos ajenos de exportación ni importación (solo `correr.sh` del lanzador, PID 3066401). Tests: 1105, 1 falla ajena (`Currículum` vs `Curriculum` en `test_planes_sitios`), no tocada.
+- Elegí UPE: cola de 5 tecnicaturas sin plan ni motivo; el sondeo traía 4 `pdf_con_texto` (las páginas `lic-en-*`). Ya tenía lector (`plan_upe`, `_DOCUMENTOS_PROPIOS`), pero `planes_documentos UPE` (vista previa) dio 0 planes.
+- Causa: cada tecnicatura de la base usa como oficial la página de la licenciatura homónima (`lic-en-turismo`, `lic-en-comercio-internacional`, `lic-en-seguridad-e-higiene`, `lic-en-logistica`). Los cuatro PDF cacheados son planes de la licenciatura ("Licenciatura en Turismo", "Licenciatura en Comercio Internacional", "Licenciatura en Higiene y Seguridad", "Licenciatura en Logística"; el de Logística es ciclo complementario de 2 años). La lista de carreras de grado de UPE (`web.upe.edu.ar/carreras-de-grado/`) no tiene página propia de ninguna de las cinco tecnicaturas.
+- No se cargó nada: un plan de la licenciatura en la tecnicatura sería un plan equivocado. Registradas las 5 en `relevamiento/planes_sin_cargar.json` con motivo y `carrera_id` de la base (`cola_sin_motivo UPE` = 0).
+- Revisión previa: el plan de Hotelería y Turismo y el de Guía de Turismo comparten la misma página (`lic-en-turismo`); la regla es la misma para ambas.
+- Pendiente para otra vuelta: UPE tiene 4 licenciaturas en la página (Turismo, Comercio Internacional, Higiene y Seguridad, Logística) y una de Gestión Aeroportuaria (`lic-en-gestion-aeroportuaria`) que no están en la base como carreras sin plan: no las tengo para decidir (la base solo tiene las carreras sin plan; revisar con producción antes de agregarlas).
+- Vigilancia 2026-11-03 y 2026-11-04 (`data/vigilancia/`, sin cargar): sin revisar en este ciclo. Caídas a revisar antes de confiar en ellas: Austral materias 1375→843, UBA materias 336→124 y posgrados 592→443, UB carreras 37→25 y ofertas 37→25, UdeSA localidades 3→2 y sedes 4→3.
+- Cola total sin plan ni motivo: 818 carreras (antes 823). Siguientes universidades con filas accionables sin cubrir: UNISAL (1 `plan_en_otra_pagina`, Psicología, una página de electivas), UNLaM (`pdf_con_texto` y `plan_en_otra_pagina`), UDE ya en 0.
+- Nada en producción. Commit local con `relevamiento/planes_sin_cargar.json`, esta bitácora y `estado.md`. Push intentado: falla sin credenciales de GitHub.

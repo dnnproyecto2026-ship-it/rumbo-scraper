@@ -4416,5 +4416,55 @@
             "https://www.ude.edu.ar/wp-content/uploads/2025/10/Tec.-Biblotecologia-Plan-de-estudios.pdf"
         ],
         "revisado": "2026-11-04"
+    },
+    {
+        "universidad": "UPE",
+        "carrera": "Tecnicatura Universitaria en Hotelería y Turismo",
+        "carrera_id": "142d3112-fae2-4f7e-9718-ccb9633c1f44",
+        "motivo": "La página de la carrera (lic-en-turismo) enlaza solo el plan de la Licenciatura en Turismo, no el de la tecnicatura: no se carga.",
+        "documentos": [
+            "https://web.upe.edu.ar/wp-content/uploads/2026/07/Plan-de-Estudio-Licenciatura-en-Turismo.pdf"
+        ],
+        "revisado": "2026-11-04"
+    },
+    {
+        "universidad": "UPE",
+        "carrera": "Tecnicatura Universitaria en Guía de Turismo",
+        "carrera_id": "15359367-792b-4303-97e9-79dc5c563504",
+        "motivo": "La página de la carrera (lic-en-turismo) enlaza solo el plan de la Licenciatura en Turismo, no el de la tecnicatura: no se carga.",
+        "documentos": [
+            "https://web.upe.edu.ar/wp-content/uploads/2026/07/Plan-de-Estudio-Licenciatura-en-Turismo.pdf"
+        ],
+        "revisado": "2026-11-04"
+    },
+    {
+        "universidad": "UPE",
+        "carrera": "Tecnicatura Universitaria en Comercio Internacional y Despacho Aduanero",
+        "carrera_id": "8a6791fe-d35c-454a-96c5-e9b4e73fede8",
+        "motivo": "La página de la carrera (lic-en-comercio-internacional) enlaza solo el plan de la Licenciatura en Comercio Internacional, no el de la tecnicatura: no se carga.",
+        "documentos": [
+            "https://web.upe.edu.ar/wp-content/uploads/2026/07/Plan-Estudio-Licenciatura-Comercio-Internacional.pdf"
+        ],
+        "revisado": "2026-11-04"
+    },
+    {
+        "universidad": "UPE",
+        "carrera": "Tecnicatura Universitaria en Higiene y Seguridad",
+        "carrera_id": "972eed72-843d-4791-bbae-c2559da9da97",
+        "motivo": "La página de la carrera (lic-en-seguridad-e-higiene) enlaza solo el plan de la Licenciatura en Higiene y Seguridad, no el de la tecnicatura: no se carga.",
+        "documentos": [
+            "https://web.upe.edu.ar/wp-content/uploads/2026/07/Plan-de-Estudio-Licenciatura-Higiene-y-Seguridad.pdf"
+        ],
+        "revisado": "2026-11-04"
+    },
+    {
+        "universidad": "UPE",
+        "carrera": "Tecnicatura Universitaria en Logística",
+        "carrera_id": "f449c586-2510-453a-a7d5-9551712058ef",
+        "motivo": "La página de la carrera (lic-en-logistica) enlaza solo el plan de la Licenciatura en Logística (ciclo complementario de 2 años), no el de la tecnicatura: no se carga.",
+        "documentos": [
+            "https://web.upe.edu.ar/wp-content/uploads/2026/07/Plan-Estudio-Licenciatura-Logistica.pdf"
+        ],
+        "revisado": "2026-11-04"
     }
 ]
