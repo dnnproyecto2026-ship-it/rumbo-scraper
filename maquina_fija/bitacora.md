@@ -3241,3 +3241,11 @@
 - UNDelta (`pdf_con_texto`, 8 filas del sondeo): todas apuntan al mismo PDF, el de la Tec. Univ. en Desastres y Emergencias Sanitarias, que no es el plan de ninguna de las siete carreras de la cola. Nada se carga. Registradas en `planes_sin_cargar.json` (`cola_sin_motivo UNDelta` = 0).
 - Vigilancia: sin revisar (Austral, UBA, UB, UdeSA, UMSA, UTDT siguen con caídas por mirar).
 - Nada en producción. Push: falla sin GitHub.
+
+## 2026-11-04 (511) — UNLu: cola en 0 (tres carreras registradas como pendientes); UNM y UNO sin planes en la vista previa
+
+- Arranque: sin `PARAR` (solo `PARAR.anterior-26oct`); sin procesos ajenos.
+- UNLu: `planes_documentos UNLu` (vista previa) leyó solo el Profesorado de Ciencias de la Educación (39 materias, 17 en el 5.º): mismo PDF y mismo problema que la Licenciatura ya registrada (cuatrimestres I–X más tres orientaciones juntas en el último año). No se carga.
+- Registradas en `planes_sin_cargar.json`: Prof. de Ciencias de la Educación (orientaciones mezcladas), Lic. en Ciencias Biológicas (`pdf_escaneado`: solo por `planes_manuales`) y Lic. en Gestión Universitaria (sin plan publicado). `cola_sin_motivo UNLu` = 0; cola total 805 (antes 808).
+- UNM (4 `pdf_con_texto`) y UNO (2): `planes_documentos` dio 0 planes; sin lector. Siguen en la cola para otro ciclo.
+- Vigilancia: sin revisar (Austral, UBA, UB, UdeSA, UMSA, UTDT con caídas por mirar). Nada en producción. Push: falla sin GitHub.

@@ -4556,5 +4556,35 @@
    "https://undelta.edu.ar/wp-content/uploads/plan-desastres-emergencias-sanitarias.pdf"
   ],
   "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Licenciatura en Ciencias Biológicas",
+  "carrera_id": "ad1ecf04-725d-474c-8053-8ece20a04f8d",
+  "motivo": "El único plan publicado es un PDF escaneado (Disp. SA 1395-17); solo entra por planes_manuales con chequeo literal contra el documento.",
+  "documentos": [
+   "https://www.planesdeestudio.unlu.edu.ar/sites/www.planesdeestudio.unlu.edu.ar/files/site/18-SCAN/Disp%20SA%201395-17.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Licenciatura en Gestión Universitaria",
+  "carrera_id": "2e991cf8-a7cc-4dc5-9743-e6d3db27ffd1",
+  "motivo": "La página de la carrera no publica el plan de estudios (sin documento).",
+  "documentos": [
+   "https://www.unlu.edu.ar/carg-gestionuniv.html"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Profesorado de Ciencias de la Educación",
+  "carrera_id": "07c8b516-55ea-4559-aaae-13dbacbb7990",
+  "motivo": "El PDF numera por cuatrimestre (I–X) y trae después las tres orientaciones (Planeamiento, Tecnología Educativa, Educación de Adultos) como tramos alternativos; el lector las junta en el último año (17 materias en el 5.º), mezclando ciclo común y orientaciones. No se carga hasta tener un lector que separe las orientaciones.",
+  "documentos": [
+   "https://www.unlu.edu.ar/doc/carg-prof-educacion.pdf"
+  ],
+  "revisado": "2026-11-04"
  }
 ]
