@@ -4849,5 +4849,15 @@
      "https://www.utn.edu.ar/images/oferta_academica/planes_estudio/Plan-Estudio-TS-en-Produccion-Textil.pdf"
    ],
    "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UTN",
+   "carrera": "Ingeniería Eléctrica",
+   "carrera_id": null,
+   "motivo": "El único plan enlazado es un PDF de la Facultad Regional Concepción del Uruguay (plan 95) escaneado con OCR dañado: palabras pegadas («Algebray», «Fundamentosde»), mayúsculas dentro de palabras («FísiCa») y números romanos leídos como «11»; los nombres no se pueden comprobar literalmente; no se carga.",
+   "documentos": [
+     "https://www.frcon.utn.edu.ar/wp-content/uploads/2024/05/Plan-de-Estudios-Regimen-de-Correlatividades-Ing.-Electrica-Plan-95.pdf"
+   ],
+   "revisado": "2026-11-05"
  }
 ]

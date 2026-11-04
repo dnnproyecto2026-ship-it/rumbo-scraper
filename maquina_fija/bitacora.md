@@ -3314,3 +3314,9 @@
 - Arranque: sin `PARAR`; sin procesos ajenos.
 - UTN: `planes_documentos UTN` da 1 plan (Producción Textil, 30 materias, 12/11/7). El PDF es el de la «Tecnicatura Superior en Producción Textil» (Ordenanza 1315, tres años), no el de la Tecnicatura Universitaria del catálogo (2 años). Título y duración no coinciden: no se carga. Registrada en `planes_sin_cargar.json`; cola total 773 (antes 774).
 - Quedan 11 carreras de UTN sin motivo. Nada cargado, nada en producción. Push: falla sin GitHub.
+
+## 2026-11-05 (522) — UTN: Ingeniería Eléctrica registrada como pendiente
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1108 OK.
+- UTN (`pdf_con_texto`): el PDF del plan 95 (FR Concepción del Uruguay) tiene OCR dañado (palabras pegadas, «FísiCa», «II» leído como «11»): nombres no comprobables. Registrada en `planes_sin_cargar.json`; cola total 772 (antes 773).
+- Quedan 10 carreras de UTN sin motivo (sondeo: `plan_en_otra_pagina`, página que arma el enlace con JavaScript). Nada cargado, nada en producción. Push: falla sin GitHub.
