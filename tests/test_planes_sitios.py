@@ -1705,3 +1705,37 @@ class PlanParrafoPorAnio(unittest.TestCase):
     def test_sin_primer_anio_no_es_el_plan(self):
         html = self.pagina("""<p><span>Segundo año</span><br />Teoría Social Contemporánea</p>""")
         self.assertEqual(p.plan_parrafo_por_anio(html), [])
+
+
+class PlanUnrafPorCuatrimestre(unittest.TestCase):
+    def test_un_encabezado_por_cuatrimestre_dos_por_anio(self):
+        html = """<html><body><nav>PLAN DE ESTUDIO</nav><article>
+        <h3>PLAN DE ESTUDIO</h3>
+        <p>PRIMER CUATRIMESTRE</p><p>Lectura y Escritura académica</p><p>Inglés I</p>
+        <p>SEGUNDO CUATRIMESTRE</p><p>Química Orgánica</p>
+        <p>3º Cuatrimestre</p><p>Microeconomía</p>
+        <p>Artículo anterior: Tecnicatura en Mecatrónica</p>
+        </article></body></html>"""
+        self.assertEqual(p.plan_unraf_por_cuatrimestre(html), [
+            ("Lectura y Escritura académica", 1), ("Inglés I", 1), ("Química Orgánica", 1),
+            ("Microeconomía", 2)])
+
+    def test_una_electiva_sin_nombre_deja_el_plan_sin_leer(self):
+        html = """<h3>PLAN DE ESTUDIO</h3><p>PRIMER CUATRIMESTRE</p><p>Inglés I</p>
+        <p>SEGUNDO CUATRIMESTRE</p><p>Electiva 1</p><p>Lógica</p>"""
+        self.assertEqual(p.plan_unraf_por_cuatrimestre(html), [])
+
+    def test_unidad_curricular_electiva_tampoco_se_lee(self):
+        html = """<h3>Plan de estudios</h3><p>1º Cuatrimestre</p><p>Inglés I</p>
+        <p>2º Cuatrimestre</p><p>Unidad curricular electiva I</p>"""
+        self.assertEqual(p.plan_unraf_por_cuatrimestre(html), [])
+
+    def test_cuatrimestres_fuera_de_orden_no_son_el_plan(self):
+        html = """<h3>PLAN DE ESTUDIO</h3><p>PRIMER CUATRIMESTRE</p><p>Inglés I</p>
+        <p>TERCER CUATRIMESTRE</p><p>Lógica</p>"""
+        self.assertEqual(p.plan_unraf_por_cuatrimestre(html), [])
+
+    def test_una_pagina_por_anios_no_se_lee(self):
+        html = """<h3>Plan de estudios</h3><p>Ciclo de Formación General: orientado a la nivelación.</p>
+        <p>Primer año</p><p>Análisis Matemático</p>"""
+        self.assertEqual(p.plan_unraf_por_cuatrimestre(html), [])

@@ -1116,6 +1116,8 @@ _PLANES_EN_LA_PAGINA += (("ucsf.edu.ar", planes_sitios.plan_ucsf),)
 _PLANES_EN_LA_PAGINA += (("unvime.edu.ar", planes_sitios.plan_unvime),)
 # UNLPam Veterinaria: a block per subject under a heading per year; the sixth year's orientations are left out.
 _PLANES_EN_LA_PAGINA += (("vet.unlpam.edu.ar", planes_sitios.plan_vet_unlpam),)
+# UNRaf's career pages: a heading per term over its subjects; a plan with an unnamed elective is not read.
+_PLANES_EN_LA_PAGINA += (("unraf.edu.ar", planes_sitios.plan_unraf_por_cuatrimestre),)
 # The UCC's career pages: an accordion card per year over its subjects (the area-grouped pages give nothing).
 _PLANES_EN_LA_PAGINA += (("ucc.edu.ar", planes_sitios.plan_ucc),)
 

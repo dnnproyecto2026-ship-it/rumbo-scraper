@@ -3211,6 +3211,54 @@ def plan_texto_por_anio(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(_plan_texto_por_anio(html))
 
 
+_ENCABEZADO_CUATRIMESTRE = re.compile(r"(?i)^(?:(\d+)\s*[º°o]?|([a-zéí]+))\s+cuatrimestre\b")
+_NUMERO_DE_CUATRIMESTRE = {"primer": 1, "primero": 1, "primera": 1, "segundo": 2, "segunda": 2,
+                           "tercer": 3, "tercero": 3, "tercera": 3, "cuarto": 4, "cuarta": 4,
+                           "quinto": 5, "quinta": 5, "sexto": 6, "sexta": 6, "séptimo": 7,
+                           "septimo": 7, "séptima": 7, "septima": 7, "octavo": 8, "octava": 8,
+                           "noveno": 9, "novena": 9, "décimo": 10, "decimo": 10, "décima": 10,
+                           "decima": 10}
+_ELECTIVA_SIN_NOMBRE = re.compile(r"(?i)^(?:unidad curricular )?electiva\s*(?:[IVX]+|\d+)?$")
+_FIN_DEL_PLAN_CUATRIMESTRES = re.compile(r"(?i)^(?:art[ií]culo (?:anterior|siguiente)|anterior|siguiente|info@|pol[ií]tica de privacidad)")
+
+
+def plan_unraf_por_cuatrimestre(html: str) -> list[tuple[str, int]]:
+    """UNRaf's career pages: after "Plan de estudio(s)", a heading per term
+    ("PRIMER CUATRIMESTRE", "1º Cuatrimestre") and its subjects as lines. A
+    term is half a year: terms 1 and 2 are the first year. The page gives no
+    year, so none is read from it.
+
+    Empty when the plan does not read whole: an elective with no name
+    ("Electiva 1", "Unidad curricular electiva I"), a line too long to be a
+    subject, or terms out of order. A plan with a blank elective is not
+    loaded: its name is not on the page to check against."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    for parte in soup.find_all(["script", "style", "nav", "header", "footer"]):
+        parte.decompose()
+    lineas = [clean_text(l) for l in soup.get_text("\n").split("\n") if clean_text(l)]
+    inicio = next((i for i, l in enumerate(lineas) if re.match(r"(?i)^plan de estudios?\b", l)), None)
+    if inicio is None:
+        return []
+    materias: list[tuple[str, int]] = []
+    cuatrimestre = 0
+    for linea in lineas[inicio + 1:]:
+        if _FIN_DEL_PLAN_CUATRIMESTRES.match(linea):
+            break
+        encabezado = _ENCABEZADO_CUATRIMESTRE.match(linea)
+        if encabezado and (encabezado.group(1) or encabezado.group(2).lower() in _NUMERO_DE_CUATRIMESTRE):
+            numero = int(encabezado.group(1)) if encabezado.group(1) else _NUMERO_DE_CUATRIMESTRE[encabezado.group(2).lower()]
+            if numero != cuatrimestre + 1:
+                return []
+            cuatrimestre = numero
+            continue
+        if not cuatrimestre:
+            continue
+        if _ELECTIVA_SIN_NOMBRE.match(linea) or len(linea) > 120:
+            return []
+        materias.append((linea, (cuatrimestre + 1) // 2))
+    return materias if cuatrimestre else []
+
+
 def _plan_kt_tabs(html: str) -> list[tuple[str, int]]:
     """UNaF, Recursos Naturales: a tab per year ("AÑO 1") and its content in
     the same order, the subjects listed under each term's heading."""
