@@ -4663,5 +4663,86 @@
    "https://faud.unsj.edu.ar/formacion/diseno-industrial/"
   ],
   "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UCH",
+  "carrera": "Abogacía",
+  "motivo": "Su PDF (sondeo: pdf_con_texto) es una tabla de texto sin líneas que `plan_uch` lee, pero el texto trae glifos no decodificados (\"Con�lictos\", \"so�tware\") en nombres de materias: no se pueden comprobar literalmente y el lector rechaza el plan entero. `planes_documentos UCH` da 0 planes. Pendiente de OCR con verificación visual. No se carga.",
+  "documentos": [
+   "https://www.uch.edu.ar/docs/Abogacia.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UCH",
+  "carrera": "Licenciatura en Administración de Empresas",
+  "motivo": "Su PDF (sondeo: pdf_con_texto) es una tabla de texto sin líneas que `plan_uch` lee, pero el texto trae glifos no decodificados (\"Con�lictos\", \"so�tware\") en nombres de materias: no se pueden comprobar literalmente y el lector rechaza el plan entero. `planes_documentos UCH` da 0 planes. Pendiente de OCR con verificación visual. No se carga.",
+  "documentos": [
+   "https://www.uch.edu.ar/docs/Administracion_empresas.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UCH",
+  "carrera": "Licenciatura en Comercio Internacional",
+  "motivo": "Su PDF (sondeo: pdf_con_texto) es una tabla de texto sin líneas que `plan_uch` lee, pero el texto trae glifos no decodificados (\"Con�lictos\", \"so�tware\") en nombres de materias: no se pueden comprobar literalmente y el lector rechaza el plan entero. `planes_documentos UCH` da 0 planes. Pendiente de OCR con verificación visual. No se carga.",
+  "documentos": [
+   "https://www.uch.edu.ar/docs/Comercio_internacional.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UCH",
+  "carrera": "Licenciatura en Relaciones Humanas",
+  "motivo": "Su PDF (sondeo: pdf_con_texto) es una tabla de texto sin líneas que `plan_uch` lee, pero el texto trae glifos no decodificados (\"Con�lictos\", \"so�tware\") en nombres de materias: no se pueden comprobar literalmente y el lector rechaza el plan entero. `planes_documentos UCH` da 0 planes. Pendiente de OCR con verificación visual. No se carga.",
+  "documentos": [
+   "https://www.uch.edu.ar/docs/Relaciones_humanas.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UCH",
+  "carrera": "Licenciatura en Relaciones Públicas",
+  "motivo": "Su PDF (sondeo: pdf_con_texto) es una tabla de texto sin líneas que `plan_uch` lee, pero el texto trae glifos no decodificados (\"Con�lictos\", \"so�tware\") en nombres de materias: no se pueden comprobar literalmente y el lector rechaza el plan entero. `planes_documentos UCH` da 0 planes. Pendiente de OCR con verificación visual. No se carga.",
+  "documentos": [
+   "https://www.uch.edu.ar/docs/Relaciones_publicas.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UCH",
+  "carrera": "Licenciatura en Sistemas",
+  "motivo": "Su PDF (sondeo: pdf_con_texto) es una tabla de texto sin líneas que `plan_uch` lee, pero el texto trae glifos no decodificados (\"Con�lictos\", \"so�tware\") en nombres de materias: no se pueden comprobar literalmente y el lector rechaza el plan entero. `planes_documentos UCH` da 0 planes. Pendiente de OCR con verificación visual. No se carga.",
+  "documentos": [
+   "https://www.uch.edu.ar/docs/Sistemas_de_Informacion.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UCH",
+  "carrera": "Profesorado Universitario de Educación Inicial",
+  "motivo": "Su PDF (sondeo: pdf_con_texto) es una tabla de texto sin líneas que `plan_uch` lee, pero el texto trae glifos no decodificados (\"Con�lictos\", \"so�tware\") en nombres de materias: no se pueden comprobar literalmente y el lector rechaza el plan entero. `planes_documentos UCH` da 0 planes. Pendiente de OCR con verificación visual. No se carga. El PDF enlazado es el de Educación Primaria (la página lista ambos profesorados) y tiene optativas en medio del plan.",
+  "documentos": [
+   "https://www.uch.edu.ar/docs/educacion_primaria.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UCH",
+  "carrera": "Profesorado Universitario de Educación Primaria",
+  "motivo": "Su PDF (sondeo: pdf_con_texto) es una tabla de texto sin líneas que `plan_uch` lee, pero el texto trae glifos no decodificados (\"Con�lictos\", \"so�tware\") en nombres de materias: no se pueden comprobar literalmente y el lector rechaza el plan entero. `planes_documentos UCH` da 0 planes. Pendiente de OCR con verificación visual. No se carga. Tiene optativas en medio del plan.",
+  "documentos": [
+   "https://www.uch.edu.ar/docs/educacion_primaria.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UCH",
+  "carrera": "Corredor Público Inmobiliario y Martillero Público",
+  "motivo": "Su PDF (sondeo: pdf_con_texto) numera las materias de tercer año dos veces (21 a 31 y de nuevo 21 a 31, una por título): son dos planes en un documento y `plan_uch` rechaza la repetición. `planes_documentos UCH` da 0 planes. No se carga.",
+  "documentos": [
+   "https://www.uch.edu.ar/docs/Corredor_Publico_Martillero.pdf"
+  ],
+  "revisado": "2026-11-04"
  }
 ]

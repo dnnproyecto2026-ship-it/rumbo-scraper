@@ -3275,3 +3275,10 @@
 - UNSJ (`plan_en_pagina`, FAUD): `planes_documentos UNSJ` da 0 planes. Las páginas de Arquitectura, Lic. en Diseño Gráfico y Lic. en Diseño Industrial listan por año las cátedras con docentes y talleres paralelos (Taller I A / I B, Taller Vertical), no el plan; el plan 2025 está en un Drive que no se lee. Registradas en `planes_sin_cargar.json`; cola total 797 (antes 800).
 - Las filas `caida` de la Facultad de Humanidades (PDF del plan) quedan para reintentar otro día.
 - Vigilancia: sin revisar (Austral, UBA, UB, UdeSA, UMSA, UTDT con caídas por mirar). Nada cargado, nada en producción. Push: falla sin GitHub.
+
+## 2026-11-04 (516) — UCH: cola en 0 (nueve carreras registradas como pendientes)
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1106 OK.
+- UCH (`pdf_con_texto`): `planes_documentos UCH` da 0 planes. Con `plan_uch` sobre cada PDF: ocho tienen glifos no decodificados en nombres de materias (nombres no comprobables; el lector rechaza el plan entero, como ya se decidió en la bitácora 447) y Corredor y Martillero numera dos veces la materia 21–31 (dos planes en un documento). Relaciones Internacionales sí se lee (37) y no está en la cola.
+- Registradas en `relevamiento/planes_sin_cargar.json`: Abogacía, Adm. de Empresas, Comercio Internacional, Relaciones Humanas, Relaciones Públicas, Sistemas, Prof. de Educación Inicial y Primaria (glifos) y Corredor Público Inmobiliario y Martillero. `cola_sin_motivo UCH` = 0; cola total 789.
+- Vigilancia: sin revisar (Austral, UBA, UB, UdeSA, UMSA, UTDT con caídas por mirar). Nada cargado, nada en producción. Push: falla sin GitHub.
