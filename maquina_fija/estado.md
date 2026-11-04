@@ -425,3 +425,9 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - Lector nuevo: `planes_sitios.plan_unraf_por_cuatrimestre` (cuatrimestres por encabezado; devuelve vacío ante una electiva sin nombre), enchufado a `unraf.edu.ar` en `planes_documentos`, con pruebas en `tests/test_planes_sitios.py`.
 - Tests: 1104, 1 falla ajena (`test_planes_sitios`, UCASAL "Currículum"), no tocada.
 - Nada cargado en producción; nada listo para cargar nuevo además de UNRaf Biotecnología.
+
+## Actualización ciclo 505 (2026-11-04)
+- UCP: cola 30 → 0. Las 30 carreras de la cola quedaron registradas como `sin_plan_publicado` en `relevamiento/planes_sin_cargar.json` (tres páginas y Farmacia comprobadas a mano el 2026-11-04). Revisar «Licenciatura en Sistemas» (URL `licenciatura-en-sistemas-de-informacion`): el nombre no coincide.
+- Cola total: 830 carreras sin plan ni motivo (`cola_sin_motivo`, todas las universidades). UNC (30), UNQ (30), UNL (19), UADER (18), UNAJ (16), UNLZ (15) y UNICEN (15) siguen sin lector. Próximo intento sugerido: UDE (5 `pdf_con_texto`) y UNLaM (3 `pdf_con_texto`).
+- Vigilancia (2026-11-03 y 2026-11-04, sin cargar): CAYÓ por revisar antes de confiar en esos datos: Austral materias 1375→843; UBA materias 336→124 y posgrados 592→443; UB carreras y ofertas 37→25; UdeSA localidades 3→2 y sedes 4→3.
+- Nada cargado a producción; nada listo para cargar nuevo.

@@ -3169,3 +3169,14 @@
 - Pendientes en `relevamiento/planes_sin_cargar.json`: Medios Audiovisuales y Digitales (6 electivas sin nombre), Relaciones del Trabajo (3), Industrias Creativas (1), Entrenamiento Deportivo (2) y Maquinaria Agrícola (la página da el plan por ciclos, sin cuatrimestre ni año). Cola UNRaf 0.
 - No hice el paso `carreras_de_guias`: las seis carreras ya estaban en la base.
 - Nada en producción. `data/planes_documentos.json` vuelto a `{}`. Commits locales (lector + prueba; registro + bitácora + estado). Push no intentado (sin GitHub).
+
+## 2026-11-04 (505) — UCP: cola en 0 (30 carreras registradas como sin plan publicado); nada cargado
+
+- Arranque: sin `PARAR`; sin procesos ajenos de exportación ni importación. Tests: 1104, 1 falla ajena (`test_planes_sitios`, «Currículum»), no tocada.
+- Elegí la cola de mayor tamaño que no tenía lector ni vista previa con planes. UNC (30) ya tuvo ciclos sin avance (vista previa 0 planes en 489, 494 y hoy); UNQ y UNL necesitan lectores nuevos, y UNAJ y UNLZ son PDF escaneados sin OCR.
+- UCP (`cola_sin_motivo` 30, sin una sola fila en `planes_sin_cargar.json`): el sondeo ya las marca `sin_plan_publicado` (y Farmacia `caida`). Comprobé a mano tres páginas con el visitante del repo (Psicología, Contador Público, Procurador) y Farmacia, que hoy responde: ninguna tiene plan, documento ni enlace de plan.
+- Registré las 30 en `relevamiento/planes_sin_cargar.json` con el motivo «sin plan publicado» y la página de la carrera. Nombres de la base; «Licenciatura en Sistemas» se empareja con la URL `licenciatura-en-sistemas-de-informacion` (el nombre no es igual, revisar si es la misma carrera). Tecnicatura de Diseño de Muebles: la URL del sitio dice «tecnicutura».
+- `cola_sin_motivo UCP`: 30 → 0. Vista previa de `planes_documentos`: no se corrió (no hay planes que leer para UCP). `data/planes_documentos.json` sin cambios.
+- Pendientes que quedan en la cola total: 830 carreras sin plan ni motivo (`cola_sin_motivo` sin argumentos). Siguientes con filas accionables del sondeo: UDE (5 `pdf_con_texto`: Gestión Educativa, Turismo, Martillero, Profesorado Universitario, Seguridad e Higiene Ambiental), UNLaM (3 `pdf_con_texto` y 1 `plan_en_otra_pagina`), UDE/UNLaM sin lector.
+- Vigilancia 2026-11-03 y 2026-11-04 (`data/vigilancia/`, sin cargar): caídas a revisar antes de confiar en ellas: Austral materias 1375→843, UBA materias 336→124 y posgrados 592→443, UB carreras 37→25 y ofertas 37→25, UdeSA localidades 3→2 y sedes 4→3. Anotado en `estado.md`; no se tocó ninguna base.
+- Nada en producción. Commit local con `relevamiento/planes_sin_cargar.json`, esta bitácora y `estado.md`. Push intentado: falla sin credenciales de GitHub.
