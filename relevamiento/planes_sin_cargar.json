@@ -3996,5 +3996,45 @@
       "https://www.ayv.unrc.edu.ar/wp-content/uploads/2026/09/RCS-N°-448-24-y-RCD-N°-385-24-Plan-Nuevo-de-Ing.-Agronomia.pdf"
     ],
     "revisado": "2026-11-02"
+  },
+  {
+    "universidad": "UCASAL",
+    "carrera": "Profesorado de Educación Física",
+    "carrera_id": "2e7051e0-7e27-40e3-9c23-ca3131c839a2",
+    "motivo": "El enlace \"PLAN DE ESTUDIO\" de la página (31-1-plan.pdf) responde 404 hoy. La copia en caché (27/09) se leyó con nombres completos y 42 materias, pero el registro del 24/10 describe el mismo enlace con nombres cortados a 20 letras: no se sabe qué versión es la vigente. Se cargó y se deshizo el 04/11 (42 materias borradas de la base del scraper). No se carga hasta bajar el documento vigente y cotejarlo.",
+    "documentos": [
+      "https://ucasal.edu.ar/postulantes/pdf/31-1-plan.pdf"
+    ],
+    "revisado": "2026-11-04"
+  },
+  {
+    "universidad": "UCASAL",
+    "carrera": "Profesorado de Inglés",
+    "carrera_id": null,
+    "motivo": "El folleto dice \"PLAN 2003\" en su encabezado (la página lo enlaza como plan vigente) e imprime \"LEGISLACIÒN\" con acento grave: el lector lo rechaza entero. Mismo documento que \"Profesorado en Inglés\": no se carga.",
+    "documentos": [
+      "https://www.ucasal.edu.ar/wp-content/uploads/2025/12/Plan-Artes-y-Ciencias-profesorado-ingles.pdf"
+    ],
+    "revisado": "2026-11-04"
+  },
+  {
+    "universidad": "UCASAL",
+    "carrera": "Profesorado de Psicología",
+    "carrera_id": null,
+    "motivo": "Folleto escaneado: el OCR (tesseract) no lee los rótulos \"3° AÑO\" y \"4° AÑO\" (blanco sobre rojo) y deforma nombres (\"PsicoLOGÍA\", \"PRÁCTICA lil\"); sin los años no se carga. Mismo documento que \"Profesorado en Psicología\".",
+    "documentos": [
+      "https://www.ucasal.edu.ar/wp-content/uploads/2026/03/Plan-Artes-y-Ciencias-Prof-Psicologia-presencial-1.pdf"
+    ],
+    "revisado": "2026-11-04"
+  },
+  {
+    "universidad": "UCASAL",
+    "carrera": "Profesorado Universitario de Educación Primaria",
+    "carrera_id": null,
+    "motivo": "PDF escaneado del Departamento de Alumnos: corta cada nombre (\"DID. CS. NAT.I\", \"TALL.ED.ARTÍSTICA I\"). No se carga. Mismo documento que \"Profesorado Universitario en Educación Primaria\".",
+    "documentos": [
+      "https://www.ucasal.edu.ar/wp-content/uploads/2023/09/Plan-2021.pdf"
+    ],
+    "revisado": "2026-11-04"
   }
 ]
