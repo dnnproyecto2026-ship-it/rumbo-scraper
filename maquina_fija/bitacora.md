@@ -3289,3 +3289,9 @@
 - Favaloro (`pdf_con_texto`): nuevo lector `plan_favaloro_pdf` (bloques «PRIMER AÑO»… y filas «Nombre (código)»; deja afuera las electivas AE de las orientaciones) y enlace «Descarga el plan de estudio completo». La página «-plan-de-estudio» listaba las electivas como cuarto año (no es el plan entero) y tapaba el PDF: `leer` ahora sigue al documento cuando la página del menú no da el plan entero.
 - Vista previa: 41 materias (10/12/13/6 por año), las 41 literales en el PDF. Cargadas en la base del scraper. `verificar_catalogo Favaloro`: materias no_lo_dice (la página no las lista; el plan vive en el PDF). Exportado. Cola 789 → 788.
 - Listo para cargar en producción: Favaloro Lic. en Ciencias Biológicas. Sin credenciales aquí. Push: falla sin GitHub.
+
+## 2026-11-05 (518) — Favaloro: Bioquímica registrada como pendiente
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1108 OK.
+- Favaloro: `planes_documentos Favaloro` da 0 planes. «Bioquímica» no tiene página de carrera: sale del buscador de cursos de la Escuela de Formación Técnica y Profesional (el sondeo la apunta al plan de Medicina). Registrada en `planes_sin_cargar.json`; cola total 787 (antes 788).
+- Vigilancia: sin revisar (Austral, UBA, UB, UdeSA, UMSA, UTDT con caídas por mirar). Nada cargado, nada en producción. Push: falla sin GitHub.

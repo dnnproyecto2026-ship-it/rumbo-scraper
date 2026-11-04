@@ -4744,5 +4744,12 @@
    "https://www.uch.edu.ar/docs/Corredor_Publico_Martillero.pdf"
   ],
   "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "Favaloro",
+  "carrera": "Bioquímica",
+  "motivo": "No hay página de la carrera: la oferta sale del buscador de cursos de la Escuela de Formación Técnica y Profesional (sondeo: plan_en_otra_pagina apunta al plan de Medicina) y `planes_documentos Favaloro` da 0 planes. Sin plan propio publicado; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
  }
 ]
