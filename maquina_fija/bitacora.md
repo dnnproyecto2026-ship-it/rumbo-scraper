@@ -3295,3 +3295,10 @@
 - Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1108 OK.
 - Favaloro: `planes_documentos Favaloro` da 0 planes. «Bioquímica» no tiene página de carrera: sale del buscador de cursos de la Escuela de Formación Técnica y Profesional (el sondeo la apunta al plan de Medicina). Registrada en `planes_sin_cargar.json`; cola total 787 (antes 788).
 - Vigilancia: sin revisar (Austral, UBA, UB, UdeSA, UMSA, UTDT con caídas por mirar). Nada cargado, nada en producción. Push: falla sin GitHub.
+
+## 2026-11-05 (519) — UNComa: Tecnicatura Universitaria en Farmacia cargada (25 materias)
+
+- Arranque: sin `PARAR`; sin procesos ajenos.
+- UNComa (`pdf_con_texto`, 12 sin motivo): `planes_documentos UNComa` da 1 plan: Farmacia, 25 materias (8/9/8 por año), numeradas 1–25 en el PDF de la Facultad de Medicina y comparadas con él. Cargadas en la base del scraper; `verificar_catalogo UNComa`: materias `no_lo_dice` (el plan vive en el PDF). Exportado (`Archivo: data/catalogo_depurado.json`).
+- Pendiente: las otras 11 de UNComa (PDFs de ordenanzas sin lector; Letras, Geología, etc.) siguen sin motivo registrado; cola_sin_motivo UNComa 11.
+- Listo para cargar en producción: UNComa Tecnicatura Universitaria en Farmacia. Sin credenciales aquí. Push: falla sin GitHub.
