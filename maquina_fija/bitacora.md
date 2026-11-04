@@ -3223,3 +3223,13 @@
 - UNPAZ (`pdf_con_texto`: Biotecnología, Administración, Puericultura): `planes_documentos UNPAZ` (vista previa) dio 0 planes. No se investigó la causa en este ciclo; revisar si el lector `plan_unpaz` cubre esas páginas.
 - Vigilancia: sin revisar en este ciclo (se priorizó el trabajo accionable).
 - Commit local con el test corregido, esta bitácora y `estado.md`. Push: falla sin credenciales de GitHub.
+
+## 2026-11-04 (509) — UNPAZ: Biotecnología y Puericultura y Crianza cargadas en la base; Administración pendiente
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1105 OK.
+- Causa de los 0 planes de UNPAZ: `plan_unpaz` devolvía `[]` si una tabla no tenía el nombre de su año (segunda tabla de un año tras un salto de página: repite el encabezado, no «Segundo año»). Ahora esa tabla toma el año de la anterior. Prueba nueva en `PlanUnpaz`; 131/131 en `test_planes_sitios`.
+- `planes_documentos UNPAZ --apply`: Lic. en Biotecnología 40 materias (9/8/9/7/7 por año; las dos «Unidad curricular optativa» no entran, como en el resto de los lectores) y Tec. Univ. en Puericultura y Crianza 25 (10/10/5; coincide con los códigos 01-25 del PDF). `verificar_catalogo UNPAZ`: ninguna de las 65 en `no_lo_dice` (los 9 `no_lo_dice` son de doctorados e Informática Aplicada a la Salud, ya existentes). `exportar_catalogo` → `Archivo: data/catalogo_depurado.json`.
+- Lic. en Administración: el quinto año trae orientaciones en tablas paralelas; registrada como pendiente en `planes_sin_cargar.json`.
+- Quedan UNPAZ: Educación Especial y Medicina (`pdf_escaneado`), Abogacía y Tec. Adm. y Gestión Universitaria (`caida`, reintentar otro día).
+- Listo para cargar en producción (desde la Mac): UNPAZ Biotecnología y Puericultura.
+- Vigilancia: sin revisar. Nada en producción. Push: falla sin GitHub.

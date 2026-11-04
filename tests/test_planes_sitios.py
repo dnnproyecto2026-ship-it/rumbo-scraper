@@ -1053,6 +1053,28 @@ class PlanUnpaz(unittest.TestCase):
             ("Producción operativa integral", 1)])
 
 
+    def test_a_second_table_of_a_year_without_its_name(self):
+        # Puericultura y Crianza: the second year's page break repeats the
+        # header but not "Segundo año"; "Tercer año" names the next table.
+        cabeza = "                                      Código     Asignatura                                        Régimen                 Semanales"
+        texto = "\n".join([
+            cabeza,
+            "             Primer año",
+            "                                      01         Puericultura 1                                    Cuatrimestral           4hs                 -",
+            cabeza,
+            "             Segundo año",
+            "                                      11         Anatomía y fisiología de la lactancia             Cuatrimestral           4hs                 -",
+            cabeza,
+            "                                      17         Comunicación en el campo de la salud              Cuatrimestral           3hs                 -",
+            cabeza,
+            "Tercer año",
+            "                                      22         Bioética                                          Cuatrimestral           4hs                 -",
+        ])
+        self.assertEqual(p.plan_unpaz(texto), [
+            ("Puericultura 1", 1), ("Anatomía y fisiología de la lactancia", 2),
+            ("Comunicación en el campo de la salud", 2), ("Bioética", 3)])
+
+
 class PlanUnso(unittest.TestCase):
     # UNSO's plans as ``pdftotext -layout`` gives them (Abogacía, Criminalística,
     # Desarrollo de Videojuegos, Edición Audiovisual).

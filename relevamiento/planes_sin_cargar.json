@@ -4466,5 +4466,15 @@
             "https://web.upe.edu.ar/wp-content/uploads/2026/07/Plan-Estudio-Licenciatura-Logistica.pdf"
         ],
         "revisado": "2026-11-04"
+    },
+    {
+        "universidad": "UNPAZ",
+        "carrera": "Licenciatura en Administración",
+        "carrera_id": "00bba33b-c86e-43c4-b19c-7674753c3599",
+        "motivo": "El quinto año trae varias orientaciones (Administración Pública y otras) como tablas paralelas con los mismos años: ciclos y orientaciones juntos, el lector no los separa. No se carga.",
+        "documentos": [
+            "http://www.unpaz.edu.ar/sites/default/files/inline-files/2021-11-23%20Planesdeestudioa4Lic%20en%20Administraci%C3%B3n.pdf"
+        ],
+        "revisado": "2026-11-04"
     }
 ]

@@ -4379,12 +4379,19 @@ def plan_unpaz(texto: str) -> list[tuple[str, int]]:
             continue
         seguida = False
     materias: list[tuple[str, int]] = []
+    anterior: int | None = None
     for bloque in bloques:
         if not bloque["filas"]:
             continue
+        if len(bloque["anios"]) == 0 and anterior is not None:
+            # A year's second table (the page broke it; its header repeats,
+            # its name does not): the year before it, as long as a year of
+            # its own does not come first.
+            bloque["anios"] = {anterior}
         if len(bloque["anios"]) != 1:
             return []
         anio = next(iter(bloque["anios"]))
+        anterior = anio
         for _, nombre in bloque["filas"]:
             _agregar(materias, nombre, anio)
     return desde_el_primero(materias)
