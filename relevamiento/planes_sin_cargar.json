@@ -4386,5 +4386,35 @@
   "https://www.ucp.edu.ar/carreras/tecnico-universitario-en-sistemas-de-informacion/"
  ],
  "revisado": "2026-11-04"
-}
+},
+    {
+        "universidad": "UDE",
+        "carrera": "Licenciatura en Gestión Educativa",
+        "carrera_id": "f3c53bbe-a8ff-4dc5-80b0-230a985a757e",
+        "motivo": "El plan (2 años, 1.º y 2.º cuatrimestre por año, PDF de 2023) lo lee el lector pero parte nombres en la columna izquierda («Conducción y Gestión de las» / «Instituciones Educativas»; «Metodología de la Investigación» / «Educativa I»): no se carga.",
+        "documentos": [
+            "https://www.ude.edu.ar/wp-content/uploads/2023/05/Plan-de-estudios-Gestion-Educativa.pdf"
+        ],
+        "revisado": "2026-11-04"
+    },
+    {
+        "universidad": "UDE",
+        "carrera": "Martillero y Corredor Público",
+        "carrera_id": "861ad9f1-f540-4bae-bcc6-ab99c2427d22",
+        "motivo": "El plan dice «2 años» y tiene 25 materias en 4 cuatrimestres (leído y cotejado nombre por nombre); la base dice 2,5 años y el chequeo de plan completo lo rechaza por la duración. Falta decidir qué duración rige: no se carga.",
+        "documentos": [
+            "https://www.ude.edu.ar/wp-content/uploads/2024/09/Plan-de-estudio-Martillero-2-anos.pdf"
+        ],
+        "revisado": "2026-11-04"
+    },
+    {
+        "universidad": "UDE",
+        "carrera": "Tecnicatura Superior en Bibliotecología de Instituciones Escolares",
+        "carrera_id": "41bf6be3-9ae7-4a28-840b-3590b1e75125",
+        "motivo": "El plan (3 años, PDF de 2025) tiene nombres partidos en la columna izquierda («Historia de las Bibliotecas y Soportes de» / «Información»); el lector no devuelve materias para este plan: no se carga.",
+        "documentos": [
+            "https://www.ude.edu.ar/wp-content/uploads/2025/10/Tec.-Biblotecologia-Plan-de-estudios.pdf"
+        ],
+        "revisado": "2026-11-04"
+    }
 ]

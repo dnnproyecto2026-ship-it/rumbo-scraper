@@ -1,0 +1,56 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UDE;Martillero y Corredor Público;2;https://www.ude.edu.ar;;https://www.ude.edu.ar/wp-content/uploads/2024/09/Plan-de-estudio-Martillero-2-anos.pdf;"1 | Economía y Mercado
+1 | Contratos
+1 | Introducción al Ordenamiento Jurídico
+1 | Tasaciones 1
+1 | La profesión del Martillero y Corredor
+1 | Informática 1 (operación de programas y sistemas)
+1 | Marketing 1
+1 | Objetos. Construcción y materiales
+1 | Marketing 2
+1 | Principios de redacción
+1 | Entrenamiento actoral y expresivo
+2 | Los derechos reales y la posesión
+2 | Propiedad horizontal y administración
+2 | Tasaciones 2
+2 | Responsabilidad profesional
+2 | Derecho Procesal
+2 | Taller de práctica 2 (redacción de escritos)
+2 | Taller de práctica 1 (redacción de contratos)
+2 | Informática 2
+2 | Derecho notarial y registral
+2 | Tributos
+2 | Sociedades y empresas
+2 | Comunicación y negociación
+2 | Taller de práctica 3 (elaboracion de informes e interpretación de la publicidad registral)
+2 | Seminario de la carrera";lector plan_ude;;Título de Grado: Martillero y Corredor Público // 2 años (plan del sitio, 2 años);Universidad del Este;861ad9f1-f540-4bae-bcc6-ab99c2427d22
+UDE;Licenciatura en Seguridad, Higiene y Control Ambiental Laboral;2;https://www.ude.edu.ar;;https://www.ude.edu.ar/wp-content/uploads/2023/06/Plan-de-estudios-Seguridad-e-Higiene.pdf;"1 | Ecología y Medio Ambiente I
+1 | Ecología y Medio Ambiente II
+1 | Legislación Laboral
+1 | Medicina Laboral
+1 | Psicología Laboral
+1 | Ergonomía
+1 | Materiales
+1 | Higiene Laboral
+1 | Práctica Profesional I
+2 | Toxicología Laboral
+2 | Ecología y Medio Ambiente III
+2 | Incendios
+2 | Saneamiento Ambiental
+2 | Legislación Ambiental
+2 | Impacto Ambiental
+2 | Seguridad Industrial
+2 | Práctica Profesional II
+2 | Riesgología
+2 | Seminario de Tesis
+2 | Tesis";lector plan_ude;;Título de Grado: Licenciado en Seguridad, Higiene y Control Ambiental Laboral // 2 años;Universidad del Este;8b05c844-0546-41b4-ac79-55d0d1f58a9c
+UDE;Profesorado Universitario;1,5;https://www.ude.edu.ar;;https://www.ude.edu.ar/wp-content/uploads/2024/10/plan-de-estudio-profesorado-universitario.pdf;"1 | Pedagogía
+1 | Didáctica
+1 | Planeamiento Integral de la Educación
+1 | Didáctica de Nivel Superior
+1 | Psicología Evolutiva
+1 | Psicología Educacional
+2 | Evaluación Educativa
+2 | Política y Legislación Educativa
+2 | Práctica Docente I
+2 | Práctica Docente II";lector plan_ude;;Título de Grado: Profesor Universitario // 1 y ½ año;Universidad del Este;9914957c-7ebe-461c-9d23-f658b396e914

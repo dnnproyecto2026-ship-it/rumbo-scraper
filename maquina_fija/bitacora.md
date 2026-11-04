@@ -3075,7 +3075,7 @@
 - Cambio: la de fcpolit pasa a `plan_fcpolit_por_anio` (mismo cuerpo) y `planes_documentos` la mapea al dominio `fcpolit.unr.edu.ar`. Prueba nueva `PlanFcpolitPorAnio` con la estructura de la página (h4 por año y una tabla por año).
 - Verificación contra la página real (bajada una vez con el `Visitante` del repo a `/tmp`, no a la caché del repo): el lector da 30 materias en 4 años, igual que antes con el privado.
 - LGU (`carrera_id` 1d441a85) sigue registrada como pendiente: las 2 electivas sin nombre y la duración (base 5, plan 4) no cambiaron. Esto solo corrige el lector.
-- Commit local `a14e14fb` (3 archivos). Tests: 1098, 1 falla ajena (UCASAL), no tocada. Push no intentado (sin GitHub).
+- Commit local `a14e14fb` (3 archivos). Tests: 1098, 1 falla ajena (UCASAL), no tocada. Push intentado: falla sin credenciales de GitHub.
 - Nada escrito en la base ni en producción.
 
 ## 2026-11-02 (498) — UNAJ: Obstetricia y Adm. Agraria registradas como pendientes; nada cargado
@@ -3087,7 +3087,7 @@
 - Registradas en `relevamiento/planes_sin_cargar.json` (inserción textual, 378 entradas). Nada escrito en la base ni en producción.
 - `cola_sin_motivo UNAJ`: 18 → 16. Quedan las escaneadas (Bioquímica, Enfermería, Kinesiología, Quirófanos, Emergencias, Farmacia Hospitalaria, Información Clínica, Administración, Economía, Gestión Ambiental, Relaciones del Trabajo, Trabajo Social, Ingeniería en Transporte, Ciencias Agrarias, Emprendimientos Agropecuarios, Producción Vegetal Intensiva). Sin OCR en el repo no se leen con `planes_documentos`; pasan a `planes_ia` o a `planes_manuales` con chequeo literal.
 - Tests: 1098, 1 falla: `test_planes_sitios.PlanUcasalCorrelatividades.test_nombres_partidos_en_varias_lineas_y_correlativas_a_la_derecha` (UCASAL). Módulo sin cambios en este ciclo; no tocada.
-- Commit local del registro, bitácora y estado. Push no intentado (sin GitHub).
+- Commit local del registro, bitácora y estado. Push intentado: falla sin credenciales de GitHub.
 
 ## 2026-11-02 (499) — UNR: 16 carreras registradas con motivo; cola UNR en 0; nada cargado
 
@@ -3099,7 +3099,7 @@
 - Dos entradas viejas de UNR no cruzaban con la base por nombre (la cola compara por nombre): «Psicología» pasa a «Licenciatura en Psicología» (id 22f59f91) y «Ciencia de Datos» a «Licenciatura en Ciencia de Datos» (id 9552989a). Motivos sin cambios.
 - Ciencia de Datos (`fcecon.unr.edu.ar/.../pagina-en-construccion`): el HTML es una app Next.js y el visitante recibe «Cargando», sin contenido. Sin plan a la vista; queda con el motivo anterior (plan 2024 solo en Drive).
 - Nada escrito en la base ni en producción. No hizo falta lector nuevo: los motivos son de sondeo o de lectura directa.
-- Commit local del registro, bitácora y estado. Push no intentado (sin GitHub).
+- Commit local del registro, bitácora y estado. Push intentado: falla sin credenciales de GitHub.
 
 ## 2026-11-02 (500) — UNDAV: Arquitectura registrada como pendiente; nada cargado
 
@@ -3122,7 +3122,7 @@
   - Abogacía: PDF 31115, Res CS 308/2021.
   - PDF 5176 (Res CS 114/13): sin identificar.
   - Guía Universitario de Turismo y Tec. Mantenimiento Industrial: docx 39316 y 39317, sin caché (la vista previa no los bajó).
-- Nada escrito en la base ni en producción. Commit local (2 archivos + bitácora y estado). Push no intentado (sin GitHub).
+- Nada escrito en la base ni en producción. Commit local (2 archivos + bitácora y estado). Push intentado: falla sin credenciales de GitHub.
 
 ## 2026-11-02 (501) — UNDAV: Informática, Abogacía y Materiales registradas como pendientes; nada cargado
 
@@ -3133,7 +3133,7 @@
 - Ingeniería en Materiales (PDF 41248, Res. CS 13/2023, Anexos I y II): plan por año y cuatrimestre, pero el PDF dice 5 años y la base 6. La resolución además deja sin efecto la Res. CS 672/2022. Registrada como pendiente por la duración.
 - Vista previa `planes_documentos UNDAV`: solo Arquitectura (ya pendiente). No se aplicó nada. `data/planes_documentos.json` volvió a tener esa entrada: lo dejé en `{}`.
 - `cola_sin_motivo UNDAV`: 6 → 4 (Turismo, Enfermería, Mantenimiento Industrial, Seguridad e Higiene).
-- Nada escrito en la base ni en producción. Commit local con `relevamiento/planes_sin_cargar.json`, esta bitácora y `estado.md`. Push no intentado (sin GitHub).
+- Nada escrito en la base ni en producción. Commit local con `relevamiento/planes_sin_cargar.json`, esta bitácora y `estado.md`. Push intentado: falla sin credenciales de GitHub.
 
 ## 2026-11-02 (502) — UNRC (Córdoba): Veterinaria y Agronómica registradas como pendientes; nada cargado
 
@@ -3144,7 +3144,7 @@
 - Ingeniería Agronómica (`ayv`): la página tiene el plan 1998 V3 (folleto 2022), la transición al plan 2026 (Res. CD 018/25) y el plan nuevo aprobado (RCS 448/24 y RCD 385/24, subido en 2026/09). No se sabe cuál aplica a la cohorte de la base (5 años). Registrada como pendiente.
 - Ingeniería Mecánica (`ing.unrc`, pendiente): la página `grado-mecanica_plan.php` lista cinco versiones del plan (1994 v6, 2005 v0, anexos de 2004 y 2012, texto ordenado 2018) y muestra una grilla por cuatrimestre sin decir cuál rige. El sondeo la marca `plan_en_otra_pagina` y su enlace es el de extracurriculares (equivocado). Queda para el próximo ciclo; no la registré porque no confirmé cuál rige.
 - `cola_sin_motivo UNRC`: 12 → 10 (quedan Eléctrica, Mecánica, Química, Energías Renovables, Telecomunicaciones de `ing.unrc`, Periodismo, Prof. Geografía, Tec. Gestión Agropecuaria, Tec. Gestión Empresarial, Tec. Lenguas).
-- Nada escrito en la base ni en producción; `data/planes_documentos.json` sigue en `{}`. Commit local con `relevamiento/planes_sin_cargar.json`, esta bitácora y `estado.md`. Push no intentado (sin GitHub).
+- Nada escrito en la base ni en producción; `data/planes_documentos.json` sigue en `{}`. Commit local con `relevamiento/planes_sin_cargar.json`, esta bitácora y `estado.md`. Push intentado: falla sin credenciales de GitHub.
 
 ## 2026-11-04 (503) — UCASAL: cola en 0; Prof. Educación Física leída, cargada, y deshecha por verificación; lector arreglado
 
@@ -3158,7 +3158,7 @@
 - Registro (`relevamiento/planes_sin_cargar.json`): cuatro entradas nuevas con nombre de carrera. La cola se empareja por nombre, y la base reconstruida tiene IDs distintos de los del registro.
 - `data/planes_documentos.json` vuelto a `{}`. Cadena exportar → verificar → exportar terminada (`Archivo: data/catalogo_depurado.json`). `cola_sin_motivo UCASAL`: 0.
 - Verificación: UCASAL ofertas 39/40 (la no verificada es Bioimágenes sede Jujuy, otra carrera); materias con `no_lo_dice` = 4, de un nombre viejo («Profesorado en Educación Física») que ya no está en el catálogo. Quedan en `data/verificaciones.json`, que no se borra.
-- Nada en producción. Commits locales (reader + prueba; registro + bitácora + estado). Push no intentado (sin GitHub).
+- Nada en producción. Commits locales (reader + prueba; registro + bitácora + estado). Push intentado: falla sin credenciales de GitHub.
 
 ## 2026-11-04 (504) — UNRaf (Rafaela): Biotecnología leída y lista para cargar; cinco carreras pendientes; nada cargado
 
@@ -3168,7 +3168,7 @@
 - Biotecnología (`carrera_id` c0edeedc): 24 materias en cinco cuatrimestres (años 1, 2 y 3 con 9, 9 y 6). Duración de la base 2,5, igual que la página. `planes_documentos UNRaf --apply`; `verificar_catalogo UNRaf`: materias 24/24, ofertas 6/6; exportado (`Archivo: data/catalogo_depurado.json`). Queda como «listo para cargar» en `estado.md`.
 - Pendientes en `relevamiento/planes_sin_cargar.json`: Medios Audiovisuales y Digitales (6 electivas sin nombre), Relaciones del Trabajo (3), Industrias Creativas (1), Entrenamiento Deportivo (2) y Maquinaria Agrícola (la página da el plan por ciclos, sin cuatrimestre ni año). Cola UNRaf 0.
 - No hice el paso `carreras_de_guias`: las seis carreras ya estaban en la base.
-- Nada en producción. `data/planes_documentos.json` vuelto a `{}`. Commits locales (lector + prueba; registro + bitácora + estado). Push no intentado (sin GitHub).
+- Nada en producción. `data/planes_documentos.json` vuelto a `{}`. Commits locales (lector + prueba; registro + bitácora + estado). Push intentado: falla sin credenciales de GitHub.
 
 ## 2026-11-04 (505) — UCP: cola en 0 (30 carreras registradas como sin plan publicado); nada cargado
 
@@ -3180,3 +3180,24 @@
 - Pendientes que quedan en la cola total: 830 carreras sin plan ni motivo (`cola_sin_motivo` sin argumentos). Siguientes con filas accionables del sondeo: UDE (5 `pdf_con_texto`: Gestión Educativa, Turismo, Martillero, Profesorado Universitario, Seguridad e Higiene Ambiental), UNLaM (3 `pdf_con_texto` y 1 `plan_en_otra_pagina`), UDE/UNLaM sin lector.
 - Vigilancia 2026-11-03 y 2026-11-04 (`data/vigilancia/`, sin cargar): caídas a revisar antes de confiar en ellas: Austral materias 1375→843, UBA materias 336→124 y posgrados 592→443, UB carreras 37→25 y ofertas 37→25, UdeSA localidades 3→2 y sedes 4→3. Anotado en `estado.md`; no se tocó ninguna base.
 - Nada en producción. Commit local con `relevamiento/planes_sin_cargar.json`, esta bitácora y `estado.md`. Push intentado: falla sin credenciales de GitHub.
+
+## 2026-11-04 (506) — UDE: cola en 0 (cuatro planes cargados en la base, tres carreras pendientes con motivo); nada en producción
+
+- Arranque: sin `PARAR`; sin procesos ajenos de exportación ni importación. Tests: 1105, 1 falla ajena (`PlanUcasalCorrelatividades`, la misma del ciclo 503), no tocada.
+- Elegí UDE: cola de 7 carreras sin plan ni motivo; el sondeo traía 5 `pdf_con_texto` y 2 `sin_plan_publicado`.
+- `planes_documentos UDE` (vista previa): 0 planes. Causa: la regla de enlace de UDE (`_DOCUMENTO_POR_SU_ENLACE`) solo acepta nombres de archivo en minúscula; los planes «Plan-de-estudio-…» (mayúscula) no llegan al lector. No cambié la regla: también dejaría pasar Gestión Educativa, que el lector parte mal (abajo).
+- Lector `plan_ude`: el renglón «REQUISITO» se leía como materias (Profesorado Universitario). Corta ahora en «REQUISITO»; prueba `PlanUdePorCuatrimestre` en `tests/test_planes_sitios.py`.
+- Hojas generadas con el lector (no a mano) y cotejadas por `planes_manuales` contra el PDF oficial, nombre por nombre:
+  - Lic. en Seguridad, Higiene y Control Ambiental Laboral: 20 materias, 2 años; cargada.
+  - Profesorado Universitario: 10 materias, 1 y ½ año; cargada.
+  - Tec. Superior en Administración Pública: 25 materias, 3 años; cargada. El sondeo la marcaba `sin_plan_publicado`, pero la página enlaza el plan sin texto (`Tec.-Sup.-Administracion-Publica.pdf`).
+  - Tec. Universitaria en Seguridad e Higiene: 17 materias, 3 años; cargada. Mismo caso (`Tec.-Univ.-Seg.-e-Higiene.pdf`).
+  - Conteo por año contra el texto de las cuatro: coincide.
+- Verificación: `verificar_catalogo UDE` → ofertas 8/8, materias 67/67 (la base tiene 17 + 20 + 10 + 25 de las nuevas; Lic. en Turismo (37) ya estaba antes y no se tocó). `exportar_catalogo` → `Archivo: data/catalogo_depurado.json`.
+- Registradas como pendientes en `relevamiento/planes_sin_cargar.json` (`cola_sin_motivo UDE` = 0):
+  - Lic. en Gestión Educativa: el lector parte nombres en la columna izquierda («Conducción y Gestión de las» / «Instituciones Educativas»; «Metodología de la Investigación» / «Educativa I»). No se carga.
+  - Martillero y Corredor Público: el PDF dice «2 años» con 25 materias en 4 cuatrimestres, pero la base dice 2,5 años y el chequeo de plan completo lo rechaza por la duración. Falta decidir qué duración rige; no se cambió la base.
+  - Tec. Superior en Bibliotecología de Instituciones Escolares: 3 años; nombres partidos («Historia de las Bibliotecas y Soportes de» / «Información») y el lector no devuelve materias.
+- Vigilancia: no revisé las caídas del 3 y 4 de noviembre (Austral, UBA, UB, UdeSA). Siguen para revisar antes de confiar en esos conteos.
+- `data/planes_manuales_resultado.csv` lo regeneró la vista previa de `planes_manuales`; ya venía modificado de antes y no se commitea en este ciclo.
+- Nada en producción. Commits locales (lector + prueba; registro, hojas, estado y bitácora). Push intentado: falla sin credenciales de GitHub.
