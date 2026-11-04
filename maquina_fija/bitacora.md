@@ -3233,3 +3233,11 @@
 - Quedan UNPAZ: Educación Especial y Medicina (`pdf_escaneado`), Abogacía y Tec. Adm. y Gestión Universitaria (`caida`, reintentar otro día).
 - Listo para cargar en producción (desde la Mac): UNPAZ Biotecnología y Puericultura.
 - Vigilancia: sin revisar. Nada en producción. Push: falla sin GitHub.
+
+## 2026-11-04 (510) — UNDelta: cola en 0 (siete carreras registradas como pendientes); UNDAV sin trabajo nuevo
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1106 OK.
+- UNDAV: la vista previa solo da Arquitectura (57 materias), ya decidida como no cargada (nombres repetidos, «Práctica de Obra Ii», 5,5 vs 6 años; bitácora 500). Las otras cuatro de la cola ya tenían motivo en `estado.md` (Enfermería código 20, Turismo no es tabla, Tecnicaturas sin documento).
+- UNDelta (`pdf_con_texto`, 8 filas del sondeo): todas apuntan al mismo PDF, el de la Tec. Univ. en Desastres y Emergencias Sanitarias, que no es el plan de ninguna de las siete carreras de la cola. Nada se carga. Registradas en `planes_sin_cargar.json` (`cola_sin_motivo UNDelta` = 0).
+- Vigilancia: sin revisar (Austral, UBA, UB, UdeSA, UMSA, UTDT siguen con caídas por mirar).
+- Nada en producción. Push: falla sin GitHub.

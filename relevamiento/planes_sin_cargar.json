@@ -4476,5 +4476,85 @@
             "http://www.unpaz.edu.ar/sites/default/files/inline-files/2021-11-23%20Planesdeestudioa4Lic%20en%20Administraci%C3%B3n.pdf"
         ],
         "revisado": "2026-11-04"
-    }
+    },
+ {
+  "universidad": "UNDelta",
+  "carrera": "Tecnicatura Universitaria en Desastres y Emergencias Sanitarias",
+  "carrera_id": "c158a92a-499d-4ef2-9f3e-1d8cd41844ab",
+  "motivo": "El PDF oficial del plan (undelta.edu.ar, 6 páginas) tiene texto en los datos generales, objetivos y perfil, pero la sección 6 'Estructura Curricular' (con las materias por año) es una imagen sin texto; el código no puede comprobar los nombres de las materias contra el documento. Pendiente hasta que la UNDelta publique la estructura en texto.",
+  "documentos": [
+   "https://undelta.edu.ar/wp-content/uploads/plan-desastres-emergencias-sanitarias.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNDelta",
+  "carrera": "Licenciatura en Agua",
+  "carrera_id": "0f31637e-d67a-4d59-9f5c-4eb7e671e7d9",
+  "motivo": "La página de carreras (undelta.edu.ar/carreras/) enlaza un solo plan, el de la Tecnicatura Universitaria en Desastres y Emergencias Sanitarias (plan-desastres-emergencias-sanitarias.pdf), que no es el de esta carrera: no se carga.",
+  "documentos": [
+   "https://undelta.edu.ar/wp-content/uploads/plan-desastres-emergencias-sanitarias.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNDelta",
+  "carrera": "Licenciatura en Gestión Ambiental",
+  "carrera_id": "90319358-1482-41a4-84a5-3000d0135e0b",
+  "motivo": "La página de carreras (undelta.edu.ar/carreras/) enlaza un solo plan, el de la Tecnicatura Universitaria en Desastres y Emergencias Sanitarias (plan-desastres-emergencias-sanitarias.pdf), que no es el de esta carrera: no se carga.",
+  "documentos": [
+   "https://undelta.edu.ar/wp-content/uploads/plan-desastres-emergencias-sanitarias.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNDelta",
+  "carrera": "Licenciatura en Producción y Gestión de Medios",
+  "carrera_id": "35998336-8332-4a14-adaf-44954ca5cf55",
+  "motivo": "La página de carreras (undelta.edu.ar/carreras/) enlaza un solo plan, el de la Tecnicatura Universitaria en Desastres y Emergencias Sanitarias (plan-desastres-emergencias-sanitarias.pdf), que no es el de esta carrera: no se carga.",
+  "documentos": [
+   "https://undelta.edu.ar/wp-content/uploads/plan-desastres-emergencias-sanitarias.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNDelta",
+  "carrera": "Tecnicatura Universitaria en Ciencias de la Actividad Física y Bienestar",
+  "carrera_id": "ae7a5bd5-489c-42c8-8a43-8311e329c7cb",
+  "motivo": "La página de carreras (undelta.edu.ar/carreras/) enlaza un solo plan, el de la Tecnicatura Universitaria en Desastres y Emergencias Sanitarias (plan-desastres-emergencias-sanitarias.pdf), que no es el de esta carrera: no se carga.",
+  "documentos": [
+   "https://undelta.edu.ar/wp-content/uploads/plan-desastres-emergencias-sanitarias.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNDelta",
+  "carrera": "Tecnicatura Universitaria en Gestión del Agua",
+  "carrera_id": "12b16b1e-8cab-467e-aea9-f9715ac26ca0",
+  "motivo": "La página de carreras (undelta.edu.ar/carreras/) enlaza un solo plan, el de la Tecnicatura Universitaria en Desastres y Emergencias Sanitarias (plan-desastres-emergencias-sanitarias.pdf), que no es el de esta carrera: no se carga.",
+  "documentos": [
+   "https://undelta.edu.ar/wp-content/uploads/plan-desastres-emergencias-sanitarias.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNDelta",
+  "carrera": "Tecnicatura Universitaria en Negocios Digitales",
+  "carrera_id": "28e7337a-636c-40f6-9201-56d50ea16465",
+  "motivo": "La página de carreras (undelta.edu.ar/carreras/) enlaza un solo plan, el de la Tecnicatura Universitaria en Desastres y Emergencias Sanitarias (plan-desastres-emergencias-sanitarias.pdf), que no es el de esta carrera: no se carga.",
+  "documentos": [
+   "https://undelta.edu.ar/wp-content/uploads/plan-desastres-emergencias-sanitarias.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNDelta",
+  "carrera": "Tecnicatura Universitaria en Relaciones Internacionales",
+  "carrera_id": "68b0b39f-ad87-4c94-9ba1-6ad1febff26b",
+  "motivo": "La página de carreras (undelta.edu.ar/carreras/) enlaza un solo plan, el de la Tecnicatura Universitaria en Desastres y Emergencias Sanitarias (plan-desastres-emergencias-sanitarias.pdf), que no es el de esta carrera: no se carga.",
+  "documentos": [
+   "https://undelta.edu.ar/wp-content/uploads/plan-desastres-emergencias-sanitarias.pdf"
+  ],
+  "revisado": "2026-11-04"
+ }
 ]
