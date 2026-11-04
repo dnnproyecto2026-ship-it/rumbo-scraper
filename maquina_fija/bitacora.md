@@ -3159,3 +3159,13 @@
 - `data/planes_documentos.json` vuelto a `{}`. Cadena exportar → verificar → exportar terminada (`Archivo: data/catalogo_depurado.json`). `cola_sin_motivo UCASAL`: 0.
 - Verificación: UCASAL ofertas 39/40 (la no verificada es Bioimágenes sede Jujuy, otra carrera); materias con `no_lo_dice` = 4, de un nombre viejo («Profesorado en Educación Física») que ya no está en el catálogo. Quedan en `data/verificaciones.json`, que no se borra.
 - Nada en producción. Commits locales (reader + prueba; registro + bitácora + estado). Push no intentado (sin GitHub).
+
+## 2026-11-04 (504) — UNRaf (Rafaela): Biotecnología leída y lista para cargar; cinco carreras pendientes; nada cargado
+
+- Arranque: sin `PARAR`; sin procesos ajenos en `ps`. Vigilancia: sin entradas nuevas tras la del ciclo 503.
+- Elegí UNRaf: seis carreras sin plan ni motivo en `cola_sin_motivo`, todas `plan_en_otra_pagina` del sondeo (el enlace apuntaba a la página de ciclos de complementación, no al plan). Leí las seis páginas de carrera con el visitante del repo: el plan está en cada una.
+- Lector nuevo `plan_unraf_por_cuatrimestre`: toma el plan por encabezado de cuatrimestre y devuelve vacío si hay una electiva sin nombre o el plan no está en orden. Enchufado a `unraf.edu.ar`. Pruebas en `tests/test_planes_sitios.py` (cinco casos).
+- Biotecnología (`carrera_id` c0edeedc): 24 materias en cinco cuatrimestres (años 1, 2 y 3 con 9, 9 y 6). Duración de la base 2,5, igual que la página. `planes_documentos UNRaf --apply`; `verificar_catalogo UNRaf`: materias 24/24, ofertas 6/6; exportado (`Archivo: data/catalogo_depurado.json`). Queda como «listo para cargar» en `estado.md`.
+- Pendientes en `relevamiento/planes_sin_cargar.json`: Medios Audiovisuales y Digitales (6 electivas sin nombre), Relaciones del Trabajo (3), Industrias Creativas (1), Entrenamiento Deportivo (2) y Maquinaria Agrícola (la página da el plan por ciclos, sin cuatrimestre ni año). Cola UNRaf 0.
+- No hice el paso `carreras_de_guias`: las seis carreras ya estaban en la base.
+- Nada en producción. `data/planes_documentos.json` vuelto a `{}`. Commits locales (lector + prueba; registro + bitácora + estado). Push no intentado (sin GitHub).

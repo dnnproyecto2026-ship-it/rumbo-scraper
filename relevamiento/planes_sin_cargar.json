@@ -4036,5 +4036,55 @@
       "https://www.ucasal.edu.ar/wp-content/uploads/2023/09/Plan-2021.pdf"
     ],
     "revisado": "2026-11-04"
+  },
+  {
+    "universidad": "UNRaf",
+    "carrera": "Licenciatura en Medios Audiovisuales y Digitales",
+    "carrera_id": null,
+    "motivo": "Plan por cuatrimestre con seis electivas sin nombre («Electiva 1» a «Electiva 6», cuatrimestres 3 a 7). El lector no lo toma entero y no hay nombre que comprobar. La página dice 4 años y no publica otro plan.",
+    "documentos": [
+      "https://unraf.edu.ar/que-estudio/licenciaturas-e-ingenieria?view=article&id=2861:carrera-8&catid=155"
+    ],
+    "revisado": "2026-11-04"
+  },
+  {
+    "universidad": "UNRaf",
+    "carrera": "Licenciatura en Relaciones del Trabajo",
+    "carrera_id": null,
+    "motivo": "Plan por cuatrimestre con electivas sin nombre («Electiva 1», «Electiva 2», «Electiva 3», cuatrimestres 2 y 4). El lector no lo toma entero. La página dice 4 años.",
+    "documentos": [
+      "https://unraf.edu.ar/que-estudio/licenciaturas-e-ingenieria?view=article&id=2868:licenciatura-en-relaciones-del-trabajo-2&catid=155"
+    ],
+    "revisado": "2026-11-04"
+  },
+  {
+    "universidad": "UNRaf",
+    "carrera": "Licenciatura en Industrias Creativas",
+    "carrera_id": null,
+    "motivo": "Plan por cuatrimestre con una «Unidad curricular electiva I» sin nombre (séptimo cuatrimestre). El lector no lo toma entero. La página dice 4 años.",
+    "documentos": [
+      "https://unraf.edu.ar/que-estudio/licenciaturas-e-ingenieria?view=article&id=2870:licenciatura-en-industrias-creativas-2&catid=156"
+    ],
+    "revisado": "2026-11-04"
+  },
+  {
+    "universidad": "UNRaf",
+    "carrera": "Tecnicatura Universitaria en Entrenamiento Deportivo",
+    "carrera_id": null,
+    "motivo": "Plan por cuatrimestre con dos «Unidad curricular electiva» sin nombre (cuarto cuatrimestre). El lector no lo toma entero. La página dice 2 años, como la base.",
+    "documentos": [
+      "https://unraf.edu.ar/que-estudio/tecnicaturas?view=article&id=2877:carrera-12&catid=163"
+    ],
+    "revisado": "2026-11-04"
+  },
+  {
+    "universidad": "UNRaf",
+    "carrera": "Tecnicatura Universitario/a en Industria y Tecnología de la Maquinaria Agrícola",
+    "carrera_id": null,
+    "motivo": "La página da el plan por ciclos (formación general de 195 h y formación específica de 1740 h), con las materias en lista sin cuatrimestre ni año. No hay orden por año que comprobar. La base dice 3 años.",
+    "documentos": [
+      "https://unraf.edu.ar/que-estudio/tecnicaturas?view=article&id=3117:maq&catid=163"
+    ],
+    "revisado": "2026-11-04"
   }
 ]
