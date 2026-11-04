@@ -3249,3 +3249,10 @@
 - Registradas en `planes_sin_cargar.json`: Prof. de Ciencias de la Educación (orientaciones mezcladas), Lic. en Ciencias Biológicas (`pdf_escaneado`: solo por `planes_manuales`) y Lic. en Gestión Universitaria (sin plan publicado). `cola_sin_motivo UNLu` = 0; cola total 805 (antes 808).
 - UNM (4 `pdf_con_texto`) y UNO (2): `planes_documentos` dio 0 planes; sin lector. Siguen en la cola para otro ciclo.
 - Vigilancia: sin revisar (Austral, UBA, UB, UdeSA, UMSA, UTDT con caídas por mirar). Nada en producción. Push: falla sin GitHub.
+
+## 2026-11-04 (512) — UNM: cola en 0 (tres carreras registradas como pendientes); UNO sin cambios
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1106 OK.
+- UNM: Prof. Universitario en Educación Secundaria y Superior (PDF junio 2026: «Unidad Curricular Electiva (base cerrada)» sin nombre y nombres partidos en líneas), Tec. en Electrónica (la página enlaza solo el PDF de la Ingeniería, 3 orientaciones) y Tec. en Planificación y Confección de Indumentaria (sin plan publicado). Registradas en `planes_sin_cargar.json`; `cola_sin_motivo UNM` = 0; cola total 802 (antes 805).
+- UNO: Odontología y Enfermería ya estaban decididas (bitácora 1692 / 499: nombres de 1.8 y 2.8 ausentes del texto, sin códigos). UNISAL Psicología: la «otra página» es de electivas, no un plan. Nada que cargar.
+- Vigilancia: sin revisar (Austral, UBA, UB, UdeSA, UMSA, UTDT con caídas por mirar). Nada en producción. Push: falla sin GitHub.

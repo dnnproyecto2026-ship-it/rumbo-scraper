@@ -4586,5 +4586,35 @@
    "https://www.unlu.edu.ar/doc/carg-prof-educacion.pdf"
   ],
   "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNM",
+  "carrera": "Profesorado Universitario para la Educación Secundaria y Superior",
+  "carrera_id": "d4fd8077-8ec1-41f2-8f33-52ab371203ae",
+  "motivo": "Plan de estudios de junio de 2026 (PDF con texto): las materias salen por cuatrimestre, pero el 4.º cuatrimestre trae «Unidad Curricular Electiva (base cerrada)» sin nombre y los nombres largos están partidos en varias líneas del documento. Un lector que tome la electiva como materia inventaría un nombre: no se carga.",
+  "documentos": [
+   "https://www.unm.edu.ar/wp-content/uploads/2026/06/Plan-de-estudios-modificado-NUEVA-CARRERA.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNM",
+  "carrera": "Tecnicatura Universitaria en Electrónica",
+  "carrera_id": "b28c7ba4-3adb-4279-a7ae-7d197fdf6398",
+  "motivo": "La página enlaza solo el PDF de la Ingeniería en Electrónica (2017, tres orientaciones), no el plan de la tecnicatura. Sin plan propio publicado: no se carga.",
+  "documentos": [
+   "https://www.unm.edu.ar/files/INGENIERIA_EN_ELECTRONICA_UNM_2017_3_orientaciones_versin_difusin_20240404.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNM",
+  "carrera": "Tecnicatura Universitaria en Planificación y Confección de Indumentaria",
+  "carrera_id": "1938c6f4-681e-4000-90a9-9b62591624db",
+  "motivo": "La página de la carrera (expocarreras) no publica el plan de estudios (sondeo: sin_plan_publicado).",
+  "documentos": [
+   "http://expocarreras.unm.edu.ar/expocarreras/inicio-del-recorrido/carreras-2/tecnicatura-universitaria-en-planificacion-y-confeccion-de-indumentaria"
+  ],
+  "revisado": "2026-11-04"
  }
 ]
