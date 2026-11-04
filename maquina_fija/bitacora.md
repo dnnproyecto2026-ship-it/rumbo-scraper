@@ -3268,3 +3268,10 @@
 - Arranque: sin `PARAR`; sin procesos ajenos.
 - UNER (`plan_en_pagina`, 1 fila): la página de la Facultad de Ingeniería enlaza dos planes (2025, Res. CS 6/25, y 2015, Res. CS 273/15) y lista un solo juego de materias sin decir de cuál es; «Operativa I» quedó suelto tras Transporte Aéreo y las optativas II y III no tienen nombre. `planes_documentos UNER` da 0 planes. Registrada en `planes_sin_cargar.json`; cola total 800 (antes 801).
 - Las otras 29 filas de UNER son `sin_plan_publicado` (ya cerradas). Nada cargado, nada en producción. Push: falla sin GitHub.
+
+## 2026-11-04 (515) — UNSJ: tres carreras de la FAUD registradas como pendientes
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1106 OK.
+- UNSJ (`plan_en_pagina`, FAUD): `planes_documentos UNSJ` da 0 planes. Las páginas de Arquitectura, Lic. en Diseño Gráfico y Lic. en Diseño Industrial listan por año las cátedras con docentes y talleres paralelos (Taller I A / I B, Taller Vertical), no el plan; el plan 2025 está en un Drive que no se lee. Registradas en `planes_sin_cargar.json`; cola total 797 (antes 800).
+- Las filas `caida` de la Facultad de Humanidades (PDF del plan) quedan para reintentar otro día.
+- Vigilancia: sin revisar (Austral, UBA, UB, UdeSA, UMSA, UTDT con caídas por mirar). Nada cargado, nada en producción. Push: falla sin GitHub.

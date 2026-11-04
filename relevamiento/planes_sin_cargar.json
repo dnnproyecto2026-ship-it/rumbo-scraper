@@ -4636,5 +4636,32 @@
    "https://digesto.uner.edu.ar/documento.frame.php?cod=168544"
   ],
   "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNSJ",
+  "carrera": "Arquitectura",
+  "motivo": "La página de la FAUD (sondeo: plan_en_pagina) lista por año las cátedras del semestre con docentes, talleres paralelos de la misma materia (Taller I A / I B, Taller Vertical) y horas, no el plan de estudios; el plan 2025 está en un Drive, que no se lee. planes_documentos UNSJ da 0 planes. No se carga.",
+  "documentos": [
+   "https://faud.unsj.edu.ar/formacion/arquitectura/"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNSJ",
+  "carrera": "Licenciatura en Diseño Gráfico",
+  "motivo": "La página de la FAUD (sondeo: plan_en_pagina) lista por año las cátedras del semestre con docentes, talleres paralelos de la misma materia (Taller I A / I B, Taller Vertical) y horas, no el plan de estudios; el plan 2025 está en un Drive, que no se lee. planes_documentos UNSJ da 0 planes. No se carga.",
+  "documentos": [
+   "https://faud.unsj.edu.ar/formacion/diseno-grafico/"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNSJ",
+  "carrera": "Licenciatura en Diseño Industrial",
+  "motivo": "La página de la FAUD (sondeo: plan_en_pagina) lista por año las cátedras del semestre con docentes, talleres paralelos de la misma materia (Taller I A / I B, Taller Vertical) y horas, no el plan de estudios; el plan 2025 está en un Drive, que no se lee. planes_documentos UNSJ da 0 planes. No se carga.",
+  "documentos": [
+   "https://faud.unsj.edu.ar/formacion/diseno-industrial/"
+  ],
+  "revisado": "2026-11-04"
  }
 ]
