@@ -3334,3 +3334,9 @@
 - Arranque: sin `PARAR`; sin procesos ajenos. `planes_documentos UNNE` da 0 planes (las páginas con plan ya las toma `plan_titulo_y_lista`; el resto son escaneadas, sin plan publicado o caídas).
 - UNNE: la Facultad de Artes publica solo el plan de cinco años de la Licenciatura en Turismo y de la de Gestión y Desarrollo Cultural; las tecnicaturas son el título intermedio (3.er año) y no tienen plan propio. Atribuirles los tres primeros años sería inferir: registradas en `planes_sin_cargar.json`. `cola_sin_motivo UNNE` 32 (antes 34).
 - Diseño Industrial (FAU) tiene PDF limpio, pero no está en la cola de la base. Nada cargado, nada en producción. Push: falla sin GitHub.
+
+## 2026-11-05 (525) — UNLaM: Diseño Gráfico y Digital registrada como pendiente
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1110 OK.
+- UNLaM (`pdf_con_texto`): `planes_documentos UNLaM` da 21 materias (8/9/4), todas literales en el PDF, pero el encabezado del plan dice «Cantidad de Materias 31». Faltan 10 en el documento: plan incompleto, no se carga. Registradas las dos filas de la cola (Diseño Gráfico y Digital y Tecnicatura en Diseño Gráfico y Digital) en `planes_sin_cargar.json`; cola total 758 (antes 760).
+- Quedan 5 de UNLaM sin motivo (Ing. Mecánica, TU en Web, Electrónica, Espacios Virtuales, Políticas Públicas; el sondeo dice `sin_plan_publicado`). Nada cargado, nada en producción. Push: falla sin GitHub.

@@ -4961,5 +4961,25 @@
   "motivo": "La Facultad de Artes (artes.unne.edu.ar/.../licenciatura-en-gestion-y-desarrollo-cultural) publica solo el plan de la Licenciatura de cinco años; la tecnicatura es su título intermedio al terminar el tercer año y no tiene plan propio. Atribuirle los tres primeros años sería inferir, no leer; no se carga.",
   "documentos": [],
   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNLaM",
+   "carrera": "Diseño Gráfico y Digital",
+   "carrera_id": null,
+   "motivo": "El PDF del plan (2023-1) declara «Cantidad de Materias 31» pero lista 21 (8/9/4 por año; 2,5 años en la base): faltan 10 materias en el documento, así que el plan está incompleto y no se carga.",
+   "documentos": [
+     "https://www.unlam.edu.ar/wp-content/uploads/2024/08/TECNICATURA-EN-DISENO-GRAFICO-Y-DIGITAL-PLAN-DE-ESTUDIOS.pdf"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNLaM",
+   "carrera": "Tecnicatura en Diseño Gráfico y Digital",
+   "carrera_id": null,
+   "motivo": "El PDF del plan (2023-1) declara «Cantidad de Materias 31» pero lista 21 (8/9/4 por año; 2,5 años en la base): faltan 10 materias en el documento, así que el plan está incompleto y no se carga.",
+   "documentos": [
+     "https://www.unlam.edu.ar/wp-content/uploads/2024/08/TECNICATURA-EN-DISENO-GRAFICO-Y-DIGITAL-PLAN-DE-ESTUDIOS.pdf"
+   ],
+   "revisado": "2026-11-05"
  }
 ]

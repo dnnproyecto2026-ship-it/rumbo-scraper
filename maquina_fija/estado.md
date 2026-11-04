@@ -433,3 +433,7 @@ Prioridad CABA/GBA, Córdoba, Rosario, Salta:
 - Cola total: 830 carreras sin plan ni motivo (`cola_sin_motivo`, todas las universidades). UNC (30), UNQ (30), UNL (19), UADER (18), UNAJ (16), UNLZ (15) y UNICEN (15) siguen sin lector. Próximo intento sugerido: UDE (5 `pdf_con_texto`) y UNLaM (3 `pdf_con_texto`).
 - Vigilancia (2026-11-03 y 2026-11-04, sin cargar): CAYÓ por revisar antes de confiar en esos datos: Austral materias 1375→843; UBA materias 336→124 y posgrados 592→443; UB carreras y ofertas 37→25; UdeSA localidades 3→2 y sedes 4→3.
 - Nada cargado a producción; nada listo para cargar nuevo.
+
+## Actualización ciclo 525 (2026-11-05)
+- UNLaM Diseño Gráfico y Digital (dos filas): pendiente, el PDF declara 31 materias y lista 21. Cola total 758. Próximo: UNLaM restantes (5), UNSL Producción Musical (`plan_en_pagina`), UNLa (4 `plan_en_pagina`), UB Comunicación (`pdf_con_texto`).
+- Nada cargado; nada listo para cargar en este ciclo.
