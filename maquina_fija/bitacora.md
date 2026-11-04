@@ -3282,3 +3282,10 @@
 - UCH (`pdf_con_texto`): `planes_documentos UCH` da 0 planes. Con `plan_uch` sobre cada PDF: ocho tienen glifos no decodificados en nombres de materias (nombres no comprobables; el lector rechaza el plan entero, como ya se decidió en la bitácora 447) y Corredor y Martillero numera dos veces la materia 21–31 (dos planes en un documento). Relaciones Internacionales sí se lee (37) y no está en la cola.
 - Registradas en `relevamiento/planes_sin_cargar.json`: Abogacía, Adm. de Empresas, Comercio Internacional, Relaciones Humanas, Relaciones Públicas, Sistemas, Prof. de Educación Inicial y Primaria (glifos) y Corredor Público Inmobiliario y Martillero. `cola_sin_motivo UCH` = 0; cola total 789.
 - Vigilancia: sin revisar (Austral, UBA, UB, UdeSA, UMSA, UTDT con caídas por mirar). Nada cargado, nada en producción. Push: falla sin GitHub.
+
+## 2026-11-04 (517) — Favaloro: Lic. en Ciencias Biológicas cargada (41 materias)
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1108 OK.
+- Favaloro (`pdf_con_texto`): nuevo lector `plan_favaloro_pdf` (bloques «PRIMER AÑO»… y filas «Nombre (código)»; deja afuera las electivas AE de las orientaciones) y enlace «Descarga el plan de estudio completo». La página «-plan-de-estudio» listaba las electivas como cuarto año (no es el plan entero) y tapaba el PDF: `leer` ahora sigue al documento cuando la página del menú no da el plan entero.
+- Vista previa: 41 materias (10/12/13/6 por año), las 41 literales en el PDF. Cargadas en la base del scraper. `verificar_catalogo Favaloro`: materias no_lo_dice (la página no las lista; el plan vive en el PDF). Exportado. Cola 789 → 788.
+- Listo para cargar en producción: Favaloro Lic. en Ciencias Biológicas. Sin credenciales aquí. Push: falla sin GitHub.

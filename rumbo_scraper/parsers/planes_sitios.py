@@ -8749,3 +8749,23 @@ def plan_planificacion_por_anio(html: str) -> list[tuple[str, int]]:
             continue
         return []
     return desde_el_primero(materias)
+
+
+def plan_favaloro_pdf(texto: str) -> list[tuple[str, int]]:
+    """Favaloro's plan document (``-layout`` text): a block per year ("PRIMER
+    AÑO" … "CUARTO AÑO"), in it a subject per unindented line that ends in
+    its code ("Química General (02)") over its description, hours and
+    correlatives. The electives of the upper cycle (code "AE1") are a choice
+    among the orientations' lists and are left out. A text without the year
+    blocks gives nothing."""
+    materias: list[tuple[str, int]] = []
+    anio = 0
+    for linea in texto.splitlines():
+        cabecera = re.fullmatch(r"(PRIMER|SEGUNDO|TERCER|CUARTO|QUINTO|SEXTO)\s+AÑO", linea.strip())
+        if cabecera and not linea.startswith(" "):
+            anio = _ORDINAL_DEL_ANIO[cabecera.group(1).lower()]
+            continue
+        fila = re.fullmatch(r"([A-ZÁÉÍÓÚÑ][^()]*?)\s*\(([A-Z]?\d{1,2})\)", linea.rstrip())
+        if anio and fila:
+            _agregar(materias, fila.group(1), anio)
+    return materias

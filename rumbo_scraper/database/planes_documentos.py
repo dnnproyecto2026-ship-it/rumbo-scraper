@@ -491,6 +491,9 @@ _PLANES_SIN_SU_NOMBRE = ("fcv.unlp.edu.ar",)
 _DOCUMENTO_POR_SU_ENLACE += (("ude.edu.ar", (re.compile(r"^$"), re.compile(r"/wp-content/uploads/\d{4}/\d{2}/[a-z][a-z0-9-]*\.pdf$"))),)
 # Austral's career brochures ("Plan de Estudios", a download): the plan in columns of years.
 _DOCUMENTOS_PROPIOS += (("austral.edu.ar", planes_sitios.plan_folleto_columnas),)
+_DOCUMENTOS_PROPIOS += (("favaloro.edu.ar", planes_sitios.plan_favaloro_pdf),)
+# Favaloro: the career page's "Descarga el plan de estudio completo" (its other PDFs are forms and study material).
+_DOCUMENTO_POR_SU_ENLACE += (("favaloro.edu.ar", (re.compile(r"(?i)plan de estudio completo"), re.compile(r"\.pdf$"))),)
 _DOCUMENTO_POR_SU_ENLACE += (("austral.edu.ar", (re.compile(r"(?i)plan de estudios?"), re.compile(r"jet_download="))),)
 _DOCUMENTO_POR_SU_ENLACE += (("unma.edu.ar", re.compile(r"/doc/mapas/[^/]*PLAN[^/]*\.pdf$", re.I)),)
 
@@ -877,7 +880,9 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
             # A site that lists the plan on a page of its own menu (the
             # FACET's "Programas"), maybe from the career's own site.
             del_menu = _plan_del_menu(visitante, html, url, host)
-            if del_menu:
+            # (A menu page that is not the whole plan - Favaloro's lists the orientations'
+            # electives as a fourth year - leaves the search to the plan's document.)
+            if del_menu and _parece_el_plan_entero(carrera["nombre_carrera"], del_menu[0], carrera.get("duracion_anios")):
                 de_la_pagina[carrera["id"]], pagina_del_plan[carrera["id"]] = del_menu
                 continue
             en_la_pagina = _de_la_pagina(html)
