@@ -28,3 +28,32 @@ class PlanUtn(unittest.TestCase):
     def test_un_nombre_partido_no_se_toma(self):
         partido = TEXTO.replace("  08       Química Orgánica", "  08       Industria\n  Automotriz II        ", 1)
         self.assertEqual(plan_utn(partido), [])
+
+
+CUATRIMESTRES = """
+   6.2. Plan de estudio
+
+   Código                Espacio curricular                   Año          (Hs. reloj)            (Hs. reloj)
+                                           Primer cuatrimestre
+      1      Contabilidad                                                        6                    96
+      2      Derecho público y administrativo                  1°                4                    64
+                                           Segundo cuatrimestre
+      3      Estadística                                        1°               2                    32
+                                           Tercer cuatrimestre
+      4      Estados contables                                  2°               4                    64
+      5      Práctica supervisada                                                                     150
+                                                                              TOTAL                  1654
+"""
+
+
+class PlanUtnCuatrimestres(unittest.TestCase):
+    def test_anio_por_su_cuatrimestre(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_utn_cuatrimestres
+        self.assertEqual(plan_utn_cuatrimestres(CUATRIMESTRES), [
+            ("Contabilidad", 1), ("Derecho público y administrativo", 1), ("Estadística", 1),
+            ("Estados contables", 2), ("Práctica supervisada", 2)])
+
+    def test_un_salto_o_un_nombre_partido_no_se_toma(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_utn_cuatrimestres
+        self.assertEqual(plan_utn_cuatrimestres(CUATRIMESTRES.replace("      4      Estados", "      5      Estados")), [])
+        self.assertEqual(plan_utn_cuatrimestres(CUATRIMESTRES.replace("Estadística  ", "Estadística\n   aplicada  ")), [])

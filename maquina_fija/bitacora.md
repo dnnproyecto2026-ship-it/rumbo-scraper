@@ -3320,3 +3320,11 @@
 - Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1108 OK.
 - UTN (`pdf_con_texto`): el PDF del plan 95 (FR Concepción del Uruguay) tiene OCR dañado (palabras pegadas, «FísiCa», «II» leído como «11»): nombres no comprobables. Registrada en `planes_sin_cargar.json`; cola total 772 (antes 773).
 - Quedan 10 carreras de UTN sin motivo (sondeo: `plan_en_otra_pagina`, página que arma el enlace con JavaScript). Nada cargado, nada en producción. Push: falla sin GitHub.
+
+## 2026-11-05 (523) — UTN: Contabilidad y Tributación cargada (22 materias); cola en 0
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1110 OK.
+- UTN: las páginas arman el enlace al plan con JavaScript desde `web-oferta.php` (ya lo seguía `_documento_utn`). Nuevo lector `plan_utn_cuatrimestres` (encabezado «Primer cuatrimestre»…, filas numeradas sin saltos; año = par de cuatrimestres) dentro de `plan_utn_documento`, y `utn.edu.ar` en `_PLANES_SIN_SU_NOMBRE` (la hoja es la sección del plan en la ordenanza y no nombra la carrera; el archivo se llama como ella).
+- Vista previa: TU en Contabilidad y Tributación, 22 materias (7/8/7), numeradas 1–22 en el PDF (Ordenanza 1805). Cargadas en la base del scraper; `verificar_catalogo UTN`: 22 materias verificadas. Exportado (`Archivo: data/catalogo_depurado.json`). Saqué a mano de la vista previa Producción Textil (plan de la Tecnicatura Superior, ya registrada) antes del `--apply`.
+- Registradas como pendientes (9): Org. Industrial (OCR dañado), Comercio Electrónico y Acompañamiento Terapéutico (nombres partidos en celdas), Sindicales y Diseño Gráfico Digital (PDF sin texto), Automotriz y Moldes (plan de la Tecnicatura Superior), Industrias Alimentarias e Ing. en Energía (solo ordenanzas). `cola_sin_motivo UTN` = 0.
+- Listo para cargar en producción: UTN Contabilidad y Tributación (lote de 1). Sin credenciales aquí. Push: falla sin GitHub.

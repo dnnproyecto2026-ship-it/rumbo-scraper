@@ -439,8 +439,9 @@ _DOCUMENTO_POR_SU_ENLACE = (("fio.unam.edu.ar", "resumido"),
                             ("ingresantes.uader.edu.ar", (re.compile(r"(?i)plan de estudios?"), re.compile(r"drive\.google\.com/file/d/[\w-]+"))))
 
 _DOCUMENTOS_PROPIOS += (("iupa.edu.ar", planes_sitios.plan_iupa),)
-# UTN's Tecnicatura Superior sheets: numbered rows under each "Año" (a wrapped name rejects the sheet).
-_DOCUMENTOS_PROPIOS += (("utn.edu.ar", planes_sitios.plan_utn),)
+# UTN's Tecnicatura Superior sheets (numbered rows under each "Año") and Tecnicatura Universitaria's
+# (a header per term); a wrapped name rejects the sheet.
+_DOCUMENTOS_PROPIOS += (("utn.edu.ar", planes_sitios.plan_utn_documento),)
 # UNL's FADU plans: the subjects of each "Nivel" in one paragraph.
 _DOCUMENTOS_PROPIOS += (("unl.edu.ar", planes_sitios.plan_unl_niveles),)
 # UNL's correlatives table (Saneamiento Ambiental): numbered rows under "PRIMER AÑO".."QUINTO AÑO".
@@ -484,7 +485,9 @@ _PLANES_EN_LA_PAGINA += (("untref.edu.ar", planes_sitios.plan_untref),)
 _DOCUMENTOS_PROPIOS += (("untref.edu.ar", planes_sitios.plan_untref_anexo),)
 # UNLP Veterinarias' plan sheet: rows "Obligatoria Cuatrimestral 70 horas" under each year.
 _DOCUMENTOS_PROPIOS += (("fcv.unlp.edu.ar", planes_sitios.plan_fcv_unlp),)
-_PLANES_SIN_SU_NOMBRE = ("fcv.unlp.edu.ar",)
+# (UTN's Tecnicatura Universitaria sheets are the plan's section of the ordinance, which names no career;
+# the file is linked by the career's own page and named after it.)
+_PLANES_SIN_SU_NOMBRE = ("fcv.unlp.edu.ar", "utn.edu.ar")
 # UDE's career pages link their plan sheet from a picture, a link without
 # text, the file named in lower case ("indumentaria.pdf"); the resolution and
 # the enrolment guide beside it are named otherwise.

@@ -4859,5 +4859,91 @@
      "https://www.frcon.utn.edu.ar/wp-content/uploads/2024/05/Plan-de-Estudios-Regimen-de-Correlatividades-Ing.-Electrica-Plan-95.pdf"
    ],
    "revisado": "2026-11-05"
- }
+ },
+{
+ "universidad": "UTN",
+ "carrera": "Licenciatura en Organización Industrial",
+ "carrera_id": null,
+ "motivo": "El plan enlazado (Ordenanza CS 760) es una página escaneada con OCR dañado («Quimica», «6H5», «Hc», números de orden sueltos y filas partidas); los nombres no se pueden comprobar literalmente; no se carga.",
+ "documentos": [
+  "https://www.utn.edu.ar/images/oferta_academica/planes_estudio/Plan-de-Estudio-de-Licenciatura-en-Organizacion-Industrial.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UTN",
+ "carrera": "Tecnicatura Universitaria en Comercio Electrónico y Marketing Digital",
+ "carrera_id": null,
+ "motivo": "El PDF del plan (Ordenanza CS 1907) parte los nombres de las materias en hasta cuatro líneas dentro de la celda («Usabilidad, accesibilidad y tecnologías de apoyo», «Introducción al comercio electrónico»); el lector no puede unirlos sin adivinar; no se carga.",
+ "documentos": [
+  "https://www.utn.edu.ar/images/oferta_academica/planes_estudio/Plan-de-estudios-1907.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UTN",
+ "carrera": "Tecnicatura Universitaria en Acompañamiento Terapéutico",
+ "carrera_id": null,
+ "motivo": "El PDF del plan (Ordenanza CS 2033) parte los nombres en dos y tres líneas dentro de la celda («Contextualización del campo profesional del Acompañante Terapéutico.», «Modalidades de intervención en el Acompañamiento Terapéutico»); no se puede unir sin adivinar; no se carga.",
+ "documentos": [
+  "https://www.utn.edu.ar/images/oferta_academica/planes_estudio/Plan-de-estudios---Acompaamiento-Teraputico.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UTN",
+ "carrera": "Tecnicatura Universitaria en Gestión y Administración de Organizaciones Sindicales",
+ "carrera_id": null,
+ "motivo": "El PDF del plan (Ordenanza CS 1998) es una imagen sin texto (pdftotext no devuelve caracteres); no hay nombres que comprobar; no se carga.",
+ "documentos": [
+  "https://www.utn.edu.ar/images/oferta_academica/planes_estudio/Plan-TU-en-Gestin-y-Administracin-de-Organizaciones-Sindicales-1998.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UTN",
+ "carrera": "Tecnicatura Universitaria en Diseño Gráfico Digital",
+ "carrera_id": null,
+ "motivo": "El PDF del plan (Ordenanza CS 2145) es una imagen sin texto (pdftotext no devuelve caracteres); no hay nombres que comprobar; no se carga.",
+ "documentos": [
+  "https://www.utn.edu.ar/images/oferta_academica/planes_estudio/Plan-TU-en-Diseo-Grfico-Digital-EaD-2145.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UTN",
+ "carrera": "Tecnicatura Universitaria en Gestión de la Industria Automotriz",
+ "carrera_id": null,
+ "motivo": "El único plan enlazado es el de la «Tecnicatura Superior en Gestión de la Industria Automotriz» (Ordenanza CS 1306): otro título que la carrera del catálogo (Tecnicatura Universitaria); no se puede afirmar que sea su plan; no se carga.",
+ "documentos": [
+  "https://www.utn.edu.ar/images/oferta_academica/planes_estudio/Plan-Estudio-TS-en-Gestion-de-la-Industria-Automotriz.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UTN",
+ "carrera": "Tecnicatura Universitaria en Moldes, Matrices y Dispositivos",
+ "carrera_id": null,
+ "motivo": "El único plan enlazado es el de la «TS en Moldes, Matrices y Dispositivos» (Tecnicatura Superior, Ordenanza CS 1252; el archivo ya no se descarga); otro título que la carrera del catálogo (Tecnicatura Universitaria); no se puede afirmar que sea su plan; no se carga.",
+ "documentos": [
+  "https://www.utn.edu.ar/images/oferta_academica/planes_estudio/Plan-Estudio-TS-en-Moldes,-Matrices-y-Dispositivos.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UTN",
+ "carrera": "Tecnicatura Universitaria en Industrias Alimentarias",
+ "carrera_id": null,
+ "motivo": "La página de la carrera solo enlaza las Ordenanzas CS 938 y 1754, sin archivo de plan de estudio; no hay plan publicado que leer; no se carga.",
+ "documentos": [],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UTN",
+ "carrera": "Ingeniería en Energía",
+ "carrera_id": null,
+ "motivo": "La página de la carrera solo enlaza la Ordenanza CS 1837, sin archivo de plan de estudio; no hay plan publicado que leer; no se carga.",
+ "documentos": [],
+ "revisado": "2026-11-05"
+}
 ]

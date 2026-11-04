@@ -5432,6 +5432,46 @@ def plan_utn(texto: str) -> list[tuple[str, int]]:
     return materias
 
 
+def plan_utn_cuatrimestres(texto: str) -> list[tuple[str, int]]:
+    """UTN's Tecnicatura Universitaria plan sheets with a header per term
+    ("Primer cuatrimestre") and a row per subject: its order number, its
+    name and its hours. The year is the term's pair (terms 1-2 are the first
+    year), which the sheet prints beside the middle row of each pair. The
+    order numbers must run 1, 2, 3... without a gap and a line that is not a
+    row (a name the cell wrapped) rejects the sheet."""
+    terminos = {"primer": 1, "segundo": 2, "tercer": 3, "cuarto": 4, "quinto": 5, "sexto": 6}
+    materias: list[tuple[str, int]] = []
+    anio = 0
+    for linea in texto.splitlines():
+        cuerpo = linea.strip()
+        if not cuerpo:
+            continue
+        titulo = re.fullmatch(r"(?i)(primer|segundo|tercer|cuarto|quinto|sexto)\s+cuatrimestre", cuerpo)
+        if titulo:
+            anio = (terminos[titulo.group(1).lower()] + 1) // 2
+            continue
+        if not anio:
+            continue
+        fila = re.match(r"(\d{1,2})\s{2,}([^\W\d_].*?)\s{2,}(?:\S.*)?\d\s*$", cuerpo)
+        if fila:
+            if int(fila.group(1)) != len(materias) + 1:
+                return []
+            materias.append((clean_text(fila.group(2)), anio))
+            continue
+        if re.match(r"(?i)total\b", cuerpo):
+            break
+        if re.fullmatch(r"[1-3]\s*[°º]", cuerpo):
+            continue
+        return []
+    return materias
+
+
+def plan_utn_documento(texto: str) -> list[tuple[str, int]]:
+    """UTN's plan sheets: the Tecnicatura Superior's (a header per year) or the
+    Tecnicatura Universitaria's (a header per term)."""
+    return plan_utn(texto) or plan_utn_cuatrimestres(texto)
+
+
 def plan_uncoma_listado(texto: str) -> list[tuple[str, int]]:
     """UNComa's "Listado de Asignaturas" sheets (``-layout`` text): a header
     per year ("Primer año"), then a row per subject: its term ("1 cuatrimestre"),
