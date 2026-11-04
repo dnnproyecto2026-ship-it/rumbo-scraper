@@ -3308,3 +3308,9 @@
 - Arranque: sin `PARAR`; sin procesos ajenos.
 - UNComa: leí los PDFs de ordenanzas con `pdftotext`. Escaneados sin texto en el anexo: Prof. de Filosofía, TU en Administración de Sistemas y Software Libre, TU en Desarrollo Web, Tec. en Plantas y Análisis de Menas, Tec. en Producción Pesquera. Letras y Prof. en Letras: OCR ilegible. Guía de Turismo: tabla con OCR dañado (materias 14 y 15 en blanco). Acuicultura: la ordenanza solo modifica el plan. Geología: la página numera dos veces la 17, salta la 33 y tiene «Optativa» sin nombre. Prof. de Ciencias de la Educación: sin plan publicado.
 - Registradas en `relevamiento/planes_sin_cargar.json`; `cola_sin_motivo UNComa` = 0. Nada cargado, nada en producción. Push: falla sin GitHub.
+
+## 2026-11-05 (521) — UTN: Producción Textil registrada como pendiente
+
+- Arranque: sin `PARAR`; sin procesos ajenos.
+- UTN: `planes_documentos UTN` da 1 plan (Producción Textil, 30 materias, 12/11/7). El PDF es el de la «Tecnicatura Superior en Producción Textil» (Ordenanza 1315, tres años), no el de la Tecnicatura Universitaria del catálogo (2 años). Título y duración no coinciden: no se carga. Registrada en `planes_sin_cargar.json`; cola total 773 (antes 774).
+- Quedan 11 carreras de UTN sin motivo. Nada cargado, nada en producción. Push: falla sin GitHub.

@@ -4839,5 +4839,15 @@
   "motivo": "El único documento enlazado es una ordenanza que solo modifica el plan anterior; el plan completo no está publicado; no se carga.",
   "documentos": [],
   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UTN",
+   "carrera": "Tecnicatura Universitaria en Producción Textil",
+   "carrera_id": null,
+   "motivo": "El único plan enlazado es el de la «Tecnicatura Superior en Producción Textil» (Ordenanza 1315, tres años, 2102 h), otro título y otra duración que la carrera del catálogo (Tecnicatura Universitaria, 2 años); no se puede afirmar que sea su plan; no se carga.",
+   "documentos": [
+     "https://www.utn.edu.ar/images/oferta_academica/planes_estudio/Plan-Estudio-TS-en-Produccion-Textil.pdf"
+   ],
+   "revisado": "2026-11-05"
  }
 ]
