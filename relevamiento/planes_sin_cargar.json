@@ -4616,5 +4616,15 @@
    "http://expocarreras.unm.edu.ar/expocarreras/inicio-del-recorrido/carreras-2/tecnicatura-universitaria-en-planificacion-y-confeccion-de-indumentaria"
   ],
   "revisado": "2026-11-04"
+ },
+ {
+   "universidad": "CEMIC",
+   "carrera": "Licenciatura en Tecnología de Datos con Orientación en Salud Digital",
+   "carrera_id": "04a1cab3-b709-4e07-9c0e-08b69c787034",
+   "motivo": "El único documento que enlaza la página (sondeo: pdf_con_texto) es el plan de Citotecnología, no el de esta licenciatura; planes_documentos CEMIC da 0 planes. Sin plan propio publicado: no se carga.",
+   "documentos": [
+     "https://www.cemic.edu.ar/archivos/IUC/Carreras/Planes%20de%20estudio%20-%20Pregrado%20y%20Grado/Plan%20de%20estudios_Citotecnologia.pdf"
+   ],
+   "revisado": "2026-11-04"
  }
 ]

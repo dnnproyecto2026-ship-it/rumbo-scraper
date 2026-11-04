@@ -3256,3 +3256,9 @@
 - UNM: Prof. Universitario en Educación Secundaria y Superior (PDF junio 2026: «Unidad Curricular Electiva (base cerrada)» sin nombre y nombres partidos en líneas), Tec. en Electrónica (la página enlaza solo el PDF de la Ingeniería, 3 orientaciones) y Tec. en Planificación y Confección de Indumentaria (sin plan publicado). Registradas en `planes_sin_cargar.json`; `cola_sin_motivo UNM` = 0; cola total 802 (antes 805).
 - UNO: Odontología y Enfermería ya estaban decididas (bitácora 1692 / 499: nombres de 1.8 y 2.8 ausentes del texto, sin códigos). UNISAL Psicología: la «otra página» es de electivas, no un plan. Nada que cargar.
 - Vigilancia: sin revisar (Austral, UBA, UB, UdeSA, UMSA, UTDT con caídas por mirar). Nada en producción. Push: falla sin GitHub.
+
+## 2026-11-04 (513) — CEMIC: cola en 0 (una carrera registrada como pendiente)
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1106 OK.
+- CEMIC (`pdf_con_texto`): `planes_documentos CEMIC` dio 0 planes. El único documento enlazado es el plan de Citotecnología, no el de la Lic. en Tecnología de Datos con Orientación en Salud Digital. Registrada en `planes_sin_cargar.json` (sin plan propio publicado); `cola_sin_motivo CEMIC` = 0.
+- Vigilancia: sin revisar (Austral, UBA, UB, UdeSA, UMSA, UTDT con caídas por mirar). Nada en producción. Push: falla sin GitHub.
