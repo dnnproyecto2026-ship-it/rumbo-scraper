@@ -2284,7 +2284,8 @@ def plan_ude(texto_con_columnas: str) -> list[tuple[str, int]]:
     at the left margin ("1"), alone or on its first row. A row is cut where
     the second column starts; a name that goes on below, in lower case
     ("Comunicación en Lengua Inglesa" / "para Turismo I"), is one; "-" is an
-    empty cell. The plan ends at the degrees ("Título de Grado")."""
+    empty cell. The plan ends at the entry requirement ("REQUISITO") or at
+    the degrees ("Título de Grado")."""
     columna = None
     filas: list[list] = []
     ultima: dict[int, list] = {}
@@ -2295,7 +2296,8 @@ def plan_ude(texto_con_columnas: str) -> list[tuple[str, int]]:
             if encabezado and re.search(r"1\s*[·°º.]\s*CUATRIMESTRE", linea):
                 columna = encabezado.start()
             continue
-        if re.match(r"(?i)\s*t[íi]tulo", linea):
+        # (The entry requirement box ("REQUISITO") comes before the title.)
+        if re.match(r"(?i)\s*(t[íi]tulo|requisito\b)", linea):
             break
         numero = re.match(r"^\s*(\d)(?=\s{2,}|\s*$)", linea)
         if numero:

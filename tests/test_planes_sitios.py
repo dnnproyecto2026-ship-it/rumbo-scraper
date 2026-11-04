@@ -1739,3 +1739,21 @@ class PlanUnrafPorCuatrimestre(unittest.TestCase):
         html = """<h3>Plan de estudios</h3><p>Ciclo de Formación General: orientado a la nivelación.</p>
         <p>Primer año</p><p>Análisis Matemático</p>"""
         self.assertEqual(p.plan_unraf_por_cuatrimestre(html), [])
+
+
+class PlanUdePorCuatrimestre(unittest.TestCase):
+    def test_el_requisito_del_final_no_es_una_materia(self):
+        texto = "\n".join([
+            "  PLAN DE ESTUDIO",
+            "  1· CUATRIMESTRE" + " " * 26 + "2· CUATRIMESTRE",
+            "1  Pedagogía".ljust(43) + "Planeamiento Integral de la Educación",
+            "   Didáctica".ljust(43) + "Didáctica de Nivel Superior",
+            "2  Evaluación Educativa",
+            "    REQUISITO",
+            "    › Título de grado universitario legalizado.",
+            "Título de Grado",
+            "Profesor Universitario // 1 y ½ año",
+        ])
+        self.assertEqual(p.plan_ude(texto), [
+            ("Pedagogía", 1), ("Planeamiento Integral de la Educación", 1),
+            ("Didáctica", 1), ("Didáctica de Nivel Superior", 1), ("Evaluación Educativa", 2)])
