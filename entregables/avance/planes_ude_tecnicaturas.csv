@@ -1,0 +1,43 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UDE;Tecnicatura Superior en Administración Pública;3;https://www.ude.edu.ar;;https://www.ude.edu.ar/wp-content/uploads/2025/10/Tec.-Sup.-Administracion-Publica.pdf;"1 | Estado y Sociedad
+1 | Matemática Financiera
+1 | Metodología de la Investigación
+1 | Economía
+1 | Derecho Constitucional
+1 | Prácticas del Lenguaje
+1 | Contabilidad Pública
+1 | Informática
+1 | Principios de Administración
+2 | Estadística
+2 | Derecho Laboral Y Relaciones Laborales
+2 | Tics en la Gestión Pública
+2 | Derecho Público
+2 | Inglés
+2 | Políticas Públicas Y Desarrollo Local
+2 | Comunicación
+2 | Administración Pública
+2 | Procesos Político-Económicos
+3 | Finanzas Públicas
+3 | Recursos Humanos
+3 | Derecho Administrativo
+3 | Práctica Profesional
+3 | Desarrollo Local y Planificación Estratégica
+3 | Evaluación de Proyectos De Inversión
+3 | Administración Económico-Financiera";lector plan_ude;;Técnico Superior en Administración Pública // 3 años (Di. N° 739/25);Universidad del Este;e7238dd9-6810-4b99-b6bb-71715ab02688
+UDE;Tecnicatura Universitaria en Seguridad e Higiene;3;https://www.ude.edu.ar;;https://www.ude.edu.ar/wp-content/uploads/2025/05/Tec.-Univ.-Seg.-e-Higiene.pdf;"1 | Organización industrial
+1 | TIC y Seguridad
+1 | Medicina laboral
+1 | Química Tecnológica
+1 | Seguridad I
+2 | Idioma I
+2 | Higiene laboral y medio ambiente
+2 | Física general
+2 | Derecho del trabajo
+2 | Seguridad II
+2 | Prácticas I
+3 | Idioma II
+3 | Contaminación y Gestión ambiental
+3 | Estadística y gestión de costos
+3 | Ergonomía
+3 | Seguridad III
+3 | Prácticas II";lector plan_ude;;Técnico Universitario en Seguridad e Higiene // 3 años (Di. 240/25);Universidad del Este;829c5187-411e-4a63-82b7-d3b842e6267b

@@ -1,0 +1,15 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNComa;Tecnicatura en Producción Pesquera y Maricultura;2,5;;;https://uncoma.edu.ar/wp-content/uploads/2022/09/ord_0698_20001.pdf;"1|Biología de los Organismos Marinos
+1|Artes y Métodos de Pesca
+1|Introducción al Pensamiento Científico
+1|Biometría
+1|Elementos de Fisicoquímica
+1|Contabilidad y Economía
+2|Oceanografía Biológica
+2|Administración Estratégica, Financiera y Presupuestaria
+2|Introducción a la Acuicultura
+2|Tecnología de los Productos Pesqueros I
+2|Tecnología de los Productos Pesqueros II
+2|Cultivo de Moluscos Bivalvos
+2|Biología Pesquera
+3|Recursos Pesqueros";lector ord. 698 UNComa;;"Ord. 698/00, plan en imagen (p. 11) leído por OCR y cotejado a ojo; sin Seminarios Optativos, Inglés, Trabajo Final ni Pasantía (sin año).";UNComa;1765e302-dc65-442d-813c-da9c8bd1b628

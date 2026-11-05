@@ -1,0 +1,31 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNMdP;Licenciatura en Producción Animal;4;;;https://fca.mdp.edu.ar/wp-content/uploads/2022/07/Plan_de_Estudios_Produccion_Animalmod_5-17.pdf;"1 | Introducción a las Ciencias Agrarias
+1 | Matemática I
+1 | Introducción a la Química
+1 | Biología General y Botánica Morfológica
+1 | Matemática II
+1 | Química Analítica General
+1 | Bioquímica I
+1 | Nivel de Idioma Inglés
+2 | Estadística y Diseño
+2 | Bioquímica II
+2 | Física General y Biológica
+2 | Introducción a los Sistemas de Producción
+2 | Agrometeorología
+2 | Microbiología General
+2 | Botánica Agrícola
+2 | Anatomía y Fisiología Animal
+3 | Introducción a la Economía
+3 | Fisiología Vegetal
+3 | Genética
+3 | Nutrición Animal
+3 | Ecología
+3 | Mejoramiento Genético
+3 | Metodología de la Investigación
+3 | Forrajes
+3 | Clasificación y Evaluación de Tierras
+4 | Economía del Sector Agropecuario
+4 | Producción Vacunos para Carne
+4 | Producción Lechera
+4 | Taller interdisciplinario
+4 | Economía de la Producción";IA operador máquina fija (cotejo literal);;"Estructura del plan por año (4 años); sin optativas ni Tesis/Trabajo de Campo/Práctica en Empresa. Vacunos o Lechera: se listan las dos.";;fb7b9ebc-8c4f-4187-a32e-4d6cfc54f60d

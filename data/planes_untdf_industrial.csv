@@ -1,0 +1,52 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNTDF;Ingeniería Industrial;5;;;https://www.untdf.edu.ar/wp-content/uploads/2026/10/Reso-CS-163-2024-Aprueba-el-nuevo-Plan-de-Estudios-y-esquema-de-correlativades-2024-de-la-carrera-Inge.pdf;"1 | Introducción a la Ingeniería
+1 | Introducción al Cálculo
+1 | Química
+1 | Sistemas de Representación
+1 | Taller de Resolución de Problemas de Ingeniería I
+1 | Álgebra
+1 | Física I
+1 | Matemática I
+1 | Pensamiento Sistémico
+1 | Taller de lectura, escritura y estudio para Ingeniería
+1 | Taller de Resolución de Problemas de Ingeniería II
+2 | Introducción a la Economía
+2 | Matemática II
+2 | Mecánica Elemental
+2 | Programación y Sistemas Embebidos
+2 | Estadística
+2 | Estática y Resistencia de los Materiales
+2 | Física II
+2 | Matemática III
+3 | Ciencia de los Materiales
+3 | Electrotecnia
+3 | Mecánica de los Fluidos
+3 | Organización de la Producción I
+3 | Termodinámica
+3 | Mecanismos y Elementos de Máquinas
+3 | Organización de la Producción II
+3 | Procesos de Fabricación
+3 | Seminario de entrevistas profesionales
+3 | Taller de simulación industrial
+3 | Termotecnia y Maquinaria Térmica
+4 | Calidad
+4 | Costos Industriales
+4 | Marketing e Inteligencia Comercial
+4 | Seguridad e Higiene en el Trabajo
+4 | Sistemas de Control Industrial
+4 | Gestión Ambiental
+4 | Instalaciones Industriales
+4 | Inversión y Proyectos
+4 | Mantenimiento
+4 | Taller de Creación de Empresas
+5 | Desarrollo de Productos
+5 | Investigación Operativa
+5 | Legislación
+5 | Recursos Humanos
+5 | Trabajo Final 1
+5 | Dirección Industrial y Gerenciamiento
+5 | Distribución y Logística
+5 | Seminario de Pensamiento sistémico
+5 | Seminario Lean Manufacturing y Teoría de las Restricciones
+5 | Taller de Responsabilidad Social y Ética Empresarial
+5 | Trabajo Final 2";IA operador máquina fija (cotejo literal);;"Plan 2024 (Res. CS 163/2024), cuadro de actividades curriculares por año; sin Optativa 1 y 2 ni Práctica Profesional Supervisada.";Universidad Nacional de Tierra del Fuego, Antártida e Islas del Atlántico Sur;3f9a6cfd-4ecb-4dda-bdd1-439e382ff7e0

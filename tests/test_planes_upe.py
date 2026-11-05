@@ -466,6 +466,14 @@ class PlanUpSemestres(unittest.TestCase):
 
 
 class PlanUMendoza(unittest.TestCase):
+    def test_anios_en_parrafo_en_negrita(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_umendoza_pagina
+        html = ("<div class='fl-tabs-panel-content'><h2>Plan de estudios 2019</h2>"
+                "<p><strong>Primer Año</strong></p><p>Matemáticas I<br />Economía</p>"
+                "<p><strong>Segundo Año</strong></p><p>Inglés I (s)<br />Costos</p></div>")
+        self.assertEqual(plan_umendoza_pagina(html), [
+            ("Matemáticas I", 1), ("Economía", 1), ("Inglés I", 2), ("Costos", 2)])
+
     def test_filas_con_nombre_partido_en_dos_renglones(self):
         from rumbo_scraper.parsers.planes_sitios import plan_um_filas
         texto = "\n".join([
@@ -508,6 +516,20 @@ class PlanUcu(unittest.TestCase):
         self.assertEqual(plan_ucu(html), [("Contabilidad I", 1), ("Matemática I", 1),
                                           ("Contabilidad II", 1), ("Contabilidad III", 2)])
 
+    def test_una_materia_que_empieza_como_un_titulo_de_seccion_no_corta_el_plan(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_ucu
+        html = ("<main><h3>Plan de estudios</h3><h4>Primer Año</h4><h5>PRIMER CUATRIMESTRE</h5>"
+                "<p>Psicología General</p><h5>SEGUNDO CUATRIMESTRE</h5>"
+                "<p>Modalidades de Intervención en el Acompañamiento</p><p>Teoría y Técnicas de Grupos</p>"
+                "<p>Modalidad: distancia</p><p>Fuera</p></main>")
+        self.assertEqual(plan_ucu(html), [("Psicología General", 1),
+                                          ("Modalidades de Intervención en el Acompañamiento", 1),
+                                          ("Teoría y Técnicas de Grupos", 1)])
+        # The form after the plan ("Consultas", "Solicitá información…") is not part of it.
+        self.assertEqual(plan_ucu("<main><h3>Plan de estudios</h3><h4>Primer Año</h4><p>Psicología General</p>"
+                                  "<p>Consultas</p><p>Solicitá información sobre la carrera</p></main>"),
+                         [("Psicología General", 1)])
+
 
 class PlanUda(unittest.TestCase):
     def test_el_ultimo_plan_de_la_pagina_y_sin_el_titulo_intermedio_como_fin(self):
@@ -520,6 +542,32 @@ class PlanUda(unittest.TestCase):
                 "<p>TÍTULO DE GRADO: Licenciado/a</p><p>5. Fuera</p></main>")
         self.assertEqual(plan_uda(html), [("Comportamiento Organizacional", 1), ("Matemática", 1),
                                           ("Práctica (Sólo para Título Intermedio)", 2), ("Estrategia", 3)])
+
+
+    def test_paneles_por_anio_con_lista_de_materias(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_uda
+        panel = ("<button>{a}</button><div><h5>Objetivo</h5><p>Algo.</p><h5>Materias</h5><ol>{li}</ol>"
+                 "<h5>Trayecto Curricular</h5><p>Texto.</p></div>")
+        una = (panel.format(a="PRIMER AÑO", li="<li>Dibujo Pericial</li><li>Química Forense I</li>")
+               + panel.format(a="SEGUNDO AÑO", li="<li>Balística Forense</li>"))
+        self.assertEqual(plan_uda("<main>" + una + "</main>"),
+                         [("Dibujo Pericial", 1), ("Química Forense I", 1), ("Balística Forense", 2)])
+        # Printed twice with different subjects: which one is the plan is not known.
+        otra = (panel.format(a="PRIMER AÑO", li="<li>Dibujo Pericial</li>")
+                + panel.format(a="SEGUNDO AÑO", li="<li>Balística Forense</li>"))
+        self.assertEqual(plan_uda("<main>" + una + otra + "</main>"), [])
+        self.assertEqual(plan_uda("<main>" + una + una + "</main>"),
+                         [("Dibujo Pericial", 1), ("Química Forense I", 1), ("Balística Forense", 2)])
+
+    def test_ciclo_con_materias_sin_numerar_solo_si_suman_lo_declarado(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_uda
+        def pagina(n):
+            return ("<main><p>MATERIAS</p><p>%d materias</p><p>Plan de estudio</p><p>PRIMER AÑO</p><p>Ciencias Biomédicas</p>"
+                    "<p>Docencia para la Salud</p><p>SEGUNDO AÑO</p><p>Organización y Administración</p>"
+                    "<p>Modular</p><p>La carrera se cursa los sábados</p></main>" % n)
+        self.assertEqual(plan_uda(pagina(3)), [("Ciencias Biomédicas", 1), ("Docencia para la Salud", 1),
+                                               ("Organización y Administración", 2)])
+        self.assertEqual(plan_uda(pagina(4)), [])
 
 
 class PlanUcsf(unittest.TestCase):
@@ -549,3 +597,107 @@ class PlanUnvime(unittest.TestCase):
                 '<button class="e-n-tab-title"><span>1° Año</span></button></div>'
                 '<div class="e-n-tabs-content"><div><p>Cálculo I.</p></div><div><p>Otra</p></div></div></div>')
         self.assertEqual(plan_unvime(html), [])
+
+
+class PlanUgdTest(unittest.TestCase):
+    def test_columna_por_anio_y_cuatrimestres(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_ugd
+
+        html = """
+        <div class="anio-col"><div class="anio-header">1º Año</div>
+          <div class="cuatri-bloque"><div class="cuatri-label">Primer cuatrimestre</div>
+            <ul><li>Contabilidad I</li><li>Estadística <em>(Anual)</em></li></ul></div></div>
+        <div class="anio-col"><div class="anio-header">2º Año</div>
+          <div class="cuatri-bloque"><div class="cuatri-label">Primer cuatrimestre</div>
+            <ul><li>Práctica Clínica</li><li>Optativa I</li></ul></div>
+          <div class="cuatri-bloque"><div class="cuatri-label">Segundo cuatrimestre</div>
+            <ul><li>Estadística <em>(Anual)</em></li><li>Dietoterapia II</li></ul></div>
+          <div class="cuatri-bloque"><div class="cuatri-label">Materias Optativas</div>
+            <ul><li>Nutrición Deportiva</li></ul></div></div>
+        """
+        self.assertEqual(plan_ugd(html), [
+            ("Contabilidad I", 1), ("Estadística", 1), ("Práctica Clínica", 2),
+            ("Estadística", 2), ("Dietoterapia II", 2)])
+
+    def test_la_pagina_de_la_carrera_enmarca_su_landing(self):
+        from rumbo_scraper.database.planes_documentos import _pagina_html_del_plan
+
+        html = '<iframe src="https://www.googletagmanager.com/ns.html"></iframe>' \
+               '<iframe src="https://ugd.edu.ar/landing-carreras/contador-publico/"></iframe>'
+        self.assertEqual(_pagina_html_del_plan(html, "https://ugd.edu.ar/es/grado/contador", "ugd.edu.ar"),
+                         "https://ugd.edu.ar/landing-carreras/contador-publico/")
+        self.assertIsNone(_pagina_html_del_plan(html, "https://otra.edu.ar/x", "otra.edu.ar"))
+
+
+class PlanFhuUnseIntercultural(unittest.TestCase):
+    def test_solo_el_primer_ciclo(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_fhu_unse_intercultural
+
+        html = """<div><p>Asignaturas</p><p>Primer Ciclo:</p><p>Tecnicatura Superior en Educación Intercultural Bilingüe</p>
+<p>Primer año</p><p>Gramática Castellana</p><p>Antropología</p>
+<p>Segundo año</p><p>Antropología de la Educación</p><p>Asignatura Electiva I</p>
+<p>Tercer año</p><p>Práctica Profesional</p><p>Título: Técnico/a Superior</p>
+<p>Segundo Ciclo – Licenciatura</p><p>Cuarto año</p><p>Etnografía Educativa</p></div>"""
+        self.assertEqual(plan_fhu_unse_intercultural(html), [
+            ("Gramática Castellana", 1), ("Antropología", 1), ("Antropología de la Educación", 2),
+            ("Práctica Profesional", 3)])
+
+
+class PlanUnlNivelesTest(unittest.TestCase):
+    TEXTO = """
+    Ciclo Básico
+    Nivel 1
+    Proyecto y Representación; Diseño, Ciencia y Cultura.
+
+    Nivel 2
+    Proyecto de Diseño I; Morfología I.
+    Nivel 3
+    Proyecto II; Física aplicada al
+    Diseño.
+    Nivel 4
+    Proyecto III.
+    Nivel 5
+    Proyecto IV.
+    Nivel 6
+    Proyecto V.
+    Nivel 7
+    Economía y Costos.
+    Nivel 8
+
+
+    Plan de Estudios LDI - 27
+    Legislación y Práctica Profesional; Trabajo Final de Carrera.
+    Nivel 1
+    Otra cosa.
+    """
+
+    def test_niveles_a_anios_y_pie_de_pagina(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_unl_niveles
+
+        self.assertEqual(plan_unl_niveles(self.TEXTO), [
+            ("Proyecto y Representación", 1), ("Diseño, Ciencia y Cultura", 1),
+            ("Proyecto de Diseño I", 1), ("Morfología I", 1),
+            ("Proyecto II", 2), ("Física aplicada al Diseño", 2), ("Proyecto III", 2),
+            ("Proyecto IV", 3), ("Proyecto V", 3), ("Economía y Costos", 4),
+            ("Legislación y Práctica Profesional", 4), ("Trabajo Final de Carrera", 4)])
+
+    def test_sin_los_niveles_completos_no_hay_plan(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_unl_niveles
+
+        self.assertEqual(plan_unl_niveles("Nivel 1\nA; B.\nNivel 2\nC."), [])
+
+    def test_econo_unlp_anios_con_ordinal_y_nombres_partidos(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_econo_unlp
+
+        filas = ["Año              Nombre de la Asignatura                             Semestre    Carácter",
+                 "       Introducción a los estudios universitarios",
+                 "1°                                                       Mensual        1°      Obligatoria    12   48",
+                 "       en turismo"]
+        for n in range(14):
+            filas.append(f"{1 + n // 4}º     Materia numero {chr(65 + n)}                    Semestral       1º      Obligatoria    4   64")
+        filas.append("       * Los estudiantes eligen 1")
+        plan = plan_econo_unlp("\n".join(filas))
+        self.assertEqual(plan[0], ("Introducción a los estudios universitarios en turismo", 1))
+        self.assertEqual(plan[1], ("Materia numero A", 1))
+        self.assertEqual(plan[-1], ("Materia numero N", 4))
+        self.assertEqual(plan_econo_unlp("\n".join(filas[:6])), [])

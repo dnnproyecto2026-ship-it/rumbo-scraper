@@ -1,0 +1,60 @@
+universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNDAV;Licenciatura en Enfermería;5;;;http://undav.edu.ar/general/recursos/adjuntos/29680.pdf;"1|Fundamentos y Bases Filosóficas del Cuidado
+1|Condiciones y Medio Ambiente de Trabajo en Salud
+1|Salud Publica
+1|Biología Humana I
+1|Microbiología y Parasitología
+1|Práctica Profesionalizante I
+1|Trabajo Social Comunitario I
+1|Cuidados de la Salud Centrados en la Comunidad
+1|Introducción a la Nutrición Saludable
+1|Biología Humana II
+1|Epidemiología y Salud Publica
+1|Práctica Profesionalizante II
+1|Informática
+1|Antropología y Sociedad
+2|Aspectos Legales y Deontológicos de la Profesión Enfermera
+2|Farmacología en Enfermería
+2|Enfermería Materno Infantil I
+2|Práctica Profesionalizante III
+2|Trabajo Social Comunitario II
+2|Enfermería del Adulto y adulto mayor
+2|Sociología y Enfermería
+2|Cuidados Maternales en Situación de Riesgo
+2|Enfermería del Niño y Adolescente
+2|Psicosociología de las Instituciones de Salud
+2|Práctica Profesionalizante IV
+2|Epidemiologia y Enfermería
+2|Nutrición y Dietoterapia
+2|Filosofía y Derechos Humanos en Salud
+3|Enfermería Comunitaria
+3|Psicología y Comunicación en Salud
+3|Práctica Profesionalizante V
+3|Enfermería en Salud Mental e Intervenciones Comunitarias
+3|Idioma
+3|Trabajo Social Comunitario III
+3|Organización y Gestión de Servicios de Enfermería
+3|Enfermería Materno Infantil II
+3|Introducción a la Investigación en Enfermería
+3|Práctica Profesionalizante Integral -I-
+3|Cuidados Pediátricos en Situación de Riesgo
+4|Metodología de la Investigación
+4|Ética y Deontología Profesional de Enfermería
+4|Gestión de Cuidados Comunitarios y Hospitalarios I
+4|Trabajo Social Comunitario IV
+4|Epistemología y Filosofía del Cuidado
+4|Educación en Salud y Enfermería
+4|Enfermería en Cuidados Críticos
+4|Seminario de Tesis e Investigación en Enfermería
+4|Marcos Legales y Profesionales en Enfermería
+4|Sociología, Salud y Enfermería
+4|Enfermería y Prácticas Comunitaria
+4|Filosofía y Ciencia Enfermera
+4|Educación en Enfermería
+5|Taller de Tesis I
+5|Practica Profesionalizante Integral –II–
+5|Gestión de Cuidados Comunitarios y Hospitalarios II
+5|Cuidados Críticos del Adulto Mayor
+5|Taller de Tesis II
+5|Sociología y Sociedad
+5|Practica Profesionalizante en Cuidados Críticos";IA Claude Haiku 5.5;;"Plan de 10 cuatrimestres leído de la tabla en el PDF (texto, pdftotext -layout; pdfplumber no entrega la fila 20 por el corte de página). Año = ceil(cuatrimestre/2). Sin las optativas (código 40 y el itinerario del 10.º). Duración del documento: 'Total de Horas de la Carrera en Cinco Años' (la base tenía 4).";UNDAV;019866b9-d6a1-4da5-90c1-a104df9b3210

@@ -1,0 +1,39 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UDA;Licenciatura en Criminalistica;4;;;https://www.uda.edu.ar/index.php/oferta-educativa-fpsi/carreras-de-grado/licenciatura-en-criminalistica;"1|Introducción a la Criminalística
+1|Técnicas de Identidad Humana
+1|Dibujo Pericial
+1|Registro de Imágenes Periciales
+1|Investigación de la Escena del Crimen
+1|Química Forense I
+1|Comunicación Oral y Escrita
+1|Taller: Investigación de la Escena del Crimen
+1|Derecho Constitucional
+1|Falsificaciones y Adulteraciones Documentales
+2|Balística Forense
+2|Investigación de Accidentes y Siniestros Viales
+2|Tecnología Criminalística
+2|Química Forense II
+2|Derecho Civil y Penal
+2|Derechos Humanos
+2|Matemática Aplicada
+2|Física Forense
+2|Taller de Investigación de Laboratorios y Gabinetes
+3|Análisis de Manuscritos
+3|Estudio Físico y Matemático del Siniestro Vial
+3|Toxicología Forense
+3|Derecho Procesal
+3|Lógica y Comunicación Pericial
+3|Tecnología Aplicada
+3|Aspectos Legales del Peritaje
+3|Legislación Vial
+3|Taller: Investigación de Siniestros Viales
+3|Trabajo Final Integrador en Siniestrología Vial
+4|Investigación Criminal
+4|Metodología de la Investigación Científica y Estadística Aplicada
+4|Medicina Legal
+4|Psicología Forense
+4|Deontología Profesional
+4|Criminología
+4|Psicopatología Forense
+4|Práctica Profesional
+4|Trabajo Integrador Final";lector página de la carrera UDA;;"Primera impresión del plan en la página (10+9+10+9=38, coincide con ""38 materias""); Taller del 3.º y TFI en Siniestrología Vial como materias del 3.º";Universidad del Aconcagua;c234ca4b-981f-4d08-9dfb-b3c8eb6f1014

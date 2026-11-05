@@ -1,0 +1,97 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNJu;Licenciatura en Ciencias Biológicas;5;;;https://www.fca.unju.edu.ar/media/carrera/PLAN_DE_ESTUDIOS_DE_LA_LICENCIATURA_EN_CIENCIAS_BIOL%C3%93GICAS_2014_-_CAFCA_672-2024.pdf;"1 | Introducción a la Biología
+1 | Matemática I
+1 | Química General e Inorgánica
+1 | Ciencias de la Tierra
+1 | Biología Animal
+1 | Química Orgánica
+1 | Matemática II
+1 | Física
+2 | Biología de Plantas
+2 | Química Biológica
+2 | Diversidad Biológica I
+2 | Epistemología y Metodología de las Ciencias
+2 | Biología Celular y Molecular
+2 | Genética
+2 | Bioestadística
+2 | Diversidad Biológica II
+3 | Ecología General
+3 | Microbiología General
+3 | Diversidad Biológica III
+3 | Fisiología Animal
+3 | Inglés
+3 | Biología de la Conservación
+3 | Evolución
+3 | Diversidad Biológica IV
+3 | Fisiología Vegetal
+3 | Diseño Experimental";IA operador máquina fija (cotejo literal);;"Plan 2014, 26 obligatorias (años según el cuadro); sin electivas ni Tesina";;4462ea34-b230-44a6-9d6b-36868070916e
+UNJu;Licenciatura en Desarrollo Rural;5;;;https://www.fca.unju.edu.ar/media/carrera/Resoluci%C3%B3n_CAFCA_N%C2%BA561-24_ANEXO_%C3%9ANICO_-_LDR_PLAN_DE_ESTUDIOS.pdf;"1 | Principios de Desarrollo Rural
+1 | Matemática
+1 | Física
+1 | Química
+1 | Biología
+1 | Filosofía
+1 | Estadística
+1 | Inglés Técnico
+2 | Ecología
+2 | Antropología Cultural y Social
+2 | Microbiología
+2 | Desarrollo Económico
+2 | Desarrollo Estado y Sociedad
+2 | Derecho Aplicado al Desarrollo
+2 | Ecofisiología Animal y Vegetal
+2 | Agrecología
+2 | Agroclimatología, Suelos y Uso del Agua
+3 | Zootecnia
+3 | Técnicas Agrícolas
+3 | Sanidad Agropecuaria
+3 | Epistemología y Metodología de las Ciencias
+3 | Plan de Negocios para Agricultura Familiar
+3 | Economía Ecológica y Política
+3 | Administración de Emprendimientos de Agricultura Familiar
+3 | Desarrollo Territorial
+4 | Elaboración de Proyectos";IA operador máquina fija (cotejo literal);;"Res. CAFCA 561/24; sin Optativas I-V, Práctica de Campo ni Tesina";;026efb0d-6632-4c96-8dad-4fda6592c11b
+UNJu;Tecnicatura en Producción de Animales de Granja;2.5;;;https://www.fca.unju.edu.ar/media/carrera/TECNICATURA_UNIVERSITARIA_EN_PRODUCCI%C3%93N_DE_ANIMALES_DE_GRANJA_-_V4_-_Res_CAFCA_451-2023.pdf;"1 | Elementos de Matemática y Estadística
+1 | Elementos de Química
+1 | Informática
+1 | Nutrición: Producción y Manejo de Pasturas y Forrajes
+1 | Climatología
+1 | Producción Porcina: Introducción, Sistemas de Producción e Instalaciones
+1 | Morfofisiología, Genética y Nutrición del Cerdo
+1 | Manejo y Sanidad del Cerdo
+1 | Producción Avicola: Introducción, Sistemas de Producción, Instalaciones
+1 | Morfofisiología, Alimentación y Nutrición Avícola
+2 | Manejo Avícola: Pollos parrilleros, Ponedoras e Incubación
+2 | Industrialización y Comercialización: de la carne y el huevo
+2 | Producción Cunícula: Introducción, Sistemas de Producción, Instalaciones
+2 | Manejo, Procesamiento y Comercialización Cunícula
+2 | Producción Apícola: Introducción, La Colmena, Apiario.
+2 | Nutrición y Sanidad Apícola
+2 | Productos y Subproductos Apícolas
+2 | Economía y Plan de Negocios
+2 | Elaboración de Proyectos
+2 | Bromatología y Legislación Sanitaria
+3 | Herramientas de la Calidad
+3 | Asociativismo, Cooperativismo y Emprendedurismo
+3 | Taller Obligatorio: Manufactura de Productos";IA operador máquina fija (cotejo literal);;"Res. CAFCA 451/23, 5 cuatrimestres; sin Trabajo Final";;9cc364a7-3750-4c6a-8952-27fca93d9cc5
+UNJu;Tecnicatura Universitaria en Transformación de la Producción Agropecuaria;2.5;;;https://www.fca.unju.edu.ar/media/carrera/TUTPA_-_V_03-08-2022.pdf;"1 | Elementos de Matemática y Estadística
+1 | Elementos de Química
+1 | Informática
+1 | Introducción al Agregado de Valor
+1 | Ecología y Sistemas Agropecuarios
+1 | Producción Animal a Pequeña Escala
+1 | Productos Agrícolas Producción y Características Fisiológicas
+1 | Alimentos, Química y Bioquímica
+1 | Microbiología de los Alimentos
+1 | Estrategias de Diferenciación de Productos Agrícolas Ganaderos
+2 | Post-Cosecha de Productos Agrícolas
+2 | Principios y Tecnología de Transformación a Pequeña y Mediana Escala
+2 | Herramientas de la Calidad
+2 | Higiene y Seguridad en Producción
+2 | Control de Calidad e Inocuidad de Alimentos
+2 | Análisis Fisicoquímico y Sensorial de Alimentos
+2 | Envasado, Almacenamiento y Distribución
+2 | Asociativismo
+3 | Elaboración y Formulación de Proyectos de Agregado de Valor
+3 | Legislación Aplicada
+3 | Plan de Negocios";IA operador máquina fija (cotejo literal);;"5 cuatrimestres; sin Trabajo Final";;9059f727-fc86-4632-a113-fa372bf6a133

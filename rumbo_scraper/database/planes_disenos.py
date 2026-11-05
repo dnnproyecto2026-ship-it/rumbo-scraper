@@ -40,6 +40,8 @@ from rumbo_scraper.verificacion import es_oficial
 
 _PBA = "https://abc.gob.ar/secretarias/sites/default/files/"
 _SECUNDARIA = "Profesorado de Educación Secundaria en "
+# The tecnicaturas whose design runs four years (the rest of them, three at most).
+_ANIOS_DE_TECNICATURA = {"Tecnicatura Superior en Psicopedagogía": 4, "Tecnicatura Superior en Trabajo Social": 4}
 _INICIAL_Y_PRIMARIA = _PBA + ("2021-05/Dise%C3%B1o%20Curricular%20Profesorado%20de%20Educaci%C3%B3n%20Inicial"
                               "%20y%20primaria.pdf")
 _FISICA = _PBA + "2021-05/Dise%C3%B1o%20Curricular%20Profesorado%20de%20Educaci%C3%B3n%20F%C3%ADsica.pdf"
@@ -109,6 +111,12 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
         "Tecnicatura Superior en Tiempo Libre y Recreación": (
             "https://isfd72-bue.infd.edu.ar/sitio/wp-content/uploads/2025/04/Tecnicatura-en-Tiempo-Libre-y-Recreacion.pdf",
             planes_sitios.plan_carga_horaria),
+        "Tecnicatura Superior en Psicopedagogía": (
+            _PBA + "2026-06/DC%20Tecnicatura%20Superior%20en%20Psicopedagog%C3%ADa%20-%20Res.%202460_11%20y%20Anexos.pdf",
+            planes_sitios.plan_carga_horaria_con_tildes),
+        "Tecnicatura Superior en Trabajo Social": (
+            _PBA + "2026-06/DC%20Tecnicatura%20Superior%20en%20Trabajo%20Social%20-%20Res.%201666_06%20y%20Anexos.pdf",
+            planes_sitios.plan_carga_horaria_con_tildes),
         "Profesorado de Educación Inicial": (_INICIAL_Y_PRIMARIA,
                                              functools.partial(planes_sitios.plan_indice_pba, "Educación Inicial")),
         "Profesorado de Educación Primaria": (_INICIAL_Y_PRIMARIA,
@@ -205,10 +213,10 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
         "Profesorado de Educación Primaria": (
             "https://isjem-sgo.infd.edu.ar/sitio/wp-content/uploads/2020/04/"
             "ESTRUCTURA-CURRICULAR-PARA-EL-PROFESORADO-DE-EDUCACI%C3%93N-PRIMARIA.pdf",
-            planes_sitios.plan_tablas_por_anio),
+            planes_sitios.plan_tablas_pdf_por_anio),
         "Profesorado de Educación Inicial": (
             "https://ensbelgrano-sgo.infd.edu.ar/sitio/wp-content/uploads/sitio/2015-DISEN_O_Educacion_Inicial_v1.pdf",
-            planes_sitios.plan_tablas_por_anio),
+            planes_sitios.plan_tablas_pdf_por_anio),
     },
     # Corrientes' Primaria, its structure as the ISFD "Ernesto Sábato" publishes it.
     "Corrientes": {
@@ -232,6 +240,24 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
             "https://institutodelbicentenario-infd.mendoza.edu.ar/sitio/wp-content/uploads/2025/07/"
             "RESOL-2023-6867-GDEMZA-DGE-Profesorado-de-Educacion-Inicial.pdf",
             planes_sitios.plan_mapa_curricular_numerado),
+        # Res. DGE 57/26 (Boletín Oficial de Mendoza, 19/01/2026), its Anexo.
+        "Tecnicatura Superior en Administración de Empresas": (
+            "https://boe.mendoza.gov.ar/default/public/publico/verpdf/7e81ae38cdf0ca340f5cbd1a0c6b3450da221ab459/anexo",
+            planes_sitios.plan_campos_y_descriptores),
+        # Res. DGE 6286/25, its Anexo, as the IES 9-029 publishes it.
+        "Tecnicatura Superior en Enología e Industrias Frutihortícolas": (
+            "https://www.ies9029.edu.ar/wp-content/uploads/"
+            "2025-RES-06286-Tecnicatura-Superior-en-Enologia-e-Industrias-Frutihorticolas.pdf",
+            planes_sitios.plan_descriptores_en_mayusculas),
+        # The 2025 update (Res. DGE 2025), as the ENS 9001 publishes it.
+        _SECUNDARIA + "Historia": (
+            "https://ens9001-infd.mendoza.edu.ar/sitio/wp-content/uploads/2025/03/"
+            "Profesorado-de-Educacion-Secundaria-en-HISTORIA-PLAN-2025.pdf",
+            planes_sitios.plan_denominacion_ubicacion),
+        _SECUNDARIA + "Geografía": (
+            "https://ens9001-infd.mendoza.edu.ar/sitio/wp-content/uploads/2025/03/"
+            "Profesorado-de-Educacion-Secundaria-en-GEOGRAFIA-PLAN-2025.pdf",
+            planes_sitios.plan_denominacion_ubicacion),
     },
     # Córdoba's (the ones in force), as its Dirección General de Educación
     # Superior publishes them on its INFoD site, linked from its own.
@@ -337,7 +363,7 @@ def leer_diseno(visitante: Any, url: str, lector: Any, carrera: str) -> list[tup
         if not _FUERA_DEL_PLAN.search(nombre) and nombre.lower() not in vistas:
             vistas.add(nombre.lower())
             materias.append((nombre, anio))
-    return materias if _parece_el_plan_entero(carrera, materias, None) else []
+    return materias if _parece_el_plan_entero(carrera, materias, None, _ANIOS_DE_TECNICATURA.get(carrera, 3)) else []
 
 
 def main() -> None:

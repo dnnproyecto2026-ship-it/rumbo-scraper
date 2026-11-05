@@ -1173,7 +1173,7 @@
   "universidad": "UNSa",
   "carrera": "Ingeniería Química",
   "carrera_id": "3bee7bf1-1850-4624-84e6-b319c730ec60",
-  "motivo": "La página de la carrera (ing.unsa.edu.ar) trae los contenidos sintéticos por área (básica, tecnologías), sin año por materia; la grilla del plan por año (aps.ing.unsa.edu.ar, pidplan=11) no responde: no se carga.",
+  "motivo": "La página de la carrera (ing.unsa.edu.ar) trae los contenidos sintéticos por área (básica, tecnologías), sin año por materia; la grilla del plan por año (aps.ing.unsa.edu.ar, pidplan=11) responde, pero sus filas se llenan con JavaScript y el HTML estático no trae materias (2026-11-01): no hay lector que la tome, no se carga.",
   "documentos": [
    "https://ing.unsa.edu.ar/ingenieria-quimica"
   ],
@@ -1432,12 +1432,13 @@
  {
   "universidad": "UNR",
   "carrera": "Abogacía",
-  "carrera_id": "cceb6c9a-9a31-4da6-a7f0-3d74a8c9c678",
-  "motivo": "El plan enlazado (PLAN_2012-1.pdf, Res. CS 447/2011) es un escaneo sin texto con OCR ruidoso, y la misma página publica un plan de transición 2011-2015 (Res. CD 728/18): el plan 2012 puede no ser el vigente (bitácora 25).",
+  "carrera_id": "7715c8a7-add9-406f-a45d-966acaca3393",
+  "motivo": "El texto ordenado del plan (Res. CS 841/2018, 40 páginas) es un escaneado: el OCR lee los nombres de las materias pero la lista del CFC sale sin semestre (el cuadro de correlatividades usa códigos 16.N.k sin una columna de semestre legible). El Ciclo de Formación Especial (12.º semestre) son 12 orientaciones que elige el alumno: decidir cómo se registran. Plan 2012 (Res. CS 447/2011, PLAN_2012-1.pdf) también escaneado, sin revisar (bitácora 462).",
   "documentos": [
-   "https://www.fder.unr.edu.ar/secretaria-academica/carreras-de-grado/"
+   "https://www.fder.unr.edu.ar/wp-content/uploads/2019/02/RCS-841-18.pdf",
+   "https://www.fder.unr.edu.ar/wp-content/uploads/2021/03/PLAN_2012-1.pdf"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-11-01"
  },
  {
   "universidad": "UNR",
@@ -1452,8 +1453,8 @@
  {
   "universidad": "UNR",
   "carrera": "Medicina",
-  "carrera_id": "3f500804-8b95-4b9a-8faa-899c173a6bce",
-  "motivo": "El plan (Res. CS 158/2001, fcm.unr.edu.ar) es un mapa curricular por áreas y ciclos vitales, sin materias por año; además hay una resolución posterior (CS-31-24) sin revisar (bitácora 31).",
+  "carrera_id": "ff4995a0-aa80-4ddc-9eb5-b1bbb87372c6",
+  "motivo": "El plan (Res. CS 158/2001, fcm.unr.edu.ar) es un mapa curricular por áreas y ciclos vitales, sin materias por año (reconfirmado en la bitácora 462: módulos con dedicación en semanas y horas, sin lista por año); además hay una resolución posterior (CS-31-24) sin revisar (bitácora 31).",
   "documentos": [
    "https://fcm.unr.edu.ar/medicina-informacion/"
   ],
@@ -1461,8 +1462,8 @@
  },
  {
   "universidad": "UNR",
-  "carrera": "Psicología",
-  "carrera_id": "d01b7141-dc4a-4ba4-af07-44b86a33ffc6",
+  "carrera": "Licenciatura en Psicología",
+  "carrera_id": "22f59f91-3cf7-4273-82e9-62d32a227710",
   "motivo": "El plan 2014 (Res. CS 437) es un PDF escaneado sin texto; la página de la carrera solo trae las asignaturas por área y sus contenidos mínimos, sin año por materia (bitácora 31, releído en el ciclo 92).",
   "documentos": [
    "https://fpsico.unr.edu.ar/carreras/psicologia/"
@@ -1481,8 +1482,8 @@
  },
  {
   "universidad": "UNR",
-  "carrera": "Ciencia de Datos",
-  "carrera_id": "0a1810cb-4279-4073-909e-d6c66503a7cf",
+  "carrera": "Licenciatura en Ciencia de Datos",
+  "carrera_id": "9552989a-b5f5-4489-a7f9-6d802fa8ea91",
   "motivo": "La tabla de la página («en construcción») está vacía y el plan 2024 está solo en Google Drive; la página muestra 5 años y el catálogo dice 4 (bitácora 43).",
   "documentos": [
    "https://www.fcecon.unr.edu.ar/carreras/grado/licenciatura-en-ciencia-de-datos-pagina-en-construccion"
@@ -1732,12 +1733,12 @@
  {
   "universidad": "UNR",
   "carrera": "Corretaje Inmobiliario",
-  "carrera_id": "2d4ea6d6-ac31-4a00-adf9-2e12e71a675d",
-  "motivo": "La página de la facultad solo trae las fechas y pasos de ingreso; el plan de estudios no está publicado (solo el reglamento de cursado, CD 448/2023).",
+  "carrera_id": "d8992e37-738c-4372-bf64-728e3f91b72b",
+  "motivo": "El plan sí está publicado: Anexo de la Res. CS 151/2023 (fder.unr.edu.ar, página de carreras de grado), texto legible, 4 años, 42 asignaturas. No se carga porque 4 de ellas son espacios sin nombre en el documento (Asignatura Optativa 1, 2 y 3, \"debe elegir 1\", y Asignatura Electiva de otra carrera): el documento no enumera sus opciones. Cargar 38 nombres daría un plan que no coincide con sus 42. Decisión pendiente: cómo registrar esos espacios (bitácora 462).",
   "documentos": [
-   "https://www.fder.unr.edu.ar/portfolio-item/ingreso-2024-corretaje-inmobiliario/"
+   "https://www.fder.unr.edu.ar/wp-content/uploads/2023/11/Res.-CS-151-23-Creacion-y-Plan-de-Estudios.pdf"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-11-01"
  },
  {
   "universidad": "UNR",
@@ -2638,5 +2639,3205 @@
   "motivo": "El plan de estudios se publica solo como enlace a un archivo de Google Drive desde la ficha de ingresantes.uader.edu.ar (o a un subdominio de facultad que respondió 504); Drive no es el dominio de la universidad y `planes_manuales` solo acepta enlaces del dominio oficial, así que el código no puede leer ni verificar el documento. Pendiente hasta que la UADER lo publique en su dominio.",
   "documentos": [],
   "revisado": "2026-10-25"
- }
+ },
+ {
+  "universidad": "UNDelta",
+  "carrera": "Tecnicatura Universitaria en Desastres y Emergencias Sanitarias",
+  "carrera_id": "c158a92a-499d-4ef2-9f3e-1d8cd41844ab",
+  "motivo": "El PDF oficial del plan (undelta.edu.ar, 6 páginas) tiene texto en los datos generales, objetivos y perfil, pero la sección 6 'Estructura Curricular' (con las materias por año) es una imagen sin texto; el código no puede comprobar los nombres de las materias contra el documento. Pendiente hasta que la UNDelta publique la estructura en texto.",
+  "documentos": [
+   "https://undelta.edu.ar/wp-content/uploads/plan-desastres-emergencias-sanitarias.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNJu",
+  "carrera": "Licenciatura en Ciencias Biológicas",
+  "carrera_id": "4462ea34-b230-44a6-9d6b-36868070916e",
+  "motivo": "El PDF oficial lista 26 materias obligatorias de 1.º a 3.º año; 4.º y 5.º son 8 electivas de una lista general, Prácticas y Tesina sin año ni nombre propio, así que el plan no se puede cargar entero y `planes_manuales` lo rechaza (plan incompleto).",
+  "documentos": [
+   "https://www.fca.unju.edu.ar/media/carrera/PLAN_DE_ESTUDIOS_DE_LA_LICENCIATURA_EN_CIENCIAS_BIOL%C3%93GICAS_2014_-_CAFCA_672-2024.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNJu",
+  "carrera": "Tecnicatura en Producción de Animales de Granja",
+  "carrera_id": "9cc364a7-3750-4c6a-8952-27fca93d9cc5",
+  "motivo": "El PDF oficial escribe mal una materia (\"ELABOTACIÓN DE PROYECTOS\"); con el nombre correcto el cotejo literal la rechaza y con la errata no se carga. Pendiente hasta que la facultad corrija el documento.",
+  "documentos": [
+   "https://www.fca.unju.edu.ar/media/carrera/TECNICATURA_UNIVERSITARIA_EN_PRODUCCI%C3%93N_DE_ANIMALES_DE_GRANJA_-_V4_-_Res_CAFCA_451-2023.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNJu",
+  "carrera": "Tecnicatura Universitaria en Transformación de la Producción Agropecuaria",
+  "carrera_id": "9059f727-fc86-4632-a113-fa372bf6a133",
+  "motivo": "El PDF oficial escribe mal una materia (\"DISTRIBUSIÓN\" por Distribución); con el nombre correcto el cotejo literal la rechaza y con la errata no se carga. Pendiente hasta que la facultad corrija el documento.",
+  "documentos": [
+   "https://www.fca.unju.edu.ar/media/carrera/TUTPA_-_V_03-08-2022.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNJu",
+  "carrera": "Licenciatura en Economía Política",
+  "carrera_id": "146c07ae-a51d-438f-9826-0271024ca1c4",
+  "motivo": "El PDF oficial (Res. ME 4360/17) escribe mal una materia (\"ITRODUCCIÓN A LAS CIENCIAS SOCIALES\" por Introducción) y parte los nombres en varios renglones; con el nombre correcto el cotejo literal la rechaza y con la errata no se carga. Pendiente hasta que la facultad corrija el documento.",
+  "documentos": [
+   "http://www.fce.unju.edu.ar/sites/default/files/PLAN%20LEP.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNJu",
+  "carrera": "Licenciatura en Administración",
+  "carrera_id": "60d16ce3-aaa7-4f49-9e8a-cf81fe8f9a55",
+  "motivo": "El único plan publicado es el Plan 2000 (Res. CA 119/99), en dos columnas Contador/Licenciado con nombres partidos en renglones, códigos repetidos (A8) y erratas (\"Análisis Sico Social\"); no se puede confirmar que siga vigente. Pendiente de confirmación de la facultad.",
+  "documentos": [
+   "http://www.fce.unju.edu.ar/sites/default/files/PLAN%20DE%20ESTUDIOS%202000%20LA%20CPN.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNJu",
+  "carrera": "Contador Público",
+  "carrera_id": "801cd366-4836-4d15-87c6-57e6eb7c83d2",
+  "motivo": "El único plan publicado es el Plan 2000 (Res. CA 119/99), en dos columnas Contador/Licenciado con nombres partidos en renglones; de 1999, sin forma de confirmar que siga vigente. Pendiente de confirmación de la facultad.",
+  "documentos": [
+   "http://www.fce.unju.edu.ar/sites/default/files/PLAN%20DE%20ESTUDIOS%202000%20LA%20CPN.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNJu",
+  "carrera": "Analista Programador Universitario",
+  "carrera_id": "7d28f65e-ff41-4799-8bda-0f537b64bc74",
+  "motivo": "El plan de estudios vigente de la Facultad de Ingeniería está publicado solo como archivo de Google Drive (fuera del dominio de la universidad, que el cargador no acepta); la página de programas de materias lista asignaturas sin año ni plan por carrera. Pendiente hasta que la facultad lo publique en su dominio.",
+  "documentos": [
+   "https://www.fi.unju.edu.ar/secretarias/sacad/programa-materias.html"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNJu",
+  "carrera": "Tecnicatura Universitaria en Perforaciones",
+  "carrera_id": "b052c603-5b0e-44fd-9a5a-8dc10877087e",
+  "motivo": "El plan de estudios vigente de la Facultad de Ingeniería está publicado solo como archivo de Google Drive (fuera del dominio de la universidad, que el cargador no acepta); la página de programas de materias lista asignaturas sin año ni plan por carrera. Pendiente hasta que la facultad lo publique en su dominio.",
+  "documentos": [
+   "https://www.fi.unju.edu.ar/secretarias/sacad/programa-materias.html"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNLaM",
+  "carrera": "Tecnicatura Universitaria en Diseño Gráfico y Digital",
+  "carrera_id": "",
+  "motivo": "El servidor de unlam.edu.ar responde 403 al PDF del plan: es un bloqueo y no se evade. Reintentar otro día.",
+  "documentos": [
+   "https://www.unlam.edu.ar/wp-content/uploads/2024/08/TECNICATURA-EN-DISENO-GRAFICO-Y-DIGITAL-PLAN-DE-ESTUDIOS.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNVM",
+  "carrera": "Licenciatura en Comercio Internacional",
+  "carrera_id": "be0ef3a2-000a-4e46-9007-87079707fac2",
+  "motivo": "El PDF (ciclo de complementación) escribe los nombres en mayúsculas con erratas (\"PLANEACION ESTRATEGIGA GLOBAL\") y partidos en renglones: no pasan el cotejo literal.",
+  "documentos": [
+   "https://sociales.unvm.edu.ar/wp-content/uploads/2025/04/Plan-de-Estudios-Comercio-Internacional.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNVM",
+  "carrera": "Licenciatura en Ciencias de la Educación",
+  "carrera_id": "c55f118a-708f-4715-aa7f-56a4a3b05ad0",
+  "motivo": "El PDF es un escaneo con capa de texto rota (\"Education\", \"PedagOgica\", \"Afio\"): los nombres no se pueden cotejar.",
+  "documentos": [
+   "https://humanas.unvm.edu.ar/wp-content/uploads/2025/11/2023-11-17-1.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNVM",
+  "carrera": "Licenciatura en Desarrollo Local-Regional",
+  "carrera_id": "",
+  "motivo": "La página mezcla en una sola lista dos planes (RCS 200/2013 modificado por 170/2022, y 263/2022 presencial/264/2022 a distancia) sin PDF propio de la lista: no se puede saber cuál rige ni cotejar los nombres contra un documento.",
+  "documentos": [
+   "http://sociales.unvm.edu.ar/licenciatura-en-desarrollo-local-regional-sede-villa-maria-cordoba/"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNVM",
+  "carrera": "Licenciatura en Educación Física",
+  "carrera_id": "",
+  "motivo": "La página y el PDF oficial (Res. IAPCH 215/2019) no coinciden: la página lista otras materias (p. ej. \"Problemática Corporal\", \"Seminario sobre Aprendizaje Motor\", \"Dinámica de Grupos\") que el PDF (p. ej. \"Problemáticas Corporales\", \"Neuroplasticidad y Aprendizaje Motor\", \"Procesos Grupales en Educación Física\"); no se sabe cuál plan rige.",
+  "documentos": [
+   "https://humanas.unvm.edu.ar/carreras/educacion/licenciatura-en-educacion-fisica/",
+   "https://humanas.unvm.edu.ar/wp-content/uploads/2021/06/Lic-en-educacion-fisica.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNVM",
+  "carrera": "Licenciatura en Diseño y Producción Audiovisual",
+  "carrera_id": "",
+  "motivo": "La página lista años 1-3 completos, pero del 4.º y 5.º año solo trayectos orientados (Guión, Dirección, etc.) sin documento que los respalde; un plan de 3 de 5 años no se carga.",
+  "documentos": [
+   "https://humanas.unvm.edu.ar/carreras/arte/diseno-y-produccion-audiovisual/"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNL",
+  "carrera": "Tecnicatura Universitaria en Software Libre",
+  "carrera_id": "",
+  "motivo": "El plan oficial tiene un primer ciclo común (10 materias, años 1-2) y un segundo ciclo con tres trayectos alternativos (I, II, III) cuyas materias se eligen entre sí y con optativas; no hay una lista única de materias por año, y cargar solo el primer ciclo dejaría un plan incompleto.",
+  "documentos": [
+   "https://www.unl.edu.ar/wp-content/uploads/2018/05/Tecnicatura_Universitaria_en_Software_Libre_Distancia.pdf"
+  ],
+  "revisado": "2026-10-31"
+ },
+ {
+  "universidad": "UNLPam",
+  "carrera": "Licenciatura en Administración de Negocios Agropecuarios",
+  "carrera_id": "",
+  "motivo": "La página de la carrera no enlaza el plan de estudios (solo el PDF de alcances del título y calendarios); dice que los tres primeros años son los de la Tecnicatura Universitaria en Administración Agropecuaria, sin resolución del plan completo. Sin documento oficial para cotejar cada materia.",
+  "documentos": [
+   "https://www.agro.unlpam.edu.ar/index.php/carreras/licenciatura-en-administracion-de-negocios-agropecuarios"
+  ],
+  "revisado": "2026-10-31"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Profesorado en Ciencias Jurídicas",
+  "carrera_id": "e9417e0d-8c24-4d67-8f48-293d82be333b",
+  "motivo": "El PDF (propuesta de la Facultad de Derecho) da las asignaturas en una tabla por semestre cuyo rótulo (1º…8º) está centrado en el bloque y no en cada renglón, y las repite en otra de correlatividades con los mismos rótulos; no se puede asignar cada materia a su semestre/año sin adivinar, y es un documento de propuesta con \"Opcional\" y \"Derecho Privado VII\" repetidos. No se carga.",
+  "documentos": [
+   "https://derecho.unc.edu.ar/wp-content/uploads/sites/21/2025/08/Plan-de-Estudios-Profesorado-en-Ciencias-Juridicas.pdf"
+  ],
+  "revisado": "2026-10-31"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Notariado",
+  "carrera_id": "3c001aec-3a0a-4a9d-99b3-b5d5d5422846",
+  "motivo": "El PDF es el Digesto 2001 del Ciclo Notarial (510 hs, créditos por asignatura, ciclo posterior a Abogacía) en dos columnas de resoluciones mezcladas con el texto de la tabla; el plan no es una lista de materias por año y las columnas se intercalan. No se carga.",
+  "documentos": [
+   "https://derecho.unc.edu.ar/wp-content/uploads/sites/21/2025/08/plan-de-estudio-notariado-digesto-2001.pdf"
+  ],
+  "revisado": "2026-10-31"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Licenciatura en Ciencias de la Educación",
+  "carrera_id": "f5d28ba8-7b97-4be5-a5c3-86884a83a8d2",
+  "motivo": "El PDF numera por cuatrimestre (I–X) y trae después las tres orientaciones (Planeamiento, Tecnología Educativa, Educación de Adultos) como tramos alternativos; el lector las junta en el último año (19 materias en el 5.º), mezclando ciclo común y orientaciones. No se carga hasta tener un lector que separe las orientaciones.",
+  "documentos": [
+   "https://www.unlu.edu.ar/doc/carg-educacion.pdf"
+  ],
+  "revisado": "2026-10-31"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Profesorado en Ciencias de la Educación",
+  "carrera_id": "1d936d6c-9d69-473b-9dde-0747ba637435",
+  "motivo": "El PDF numera por cuatrimestre (I–X) y trae después las tres orientaciones (Planeamiento, Tecnología Educativa, Educación de Adultos) como tramos alternativos; el lector las junta en el último año (17 materias en el 5.º), mezclando ciclo común y orientaciones. No se carga hasta tener un lector que separe las orientaciones.",
+  "documentos": [
+   "https://www.unlu.edu.ar/doc/carg-prof-educacion.pdf"
+  ],
+  "revisado": "2026-10-31"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Tecnicatura en Planificación Ambiental",
+  "carrera_id": "2556225f-9de8-4428-a22a-6eb547d808ab",
+  "motivo": "La Ordenanza 1054/13 tiene texto solo en la primera página (43 renglones); el Anexo con el plan son 16 páginas de imagen sin texto. No hay nombres que cotejar: no se carga.",
+  "documentos": [
+   "https://uncoma.edu.ar/wp-content/uploads/2022/09/ord_1054_2013_23.pdf"
+  ],
+  "revisado": "2026-10-31"
+ },
+ {
+  "universidad": "UNLC",
+  "carrera": "Tecnicatura en Planificación y Ordenamiento Territorial",
+  "carrera_id": "b06c038f-9d8a-4a11-8a52-afbc401feea7",
+  "motivo": "La página trae el tercer año con una sola materia (\"Práctica III\"), señal de plan cortado, y un error de tipeo en el segundo (\"Geoinfromática Aplicada II\"). No se carga hasta que la universidad publique el plan completo.",
+  "documentos": [
+   "https://unlc.edu.ar/tecnicatura-en-planificacion-y-ordenamiento-territorial/"
+  ],
+  "revisado": "2026-10-31"
+ },
+ {
+  "universidad": "UNLC",
+  "carrera": "Licenciatura en Ciencias Ambientales",
+  "carrera_id": null,
+  "motivo": "La página escribe mal dos nombres además de la \"I\" como \"l\" (\"Climatologla\", \"MicrobiologÍa\"); no se corrige de memoria. Se carga cuando la universidad corrija la página o con `planes_manuales` y chequeo literal.",
+  "documentos": [
+   "https://unlc.edu.ar/licenciatura-en-ciencias-ambientales/"
+  ],
+  "revisado": "2026-10-31"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Licenciatura en Educación Física",
+  "carrera_id": "8ac386c7-b4c5-46df-98e6-3df121802eb9",
+  "motivo": "Res. HCS 418-25, Anexo I (plan 15.09, a distancia, 4 cuatrimestres): el plan trae alternativas de idioma (Inglés I/II, Francés I/II o Portugués I/II, marcadas con \"o\"), dos seminarios optativos y un seminario con equivalencia por otro optativo. Cargarlo implicaría elegir por la institución qué materias entran. No se carga hasta que la universidad defina el recorrido o haya una hoja con esa decisión.",
+  "documentos": [
+   "https://www.planesdeestudio.unlu.edu.ar/sites/www.planesdeestudio.unlu.edu.ar/files/site/RES%20HCS%20418-25.pdf"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Licenciatura en Geografía",
+  "carrera_id": "9d43a490-9f6e-4060-837d-b9da65afd4a4",
+  "motivo": "El enlace de la carrera (Res. HCS 531-25) es el reglamento del trabajo final de investigación (9 páginas): no tiene plan de estudios. El plan no está en el enlace; queda pendiente de ubicar la página o el anexo del plan.",
+  "documentos": [
+   "https://www.planesdeestudio.unlu.edu.ar/sites/www.planesdeestudio.unlu.edu.ar/files/site/res%20hcs%20531-25.pdf"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Licenciatura en Matemática",
+  "carrera_id": "912a010f-d40a-4312-9190-25bf2629335e",
+  "motivo": "El enlace (Res. HCS 248/2024, 30-SCAN) solo cambia los requisitos de ingreso del ciclo de complementación curricular; no trae el plan. El plan está en la Res. HCS-LUJ 0000407-23, que el enlace no nombra. Pendiente de ubicar ese documento.",
+  "documentos": [
+   "https://www.planesdeestudio.unlu.edu.ar/sites/www.planesdeestudio.unlu.edu.ar/files/site/30-SCAN/RES%20HCS%20248-24.pdf"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Licenciatura en Historia",
+  "carrera_id": "627b7a64-7ae1-4240-84cc-eb37655ae03b",
+  "motivo": "Plan 06.10 (Res. HCS 899/22): el ciclo de nivelación trae optativos marcados (3) y alternativas de idioma (Inglés I / Portugués I, con \"o\"). Cargar el plan implicaría elegir por la institución. No se carga hasta tener una hoja con esa decisión.",
+  "documentos": [
+   "https://www.unlu.edu.ar/doc/carg-historia.pdf"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Licenciatura en Educación Inicial",
+  "carrera_id": "a3e908d3-c7f9-4dd3-8f93-9efa5bc4c57e",
+  "motivo": "Plan 26.04 (Res. HCS 1032/23): el cuadro trae \"Optativas Módulo 1\" con alternativas, además de la tesina y de correlatividades por código. Cargar el plan implicaría elegir por la institución. No se carga hasta tener una hoja con esa decisión.",
+  "documentos": [
+   "https://www.unlu.edu.ar/doc/carg-eduini.pdf"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Profesorado en Enseñanza Media de Adultos",
+  "carrera_id": "5d8d474c-67d0-4d92-a68c-c109a8d56e4a",
+  "motivo": "Plan 33.01 (Res. HCS 130/21): el cuadro trae un taller integrador con correlatividades \"30601+otra asignatura\", didácticas especiales alternativas (\"u\" 30611 y siguientes / 30630) y un taller abierto de área (4). Cargar el plan implicaría elegir por la institución. No se carga hasta tener una hoja con esa decisión.",
+  "documentos": [
+   "https://www.unlu.edu.ar/doc/carg-prof-adultos.pdf"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNR",
+  "carrera": "Profesorado en Arquitectura (plan 1999, Res. CS 112/99)",
+  "carrera_id": "",
+  "motivo": "El plan (Res. CS 112/99, copia textual de 2009) está en profesorados-de-grado de unr.edu.ar y es legible: 3 años, 5 asignaturas. Pero no hay carrera de Profesorado en Arquitectura en la base de UNR, así que no hay oferta a la que cargarlo. No se crea carrera: falta confirmar si la oferta sigue vigente. Bitácora 462.",
+  "documentos": [
+   "https://www.fapyd.unr.edu.ar/wp-content/uploads/2013/02/resoluci%C3%B3n-Profesorado-en-Arquitectura.pdf"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Enfermería (Plan 2018, presencial y a distancia)",
+  "carrera_id": "e1fc731a-33a1-4c23-8cf8-412750f76dad",
+  "motivo": "La página del plan (enfermeria.fcm.unc.edu.ar/plan-de-estudios-18/) no tiene la lista; los PDF están en Drive. El Res. HCD 785/2018 (plan vigente según la página) es imagen sin texto. El Anexo del Texto Ordenado (RHCD 995/2023, adecuaciones del plan 2018) sí tiene texto, pero se titula 'Propuesta de reforma curricular', mezcla primer y segundo ciclo y las dos modalidades (presencial y a distancia) en un mismo texto. No hay forma de cotejar el plan vigente contra un solo documento: no se carga. Bitácora 463.",
+  "documentos": [
+   "https://enfermeria.fcm.unc.edu.ar/plan-de-estudios-18/",
+   "https://drive.google.com/file/d/1iBLJyohxKwKsL1QqVN7aVUeyEgYRvD7A/view?usp=drive_link",
+   "https://drive.google.com/file/d/1byeSykGRl45qQH0qkgzLcajPRgYSatMO/view?usp=drive_link"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Fonoaudiología",
+  "carrera_id": "d1f46bec-2e0b-4d26-9caf-470b3de03b02",
+  "motivo": "El plan 2021 está en la 'Malla Académica' de la carrera, con las materias por año (36 nombradas: 8, 9, 9, 8 y 2 en 5.º año). Pero dos espacios de 5.º año se llaman solo 'Optativa' y la página no enumera sus opciones (las ofrece la Facultad de Ciencias Médicas). Un plan sin esos dos espacios no es el plan: no se carga. Lector plan_malla_por_anio (devuelve vacío por esa regla) con su prueba. Bitácora 464.",
+  "documentos": [
+   "https://fono.fcm.unc.edu.ar/malla-academica/",
+   "https://fono.fcm.unc.edu.ar/plan-de-estudio-2/"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Tecnicatura en Laboratorio Clínico e Histopatológico",
+  "carrera_id": "6060c581-99b4-4dd8-849a-86109bf411d5",
+  "motivo": "La página del plan (tecnologia.fcm.unc.edu.ar, 'plan de estudio laboratorio nuevo') lista 3 años con 22 materias nombradas (más la nivelación) y un PDF de programa por cada una (RHCD-2024-94). Pero 'Ciclo de Nivelación' figura como primer ítem de 1.º año y el lector de UNC (unc.py) trata la nivelación como curso de ingreso, no como materia de año. Sin decidir eso no se carga. Bitácora 464.",
+  "documentos": [
+   "https://tecnologia.fcm.unc.edu.ar/laboratorio-clinico-e-histopatologia/plan-de-estudio-laboratorio-nuevo/"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Tecnicatura en Radiología",
+  "carrera_id": "f14991e1-5c1c-413b-8975-d19ff54849ea",
+  "motivo": "La página de la carrera (tecnologia.fcm.unc.edu.ar/radiologia/) no tiene la lista del plan: su único enlace de plan es el de Laboratorio Clínico e Histopatológico, que es otra carrera. No hay plan propio de Radiología en esa página. No se carga. Bitácora 464.",
+  "documentos": [
+   "https://tecnologia.fcm.unc.edu.ar/radiologia/",
+   "https://tecnologia.fcm.unc.edu.ar/laboratorio-clinico-e-histopatologia/plan-de-estudio-laboratorio-nuevo/"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Diseño del Paisaje",
+  "carrera_id": "943e4015-ca15-4070-9b2e-d78ddbab6e04",
+  "motivo": "Bloqueada: faud.unc.edu.ar/carrera-de-diseno-del-paisaje/ responde con el desafío de bot ('Making sure you're not a bot!') en vez de la página de la carrera. No se evade. Se reintenta otro día; si el desafío sigue, queda bloqueada. Bitácora 477.",
+  "documentos": [
+   "https://faud.unc.edu.ar/carrera-de-diseno-del-paisaje/"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Producción de Bioimágenes",
+  "carrera_id": "9cb6589a-3b5a-43e0-ba4c-ce1ca5ddc3f6",
+  "motivo": "El plan (produccion-de-bio-imagenes/plan-de-estudio-lic-en-bio-imagenes/) está por año, con 24 ítems. Dos no son materias del mismo tipo que las demás: 'Ciclo Introductorio' (1.º año, igual que la nivelación de Laboratorio) y 'Presentación Oficial de Trabajo Final' (4.º). Además 'Radiología I (Ósea)' viene partida en dos líneas. Sin decidir el ciclo no se carga. Bitácora 464.",
+  "documentos": [
+   "https://tecnologia.fcm.unc.edu.ar/produccion-de-bio-imagenes/plan-de-estudio-lic-en-bio-imagenes/"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Trabajo Social",
+  "carrera_id": "c11823aa-fcc3-475e-9401-056a01eabe2d",
+  "motivo": "El plan (sociales.unc.edu.ar/content/plan-de-estudio) está por año: 36 materias nombradas con su cuatrimestre, y se leen con el lector nuevo plan_parrafo_por_anio. Pero el párrafo siguiente, 'Materias que pueden cursarse durante toda la carrera', son casillas sin nombre (Computación, Idioma, Cursos Libres I y II, Seminarios Optativos I y II): no son materias, y el plan no queda entero sin ellas (mismo criterio que Fonoaudiología, bitácora 464). Sin decidir cómo cargarlas no se carga. Bitácora 465.",
+  "documentos": [
+   "https://sociales.unc.edu.ar/content/plan-de-estudio"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Gestión Universitaria",
+  "carrera_id": "dd433c55-8915-445a-8e8e-79094578c79d",
+  "motivo": "El plan está en el PDF OHCD 00555/2018 (anexo de la Ordenanza HCD 555, complementa RD 20-2021), enlazado desde la página de la carrera; el enlace \"Nuevos planes de estudio\" de la página lleva al proceso de diseño de nuevos planes, no a un plan. El PDF tiene dos orientaciones (Administración de Instituciones Universitarias y Administración de Instituciones Universitarias de Salud) con ciclo básico común, ciclos de orientación y correlatividades separadas por orientación: no se carga un plan que mezcla orientaciones. Además, \"Ciclo de Nivelación\" es el primer ítem del plan. Bitácora 466.",
+  "documentos": [
+   "https://www.eco.unc.edu.ar/files/comunicacion/PDFs/2018OC00555-creacionLGU.pdf"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Profesorado en Ciencias Económicas",
+  "carrera_id": "e85c1a78-808f-4975-ad47-a8e223bf752d",
+  "motivo": "El plan está en la página de la carrera (eco.unc.edu.ar/carreras-de-grado-estudios/profesorado-en-cs-economicas): 12 materias en 2 años (7 y 5) leídas con plan_por_semestres. La página dice \"La carrera tiene una duración de dos años\" y tiene cuatro cuatrimestres, así que el plan está completo, pero la base no tiene duración (duracion_anios nulo) y parsers.duracion no reconoce esa frase; sin duración, _parece_el_plan_entero rechaza un profesorado que llega solo a 2.º año. No se carga hasta que la duración quede registrada desde la fuente (decidir si el parser debe leer \"duración de dos años\" o si se completa a mano con la cita). Bitácora 468.",
+  "documentos": [
+   "https://www.eco.unc.edu.ar/carreras-de-grado-estudios/profesorado-en-cs-economicas"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Odontología",
+  "carrera_id": "c1050d4a-ec7d-4dc7-8431-3cba18a487e9",
+  "motivo": "El plan está en la página https://www.odo.unc.edu.ar/carrera/nuevo-plan-de-estudio (Plan de Estudios 2025, \"se implementará gradualmente a partir del año 2025\"). La página mezcla un Ciclo de Nivelación (CiNFO, 4 materias) con cinco años de cursada, deja las optativas sin nombre (\"deberán acreditar al menos dos asignaturas optativas\") y convive con el plan 2011 en transición (\"Cambio de Plan 2011 → 2025\"). No se carga: ciclos y planes distintos juntos, y la base no dice cuál plan representa. Pendiente: decidir si el registro es el plan 2025 completo (con el nivelación aparte) o el de transición, y nombrar las optativas desde la fuente. Bitácora 469.",
+  "documentos": [
+   "https://www.odo.unc.edu.ar/carrera/nuevo-plan-de-estudio"
+  ],
+  "revisado": "2026-11-01"
+ },
+{
+ "universidad": "UNC",
+ "carrera": "Licenciatura en Artes Visuales",
+ "carrera_id": "4af20206-2a79-4f00-8b93-f360c1b194fa",
+ "motivo": "El documento es el 'Plan de Implementación' del plan 2014 (artes.unc.edu.ar/files/presentacion-plan-de-estudios-2014.pdf, texto con capas). Mezcla tres cosas: el plan nuevo de cinco años con cuatro orientaciones (Pintura, Grabado, Escultura, Medios Múltiples) en las mismas filas (p. ej. 'Procesos de Producción y Análisis II (con orientación en a) Escultura ... d) Medios Múltiples'), seminarios electivos y optativos sin nombre (dos 'Seminario electivo' en 2.º año, uno en 4.º y otros en 5.º), y el plan 1985 en transición ('Los planes de las Licenciaturas 1985 estarán vigentes hasta el año 2021'). No se carga: ciclos, orientaciones y planes juntos, y las electivas no tienen nombre en la fuente. Pendiente: elegir la orientación (o cargar el tronco común) y nombrar los electivos desde la fuente. Bitácora 470.",
+ "documentos": [
+  "https://artes.unc.edu.ar/files/presentacion-plan-de-estudios-2014.pdf"
+ ],
+ "revisado": "2026-11-01"
+},
+{
+ "universidad": "UNC",
+ "carrera": "Licenciatura en Dirección Coral",
+ "carrera_id": "abd1f099-6cac-4d9d-bfa3-a689a1430886",
+ "motivo": "El documento es el texto ordenado del plan (Res. ME 481/2012, 24 páginas, artes.unc.edu.ar/files/Plan-estudios-Lic-Direccion-Coral.pdf). La capa de texto de la tabla 'Organización de las materias por año' llega rota por OCR ('~ig~~tura', 'Instrumento Aplicado I (Piano)' mezclado con códigos y cargas horarias, '+100'), y los años 2.º a 5.º no se pueden comprobar nombre por nombre contra el documento. No se carga: un plan malo es peor que ninguno. Pendiente: lector del cuadro (o transcripción de la tabla desde el PDF escaneado) y verificación de cada materia. Bitácora 470.",
+ "documentos": [
+  "https://artes.unc.edu.ar/files/Plan-estudios-Lic-Direccion-Coral.pdf"
+ ],
+ "revisado": "2026-11-01"
+},
+{
+ "universidad": "UNC",
+ "carrera": "Profesorado en Ciencias Biológicas",
+ "carrera_id": "de559156-54d7-4274-986a-527fbed491e8",
+ "motivo": "El documento es un reporte de correlativas de SIU Guaraní (fcefyn.unc.edu.ar/documents/575/archivo_90.pdf, 10 páginas), no un plan año por año. Dice 'Raíz del plan 1990' y, en el mismo listado, ciclos por cuatrimestre (6.º, 5.º, 4.º, 3.º y 2.º) junto a bloques 'Profesorado en Ciencias Biológicas (4TO AÑO)' y un 'Ciclo de nivelación 2013'. Plan viejo y nivelación nueva mezclados, sin año de cada materia que se pueda tomar del documento. No hay forma de saber qué materias van en qué año de los 4 de la base. No se carga: un plan malo es peor que ninguno. Pendiente: confirmar en la facultad cuál es el plan vigente y si publica un plan de estudios con año por materia. Bitácora 471.",
+ "documentos": [
+  "https://fcefyn.unc.edu.ar/documents/575/archivo_90.pdf"
+ ],
+ "revisado": "2026-11-01"
+},
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Licenciatura en Artes Plásticas",
+  "carrera_id": "d46384ea-8273-443b-bb31-ce4a69992afb",
+  "motivo": "La tabla del plan no trae año en ninguna fila (las materias van sin rótulo de año) y el pie nombra un 5.º año: no se puede asignar año a cada materia. No se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-artes-plasticas"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Licenciatura en Comunicación Social",
+  "carrera_id": "76f3be89-ba29-495e-a000-a54f5698c035",
+  "motivo": "El plan trae tres trayectos finales de tres materias cada uno, además de optativas y electivas: no es una sola lista. No se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-comunicacion-social"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Profesorado de Grado Universitario en Ciencias Básicas con Orientación en Matemática",
+  "carrera_id": "bb0a01d1-6dc1-4277-80bb-66ba78494481",
+  "motivo": "La tabla de la página trae nombres rotos ('Preparacio?n de Pra?cticas de Gabinete en Matema?tica'). El respaldo por años leía el mismo nombre roto y la optativa de 5.º año mezclada: no se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/profesorado-de-grado-universitario-en-ciencias-basicas-con-orientacion-en-matematica"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Medicina",
+  "carrera_id": "52f1ef79-1943-4f34-8e97-5a6daa1f791f",
+  "motivo": "La tabla agrupa filas bajo encabezados ('Cursos Longitudinales:', 'Rotaciones clínicas:', 'Cursos fijos:') sin decir cuáles son obligatorias y cuáles elegibles; 56 renglones en seis años. No se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/medicina_8869"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Licenciatura en Geografía",
+  "carrera_id": "36195534-bcca-49d9-9679-d26e5b360506",
+  "motivo": "'Optativa 1:' con sus alternativas debajo, en la lista de 3.º año: no se distingue de las obligatorias. No se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-geografia_4879"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Tecnicatura Universitaria en Gestión de Políticas Públicas",
+  "carrera_id": "6732123e-15a0-451e-9a46-07eaef1eb9ff",
+  "motivo": "'Optativa 1- Podrán optar por:' y 'Optativa 2- Podrán optar por:' con sus opciones debajo: no se distingue de las obligatorias. No se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/tecnicatura-universitaria-en-gestion-de-politicas-publicas"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Tecnicatura Universitaria en Geotecnologías",
+  "carrera_id": "b674311d-8101-4ed3-a48e-5c2c786b95dc",
+  "motivo": "'Optativa 1:' seguido de obligatorias y de alternativas en la misma lista: no se distingue. No se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/tecnicatura-universitaria-en-geotecnologias"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Licenciatura en Filología Inglesa",
+  "carrera_id": "521866e1-ca9b-4e3b-b487-a17ee79e7d36",
+  "motivo": "Encabezado 'Espacios curriculares que se pueden acreditar en cualquier momento de la carrera:' sin año: no se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-filologia-inglesa"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Traductorado Público en Inglés",
+  "carrera_id": "a9636872-ec29-4f00-adca-a1ec2693d28c",
+  "motivo": "Encabezado 'Espacios curriculares que se pueden acreditar en cualquier momento de la carrera:' sin año: no se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/traductorado-publico-en-ingles"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Profesorado Universitario en Lengua Inglesa",
+  "carrera_id": "4df3cb7d-5120-4a5e-8997-aca31e6b17b3",
+  "motivo": "Encabezado 'Espacios Curriculares que pueden realizarse en cualquier momento de la carrera:' sin año: no se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/profesorado-universitario-en-lengua-inglesa_9721"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Licenciatura en Física",
+  "carrera_id": "75112062-566a-4b7a-8d90-030e863a4eaf",
+  "motivo": "El plan se publica por cuatrimestre ('Primer Semestre:', 'Segundo Semestre:') sin año por materia: no se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-fisica_3653"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Ingeniería Nuclear",
+  "carrera_id": "94b65bba-e5a5-4838-a45a-af344b1ec786",
+  "motivo": "El plan se publica por semestre ('Primer Semestre:' a 'Tercer Semestre:') sin año por materia: no se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/ingenieria-nuclear_3277"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Ingeniería en Telecomunicaciones",
+  "carrera_id": "df7fed5a-8ead-4696-b736-f70fc59fe5e0",
+  "motivo": "El plan se publica por semestre ('Primer Semestre:' a 'Tercer Semestre:') sin año por materia: no se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/ingenieria-en-telecomunicaciones"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Licenciatura en Bromatología",
+  "carrera_id": "d5e172ca-3cca-433c-8d13-7c0e56f7a66c",
+  "motivo": "La página trae 41 renglones sin año ni cuatrimestre por materia: no se puede asignar año. No se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-bromatologia_1681"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Abogacía",
+  "carrera_id": "aef8f120-750b-49b4-a327-76bc3ca65eec",
+  "motivo": "El 5.º año tiene 33 renglones (la base acepta hasta 20 por año) y la página no dice cuáles son obligatorios. No se carga.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/abogacia"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Profesorado de Grado Universitario de Teorías Musicales",
+  "carrera_id": "6471383e-f3bd-4ae7-a505-55a9f48571fa",
+  "motivo": "El plan está en un PDF de estudiar.uncuyo.edu.ar (ocs00292005.pdf), que no se leyó en este ciclo; la página estaba caída en el sondeo. Pendiente de lectura.",
+  "documentos": [
+   "http://estudiar.uncuyo.edu.ar/upload/ocs00292005.pdf"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Profesorado de Grado Universitario en Artes Visuales",
+  "carrera_id": "30aaebbe-8239-470d-b8f9-960326a947f9",
+  "motivo": "El plan está en un PDF de estudiar.uncuyo.edu.ar (ocs008020051.pdf), que no se leyó en este ciclo; la página estaba caída en el sondeo. Pendiente de lectura.",
+  "documentos": [
+   "http://estudiar.uncuyo.edu.ar/upload/ocs008020051.pdf"
+  ],
+  "revisado": "2026-11-01"
+ },
+ {
+   "universidad": "UNC",
+   "carrera": "Ingeniería Agronómica",
+   "carrera_id": "3ac1a8b3-5fc0-47ce-9ec7-13dc7814f3fd",
+   "motivo": "La FCA (agro.unc.edu.ar) responde con el desafío de bot de Anubis (\"Making sure you are not a bot\") en la página de carreras de grado: es bloqueo, no se evade. Carrera sin plan leído; reintentar solo si el sitio deja de pedir el desafío.",
+   "documentos": [
+     "https://agro.unc.edu.ar/estudios/carreras-de-grado/"
+   ],
+   "revisado": "2026-11-01"
+ },
+ {
+   "universidad": "UNC",
+   "carrera": "Ingeniería Zootecnista",
+   "carrera_id": "81e34ab6-b69d-4a44-98cc-687579e845b5",
+   "motivo": "La FCA (agro.unc.edu.ar) responde con el desafío de bot de Anubis (\"Making sure you are not a bot\") en la página de carreras de grado: es bloqueo, no se evade. Carrera sin plan leído; reintentar solo si el sitio deja de pedir el desafío.",
+   "documentos": [
+     "https://agro.unc.edu.ar/estudios/carreras-de-grado/"
+   ],
+   "revisado": "2026-11-01"
+ },
+ {
+   "universidad": "UNC",
+   "carrera": "Licenciatura Universitaria en Agroalimentos",
+   "carrera_id": "ea070c19-2ffb-43b2-90de-ca0c7326adfd",
+   "motivo": "La FCA (agro.unc.edu.ar) responde con el desafío de bot de Anubis (\"Making sure you are not a bot\") en la página de carreras de grado: es bloqueo, no se evade. Carrera sin plan leído; reintentar solo si el sitio deja de pedir el desafío.",
+   "documentos": [
+     "https://agro.unc.edu.ar/estudios/carreras-de-grado/"
+   ],
+   "revisado": "2026-11-01"
+ },
+ {
+   "universidad": "UNC",
+   "carrera": "Tecnicatura Universitaria en Agroalimentos",
+   "carrera_id": "1cbdb35a-680c-444f-a2b0-50ae6ca7593c",
+   "motivo": "La FCA (agro.unc.edu.ar) responde con el desafío de bot de Anubis (\"Making sure you are not a bot\") en la página de carreras de grado: es bloqueo, no se evade. Carrera sin plan leído; reintentar solo si el sitio deja de pedir el desafío.",
+   "documentos": [
+     "https://agro.unc.edu.ar/estudios/carreras-de-grado/"
+   ],
+   "revisado": "2026-11-01"
+ },
+ {
+   "universidad": "UNC",
+   "carrera": "Tecnicatura en Jardinería y Floricultura",
+   "carrera_id": "3e34ddbc-c275-4bd6-b26f-24dbc8078477",
+   "motivo": "La FCA (agro.unc.edu.ar) responde con el desafío de bot de Anubis (\"Making sure you are not a bot\") en la página de carreras de grado: es bloqueo, no se evade. Carrera sin plan leído; reintentar solo si el sitio deja de pedir el desafío.",
+   "documentos": [
+     "https://agro.unc.edu.ar/estudios/carreras-de-grado/"
+   ],
+   "revisado": "2026-11-01"
+ },
+{
+  "universidad": "UNSJ",
+  "carrera": "Bioingeniería",
+  "carrera_id": "163fceca-8cfd-4b13-ad88-2f88bfbade72",
+  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "documentos": [
+    "https://www.fi.unsj.edu.ar/carreras/carrera/26",
+    "Plan de Estudios 2025 - Bioingeniería.pdf (51 págs.)"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNSJ",
+  "carrera": "Ingeniería Agronómica",
+  "carrera_id": "2f37651a-739d-432c-9f7e-da828ba22527",
+  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "documentos": [
+    "https://www.fi.unsj.edu.ar/carreras/carrera/25",
+    "Plan de Estudios 2007 - Ingeniería Agronómica.pdf (31 págs.)"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNSJ",
+  "carrera": "Ingeniería Civil",
+  "carrera_id": "29a86972-7e65-467e-a7fb-b7880837295e",
+  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "documentos": [
+    "https://www.fi.unsj.edu.ar/carreras/carrera/29",
+    "Plan de Estudios 2025 - Ingeniería Civil.pdf (42 págs.)"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNSJ",
+  "carrera": "Ingeniería Electromecánica",
+  "carrera_id": "4e61c1c9-56ff-4956-95a3-b9c94240a27a",
+  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "documentos": [
+    "https://www.fi.unsj.edu.ar/carreras/carrera/31",
+    "Plan de Estudios 2025 - Ingeniería Electromecánica.pdf (26 págs.)"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNSJ",
+  "carrera": "Ingeniería Electrónica",
+  "carrera_id": "ae8bae67-1055-479a-a863-022752e03c4e",
+  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "documentos": [
+    "https://www.fi.unsj.edu.ar/carreras/carrera/30",
+    "Plan de Estudios 2023 - Ingeniería Electrónica.pdf (57 págs.)"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNSJ",
+  "carrera": "Ingeniería Industrial",
+  "carrera_id": "6ce28b61-fd0b-4de5-8920-a121ec17f671",
+  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "documentos": [
+    "https://www.fi.unsj.edu.ar/carreras/carrera/32",
+    "Plan de Estudios 2025 - Ingeniería Industrial.pdf (26 págs.)"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNSJ",
+  "carrera": "Ingeniería de Minas",
+  "carrera_id": "2c5a4318-936f-4784-ae40-5e9dd9c3d690",
+  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "documentos": [
+    "https://www.fi.unsj.edu.ar/carreras/carrera/35",
+    "Plan de Estudios 2024 - Ingeniería de Minas.pdf (18 págs.)"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNSJ",
+  "carrera": "Ingeniería en Agrimensura",
+  "carrera_id": "d1a0a44a-ebb4-4fdf-b33b-107ec2708987",
+  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "documentos": [
+    "https://www.fi.unsj.edu.ar/carreras/carrera/24",
+    "Plan de Estudios 2004 - Ingeniería en Agrimensura.pdf (19 págs.)"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNSJ",
+  "carrera": "Ingeniería en Alimentos",
+  "carrera_id": "19d1e71d-e698-41f9-96c4-9a1a429f564c",
+  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "documentos": [
+    "https://www.fi.unsj.edu.ar/carreras/carrera/27",
+    "Plan de Estudios 2024 - Ingeniería en Alimentos.pdf (26 págs.)"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNSJ",
+  "carrera": "Ingeniería en Energía Eléctrica",
+  "carrera_id": "62a2a5e2-a5e0-4e4b-8a52-eebe7048a28d",
+  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "documentos": [
+    "https://www.fi.unsj.edu.ar/carreras/carrera/28",
+    "Plan de Estudio 2024 - Ingeniería en Energía Eléctrica.pdf (29 págs.)"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Enfermería",
+  "carrera_id": "e1fc731a-33a1-4c23-8cf8-412750f76dad",
+  "motivo": "El plan (Plan 2018, RHCD 785/18) está en el adjunto embebido de un PDF de Drive (RHCD-2023-995, 2 págs.; el adjunto \"TEXTO ORDENADO plan de estudios 2018\" tiene 67 págs.). Ningún lector del repo abre adjuntos embebidos, y su Anexo IV se titula \"Propuesta de reforma curricular\": hay que confirmar cuál es el plan vigente antes de copiar sus materias por planes_manuales (que no puede verificarlas contra el PDF de 2 págs.). Pendiente: lector de adjuntos o decisión humana. Bitácora 482.",
+  "documentos": [
+    "https://enfermeria.fcm.unc.edu.ar/plan-de-estudios-18/",
+    "https://drive.google.com/file/d/1iBLJyohxKwKsL1QqVN7aVUeyEgYRvD7A/view?usp=drive_link"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Ingeniería Agronómica",
+  "carrera_id": "8c7a95e1-b6d5-4511-baa9-2e81a70e1d9e",
+  "motivo": "La página de planes (agro.unlp.edu.ar, planes-de-estudio) dice que hay dos planes en vigencia: el 8i (PDF 2025/05, tabla legible, 2005i/8i) y el Plan de Estudios 2023, que se implementa en 2025 para el primer año (PDF 2025/05 'ingreso2025', no leído). Ningún lector elige entre los dos. El lector plan_agro_unlp tampoco toma el 8i: busca 'TOTAL DE MATERIAS DEL PLAN' en mayúsculas y la hoja dice 'Total de materias del Plan 43'. Pendiente: decisión humana sobre cuál plan se carga y lector para el otro. Bitácora 484.",
+  "documentos": [
+    "https://www.agro.unlp.edu.ar/ensenanza/carreras/ingenieria-agronomica/planes-de-estudio/",
+    "https://web-dev.agro.unlp.edu.ar/wp-content/uploads/2025/05/plan_de_estudios_ingenieria_agronomica_2005i_8i.pdf",
+    "https://web-dev.agro.unlp.edu.ar/wp-content/uploads/2025/05/plan_de_estudios_ingenieria_agronomica_ingreso2025.pdf"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Ingeniería Forestal",
+  "carrera_id": "c1cc6e35-7101-4acb-8e45-f3cbbb25c0b3",
+  "motivo": "La página de planes (agro.unlp.edu.ar, planes-de-estudio) enlaza el plan 8i (PDF 2025/05, tabla legible: 41 materias en las filas más TFC e idioma, total 43 en la hoja) y un expediente 'PE-IF con aprobación CS' (PDF 2025/10, no leído) que es un plan aprobado por el Consejo Superior en 2025. No está dicho cuál rige para ingresantes. Ningún lector elige entre los dos, y plan_agro_unlp no toma el 8i (mismo motivo de 'TOTAL DE MATERIAS DEL PLAN' en mayúsculas). Pendiente: decisión humana y lector. Bitácora 484.",
+  "documentos": [
+    "https://www.agro.unlp.edu.ar/ensenanza/carreras/ingenieria-forestal/planes-de-estudio/",
+    "https://web-dev.agro.unlp.edu.ar/wp-content/uploads/2025/05/plan_de_estudios_ingenieria_forestal_1.pdf",
+    "https://www.agro.unlp.edu.ar/wp-content/uploads/2025/10/Expediente-PE-IF-con-aprobacion-CS.pdf"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Licenciatura en Música con orientación en Composición",
+  "carrera_id": "bb12a3fd-8562-41cd-b2ae-3d380341670d",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/composicion/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Profesorado en Música con Orientación Composición",
+  "carrera_id": "b4a6f354-aa52-48b4-b101-64be60dfaf37",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/composicion/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Licenciatura en Música con orientación en Dirección Coral",
+  "carrera_id": "adf7c281-930d-4fc4-9423-0675f056efba",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/direccion-coral/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Profesorado de Música con orientación en Dirección Coral",
+  "carrera_id": "8a7c22a4-4a61-4d0c-9f78-6392ed3065e0",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/direccion-coral/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Licenciatura en Música con orientación en Dirección Orquestal",
+  "carrera_id": "98a722b1-7781-474b-8802-c9d5adca0012",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/direccion-orquestal/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Licenciatura en Música con orientación en Guitarra",
+  "carrera_id": "3f163424-c56a-4700-a1ef-4d522e72fb10",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/guitarra/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Profesorado de Música con orientación en Guitarra",
+  "carrera_id": "5d089c0c-3a60-4f02-ae88-af65af63275b",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/guitarra/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Licenciatura en Música con orientación en Piano",
+  "carrera_id": "e1e2663a-a51c-433d-afa8-31628c4e2cb8",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/piano/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Profesorado de Música con orientación en Piano",
+  "carrera_id": "443ae08c-4496-4eda-8d99-e385e69faf4d",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/piano/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Profesorado de Música con orientación en Educación Musical",
+  "carrera_id": "0733f299-43e6-4941-a8ff-2538c1c6cc96",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/educacion-musical/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Profesorado de Música con Orientación en Música Popular",
+  "carrera_id": "799f9ea7-e18e-48bb-a73a-d83bd3e36010",
+  "motivo": "La página de la orientación en FBA (Facultad de Artes) lista un plan de materias por año sin nombrar el título: la Licenciatura y el Profesorado de la misma orientación comparten esa página y esa lista (mismo criterio que bitácoras 86 y 392). plan_fba_unlp lee la lista y cada nombre figura literal en la página, pero no se puede saber a qué título pertenece. Pendiente: decisión humana sobre si la lista es de uno o de ambos títulos. Bitácora 484.",
+  "documentos": [
+    "https://fba.unlp.edu.ar/musica-popular/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Traductorado Público Nacional en Lengua Inglesa",
+  "carrera_id": "ed283bd4-7d4b-46cd-911c-8e85fa1112d4",
+  "motivo": "El sondeo de universidades marca la página de la carrera (FaHCE, Lenguas y Literaturas Modernas) como sin plan publicado: no hay plan de estudios en la página ni enlace a un documento. Bitácora 485.",
+  "documentos": [
+    "https://www.fahce.unlp.edu.ar/facultad/secretarias-y-prosecretarias/academica/deptos/lenguas-y-literaturas-modernas/carreras/traductorado-publico-nacional-en-lengua-inglesa"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Profesorado de Psicología",
+  "carrera_id": "c0fefd77-d8eb-4f8f-8a06-bdc0fc8c58d4",
+  "motivo": "El sondeo de universidades marca la página de carreras de la Facultad de Psicología como sin plan publicado: ninguna página de la carrera enlaza un plan de estudios. Bitácora 485.",
+  "documentos": [
+    "https://www.psico.unlp.edu.ar/carreras"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNLP",
+  "carrera": "Licenciatura en Gestión de Recursos para Instituciones Universitarias (sólo para trabajadores no docentes)",
+  "carrera_id": "e30cf58d-21ed-435a-89df-7bca47e2ecbe",
+  "motivo": "Sin plan vigente confirmado. La página oficial de la Licenciatura (unlp.edu.ar/gestion, capacitación laboral) vino vacía al leerla con el visitante. El único plan encontrado es un PDF de 2018 de un concurso docente de Jurídicas (jursoc.unlp.edu.ar, 'plandeestudios-modificado2018'), que no dice si rige, y un anuncio de Instagram habla de 'un nuevo plan de estudios'. No se carga: hay que confirmar con la UNLP cuál rige y de dónde sale. Bitácora 487.",
+  "documentos": [
+    "https://unlp.edu.ar/gestion/administracion_y_finanzas/planificacionygestion/capacitacionlaboral/licenciatura_en_gestion_de_recursos_para_instituciones",
+    "https://www.jursoc.unlp.edu.ar/documentos/no_docentes/concursotecni/plandeestudios-modificado2018.2Licenciatura.pdf"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Medicina",
+  "carrera_id": "0a1947e7-7c71-4dfd-9236-99759a47d647",
+  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "documentos": [
+    "https://fcm.unc.edu.ar/carrera-de-medicina/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Tecnicatura Universitaria en Matemática Aplicada",
+  "carrera_id": "17fc8da1-d9b5-439f-921c-d3dbaaff3c30",
+  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "documentos": [
+    "https://famaf.unc.edu.ar/academica/grado/tecnicatura-universitaria-en-matem%C3%A1tica-aplicada"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Tecnicatura Universitaria en Astronomía",
+  "carrera_id": "41761f2f-397c-4bbc-9500-9d0d53028ef5",
+  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "documentos": [
+    "https://famaf.unc.edu.ar/academica/grado/tecnicatura-universitaria-en-astronom%C3%ADa"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Diseño Industrial",
+  "carrera_id": "494cebfd-bbc7-473f-ab36-3f0432c8e858",
+  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "documentos": [
+    "https://faud.unc.edu.ar/carrera-de-diseno-industrial/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Comunicación Social",
+  "carrera_id": "7fd3010b-04cf-4f8f-b6a4-fd7c6df7edd4",
+  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "documentos": [
+    "https://fcc.unc.edu.ar/oferta-academica/carreras/licenciatura-en-comunicacion-social/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Kinesiología y Fisioterapia",
+  "carrera_id": "8010aca4-c590-4106-ab90-3cb496e4c4d3",
+  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "documentos": [
+    "https://ekyf.fcm.unc.edu.ar/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Profesorado de Psicología",
+  "carrera_id": "95828e36-3b13-4067-8c9c-f2fd59743271",
+  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "documentos": [
+    "https://psicologia.unc.edu.ar/carreras/profesorado-en-psicologia/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Arquitectura",
+  "carrera_id": "9c1e247b-0aa2-4126-bdb1-44b1d4ad1d2e",
+  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "documentos": [
+    "https://faud.unc.edu.ar/carrera-de-arquitectura/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Psicología",
+  "carrera_id": "e0d0a0f7-7494-4491-ad9b-bac8c0c40f4b",
+  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "documentos": [
+    "https://psicologia.unc.edu.ar/carreras/licenciatura-en-psicologia/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+  "universidad": "UNC",
+  "carrera": "Profesorado en Comunicación Social",
+  "carrera_id": "f43f948d-c788-4d9d-a7db-36985baa94ae",
+  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "documentos": [
+    "https://fcc.unc.edu.ar/oferta-academica/carreras/profesorado-en-comunicacion-social/"
+  ],
+  "revisado": "2026-11-01"
+},
+{
+    "universidad": "UNQ",
+    "carrera": "Ingeniería en Alimentos",
+    "carrera_id": "a02d4b3a-347e-4107-8506-92eac22d09d6",
+    "motivo": "Plan vigente RCS 424/22 (anexo en PDF con texto): las 46 asignaturas vienen agrupadas por ciclo (introductorio, inicial, superior) con horas, créditos y correlativas, sin año de cursada. Cargarlas obligaría a inferir el año: no se carga (misma regla que Lic. en Química por ciclos, bitácora 12). Además, el anexo parte los nombres en varios renglones. Pendiente de decisión humana o de un lector por ciclo. Bitácora 490.",
+    "documentos": [
+      "https://www.unq.edu.ar/wp-content/uploads/2024/02/plan_de_estudio_ing._en_alimentos_rcs_no_424_22.pdf"
+    ],
+    "revisado": "2026-11-02"
+  },
+  {
+    "universidad": "UNQ",
+    "carrera": "Licenciatura en Biotecnología",
+    "carrera_id": "8432a5f5-a0f0-4eb2-8d0e-a26dcfff5234",
+    "motivo": "Plan vigente (PDF de migración, 8 páginas, con capa de texto): tres ciclos (introductorio, inicial y superior) con horas, créditos y correlativas, sin año de cursada. Cargarlas obligaría a inferir el año: no se carga (misma regla que Ingeniería en Alimentos, bitácora 490, y Lic. en Química por ciclos, bitácora 12). Pendiente de decisión humana o de un lector por ciclo. Bitácora 491.",
+    "documentos": [
+      "https://www.unq.edu.ar/wp-content/uploads/migracion/documentos/5d2f7a7c4f96a.pdf"
+    ],
+    "revisado": "2026-11-02"
+  },
+  {
+    "universidad": "UNQ",
+    "carrera": "Profesorado de Historia",
+    "carrera_id": "6623e477-40b8-460b-89aa-114ff237ce1e",
+    "motivo": "Plan vigente en la página de la carrera (tablas HTML, Res. CS 584/17): tres ciclos (introductorio, inicial y superior) con horas, créditos y correlativas, sin año de cursada, y tres electivas sin nombre (\"Curso Electivo 1-3\"). Las electivas nombradas de formación específica llegan en otra tabla, sin cruzar con el núcleo. El PDF del reconocimiento (RCS 359/22) no es el plan: es el anexo de equivalencias para egresados de la Licenciatura. El PDF de la Res. CS 584/17 en la nube de la UNQ es escaneado (sin capa de texto). Misma regla que Ingeniería en Alimentos (bitácora 490) y Biotecnología (bitácora 491). Pendiente de decisión humana o de un lector por ciclo. Bitácora 492.",
+    "documentos": [
+      "https://www.unq.edu.ar/carrera/95-profesorado-de-historia/",
+      "https://nube.unq.edu.ar/s/xTL9bBBrZ3BYP6G",
+      "https://www.unq.edu.ar/wp-content/uploads/2023/09/RCS-359-22-profesorados-1.pdf"
+    ],
+    "revisado": "2026-11-02"
+  },
+ {
+   "universidad": "UNM",
+   "carrera": "Ingeniería Electrónica",
+   "carrera_id": "b242b7cc-5558-415b-a50b-d9ac7ac0a0a4",
+   "motivo": "Plan de estudios Dic. 2017 (Texto Ordenado RUNM 395/17, PDF en caché): la organización curricular tiene la «Asignatura específica de orient.» y la «electiva de orient.» (años 2 a 6) sin nombre, según la orientación (Redes, Multimedios, Aplicaciones Agropecuarias), y el código 2070 aparece en dos renglones. `plan_unm` no la lee (correcto: tiene filas sin nombre y códigos repetidos). No se carga: sin nombre no se verifica literal. Pendiente de decidir si se carga el núcleo sin orientaciones o se registra una hoja por orientación. Bitácora 493.",
+   "documentos": [
+     "https://www.unm.edu.ar/files/Plan-de-estudios-Ingeniera-en-Electrnica.pdf"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Licenciatura en Fonoaudiología",
+   "carrera_id": "b0565251-dcf9-44d6-92b7-a56394c6780c",
+   "motivo": "La página de la FCM (fcm.unr.edu.ar/fonoaudiologia-informacion/) es una ficha por materia, no el plan: trae solo 1.º año completo, parte del 2.º y 3.º año (26 encabezados «N.N - Nombre», sin orden de cursada ni año en el 2.º y 3.º) y mezcla docentes y horarios. Los planes 2017 y 2024 son PDF en Google Drive (enlaces «Descargar») que el visitante no lee; el plan 2024 (5 años, 2882 h) tampoco está en la página, solo su descripción. Sin el listado completo y comprobable no se carga. Bitácora 495.",
+   "documentos": [
+     "https://fcm.unr.edu.ar/fonoaudiologia-informacion/",
+     "https://fcm.unr.edu.ar/fonoaudiologia-plan-2024/"
+   ],
+   "revisado": "2026-11-02"
+ },
+  {
+    "universidad": "UNR",
+    "carrera": "Licenciatura en Gestión Universitaria",
+    "carrera_id": "1d441a85-bd28-4548-ae07-241a6161c43b",
+    "motivo": "Plan vigente: RES CS 398/2026 (30/07/2026), Anexo Único en el PDF de la Facultad (fcpolit.unr.edu.ar/wp-content/uploads/2026/08/LGU-Plan-de-estudio-RES.CS-398-2026.pdf): 32 asignaturas en 4 años (2100 h). La página de la carrera (fcpolit.unr.edu.ar/escuelacienciapolitica/lgu/) las trae en tablas por año: se leen 30 nombres; las 2 electivas («Electiva I» y «Electiva II») son slots sin nombre, como en UNM Ingeniería Electrónica. El lector `plan_tablas_por_anio` da 0 en esa página (`_plan_tablas_por_anio` da 30). La base tiene la carrera con 5 años y el plan dice 4: revisar duración antes de cargar. Bitácora 496.",
+    "documentos": [
+      "https://fcpolit.unr.edu.ar/escuelacienciapolitica/lgu/",
+      "https://fcpolit.unr.edu.ar/wp-content/uploads/2026/08/LGU-Plan-de-estudio-RES.CS-398-2026.pdf"
+    ],
+    "revisado": "2026-11-02"
+  },
+  {
+    "universidad": "UNAJ",
+    "carrera": "Licenciatura en Obstetricia",
+    "carrera_id": "3b907baf-0b07-4f3c-a033-f54087bb2c32",
+    "motivo": "Plan vigente RES CS 87/22 (Exp. 1302-22), 5 años. El anexo trae las asignaturas por año en tablas, pero el año 5 tiene una materia electiva sin nombre y la Práctica Final Obligatoria (960 h) como renglón aparte. Las demás asignaturas se leen, pero con una electiva sin nombre el plan no está completo: no se carga (mismo criterio que UNM Ingeniería Electrónica). Bitácora 498.",
+    "documentos": [
+      "https://www.unaj.edu.ar/wp-content/uploads/2024/02/Resolucion-CS-N°-87-22-Exp.-N°-1302-22-Lic-en-Obstetricia.pdf"
+    ],
+    "revisado": "2026-11-02"
+  },
+  {
+    "universidad": "UNAJ",
+    "carrera": "Licenciatura en Administración Agraria",
+    "carrera_id": "3c881953-910f-443c-bb27-443ad2cb56e5",
+    "motivo": "El PDF es el plan de la modalidad a distancia (RES CS 171/22, 4 años). En el anexo la extracción mezcla las columnas (nombres partidos entre renglones: «sistemas de produccion agropecuaria», «tributos agrarios y agroindustriales»), el renglón 31 no tiene nombre y la base dice 4,5 años. No se carga. Bitácora 498.",
+    "documentos": [
+      "https://www.unaj.edu.ar/wp-content/uploads/2023/05/Res-CS-N°-171-22-Plan-Lic-Adm-Agraria-a-distancia-.pdf"
+    ],
+    "revisado": "2026-11-02"
+  },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Análisis Económico Forense",
+   "carrera_id": "f87e3b9d-48fb-4cee-93e7-4ac9f38e0813",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-analisis-economico-forense-2/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Culturas Queer",
+   "carrera_id": "e6514df0-080f-4efa-a56f-a7423c8fbcc4",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-culturas-queer/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Dirección Estratégica de Pequeñas y Medianas Empresas Industriales",
+   "carrera_id": "a07a3d0d-69f9-4c44-b709-3d83ea388fca",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-direccion-estrategica-de-pequenas-y-medianas-empresas-industriales-2/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Economía Social, Solidaria, Popular y Comunitaria",
+   "carrera_id": "dbe9e418-743f-4abf-8d91-6fa5f9dbe144",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-economia-social-solidaria-popular-y-comunitaria/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Gestión Fiscal Subnacional",
+   "carrera_id": "b8857a63-aaa7-4a5c-a9d4-50861f17fa31",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-gestion-fiscal-subnacional/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Gestión Operativa de Pequeñas y Medianas Empresas Industriales",
+   "carrera_id": "25b9a79d-9d06-4bd9-aa75-c4b7cbe43b36",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-gestion-operativa-de-pequenas-y-medianas-empresas-industriales-2/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Gestión de Puertos y Vías Navegables",
+   "carrera_id": "85927e39-46e2-4398-8b74-d09ddcd5d982",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-gestion-de-puertos-y-vias-navegables/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Gestión de la Innovación y la Vinculación Tecnológica",
+   "carrera_id": "90a161fe-5639-4c16-a91f-8ba6a4d4a6c4",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-gestion-de-la-innovacion-y-la-vinculacion-tecnologica/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Gestión del Desarrollo Regional",
+   "carrera_id": "9b32c424-c69c-4db7-ba90-5efacf4462e0",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-gestion-del-desarrollo-regional/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Nutrición y Servicios de Alimentación",
+   "carrera_id": "aeb510d7-9790-46e2-8394-9528f0a38716",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-nutricion-y-servicios-de-alimentacion/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Problemáticas Ambientales y de la Salud",
+   "carrera_id": "2c962bf0-2eb3-4b9b-9629-1faafff08b81",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-problematicas-ambientales-y-de-la-salud/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Prácticas Alfabetizadoras en Contextos no Formales",
+   "carrera_id": "67f540a6-50bf-4279-baaf-c9dd6a73b832",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-practicas-alfabetizadoras-en-contextos-no-formales/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Prácticas Cartográficas en América Latina",
+   "carrera_id": "84012b96-1300-40ec-841c-4d1798c7fd2f",
+   "motivo": "Diplomatura de pregrado: su página no publica plan de estudios (sondeo: sin_plan_publicado). La página del ciclo de complementación tampoco lo trae.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-practicas-cartograficas-en-america-latina/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Gestión de Entidades Deportivas",
+   "carrera_id": "74773198-6397-4a2a-b97c-0f9f72b43142",
+   "motivo": "Diplomatura de 5 meses (150 h): la página publica duración y carga horaria, sin materias por año. Su enlace de plan apunta al ciclo de complementación, que no trae el plan.",
+   "documentos": [
+     "https://unr.edu.ar/agenda/diplomatura-de-pregrado-en-gestion-de-entidades-deportivas/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Diplomatura de Pregrado en Gestión de Seguros",
+   "carrera_id": "e8c5748c-8747-4699-ab74-77998fb8e6d7",
+   "motivo": "Diplomatura: la página trae modalidad y un enlace «PROGRAMA» de contenidos, sin materias por año. Ese enlace no se leyó.",
+   "documentos": [
+     "https://unr.edu.ar/diplomatura-de-pregrado-en-gestion-de-seguros/"
+   ],
+   "revisado": "2026-11-02"
+ },
+ {
+   "universidad": "UNR",
+   "carrera": "Tecnicatura en Tecnología Alimentaria en Baigorria",
+   "carrera_id": "604c5e34-1ea1-4fe1-857d-aac94f3c1bb9",
+   "motivo": "No es educación superior: sede Baigorria del Politécnico (nivel secundario). La fila salió de una noticia (bitácora 45).",
+   "documentos": [
+     "https://unr.edu.ar/tecnicatura-en-tecnologia-alimentaria-en-granadero-baigorria/"
+   ],
+   "revisado": "2026-11-02"
+ },
+  {
+    "universidad": "UNDAV",
+    "carrera": "Arquitectura",
+    "carrera_id": "6d6612a6-1e34-44a6-a14a-a30aea53f2b9",
+    "motivo": "Plan en el PDF 26030 (sin resolución ni año a la vista). El PDF dice 5 años y medio y la base dice 6. El 7.º cuatrimestre está escrito «CUTRIMESTRE» y el lector lo deja en el año 3 (debería ser el 4). El texto repite «Taller de Proyecto Arquitectónico VI» (renglones 32 y 37) y «Práctica Profesional Supervisada I» (49 y 56), y tiene «Práctica de Obra Ii». Sin cargar hasta saber el año del plan y la duración.",
+    "documentos": [
+      "http://undav.edu.ar/general/recursos/adjuntos/26030.pdf"
+    ],
+    "revisado": "2026-11-02"
+  },
+  {
+    "universidad": "UNDAV",
+    "carrera": "Ingeniería en Informática",
+    "carrera_id": "3e34a91e-799d-4c15-a6f9-79ddace68164",
+    "motivo": "Plan en el PDF 14396 (5 años, coincide con la base). Tres orientaciones (Sistemas de Información y Gestión Empresarial, Producción y Automatización Industrial, Sistemas Distribuidos) con materias en común y módulos por cuatrimestre (7.º a 10.º) con códigos y porcentajes TA/TB/C; el año de cada materia del ciclo superior depende de la orientación. No se puede cargar un plan único sin mezclar orientaciones: no se carga.",
+    "documentos": [
+      "http://undav.edu.ar/general/recursos/adjuntos/14396.pdf"
+    ],
+    "revisado": "2026-11-02"
+  },
+  {
+    "universidad": "UNDAV",
+    "carrera": "Abogacía",
+    "carrera_id": "aa38273b-1781-46f3-8ae1-098af58522b1",
+    "motivo": "El PDF 31115 es el Plan de Transición (Res. CS 308/2021) con la matriz de equivalencias, no el plan de estudios: el plan 2021 (Res. CS 128/2021) no está en ese documento. No se carga; hay que ubicar la Res. CS 128/2021 en la página de la carrera.",
+    "documentos": [
+      "http://undav.edu.ar/general/recursos/adjuntos/31115.pdf"
+    ],
+    "revisado": "2026-11-02"
+  },
+  {
+    "universidad": "UNDAV",
+    "carrera": "Ingeniería en Materiales",
+    "carrera_id": "f6d3702a-3f76-4bbb-ba28-338fc78ead66",
+    "motivo": "Plan en el PDF 41248 (Res. CS 13/2023, Anexo I y II, por año y cuatrimestre). El PDF dice 5 años y la base dice 6: no se carga hasta saber cuál es la duración vigente. La resolución también deja sin efecto la Res. CS 672/2022 y corrige la carga horaria de dos materias del 1.er año.",
+    "documentos": [
+      "http://undav.edu.ar/general/recursos/adjuntos/41248.pdf"
+    ],
+    "revisado": "2026-11-02"
+  },
+  {
+    "universidad": "UNRC",
+    "carrera": "Medicina Veterinaria",
+    "carrera_id": "7bb5ff27-bc7a-415e-866b-e0f7a29f02c9",
+    "motivo": "Listado SIAL del plan 1998 V5 (Vigente, 11 cuatrimestres = 5,5 años) con correlativas, 754 filas de código: el núcleo obligatorio y, después, bloques de optativas y orientaciones (Producción Animal, Salud Pública, etc.). La base dice 5 años y 0 materias. No se carga: falta decidir la duración (5 o 5,5) y no hay lector para este listado; el núcleo no se separa limpio de los bloques de orientación.",
+    "documentos": [
+      "https://www.ayv.unrc.edu.ar/wp-content/uploads/2022/09/Plan-de-estudio-MED.-VET.-con-correlativas.pdf"
+    ],
+    "revisado": "2026-11-02"
+  },
+  {
+    "universidad": "UNRC",
+    "carrera": "Ingeniería Agronómica",
+    "carrera_id": "ad1422ff-f850-4dae-9fb3-dcb44f44bb46",
+    "motivo": "La página tiene tres documentos del plan: el plan 1998 V3 (folleto de 2022), la transición del plan 1998 V3 al plan 2026 (Res. CD 018/25) y el plan nuevo aprobado (RCS 448/24 y RCD 385/24, subido en 2026/09) con una propuesta de equivalencias (Res. CD 193/26). No se sabe cuál aplica a la cohorte que la base guarda; no se carga hasta confirmarlo. La base dice 5 años.",
+    "documentos": [
+      "https://www.ayv.unrc.edu.ar/wp-content/uploads/2022/08/Plan-de-Estudio-Ingenieria-Agonomica.pdf",
+      "https://www.ayv.unrc.edu.ar/wp-content/uploads/2026/02/Res.-CD.-018-25-Transicion-plan-de-estudio-1998-V3-al-nuevo-plan.pdf",
+      "https://www.ayv.unrc.edu.ar/wp-content/uploads/2026/09/RCS-N°-448-24-y-RCD-N°-385-24-Plan-Nuevo-de-Ing.-Agronomia.pdf"
+    ],
+    "revisado": "2026-11-02"
+  },
+  {
+    "universidad": "UCASAL",
+    "carrera": "Profesorado de Educación Física",
+    "carrera_id": "2e7051e0-7e27-40e3-9c23-ca3131c839a2",
+    "motivo": "El enlace \"PLAN DE ESTUDIO\" de la página (31-1-plan.pdf) responde 404 hoy. La copia en caché (27/09) se leyó con nombres completos y 42 materias, pero el registro del 24/10 describe el mismo enlace con nombres cortados a 20 letras: no se sabe qué versión es la vigente. Se cargó y se deshizo el 04/11 (42 materias borradas de la base del scraper). No se carga hasta bajar el documento vigente y cotejarlo.",
+    "documentos": [
+      "https://ucasal.edu.ar/postulantes/pdf/31-1-plan.pdf"
+    ],
+    "revisado": "2026-11-04"
+  },
+  {
+    "universidad": "UCASAL",
+    "carrera": "Profesorado de Inglés",
+    "carrera_id": null,
+    "motivo": "El folleto dice \"PLAN 2003\" en su encabezado (la página lo enlaza como plan vigente) e imprime \"LEGISLACIÒN\" con acento grave: el lector lo rechaza entero. Mismo documento que \"Profesorado en Inglés\": no se carga.",
+    "documentos": [
+      "https://www.ucasal.edu.ar/wp-content/uploads/2025/12/Plan-Artes-y-Ciencias-profesorado-ingles.pdf"
+    ],
+    "revisado": "2026-11-04"
+  },
+  {
+    "universidad": "UCASAL",
+    "carrera": "Profesorado de Psicología",
+    "carrera_id": null,
+    "motivo": "Folleto escaneado: el OCR (tesseract) no lee los rótulos \"3° AÑO\" y \"4° AÑO\" (blanco sobre rojo) y deforma nombres (\"PsicoLOGÍA\", \"PRÁCTICA lil\"); sin los años no se carga. Mismo documento que \"Profesorado en Psicología\".",
+    "documentos": [
+      "https://www.ucasal.edu.ar/wp-content/uploads/2026/03/Plan-Artes-y-Ciencias-Prof-Psicologia-presencial-1.pdf"
+    ],
+    "revisado": "2026-11-04"
+  },
+  {
+    "universidad": "UCASAL",
+    "carrera": "Profesorado Universitario de Educación Primaria",
+    "carrera_id": null,
+    "motivo": "PDF escaneado del Departamento de Alumnos: corta cada nombre (\"DID. CS. NAT.I\", \"TALL.ED.ARTÍSTICA I\"). No se carga. Mismo documento que \"Profesorado Universitario en Educación Primaria\".",
+    "documentos": [
+      "https://www.ucasal.edu.ar/wp-content/uploads/2023/09/Plan-2021.pdf"
+    ],
+    "revisado": "2026-11-04"
+  },
+  {
+    "universidad": "UNRaf",
+    "carrera": "Licenciatura en Medios Audiovisuales y Digitales",
+    "carrera_id": null,
+    "motivo": "Plan por cuatrimestre con seis electivas sin nombre («Electiva 1» a «Electiva 6», cuatrimestres 3 a 7). El lector no lo toma entero y no hay nombre que comprobar. La página dice 4 años y no publica otro plan.",
+    "documentos": [
+      "https://unraf.edu.ar/que-estudio/licenciaturas-e-ingenieria?view=article&id=2861:carrera-8&catid=155"
+    ],
+    "revisado": "2026-11-04"
+  },
+  {
+    "universidad": "UNRaf",
+    "carrera": "Licenciatura en Relaciones del Trabajo",
+    "carrera_id": null,
+    "motivo": "Plan por cuatrimestre con electivas sin nombre («Electiva 1», «Electiva 2», «Electiva 3», cuatrimestres 2 y 4). El lector no lo toma entero. La página dice 4 años.",
+    "documentos": [
+      "https://unraf.edu.ar/que-estudio/licenciaturas-e-ingenieria?view=article&id=2868:licenciatura-en-relaciones-del-trabajo-2&catid=155"
+    ],
+    "revisado": "2026-11-04"
+  },
+  {
+    "universidad": "UNRaf",
+    "carrera": "Licenciatura en Industrias Creativas",
+    "carrera_id": null,
+    "motivo": "Plan por cuatrimestre con una «Unidad curricular electiva I» sin nombre (séptimo cuatrimestre). El lector no lo toma entero. La página dice 4 años.",
+    "documentos": [
+      "https://unraf.edu.ar/que-estudio/licenciaturas-e-ingenieria?view=article&id=2870:licenciatura-en-industrias-creativas-2&catid=156"
+    ],
+    "revisado": "2026-11-04"
+  },
+  {
+    "universidad": "UNRaf",
+    "carrera": "Tecnicatura Universitaria en Entrenamiento Deportivo",
+    "carrera_id": null,
+    "motivo": "Plan por cuatrimestre con dos «Unidad curricular electiva» sin nombre (cuarto cuatrimestre). El lector no lo toma entero. La página dice 2 años, como la base.",
+    "documentos": [
+      "https://unraf.edu.ar/que-estudio/tecnicaturas?view=article&id=2877:carrera-12&catid=163"
+    ],
+    "revisado": "2026-11-04"
+  },
+  {
+    "universidad": "UNRaf",
+    "carrera": "Tecnicatura Universitario/a en Industria y Tecnología de la Maquinaria Agrícola",
+    "carrera_id": null,
+    "motivo": "La página da el plan por ciclos (formación general de 195 h y formación específica de 1740 h), con las materias en lista sin cuatrimestre ni año. No hay orden por año que comprobar. La base dice 3 años.",
+    "documentos": [
+      "https://unraf.edu.ar/que-estudio/tecnicaturas?view=article&id=3117:maq&catid=163"
+    ],
+    "revisado": "2026-11-04"
+  },
+{
+ "universidad": "UCP",
+ "carrera": "Abogacía",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/abogacia/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Analista Universitario Contable",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/analista-universitario-contable/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Analista Universitario en Administración de Empresas",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/analista-universitario-en-administracion-de-empresas/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Analista Universitario en Alimentos",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/analista-universitario-en-alimentos/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Analista Universitario en Comercio Internacional",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/analista-universitario-en-comercio-internacional/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Analista Universitario en Sistemas de Información",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/analista-universitario-en-sistemas-de-informacion/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Arquitectura",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/arquitectura/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Auxiliar de Farmacia",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/auxiliar-de-farmacia/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Contador Público",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/contador-publico/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Ingeniería en Alimentos",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/ingenieria-en-alimentos/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Ingeniería en Sistemas de Información",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/ingenieria-en-sistemas-de-informacion/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Licenciatura en Administración de Empresas",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/licenciatura-en-administracion-de-empresas/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Licenciatura en Comercio Internacional",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/licenciatura-en-comercio-internacional/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Licenciatura en Criminalística",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/licenciatura-en-criminalistica/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Licenciatura en Diseño Gráfico y Multimedia",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/licenciatura-en-diseno-grafico-y-multimedia/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Licenciatura en Diseño de Indumentaria y Textil",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/licenciatura-en-diseno-de-indumentaria-y-textil/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Licenciatura en Diseño de Muebles e Interiores",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/licenciatura-en-diseno-de-muebles-e-interiores/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Licenciatura en Farmacia",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/licenciatura-en-farmacia/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Licenciatura en Fonoaudiología",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/licenciatura-en-fonoaudiologia/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Licenciatura en Nutrición",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/licenciatura-en-nutricion/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Licenciatura en Psicología",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/licenciatura-en-psicologia/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Licenciatura en Psicopedagogía",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/licenciatura-en-psicopedagogia/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Licenciatura en Publicidad",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/licenciatura-en-publicidad/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Licenciatura en Sistemas",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/licenciatura-en-sistemas-de-informacion/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Procurador",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/procurador/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Tecnicatura Universitaria en Acompañamiento Terapéutico",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/tecnicatura-universitaria-en-acompanamiento-terapeutico/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Tecnicatura en Diseño de Muebles e Interiores",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/tecnicutura-en-diseno-de-muebles-e-interiores/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Técnico Universitario en Diseño y Animación Digital",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/tecnico-universitario-en-diseno-y-animacion-digital/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Técnico Universitario en Diseño y Programación de Videojuegos",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/tecnico-universitario-en-diseno-y-programacion-de-videojuegos/"
+ ],
+ "revisado": "2026-11-04"
+},
+{
+ "universidad": "UCP",
+ "carrera": "Técnico Universitario en Sistemas de Información",
+ "carrera_id": null,
+ "motivo": "El sitio de la oferta no publica plan de estudios ni documento con materias (sondeo de la página; comprobado el 2026-11-04 en la página de la carrera).",
+ "documentos": [
+  "https://www.ucp.edu.ar/carreras/tecnico-universitario-en-sistemas-de-informacion/"
+ ],
+ "revisado": "2026-11-04"
+},
+    {
+        "universidad": "UDE",
+        "carrera": "Licenciatura en Gestión Educativa",
+        "carrera_id": "f3c53bbe-a8ff-4dc5-80b0-230a985a757e",
+        "motivo": "El plan (2 años, 1.º y 2.º cuatrimestre por año, PDF de 2023) lo lee el lector pero parte nombres en la columna izquierda («Conducción y Gestión de las» / «Instituciones Educativas»; «Metodología de la Investigación» / «Educativa I»): no se carga.",
+        "documentos": [
+            "https://www.ude.edu.ar/wp-content/uploads/2023/05/Plan-de-estudios-Gestion-Educativa.pdf"
+        ],
+        "revisado": "2026-11-04"
+    },
+    {
+        "universidad": "UDE",
+        "carrera": "Martillero y Corredor Público",
+        "carrera_id": "861ad9f1-f540-4bae-bcc6-ab99c2427d22",
+        "motivo": "El plan dice «2 años» y tiene 25 materias en 4 cuatrimestres (leído y cotejado nombre por nombre); la base dice 2,5 años y el chequeo de plan completo lo rechaza por la duración. Falta decidir qué duración rige: no se carga.",
+        "documentos": [
+            "https://www.ude.edu.ar/wp-content/uploads/2024/09/Plan-de-estudio-Martillero-2-anos.pdf"
+        ],
+        "revisado": "2026-11-04"
+    },
+    {
+        "universidad": "UDE",
+        "carrera": "Tecnicatura Superior en Bibliotecología de Instituciones Escolares",
+        "carrera_id": "41bf6be3-9ae7-4a28-840b-3590b1e75125",
+        "motivo": "El plan (3 años, PDF de 2025) tiene nombres partidos en la columna izquierda («Historia de las Bibliotecas y Soportes de» / «Información»); el lector no devuelve materias para este plan: no se carga.",
+        "documentos": [
+            "https://www.ude.edu.ar/wp-content/uploads/2025/10/Tec.-Biblotecologia-Plan-de-estudios.pdf"
+        ],
+        "revisado": "2026-11-04"
+    },
+    {
+        "universidad": "UPE",
+        "carrera": "Tecnicatura Universitaria en Hotelería y Turismo",
+        "carrera_id": "142d3112-fae2-4f7e-9718-ccb9633c1f44",
+        "motivo": "La página de la carrera (lic-en-turismo) enlaza solo el plan de la Licenciatura en Turismo, no el de la tecnicatura: no se carga.",
+        "documentos": [
+            "https://web.upe.edu.ar/wp-content/uploads/2026/07/Plan-de-Estudio-Licenciatura-en-Turismo.pdf"
+        ],
+        "revisado": "2026-11-04"
+    },
+    {
+        "universidad": "UPE",
+        "carrera": "Tecnicatura Universitaria en Guía de Turismo",
+        "carrera_id": "15359367-792b-4303-97e9-79dc5c563504",
+        "motivo": "La página de la carrera (lic-en-turismo) enlaza solo el plan de la Licenciatura en Turismo, no el de la tecnicatura: no se carga.",
+        "documentos": [
+            "https://web.upe.edu.ar/wp-content/uploads/2026/07/Plan-de-Estudio-Licenciatura-en-Turismo.pdf"
+        ],
+        "revisado": "2026-11-04"
+    },
+    {
+        "universidad": "UPE",
+        "carrera": "Tecnicatura Universitaria en Comercio Internacional y Despacho Aduanero",
+        "carrera_id": "8a6791fe-d35c-454a-96c5-e9b4e73fede8",
+        "motivo": "La página de la carrera (lic-en-comercio-internacional) enlaza solo el plan de la Licenciatura en Comercio Internacional, no el de la tecnicatura: no se carga.",
+        "documentos": [
+            "https://web.upe.edu.ar/wp-content/uploads/2026/07/Plan-Estudio-Licenciatura-Comercio-Internacional.pdf"
+        ],
+        "revisado": "2026-11-04"
+    },
+    {
+        "universidad": "UPE",
+        "carrera": "Tecnicatura Universitaria en Higiene y Seguridad",
+        "carrera_id": "972eed72-843d-4791-bbae-c2559da9da97",
+        "motivo": "La página de la carrera (lic-en-seguridad-e-higiene) enlaza solo el plan de la Licenciatura en Higiene y Seguridad, no el de la tecnicatura: no se carga.",
+        "documentos": [
+            "https://web.upe.edu.ar/wp-content/uploads/2026/07/Plan-de-Estudio-Licenciatura-Higiene-y-Seguridad.pdf"
+        ],
+        "revisado": "2026-11-04"
+    },
+    {
+        "universidad": "UPE",
+        "carrera": "Tecnicatura Universitaria en Logística",
+        "carrera_id": "f449c586-2510-453a-a7d5-9551712058ef",
+        "motivo": "La página de la carrera (lic-en-logistica) enlaza solo el plan de la Licenciatura en Logística (ciclo complementario de 2 años), no el de la tecnicatura: no se carga.",
+        "documentos": [
+            "https://web.upe.edu.ar/wp-content/uploads/2026/07/Plan-Estudio-Licenciatura-Logistica.pdf"
+        ],
+        "revisado": "2026-11-04"
+    },
+    {
+        "universidad": "UNPAZ",
+        "carrera": "Licenciatura en Administración",
+        "carrera_id": "00bba33b-c86e-43c4-b19c-7674753c3599",
+        "motivo": "El quinto año trae varias orientaciones (Administración Pública y otras) como tablas paralelas con los mismos años: ciclos y orientaciones juntos, el lector no los separa. No se carga.",
+        "documentos": [
+            "http://www.unpaz.edu.ar/sites/default/files/inline-files/2021-11-23%20Planesdeestudioa4Lic%20en%20Administraci%C3%B3n.pdf"
+        ],
+        "revisado": "2026-11-04"
+    },
+ {
+  "universidad": "UNDelta",
+  "carrera": "Tecnicatura Universitaria en Desastres y Emergencias Sanitarias",
+  "carrera_id": "c158a92a-499d-4ef2-9f3e-1d8cd41844ab",
+  "motivo": "El PDF oficial del plan (undelta.edu.ar, 6 páginas) tiene texto en los datos generales, objetivos y perfil, pero la sección 6 'Estructura Curricular' (con las materias por año) es una imagen sin texto; el código no puede comprobar los nombres de las materias contra el documento. Pendiente hasta que la UNDelta publique la estructura en texto.",
+  "documentos": [
+   "https://undelta.edu.ar/wp-content/uploads/plan-desastres-emergencias-sanitarias.pdf"
+  ],
+  "revisado": "2026-10-30"
+ },
+ {
+  "universidad": "UNDelta",
+  "carrera": "Licenciatura en Agua",
+  "carrera_id": "0f31637e-d67a-4d59-9f5c-4eb7e671e7d9",
+  "motivo": "La página de carreras (undelta.edu.ar/carreras/) enlaza un solo plan, el de la Tecnicatura Universitaria en Desastres y Emergencias Sanitarias (plan-desastres-emergencias-sanitarias.pdf), que no es el de esta carrera: no se carga.",
+  "documentos": [
+   "https://undelta.edu.ar/wp-content/uploads/plan-desastres-emergencias-sanitarias.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNDelta",
+  "carrera": "Licenciatura en Gestión Ambiental",
+  "carrera_id": "90319358-1482-41a4-84a5-3000d0135e0b",
+  "motivo": "La página de carreras (undelta.edu.ar/carreras/) enlaza un solo plan, el de la Tecnicatura Universitaria en Desastres y Emergencias Sanitarias (plan-desastres-emergencias-sanitarias.pdf), que no es el de esta carrera: no se carga.",
+  "documentos": [
+   "https://undelta.edu.ar/wp-content/uploads/plan-desastres-emergencias-sanitarias.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNDelta",
+  "carrera": "Licenciatura en Producción y Gestión de Medios",
+  "carrera_id": "35998336-8332-4a14-adaf-44954ca5cf55",
+  "motivo": "La página de carreras (undelta.edu.ar/carreras/) enlaza un solo plan, el de la Tecnicatura Universitaria en Desastres y Emergencias Sanitarias (plan-desastres-emergencias-sanitarias.pdf), que no es el de esta carrera: no se carga.",
+  "documentos": [
+   "https://undelta.edu.ar/wp-content/uploads/plan-desastres-emergencias-sanitarias.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNDelta",
+  "carrera": "Tecnicatura Universitaria en Ciencias de la Actividad Física y Bienestar",
+  "carrera_id": "ae7a5bd5-489c-42c8-8a43-8311e329c7cb",
+  "motivo": "La página de carreras (undelta.edu.ar/carreras/) enlaza un solo plan, el de la Tecnicatura Universitaria en Desastres y Emergencias Sanitarias (plan-desastres-emergencias-sanitarias.pdf), que no es el de esta carrera: no se carga.",
+  "documentos": [
+   "https://undelta.edu.ar/wp-content/uploads/plan-desastres-emergencias-sanitarias.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNDelta",
+  "carrera": "Tecnicatura Universitaria en Gestión del Agua",
+  "carrera_id": "12b16b1e-8cab-467e-aea9-f9715ac26ca0",
+  "motivo": "La página de carreras (undelta.edu.ar/carreras/) enlaza un solo plan, el de la Tecnicatura Universitaria en Desastres y Emergencias Sanitarias (plan-desastres-emergencias-sanitarias.pdf), que no es el de esta carrera: no se carga.",
+  "documentos": [
+   "https://undelta.edu.ar/wp-content/uploads/plan-desastres-emergencias-sanitarias.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNDelta",
+  "carrera": "Tecnicatura Universitaria en Negocios Digitales",
+  "carrera_id": "28e7337a-636c-40f6-9201-56d50ea16465",
+  "motivo": "La página de carreras (undelta.edu.ar/carreras/) enlaza un solo plan, el de la Tecnicatura Universitaria en Desastres y Emergencias Sanitarias (plan-desastres-emergencias-sanitarias.pdf), que no es el de esta carrera: no se carga.",
+  "documentos": [
+   "https://undelta.edu.ar/wp-content/uploads/plan-desastres-emergencias-sanitarias.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNDelta",
+  "carrera": "Tecnicatura Universitaria en Relaciones Internacionales",
+  "carrera_id": "68b0b39f-ad87-4c94-9ba1-6ad1febff26b",
+  "motivo": "La página de carreras (undelta.edu.ar/carreras/) enlaza un solo plan, el de la Tecnicatura Universitaria en Desastres y Emergencias Sanitarias (plan-desastres-emergencias-sanitarias.pdf), que no es el de esta carrera: no se carga.",
+  "documentos": [
+   "https://undelta.edu.ar/wp-content/uploads/plan-desastres-emergencias-sanitarias.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Licenciatura en Ciencias Biológicas",
+  "carrera_id": "ad1ecf04-725d-474c-8053-8ece20a04f8d",
+  "motivo": "El único plan publicado es un PDF escaneado (Disp. SA 1395-17); solo entra por planes_manuales con chequeo literal contra el documento.",
+  "documentos": [
+   "https://www.planesdeestudio.unlu.edu.ar/sites/www.planesdeestudio.unlu.edu.ar/files/site/18-SCAN/Disp%20SA%201395-17.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Licenciatura en Gestión Universitaria",
+  "carrera_id": "2e991cf8-a7cc-4dc5-9743-e6d3db27ffd1",
+  "motivo": "La página de la carrera no publica el plan de estudios (sin documento).",
+  "documentos": [
+   "https://www.unlu.edu.ar/carg-gestionuniv.html"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNLu",
+  "carrera": "Profesorado de Ciencias de la Educación",
+  "carrera_id": "07c8b516-55ea-4559-aaae-13dbacbb7990",
+  "motivo": "El PDF numera por cuatrimestre (I–X) y trae después las tres orientaciones (Planeamiento, Tecnología Educativa, Educación de Adultos) como tramos alternativos; el lector las junta en el último año (17 materias en el 5.º), mezclando ciclo común y orientaciones. No se carga hasta tener un lector que separe las orientaciones.",
+  "documentos": [
+   "https://www.unlu.edu.ar/doc/carg-prof-educacion.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNM",
+  "carrera": "Profesorado Universitario para la Educación Secundaria y Superior",
+  "carrera_id": "d4fd8077-8ec1-41f2-8f33-52ab371203ae",
+  "motivo": "Plan de estudios de junio de 2026 (PDF con texto): las materias salen por cuatrimestre, pero el 4.º cuatrimestre trae «Unidad Curricular Electiva (base cerrada)» sin nombre y los nombres largos están partidos en varias líneas del documento. Un lector que tome la electiva como materia inventaría un nombre: no se carga.",
+  "documentos": [
+   "https://www.unm.edu.ar/wp-content/uploads/2026/06/Plan-de-estudios-modificado-NUEVA-CARRERA.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNM",
+  "carrera": "Tecnicatura Universitaria en Electrónica",
+  "carrera_id": "b28c7ba4-3adb-4279-a7ae-7d197fdf6398",
+  "motivo": "La página enlaza solo el PDF de la Ingeniería en Electrónica (2017, tres orientaciones), no el plan de la tecnicatura. Sin plan propio publicado: no se carga.",
+  "documentos": [
+   "https://www.unm.edu.ar/files/INGENIERIA_EN_ELECTRONICA_UNM_2017_3_orientaciones_versin_difusin_20240404.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNM",
+  "carrera": "Tecnicatura Universitaria en Planificación y Confección de Indumentaria",
+  "carrera_id": "1938c6f4-681e-4000-90a9-9b62591624db",
+  "motivo": "La página de la carrera (expocarreras) no publica el plan de estudios (sondeo: sin_plan_publicado).",
+  "documentos": [
+   "http://expocarreras.unm.edu.ar/expocarreras/inicio-del-recorrido/carreras-2/tecnicatura-universitaria-en-planificacion-y-confeccion-de-indumentaria"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+   "universidad": "CEMIC",
+   "carrera": "Licenciatura en Tecnología de Datos con Orientación en Salud Digital",
+   "carrera_id": "04a1cab3-b709-4e07-9c0e-08b69c787034",
+   "motivo": "El único documento que enlaza la página (sondeo: pdf_con_texto) es el plan de Citotecnología, no el de esta licenciatura; planes_documentos CEMIC da 0 planes. Sin plan propio publicado: no se carga.",
+   "documentos": [
+     "https://www.cemic.edu.ar/archivos/IUC/Carreras/Planes%20de%20estudio%20-%20Pregrado%20y%20Grado/Plan%20de%20estudios_Citotecnologia.pdf"
+   ],
+   "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNER",
+  "carrera": "Ingeniería en Transporte",
+  "carrera_id": "485195a3-5751-4679-b846-553dcd9e52be",
+  "motivo": "La página (sondeo: plan_en_pagina) enlaza dos planes, 2025 (Res. CS 6/25) y 2015 (Res. CS 273/15), y lista un solo juego de materias sin decir de cuál es; «Operativa I» queda suelto tras Transporte Aéreo (renglón cortado) y las optativas II y III no tienen nombre. planes_documentos UNER da 0 planes. No se carga.",
+  "documentos": [
+   "https://digesto.uner.edu.ar/documento.frame.php?cod=168544"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNSJ",
+  "carrera": "Arquitectura",
+  "motivo": "La página de la FAUD (sondeo: plan_en_pagina) lista por año las cátedras del semestre con docentes, talleres paralelos de la misma materia (Taller I A / I B, Taller Vertical) y horas, no el plan de estudios; el plan 2025 está en un Drive, que no se lee. planes_documentos UNSJ da 0 planes. No se carga.",
+  "documentos": [
+   "https://faud.unsj.edu.ar/formacion/arquitectura/"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNSJ",
+  "carrera": "Licenciatura en Diseño Gráfico",
+  "motivo": "La página de la FAUD (sondeo: plan_en_pagina) lista por año las cátedras del semestre con docentes, talleres paralelos de la misma materia (Taller I A / I B, Taller Vertical) y horas, no el plan de estudios; el plan 2025 está en un Drive, que no se lee. planes_documentos UNSJ da 0 planes. No se carga.",
+  "documentos": [
+   "https://faud.unsj.edu.ar/formacion/diseno-grafico/"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UNSJ",
+  "carrera": "Licenciatura en Diseño Industrial",
+  "motivo": "La página de la FAUD (sondeo: plan_en_pagina) lista por año las cátedras del semestre con docentes, talleres paralelos de la misma materia (Taller I A / I B, Taller Vertical) y horas, no el plan de estudios; el plan 2025 está en un Drive, que no se lee. planes_documentos UNSJ da 0 planes. No se carga.",
+  "documentos": [
+   "https://faud.unsj.edu.ar/formacion/diseno-industrial/"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UCH",
+  "carrera": "Abogacía",
+  "motivo": "Su PDF (sondeo: pdf_con_texto) es una tabla de texto sin líneas que `plan_uch` lee, pero el texto trae glifos no decodificados (\"Con�lictos\", \"so�tware\") en nombres de materias: no se pueden comprobar literalmente y el lector rechaza el plan entero. `planes_documentos UCH` da 0 planes. Pendiente de OCR con verificación visual. No se carga.",
+  "documentos": [
+   "https://www.uch.edu.ar/docs/Abogacia.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UCH",
+  "carrera": "Licenciatura en Administración de Empresas",
+  "motivo": "Su PDF (sondeo: pdf_con_texto) es una tabla de texto sin líneas que `plan_uch` lee, pero el texto trae glifos no decodificados (\"Con�lictos\", \"so�tware\") en nombres de materias: no se pueden comprobar literalmente y el lector rechaza el plan entero. `planes_documentos UCH` da 0 planes. Pendiente de OCR con verificación visual. No se carga.",
+  "documentos": [
+   "https://www.uch.edu.ar/docs/Administracion_empresas.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UCH",
+  "carrera": "Licenciatura en Comercio Internacional",
+  "motivo": "Su PDF (sondeo: pdf_con_texto) es una tabla de texto sin líneas que `plan_uch` lee, pero el texto trae glifos no decodificados (\"Con�lictos\", \"so�tware\") en nombres de materias: no se pueden comprobar literalmente y el lector rechaza el plan entero. `planes_documentos UCH` da 0 planes. Pendiente de OCR con verificación visual. No se carga.",
+  "documentos": [
+   "https://www.uch.edu.ar/docs/Comercio_internacional.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UCH",
+  "carrera": "Licenciatura en Relaciones Humanas",
+  "motivo": "Su PDF (sondeo: pdf_con_texto) es una tabla de texto sin líneas que `plan_uch` lee, pero el texto trae glifos no decodificados (\"Con�lictos\", \"so�tware\") en nombres de materias: no se pueden comprobar literalmente y el lector rechaza el plan entero. `planes_documentos UCH` da 0 planes. Pendiente de OCR con verificación visual. No se carga.",
+  "documentos": [
+   "https://www.uch.edu.ar/docs/Relaciones_humanas.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UCH",
+  "carrera": "Licenciatura en Relaciones Públicas",
+  "motivo": "Su PDF (sondeo: pdf_con_texto) es una tabla de texto sin líneas que `plan_uch` lee, pero el texto trae glifos no decodificados (\"Con�lictos\", \"so�tware\") en nombres de materias: no se pueden comprobar literalmente y el lector rechaza el plan entero. `planes_documentos UCH` da 0 planes. Pendiente de OCR con verificación visual. No se carga.",
+  "documentos": [
+   "https://www.uch.edu.ar/docs/Relaciones_publicas.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UCH",
+  "carrera": "Licenciatura en Sistemas",
+  "motivo": "Su PDF (sondeo: pdf_con_texto) es una tabla de texto sin líneas que `plan_uch` lee, pero el texto trae glifos no decodificados (\"Con�lictos\", \"so�tware\") en nombres de materias: no se pueden comprobar literalmente y el lector rechaza el plan entero. `planes_documentos UCH` da 0 planes. Pendiente de OCR con verificación visual. No se carga.",
+  "documentos": [
+   "https://www.uch.edu.ar/docs/Sistemas_de_Informacion.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UCH",
+  "carrera": "Profesorado Universitario de Educación Inicial",
+  "motivo": "Su PDF (sondeo: pdf_con_texto) es una tabla de texto sin líneas que `plan_uch` lee, pero el texto trae glifos no decodificados (\"Con�lictos\", \"so�tware\") en nombres de materias: no se pueden comprobar literalmente y el lector rechaza el plan entero. `planes_documentos UCH` da 0 planes. Pendiente de OCR con verificación visual. No se carga. El PDF enlazado es el de Educación Primaria (la página lista ambos profesorados) y tiene optativas en medio del plan.",
+  "documentos": [
+   "https://www.uch.edu.ar/docs/educacion_primaria.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UCH",
+  "carrera": "Profesorado Universitario de Educación Primaria",
+  "motivo": "Su PDF (sondeo: pdf_con_texto) es una tabla de texto sin líneas que `plan_uch` lee, pero el texto trae glifos no decodificados (\"Con�lictos\", \"so�tware\") en nombres de materias: no se pueden comprobar literalmente y el lector rechaza el plan entero. `planes_documentos UCH` da 0 planes. Pendiente de OCR con verificación visual. No se carga. Tiene optativas en medio del plan.",
+  "documentos": [
+   "https://www.uch.edu.ar/docs/educacion_primaria.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "UCH",
+  "carrera": "Corredor Público Inmobiliario y Martillero Público",
+  "motivo": "Su PDF (sondeo: pdf_con_texto) numera las materias de tercer año dos veces (21 a 31 y de nuevo 21 a 31, una por título): son dos planes en un documento y `plan_uch` rechaza la repetición. `planes_documentos UCH` da 0 planes. No se carga.",
+  "documentos": [
+   "https://www.uch.edu.ar/docs/Corredor_Publico_Martillero.pdf"
+  ],
+  "revisado": "2026-11-04"
+ },
+ {
+  "universidad": "Favaloro",
+  "carrera": "Bioquímica",
+  "motivo": "No hay página de la carrera: la oferta sale del buscador de cursos de la Escuela de Formación Técnica y Profesional (sondeo: plan_en_otra_pagina apunta al plan de Medicina) y `planes_documentos Favaloro` da 0 planes. Sin plan propio publicado; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Guía Universitario de Turismo",
+  "carrera_id": null,
+  "motivo": "La tabla del anexo de la Ord. 1062/06 tiene OCR dañado (materias 14 y 15 en blanco, «Tunsticos», «Turlstices»): los nombres no son comprobables; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Licenciatura en Ciencias Geológicas",
+  "carrera_id": null,
+  "motivo": "La página lista las materias pero numera dos veces la 17 (Idioma Inglés), salta la 33 y tiene cuatro «Optativa» sin nombre: no es el plan entero comprobable; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Licenciatura en Letras",
+  "carrera_id": null,
+  "motivo": "El PDF de la ordenanza tiene el anexo con OCR ilegible (nombres cortados o en blanco, columnas mezcladas): los nombres de materias no se pueden comprobar literalmente; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Profesorado en Letras",
+  "carrera_id": null,
+  "motivo": "El PDF de la ordenanza tiene el anexo con OCR ilegible (nombres cortados o en blanco, columnas mezcladas): los nombres de materias no se pueden comprobar literalmente; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Profesorado de Ciencias de la Educación",
+  "carrera_id": null,
+  "motivo": "La página de la carrera no publica el plan de estudios (sondeo: sin_plan_publicado); no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Profesorado de Filosofía",
+  "carrera_id": null,
+  "motivo": "El PDF de la ordenanza es un escaneo: las páginas del anexo no tienen texto legible, no se puede comprobar ninguna materia contra el documento; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Tecnicatura Universitaria en Administración de Sistemas y Software Libre",
+  "carrera_id": null,
+  "motivo": "El PDF de la ordenanza es un escaneo: las páginas del anexo no tienen texto legible, no se puede comprobar ninguna materia contra el documento; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Tecnicatura Universitaria en Desarrollo Web",
+  "carrera_id": null,
+  "motivo": "El PDF de la ordenanza es un escaneo: las páginas del anexo no tienen texto legible, no se puede comprobar ninguna materia contra el documento; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Tecnicatura en Plantas y Análisis de Menas",
+  "carrera_id": null,
+  "motivo": "El PDF de la ordenanza es un escaneo: las páginas del anexo no tienen texto legible, no se puede comprobar ninguna materia contra el documento; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Tecnicatura en Producción Pesquera y Maricultura",
+  "carrera_id": null,
+  "motivo": "El PDF de la ordenanza es un escaneo: las páginas del anexo no tienen texto legible, no se puede comprobar ninguna materia contra el documento; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNComa",
+  "carrera": "Técnico Universitario en Acuicultura",
+  "carrera_id": null,
+  "motivo": "El único documento enlazado es una ordenanza que solo modifica el plan anterior; el plan completo no está publicado; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UTN",
+   "carrera": "Tecnicatura Universitaria en Producción Textil",
+   "carrera_id": null,
+   "motivo": "El único plan enlazado es el de la «Tecnicatura Superior en Producción Textil» (Ordenanza 1315, tres años, 2102 h), otro título y otra duración que la carrera del catálogo (Tecnicatura Universitaria, 2 años); no se puede afirmar que sea su plan; no se carga.",
+   "documentos": [
+     "https://www.utn.edu.ar/images/oferta_academica/planes_estudio/Plan-Estudio-TS-en-Produccion-Textil.pdf"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UTN",
+   "carrera": "Ingeniería Eléctrica",
+   "carrera_id": null,
+   "motivo": "El único plan enlazado es un PDF de la Facultad Regional Concepción del Uruguay (plan 95) escaneado con OCR dañado: palabras pegadas («Algebray», «Fundamentosde»), mayúsculas dentro de palabras («FísiCa») y números romanos leídos como «11»; los nombres no se pueden comprobar literalmente; no se carga.",
+   "documentos": [
+     "https://www.frcon.utn.edu.ar/wp-content/uploads/2024/05/Plan-de-Estudios-Regimen-de-Correlatividades-Ing.-Electrica-Plan-95.pdf"
+   ],
+   "revisado": "2026-11-05"
+ },
+{
+ "universidad": "UTN",
+ "carrera": "Licenciatura en Organización Industrial",
+ "carrera_id": null,
+ "motivo": "El plan enlazado (Ordenanza CS 760) es una página escaneada con OCR dañado («Quimica», «6H5», «Hc», números de orden sueltos y filas partidas); los nombres no se pueden comprobar literalmente; no se carga.",
+ "documentos": [
+  "https://www.utn.edu.ar/images/oferta_academica/planes_estudio/Plan-de-Estudio-de-Licenciatura-en-Organizacion-Industrial.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UTN",
+ "carrera": "Tecnicatura Universitaria en Comercio Electrónico y Marketing Digital",
+ "carrera_id": null,
+ "motivo": "El PDF del plan (Ordenanza CS 1907) parte los nombres de las materias en hasta cuatro líneas dentro de la celda («Usabilidad, accesibilidad y tecnologías de apoyo», «Introducción al comercio electrónico»); el lector no puede unirlos sin adivinar; no se carga.",
+ "documentos": [
+  "https://www.utn.edu.ar/images/oferta_academica/planes_estudio/Plan-de-estudios-1907.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UTN",
+ "carrera": "Tecnicatura Universitaria en Acompañamiento Terapéutico",
+ "carrera_id": null,
+ "motivo": "El PDF del plan (Ordenanza CS 2033) parte los nombres en dos y tres líneas dentro de la celda («Contextualización del campo profesional del Acompañante Terapéutico.», «Modalidades de intervención en el Acompañamiento Terapéutico»); no se puede unir sin adivinar; no se carga.",
+ "documentos": [
+  "https://www.utn.edu.ar/images/oferta_academica/planes_estudio/Plan-de-estudios---Acompaamiento-Teraputico.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UTN",
+ "carrera": "Tecnicatura Universitaria en Gestión y Administración de Organizaciones Sindicales",
+ "carrera_id": null,
+ "motivo": "El PDF del plan (Ordenanza CS 1998) es una imagen sin texto (pdftotext no devuelve caracteres); no hay nombres que comprobar; no se carga.",
+ "documentos": [
+  "https://www.utn.edu.ar/images/oferta_academica/planes_estudio/Plan-TU-en-Gestin-y-Administracin-de-Organizaciones-Sindicales-1998.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UTN",
+ "carrera": "Tecnicatura Universitaria en Diseño Gráfico Digital",
+ "carrera_id": null,
+ "motivo": "El PDF del plan (Ordenanza CS 2145) es una imagen sin texto (pdftotext no devuelve caracteres); no hay nombres que comprobar; no se carga.",
+ "documentos": [
+  "https://www.utn.edu.ar/images/oferta_academica/planes_estudio/Plan-TU-en-Diseo-Grfico-Digital-EaD-2145.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UTN",
+ "carrera": "Tecnicatura Universitaria en Gestión de la Industria Automotriz",
+ "carrera_id": null,
+ "motivo": "El único plan enlazado es el de la «Tecnicatura Superior en Gestión de la Industria Automotriz» (Ordenanza CS 1306): otro título que la carrera del catálogo (Tecnicatura Universitaria); no se puede afirmar que sea su plan; no se carga.",
+ "documentos": [
+  "https://www.utn.edu.ar/images/oferta_academica/planes_estudio/Plan-Estudio-TS-en-Gestion-de-la-Industria-Automotriz.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UTN",
+ "carrera": "Tecnicatura Universitaria en Moldes, Matrices y Dispositivos",
+ "carrera_id": null,
+ "motivo": "El único plan enlazado es el de la «TS en Moldes, Matrices y Dispositivos» (Tecnicatura Superior, Ordenanza CS 1252; el archivo ya no se descarga); otro título que la carrera del catálogo (Tecnicatura Universitaria); no se puede afirmar que sea su plan; no se carga.",
+ "documentos": [
+  "https://www.utn.edu.ar/images/oferta_academica/planes_estudio/Plan-Estudio-TS-en-Moldes,-Matrices-y-Dispositivos.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UTN",
+ "carrera": "Tecnicatura Universitaria en Industrias Alimentarias",
+ "carrera_id": null,
+ "motivo": "La página de la carrera solo enlaza las Ordenanzas CS 938 y 1754, sin archivo de plan de estudio; no hay plan publicado que leer; no se carga.",
+ "documentos": [],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UTN",
+ "carrera": "Ingeniería en Energía",
+ "carrera_id": null,
+ "motivo": "La página de la carrera solo enlaza la Ordenanza CS 1837, sin archivo de plan de estudio; no hay plan publicado que leer; no se carga.",
+ "documentos": [],
+ "revisado": "2026-11-05"
+},
+ {
+  "universidad": "UNNE",
+  "carrera": "Tecnicatura en Turismo",
+  "carrera_id": null,
+  "motivo": "La Facultad de Artes (artes.unne.edu.ar/.../licenciatura-en-turismo) publica solo el plan de la Licenciatura de cinco años; la tecnicatura es su título intermedio al terminar el tercer año y no tiene plan propio. Atribuirle los tres primeros años sería inferir, no leer; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UNNE",
+  "carrera": "Tecnicatura en Gestión y Desarrollo Cultural",
+  "carrera_id": null,
+  "motivo": "La Facultad de Artes (artes.unne.edu.ar/.../licenciatura-en-gestion-y-desarrollo-cultural) publica solo el plan de la Licenciatura de cinco años; la tecnicatura es su título intermedio al terminar el tercer año y no tiene plan propio. Atribuirle los tres primeros años sería inferir, no leer; no se carga.",
+  "documentos": [],
+  "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNLaM",
+   "carrera": "Diseño Gráfico y Digital",
+   "carrera_id": null,
+   "motivo": "El PDF del plan (2023-1) declara «Cantidad de Materias 31» pero lista 21 (8/9/4 por año; 2,5 años en la base): faltan 10 materias en el documento, así que el plan está incompleto y no se carga.",
+   "documentos": [
+     "https://www.unlam.edu.ar/wp-content/uploads/2024/08/TECNICATURA-EN-DISENO-GRAFICO-Y-DIGITAL-PLAN-DE-ESTUDIOS.pdf"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNLaM",
+   "carrera": "Tecnicatura en Diseño Gráfico y Digital",
+   "carrera_id": null,
+   "motivo": "El PDF del plan (2023-1) declara «Cantidad de Materias 31» pero lista 21 (8/9/4 por año; 2,5 años en la base): faltan 10 materias en el documento, así que el plan está incompleto y no se carga.",
+   "documentos": [
+     "https://www.unlam.edu.ar/wp-content/uploads/2024/08/TECNICATURA-EN-DISENO-GRAFICO-Y-DIGITAL-PLAN-DE-ESTUDIOS.pdf"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Abogacía",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre (solo «Ciclo Inicial» y «Ciclo Superior»): no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/abogacia/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Analista Industrial",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre (solo «Ciclo Inicial» y «Ciclo Superior»): no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/analista-industrial/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Licenciatura en Ciencia de Datos",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre (ciclo básico y ciclo superior de optativas por área): no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/licenciatura-en-ciencia-de-datos/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Licenciatura en Física",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre (solo «Ciclo Inicial» y «Ciclo Superior»; optativas sin nombre): no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/licenciatura-en-fisica/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Químico Analista Universitario",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre (solo «Ciclo Inicial» y «Ciclo Superior»): no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/2222-2/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Tecnicatura Universitaria en Arreglos Musicales",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre: no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/tecnicatura-en-arreglos-musicales/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Tecnicatura Universitaria en Comercio Internacional y Logística",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre: no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/tecnicatura-universitaria-en-comercio-internacional-y-logistica/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Tecnicatura Universitaria en Gestión Deportiva",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre (optativas sin nombre): no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/tecnicatura-universitaria-en-gestion-deportiva/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Tecnicatura Universitaria en Informática aplicada a la Gráfica y Animación Digital",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre: no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/%ef%bb%bf-tecnicatura-en-informatica-aplicada-a-la-grafica-y-a-la-animacion-digital/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Tecnicatura Universitaria en Tecnología de Carnes",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre: no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/tecnicatura-universitaria-tecnologia-de-carnes/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Tecnicatura en Administración y Gestión Pública",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre: no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/tecnicatura-en-administracion-y-gestion-publica/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Tecnicatura en Seguridad Contra Incendios",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre (18 asignaturas numeradas): no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/tecnicatura-en-seguridad-contra-incendios/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Medicina",
+   "carrera_id": null,
+   "motivo": "La página lista las asignaturas por ciclos (Promoción de la Salud, Prevención de la Enfermedad, …) y sin año, con electivas sin nombre: no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/medicina/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Tecnicatura Universitaria en Control y Auditoría Gubernamental",
+   "carrera_id": null,
+   "motivo": "La sección «plan de estudios» de la página solo dice «Consultar aquí», sin enlace a un plan ni lista de asignaturas.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/tecnicatura-universitaria-en-control-y-auditoria-gubernamental/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Licenciatura en Administración de Salud",
+   "carrera_id": null,
+   "motivo": "La página describe los ciclos sin listar asignaturas; el único documento enlazado es el cuadro de correlatividades del plan 2004 (FBCB), con nombres partidos en varias líneas y de un plan anterior al vigente: los nombres no se pueden comprobar.",
+   "documentos": [
+     "https://www.fbcb.unl.edu.ar/wp-content/uploads/2017/08/Correlatividades-LAS.pdf"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Tecnicatura en Diseño y Programación de Videojuegos",
+   "carrera_id": null,
+   "motivo": "El PDF del plan (Res. CS 193) es una imagen escaneada, sin texto: los nombres no se pueden comprobar literalmente.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/tecnicatura-en-diseno-y-programacion-de-videojuegos-2/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UDA",
+  "carrera": "Licenciatura en Enfermería",
+  "carrera_id": null,
+  "motivo": "La página es la de un ciclo de complementación curricular de 18 meses: lista 8 materias (5 en primer año, 3 en segundo, las que declara), sin la formación de grado. El cargador no toma planes de menos de 10 materias y la carrera de la base no dice si es el ciclo; no se carga.",
+  "documentos": [
+   "https://www.uda.edu.ar/index.php/oferta-educativa-fcm-2025/ciclos-de-complementacion-curricular/licenciatura-en-enfermeria"
+  ],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UDA",
+  "carrera": "Licenciatura en Tecnologías de la Salud",
+  "carrera_id": null,
+  "motivo": "Ciclo de complementación curricular de 18 meses: la página declara «15 materias» pero lista 14 (8 en primer año, 6 en segundo): plan incompleto, no se carga.",
+  "documentos": [
+   "https://www.uda.edu.ar/index.php/oferta-educativa-fcm-2025/ciclos-de-complementacion-curricular/licenciatura-en-tecnologias-de-la-salud"
+  ],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UADER",
+  "carrera": "Profesorado de Artes Visuales",
+  "carrera_id": null,
+  "motivo": "El plan es un PDF escaneado (sin texto): no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/67"
+  ],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UADER",
+  "carrera": "Profesorado de Filosofía",
+  "carrera_id": null,
+  "motivo": "El plan es un PDF escaneado (sin texto): no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/72"
+  ],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UADER",
+  "carrera": "Profesorado de Geografía",
+  "carrera_id": null,
+  "motivo": "El plan es un PDF escaneado (sin texto): no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/74"
+  ],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UADER",
+  "carrera": "Profesorado de Inglés",
+  "carrera_id": null,
+  "motivo": "El plan es un PDF escaneado (sin texto): no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/76"
+  ],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UADER",
+  "carrera": "Profesorado de Italiano",
+  "carrera_id": null,
+  "motivo": "El plan es un PDF escaneado (sin texto): no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/78"
+  ],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UADER",
+  "carrera": "Profesorado de Psicología",
+  "carrera_id": null,
+  "motivo": "El plan es un PDF escaneado (sin texto): no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/81"
+  ],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UADER",
+  "carrera": "Profesorado de Teatro",
+  "carrera_id": null,
+  "motivo": "El plan es un PDF escaneado (sin texto): no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/82"
+  ],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UADER",
+  "carrera": "Profesorado de Educación Inicial",
+  "carrera_id": null,
+  "motivo": "El plan es un PDF escaneado (sin texto): no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/84"
+  ],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UADER",
+  "carrera": "Profesorado de Francés",
+  "carrera_id": null,
+  "motivo": "El anexo de la resolución ministerial es una tabla sin encabezados de año, con nombres de materia partidos en varias líneas y correlativas mezcladas: no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/73"
+  ],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UADER",
+  "carrera": "Profesorado de Lengua y Literatura",
+  "carrera_id": null,
+  "motivo": "El anexo de la resolución ministerial es una tabla sin encabezados de año, con nombres de materia partidos en varias líneas y correlativas mezcladas: no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/79"
+  ],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UADER",
+  "carrera": "Profesorado de Portugués",
+  "carrera_id": null,
+  "motivo": "El anexo de la resolución ministerial es una tabla sin encabezados de año, con nombres de materia partidos en varias líneas y correlativas mezcladas: no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/80"
+  ],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UADER",
+  "carrera": "Profesorado de Historia",
+  "carrera_id": null,
+  "motivo": "El anexo de la resolución ministerial tiene encabezados de año, pero los códigos y nombres de materia vienen partidos en varias líneas: no se puede cotejar cada nombre, no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/75"
+  ],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UADER",
+  "carrera": "Profesorado de Educación Tecnológica",
+  "carrera_id": null,
+  "motivo": "La página no enlaza ningún documento de plan: no hay plan publicado que leer.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/63"
+  ],
+  "revisado": "2026-11-05"
+ },
+{
+ "universidad": "USPT",
+ "carrera": "Abogacía",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777390948649-ptXf4aQI.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Arquitectura",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777385947743-aWwTU1Za.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Contador Público",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391042987-FO7cEXG7.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Guía de Montaña",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777385585772-fBjArWEq.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Alto Rendimiento Deportivo",
+ "carrera_id": null,
+ "motivo": "El sitio no tiene página propia de la carrera (la dirección devuelve el listado general) y el listado no la incluye: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Ciencia Política",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777390992347-n-tuH4zI.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Ciencia de Datos",
+ "carrera_id": null,
+ "motivo": "El sitio no tiene página propia de la carrera (la dirección devuelve el listado general) y el listado no la incluye: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Ciencia y Tecnología de Alimentos",
+ "carrera_id": null,
+ "motivo": "El sitio no tiene página propia de la carrera (la dirección devuelve el listado general) y el listado no la incluye: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Comercio Exterior",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391023120-QV3woR7m.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Diseño Industrial",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777386118591-8MxyjyJX.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Diseño Textil e Indumentaria",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777386136372-V55Om-Dk.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Educación Inicial",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777390519606-zsTqVvjY.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Educación Musical",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777390650028-83voa5XL.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Educación Primaria",
+ "carrera_id": null,
+ "motivo": "La página de la carrera no enlaza ningún plan de estudios: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras/licenciatura-en-educacion-primaria"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Energías Renovables",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391425689-_mWEliUJ.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Finanzas",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391095253-5__6LFi4.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Fonoaudiología",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777385817485-5-1HLXoD.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Gestión Deportiva",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777385600461-Yal99QMk.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Gestión de Empresas Agroindustriales",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777385729975-4p4YJ2Cb.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Gestión de Entidades Culturales",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777390279374-95EzyNyy.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Kinesiología",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777385858187--du7UPuv.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Periodismo",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391112227-J1LHST3R.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Protocolo, Ceremonial y Organización de Eventos",
+ "carrera_id": null,
+ "motivo": "La página de la carrera no enlaza ningún plan de estudios: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras/licenciatura-en-protocolo-ceremonial-y-organizacion-de-eventos"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Relaciones Internacionales",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391187138-7NzeFn4g.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Seguridad Ciudadana",
+ "carrera_id": null,
+ "motivo": "La página de la carrera no enlaza ningún plan de estudios: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras/licenciatura-en-seguridad-ciudadana"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Seguridad Penitenciaria",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777390725406-UQpNnRNa.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Turismo",
+ "carrera_id": null,
+ "motivo": "El sitio no tiene página propia de la carrera (la dirección devuelve el listado general) y el listado no la incluye: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Medicina",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777385837952-dGDtF5id.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Procuración",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391130482-1fPIC74Z.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Profesorado Universitario",
+ "carrera_id": null,
+ "motivo": "El sitio no tiene página propia de la carrera (la dirección devuelve el listado general) y el listado no la incluye: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Profesorado Universitario con Título de Base",
+ "carrera_id": null,
+ "motivo": "La página de la carrera no enlaza ningún plan de estudios: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras/profesorado-universitario-con-titulo-de-base"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Profesorado Universitario de Educación Inicial",
+ "carrera_id": null,
+ "motivo": "El sitio no tiene página propia de la carrera (la dirección devuelve el listado general) y el listado no la incluye: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Profesorado Universitario en Educación Musical",
+ "carrera_id": null,
+ "motivo": "La página de la carrera no enlaza ningún plan de estudios: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras/profesorado-universitario-en-educacion-musical"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Profesorado de Educación Primaria",
+ "carrera_id": null,
+ "motivo": "El sitio no tiene página propia de la carrera (la dirección devuelve el listado general) y el listado no la incluye: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Profesorado de Inglés",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391151788-sbKXJNkS.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Tecnicatura Universitaria en Corretaje Inmobiliario",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391065780-Xp4sXjZ3.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Tecnicatura Universitaria en Protocolo Ceremonial y Organización de Eventos",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391174451-ruij7OuK.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Tecnicatura en Administración en Farmacia",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391590257--QwHjgr-.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Tecnicatura en Administración en Salud",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777387698868-MQVns9kH.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Tecnicatura en Bromatología",
+ "carrera_id": null,
+ "motivo": "El sitio no tiene página propia de la carrera (la dirección devuelve el listado general) y el listado no la incluye: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Tecnicatura en Emergencias Médicas",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777385798000-5GTV7WUj.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Tecnicatura en Guardaparque",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1778754362758-pZyrpyMd.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Tecnicatura en Paisajismo",
+ "carrera_id": null,
+ "motivo": "La página de la carrera no enlaza ningún plan de estudios: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras/tecnicatura-en-paisajismo"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Tecnicatura en Seguridad Ciudadana",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391628529-uzNCoA17.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Tecnicatura en Seguridad Penitenciaria",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391695356-H3l1Icx8.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "Austral",
+ "carrera": "Marketing con orientación en Comunicación y Diseño",
+ "carrera_id": null,
+ "motivo": "El PDF del plan pone las materias en columnas por año, pero un nombre partido en dos líneas (Historia y Análisis de Tendencias / Socioculturales Latinoamericanas) no se distingue de dos materias por la geometría, y el pie del folleto nombra la Licenciatura en Marketing: no se puede cotejar cada nombre entero, no se carga.",
+ "documentos": [
+  "https://www.austral.edu.ar/wp-content/uploads/2023/06/PDE-MCD-2026.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "Austral",
+ "carrera": "Licenciatura en Organización y Gestión Educativa",
+ "carrera_id": null,
+ "motivo": "El PDF del plan lista 19 materias numeradas por capacidades, sin año ni cuatrimestre, con ciclo de cursada en quarters: no se pueden ubicar por año, no se carga.",
+ "documentos": [
+  "https://www.austral.edu.ar/wp-content/uploads/2023/01/Plan-de-Estudios.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "Austral",
+ "carrera": "Licenciatura en Relaciones Internacionales",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudio es una imagen escaneada, sin capa de texto (pdftotext da 1 carácter): no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://www.austral.edu.ar/wp-content/uploads/2023/01/Plan-de-estudio-Relaciones-Internacionales-2024.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "Austral",
+ "carrera": "Agronegocios",
+ "carrera_id": null,
+ "motivo": "La página de admisión de Rosario menciona el plan de estudio pero no enlaza ningún documento ni lista las materias por año (sondeo y lectura de la página): no hay con qué cotejar, no se carga.",
+ "documentos": [
+  "https://www.austral.edu.ar/rosario/grado/admisiones/lag/"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "Austral",
+ "carrera": "Desarrollo de Software",
+ "carrera_id": null,
+ "motivo": "La página de admisión de Rosario menciona el plan de estudio pero no enlaza ningún documento ni lista las materias por año (sondeo y lectura de la página): no hay con qué cotejar, no se carga.",
+ "documentos": [
+  "https://www.austral.edu.ar/rosario/grado/adminsiones/lds-landing/"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UP",
+ "carrera": "Diseño de Calzado",
+ "carrera_id": null,
+ "motivo": "La página de la carrera enlaza como plan la página de Diseño de Moda (Diseño Textil e Indumentaria), que no nombra el calzado: sus materias son las de indumentaria y no se cargan como plan de Calzado.",
+ "documentos": [
+  "https://www.palermo.edu/dyc/diseno_textil_indumentaria/plan.html"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UP",
+ "carrera": "Licenciatura en Diseño Gráfico",
+ "carrera_id": null,
+ "motivo": "La página del plan tiene años 1 a 3 comunes y cinco bloques de cuarto año, uno por orientación (Imagen Empresaria, Editorial, Packaging, Publicitario, Ilustración): no hay una lista única de materias por año y cargar todas mezclaría las orientaciones.",
+ "documentos": [
+  "https://www.palermo.edu/dyc/diseno_grafico/plan.html"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UNL",
+ "carrera": "Profesorado de Biología",
+ "carrera_id": null,
+ "motivo": "La página de la carrera solo enlaza el plan de estudios en un PDF de fhuc.unl.edu.ar que hoy responde 404 (verificado el 2026-11-05); no hay otro documento ni lista de materias publicada.",
+ "documentos": [
+  "https://www.unl.edu.ar/carreras/profesorado-en-biologia/"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UNL",
+ "carrera": "Licenciatura en Matemática Aplicada",
+ "carrera_id": null,
+ "motivo": "La carrera figura en la guía del Ministerio pero unl.edu.ar no tiene página ni plan publicado con ese nombre (https://www.unl.edu.ar/carreras/licenciatura-en-matematica-aplicada/ responde 404, verificado el 2026-11-05).",
+ "documentos": [],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UP",
+ "carrera": "Licenciatura en Humanidades y Ciencias Sociales",
+ "carrera_id": null,
+ "motivo": "Plan flexible sin materias por año: la página de la carrera y orientaciones.html solo listan electivas por orientación (Arte, Sociología, Política, etc.) y dicen que el alumno arma un plan individualizado; no hay plan por año que cotejar (verificado el 2026-11-05).",
+ "documentos": [
+  "https://www.palermo.edu/cienciassociales/humanidades-ciencias-sociales/orientaciones.html"
+ ],
+ "revisado": "2026-11-05"
+}
 ]

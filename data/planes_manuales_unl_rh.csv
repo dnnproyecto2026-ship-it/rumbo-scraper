@@ -1,0 +1,42 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNL;Ingeniería en Recursos Hídricos;5;;;https://www.unl.edu.ar/wp-content/uploads/2018/05/741_24_modif_plan_ing_recursos_hidricos_titulo_intermedio-1.pdf;"1|Introducción a la Ingeniería
+1|Álgebra y Geometría
+1|Cálculo I
+1|Sistemas de Representación Gráfica
+1|Cálculo II
+1|Fundamentos de Programación
+1|Topografía
+1|Elementos de Cartografía y SIG
+2|Química General
+2|Física I
+2|Cálculo III
+2|Probabilidad y Estadística
+2|Modelación Matemática y Numérica
+2|Física II
+2|Geología, Geomorfología y Suelos
+2|Química y Biología del Agua
+3|Mecánica de Fluidos
+3|Teoría de Estructuras I
+3|Hidrología General
+3|Inglés Técnico
+3|Hidráulica de Canales
+3|Hidrometeorología
+3|Teoría de Estructuras II
+3|Hidrometría
+4|Mecánica de Suelos e Ingeniería Geotécnica
+4|Hidráulica Fluvial
+4|Hidrología Subterránea Aplicada
+4|Obras Hidráulicas I
+4|Diseño Hidrológico
+4|Aprovechamiento de Aguas Subterráneas
+4|Hormigón Armado
+4|Obras Hidráulicas II
+5|Ingeniería y Gestión de los Sistemas Hidrológicos
+5|Riego y Drenaje
+5|Diseño Estructural de Obras Hidráulicas
+5|Análisis Económico en Ingeniería
+5|Taller de Proyecto Final de Carrera
+5|Ingeniería Sanitaria
+5|Programación y Gestión de Obras
+5|Legislación del Agua y para el ejercicio de la Ingeniería
+5|Tecnología, Ambiente y Sociedad";lector grilla por cuatrimestre Res. CS 741/24 UNL;;Cuadro 'Organización por Cuatrimestre del Currículo' (texto del PDF), 41 asignaturas numeradas, 2 cuatrimestres por año. Sin la Optativa, PPS ni PFC (sin año).;UNL;c8d3e671-5e7e-4e4b-9327-e26e3c83c9bb

@@ -85,6 +85,12 @@ class UnaMateria(unittest.TestCase):
         ):
             self.assertIsNone(nombre_de_la_materia(linea), linea)
 
+    def test_un_nombre_con_numeros_sueltos_es_materia(self):
+        # ("2 y 3 Año" is three one-character words, not a column of letters.)
+        self.assertEqual(
+            nombre_de_la_materia("Práctica III: Práctica de la Enseñanza en el Jardín Maternal, 2 y 3 Año"),
+            "Práctica III: Práctica de la Enseñanza en el Jardín Maternal, 2 y 3 Año")
+
     def test_la_vineta_y_el_punto_final_no_son_del_nombre(self):
         self.assertEqual(nombre_de_la_materia("-Cambio climático."), "Cambio climático")
         self.assertEqual(nombre_de_la_materia("• Derecho Ambiental"), "Derecho Ambiental")

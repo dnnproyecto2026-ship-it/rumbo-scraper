@@ -1,0 +1,32 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UCSE;Licenciatura en Comercio Exterior;4;;;https://www.ucse.edu.ar/wp-content/uploads/2026/03/Lic.-Comercio-Exterior.pdf;"1 | Matemática
+1 | Marketing
+1 | Sistemas de Información Contable
+1 | Derecho Público
+1 | Filosofía
+1 | Introducción a los Negocios Internacionales
+1 | Administración General
+1 | Derecho Privado I: Persona Humana, Derechos y Obligaciones
+2 | Costos
+2 | Teología
+2 | Microeconomía
+2 | Macroeconomía
+2 | Estadística Descriptiva y Probabilidades
+2 | Geografía Económica Mundial
+2 | Régimen Legal del Comercio Exterior
+2 | Metodología de la Investigación
+2 | Derecho Privado II: Contratos
+3 | Doctrina Social de la Iglesia
+3 | Inglés Comercial
+3 | Investigación de Mercados Internacionales
+3 | Operadores del Comercio Internacional y la Negociación
+3 | Operaciones Bancarias y Financieras del Comercio Exterior
+3 | Administración Financiera Internacional
+3 | Economía Internacional
+3 | Logística Internacional
+4 | Operatoria Aduanera y Régimen Tributario
+4 | Portugués Comercial
+4 | Marketing Global
+4 | Servicio Comunitario
+4 | Ética Profesional
+4 | Práctica Profesional Supervisada";IA operador máquina fija (cotejo literal);;"Folleto del plan (PDF con texto), 4 años: 8/9/8/6; sin Optativa I y II.";Universidad Católica de Santiago del Estero;1db6a198-32d6-4f33-96c3-13c3fc472302

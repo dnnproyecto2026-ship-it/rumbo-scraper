@@ -1,0 +1,44 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNM;Tecnicatura Universitaria en Derecho;3;;;https://www.unm.edu.ar/wp-content/uploads/2026/02/ABOGACIA-UNM-Dic-2025-version-para-pagina-web.pdf;"1 | Introducción al Derecho
+1 | Problemas Socioeconómicos Argentinos
+1 | Historia de las Instituciones Jurídicas Argentinas
+1 | Derecho Privado I
+1 | Historia del Pensamiento Social y Político
+1 | Derecho Constitucional
+1 | Derecho Penal I
+1 | Derecho Privado II
+2 | Derechos Humanos
+2 | Filosofía del Derecho
+2 | Economía I
+2 | Derecho Penal II
+2 | Derecho Procesal Civil y Comercial
+2 | Derecho Laboral I
+2 | Derecho Procesal Penal
+2 | Taller de Expresión y Argumentación Jurídica
+3 | Derecho Privado III
+3 | Derecho Administrativo
+3 | Taller del Ejercicio de la Abogacía I
+3 | Derecho Privado IV
+3 | Derecho Comercial I
+3 | Gestión Presupuestaria y Finanzas Publicas
+3 | Taller del Ejercicio de la Abogacía II";lector plan_unm;;Título intermedio de Abogacía: filas del plan hasta Título Intermedio (años 1-3), sin optativas.;;8099debc-3d2a-493a-aef1-5c3c0fc85856
+UNM;Tecnicatura Universitaria Impositivo Contable;3;;;https://www.unm.edu.ar/files/CONTADOR__PUBLICO_NACIONAL_UNM_2018_versin_difusin_20240404.pdf;"1 | Instituciones, Organizaciones y Principios de Administración
+1 | Problemas Socioeconómicos Argentinos
+1 | Matemática I
+1 | Economía I
+1 | Historia del Pensamiento Social y Político
+1 | Contabilidad I
+2 | Economía II
+2 | Derecho Constitucional y Administrativo
+2 | Derecho Civil y Comercial
+2 | Estadística I
+2 | Estructura Económica Argentina y Mundial
+2 | Derecho Laboral I
+2 | Matemática Financiera
+3 | Finanzas Públicas y Derecho Tributario
+3 | Contabilidad II
+3 | Derecho Económico
+3 | Estados Contables
+3 | Imposición a la Renta y al Patrimonio
+3 | Imposición a los Consumos y Sobre las Transacciones
+3 | Taller de Liquidación de Sueldos y Jornales";lector plan_unm;;Título intermedio de Contador Público Nacional: filas del plan hasta Título Intermedio (años 1-3).;;d7229c4c-4c18-4654-88ce-4cf4d7153148

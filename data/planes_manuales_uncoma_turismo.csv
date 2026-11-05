@@ -1,0 +1,18 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNComa;Guía Universitario en Turismo;2,5;;;https://uncoma.edu.ar/wp-content/uploads/2022/09/ord_1062_20061.pdf;"1|Turismo como Práctica Social
+1|Recursos Naturales Turísticos
+1|Patrimonio Cultural Turístico I
+1|Técnica y Dinámica de Grupos I
+1|Patrimonio Cultural Turístico II
+1|Práctica Profesional I
+1|Servicios de Primeros Auxilios
+2|Recreación
+2|Práctica Profesional II
+2|Inglés I
+2|Organizaciones Turísticas
+2|Técnica y Dinámica de Grupos II
+2|Inglés II
+2|Portugués I
+3|Práctica Profesional III
+3|Inglés III
+3|Portugués II";lector ord. 1062 UNComa;;"Ord. 1062/06, tabla de correlatividades (OCR limpio); 17 asignaturas por año según la organización curricular (sin las 2 Jornadas Académicas).";UNComa;148c8dc5-344b-4f5b-a445-d1a628b5116c

@@ -1,0 +1,42 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNNE;Ingeniería Industrial;5;;;https://www.agr.unne.edu.ar/images/Documentos/DocumentosIndustrial/2023-340_CS_-_Aprobar_Nuevo_Plan_de_Estudios_de_Ingeniería_Industrial_-_FCA.pdf;"1|Introducción a la Ingeniería Industrial
+1|Algebra y Geometría Analítica
+1|Análisis Matemático I
+1|Inglés I
+1|Informática y Programación
+1|Análisis Matemático II
+1|Sistemas de Representación
+1|Física I
+2|Análisis Matemático III
+2|Química Industrial
+2|Física II
+2|Fundamentos de Economía
+2|Inglés II
+2|Probabilidad y Estadística
+2|Mecánica y Mecanismos
+2|Mecánica de los Fluidos
+2|Estática y Resistencia de Materiales
+2|Seminario 1
+3|Termodinámica y Máquinas Térmicas
+3|Administración de Empresas
+3|Organización Industrial I
+3|Estadística Aplicada
+3|Inglés III
+3|Organización Industrial II
+3|Electrotecnia y Máquinas Eléctricas
+3|Construcciones y Montajes Industriales
+3|Seminario II
+4|Ingeniería Legal
+4|Gestión Integral de la Calidad
+4|Comportamiento Organizacional y Recursos Humanos
+4|Procesos Industriales I
+4|Investigación Operativa
+4|Logística
+4|Marketing y Comercialización
+4|Transformaciones Digitales
+4|Procesos Industriales II
+5|Formulación y Evaluación Proyectos
+5|Automatización y Control Industrial
+5|Seguridad, Higiene y Gestión Ambiental
+5|Práctica Profesional Supervisada
+5|Proyecto Industrial (Trabajo Final)";lector cuadro 14 plan de estudios UNNE;;Cuadro 14 (41 obligatorias numeradas, por año y cuatrimestre). Sin las materias optativas.;UNNE;39eeb070-fb7b-46b3-87a6-06cb4e60de7c

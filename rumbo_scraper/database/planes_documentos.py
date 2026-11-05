@@ -51,7 +51,7 @@ import time
 from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any
-from urllib.parse import urljoin, urlparse
+from urllib.parse import parse_qs, urljoin, urlparse
 
 from bs4 import BeautifulSoup
 
@@ -59,7 +59,7 @@ from rumbo_scraper.database.exportar_catalogo import _urls_de_los_artefactos
 from rumbo_scraper.normalizers.text import clean_text, comparison_key
 import math
 
-from rumbo_scraper.parsers import plan_por_ciclos, plan_por_columnas, plan_por_cuatrimestre, planes_sitios
+from rumbo_scraper.parsers import plan_por_ciclos, plan_por_codigo, plan_por_columnas, plan_por_cuatrimestre, planes_sitios
 from rumbo_scraper.parsers import uncuyo, unl
 from rumbo_scraper.parsers.unc import leer_plan_fcefyn, plan_mas_nuevo, planes_con_anio
 from rumbo_scraper.parsers.unidad import es_la_pagina_de
@@ -80,7 +80,7 @@ _RESPALDO_POR_ANIOS = ("unl.edu.ar", "uncuyo.edu.ar", "uncoma.edu.ar", "servicio
                        "csnat.unt.edu.ar", "artes.unt.edu.ar", "humanas.unvm.edu.ar",
                        "sociales.unvm.edu.ar", "unp.edu.ar", "upc.edu.ar", "ucalp.edu.ar",
                        "artes.unne.edu.ar", "unicen.edu.ar")
-_PLANES_EN_LA_PAGINA = (("ungs.edu.ar", planes_sitios.plan_ungs), ("unl.edu.ar", planes_sitios.plan_unl), ("fce.unse.edu.ar", planes_sitios.plan_fce_unse), ("ubp.edu.ar", planes_sitios.plan_ubp), ("uflouniversidad.edu.ar", planes_sitios.plan_uflo), ("eco.unc.edu.ar", planes_sitios.plan_por_semestres), ("famaf.unc.edu.ar", planes_sitios.plan_famaf), ("info.unlp.edu.ar", planes_sitios.plan_tabla_por_encabezados), ("econo.unlp.edu.ar", planes_sitios.plan_tabla_por_encabezados), ("fi.unju.edu.ar", planes_sitios.plan_tabla_por_encabezados), ("odn.unne.edu.ar", planes_sitios.plan_odn_unne), ("upc.edu.ar", planes_sitios.plan_upc), ("uns.edu.ar", planes_sitios.plan_uns),
+_PLANES_EN_LA_PAGINA = (("ungs.edu.ar", planes_sitios.plan_ungs), ("unl.edu.ar", planes_sitios.plan_unl_pagina), ("fce.unse.edu.ar", planes_sitios.plan_fce_unse), ("ubp.edu.ar", planes_sitios.plan_ubp), ("uflouniversidad.edu.ar", planes_sitios.plan_uflo), ("eco.unc.edu.ar", planes_sitios.plan_por_semestres), ("famaf.unc.edu.ar", planes_sitios.plan_famaf), ("info.unlp.edu.ar", planes_sitios.plan_tabla_por_encabezados), ("econo.unlp.edu.ar", planes_sitios.plan_tabla_por_encabezados), ("fi.unju.edu.ar", planes_sitios.plan_tabla_por_encabezados), ("odn.unne.edu.ar", planes_sitios.plan_odn_unne), ("upc.edu.ar", planes_sitios.plan_upc), ("uns.edu.ar", planes_sitios.plan_uns),
                         ("unicen.edu.ar", planes_sitios.plan_unicen),
                         # (UNICEN's central pages that list the plan without years.)
                         ("unicen.edu.ar", planes_sitios.plan_unicen_sin_anios), ("unp.edu.ar", planes_sitios.plan_unpsjb),
@@ -93,9 +93,10 @@ _PLANES_EN_LA_PAGINA = (("ungs.edu.ar", planes_sitios.plan_ungs), ("unl.edu.ar",
                         ("fcf.unam.edu.ar", planes_sitios.plan_forestales_unam),
                         ("uncoma.edu.ar", planes_sitios.plan_uncoma),
                         ("unt.edu.ar", planes_sitios.plan_tabla_con_anios),
-                        ("fcpolit.unr.edu.ar", planes_sitios.plan_tablas_por_anio),
+                        ("fcpolit.unr.edu.ar", planes_sitios.plan_fcpolit_por_anio),
                         ("upso.edu.ar", planes_sitios.plan_upso), ("unvm.edu.ar", planes_sitios.plan_unvm),
                         ("ucalp.edu.ar", planes_sitios.plan_ucalp), ("unlpam.edu.ar", planes_sitios.plan_unlpam),
+                        ("unlc.edu.ar", planes_sitios.plan_unlc),
                         ("exactas.unsa.edu.ar", planes_sitios.plan_exa_unsa),
                         ("untdf.edu.ar", planes_sitios.plan_untdf),
                         ("unlu.edu.ar", planes_sitios.plan_unlu),
@@ -136,7 +137,7 @@ _PLANES_EN_LA_PAGINA = (("ungs.edu.ar", planes_sitios.plan_ungs), ("unl.edu.ar",
                         ("fhumyar.unr.edu.ar", planes_sitios.plan_texto_por_anio),
                         ("fveter.unr.edu.ar", planes_sitios.plan_por_codigo),
                         ("umaza.edu.ar", planes_sitios.plan_titulo_y_lista),
-                        ("21.edu.ar", planes_sitios.plan_ucalp), ("udemm.edu.ar", planes_sitios.plan_ucalp),
+                        ("21.edu.ar", planes_sitios.plan_siglo21), ("udemm.edu.ar", planes_sitios.plan_ucalp),
                         # (After the general ones: theirs ran on into USI's "Contenidos
                         # Mínimos" and UdeMM's electives.)
                         ("usi.edu.ar", planes_sitios.plan_anios_y_renglones),
@@ -148,6 +149,8 @@ _PLANES_EN_LA_PAGINA = (("ungs.edu.ar", planes_sitios.plan_ungs), ("unl.edu.ar",
                         ("filo.unt.edu.ar", planes_sitios.plan_filo_unt_pagina),
                         # UNCA Agrarias: one page, a window per career.
                         ("agrarias.unca.edu.ar", planes_sitios.plan_agrarias_unca),
+                        # The UGD's career landing pages, a column per year.
+                        ("ugd.edu.ar", planes_sitios.plan_ugd),
                         # The UMendoza's "Plan de estudio" tab.
                         ("um.edu.ar", planes_sitios.plan_umendoza_pagina),
                         ("atlantida.edu.ar", planes_sitios.plan_upso),
@@ -167,7 +170,8 @@ _PLANES_EN_LA_PAGINA = (("ungs.edu.ar", planes_sitios.plan_ungs), ("unl.edu.ar",
                         ("usi.edu.ar", planes_sitios.plan_texto_por_anio),
                         ("uap.edu.ar", planes_sitios.plan_texto_por_anio),
                         ("musicalesysonoras.una.edu.ar", planes_sitios.plan_en_lista),
-                        ("unau.edu.ar", planes_sitios.plan_titulo_y_lista),
+                        ("unau.edu.ar", planes_sitios.plan_unau),
+                        ("inchausti.unlp.edu.ar", planes_sitios.plan_inchausti),
                         ("ucema.edu.ar", planes_sitios.plan_texto_por_anio),
                         ("barcelo.edu.ar", planes_sitios.plan_texto_por_anio),
                         ("fono.fcm.unc.edu.ar", planes_sitios.plan_en_lista),
@@ -178,6 +182,7 @@ _PLANES_EN_LA_PAGINA = (("ungs.edu.ar", planes_sitios.plan_ungs), ("unl.edu.ar",
                         ("fcf.unam.edu.ar", planes_sitios.plan_fcf_unam),
                         ("facfor.unam.edu.ar", planes_sitios.plan_fcf_unam),
                         ("csnat.unt.edu.ar", planes_sitios.plan_texto_por_anio),
+                        ("faz.unt.edu.ar", planes_sitios.plan_faz_unt),
                         ("unla.edu.ar", planes_sitios.plan_tabla_por_columna))
 PAUSA = 0.7
 MINIMO_SIN_ANIO = 20
@@ -227,11 +232,16 @@ def _es_de_otra_carrera(html: str, carrera: str) -> bool:
     # (UNC's Lenguas titles its pages with an <h1-parallax>.)
     titulo = BeautifulSoup(html or "", "html.parser").find(re.compile(r"^h1"))
     texto = clean_text(titulo.get_text(" ")) if titulo else ""
+    # (UNAU's title is two headings: "Licenciatura en" and "Nutrición".)
+    if titulo and _TERMINA_CORTADA.search(texto):
+        siguiente = titulo.find_next(re.compile(r"^h1"))
+        texto = clean_text(f"{texto} {siguiente.get_text(' ')}") if siguiente else texto
     return bool(_TITULO_DE_CARRERA.match(texto) and len(texto) < 120 and not _nombra(texto, carrera))
 
 
 # A word the PDF broke at the end of a line: "Alimen- tos".
 _PALABRA_PARTIDA = re.compile(r"(\w)- (?=[a-záéíóúñ])")
+_ENCABEZADO_DEL_DOCUMENTO = re.compile(r"(?i)correlatividades detalladas|modalidad:\s*presencial")
 _TERMINA_CORTADA = re.compile(r"(?i)\s(de|del|la|las|los|el|y|e|o|u|en|con|para|por|a|al)$")
 
 
@@ -239,8 +249,14 @@ _PLAN_EN_UN_MARCO = (("fhycs.unju.edu.ar", planes_sitios.plan_list_group),)
 # The UDC's pages of a Licenciatura and its Tecnicatura: each career's part
 # (after the general reader, which gave both the same plan).
 _PLANES_EN_LA_PAGINA += (("udc.edu.ar", planes_sitios.plan_udc),)
+# UNSJ Filosofía, Humanidades y Artes: each subject ends in its term ("Anual", "Semestral (1º)").
+_PLANES_EN_LA_PAGINA += (("ffha.unsj.edu.ar", planes_sitios.plan_unsj_regimen),)
 
-_PLAN_EN_OTRA_PAGINA = (("facet.unt.edu.ar", "programas", planes_sitios.plan_en_lista),
+_PLAN_EN_OTRA_PAGINA = (# UNT Exactas y Tecnología: Informática's plan page, a table per term.
+                        ("facet.unt.edu.ar", re.compile(r"/ingenieriainformatica/plan-de-estudios/?$"), planes_sitios.plan_facet_unt),
+                        ("facet.unt.edu.ar", re.compile(r"/(?:ingelectronica/plan-de-estudios|ingcomputacion/carrera/plan-de-estudios[^/]*)/?$"),
+                         planes_sitios.plan_facet_modulos_unt),
+                        ("facet.unt.edu.ar", "programas", planes_sitios.plan_en_lista),
                         ("ucalp.edu.ar", "plan de estudio", planes_sitios.plan_ucalp),
                         # UNSa's Económicas: the career's first plan listed, its newest.
                         ("economicas.unsa.edu.ar", re.compile(r"/carreras/[^/]+/item/\d+$"), planes_sitios.plan_eco_unsa),
@@ -252,7 +268,17 @@ _PLAN_EN_OTRA_PAGINA = (("facet.unt.edu.ar", "programas", planes_sitios.plan_en_
                         ("elegi.unnoba.edu.ar", re.compile(r"planesdeestudio\.unnoba\.edu\.ar/\?planversion="),
                          planes_sitios.plan_unnoba),
                         # UNSE Humanidades: the career's menu links its "Asignaturas".
-                        ("fhu.unse.edu.ar", "asignaturas", planes_sitios.plan_fhu_unse))
+                        ("fhu.unse.edu.ar", "asignaturas", planes_sitios.plan_fhu_unse),
+                        # (Its Tecnicatura en Educación Intercultural Bilingüe: the plan page of its menu.)
+                        ("fhu.unse.edu.ar", "plan de estudios", planes_sitios.plan_fhu_unse_intercultural),
+                        # UNC Nutrición: the career's "Plan de Estudio 2024" (not the 1986 one, nor the Drive copies).
+                        ("nutricion.fcm.unc.edu.ar", "plan de estudio 2024", planes_sitios.plan_nutricion_fcm),
+                        # UNC Fonoaudiología: the "Malla Académica" of the 2021 plan, a list per year. Its two
+                        # unnamed "Optativa" slots make the reader give nothing (the plan is not whole).
+                        ("fono.fcm.unc.edu.ar", "malla académica", planes_sitios.plan_malla_por_anio),
+                        # UNC Trabajo Social: its "plan de estudio" page, a paragraph per year (the reader
+                        # reads only that career's page).
+                        ("sociales.unc.edu.ar", "plan de estudio", planes_sitios.plan_parrafo_por_anio))
 
 
 # Universities that link every resolution of a career's plan (the
@@ -311,10 +337,25 @@ _PLAN_EN_OTRA_PAGINA += (("barcelo.edu.ar", "plan de estudios", planes_sitios.pl
 _PLAN_POR_SU_DIRECCION = (("favaloro.edu.ar", (r"-admision/?$", "-plan-de-estudio/"), planes_sitios.plan_favaloro),)
 
 
+# UNLPam Ingeniería: the career page ("carreras?p=ingenieriaensistemas") fills
+# its plan link in with a script (carreras.js), each career's newest plan.
+_PLAN_ING_UNLPAM = {"analistaprogramador": "1", "ingenieriaensistemas": "11&pl=22", "ingenieriaindustrial": "12",
+                    "ingenieriaencomputacion": "13", "ingenieriaelectromecanica": "14",
+                    "ingenieriabiomedica": "16", "tecnicatura": "17", "ingenieriamecatronica": "18"}
+
+
 def _plan_del_menu(visitante: Any, html: str, url: str, host: str) -> tuple[list, str] | None:
     """The plan a page of the site's menu lists ("Programas", "Programas
     Analíticos"), from the career's page or from the career's own site it
     links ("Sitio web de la carrera")."""
+    if host == "ing.unlpam.edu.ar":
+        clave = _PLAN_ING_UNLPAM.get((parse_qs(urlparse(url).query).get("p") or [""])[0])
+        if not clave:
+            return None
+        pagina = f"https://www.ing.unlpam.edu.ar/planestudio?pk={clave}"
+        materias = planes_sitios.plan_ing_unlpam(visitante.get(pagina))
+        time.sleep(PAUSA)
+        return (materias, pagina) if materias else None
     for dominio, (patron, reemplazo), lector in _PLAN_POR_SU_DIRECCION:
         if not host.endswith(dominio) or not re.search(patron, url):
             continue
@@ -345,7 +386,7 @@ def _plan_del_menu(visitante: Any, html: str, url: str, host: str) -> tuple[list
             sitio = next((urljoin(url, a["href"]) for a in enlaces
                           if clean_text(a.get_text(" ")).lower() == "sitio web de la carrera"), None)
             if not sitio:
-                return None
+                break  # (the site's next way of linking its plan, if it has one)
             url, html = sitio, visitante.get(sitio)
             time.sleep(PAUSA)
     return None
@@ -354,7 +395,7 @@ def _plan_del_menu(visitante: Any, html: str, url: str, host: str) -> tuple[list
 # Universities whose plan documents are laid out their own way, read from
 # the text as ``pdftotext -layout`` gives it.
 _DOCUMENTOS_PROPIOS = (("fmed.uba.ar", planes_sitios.plan_fmed_uba), ("dch.unne.edu.ar", planes_sitios.plan_bloques_numerados), ("ffyb.uba.ar", planes_sitios.plan_ffyb_uba), ("unahur.edu.ar", planes_sitios.plan_unahur_documento), ("ucse.edu.ar", planes_sitios.plan_ucse), ("fio.unam.edu.ar", planes_sitios.plan_fio_unam),
-                       ("ucasal.edu.ar", planes_sitios.plan_ucasal), ("uch.edu.ar", planes_sitios.plan_uch), ("medicina.uncoma.edu.ar", planes_sitios.plan_uncoma_listado), ("unab.edu.ar", planes_sitios.plan_unab), ("ub.edu.ar", planes_sitios.plan_ub_documento), ("um.edu.ar", planes_sitios.plan_umendoza_todos), ("fca.unju.edu.ar", planes_sitios.plan_fca_unju),
+                       ("ucasal.edu.ar", planes_sitios.plan_ucasal), ("uch.edu.ar", planes_sitios.plan_uch), ("medicina.uncoma.edu.ar", planes_sitios.plan_uncoma_listado), ("uncoma.edu.ar", planes_sitios.plan_uncoma_ordenanza), ("unab.edu.ar", planes_sitios.plan_unab), ("ub.edu.ar", planes_sitios.plan_ub_documento), ("um.edu.ar", planes_sitios.plan_umendoza_todos), ("fca.unju.edu.ar", planes_sitios.plan_fca_unju),
                        ("fodonto.unr.edu.ar", planes_sitios.plan_por_codigo_en_texto),
                        # UNSJ's Filosofía: SIU Guaraní's plan report.
                        ("ffha.unsj.edu.ar", planes_sitios.plan_siu_guarani),
@@ -375,6 +416,8 @@ _DOCUMENTOS_PROPIOS = (("fmed.uba.ar", planes_sitios.plan_fmed_uba), ("dch.unne.
                        # Mendoza's IUCE and IUAS: their career brochures.
                        ("i-uce.edu.ar", planes_sitios.plan_iuce),
                        ("iuas.edu.ar", planes_sitios.plan_iuas),
+                       # UNLP Agrarias' tecnicaturas: the sheet's rows, each with its SIU code.
+                       ("agro.unlp.edu.ar", planes_sitios.plan_agro_unlp),
                        # The YMCA university's career sheets, on Drive.
                        ("drive.google.com", planes_sitios.plan_iuymca))
 # Sites that link the plan's document by a word of their own (UNaM's
@@ -404,6 +447,15 @@ _DOCUMENTO_POR_SU_ENLACE = (("fio.unam.edu.ar", "resumido"),
                             ("ingresantes.uader.edu.ar", (re.compile(r"(?i)plan de estudios?"), re.compile(r"drive\.google\.com/file/d/[\w-]+"))))
 
 _DOCUMENTOS_PROPIOS += (("iupa.edu.ar", planes_sitios.plan_iupa),)
+# UTN's Tecnicatura Superior sheets (numbered rows under each "Año") and Tecnicatura Universitaria's
+# (a header per term); a wrapped name rejects the sheet.
+_DOCUMENTOS_PROPIOS += (("utn.edu.ar", planes_sitios.plan_utn_documento),)
+# UNL's FADU plans: the subjects of each "Nivel" in one paragraph.
+_DOCUMENTOS_PROPIOS += (("unl.edu.ar", planes_sitios.plan_unl_niveles),)
+# UNL's correlatives table (Saneamiento Ambiental): numbered rows under "PRIMER AÑO".."QUINTO AÑO".
+_DOCUMENTOS_PROPIOS += (("unl.edu.ar", planes_sitios.plan_unl_correlatividades),)
+# UNLP's Económicas (Turismo): "Año | Nombre de la Asignatura | Régimen" with "º" and "°" years.
+_DOCUMENTOS_PROPIOS += (("econo.unlp.edu.ar", planes_sitios.plan_econo_unlp),)
 # UPLaB's plans: the table goes on in another shape after each page break.
 _DOCUMENTOS_PROPIOS += (("uplab.edu.ar", plan_por_columnas.leer_pdf_partido),)
 # UPE's plan sheets: the terms' cells closed by the table's rules.
@@ -412,6 +464,8 @@ _DOCUMENTOS_PROPIOS += (("upe.edu.ar", planes_sitios.plan_upe),)
 _DOCUMENTOS_PROPIOS += (("agro.uba.ar", planes_sitios.plan_agro_uba),)
 # UNRN's career sheets: SIU code, order number and name, a name wrapped beside its row.
 _DOCUMENTOS_PROPIOS += (("unrn.edu.ar", planes_sitios.plan_unrn),)
+# FAPyD's plan PDFs (UNR Arquitectura, Res. 713/08): numbered rows ("01.01 …  ANUAL.") under each year.
+_DOCUMENTOS_PROPIOS += (("fapyd.unr.edu.ar", planes_sitios.plan_codigo_y_anio),)
 # UNMa's plan maps (doc/mapas/…PLAN…pdf, "Descargar Plan Completo"): coded boxes under each year.
 _DOCUMENTOS_PROPIOS += (("unma.edu.ar", planes_sitios.plan_unma),)
 # CEMIC's plan sheets ("Plan de estudios_<Carrera>.pdf"), all linked from one page: coded rows under each year.
@@ -424,6 +478,7 @@ _DOCUMENTOS_PROPIOS += (("fayd.unam.edu.ar", planes_sitios.plan_unam_codigos),)
 # UNLu's plan resolutions: a bordered table, the term's numeral in a cell that spans its rows
 # (other documents of its site to the general reader).
 _DOCUMENTOS_PROPIOS += (("unlu.edu.ar", planes_sitios.plan_unlu_cuatrimestres),)
+_DOCUMENTOS_PROPIOS += (("unla.edu.ar", planes_sitios.plan_unla_tabla),)
 _DOCUMENTOS_PROPIOS += (("fceqyn.unam.edu.ar", planes_sitios.plan_fceqyn_unam),)
 # UNM's plan sheets: a row per subject with year, term and four-digit code.
 _DOCUMENTOS_PROPIOS += (("unm.edu.ar", planes_sitios.plan_unm),)
@@ -438,15 +493,38 @@ _PLANES_EN_LA_PAGINA += (("untref.edu.ar", planes_sitios.plan_untref),)
 _DOCUMENTOS_PROPIOS += (("untref.edu.ar", planes_sitios.plan_untref_anexo),)
 # UNLP Veterinarias' plan sheet: rows "Obligatoria Cuatrimestral 70 horas" under each year.
 _DOCUMENTOS_PROPIOS += (("fcv.unlp.edu.ar", planes_sitios.plan_fcv_unlp),)
-_PLANES_SIN_SU_NOMBRE = ("fcv.unlp.edu.ar",)
+# (UTN's Tecnicatura Universitaria sheets are the plan's section of the ordinance, which names no career;
+# the file is linked by the career's own page and named after it.)
+_PLANES_SIN_SU_NOMBRE = ("fcv.unlp.edu.ar", "utn.edu.ar")
 # UDE's career pages link their plan sheet from a picture, a link without
 # text, the file named in lower case ("indumentaria.pdf"); the resolution and
 # the enrolment guide beside it are named otherwise.
 _DOCUMENTO_POR_SU_ENLACE += (("ude.edu.ar", (re.compile(r"^$"), re.compile(r"/wp-content/uploads/\d{4}/\d{2}/[a-z][a-z0-9-]*\.pdf$"))),)
 # Austral's career brochures ("Plan de Estudios", a download): the plan in columns of years.
 _DOCUMENTOS_PROPIOS += (("austral.edu.ar", planes_sitios.plan_folleto_columnas),)
+_DOCUMENTOS_PROPIOS += (("favaloro.edu.ar", planes_sitios.plan_favaloro_pdf),)
+# Favaloro: the career page's "Descarga el plan de estudio completo" (its other PDFs are forms and study material).
+_DOCUMENTO_POR_SU_ENLACE += (("favaloro.edu.ar", (re.compile(r"(?i)plan de estudio completo"), re.compile(r"\.pdf$"))),)
 _DOCUMENTO_POR_SU_ENLACE += (("austral.edu.ar", (re.compile(r"(?i)plan de estudios?"), re.compile(r"jet_download="))),)
 _DOCUMENTO_POR_SU_ENLACE += (("unma.edu.ar", re.compile(r"/doc/mapas/[^/]*PLAN[^/]*\.pdf$", re.I)),)
+
+def _documento_utn(visitante: Any, url: str) -> str | None:
+    """UTN's career pages build their documents with JavaScript from the
+    site's own JSON (``web-oferta.php?doc_id_carreras=``): the one typed
+    "Plan de estudio" that is a file on the site."""
+    id_carrera = parse_qs(urlparse(url).query).get("idSeleccion", [""])[0]
+    if not urlparse(url).netloc.endswith("utn.edu.ar") or not id_carrera.isdigit():
+        return None
+    try:
+        documentos = visitante.client.get(
+            f"https://www.utn.edu.ar/modules/mod_oferta_acad/web-oferta.php?tipo_busqueda=carreras&doc_id_carreras={id_carrera}").json()
+    except Exception:
+        return None
+    for d in documentos if isinstance(documentos, list) else []:
+        if d.get("id_tipos_doc_carreras") == "1" and d.get("archivo") and d.get("tipo_archivo") == "pdf":
+            return f"https://www.utn.edu.ar/images/oferta_academica/planes_estudio/{d['archivo']}.pdf"
+    return None
+
 
 def _documento_por_su_enlace(html: str, url: str, host: str) -> str | None:
     for dominio, texto in _DOCUMENTO_POR_SU_ENLACE:
@@ -460,6 +538,35 @@ def _documento_por_su_enlace(html: str, url: str, host: str) -> str | None:
     return None
 
 
+# Sites whose career page links a "Materias" page before its plan page (UNLP
+# Agrarias): the plan page is the one whose address says so.
+_PAGINA_DEL_PLAN_POR_SU_DIRECCION = (("agro.unlp.edu.ar", re.compile(r"/planes-de-estudio/?$")),)
+
+
+# Sites whose career page links, or frames, a landing page that carries the
+# plan (UGD's "<iframe src=.../landing-carreras/contador-publico/>"): the plan
+# page is the one whose address says so.
+_PAGINA_DEL_PLAN_HTML = (("ugd.edu.ar", re.compile(r"/landing-carreras/[\w-]+/?$")),)
+
+
+def _pagina_html_del_plan(html: str, url: str, host: str) -> str | None:
+    for dominio, patron in _PAGINA_DEL_PLAN_HTML:
+        if host.endswith(dominio):
+            soup = BeautifulSoup(html or "", "html.parser")
+            direcciones = [a["href"] for a in soup.find_all("a", href=True)] + [
+                f["src"] for f in soup.find_all("iframe", src=True)]
+            return next((urljoin(url, d) for d in direcciones if patron.search(d)), None)
+    return None
+
+
+def _pagina_del_plan_por_su_direccion(html: str, url: str, host: str) -> str | None:
+    for dominio, patron in _PAGINA_DEL_PLAN_POR_SU_DIRECCION:
+        if host.endswith(dominio):
+            return next((urljoin(url, a["href"]) for a in BeautifulSoup(html or "", "html.parser").find_all("a", href=True)
+                         if patron.search(a["href"])), None)
+    return None
+
+
 def _leer_documento(archivo: Path, documento: str, carrera: str = "") -> list[tuple[str, int | None]]:
     host = urlparse(documento).netloc.removeprefix("www.")
     for dominio, lector in _DOCUMENTOS_PROPIOS:
@@ -469,7 +576,7 @@ def _leer_documento(archivo: Path, documento: str, carrera: str = "") -> list[tu
             # A reader of the PDF's own tables takes the file.
             if getattr(lector, "ruta", False):
                 try:
-                    leidas = [m for m in lector(str(archivo)) if not _FUERA_DEL_PLAN.search(m[0])]
+                    leidas = _sin_encabezado([m for m in lector(str(archivo)) if not _FUERA_DEL_PLAN.search(m[0])])
                 except Exception:
                     return []
                 if leidas or not getattr(lector, "respaldo", False):
@@ -482,7 +589,7 @@ def _leer_documento(archivo: Path, documento: str, carrera: str = "") -> list[tu
                                        text=True, timeout=60).stdout
             except Exception:
                 return []
-            leidas = [m for m in lector(texto) if not _FUERA_DEL_PLAN.search(m[0])]
+            leidas = _sin_encabezado([m for m in lector(texto) if not _FUERA_DEL_PLAN.search(m[0])])
             # A site whose documents come in several layouts (UBA's Medicina):
             # the ones its reader does not know go to the general reader.
             if leidas or not getattr(lector, "respaldo", False):
@@ -495,6 +602,28 @@ def _de_cada_carrera(archivo: Path) -> bool:
     each its own part (UADER's Ciencias de la Gestión)."""
     texto = _texto(archivo)
     return bool(re.match(r"(?i)\s*tecnicatura y licenciatura", texto)) and len(re.findall(r"\b20\d{4}\b", texto)) >= 8
+
+
+def _primer_ciclo(archivo: Path) -> int | None:
+    """The last year of a Ministry annex's first cycle, when the annex has two
+    ("PRIMER CICLO" over the tecnicatura's years, its "TÍTULO: TÉCNICO/A …"
+    footer, then the "SEGUNDO CICLO" of the licenciatura): the highest year
+    heading above that footer. A year's heading can carry the wrong cycle
+    (UADER's Higiene y Seguridad Laboral prints "PRIMER CICLO. CUARTO AÑO"
+    below the footer), so the footer is the boundary."""
+    import subprocess
+
+    try:
+        texto = subprocess.run(["pdftotext", "-layout", str(archivo), "-"], capture_output=True,
+                               text=True, timeout=60).stdout
+    except Exception:
+        return None
+    pie = re.search(r"(?im)^\s*T[ÍI]TULO:\s*T[ÉE]CNIC[OA]/?A?\b.*\n\s*CARGA HORARIA TOTAL", texto)
+    if not pie or not re.search(r"(?im)^\s*SEGUNDO CICLO\b", texto[pie.end():]):
+        return None
+    anios = [planes_sitios._ORDINALES_UHIBA[o.lower()] for o in re.findall(
+        r"(?im)^\s*PRIMER CICLO\.\s*(primer|segundo|tercer|cuarto|quinto|sexto)\s+A[ÑN]O\s*$", texto[:pie.start()])]
+    return max(anios) if anios else None
 
 
 def _lo_titula(archivo: Path, carrera: str) -> bool:
@@ -512,7 +641,12 @@ def _leer(archivo: Path, carrera: str = "") -> list[tuple[str, int | None]]:
                                text=True, timeout=60).stdout
     except Exception:
         texto = ""
+    # (Its rows can start with a five-digit code split over two lines, "31310" / "1".)
     if "DNGU" in texto and "ASIGNATURA" in texto:
+        if len(re.findall(r"(?m)^\s*\d{5}\s*$", texto)) >= 8:
+            leidas = [m for m in planes_sitios.plan_dngu_codigo_pdf(str(archivo)) if not _FUERA_DEL_PLAN.search(m[0])]
+            if leidas:
+                return leidas
         return [m for m in planes_sitios.plan_dngu(texto) if not _FUERA_DEL_PLAN.search(m[0])]
     # UADER's Ciencias de la Gestión documents (on Drive): a row per subject
     # under its six-digit code ("202101"), the tecnicatura and its
@@ -531,14 +665,32 @@ def _leer(archivo: Path, carrera: str = "") -> list[tuple[str, int | None]]:
         leidas = [m for m in planes_sitios.plan_dngu(texto) if not _FUERA_DEL_PLAN.search(m[0])]
         if leidas:
             return leidas
+    # A table with a code before each subject ("01", "Introducción al Diseño"),
+    # as UNDAV's Diseño Industrial: read only when the codes run whole.
+    if re.search(r"(?m)^\s*(?:COD|CÓD)\b", texto):
+        try:
+            leidas = [m for m in plan_por_codigo.leer_pdf(str(archivo)) if not _FUERA_DEL_PLAN.search(m[0])]
+        except Exception:
+            leidas = []
+        if leidas:
+            return leidas
     try:
         materias = plan_por_columnas.leer_pdf(str(archivo))
         if not materias:
             materias = plan_por_cuatrimestre.leer_pdf(str(archivo))
     except Exception:
         return []
-    return [(_PALABRA_PARTIDA.sub(r"\1", nombre), anio) for nombre, anio in materias
-            if not _FUERA_DEL_PLAN.search(nombre)]
+    return _sin_encabezado([(_PALABRA_PARTIDA.sub(r"\1", nombre), anio) for nombre, anio in materias
+                            if not _FUERA_DEL_PLAN.search(nombre)])
+
+
+def _sin_encabezado(materias: list[tuple[str, int | None]]) -> list[tuple[str, int | None]]:
+    # UCASAL's tables run the page header ("Plan de Estudio y Correlatividades
+    # Detalladas / Carrera: / Modalidad: Presencial") into a subject's name. That
+    # name is not the document's, so the whole reading is left out, not trimmed.
+    if any(_ENCABEZADO_DEL_DOCUMENTO.search(nombre) for nombre, _ in materias):
+        return []
+    return materias
 
 
 def _texto(archivo: Path) -> str:
@@ -552,17 +704,18 @@ def _texto(archivo: Path) -> str:
 
 
 def _parece_el_plan_entero(carrera: str, materias: list[tuple[str, int | None]],
-                           duracion: float | None = None) -> bool:
+                           duracion: float | None = None, anios_de_tecnicatura: int = 3) -> bool:
     # A completion cycle ("Licenciatura en Administración (CCC)") is part of
     # a degree: UNQ's page for it shows the whole degree's plan.
     if re.search(r"(?i)\(ccc\)|complementaci[óo]n curricular", carrera):
         return False
     # ("Seminario A", "Optativa B": a capital alone is a label, not a cut "a".)
     # ("e-Business" opens in lower case and is whole.)
+    # ("Análisis Matemático I - a", UNLPam: the letter of a split subject, not a cut "a".)
     # (A name ending on a comma or with a bracket left open goes on in a
     # line that was not read: "Algunas materias optativas: Management Político,".)
     if len(materias) < 10 or any((nombre[:1].islower() and not re.match(r"e-[A-Z]", nombre)) or (_TERMINA_CORTADA.search(nombre)
-                                                          and not re.search(r"\s[A-Z]$", nombre))
+                                                          and not re.search(r"\s[A-Z]$|\s[-–]\s[a-z]$", nombre))
                                  or nombre.endswith(",") or nombre.count("(") > nombre.count(")")
                                  for nombre, _ in materias):
         return False
@@ -577,7 +730,8 @@ def _parece_el_plan_entero(carrera: str, materias: list[tuple[str, int | None]],
     # under the last year (Río Cuarto's Psicopedagogía: 52 in the fourth).
     if max(Counter(anios).values()) > MAS_POR_ANIO:
         return False
-    if comparison_key(carrera).startswith("tecnicatura") and max(anios) > 3:
+    # (The province's four-year tecnicaturas, Psicopedagogía and Trabajo Social, say so in their design.)
+    if comparison_key(carrera).startswith("tecnicatura") and max(anios) > anios_de_tecnicatura:
         return False
     # Terms counted as years: UNL's design pages run to a "seventh year" of
     # a four-year degree. No degree here runs past six (Medicina).
@@ -714,7 +868,10 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
             # Licenciatura en Lengua y Literatura Italianas to the Inglesas'):
             # the page's own title names the other one, and its plan is not
             # this career's.
-            if _es_de_otra_carrera(html, carrera["nombre_carrera"]):
+            # (UNCuyo gives each career its own page, whose title may be the
+            # short name: its "Licenciatura en Biología" is the Ciencias
+            # Básicas' orientation in Biología, with that plan.)
+            if not host.endswith("uncuyo.edu.ar") and _es_de_otra_carrera(html, carrera["nombre_carrera"]):
                 continue
             # A page that shows the plan in a frame of another page (UNJu's
             # Humanidades: <iframe src="carreras/LicLetras.html">).
@@ -734,7 +891,9 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
             # A site that lists the plan on a page of its own menu (the
             # FACET's "Programas"), maybe from the career's own site.
             del_menu = _plan_del_menu(visitante, html, url, host)
-            if del_menu:
+            # (A menu page that is not the whole plan - Favaloro's lists the orientations'
+            # electives as a fourth year - leaves the search to the plan's document.)
+            if del_menu and _parece_el_plan_entero(carrera["nombre_carrera"], del_menu[0], carrera.get("duracion_anios")):
                 de_la_pagina[carrera["id"]], pagina_del_plan[carrera["id"]] = del_menu
                 continue
             en_la_pagina = _de_la_pagina(html)
@@ -742,8 +901,10 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
             if not en_la_pagina and host.endswith("unl.edu.ar"):
                 en_la_pagina = [(materia, None) for materia in unl.leer_plan(html)]
             # The UNCuyo, year by year and term by term.
+            # (Its table of one cell a row first: a page with a broken name reads as none.)
             if not en_la_pagina and host.endswith("uncuyo.edu.ar"):
-                en_la_pagina = uncuyo.leer_plan(html)
+                tabla = uncuyo.leer_plan_tabla(html)
+                en_la_pagina = uncuyo.leer_plan(html) if tabla is None else tabla
             # Universities that lay the plan out their own way on the page:
             # their reader knows it better than the general one (which read
             # UNLZ Derecho's hours as a plan).
@@ -762,9 +923,14 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
             en_la_pagina = (enteras or lecturas or [en_la_pagina])[-1]
             # Where the site's own reader finds nothing, the general one, year
             # by year, on the sites it was checked on.
-            if not en_la_pagina and any(host.endswith(d) for d in _RESPALDO_POR_ANIOS):
+            # (A UNCuyo page whose table does not read as a plan is not read year by year, either.)
+            if not en_la_pagina and any(host.endswith(d) for d in _RESPALDO_POR_ANIOS) \
+                    and not (host.endswith("uncuyo.edu.ar") and uncuyo.leer_plan_tabla(html) is not None):
                 en_la_pagina = planes_sitios.plan_por_anios(html)
-            if en_la_pagina:
+            # (A reading that is not the whole plan does not stop the search:
+            # the UNL's page gives a few lines, its plan is the document.)
+            if en_la_pagina and _parece_el_plan_entero(carrera["nombre_carrera"], en_la_pagina,
+                                                       carrera.get("duracion_anios")):
                 de_la_pagina[carrera["id"]] = en_la_pagina
                 continue
             # A page that links its plans as pages of their own, by year
@@ -786,7 +952,10 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
                         nuevo = otro
                         break
                     time.sleep(PAUSA)
-            nuevo = nuevo or _enlace_al_plan(html, url, dominios)
+            nuevo = nuevo or _pagina_html_del_plan(html, url, host) or _enlace_al_plan(html, url, dominios)
+            # (The UNL's "asignaturas electivas" page is the electives on offer, not a plan.)
+            if nuevo and "/asignaturas-electivas" in nuevo:
+                nuevo = None
             if nuevo:
                 html_del_plan = visitante.get(nuevo)
                 time.sleep(PAUSA)
@@ -803,12 +972,13 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
             # A site's own rule for its plan's link goes first: it is the
             # one that knows (UNLP Ingeniería's page also links a PDF named
             # after the career: its profile).
-            documento = ((host.endswith(_DOCUMENTO_POR_SU_NOMBRE) and _documento_con_su_nombre(html, url, carrera["nombre_carrera"]))
+            documento = (_documento_utn(visitante, url)
+                         or (host.endswith(_DOCUMENTO_POR_SU_NOMBRE) and _documento_con_su_nombre(html, url, carrera["nombre_carrera"]))
                          or _documento_por_su_enlace(html, url, host)
                          or _documento_del_plan(html, url, dominios)
                          or _documento_con_su_nombre(html, url, carrera["nombre_carrera"]))
             if not documento:
-                enlace = _enlace_al_plan(html, url, dominios)
+                enlace = _pagina_del_plan_por_su_direccion(html, url, host) or _enlace_al_plan(html, url, dominios)
                 if enlace:
                     documento = _documento_del_plan(visitante.get(enlace), enlace, dominios)
                     time.sleep(PAUSA)
@@ -855,8 +1025,13 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
         # Nor does one titled with one career's name ("Plan de estudios
         # Licenciatura en Logística", which UPE's Tecnicatura en Logística
         # links too): that one takes it.
+        # Or one with two cycles (a Ministry annex whose first is the
+        # tecnicatura's): the tecnicatura takes the first cycle's years, the
+        # licenciatura all of them.
+        ciclo = _primer_ciclo(archivo) if archivo.exists() and re.match(
+            r"(?i)(tecnicatura|licenciatura)\b", carrera["nombre_carrera"]) else None
         if usos[documento] > 1 and not (archivo.exists() and (
-                _de_cada_carrera(archivo) or _lo_titula(archivo, carrera["nombre_carrera"]))):
+                _de_cada_carrera(archivo) or _lo_titula(archivo, carrera["nombre_carrera"]) or ciclo)):
             continue
         # (A site whose plan sheets name no career, each linked by its own
         # career's page only, is believed: UNLP Veterinarias' "PLAN DE ESTUDIOS".)
@@ -864,6 +1039,8 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
         if archivo.stat().st_size < 1000 or not (sin_nombre or _nombra(_texto(archivo), carrera["nombre_carrera"])):
             continue
         materias = _leer_documento(archivo, documento, carrera["nombre_carrera"])
+        if ciclo and usos[documento] > 1 and carrera["nombre_carrera"].lower().startswith("tecnicatura"):
+            materias = [m for m in materias if m[1] and m[1] <= ciclo]
         if _parece_el_plan_entero(carrera["nombre_carrera"], materias,
                                   carrera.get("duracion_anios")):
             planes[carrera["id"]] = {
@@ -943,8 +1120,6 @@ def guardar_las_fuentes(planes: Any) -> None:
         archivo.write_text(json.dumps(datos, ensure_ascii=False, indent=1) + "\n")
 
 
-if __name__ == "__main__":
-    main()
 # Palermo's Escribanía keeps its plan on a page of its own, by semester.
 _PLAN_EN_OTRA_PAGINA += (("palermo.edu", "plan de estudios", planes_sitios.plan_up_semestres),)
 # The UCU's career pages: a heading per year over its terms' short lists.
@@ -955,3 +1130,15 @@ _PLANES_EN_LA_PAGINA += (("uda.edu.ar", planes_sitios.plan_uda),)
 _PLANES_EN_LA_PAGINA += (("ucsf.edu.ar", planes_sitios.plan_ucsf),)
 # The UNViMe's career pages: a tab per year over a panel of its subjects.
 _PLANES_EN_LA_PAGINA += (("unvime.edu.ar", planes_sitios.plan_unvime),)
+# UNLPam Veterinaria: a block per subject under a heading per year; the sixth year's orientations are left out.
+_PLANES_EN_LA_PAGINA += (("vet.unlpam.edu.ar", planes_sitios.plan_vet_unlpam),)
+# UNRaf's career pages: a heading per term over its subjects; a plan with an unnamed elective is not read.
+_PLANES_EN_LA_PAGINA += (("unraf.edu.ar", planes_sitios.plan_unraf_por_cuatrimestre),)
+# The UCC's career pages: an accordion card per year over its subjects (the area-grouped pages give nothing).
+_PLANES_EN_LA_PAGINA += (("ucc.edu.ar", planes_sitios.plan_ucc),)
+# Palermo's plan pages (the page of the career links "Plan de estudios" as a page of its own).
+_PLANES_EN_LA_PAGINA += (("palermo.edu", planes_sitios.plan_palermo),)
+
+
+if __name__ == "__main__":
+    main()

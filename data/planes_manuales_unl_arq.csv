@@ -1,0 +1,37 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNL;Arquitectura y Urbanismo;5;;;https://www.unl.edu.ar/wp-content/uploads/2018/05/Plan-de-Estudios-Arquitectura-y-Urbanismo.pdf;"1|Proyecto arquitectónico I y Representación
+1|Teorías y producción en la historia de la Arquitectura
+1|Tecnología
+1|Proyecto arquitectónico II
+1|Forma y representación I
+1|Matemática aplicada a la Arquitectura I
+1|Construcciones e instalaciones I
+2|Proyecto arquitectónico III
+2|Forma y representación II
+2|Historia de la Arquitectura I
+2|Matemática aplicada a la Arquitectura II
+2|Proyecto arquitectónico IV
+2|Forma y representación III
+2|Sistemas estructurales básicos
+2|Construcciones e instalaciones II
+3|Proyecto arquitectónico V
+3|Urbanismo I
+3|Historia de la Arquitectura II
+3|Construcciones e instalaciones III
+3|Proyecto arquitectónico VI
+3|Urbanismo II
+3|Sistemas estructurales simples
+3|Construcciones e instalaciones IV
+4|Proyecto arquitectónico VII
+4|Urbanismo III
+4|Historia de la Arquitectura III
+4|Sistemas estructurales complejos
+4|Proyecto arquitectónico VIII
+4|Diseño estructural
+4|Construcciones e instalaciones V
+5|Proyecto arquitectónico IX
+5|Teoría y crítica de la Arquitectura
+5|Arquitectura legal
+5|Organización y gestión de obra
+5|Práctica profesional
+5|Trabajo final de carrera";lector grilla por cuatrimestre Plan 2007 UNL;;"Res. CS 702/25: 36 asignaturas obligatorias por nivel (año = nivel/2 redondeado hacia arriba); sin electivas ni caja curricular";UNL;a1ff4ec2-ae15-49b7-a2ba-6b5fcd27ab30

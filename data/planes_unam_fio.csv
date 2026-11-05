@@ -1,0 +1,39 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNaM;Ingeniería Electrónica;5;;;https://www.fio.unam.edu.ar/Secretarias/Academica/planes-estudio/ing-electronica-2013.pdf;"1 | Álgebra y Geometría Analítica
+1 | Cálculo 1
+1 | Física 1
+1 | Química
+1 | Sistemas de Representación Gráfica
+1 | Ingeniería y Sociedad
+2 | Cálculo 2
+2 | Probabilidad y Estadística 1
+2 | Física 2
+2 | Informática
+2 | Matemática Aplicada
+2 | Tecnología Electrónica
+2 | Física 3
+2 | Ingeniería e Industrias
+3 | Análisis de Circuitos
+3 | Señales y Sistemas
+3 | Computación
+3 | Dispositivos Electrónicos
+3 | Máquinas e Instalaciones Eléctricas
+3 | Electromagnetismo
+3 | Electrónica Analógica
+3 | Inglés 1
+4 | Mediciones Electrónicas
+4 | Técnicas Digitales 1
+4 | Sistemas de Control 1
+4 | Economía y Organización de la Producción
+4 | Propagación y Antenas
+4 | Sistemas de Control 2
+4 | Técnicas Digitales 2
+4 | Inglés 2
+5 | Electrónica de Potencia
+5 | Comunicaciones 1
+5 | Legislación y Ejercicio Profesional
+5 | Higiene, Seguridad y Medio Ambiente
+5 | Procesamiento de Señales
+5 | Comunicaciones 2
+5 | Instrumentación y Automatismos Industriales
+5 | Proyecto y Diseño Electrónico";lector pdf_fio_unam;;Plan de la FIO (código, régimen, año): sin la Práctica Profesional Supervisada (200 horas, no es asignatura);;34b6fb7a-6dc9-4b74-8571-ca3f14b5462b

@@ -1,0 +1,22 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UCSE;Tecnicatura Universitaria en Administración de Empresas Turísticas;3;;;https://www.ucse.edu.ar/wp-content/uploads/2020/11/Tecnicatura-admin-empresas-turisticas_compressed.pdf;"Sistema de información contable
+Administración general
+Estadística
+Informática para la gestión
+Doctrina Social de la Iglesia
+Ética y profesión
+Inglés: nivel I
+Inglés: nivel II
+Introducción al turismo
+Organización y gestión de empresas de servicios
+Recursos territoriales turísticos: Asia, África, Europa y Oceanía
+Recursos territoriales turísticos americanos
+Fundamentos de marketing
+Estructura del mercado turístico
+Administración del personal
+Desarrollo de productos y servicios turísticos
+Comercialización de productos y servicios turísticos
+Operación de agencias de viajes
+Organización y logística de eventos
+Técnicas de servicios y de Atención al cliente
+Practicum: Formación en centro de trabajo";IA operador máquina fija (cotejo literal);;Folleto del plan (PDF con texto) lista las materias por área, sin año de cursada, cargadas sin año. Duración 3 años según el folleto.;Universidad Católica de Santiago del Estero;65ca9f5b-25a3-49d3-bc57-da3230b86b97

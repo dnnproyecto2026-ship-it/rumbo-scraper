@@ -13,6 +13,17 @@ class PlanPorSemestres(unittest.TestCase):
         self.assertEqual(plan_por_semestres(html), [("Matemática I", 1), ("Contabilidad I", 1),
                                                     ("Matemática II", 1), ("Estadística I", 2)])
 
+    def test_materias_en_lineas_repetidas_bajo_cada_semestre(self):
+        html = """<h2>PRIMER AÑO</h2><h2>PRIMER AÑO</h2><h3>PRIMER SEMESTRE</h3>
+        <p>SISTEMA EDUCATIVO E INSTITUCIONES ESCOLARES</p><p>SISTEMA EDUCATIVO E INSTITUCIONES ESCOLARES</p>
+        <p>Descargar programa</p><p>DIVISIÓN UNICA</p><p>- Ares Bargas, Vanina</p><p>(Profesor Adjunto - DS)</p>
+        <h3>SEGUNDO SEMESTRE</h3><p>ENSEÑANZAS Y CURRÍCULUM</p><p>ENSEÑANZAS Y CURRÍCULUM</p><p>Descargar programa</p>
+        <h2>SEGUNDO AÑO</h2><h2>SEGUNDO AÑO</h2><h3>TERCER SEMESTRE</h3>
+        <p>PRACTICA DOCENTE I</p><p>PRACTICA DOCENTE I</p><p>Descargar programa</p>
+        <p>Contacto</p>"""
+        self.assertEqual(plan_por_semestres(html), [("Sistema Educativo e Instituciones Escolares", 1),
+                                                    ("Enseñanzas y Curriculum", 1), ("Práctica Docente I", 2)])
+
 
 class PlanFamaf(unittest.TestCase):
     def test_tarjetas_por_anio_sin_las_carreras_que_la_comparten(self):

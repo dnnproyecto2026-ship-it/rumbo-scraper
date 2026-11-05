@@ -1,0 +1,29 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNNE;Licenciatura en Diseño Industrial;5;;;https://www.arq.unne.edu.ar/wp-content/uploads/2022/10/Plan_diseno_industrial.pdf;"1|Diseño Industrial I
+1|Morfología I
+1|Introducción a la Tecnología
+1|Sistema de Representación
+1|Historia del Diseño Industrial
+2|Diseño Industrial II
+2|Morfología II
+2|Ergonomía
+2|Física
+2|Tecnología de Materiales y Procesos I
+2|Sistema de Representación II
+2|Historia de la Industria y el Diseño Argentino
+3|Diseño Industrial III
+3|Morfología III
+3|Ergonomía II
+3|Tecnología de Materiales y Procesos II
+3|Producción y Demanda Regional
+3|Gestión del Diseño
+3|Trabajo Síntesis Ciclo
+4|Diseño Industrial IV
+4|Análisis de Productos
+4|Seminario I
+4|Tecnologías e Innovación
+4|Legislación y Práctica Profesional
+5|Diseño Industrial V
+5|Seminario II
+5|Práctica Profesional Asistida
+5|Planificación de la Producción";lector cuadro 14 plan UNNE;;"Cuadro 14 del plan (29 asignaturas numeradas por año; sin la Electiva, sin año propio). Cargas por año cierran con 630/690/710/630/600.";UNNE;70dad62f-2be1-4344-8bf7-80cbd6eba936

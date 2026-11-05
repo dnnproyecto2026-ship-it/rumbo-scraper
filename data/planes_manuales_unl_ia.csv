@@ -1,0 +1,34 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNL;Ingeniería en Inteligencia Artificial;5;;;https://www.unl.edu.ar/wp-content/uploads/2018/05/Res.C.S.N289-FICH-1073419-21-2.pdf;"1|Cálculo I
+1|Álgebra I
+1|Programación I
+1|Introducción a la inteligencia artificial
+1|Cálculo II
+1|Álgebra II
+1|Programación II
+1|Introducción a los sistemas ciber-físicos
+2|Física I
+2|Cálculo III
+2|Programación III
+2|Probabilidad y estadística
+2|Ecuaciones diferenciales ordinarias
+2|Laboratorio de datos I
+2|Física II
+2|Lógica y computabilidad
+2|Taller de inglés para la comunicación técnica
+3|Señales y sistemas
+3|Organización de las computadoras
+3|Optimización
+3|Inferencia estadística
+3|Inteligencia artificial
+3|Ingeniería de software
+3|Modelos y simulación
+3|Aprendizaje automático
+3|Laboratorio de datos II
+3|Control de sistemas
+3|Taller de lectura y escritura técnica
+3|Taller de orientación para la carrera
+4|Economía y emprendedorismo
+5|Ética en inteligencia artificial y robótica
+5|Proyecto final de carrera
+5|Práctica profesional supervisada";lector grilla por cuatrimestre Res. CS 289 UNL;;Cuadro 'Organización por cuatrimestre' (texto del PDF): ciclo inicial completo (29 = 26 asignaturas + 3 talleres) y, del ciclo superior, solo lo común a los tres trayectos (Economía y emprendedorismo, Ética, Proyecto final, PPS). Sin las asignaturas y optativas propias de cada trayecto formativo.;UNL;3a1cf982-2e81-48a7-9f42-65035dd2d869

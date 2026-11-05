@@ -1,0 +1,21 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UCSE;Tecnicatura Universitaria en Gestión de Organizaciones del Deporte;3;;;https://www.ucse.edu.ar/wp-content/uploads/2020/07/tec-gest-org-deport.pdf;"1 | Sistema de información contable
+1 | Matemática
+1 | Principio de Derecho
+1 | Administración general
+1 | Política y organización institucional del deporte
+1 | Fundamentos de los deportes
+1 | Deporte y sociedad
+2 | Contabilidad gerencial
+2 | Informática aplicada
+2 | Doctrina social de la Iglesia
+2 | Estadística descriptiva y probabilidades
+2 | Legislación en el deporte
+2 | Organización de entidades deportivas
+2 | Medicina del deporte
+3 | Comercialización
+3 | Infraestructura deportiva
+3 | Servicio comunitario
+3 | Organización y logística de eventos
+3 | Recursos humanos
+3 | Prácticum: Formación en centro de trabajo";IA operador máquina fija (cotejo literal);;Folleto del plan (PDF con texto), 3 años, 20 materias por año.;Universidad Católica de Santiago del Estero;19fc797e-c954-4adf-8d3a-161e4b2a43d7

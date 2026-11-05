@@ -1,0 +1,40 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNL;Ingeniería Ambiental;5;;;https://www.unl.edu.ar/wp-content/uploads/2018/05/832_25_FICH-1265674-25_modif_plan_Ing_Ambiental.pdf;"1|Introducción a la Ingeniería
+1|Álgebra y Geometría
+1|Cálculo I
+1|Sistemas de Representación Gráfica
+1|Química General e Inorgánica
+1|Fundamentos de Programación
+1|Cálculo II
+1|Elementos de Cartografía y Topografía
+2|Física I
+2|Cálculo III
+2|Química Orgánica Ambiental
+2|Probabilidad y Estadística
+2|Modelación Matemática y Numérica
+2|Geología e Hidrología General
+2|Química y Monitoreo Ambiental
+2|Física II
+3|Inglés Técnico
+3|Mecánica de Fluidos
+3|Fisicoquímica
+3|Balances de Materia y Energía
+3|Ecología y Recursos Naturales
+3|Fisicoquímica y Transporte en Suelos
+3|Microbiología Ambiental
+3|Hidráulica Ambiental
+4|Normativa Ambiental
+4|Análisis de Riesgo Ambiental
+4|Procesos Fisicoquímicos
+4|Contaminación Atmosférica
+4|Procesos Biológicos
+4|Modelación Ambiental
+4|Gestión Ambiental
+4|Tecnología, Ambiente y Sociedad
+5|Residuos Sólidos
+5|Diseño de Sistemas de Agua Potable y Residuales
+5|Ingeniería Económica
+5|Energía Sustentable
+5|Remediación Ambiental
+5|Obras e Instalaciones en Ingeniería Ambiental
+5|Taller de Proyecto de Ingeniería";lector grilla curricular Res. CS 832/25 UNL;;"Grilla 'Organización del Currículo' (imagen, p. 21 del PDF): 8 asignaturas por año, 10 cuatrimestres; año por cuatrimestre. Sin la Optativa (33) ni PPS/PFC/Taller de Comunicación Efectiva (requisitos sin año).";UNL;b6ad51eb-6c9d-473a-ba50-e0dfae5e7bb3

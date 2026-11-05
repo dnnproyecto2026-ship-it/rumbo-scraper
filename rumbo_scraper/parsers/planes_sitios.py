@@ -107,8 +107,8 @@ def _agregar(materias: list[tuple[str, int]], nombre: str, anio: int | None) -> 
     # Its term as UM writes it: "Procesamiento de Imágenes (s2)", "(un semestre)".
     nombre = re.sub(r"(?i)\s*\((?:s\d|un semestre|anual)\)$", "", nombre)
     nombre = re.sub(r"(?i)\s+(?:anual|cuatrimestral|\d\s*[°º]\s*c)$", "", nombre)
-    # (An acronym stays one: "TFG", "PPS".)
-    if nombre.isupper() and len(nombre) > 5:
+    # (An acronym stays one: "TFG", "PPS", "A.L.G.A" as UNSa writes its algebra.)
+    if nombre.isupper() and len(nombre) > 5 and not re.fullmatch(r"(?:[A-ZÁÉÍÓÚÑ]\.){2,}[A-ZÁÉÍÓÚÑ]?", nombre):
         from rumbo_scraper.parsers.guias_nacionales import con_tildes
 
         nombre = con_tildes(nombre)
@@ -460,11 +460,15 @@ def plan_ucse(texto_con_columnas: str) -> list[tuple[str, int]]:
             continue
         if texto.startswith("£") and anio:
             renglones.append([texto.lstrip("£ ").strip(), anio])
-        elif izquierda.startswith("  ") and renglones and renglones[-1][1] == anio:
+        elif renglones and renglones[-1][1] == anio and (
+                izquierda.startswith("  ") or texto[0].islower() or renglones[-1][0].endswith(",")):
+            # (A wrapped name may also go on at the bullets' own margin:
+            # "Pensamiento político, económico" / "y social contemporáneo".)
             renglones[-1][0] += " " + texto
     for nombre, anio_ in renglones:
         # The brochure's "fi" ligature comes out split: "Áf rica", "suf iciente".
-        _agregar(materias, re.sub(r"(?<=\w)f (?=[a-záéíóúñ]{2,})", "f", nombre), anio_)
+        nombre = re.sub(r"(?<=\w)f (?=[a-záéíóúñ]{2,})", "f", nombre)
+        _agregar(materias, nombre[:1].upper() + nombre[1:], anio_)
     return desde_el_primero(materias)
 
 
@@ -509,6 +513,40 @@ def plan_por_codigo_en_texto(texto_con_columnas: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+# A plan's year headings as ``pdftotext -layout`` gives them ("Primer Año"),
+# and its rows numbered by year ("01.01   Introducción a la Arquitectura
+# ANUAL.", "4.19 Proyecto Arquitectónico I", "06.30 Idioma Moderno").
+_ANIO_DEL_PLAN = re.compile(r"(?i)^\s*(primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o\s*$")
+_NUMERO_DE_ANIO = {"primer": 1, "segundo": 2, "tercer": 3, "cuarto": 4, "quinto": 5, "sexto": 6}
+_FILA_CON_CODIGO_DE_ANIO = re.compile(r"^\s*(\d{1,2})\.(\d{2})\s+(\S.*?)(?:\s{2,}(?:ANUAL|CUAT)\.?(?:\s|$)|\s*$)")
+_FIN_DE_LAS_ASIGNATURAS = re.compile(r"(?i)^\s*(?:[IVX]+(?:\.\d+)+\.?\s*)?Áreas de Conocimientos\b")
+
+
+def plan_codigo_y_anio(texto_con_columnas: str) -> list[tuple[str, int]]:
+    """A plan that numbers each subject by its year under a heading per year
+    (UNR Arquitectura, Res. 713/08), as ``pdftotext -layout`` gives it: the
+    code's first figure is the year and must be the heading's, else the
+    plan is not read. The subjects end where the plan's areas begin."""
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for linea in (texto_con_columnas or "").splitlines():
+        if _FIN_DE_LAS_ASIGNATURAS.match(linea):
+            break
+        encabezado = _ANIO_DEL_PLAN.match(linea)
+        if encabezado:
+            anio = _NUMERO_DE_ANIO[encabezado.group(1).lower()]
+            continue
+        fila = _FILA_CON_CODIGO_DE_ANIO.match(linea)
+        if fila and anio is not None:
+            if int(fila.group(1)) != anio:
+                return []
+            _agregar(materias, fila.group(3), anio)
+    return materias
+
+
+plan_codigo_y_anio.respaldo = True  # its other layouts go to the general reader
+
+
 # UNNOBA's plans site (planesdeestudio.unnoba.edu.ar): a heading per year
 # ("1º Año"), a button per subject (class "subject") with its code after it
 # ("Física I (00131)"); an elective's possible subjects are in a <dialog>
@@ -532,6 +570,9 @@ def plan_unnoba(html: str) -> list[tuple[str, int]]:
 _COLUMNA_DEL_NOMBRE = re.compile(r"(?i)^(unidad(es)? curricular(es)?|asignaturas?|materias?|espacios? curriculares?)$")
 
 
+_FIN_DE_LA_TABLA = re.compile(r"(?i)^(otros requisitos|materias obligatorias|t[ií]tulos? (obtenido|final)|carga horaria|observaciones|requisitos)")
+
+
 def plan_tabla_por_columna(html: str) -> list[tuple[str, int]]:
     materias: list[tuple[str, int]] = []
     for tabla in BeautifulSoup(html or "", "html.parser").find_all("table"):
@@ -542,8 +583,14 @@ def plan_tabla_por_columna(html: str) -> list[tuple[str, int]]:
                 columna = next((i for i, c in enumerate(celdas) if _COLUMNA_DEL_NOMBRE.match(c)), None)
                 continue
             if len(celdas) == 1 or (celdas and all(not c for c in celdas[1:])):
-                # Another heading ("Otros requisitos") ends the year's rows.
-                anio = anio_de(celdas[0])
+                # A term heading ("Primer cuatrimestre") stays inside its year,
+                # and so does a stray one-cell row ("Portugués I" under an
+                # exam); a closing heading ("Otros requisitos") ends the
+                # year's rows.
+                if _FIN_DE_LA_TABLA.match(celdas[0]):
+                    anio = None
+                elif anio_de(celdas[0]):
+                    anio = anio_de(celdas[0])
                 continue
             if anio and columna < len(celdas):
                 _agregar(materias, celdas[columna].rstrip("*").strip(), anio)
@@ -571,6 +618,10 @@ _UCASAL_NO_ES = re.compile(r"(?i)^(prueba de suficiencia|plan de estudio|carrera
 
 
 _UCASAL_UNIDAD = re.compile(r"^\d{2} \d{4} (.+?)(?:\s{2,}|\s+)(\d+)\s+\d\s+(?:Anual|Sem\.)")
+# The heading each page of the detailed plan repeats ("PLAN DE ESTUDIO Y
+# CORRELATIVIDADES DETALLADAS", "CARRERA: 31 - …", "MODALIDAD: PRESENCIAL … PLAN: 2010",
+# "Página 2 de 2"): it ends the subject before it, and is no part of any name.
+_UCASAL_ENCABEZADO_DE_PAGINA = re.compile(r"^(?:PLAN DE ESTUDIO Y CORRELATIVIDADES|CARRERA:|MODALIDAD:|P[áa]gina\s+\d+\s+de\s+\d+)")
 
 
 def plan_ucasal_correlatividades(texto_con_columnas: str) -> list[tuple[str, int]]:
@@ -586,7 +637,10 @@ def plan_ucasal_correlatividades(texto_con_columnas: str) -> list[tuple[str, int
 
     def cerrar() -> None:
         nonlocal abierta
-        nombre = " ".join(abierta or [])
+        # (A name wrapped on a hyphen, "DESARROLLO PSICO-" / "MOTRIZ", is one word.)
+        nombre = ""
+        for trozo in abierta or []:
+            nombre = nombre + trozo if nombre.endswith("-") else f"{nombre} {trozo}".strip()
         # (A name cut short, "PSICOLOGÍA EDUCAC.", is the prerequisites' column, not the unit's.)
         if abierta is not None and anio and not re.search(r"\b[A-Za-zÁÉÍÓÚÑáéíóúñ]{3,}\.(?:\s|$)", nombre):
             _agregar(materias, nombre, anio)
@@ -594,7 +648,11 @@ def plan_ucasal_correlatividades(texto_con_columnas: str) -> list[tuple[str, int
 
     for linea in (texto_con_columnas or "").replace("\f", "\n").splitlines():
         crudo = linea.replace("\xa0", " ").rstrip()
-        ano = re.match(r"^\s*(\d)\s*[°º]\s*A[ñn]o\s*$", crudo)
+        # (A later page repeats the heading, and some years are "3   Año" with no degree sign.)
+        if _UCASAL_ENCABEZADO_DE_PAGINA.match(crudo.strip()):
+            cerrar()
+            continue
+        ano = re.match(r"^\s*(\d)\s*[°º]?\s*A[ñn]o\s*$", crudo)
         if ano:
             cerrar()
             anio = int(ano.group(1))
@@ -607,8 +665,11 @@ def plan_ucasal_correlatividades(texto_con_columnas: str) -> list[tuple[str, int
         if abierta is not None:
             # The name's next line: indented, in capitals, before the prerequisites' columns.
             trozo = re.split(r"\s{2,}", crudo.strip())[0] if crudo.startswith("        ") else ""
+            # (A name cut after a connecting word goes on whatever the line starts with:
+            # "… JARDÍN MATERNAL, 2 Y" / "3 AÑO", where the 3 is the name's.)
+            sigue_el_nombre = bool(abierta) and bool(re.search(r"\s(?:Y|E|O|DE|DEL|LA|EL|LOS|LAS|EN|CON)$", " ".join(abierta)))
             if trozo and not re.match(r"^(?:Aprob|Reg|\.)", trozo) and trozo == trozo.upper() \
-                    and re.search(r"[A-ZÁÉÍÓÚÑ]", trozo) and not re.search(r"\d", trozo[:3]):
+                    and re.search(r"[A-ZÁÉÍÓÚÑ]", trozo) and (sigue_el_nombre or not re.search(r"\d", trozo[:3])):
                 abierta.append(trozo)
             elif not crudo.strip() or re.match(r"^\s*P[áa]gina\b", crudo):
                 continue
@@ -912,6 +973,118 @@ def plan_en_lista(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(_plan_en_lista(html))
 
 
+def plan_nutricion_fcm(html: str) -> list[tuple[str, int]]:
+    """The UNC Nutrición's "Plan de Estudio 2024" page: a heading per year
+    ("1° año") with its subjects under terms ("1° cuatrimestre", not subjects).
+    The Ingreso's Ciclo is the first year's own list, and the "Optativa I:"
+    label is not a subject: its three choices are, under the year they sit in.
+    The page's correlatividades end the plan."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    for parte in soup.find_all(["script", "style", "nav", "header", "footer", "aside"]):
+        parte.decompose()
+    contenido = soup.find("article") or soup.find("main") or soup
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for linea in contenido.get_text("\n").split("\n"):
+        linea = clean_text(linea)
+        if linea.startswith("Plan de Correlatividades"):
+            break
+        if not linea:
+            continue
+        if m := re.fullmatch(r"([1-5])° año", linea):
+            anio = int(m.group(1))
+        elif (anio is None or re.fullmatch(r"[12]° cuatrimestre", linea) or linea in ("ASIGNATURAS", "Ingreso")
+              or linea.startswith("Ciclo de Iniciación") or linea.endswith(":")):
+            continue
+        else:
+            materias.append((linea, anio))
+    return desde_el_primero(materias)
+
+
+def plan_malla_por_anio(html: str) -> list[tuple[str, int]]:
+    """The UNC Fonoaudiología's "Malla Académica" page: a heading per year
+    ("1° Año") and, in the column after it, a paragraph per subject. A slot
+    with no name ("Optativa") is not a subject, and a plan that has one is not
+    the whole plan: the electives the Facultad offers are not on the page
+    (the same as Corretaje's, bitácora 462). So the page gives nothing then."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    materias: list[tuple[str, int]] = []
+    for titulo in soup.find_all(["h2", "h3", "h4"]):
+        anio = anio_de(_texto(titulo))
+        if not anio:
+            continue
+        columna = titulo.find_parent("div")
+        bloque = columna.find_next_sibling("div") if columna else None
+        if bloque is None:
+            return []
+        for parrafo in bloque.find_all("p"):
+            texto = _texto(parrafo)
+            if re.fullmatch(r"(?i)(?:asignaturas?\s+)?(?:optativas?|electivas?)", texto):
+                return []
+            _agregar(materias, texto, anio)
+    return desde_el_primero(materias)
+
+
+_CUATRIMESTRE_O_ANUALES = re.compile(r"(?i)^(?:primer|segundo)\s+cuatrimestre$|^materias anuales$")
+
+
+def _lineas_del_parrafo(parrafo: Tag) -> list[str]:
+    """The paragraph's lines, one per line break. A subject that goes on to a
+    second line ("Seminario de Sistematización y" / "Redacción de tesina") is
+    one: a line that ends in "y" goes on."""
+    lineas: list[str] = [""]
+    for nodo in parrafo.children:
+        if getattr(nodo, "name", None) == "br":
+            lineas.append("")
+        else:
+            lineas[-1] += nodo.get_text(" ") if isinstance(nodo, Tag) else str(nodo)
+    unidas: list[str] = []
+    for linea in (clean_text(l).replace("\xa0", " ").strip() for l in lineas):
+        if not linea:
+            continue
+        if unidas and unidas[-1].endswith(" y"):
+            unidas[-1] += " " + linea
+        else:
+            unidas.append(linea)
+    return unidas
+
+
+def plan_parrafo_por_anio(html: str) -> list[tuple[str, int]]:
+    """The UNC Trabajo Social's "plan de estudio" page: a paragraph per year
+    ("Primer año", then its terms and "Materias anuales" in italics, and the
+    subjects one per line). The paragraph after the last year ("Materias que
+    pueden cursarse durante toda la carrera") lists slots, not subjects: the
+    plan is not whole, so the page gives nothing. Only that career's page is
+    read (its title is "trabajo social")."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    if "trabajo social" not in _texto(soup.select_one("h2.titulo-carrera")).lower():
+        return []
+    cuerpo = soup.select_one(".field-name-body .field-item")
+    if cuerpo is None:
+        return []
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for parrafo in cuerpo.find_all("p"):
+        lineas = _lineas_del_parrafo(parrafo)
+        if not lineas:
+            continue
+        if re.fullmatch(r"(?i)(?:primer|segundo|tercer|cuarto|quinto)\s+año", lineas[0]):
+            anio = anio_de(lineas.pop(0))
+        elif anio is None:
+            continue
+        elif not _CUATRIMESTRE_O_ANUALES.match(lineas[0]):
+            # (A year's second paragraph starts with its term.) What can be taken any time ("Computación, Idioma,
+            # Cursos Libres", "Seminarios Optativos") is slots, not subjects: the plan is not whole (as Fonoaudiología's).
+            if re.match(r"(?i)materias que pueden cursarse", lineas[0]):
+                return []
+            break
+        for linea in lineas:
+            if _CUATRIMESTRE_O_ANUALES.match(linea) or linea.startswith("("):
+                continue
+            _agregar(materias, linea, anio)
+    return desde_el_primero(materias)
+
+
 def _plan_tablas_por_anio(html: str) -> list[tuple[str, int]]:
     """A heading per year ("Primer Año") and, under it, a table of one
     subject per row (the UNR's Ciencia Política): a table under any other
@@ -931,7 +1104,10 @@ def _plan_tablas_por_anio(html: str) -> list[tuple[str, int]]:
     return materias
 
 
-def plan_tablas_por_anio(html: str) -> list[tuple[str, int]]:
+def plan_fcpolit_por_anio(html: str) -> list[tuple[str, int]]:
+    """UNR's Ciencia Política faculty pages (fcpolit.unr.edu.ar). Named apart
+    from ``plan_tablas_por_anio``: a later definition of that name hid this one
+    and the faculty's plans read 0."""
     return desde_el_primero(_plan_tablas_por_anio(html))
 
 
@@ -1039,6 +1215,47 @@ def plan_unvm(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(_plan_unvm(html))
 
 
+def _plan_siglo21(html: str) -> list[tuple[str, int]]:
+    """Siglo 21, two layouts: a tab per year ("1° año", then "Extras") with a
+    panel per tab, or a heading per year ("Primer año") under "Conocé nuestro
+    plan de estudio". Either way the terms' subjects are bullets, and the
+    extras ("Práctica Solidaria", "Materias electivas") are not subjects.
+    A page that lists a subject twice (Psicología's orientations) is not one
+    plan: nothing."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    materias: list[tuple[str, int]] = []
+    listadas: list[str] = []
+
+    def leer(li: Tag, anio: int) -> None:
+        listadas.append(comparison_key(_texto(li)))
+        # (Where a plan lists it, in a term or at the end, it is the extras' practice.)
+        if not re.match(r"(?i)pr[áa]ctica solidaria\.?$", _texto(li)):
+            _agregar(materias, _texto(li), anio)
+
+    pestanias = [_texto(boton) for boton in soup.select(".study-plan__tab")]
+    if pestanias:
+        for pestania, panel in zip(pestanias, soup.select(".study-plan__panel")):
+            anio = anio_de(pestania)
+            for li in (panel.select(".study-plan__content li") if anio else []):
+                leer(li, anio)
+    else:
+        titulo = next((h for h in soup.find_all("h2") if "plan de estudio" in _texto(h).lower()), None)
+        anio = None
+        for elemento in (titulo.find_all_next(["h2", "h3", "h4", "h5", "h6", "li"]) if titulo else []):
+            if elemento.name == "li":
+                if anio:
+                    leer(elemento, anio)
+            elif elemento.name == "h6" and anio_de(_texto(elemento)):
+                anio = anio_de(_texto(elemento))
+            else:
+                break
+    return materias if len(listadas) == len(set(listadas)) else []
+
+
+def plan_siglo21(html: str) -> list[tuple[str, int]]:
+    return desde_el_primero(_plan_siglo21(html))
+
+
 def _plan_ucalp(html: str) -> list[tuple[str, int]]:
     """UCALP, two layouts: its plan pages (/plan-de-estudio/<slug>/), a fold
     per year ("1er. Año") with each subject in a bullet's span; or a career
@@ -1053,19 +1270,26 @@ def _plan_ucalp(html: str) -> list[tuple[str, int]]:
             for li in panel.select("li"):
                 _agregar(materias, _texto(li.find("span") or li), anio)
         return materias
-    titulo = next((h for h in soup.find_all("h2") if "plan de estudio" in _texto(h).lower()), None)
-    anio = None
-    for elemento in (titulo.find_all_next(["h2", "h3", "h4", "h5", "h6", "strong", "li"]) if titulo else []):
-        texto = _texto(elemento)
-        # The electives' pool ("Asignaturas optativas") and, past the plan,
-        # each campus's address and mail under an h3 ("La Plata").
-        if elemento.name in ("h2", "h3") or (elemento.name == "strong" and re.match(r"(?i)asignaturas optativas|optativas$", texto)):
+    # Every heading that names the plan, the first with subjects under it: a
+    # page's tagline ("Plan de estudio innovador") can come before the plan's
+    # own "Plan de Estudios" (the Auxiliar Odontológico's).
+    for titulo in [h for h in soup.find_all("h2") if "plan de estudio" in _texto(h).lower()]:
+        anio = None
+        for elemento in titulo.find_all_next(["h2", "h3", "h4", "h5", "h6", "strong", "li"]):
+            texto = _texto(elemento)
+            # The electives' pool ("Asignaturas optativas") and, past the plan,
+            # each campus's address and mail under an h3 ("La Plata").
+            if elemento.name in ("h2", "h3") or (elemento.name in ("strong", "h6") and re.match(
+                    r"(?i)asignaturas optativas|optativas$|electivas$", texto)):
+                break
+            nuevo = anio_de(texto)
+            if nuevo:
+                anio = nuevo
+            elif elemento.name == "li":
+                # ("Física Aplicada Semestral": its term, as the "(A)" and "(C)" of other pages.)
+                _agregar(materias, re.sub(r"\s*\((?:A|C|\d)\)\s*$|\s+Semestral$", "", texto), anio)
+        if materias:
             break
-        nuevo = anio_de(texto)
-        if nuevo:
-            anio = nuevo
-        elif elemento.name == "li":
-            _agregar(materias, re.sub(r"\s*\((?:A|C|\d)\)\s*$", "", texto), anio)
     return materias
 
 
@@ -1111,6 +1335,54 @@ def _plan_unlpam(html: str) -> list[tuple[str, int]]:
 
 def plan_unlpam(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(_plan_unlpam(html))
+
+
+def plan_ing_unlpam(html: str) -> list[tuple[str, int]]:
+    """UNLPam, Ingeniería ("planestudio?pk=11"): a table with a header row per
+    year ("Primer Año") and per term, a linked subject per row; the rows after
+    the last year's ("Actividades": English, internships) belong to no year."""
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for fila in BeautifulSoup(html or "", "html.parser").find_all("tr"):
+        encabezado = fila.find("th")
+        if encabezado:
+            clases = encabezado.get("class") or []
+            if "table-danger" in clases:
+                anio = anio_de(_texto(encabezado))
+            elif "table-info" not in clases:
+                anio = None
+            continue
+        celda = fila.find("td")
+        if anio and celda and celda.find("a"):
+            _agregar(materias, _texto(celda), anio)
+    return desde_el_primero(materias)
+
+
+_TERMINO_VET_UNLPAM = re.compile(r"(?i)^(?:primer|segundo) cuatrimestre$|^anuales?$")
+
+
+def plan_vet_unlpam(html: str) -> list[tuple[str, int]]:
+    """UNLPam, Veterinaria ("academico?id=6"): per year ("Primer Año") a
+    list of blocks of three lines (term, subject, teacher). The sixth year's
+    orientations ("Orientación en ...") are not the common segment: the
+    year stops at the first one."""
+    lineas = [clean_text(x).replace("\xa0", " ").strip()
+              for x in BeautifulSoup(html or "", "html.parser").get_text("\n").split("\n")]
+    materias: list[tuple[str, int]] = []
+    anio = None
+    cortado = False
+    for i, linea in enumerate(lineas):
+        if not linea:
+            continue
+        if re.match(r"(?i)^(?:primer|segundo|tercer|cuarto|quinto|sexto) a[ñn]o$", linea):
+            anio, cortado = anio_de(linea), False
+        elif re.match(r"(?i)^orientaci[óo]n\b", linea):
+            cortado = True
+        elif anio and not cortado and _TERMINO_VET_UNLPAM.match(linea):
+            siguiente = next((x for x in lineas[i + 1:] if x), "")
+            if siguiente and not _TERMINO_VET_UNLPAM.match(siguiente):
+                _agregar(materias, siguiente, anio)
+    return desde_el_primero(materias)
 
 
 def _plan_list_group(html: str) -> list[tuple[str, int]]:
@@ -1642,6 +1914,188 @@ def plan_dngu(texto_con_columnas: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+_TITULO_ANIO_DNGU = re.compile(r"(?i)^(?:(?:primer|segundo)\s+ciclo\.?\s*)?(primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o$")
+_REGIMEN_DNGU = re.compile(r"(?i)^(?:cuatrimestral|anual|bimestral|trimestral|semestral|mensual)$")
+
+
+def plan_dngu_codigo(paginas: list[list[dict]]) -> list[tuple[str, int]]:
+    """The Ministry annex whose rows start with a five-digit code split over
+    two lines ("31310" above, the last digit "1" below), UADER's
+    Educación Física: ``paginas`` are the pages' words (``text``, ``x0``,
+    ``x1``, ``top``). Every cell is centred on its row, so the row's centre
+    is the middle of its code's two lines and its name has as many lines
+    above that centre as below it (a line on it, if odd): the lines are
+    dealt out row by row on that count, the above ones being what the
+    previous row left. A row whose digit is on the next page takes that
+    page's first line beside the digit. The code's fourth digit is the year
+    and must agree with the heading ("PRIMER AÑO"); a plan where it does not,
+    or where the lines do not come out even, is not read."""
+    filas: list[dict] = []
+    anio = None
+    for palabras in paginas:
+        encabezado = next((w for w in palabras if w["text"].upper() == "REGIMEN"), None)
+        if not encabezado:
+            continue
+        fondo = max((w["top"] for w in palabras if w["text"] in ("SEMANAL", "TOTAL") and w["top"] < encabezado["top"] + 30),
+                     default=encabezado["top"])
+        palabras = [w for w in palabras if w["top"] > fondo + 3]
+        fin = next((w["top"] for w in palabras if w["text"].upper() == "OTROS"), None)
+        if fin is not None:
+            # "OTROS REQUISITOS" run to the footer ("CARGA HORARIA TOTAL: 2430
+            # HORAS") when a second cycle goes on below it.
+            total = next((w["top"] for w in palabras if w["text"] == "TOTAL:" and w["top"] > fin), None)
+            palabras = [w for w in palabras if w["top"] < fin - 2 or (total is not None and w["top"] > total + 3)]
+        regimenes = [w["x0"] for w in palabras if _REGIMEN_DNGU.match(w["text"]) and w["x0"] > encabezado["x0"] - 20]
+        if not regimenes:
+            continue
+        # (The most common left edge: a regimen glued to its name starts earlier.)
+        columna = Counter(round(x) for x in regimenes).most_common(1)[0][0] + 1
+        codigos = sorted((w for w in palabras if re.fullmatch(r"\d{5}", w["text"]) and w["x0"] < 135), key=lambda w: w["top"])
+        digitos = sorted((w for w in palabras if re.fullmatch(r"\d", w["text"]) and w["x1"] < 135), key=lambda w: w["top"])
+        agrupadas: dict[float, list[dict]] = {}
+        # A year's heading may run past the regimen column ("PRIMER CICLO. PRIMER AÑO"):
+        # its line is read whole.
+        titulos_enteros: dict[float, str] = {}
+        for w in sorted(palabras, key=lambda w: (w["top"], w["x0"])):
+            if w["x0"] < 135 and w["text"].upper() in ("PRIMER", "SEGUNDO"):
+                linea = " ".join(v["text"] for v in sorted(palabras, key=lambda v: v["x0"]) if abs(v["top"] - w["top"]) <= 3)
+                if re.match(_TITULO_ANIO_DNGU, linea):
+                    titulos_enteros[w["top"]] = linea
+        for w in sorted(palabras, key=lambda w: (w["top"], w["x0"])):
+            if any(abs(y - w["top"]) <= 3 for y in titulos_enteros):
+                if not any(abs(y - w["top"]) <= 3 and w["x0"] < 135 and w["text"].upper() in ("PRIMER", "SEGUNDO") for y in titulos_enteros):
+                    continue
+                agrupadas.setdefault(w["top"], []).append({**w, "text": titulos_enteros[w["top"]]})
+                continue
+            if w["x1"] > columna or (re.fullmatch(r"\d{5}|\d", w["text"]) and w["x0"] < 135):
+                continue
+            clave = next((k for k in agrupadas if abs(k - w["top"]) <= 3), w["top"])
+            agrupadas.setdefault(clave, []).append(w)
+        lineas: list[tuple[float, str]] = []
+        for y, ws in sorted(agrupadas.items()):
+            texto = " ".join(w["text"] for w in sorted(ws, key=lambda w: w["x0"]))
+            titulo = re.match(_TITULO_ANIO_DNGU, texto)
+            lineas.append((y, f"@{_ORDINALES_UHIBA[titulo.group(1).lower()]}" if titulo else texto))
+        # The footer between two cycles ("TÍTULO: …" and "CARGA HORARIA TOTAL: …") is not a name.
+        pie = next((n for n, (_, t) in enumerate(lineas) if re.match(r"(?i)^t[ií]tulo:", t)), None)
+        if pie is not None:
+            hasta = next((n for n in range(pie, len(lineas)) if "TOTAL:" in lineas[n][1].upper()), None)
+            if hasta is not None:
+                lineas = lineas[:pie] + lineas[hasta + 1:]
+        # A row with no code and no regimen ("---": "Prácticas Educativas
+        # Territoriales", "Introducción al Campo Profesional", the hours the
+        # plan's notes explain) is not a subject: its lines are left out.
+        for guion in [w["top"] for w in palabras if w["text"] == "---" and abs(w["x0"] - regimenes[0]) < 60]:
+            if not any(abs(c["top"] - guion) <= 14 for c in codigos + digitos):
+                lineas = [l for l in lineas if abs(l[0] - guion) > 14 or l[1].startswith("@")]
+        # The digit that opens the page ends the row the previous page left open.
+        primero = codigos[0]["top"] if codigos else float("inf")
+        for digito in [d for d in digitos if d["top"] < primero]:
+            resto = [l for l in lineas if abs(l[0] - digito["top"]) <= 3 and not l[1].startswith("@")]
+            if filas and filas[-1]["abierta"]:
+                filas[-1]["lineas"] += [t for _, t in resto]
+                filas[-1]["abierta"] = False
+            lineas = [l for l in lineas if l not in resto]
+        digitos = [d for d in digitos if d["top"] >= primero]
+        pagina: list[dict] = []
+        for numero, codigo in enumerate(codigos):
+            siguiente = codigos[numero + 1]["top"] if numero + 1 < len(codigos) else float("inf")
+            digito = next((d for d in digitos if codigo["top"] < d["top"] < siguiente), None)
+            pagina.append({"codigo": codigo["text"], "y": (codigo["top"] + digito["top"]) / 2 if digito else None,
+                           "abierta": digito is None, "lineas": []})
+        if any(f["abierta"] for f in pagina[:-1]):
+            return []
+        # What hangs under the last row after a gap (a note with no code, the
+        # "TÍTULO:" and total hours footer) is not its name: a name's lines are
+        # no more than a line apart.
+        if pagina and not pagina[-1]["abierta"]:
+            borde = float(pagina[-1]["y"]) + 6
+            for y, texto in sorted(lineas):
+                if y > borde - 6 and not texto.startswith("@"):
+                    if y - borde > 16:
+                        lineas = [l for l in lineas if l[0] < y - 1]
+                        break
+                    borde = y
+        # Year headings and name lines, in the order they sit.
+        restantes = [l for l in lineas if not l[1].startswith("@")]
+        titulos = [(y, int(t[1:])) for y, t in lineas if t.startswith("@")]
+        anio_inicial = anio
+        for desde_la_linea in (True, False):
+            anio = anio_inicial
+            posicion = 0
+            y_de = [f["y"] for f in pagina]
+            bien = True
+            for fila in pagina:
+                if fila["abierta"]:
+                    tomadas = restantes[posicion:]
+                    posicion = len(restantes)
+                else:
+                    # The page's first row may sit at the top of its cell, its
+                    # name on the code's own line; or be centred like the rest
+                    # (the page where that leaves a row without name is read
+                    # the other way).
+                    if desde_la_linea and not posicion and restantes and abs(restantes[0][0] - float(codigos[0]["top"])) <= 3:
+                        fila["y"] = restantes[0][0]
+                    antes = [l for l in restantes[posicion:] if l[0] < fila["y"] - 3]
+                    en = [l for l in restantes[posicion + len(antes):] if abs(l[0] - fila["y"]) <= 3]
+                    despues = restantes[posicion + len(antes) + len(en):][:len(antes)]
+                    if len(en) > 1 or len(despues) < len(antes) or any(l[0] <= fila["y"] + 3 for l in despues):
+                        bien = False
+                        break
+                    tomadas = antes + en + despues
+                    # The last row of a page, its name pushed down by the page's end (read the second way).
+                    if not desde_la_linea and not tomadas and fila is pagina[-1] and len(restantes[posicion:]) == 1 \
+                            and 3 < restantes[posicion][0] - fila["y"] <= 8:
+                        tomadas = restantes[posicion:]
+                    posicion += len(tomadas)
+                    if not tomadas:
+                        bien = False
+                        break
+                fila["lineas"] = [t for _, t in tomadas]
+                marca = [a for y, a in titulos if y < (fila["y"] if fila["y"] is not None else float("inf"))]
+                if fila["y"] is None:
+                    marca = [a for _, a in titulos]
+                anio = marca[-1] if marca else anio
+                fila["anio"] = anio
+            if bien and posicion == len(restantes):
+                break
+            for fila, y in zip(pagina, y_de):
+                fila["y"] = y
+        else:
+            return []
+        filas.extend(pagina)
+    materias: list[tuple[str, int]] = []
+    for fila in filas:
+        nombre = clean_text(" ".join(fila["lineas"]))
+        if not nombre or not fila["anio"] or int(fila["codigo"][3]) != fila["anio"]:
+            return []
+        _agregar(materias, nombre, fila["anio"])
+    return desde_el_primero(materias)
+
+
+def plan_dngu_codigo_pdf(ruta: str) -> list[tuple[str, int]]:
+    import pdfplumber
+
+    try:
+        with pdfplumber.open(ruta) as pdf:
+            paginas = [[{"text": w["text"], "x0": w["x0"], "x1": w["x1"], "top": w["top"]}
+                        for w in pagina.extract_words()] for pagina in pdf.pages]
+    except Exception:
+        return []
+    # Words the extraction glued: "31321PRÁCTICAS" (the code to the name's
+    # first word), "DIDÁCTICACuatrimestral" (the name to the regimen).
+    for palabras in paginas:
+        for w in list(palabras):
+            partir = re.match(r"^(\d{5})(\D.*)$", w["text"]) or re.match(
+                r"^(.+?)(Cuatrimestral|Anual|Bimestral|Trimestral|Semestral)$", w["text"])
+            if partir and w["text"] not in {"Cuatrimestral", "Anual"}:
+                ancho = (w["x1"] - w["x0"]) / len(w["text"])
+                corte = w["x0"] + ancho * len(partir.group(1))
+                palabras.append({"text": partir.group(2), "x0": corte, "x1": w["x1"], "top": w["top"]})
+                w["text"], w["x1"] = partir.group(1), corte
+    return plan_dngu_codigo(paginas)
+
+
 def plan_fcf_unam(html: str) -> list[tuple[str, int]]:
     """UNaM Forestales: a table whose rows go in pairs, the years' titles
     ("PRIMER AÑO", "SEGUNDO AÑO") over a cell per year, its subjects a list
@@ -1664,6 +2118,105 @@ def plan_fcf_unam(html: str) -> list[tuple[str, int]]:
                     _agregar(materias, nombre, anio)
         anios = []
     return desde_el_primero(sorted(materias, key=lambda m: m[1]))
+
+
+_CODIGO_FAZ = re.compile(r"^\((\d{3})\)\s*(.+)$")
+
+
+def plan_faz_unt(html: str) -> list[tuple[str, int]]:
+    """UNT Agronomía y Zootecnia (Zootecnista, Veterinaria): a heading per year
+    ("Primer Año", "1) Ciclo Básico - Segundo Año") over its subjects, each
+    "(812) Fisiología Animal I" by its code; under a subject, a line
+    "Correlativas Regulares:" and the line of codes it requires, which are not
+    subjects.  The entrance module, the electives and the orientations (one to
+    choose) are not the plan's.  A page with several plans (Agronomía: 2003, 2024) is not read."""
+    texto = unescape(re.sub(r"<[^>]*>", "\n", html or ""))
+    lineas = [clean_text(l).replace("\xa0", " ") for l in texto.split("\n")]
+    if len({m.group(1) for l in lineas if (m := re.match(r"(?i)^plan (?:de estudio )?(\d{4})$", l))}) > 1:
+        return []
+    materias: list[tuple[str, int]] = []
+    vistos: set[str] = set()
+    anio: int | None = None
+    lista_de_correlativas = False
+    for linea in lineas:
+        if not linea:
+            continue
+        encabezado = re.match(r"(?i)^(?:\d\)\s*ciclo\s+\w+\s*-\s*)?(primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o$", linea)
+        if encabezado:
+            anio = anio_de(encabezado.group(1) + " año")
+            lista_de_correlativas = False
+            continue
+        if re.match(r"(?i)^\d\)\s*(?:ciclo\b|orientaci)", linea):
+            anio = None
+            continue
+        if re.match(r"(?i)^correlativas?\b.*:$", linea):
+            lista_de_correlativas = True
+            continue
+        if lista_de_correlativas:
+            lista_de_correlativas = False
+            continue
+        m = _CODIGO_FAZ.match(linea)
+        if anio and m and m.group(1) not in vistos:
+            # A subject and its requirements on one line: the name is up to the next code.
+            nombre = re.split(r"\s+\(\d{3}\)|\s+correlativas?\b", m.group(2), flags=re.I)[0]
+            vistos.add(m.group(1))
+            if not re.match(r"(?i)(optativa|electiva)", nombre):
+                _agregar(materias, nombre, anio)
+    return desde_el_primero(materias)
+
+
+def plan_facet_unt(html: str) -> list[tuple[str, int]]:
+    """UNT Exactas y Tecnología, the plan page of Ingeniería en Informática: a
+    table per term, its first cell "Primer año / Primer Cuatrimestre" over the
+    column headings, a row per subject (name, weekly hours, total hours,
+    regime...) and a "Total Cuatrimestre" row closing it.  Tables without a
+    year in their heading (the extra requirements, the areas) are not read."""
+    materias: list[tuple[str, int]] = []
+    for tabla in BeautifulSoup(html or "", "html.parser").find_all("table"):
+        filas = tabla.find_all("tr")
+        encabezado = _texto(filas[0].find(["td", "th"])) if filas and filas[0].find(["td", "th"]) else ""
+        m = re.match(r"(?i)^(primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o\b", encabezado)
+        if not m:
+            continue
+        anio = _ORDINALES[m.group(1).lower()]
+        for fila in filas[1:]:
+            celdas = fila.find_all(["td", "th"])
+            nombre = _texto(celdas[0]) if celdas else ""
+            if nombre and not re.match(r"(?i)total\b", nombre) and len(celdas) > 1:
+                _agregar(materias, nombre, anio)
+    return desde_el_primero(materias)
+
+
+_ANIO_FACET = {"i": 1, "ii": 2, "iii": 3, "iv": 4, "v": 5, "vi": 6}
+
+
+def plan_facet_modulos_unt(html: str) -> list[tuple[str, int]]:
+    """UNT Exactas y Tecnología, the plan page of Ingeniería Electrónica and
+    Computación: one table (year, module, subject, hours, block) where the
+    year and the module are cells that span their rows, so a row has the year
+    only on the year's first row.  The year is "1°" or a Roman figure; the
+    cells before the subject's name are the year and the module, or the module
+    alone."""
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for tabla in BeautifulSoup(html or "", "html.parser").find_all("table"):
+        for fila in tabla.find_all("tr"):
+            celdas = [_texto(c) for c in fila.find_all(["td", "th"])]
+            # The name is the first cell that is not a year or a module mark.
+            for i, texto in enumerate(celdas):
+                if not re.fullmatch(r"(?i)(?:[ivx]{1,4}|\d\s*[°ºo]?)", texto):
+                    break
+            else:
+                continue
+            if i >= 2 and re.fullmatch(r"(?i)[ivx]{1,4}|\d\s*[°ºo]?", celdas[0]):
+                marca = celdas[0].lower().rstrip("°ºo ")
+                anio = _ANIO_FACET.get(marca) or (int(marca) if marca.isdigit() else anio)
+            elif i == 0 and anio is None:
+                continue
+            if anio and texto and not re.fullmatch(r"(?i)(asignatura|m[oó]dulo|a[ñn]o|asignaturas obligatorias)", texto) \
+                    and len(celdas) > i + 1:
+                _agregar(materias, texto, anio)
+    return desde_el_primero(materias)
 
 
 _ANIO_DISENO = re.compile(r"(?i)^(primer|segundo|tercer|cuarto|quinto)\s+a[ñn]o\b(?!\s+de\b)")
@@ -1731,7 +2284,8 @@ def plan_ude(texto_con_columnas: str) -> list[tuple[str, int]]:
     at the left margin ("1"), alone or on its first row. A row is cut where
     the second column starts; a name that goes on below, in lower case
     ("Comunicación en Lengua Inglesa" / "para Turismo I"), is one; "-" is an
-    empty cell. The plan ends at the degrees ("Título de Grado")."""
+    empty cell. The plan ends at the entry requirement ("REQUISITO") or at
+    the degrees ("Título de Grado")."""
     columna = None
     filas: list[list] = []
     ultima: dict[int, list] = {}
@@ -1742,7 +2296,8 @@ def plan_ude(texto_con_columnas: str) -> list[tuple[str, int]]:
             if encabezado and re.search(r"1\s*[·°º.]\s*CUATRIMESTRE", linea):
                 columna = encabezado.start()
             continue
-        if re.match(r"(?i)\s*t[íi]tulo", linea):
+        # (The entry requirement box ("REQUISITO") comes before the title.)
+        if re.match(r"(?i)\s*(t[íi]tulo|requisito\b)", linea):
             break
         numero = re.match(r"^\s*(\d)(?=\s{2,}|\s*$)", linea)
         if numero:
@@ -2011,11 +2566,11 @@ def _filas_con_codigo(texto_con_columnas: str, anio_de: Any, corte: re.Pattern, 
     return desde_el_primero(materias)
 
 
-_ANIO_DE_TABLA = re.compile(r"(?i)^\s*(primer|segundo|tercer|cuarto|quinto|sexto)\s+año\b")
+_ANIO_DE_TABLA_PDF = re.compile(r"(?i)^\s*(primer|segundo|tercer|cuarto|quinto|sexto)\s+año\b")
 _COLUMNA_DE_UNIDADES = re.compile(r"(?i)^(unidades?|espacios?)\s+curricular(es)?$|^asignaturas?$")
 
 
-def plan_tablas_por_anio(ruta: str) -> list[tuple[str, int]]:
+def plan_tablas_pdf_por_anio(ruta: str) -> list[tuple[str, int]]:
     """A design laid out as a table per year (``pdfplumber``), the year in
     its first row ("PRIMER AÑO (1056 horas cátedras – 704 horas reloj)") and
     a column of its units ("UNIDADES CURRICULARES"; Santiago del Estero's
@@ -2029,7 +2584,7 @@ def plan_tablas_por_anio(ruta: str) -> list[tuple[str, int]]:
             for tabla in pagina.extract_tables():
                 filas = [[" ".join((c or "").split()) for c in fila] for fila in tabla]
                 anio = next((_ORDINALES[m.group(1).lower()] for fila in filas[:1] for c in fila
-                             if (m := _ANIO_DE_TABLA.match(c))), None)
+                             if (m := _ANIO_DE_TABLA_PDF.match(c))), None)
                 columna = next(((i, j) for i, fila in enumerate(filas[:4]) for j, c in enumerate(fila)
                                 if _COLUMNA_DE_UNIDADES.match(c)), None)
                 if not anio or not columna:
@@ -2041,7 +2596,7 @@ def plan_tablas_por_anio(ruta: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
-plan_tablas_por_anio.ruta = True  # type: ignore[attr-defined]
+plan_tablas_pdf_por_anio.ruta = True  # type: ignore[attr-defined]
 
 
 _ANIO_UHIBA = re.compile(r"(?i)^\s+(primer|segundo|tercer|cuarto|quinto|sexto)\s+año\s*$")
@@ -2658,6 +3213,54 @@ def plan_texto_por_anio(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(_plan_texto_por_anio(html))
 
 
+_ENCABEZADO_CUATRIMESTRE = re.compile(r"(?i)^(?:(\d+)\s*[º°o]?|([a-zéí]+))\s+cuatrimestre\b")
+_NUMERO_DE_CUATRIMESTRE = {"primer": 1, "primero": 1, "primera": 1, "segundo": 2, "segunda": 2,
+                           "tercer": 3, "tercero": 3, "tercera": 3, "cuarto": 4, "cuarta": 4,
+                           "quinto": 5, "quinta": 5, "sexto": 6, "sexta": 6, "séptimo": 7,
+                           "septimo": 7, "séptima": 7, "septima": 7, "octavo": 8, "octava": 8,
+                           "noveno": 9, "novena": 9, "décimo": 10, "decimo": 10, "décima": 10,
+                           "decima": 10}
+_ELECTIVA_SIN_NOMBRE = re.compile(r"(?i)^(?:unidad curricular )?electiva\s*(?:[IVX]+|\d+)?$")
+_FIN_DEL_PLAN_CUATRIMESTRES = re.compile(r"(?i)^(?:art[ií]culo (?:anterior|siguiente)|anterior|siguiente|info@|pol[ií]tica de privacidad)")
+
+
+def plan_unraf_por_cuatrimestre(html: str) -> list[tuple[str, int]]:
+    """UNRaf's career pages: after "Plan de estudio(s)", a heading per term
+    ("PRIMER CUATRIMESTRE", "1º Cuatrimestre") and its subjects as lines. A
+    term is half a year: terms 1 and 2 are the first year. The page gives no
+    year, so none is read from it.
+
+    Empty when the plan does not read whole: an elective with no name
+    ("Electiva 1", "Unidad curricular electiva I"), a line too long to be a
+    subject, or terms out of order. A plan with a blank elective is not
+    loaded: its name is not on the page to check against."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    for parte in soup.find_all(["script", "style", "nav", "header", "footer"]):
+        parte.decompose()
+    lineas = [clean_text(l) for l in soup.get_text("\n").split("\n") if clean_text(l)]
+    inicio = next((i for i, l in enumerate(lineas) if re.match(r"(?i)^plan de estudios?\b", l)), None)
+    if inicio is None:
+        return []
+    materias: list[tuple[str, int]] = []
+    cuatrimestre = 0
+    for linea in lineas[inicio + 1:]:
+        if _FIN_DEL_PLAN_CUATRIMESTRES.match(linea):
+            break
+        encabezado = _ENCABEZADO_CUATRIMESTRE.match(linea)
+        if encabezado and (encabezado.group(1) or encabezado.group(2).lower() in _NUMERO_DE_CUATRIMESTRE):
+            numero = int(encabezado.group(1)) if encabezado.group(1) else _NUMERO_DE_CUATRIMESTRE[encabezado.group(2).lower()]
+            if numero != cuatrimestre + 1:
+                return []
+            cuatrimestre = numero
+            continue
+        if not cuatrimestre:
+            continue
+        if _ELECTIVA_SIN_NOMBRE.match(linea) or len(linea) > 120:
+            return []
+        materias.append((linea, (cuatrimestre + 1) // 2))
+    return materias if cuatrimestre else []
+
+
 def _plan_kt_tabs(html: str) -> list[tuple[str, int]]:
     """UNaF, Recursos Naturales: a tab per year ("AÑO 1") and its content in
     the same order, the subjects listed under each term's heading."""
@@ -2770,7 +3373,12 @@ def _plan_fba_unlp(html: str) -> list[tuple[str, int]]:
         if re.match(r"(?i)^(?:una|dos|tres)\s+(?:materias?\s+)?(?:optativas?|capacitaci)", linea) \
                 or re.search(r"(?i)\ba\s+elegir\b", linea):
             continue
-        _agregar(materias, linea, anio)
+        # A slot for an elective ("Asignatura optable", "Asignatura a elección")
+        # names no subject.
+        if re.match(r"(?i)^asignatura\s+(?:optable|optativa|a\s+elecci[óo]n)\b", linea):
+            continue
+        # ("pasantía" is written in lower case on the page: a name, not a cut line.)
+        _agregar(materias, linea[:1].upper() + linea[1:], anio)
     return materias
 
 
@@ -3005,6 +3613,12 @@ def _titulo_de_unidad(lineas: list[str], i: int) -> str:
             r"(?i)^(?:ubicaci[óo]n|r[ée]gimen|carga horaria|formato)\b", l)), None)
         if otro:
             bloque = bloque[:otro]
+    # The label of the section the unit opens ("ESPACIO DE LA FORMACIÓN ESPECÍFICA") is not its heading,
+    # nor is the previous unit's "Perfil Docente" above it.
+    rotulo_de_seccion = max((k for k, l in enumerate(bloque[:-1]) if re.match(
+        r"(?i)^(?:espacio|campo) de la (?:formaci[óo]n|pr[áa]ctica)\b", l)), default=None)
+    if rotulo_de_seccion is not None:
+        bloque = bloque[rotulo_de_seccion + 1:]
     # A heading set in capitals over two lines ("TALLER DE JUEGOS Y MATERIALES"
     # / "LÚDICOS") is one.
     mayusculas = len(bloque) > 1 and all(l.isupper() for l in bloque[-2:])
@@ -3125,7 +3739,8 @@ def plan_carga_horaria(texto: str, solo_numeradas: bool = False) -> list[tuple[s
         if not mismo:
             # (A numbered unit may drop the colon: "13. Derecho Comercial – Carga horaria 2 (dos) módulos".)
             mismo = re.match(r"^(\d{1,2}\.\s+.+?)\s*[-–]\s*carga horaria\s+\d", linea, re.I)
-        if not anio or not (mismo or re.match(r"(?i)^carga horaria\s*:\s*\d+\s*horas?\b", linea)):
+        # (Psicopedagogía writes "Carga Horaria: 64 HS" and "96HS" in its fourth year.)
+        if not anio or not (mismo or re.match(r"(?i)^carga horaria\s*:\s*\d+\s*(?:horas?|hs)\b", linea)):
             continue
         # (A heading wrapped over two lines leaves its tail, "Recreativos - Carga horaria: 4", alone.)
         # (Numbered units, "1. Fundamentos de Matemática para Seguridad - Carga horaria: ...", are whole.)
@@ -3148,6 +3763,43 @@ def plan_carga_horaria(texto: str, solo_numeradas: bool = False) -> list[tuple[s
             vistas.add(comparison_key(nombre))
             unicas.append((nombre, a))
     return desde_el_primero(unicas)
+
+
+def _con_tilde(palabra: str, acentuadas: dict[str, str]) -> str:
+    """The word with the accent the document gives it, keeping its first letter's case
+    (and its Roman figure and punctuation)."""
+    partes = re.fullmatch(r"(\W*)(\w+)(\W*)", palabra)
+    if not partes or re.fullmatch(r"[IVX]+", partes.group(2)) or partes.group(2).lower() != comparison_key(partes.group(2)):
+        return palabra
+    nucleo = partes.group(2)
+    acentuada = acentuadas.get(comparison_key(nucleo), nucleo.lower()).lower()
+    if nucleo[:1].isupper():
+        acentuada = acentuada.capitalize()
+    return partes.group(1) + acentuada + partes.group(3)
+
+
+def plan_carga_horaria_con_tildes(texto: str) -> list[tuple[str, int]]:
+    """A Province of Buenos Aires design of a tecnicatura superior whose unit
+    headings are set in capitals without accents ("PSICOLOGIA DEL DESARROLLO I"),
+    read as `plan_carga_horaria` does, with the accents the document itself gives
+    the same words elsewhere (its structure tables: "Psicología del desarrollo I"),
+    and the practice units under their plain names: "PRACTICA PROFESIONAL II- EJE
+    INTRODUCCION AL DIAGNOSTICO PSICOPEDAGOGICO" is the structure's "Práctica
+    Profesional II"."""
+    acentuadas: dict[str, str] = {}
+    for palabra in re.findall(r"[A-Za-zÁÉÍÓÚÑáéíóúñÜü]+", texto or ""):
+        if re.search("[áéíóúü]", palabra):
+            acentuadas.setdefault(comparison_key(palabra), palabra)
+    materias = []
+    for nombre, anio in plan_carga_horaria(texto):
+        practica = re.match(r"(?i)^pr[aá]ctica profesional\s+(\d|[ivx]+)\b", nombre)
+        if practica:
+            numero = {"1": "I", "2": "II", "3": "III", "4": "IV"}.get(practica.group(1), practica.group(1).upper())
+            nombre = f"Pr\u00e1ctica Profesional {numero}"
+        else:
+            nombre = " ".join(_con_tilde(palabra, acentuadas) for palabra in nombre.split())
+        materias.append((nombre[:1].upper() + nombre[1:], anio))
+    return materias
 
 
 def plan_estructura_numerada(texto: str) -> list[tuple[str, int]]:
@@ -3253,6 +3905,92 @@ def plan_indice_por_anio(texto: str) -> list[tuple[str, int]]:
         else:
             break
     return desde_el_primero(materias)
+
+
+def plan_denominacion_ubicacion(texto: str) -> list[tuple[str, int]]:
+    """Mendoza's 2025 designs: each unit opens "Denominación: 7. Name" (the name
+    may run on to the next line) and, a few lines on, gives "Ubicación en el
+    mapa curricular" (or "… en el diseño curricular", "Localización …"): the
+    year. Unlike `plan_formato_ubicacion` it does not rely on the "Formato"
+    line, which a page break can push far from the heading."""
+    lineas = [clean_text(l.replace("\f", "")) for l in texto.splitlines()]
+    materias: list[tuple[str, int]] = []
+    for i, linea in enumerate(lineas):
+        cabeza = re.match(r"(?i)^denominaci[óo]n\s*:\s*(\d{1,2})\s*[-–.]\s*(\D.*)$", linea)
+        if not cabeza:
+            continue
+        nombre = cabeza.group(2).strip()
+        siguientes = [l for l in lineas[i + 1:i + 14] if l and not re.fullmatch(r"\d{1,3}", l)]
+        # The name continues until the first labelled line.
+        if siguientes and not re.match(r"(?i)^[\w ]+:\s", siguientes[0]):
+            nombre += " " + siguientes[0]
+        ano = next((re.search(r"(?i)\b(primer|segundo|tercer|cuarto|quinto)\s+a[ñn]o\b", l) for l in siguientes
+                    if re.match(r"(?i)^(?:ubicaci[óo]n|localizaci[óo]n) en el (?:mapa|dise[ñn]o) curricular\s*:", l)), None)
+        letras = [c for c in nombre if c.isalpha()]
+        if not ano or len(letras) < 4:
+            continue
+        if sum(c.isupper() for c in letras) >= 0.8 * len(letras):
+            nombre = nombre[:1] + nombre[1:].lower()
+            # A lowered numeral ("Geografía física ii") is still a numeral.
+            nombre = re.sub(r"(?<=\s)(?:i{1,3}|iv|v)$", lambda m: m.group().upper(), nombre)
+        materias.append((nombre, _ANIO_INDICE[ano.group(1).lower()]))
+    vistas: set[str] = set()
+    unicas = []
+    for nombre, anio in materias:
+        if comparison_key(nombre) not in vistas:
+            vistas.add(comparison_key(nombre))
+            unicas.append((nombre, anio))
+    return unicas
+
+
+def plan_campos_y_descriptores(texto: str) -> list[tuple[str, int]]:
+    """Mendoza's Técnico Profesional designs of 2026 (Tecnicatura en
+    Administración de Empresas): the names come from the table "Organización
+    curricular por campos de formación" (one unit per line, then its format and
+    hours), the year from the descriptors, where each unit opens a line
+    "7. Name:" under "PRIMER AÑO" / "SEGUNDO AÑO" / "TERCER AÑO"."""
+    lineas = [clean_text(l.replace("\f", "")) for l in texto.splitlines()]
+    nombres: dict[str, str] = {}
+    for linea in lineas:
+        fila = re.match(r"^(?:[A-ZÁÉÍÓÚ]{4,}\s+)?(\D{6,}?)\s+(?:M[óo]dulo|Taller|Seminario|Asignatura|Pr[áa]ctica)\s+\d+\s+\d+$", linea)
+        if fila:
+            nombres.setdefault(comparison_key(fila.group(1)), fila.group(1).strip())
+    anio, materias, vistas = 0, [], set()
+    for linea in lineas:
+        cabeza = re.fullmatch(r"(?i)(primer|segundo|tercer|cuarto)\s+a[ñn]o", linea)
+        if cabeza:
+            anio = _ANIO_INDICE[cabeza.group(1).lower()]
+            continue
+        titulo = re.match(r"^\d{1,2}\s*\.\s*(\D+?)\s*:?$", linea)
+        clave = comparison_key(titulo.group(1)) if titulo else ""
+        if anio and clave in nombres and clave not in vistas:
+            vistas.add(clave)
+            materias.append((nombres[clave], anio))
+    return materias if len(materias) == len(nombres) else []
+
+
+def plan_descriptores_en_mayusculas(texto: str) -> list[tuple[str, int]]:
+    """Mendoza's Técnico Profesional designs of 2025 (Tecnicatura en Enología e
+    Industrias Frutihortícolas): the table of units wraps its names over
+    several lines, so the names come from the descriptors, whose headings
+    are "7. QUÍMICA ORGÁNICA" under "PRIMER AÑO" / "SEGUNDO AÑO" /
+    "TERCER AÑO"; they are written in sentence case. The units are numbered
+    from 1 without gaps, and the reading stops at the correlativities."""
+    anio, materias, esperado = 0, [], 1
+    for linea in (clean_text(l.replace("\f", "")) for l in texto.splitlines()):
+        if re.match(r"(?i)^(?:\d+\.\s*)?R[ÉE]GIMEN DE CORRELATIVIDADES", linea):
+            break
+        cabeza = re.fullmatch(r"(primer|segundo|tercer|cuarto)\s+AÑO", linea, re.I)
+        if cabeza and linea.isupper():
+            anio = _ANIO_INDICE[cabeza.group(1).lower()]
+            continue
+        titulo = re.fullmatch(r"(\d{1,2})\s*\.\s*([A-ZÁÉÍÓÚÑ][A-ZÁÉÍÓÚÑ ,]{3,})", linea)
+        if anio and titulo and int(titulo.group(1)) == esperado:
+            palabras = titulo.group(2).lower().split()
+            nombre = " ".join(w.upper() if re.fullmatch(r"i{1,3}|iv", w) else w for w in palabras)
+            materias.append((nombre[0].upper() + nombre[1:], anio))
+            esperado += 1
+    return materias
 
 
 def plan_formato_ubicacion(texto: str) -> list[tuple[str, int]]:
@@ -3641,12 +4379,19 @@ def plan_unpaz(texto: str) -> list[tuple[str, int]]:
             continue
         seguida = False
     materias: list[tuple[str, int]] = []
+    anterior: int | None = None
     for bloque in bloques:
         if not bloque["filas"]:
             continue
+        if len(bloque["anios"]) == 0 and anterior is not None:
+            # A year's second table (the page broke it; its header repeats,
+            # its name does not): the year before it, as long as a year of
+            # its own does not come first.
+            bloque["anios"] = {anterior}
         if len(bloque["anios"]) != 1:
             return []
         anio = next(iter(bloque["anios"]))
+        anterior = anio
         for _, nombre in bloque["filas"]:
             _agregar(materias, nombre, anio)
     return desde_el_primero(materias)
@@ -4455,6 +5200,27 @@ def plan_por_semestres(html: str) -> list[tuple[str, int]]:
             _agregar(materias, viñeta.group(1).rstrip("."), anio)
         elif materias and re.match(r"(?i)^(diálogo|dialogo|requisitos|título|titulo)", linea):
             break
+    return desde_el_primero(materias) or _plan_por_semestres_en_lineas(soup)
+
+
+def _plan_por_semestres_en_lineas(soup: BeautifulSoup) -> list[tuple[str, int]]:
+    """UNC Profesorado en Cs. Económicas: a heading per year and per term
+    ("PRIMER SEMESTRE"), and each subject as a line repeated once, then its
+    "Descargar programa" and its staff. A line that is not followed by its
+    own repetition is not a subject."""
+    lineas = [clean_text(linea).replace("\xa0", " ").strip() for linea in soup.get_text("\n").split("\n")]
+    lineas = [linea for linea in lineas if linea]
+    materias: list[tuple[str, int]] = []
+    anio: int | None = None
+    for i, linea in enumerate(lineas[:-1]):
+        semestre = re.fullmatch(r"(?i)(\w+)\s+semestre", linea)
+        if semestre:
+            numero = _SEMESTRES.get(semestre.group(1).lower())
+            anio = (numero + 1) // 2 if numero else None
+            continue
+        if not anio or _ANIO.match(linea) or lineas[i + 1] != linea:
+            continue
+        _agregar(materias, linea, anio)
     return desde_el_primero(materias)
 
 
@@ -4590,6 +5356,9 @@ def plan_uch(texto: str) -> list[tuple[str, int]]:
     decode ("so\ufffdtware", Sistemas' "SŰŁĨŰō...") cannot be read: neither is taken."""
     materias: list[list] = []
     anio, ultima, numeros, columna = 0, None, set(), 0
+    # The row after a wrapped name whose second line carried the columns
+    # ("Investigación Social II   -   Semestral") has them on that line.
+    suelta = False
     for linea in texto.splitlines():
         cuerpo = re.sub(r"^\s*\d\s*[°º]\s*AÑO\b", "", linea).strip()
         sangria = len(linea) - len(linea.lstrip())
@@ -4599,8 +5368,13 @@ def plan_uch(texto: str) -> list[tuple[str, int]]:
         if re.fullmatch(r"(?i)segundo\s+(?:semestre|cuatrimestre)|otros requisitos", cuerpo):
             ultima = None
             continue
+        # An elective of a choice is a lettered row of its number ("46 a   Electiva a. Diseño de Packaging").
+        if re.match(r"\d{1,2}\s+[a-z]\s+(?:electiva|optativa)\b", cuerpo, re.I):
+            ultima = None
+            continue
         fila = re.match(r"(\d{1,2})\s+(.+?)(?:\s{2,}|$)", cuerpo)
-        if fila and anio and re.search(r"(?i)cuatrimestral|anual|semestral", cuerpo):
+        if fila and anio and (re.search(r"(?i)cuatrimestral|anual|semestral|oblig\. acad", cuerpo) or suelta):
+            suelta = False
             # (The "ﬁ" ligature of Diseño's sheets is two letters.)
             nombre = clean_text(unicodedata.normalize("NFKC", fila.group(2)))
             if fila.group(1) in numeros:
@@ -4613,13 +5387,89 @@ def plan_uch(texto: str) -> list[tuple[str, int]]:
             materias.append(ultima)
             columna = linea.index(fila.group(2), linea.index(fila.group(1)) + len(fila.group(1)))
         # (A name's next piece starts under it, not under the correlatives: "Todos los espacios" / "curriculares".)
-        elif ultima and cuerpo and abs(sangria - columna) <= 3 and not re.search(r"\s{3,}", cuerpo) and (re.search(
+        elif ultima and cuerpo and abs(sangria - columna) <= 3 and (re.search(
                 r"(?i)\b(?:de|del|la|las|los|y|e|en|a|con|para)$", ultima[0]) or cuerpo[0].islower()):
-            ultima[0] = clean_text(f"{ultima[0]} {cuerpo}")
+            pieza, *columnas = re.split(r"\s{3,}", cuerpo, maxsplit=1)
+            if columnas and not re.search(r"(?i)^(?:[\d, a-z-]{1,12}\s+)?(?:cuatrimestral|anual|semestral)\b", columnas[0]):
+                continue
+            suelta = bool(columnas)
+            ultima[0] = clean_text(f"{ultima[0]} {pieza}")
             ultima = None
     if any(re.search(r"[^\w\s.,;:()/'\"-]|[^\x00-\xff]", nombre) for nombre, _ in materias):
         return []
     return [(nombre, anio) for nombre, anio in materias]
+
+
+def plan_utn(texto: str) -> list[tuple[str, int]]:
+    """UTN's Tecnicatura Superior plan sheets (``-layout`` text): a header per
+    year ("Primer Año"), then a row per subject: its code ("1", "T1", "01"),
+    its name, its weekly and total hours and its term. A row whose name the
+    cell wrapped (the code on a line of its own, or hours but no name) puts
+    the rest of the name on a line the reader cannot place without guessing:
+    a sheet with one is not taken."""
+    anios = {"primer": 1, "segundo": 2, "tercer": 3, "cuarto": 4, "quinto": 5}
+    materias: list[tuple[str, int]] = []
+    anio = 0
+    for linea in texto.splitlines():
+        cuerpo = linea.strip()
+        if not cuerpo:
+            continue
+        titulo = re.fullmatch(r"(?i)(primer|segundo|tercer|cuarto|quinto)\s+a[ñn]o", cuerpo)
+        if titulo:
+            anio = anios[titulo.group(1).lower()]
+            continue
+        if not anio:
+            continue
+        if re.fullmatch(r"(?i)(?:anual|[12]\s*[°º]\s*cuatrimestre)", cuerpo):
+            continue
+        fila = re.match(r"(?:[A-Z]\d{1,2}|\d{1,2})\s{2,}(\S.*?)\s{2,}\d{1,2}\s+\d{2,3}\s{2,}\S", linea.strip())
+        if fila:
+            materias.append((clean_text(fila.group(1)), anio))
+            continue
+        if re.match(r"(?i)(?:total|carga horaria|nota\b|pr[áa]ctica profesional)", cuerpo):
+            break
+        return []
+    return materias
+
+
+def plan_utn_cuatrimestres(texto: str) -> list[tuple[str, int]]:
+    """UTN's Tecnicatura Universitaria plan sheets with a header per term
+    ("Primer cuatrimestre") and a row per subject: its order number, its
+    name and its hours. The year is the term's pair (terms 1-2 are the first
+    year), which the sheet prints beside the middle row of each pair. The
+    order numbers must run 1, 2, 3... without a gap and a line that is not a
+    row (a name the cell wrapped) rejects the sheet."""
+    terminos = {"primer": 1, "segundo": 2, "tercer": 3, "cuarto": 4, "quinto": 5, "sexto": 6}
+    materias: list[tuple[str, int]] = []
+    anio = 0
+    for linea in texto.splitlines():
+        cuerpo = linea.strip()
+        if not cuerpo:
+            continue
+        titulo = re.fullmatch(r"(?i)(primer|segundo|tercer|cuarto|quinto|sexto)\s+cuatrimestre", cuerpo)
+        if titulo:
+            anio = (terminos[titulo.group(1).lower()] + 1) // 2
+            continue
+        if not anio:
+            continue
+        fila = re.match(r"(\d{1,2})\s{2,}([^\W\d_].*?)\s{2,}(?:\S.*)?\d\s*$", cuerpo)
+        if fila:
+            if int(fila.group(1)) != len(materias) + 1:
+                return []
+            materias.append((clean_text(fila.group(2)), anio))
+            continue
+        if re.match(r"(?i)total\b", cuerpo):
+            break
+        if re.fullmatch(r"[1-3]\s*[°º]", cuerpo):
+            continue
+        return []
+    return materias
+
+
+def plan_utn_documento(texto: str) -> list[tuple[str, int]]:
+    """UTN's plan sheets: the Tecnicatura Superior's (a header per year) or the
+    Tecnicatura Universitaria's (a header per term)."""
+    return plan_utn(texto) or plan_utn_cuatrimestres(texto)
 
 
 def plan_uncoma_listado(texto: str) -> list[tuple[str, int]]:
@@ -4643,6 +5493,58 @@ def plan_uncoma_listado(texto: str) -> list[tuple[str, int]]:
                 return []
             materias.append((clean_text(fila.group(2)), anio))
     return materias
+
+
+def plan_uncoma_ordenanza(texto: str) -> list[tuple[str, int]]:
+    """UNComa's ordenanza annexes (``-layout`` text) that close their
+    "Organización curricular" with "Distribución de materias por año y
+    cuatrimestre": a header per year ("PRIMER AÑO"), a "Primer Cuatrimestre /
+    Segundo Cuatrimestre" line that sets where the second column starts, then
+    numbered rows ("7.  Física General") in two columns, a name wrapped under
+    its own column. The scan leaves "II" as "11" and "10." as "1 O.". The
+    numbers must run 1, 2, 3... without a gap: a plan that skips one lost a
+    row (a name cut by a page break loses its tail, but still counts)."""
+    inicio = re.search(r"(?im)^\s*(?:\d+\.\d+\s+)?distribuci[óo]n de materias por a[ñn]o", texto)
+    if not inicio:
+        return []
+    anios = {"primer": 1, "segundo": 2, "tercer": 3, "cuarto": 4, "quinto": 5}
+    filas: list[list] = []
+    anio = corte = 0
+    ultima: dict[int, list] = {}
+    for linea in texto[inicio.end():].splitlines()[1:]:
+        cuerpo = linea.strip()
+        if not cuerpo:
+            continue
+        titulo = re.fullmatch(r"(?i)(primer|segundo|tercer|cuarto|quinto)\s+a[ñn]o", cuerpo)
+        if titulo:
+            anio = anios[titulo.group(1).lower()]
+            ultima = {}
+            continue
+        if not anio:
+            return []
+        cuatri = re.search(r"(?i)segundo cuatrimestre", linea)
+        if re.match(r"(?i)\s*primer cuatrimestre", linea) and cuatri:
+            corte = cuatri.start()
+            ultima = {}
+            continue
+        if re.match(r"(?i)(?:\d+\.\d+\s+)?carga horaria|prueba de suficiencia|ordenanza", cuerpo):
+            break
+        if not corte:
+            return []
+        for lado, trozo in enumerate((linea[:corte - 2], linea[corte - 2:])):
+            trozo = re.sub(r"^(\s*)1 O\.", r"\g<1>10.", trozo).strip()
+            if not trozo:
+                continue
+            numero = re.match(r"(\d{1,2})\.\s+(\S.*)$", trozo)
+            if numero:
+                ultima[lado] = [int(numero.group(1)), clean_text(numero.group(2)), anio]
+                filas.append(ultima[lado])
+            elif lado in ultima and re.match(r"[\wÁÉÍÓÚáéíóú(]", trozo):
+                ultima[lado][1] = clean_text(f"{ultima[lado][1]} {trozo}")
+    if not filas or sorted(f[0] for f in filas) != list(range(1, len(filas) + 1)):
+        return []
+    return [(re.sub(r"\b(1{2,3})$", lambda m: "I" * len(m.group(1)), nombre), a)
+            for _, nombre, a in sorted(filas)]
 
 
 def plan_unab(cajas: str) -> list[tuple[str, int]]:
@@ -4796,6 +5698,91 @@ def plan_unl(html: str) -> list[tuple[str, int]]:
         if (nombre, anio) not in vistas and not re.match(r"(?i)optativa|electiva", nombre):
             vistas.append((nombre, anio))
     return vistas
+
+
+def plan_unl_anio_por_materia(html: str) -> list[tuple[str, int]]:
+    """The UNL's face-to-face careers that mark the year on each subject, not
+    in a heading: under "plan de estudios" each subject is a "•" line, wrapped
+    over several, ending in its year ("(2° Año)", "(3o año)"). An elective
+    ("Seminario Optativo I", "Asignatura Electiva I") has no year and is a
+    choice, not a subject; any other bullet without a year rejects the plan.
+    A line starting with "*" (a note on the career) ends it."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    titulo = next((p for p in soup.select("p.meta-carreras") if clean_text(p.get_text()).lower() == "plan de estudios"), None)
+    if titulo is None:
+        return []
+    lineas = []
+    for hermano in titulo.find_next_siblings():
+        lineas += [clean_text(t) for t in hermano.get_text("\n").split("\n")]
+    materias: list[tuple[str, int]] = []
+    abierta = ""
+    for linea in lineas:
+        if not linea:
+            continue
+        if linea.startswith("*"):
+            break
+        if linea.startswith(("•", "·")):
+            if abierta and not re.match(r"(?i)(seminario |asignatura )?(optativ|electiv)", abierta):
+                return []
+            abierta = clean_text(linea.lstrip("•· "))
+        elif abierta:
+            abierta = clean_text(f"{abierta} {linea}")
+        else:
+            continue
+        cierre = re.match(r"(?i)(.+?)\s*\((\d)\s*[°ºo]\s*a[ñn]o\)$", abierta)
+        if cierre:
+            if (cierre.group(1), int(cierre.group(2))) not in materias:
+                materias.append((cierre.group(1), int(cierre.group(2))))
+            abierta = ""
+    if abierta and not re.match(r"(?i)(seminario |asignatura )?(optativ|electiv)", abierta):
+        return []
+    return materias
+
+
+_REGIMEN_UNSJ = re.compile(r"\s+(?:Anual|Semestral(?:\s*\(\s*\d\s*[°ºo]\s*\))?)(?=\s|$)")
+
+
+def plan_unsj_regimen(html: str) -> list[tuple[str, int]]:
+    """The UNSJ's Filosofía, Humanidades y Artes career pages: under "PLAN DE
+    ESTUDIO" a heading per year ("PRIMER AÑO") over its subjects, each ending in
+    its term ("Anual", "Semestral (1º)"); the page sometimes runs two subjects
+    on one line, and the term tells where the first ends. A line that does not
+    break cleanly into subjects ends the list (the news that follow it); the
+    years must run 1, 2, 3... without a gap."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    lineas = [clean_text(t) for t in soup.get_text("\n").split("\n")]
+    inicio = next((i for i, t in enumerate(lineas) if re.fullmatch(r"(?i)plan de estudios?:?", t)), None)
+    if inicio is None:
+        return []
+    materias: list[tuple[str, int]] = []
+    anio = 0
+    for linea in lineas[inicio + 1:]:
+        if not linea:
+            continue
+        if re.fullmatch(r"(?i)(?:primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o", linea):
+            siguiente = anio_de(linea)
+            if siguiente != anio + 1:
+                return []
+            anio = siguiente
+            continue
+        if not anio:
+            return []
+        cortes = list(_REGIMEN_UNSJ.finditer(linea))
+        if not cortes or linea[cortes[-1].end():].strip():
+            break
+        desde = 0
+        for corte in cortes:
+            nombre = clean_text(linea[desde:corte.start()])
+            desde = corte.end()
+            if not nombre or (nombre, anio) in materias:
+                return []
+            materias.append((nombre, anio))
+    return materias
+
+
+def plan_unl_pagina(html: str) -> list[tuple[str, int]]:
+    """The UNL's careers pages: the year as a heading, or on each subject."""
+    return plan_unl(html) or plan_unl_anio_por_materia(html)
 
 
 def plan_ub(cajas: str) -> list[tuple[str, int]]:
@@ -5170,6 +6157,32 @@ def plan_upe_de(cajas: str, reglas: dict[int, list[tuple[float, float, float]]])
     return desde_el_primero(materias)
 
 
+def plan_ugd(html: str) -> list[tuple[str, int]]:
+    """The UGD's career landing pages ("landing-carreras/<carrera>"): a column
+    per year (".anio-header", "1º Año"), a block per term in it with the
+    subjects as list items, an annual one repeated in both terms and marked
+    "(Anual)". The placeholders "Optativa I" and the block "Materias
+    Optativas" (the options on offer) are not subjects of the plan."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    materias: list[tuple[str, int]] = []
+    for columna in soup.select(".anio-col"):
+        encabezado = columna.select_one(".anio-header")
+        anio = anio_de(encabezado.get_text(" ")) if encabezado else None
+        if anio is None:
+            return []
+        for bloque in columna.select(".cuatri-bloque"):
+            etiqueta = bloque.select_one(".cuatri-label")
+            if not etiqueta or not re.search(r"(?i)cuatrimestre", etiqueta.get_text(" ")):
+                continue
+            for item in bloque.find_all("li"):
+                for marca in item.find_all("em"):
+                    marca.decompose()
+                nombre = clean_text(item.get_text(" "))
+                if nombre and not re.match(r"(?i)optativas?\b", nombre):
+                    _agregar(materias, nombre, anio)
+    return desde_el_primero(materias)
+
+
 def plan_umendoza_pagina(html: str) -> list[tuple[str, int]]:
     """The UMendoza's career pages: the "Plan de estudio" tab, a heading per
     year ("1er Año", "2do Año") over a paragraph of its subjects, one a line,
@@ -5181,7 +6194,9 @@ def plan_umendoza_pagina(html: str) -> list[tuple[str, int]]:
         anio = None
         for elemento in panel.find_all(["h2", "h3", "h4", "p"]):
             texto = clean_text(elemento.get_text(" "))
-            if elemento.name != "p":
+            # (The Contador's years are a bold paragraph, "<p><strong>Primer Año</strong></p>".)
+            de_negrita = elemento.name == "p" and elemento.find(["strong", "b"]) and not elemento.find("br")
+            if elemento.name != "p" or (de_negrita and anio_de(texto) is not None):
                 if re.match(r"(?i)plan de estudios?\b", texto) and anio is None:
                     continue
                 anio = anio_de(texto)
@@ -5215,6 +6230,36 @@ def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
             return []
         _agregar(materias, nombre, anio)
     return desde_el_primero(materias)
+
+
+def plan_fhu_unse_intercultural(html: str) -> list[tuple[str, int]]:
+    """UNSE Humanidades' Tecnicatura Superior en Educación Intercultural
+    Bilingüe: its "Primer Ciclo" (three years, one line per subject) up to its
+    "Título:" line; the Licenciatura's cycle that follows is another career's.
+    The general reader drops names of this page (a lecture hall's "Antropología
+    de la Educación" is a subject here), so the lines are taken as they are,
+    the electives (opciones, no materias) left out."""
+    lineas = BeautifulSoup(html or "", "html.parser").get_text("\n", strip=True).splitlines()
+    materias: list[tuple[str, int]] = []
+    anio = 0
+    dentro = False
+    for linea in lineas:
+        if re.fullmatch(r"(?i)primer ciclo:?", linea):
+            dentro = True
+            continue
+        if not dentro:
+            continue
+        if re.match(r"(?i)t[ií]tulo:", linea):
+            break
+        de_anio = re.fullmatch(r"(?i)(primer|segundo|tercer)\s+a[ñn]o", linea)
+        if de_anio:
+            anio = ["primer", "segundo", "tercer"].index(de_anio.group(1).lower()) + 1
+            continue
+        # (The cycle's name, under its heading, is not a subject.)
+        if not anio or re.match(r"(?i)tecnicatura\b", linea) or re.match(r"(?i)asignatura electiva", linea):
+            continue
+        _agregar(materias, linea, anio)
+    return materias
 
 
 _ANIO_AGRO_UBA = re.compile(r"(?i)\b(primer|segundo|tercer|cuarto|quinto|sexto)\s+año\b")
@@ -6378,6 +7423,13 @@ _CORTADO_EN = re.compile(r"(?i)\s(?:y|e|o|u|de|del|la|las|el|los|en|con|para|a|a
 _CONTINUA = re.compile(r"^(?:[a-záéíóúñ]|(?:y|e|o|u|de|del|la|las|el|los|en|con|para|a)\s)")
 
 
+def _sin_duplicar(texto: str) -> str:
+    """A word whose every letter is doubled ("AAÑÑOO") is one drawn twice."""
+    if len(texto) >= 4 and len(texto) % 2 == 0 and texto[0::2] == texto[1::2]:
+        return texto[0::2]
+    return texto
+
+
 def plan_folleto_columnas(ruta: str) -> list[tuple[str, int]]:
     """A brochure's plan laid out in columns of years (Austral's): a heading
     per year ("1º AÑO", "PRIMER AÑO") over its subjects, two or three years
@@ -6402,8 +7454,9 @@ def plan_folleto_columnas(ruta: str) -> list[tuple[str, int]]:
             cabezas = []
             for i, p in enumerate(palabras[:-1]):
                 siguiente = palabras[i + 1]
-                m = _ANIO_EN_FOLLETO.match(p["text"])
-                if m and siguiente["text"].upper() == "AÑO" and abs(siguiente["top"] - p["top"]) < 3:
+                # (A heading drawn twice for a fake bold comes out doubled: "11°° AAÑÑOO".)
+                m = _ANIO_EN_FOLLETO.match(_sin_duplicar(p["text"]))
+                if m and _sin_duplicar(siguiente["text"]).upper() == "AÑO" and abs(siguiente["top"] - p["top"]) < 3:
                     anio = int(m.group(1)) if m.group(1) else _ORDINAL_DEL_ANIO[m.group(2).lower()]
                     cabezas.append({"anio": anio, "x0": p["x0"], "top": p["top"],
                                     "bottom": max(p["bottom"], siguiente["bottom"])})
@@ -6434,6 +7487,9 @@ def plan_folleto_columnas(ruta: str) -> list[tuple[str, int]]:
                 tras_vineta = False
                 anterior = None
                 for linea in lineas:
+                    # A gap of well over a line below the last subject leaves the list (a legend or footer follows).
+                    if paso and anterior is not None and items and linea[0]["top"] - anterior > 1.8 * paso:
+                        break
                     pegada = bool(paso and anterior is not None and linea[0]["top"] - anterior < 0.85 * paso)
                     anterior = linea[0]["top"]
                     # A wide gap leaves the name: what follows is a legend beside it ("Cursada").
@@ -6447,7 +7503,7 @@ def plan_folleto_columnas(ruta: str) -> list[tuple[str, int]]:
                         continue
                     # "Optativa" alone is a choice's place, not a subject; a
                     # remark below it ("y adaptarse según...") is not its name.
-                    if re.match(r"(?i)^optativas?(?:\s+(?:[IVX]+|\d+))?$", texto):
+                    if re.match(r"(?i)^(?:materias\s+)?optativas?(?:\s+(?:[IVX]+|\d+|\(\d+\s*horas\)))?$", texto):
                         tras_vineta = True
                         continue
                     letras = [c for c in texto if c.isalpha()]
@@ -7004,7 +8060,7 @@ def plan_ucu(html: str) -> list[tuple[str, int]]:
         if anio is None:
             continue
         # The plan ends at its next heading: a long line, or one that closes with a colon.
-        if len(linea) > 90 or linea.endswith(":") or re.match(r"(?i)(?:facultad|escuela|departamento) de\b|(?:perfil|t[íi]tulo|alcances|requisitos|salida|contacto|duraci[óo]n|modalidad|sede|inscrip)", linea):
+        if len(linea) > 90 or linea.endswith(":") or re.match(r"(?i)(?:facultad|escuela|departamento) de\b|(?:perfil|t[íi]tulo|alcances|requisitos|salida|contacto|consultas|solicit[áa]|duraci[óo]n|modalidad\b|sede|inscrip)", linea):
             break
         if not optativas:
             _agregar(materias, linea, anio)
@@ -7027,6 +8083,27 @@ def plan_uda(html: str) -> list[tuple[str, int]]:
     if not primeros:
         return []
     materias: list[tuple[str, int]] = []
+    # (Criminalística's page: a panel per year, its subjects the list under a "Materias" heading.)
+    anio = None
+    impresos: list[list[tuple[str, int]]] = []
+    for elemento in soup.find_all(True):
+        texto = clean_text(elemento.get_text(" ")) if elemento.name in ("button", "h4", "h5", "a", "span") else ""
+        if re.fullmatch(r"(?i)(primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o", texto):
+            # (The page prints the plan twice, the old one and the newest: a year back is the new print.)
+            if anio and anio_de(texto) < anio:
+                impresos.append(materias)
+                materias = []
+            anio = anio_de(texto)
+        elif elemento.name == "h5" and re.fullmatch(r"(?i)materias", texto) and anio:
+            lista = elemento.find_next_sibling()
+            if lista is not None and lista.name in ("ol", "ul"):
+                for item in lista.find_all("li"):
+                    _agregar(materias, clean_text(item.get_text(" ")), anio)
+    if materias:
+        # (Printed twice with different subjects, which one is the plan is not known.)
+        if any({n for n, _ in otro} != {n for n, _ in materias} for otro in impresos):
+            return []
+        return desde_el_primero(materias)
     anio = None
     for linea in lineas[primeros[-1]:]:
         if re.match(r"(?i)t[íi]tulo (?:de grado|de pregrado|universitario|final)\b|t[íi]tulo:", linea):
@@ -7038,7 +8115,28 @@ def plan_uda(html: str) -> list[tuple[str, int]]:
         fila = re.match(r"^(\d{1,2})\s*\.\s*(\S.*)$", linea)
         if fila and anio:
             _agregar(materias, re.sub(r"\s*\*+\s*$", "", fila.group(2)), anio)
+    if not materias:
+        materias = _plan_uda_sin_numerar(lineas, primeros[-1])
     return desde_el_primero(materias)
+
+
+def _plan_uda_sin_numerar(lineas: list[str], inicio: int) -> list[tuple[str, int]]:
+    """The UDA's complementation cycles: the subjects are bare lines under
+    each year heading, up to the "Modular"/"CURSADO …" line. The page states
+    how many subjects the career has ("8 materias"): a plan that does not
+    add up to it is not read."""
+    declaradas = {int(m.group(1)) for t in lineas if (m := re.fullmatch(r"(\d{1,2}) materias", t))}
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for linea in lineas[inicio:]:
+        if re.match(r"(?i)(modular|cursado|la carrera|informes|sede|consultas|condici)", linea):
+            break
+        cabecera = re.fullmatch(r"(?i)(primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o", linea)
+        if cabecera:
+            anio = anio_de(linea)
+        elif anio:
+            _agregar(materias, linea, anio)
+    return materias if len(declaradas) == 1 and len(materias) in declaradas else []
 
 
 def plan_ucsf(html: str) -> list[tuple[str, int]]:
@@ -7325,8 +8423,49 @@ plan_unlu_cuatrimestres.ruta = True  # type: ignore[attr-defined]
 plan_unlu_cuatrimestres.respaldo = True  # the site's other layouts go to the general reader
 
 
+_ANIO_UNLA = re.compile(r"^(Primer|Segundo|Tercer|Cuarto|Quinto|Sexto)\s+A[ñn]o\b", re.I)
+_TRANSVERSAL_UNLA = re.compile(r"(?i)^(idioma|m[óo]dulo de inform|inform[áa]tica m[óo]dulo)|\*\*|Seminario\s*/\s*Taller")
+
+
+def plan_unla_tabla(ruta: str) -> list[tuple[str, int]]:
+    """UNLa's plan PDFs ("Primer Año - Primer Cuatrimestre" over a bordered
+    table "Código / Unidad curricular / Régimen / Formato…"): a full-width row
+    with the year and term, then a row per subject whose first cell is its
+    number (a trailing "*" marks an equivalence), its name wrapped over the
+    second cell, and its regime ("Anual", "Cuatrimestral"). The foreign
+    language levels, the computing modules and the "Seminario / Taller **"
+    electives are not read: each stands for a choice or a bundle of modules
+    the plan does not name as one subject. A parenthetical note about the
+    tutoring is not part of the name."""
+    import pdfplumber
+
+    materias: list[tuple[str, int]] = []
+    anio = 0
+    with pdfplumber.open(ruta) as pdf:
+        for pagina in pdf.pages:
+            for tabla in pagina.extract_tables():
+                for fila in tabla:
+                    primera = clean_text(fila[0] or "")
+                    encabezado = _ANIO_UNLA.match(primera)
+                    if encabezado:
+                        anio = _ORDINALES[encabezado.group(1).lower()]
+                        continue
+                    if not anio or len(fila) < 4 or not re.fullmatch(r"\d{1,2}\*?", primera):
+                        continue
+                    if (fila[3] or "").strip() not in ("Anual", "Cuatrimestral", "Bimestral"):
+                        continue
+                    nombre = clean_text(re.sub(r"\(incluye[^)]*\)", "", (fila[1] or "").replace("\n", " ")))
+                    if nombre and not _TRANSVERSAL_UNLA.search(nombre):
+                        _agregar(materias, nombre, anio)
+    return desde_el_primero(materias)
+
+
+plan_unla_tabla.ruta = True  # type: ignore[attr-defined]
+plan_unla_tabla.respaldo = True  # the site's other documents go to the general reader
+
+
 # UNM's plan sheets: "year  term  code  name  correlatives  hours".
-_FILA_UNM = re.compile(r"^\s*([1-7])\s+(\d{1,2}(?:\s*-\s*\d{1,2})?)\s+(\d{4})\s+(\S.*?)(?:\s{2,}|$)", re.M)
+_FILA_UNM = re.compile(r"^\s*([1-7])\s+(\d{1,2}(?:\s*-\s*\d{1,2})?)\s+(\d{4,6})\s+(\S.*?)(?:\s{2,}|$)", re.M)
 _NO_NOMBRADA_UNM = re.compile(r"(?i)optativ|espec[íi]fica|a elecci[óo]n|electiv")
 
 
@@ -7441,3 +8580,367 @@ def plan_fceqyn_unam(ruta: str) -> list[tuple[str, int]]:
 
 plan_fceqyn_unam.ruta = True  # type: ignore[attr-defined]
 plan_fceqyn_unam.respaldo = True
+
+
+_CODIGO_AGRO_UNLP = re.compile(r"^\s*((?:\d\d-)?[A-Z]{1,3}\d{2,4})\s+(.*)$")
+
+
+def plan_agro_unlp(texto: str) -> list[tuple[str, int]]:
+    """UNLP Agrarias' tecnicaturas (``pdftotext -layout``): a row per subject
+    (its SIU code, its name, its régimen and correlatives) under "PRIMER AÑO"...
+    A name the cell wrapped goes on the line after the code's (régimen
+    "Cuatrimestral (1º Cuat.)" on the code's line) or on the line before it
+    (the régimen's "(1ºcuatrimestre)" alone on the code's line); the sheet
+    states its "TOTAL DE MATERIAS DEL PLAN", and a reading that does not count
+    it is not the plan."""
+    lineas = (texto or "").splitlines()
+    filas = [(i, _CODIGO_AGRO_UNLP.match(l)) for i, l in enumerate(lineas)]
+    filas = [(i, m) for i, m in filas if m]
+    total = re.search(r"TOTAL DE MATERIAS DEL PLAN\s+(\d+)", texto or "")
+    if not total or not filas:
+        return []
+
+    def nombre_de(linea: str) -> str:
+        return clean_text(re.sub(r"\s+(?:Cuatrimestral|Bimestral|Anual)\b.*$", "", re.split(r"\s{2,}", linea.strip())[0]))
+
+    def solo_nombre(i: int) -> str:
+        """The name column of a line that has one and no code, régimen or year."""
+        linea = lineas[i] if 0 <= i < len(lineas) else ""
+        if not linea.strip() or _CODIGO_AGRO_UNLP.match(linea) or anio_de(linea) or re.match(r"\s*(TOTAL|\*|C[oó]digo|SIU|Guaran)", linea):
+            return ""
+        if linea.startswith(" " * 20) or not re.search(r"[A-Za-zÁÉÍÓÚáéíóúñ]{3}", nombre_de(linea)):
+            return ""
+        return nombre_de(linea)
+
+    materias: list[tuple[str, int]] = []
+    for i, m in filas:
+        rest = re.split(r"\s{2,}", m.group(2).strip(), maxsplit=1)
+        nombre, regimen = rest[0], (rest[1] if len(rest) > 1 else "")
+        nombre = re.sub(r"\s+(?:Cuatrimestral|Bimestral|Anual)\b.*$", "", nombre)
+        if regimen.startswith("("):
+            # (The name's first part is on the line above, with the régimen's first word.)
+            nombre = f"{solo_nombre(i - 1)} {nombre}"
+        else:
+            j = i + 1
+            while solo_nombre(j) and not re.search(r"Cuatrimestral|Bimestral|Anual", lineas[j]):
+                nombre += " " + solo_nombre(j)
+                j += 1
+        anio = next((anio_de(l) for l in reversed(lineas[:i]) if anio_de(l)), None)
+        if not anio:
+            return []
+        _agregar(materias, nombre, anio)
+    if len(materias) != int(total.group(1)):
+        return []
+    return desde_el_primero(materias)
+
+
+def plan_unl_niveles(texto: str) -> list[tuple[str, int]]:
+    """UNL's FADU plans (Diseño Industrial, Comunicación Visual): the text of
+    the PDF lists, under "Nivel 1".."Nivel 8", the subjects of each level
+    separated by ";" (a level is half a year: levels 1-2 are the first year).
+    The first complete run of levels is the plan; its optional subjects are
+    not listed there."""
+    lineas = [renglon.strip() for renglon in texto.splitlines()
+              if not re.match(r"(?i)\s*plan de estudios\b.*-\s*\d+\s*$", renglon)]
+    niveles: dict[int, str] = {}
+    i = 0
+    while i < len(lineas):
+        marca = re.fullmatch(r"(?i)nivel\s+(\d)", lineas[i])
+        if not marca:
+            i += 1
+            continue
+        numero = int(marca.group(1))
+        if numero != len(niveles) + 1:
+            if numero == 1 and niveles:
+                break
+            i += 1
+            continue
+        i += 1
+        while i < len(lineas) and not lineas[i]:
+            i += 1
+        partes: list[str] = []
+        while i < len(lineas) and lineas[i] and not re.fullmatch(r"(?i)nivel\s+\d", lineas[i]):
+            partes.append(lineas[i])
+            i += 1
+        niveles[numero] = " ".join(partes)
+    if len(niveles) < 6:
+        return []
+    materias: list[tuple[str, int]] = []
+    for numero, renglon in niveles.items():
+        for nombre in renglon.split(";"):
+            _agregar(materias, clean_text(nombre).rstrip("."), (numero + 1) // 2)
+    return desde_el_primero(materias)
+
+
+plan_unl_niveles.respaldo = True  # the other UNL documents go to the general reader
+
+
+def plan_unl_correlatividades(texto: str) -> list[tuple[str, int]]:
+    """UNL's "Cuadro del Plan de Correlatividades" (Lic. en Saneamiento
+    Ambiental): a numbered row per subject under "PRIMER AÑO".."QUINTO AÑO",
+    the name first and then the columns of correlatives, set apart by wide
+    gaps. A name wrapped over two lines has its number alone on the line
+    between them ("...Ambiental y" / "4" / "Salud Ocupacional"). The optional
+    and elective rows and the unnumbered "Trabajo Final (Tecnicatura)" are not
+    the plan's sequence."""
+    if not re.search(r"(?i)cuadro del plan de correlatividades", texto):
+        return []
+    anios = {"PRIMER": 1, "SEGUNDO": 2, "TERCER": 3, "CUARTO": 4, "QUINTO": 5}
+    materias: list[tuple[str, int]] = []
+    anio = 0
+    suelto = ""
+    pendiente = False
+    for renglon in texto.splitlines():
+        encabezado = re.fullmatch(r"\s*(PRIMER|SEGUNDO|TERCER|CUARTO|QUINTO)\s+AÑO\s*", renglon)
+        if encabezado:
+            anio = anios[encabezado.group(1)]
+            suelto = ""
+            pendiente = False
+            continue
+        if not anio:
+            continue
+        if re.match(r"\s*Los cursos de articulaci", renglon):
+            break
+        fila = re.match(r"\s*(?:(?:\d{1,2}º|Cuatrimestre)\s+)?(\d{1,2})(?:\s{2,}(\S.*))?$", renglon)
+        if fila and not fila.group(2) and suelto:
+            pendiente = True  # the number sits between the two halves of the name
+            continue
+        if fila and fila.group(2):
+            nombre = re.split(r"\s{2,}", fila.group(2).strip())[0]
+            if suelto:
+                nombre = f"{suelto} {nombre}"
+            suelto = ""
+            if not re.match(r"(?i)(optativa|electiva)\b", nombre):
+                _agregar(materias, clean_text(nombre), anio)
+            continue
+        trozo = re.split(r"\s{2,}", renglon.strip())
+        if pendiente and len(trozo) >= 1 and trozo[0]:
+            _agregar(materias, clean_text(f"{suelto} {trozo[0]}"), anio)
+            suelto = ""
+            pendiente = False
+            continue
+        suelto = trozo[0] if len(trozo) == 1 and re.search(r"\b(y|de|del|la|el|en|al|e)$", trozo[0]) else ""
+    if not materias or materias[-1][1] < 4:
+        return []
+    return desde_el_primero(materias)
+
+
+plan_unl_correlatividades.respaldo = True  # the other UNL documents go to the general reader
+
+
+def plan_econo_unlp(texto: str) -> list[tuple[str, int]]:
+    """UNLP, Ciencias Económicas (Lic. en Turismo): the plan's table, "Año |
+    Nombre de la Asignatura | Régimen de Cursada | Semestre | Carácter", as
+    ``pdftotext -layout`` gives it. The year is "1°" or "1º"; a name that
+    wraps is centred on the row: its first line sits above the line that holds
+    the year and the rest below it."""
+    materias: list[tuple[str, int]] = []
+    previa = ""
+    abierta: tuple[int, str] | None = None
+    dentro = False
+    regimen = r"(?:Semestral|Mensual|Anual|Cuatrimestral|Bimestral)\b"
+    for renglon in texto.splitlines():
+        if re.search(r"(?i)nombre de la asignatura", renglon):
+            dentro, previa, abierta = True, "", None
+            continue
+        if not dentro:
+            continue
+        if renglon.strip().startswith("*"):
+            if materias:
+                break
+            continue
+        fila = re.match(rf"\s*([1-6])\s*[°º]\s+(\S.*?)\s{{2,}}{regimen}", renglon)
+        vacia = re.match(rf"\s*([1-6])\s*[°º]\s{{2,}}{regimen}", renglon)
+        if fila:
+            _agregar(materias, clean_text(f"{previa} {fila.group(2)}").rstrip("*").strip(), int(fila.group(1)))
+            previa = ""
+        elif vacia:
+            abierta = (int(vacia.group(1)), previa)
+            previa = ""
+        elif renglon.strip() and not re.search(r"\s{2,}\S+\s{2,}", renglon.strip()):
+            if abierta:
+                _agregar(materias, clean_text(f"{abierta[1]} {renglon}").rstrip("*").strip(), abierta[0])
+                abierta = None
+            else:
+                previa = renglon.strip()
+        else:
+            previa = ""
+    return desde_el_primero(materias) if len(materias) >= 15 else []
+
+
+plan_econo_unlp.respaldo = True
+
+
+def plan_unau(html: str) -> list[tuple[str, int]]:
+    """UNAU (unau.edu.ar): under "Plan de Estudios | 4 años de Duración", a
+    line per year ("Primer Año"), one per term ("Primer Cuatrimestre") and a
+    "› " line per subject; an annual subject is listed in both terms. It ends
+    at the "Ver Plan de Estudio" links: past them comes the teaching staff."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    for parte in soup.find_all(["script", "style", "nav", "footer", "aside"]):
+        parte.decompose()
+    lineas = [clean_text(linea) for linea in soup.get_text("\n").split("\n")]
+    inicios = [i for i, linea in enumerate(lineas) if re.search(r"(?i)duraci[óo]n$", linea) and "|" in linea]
+    if not inicios:
+        return []
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for linea in lineas[inicios[-1] + 1:]:
+        if re.match(r"(?i)^(?:ver plan de estudio|mensaje del coordinador|claustro)", linea):
+            break
+        if re.match(r"(?i)^(?:primer|segundo)\s+cuatrimestre$", linea):
+            continue
+        nuevo = anio_de(linea)
+        if nuevo:
+            anio = nuevo
+        elif anio and linea.startswith("›"):
+            _agregar(materias, linea, anio)
+    return desde_el_primero(materias)
+
+
+_UNLC_INICIO_L = re.compile(r"(?<![\wáéíóúñ])l(?=[nd][a-záéíóúñ])")
+_UNLC_NUMERAL_L = re.compile(r"(?<=\s)[lI]{1,3}$")
+# What the page misspells beyond the capital "I" typed as "l": "Climatologla", "MicrobiologÍa".
+_UNLC_ERRATA = re.compile(r"[a-záéíóúñ][ÁÉÍÓÚ]|logla\b")
+
+
+def _unlc_i(nombre: str) -> str:
+    """UNLC types a capital "I" as a lowercase "l": "lntroducción", "Física ll"."""
+    nombre = _UNLC_INICIO_L.sub("I", nombre)
+    return _UNLC_NUMERAL_L.sub(lambda m: "I" * len(m.group(0)), nombre)
+
+
+def plan_unlc(html: str) -> list[tuple[str, int]]:
+    """UNLC (unlc.edu.ar): under "Plan de estudios", a line per year
+    ("PRIMER AÑO") and one per subject ("· Cálculo I"), up to "OPTATIVAS" or
+    "TÍTULO A OTORGAR". The page types its capital "I" as "l"; a plan with
+    any other misspelling in it, or whose last year has one subject, is not read."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    for parte in soup.find_all(["script", "style", "nav", "footer", "aside"]):
+        parte.decompose()
+    lineas = [clean_text(linea) for linea in soup.get_text("\n").split("\n")]
+    inicios = [i for i, linea in enumerate(lineas) if re.match(r"(?i)^plan de estudios?$", linea)]
+    if not inicios:
+        return []
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for linea in lineas[inicios[-1] + 1:]:
+        if re.match(r"(?i)^(?:optativas|t[íi]tulo a otorgar)\b", linea):
+            break
+        nuevo = anio_de(linea)
+        if nuevo:
+            anio = nuevo
+        elif anio and linea:
+            linea = re.sub(r"^[·.]\s*", "", linea).replace(" · ", " ")
+            if _UNLC_ERRATA.search(linea):
+                return []
+            _agregar(materias, _unlc_i(linea), anio)
+    # (A last year with one subject is a page cut short: Planificación's "Práctica III".)
+    ultimo = max((a for _, a in materias), default=0)
+    if sum(1 for _, a in materias if a == ultimo) < 2:
+        return []
+    return desde_el_primero(materias)
+
+
+_INCHAUSTI_MATERIA = re.compile(r"^[A-Z]{2}\s+\d+\s+[IVX]+\s+--\s+(.+)$")
+
+
+def plan_inchausti(html: str) -> list[tuple[str, int]]:
+    """Escuela Inchausti (inchausti.unlp.edu.ar): one block per year, each
+    opened by a "Código -- Asignatura" header, with a "PA 2 I -- Cría Bovina"
+    line per subject. The year is the block's position: the numeral in the
+    code is not reliable ("PV 8 II" sits in the third year)."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    for parte in soup.find_all(["script", "style", "nav", "footer", "aside"]):
+        parte.decompose()
+    materias: list[tuple[str, int]] = []
+    anio = 0
+    for linea in (clean_text(linea) for linea in soup.get_text("\n").split("\n")):
+        if re.match(r"(?i)^c[óo]digo\s+--\s+asignatura$", linea):
+            anio += 1
+        elif anio and (m := _INCHAUSTI_MATERIA.match(linea)):
+            _agregar(materias, m.group(1), anio)
+    return materias
+
+
+def plan_ucc(html: str) -> list[tuple[str, int]]:
+    """The UCC's career pages (ucc.edu.ar/carreras/...): one accordion card per
+    year ("Primer año" ... "Quinto año") whose list holds the year's subjects.
+    A page that groups its subjects by area and names the year only in some
+    of the groups (Ingeniería Mecánica) has no card per year, so it gives
+    nothing: a subject without its year is not the plan."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    materias: list[tuple[str, int]] = []
+    for tarjeta in soup.select("div.card"):
+        encabezado = tarjeta.select_one("div.card-header-text")
+        anio = anio_de(_texto(encabezado)) if encabezado else None
+        if anio is None:
+            continue
+        for item in tarjeta.select("li"):
+            _agregar(materias, _texto(item), anio)
+    return desde_el_primero(materias)
+
+
+# The faculty's "Planificación de asignaturas" (FCEIA's Ciencias de la
+# Computación): one table, a row per year ("Primer año"), a row per term
+# ("1° cuatrimestre") and a subject row whose second cell is its "Descargar"
+# link. The electives under "Electivas" are not the plan's. A row of any other
+# shape, or a subject with no year before it, leaves the plan unread.
+def plan_planificacion_por_anio(html: str) -> list[tuple[str, int]]:
+    soup = BeautifulSoup(html or "", "html.parser")
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for fila in soup.find_all("tr"):
+        celdas = [_texto(celda) for celda in fila.find_all(["td", "th"])]
+        if not celdas or (len(celdas) == 2 and celdas[0] == "Asignatura"):
+            continue
+        if re.match(r"(?i)^(electivas?|optativas?)$", celdas[0]):
+            break
+        if len(celdas) == 1 and re.match(r"(?i)^[12]\s*[°º]?\s*cuatrimestre$", celdas[0]):
+            continue
+        if len(celdas) == 1 and anio_de(celdas[0]):
+            anio = anio_de(celdas[0])
+            continue
+        if len(celdas) == 2 and celdas[1] == "Descargar" and anio is not None:
+            _agregar(materias, celdas[0], anio)
+            continue
+        return []
+    return desde_el_primero(materias)
+
+
+def plan_favaloro_pdf(texto: str) -> list[tuple[str, int]]:
+    """Favaloro's plan document (``-layout`` text): a block per year ("PRIMER
+    AÑO" … "CUARTO AÑO"), in it a subject per unindented line that ends in
+    its code ("Química General (02)") over its description, hours and
+    correlatives. The electives of the upper cycle (code "AE1") are a choice
+    among the orientations' lists and are left out. A text without the year
+    blocks gives nothing."""
+    materias: list[tuple[str, int]] = []
+    anio = 0
+    for linea in texto.splitlines():
+        cabecera = re.fullmatch(r"(PRIMER|SEGUNDO|TERCER|CUARTO|QUINTO|SEXTO)\s+AÑO", linea.strip())
+        if cabecera and not linea.startswith(" "):
+            anio = _ORDINAL_DEL_ANIO[cabecera.group(1).lower()]
+            continue
+        fila = re.fullmatch(r"([A-ZÁÉÍÓÚÑ][^()]*?)\s*\(([A-Z]?\d{1,2})\)", linea.rstrip())
+        if anio and fila:
+            _agregar(materias, fila.group(1), anio)
+    return materias
+
+
+def plan_palermo(html: str) -> list[tuple[str, int]]:
+    """Palermo's plan pages: a box per year, each subject a link whose name is a
+    ``strong.nombremateria`` over its codes (``<em>``), its keyword and its blurb.
+    The name is split by a line break ("Diseño <br>de Indumentaria I"). A page
+    without those boxes gives nothing."""
+    materias: list[tuple[str, int]] = []
+    for caja in BeautifulSoup(html, "html.parser").select("div.curso"):
+        titulo = caja.select_one(".year")
+        anio = re.match(r"\s*(\d)", titulo.get_text(" ", strip=True)) if titulo else None
+        if not anio:
+            continue
+        for nombre in caja.select("strong.nombremateria"):
+            for codigo in nombre.find_all("em"):
+                codigo.decompose()
+            _agregar(materias, clean_text(nombre.get_text(" ", strip=True)), int(anio.group(1)))
+    return materias

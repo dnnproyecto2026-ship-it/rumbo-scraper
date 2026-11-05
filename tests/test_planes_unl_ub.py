@@ -85,3 +85,33 @@ class PlanFceUnse(unittest.TestCase):
 <table><tr><td>10</td><td>Física II</td><td>8</td></tr></table></div>
 <div class="fceyt-pe-electivas"><table><tr><td>1</td><td>Electiva de Ríos</td></tr></table></div>"""
         self.assertEqual(plan_fce_unse(html), [("Análisis Matemático I", 1), ("Física II", 2)])
+
+
+class PlanUnlAnioPorMateriaTest(unittest.TestCase):
+    HTML = """<p class="meta-carreras">plan de estudios</p>
+<p><p>CICLO INICIAL<br />
+•Trabajo Social. Su configuración como<br />
+Profesión y Disciplina. (1o Año)<br />
+•Historia Argentina (1o Año)<br />
+•Filosofía Social<br />
+(2° Año)</p>
+<p>SEGUNDO CICLO<br />
+•Salud Pública (3o año)<br />
+•Seminario Optativo I<br />
+•Seminario de Tesina (5° Año)<br />
+•Asignatura Electiva I</p>
+<p>* Carrera compartida con FHUC</p></p>"""
+
+    def test_year_on_each_subject_and_electives_left_out(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_unl_pagina
+        self.assertEqual(plan_unl_pagina(self.HTML), [
+            ("Trabajo Social. Su configuración como Profesión y Disciplina.", 1),
+            ("Historia Argentina", 1),
+            ("Filosofía Social", 2),
+            ("Salud Pública", 3),
+            ("Seminario de Tesina", 5),
+        ])
+
+    def test_subject_without_year_rejects_the_plan(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_unl_pagina
+        self.assertEqual(plan_unl_pagina(self.HTML.replace("Historia Argentina (1o Año)", "Historia Argentina")), [])

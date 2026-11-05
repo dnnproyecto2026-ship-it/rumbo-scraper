@@ -27,11 +27,35 @@ class PlanUch(unittest.TestCase):
                Derecho Notarial
 """
 
+    def test_columnas_en_la_segunda_linea_del_nombre(self):
+        # Relaciones Internacionales: "Investigación Social II" carries the
+        # row's columns, and the next row has none; the last row's term is
+        # "Última Oblig. Académica".
+        texto = "\n".join([
+            "         Primer Semestre",
+            "          1   Sociologia                          -         Anual",
+            "          2   Metodología y Técnicas de la        -         Semestral",
+            "              Investigación Social I              -         Semestral",
+            "          3   Teoría de la Admin. Y Derecho Admin.",
+            "          4   Seminario III                  1 a 3 Última Oblig. Académica",
+        ])
+        self.assertEqual(plan_uch(texto), [
+            ("Sociologia", 1), ("Metodología y Técnicas de la Investigación Social I", 1),
+            ("Teoría de la Admin. Y Derecho Admin.", 1), ("Seminario III", 1)])
+
     def test_anio_por_los_terminos(self):
         self.assertEqual(plan_uch(self.TEXTO), [
             ("Derecho Privado Parte General", 1), ("Filosofía y Ética", 1),
             ("Derecho Internacional Público y de la Integración", 1),
             ("Práctica Profesional Situada", 1), ("Tecnología Gráfica", 2)])
+
+    def test_electivas_con_letra_no_repiten_el_numero(self):
+        texto = self.TEXTO + (
+            "         46 a   Electiva a. Diseño de Packaging      26-38     Cuatrimestral   A Distancia\n"
+            "         46 b   Electiva b. Desarrollo Multiplataforma  31-41  Cuatrimestral   A Distancia\n"
+            "         47     Proyecto de Diseño                 Todos      Anual           Presencial\n")
+        self.assertEqual(plan_uch(texto)[-1], ("Proyecto de Diseño", 2))
+        self.assertEqual(len(plan_uch(texto)), 6)
 
     def test_numeros_repetidos_o_letras_rotas(self):
         self.assertEqual(plan_uch(self.TEXTO + "          1    Inglés III      11     Anual\n"), [])

@@ -626,7 +626,7 @@ def main() -> None:
         universidad_id = universidad(client, guia, crear=False)
         guardadas = [c for c in select_all(client.table("carreras").select(
             "id,nombre_carrera,nivel").eq("universidad_id", universidad_id))
-            if c["nivel"] in guia.niveles] if universidad_id else []
+            if (c["nivel"] or "").lower() in {n.lower() for n in guia.niveles}] if universidad_id else []
         # A university whose careers came from another source (its own
         # spider, with units, plans and subjects) is not the guide's to
         # replace: the guide would retire what it does not list and the

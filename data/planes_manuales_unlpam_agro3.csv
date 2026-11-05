@@ -1,0 +1,23 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNLPam;Tecnicatura Universitaria en Administración Agropecuaria;2.5;;;https://actosresolutivos.unlpam.edu.ar/static_ecs/media/uploads/pdf/4_7_2024_418.pdf;"1|Matemática
+1|Principios de Administración
+1|Principios de Economía
+1|Herramientas Informáticas
+1|Estadística
+1|Introducción a la Contabilidad
+1|Procesos Económicos y Sociales Contemporáneos
+1|Matemática Financiera
+2|Introducción a la Producción Agropecuaria
+2|Política Económica
+2|Administración Financiera
+2|Comunicación y Técnicas de Negociación
+2|Producción de Textos
+2|Microeconomía y Costos Agropecuarios
+2|Producción Bovina
+2|Producción Agrícola
+2|Maquinaria Agrícola
+3|Legislación y Tributos Agropecuarios
+3|Comercialización Agropecuaria
+3|Administración Agropecuaria
+3|Formación de Precios y Mercados
+3|Práctica Comunitaria";lector Res. CS 418/2024 UNLPam;;Año = columna AÑO de la tabla de distribución por cuatrimestres (5 cuatrimestres).;UNLPam;6a13a47a-98f5-469f-ab26-175628d2f539

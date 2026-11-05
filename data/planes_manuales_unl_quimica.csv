@@ -1,0 +1,30 @@
+﻿universidad;carrera;duracion_anios;donde_buscar;pista;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas;nombre_universidad;carrera_id
+UNL;Licenciatura en Química;5;;;https://fiq.unl.edu.ar/vivilafiq/wp-content/uploads/2017/03/LQ-2022.pdf;"1|Introducción a la química
+1|Química general
+1|Algebra lineal
+1|Química inorgánica I
+1|Química orgánica I
+1|Cálculo I
+2|Química orgánica II
+2|Física I
+2|Cálculo II
+2|Química analítica general
+2|Física II
+2|Probabilidad y estadística
+3|Fisicoquímica I
+3|Química biológica
+3|Química cuántica y espectroscopía
+3|Fisicoquímica II
+3|Microbiología general
+3|Química computacional
+4|Química analítica orgánica
+4|Química analítica instrumental
+4|Bromatología
+4|Separaciones analíticas
+4|Química inorgánica II
+4|Química orgánica avanzada
+5|Elementos de la industria química
+5|Calidad y diseño de laboratorios
+5|Química ambiental
+5|Legislación ambiental
+5|Trabajo final";lector grilla por cuatrimestre Plan 2022 UNL;;"Tabla del PDF (texto), 30 asignaturas numeradas (29 cargadas), 2 cuatrimestres por año (1–2 = 1.º … 9–10 = 5.º; 25–28 en el cuat. 9, Trabajo final en el 10). Sin Optativas (180 h) ni Inglés (acreditación), sin año propio.";UNL;9e0066d5-114f-45ab-b9c1-a44450bf8922

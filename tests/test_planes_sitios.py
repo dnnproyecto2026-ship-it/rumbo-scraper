@@ -3,13 +3,50 @@ import unittest
 from rumbo_scraper.parsers import planes_sitios as p
 
 
+class PlanPlanificacionPorAnio(unittest.TestCase):
+    def test_una_tabla_con_fila_por_anio_y_cuatrimestre(self):
+        html = """<table><tr><th>Asignatura</th><th>Planificación</th></tr>
+        <tr><td>Primer año</td></tr><tr><td>1° cuatrimestre</td></tr>
+        <tr><td>Programación I</td><td>Descargar</td></tr>
+        <tr><td>2° cuatrimestre</td></tr>
+        <tr><td>Lógica</td><td>Descargar</td></tr>
+        <tr><td>Segundo año</td></tr><tr><td>1° cuatrimestre</td></tr>
+        <tr><td>Arquitectura del Computador</td><td>Descargar</td></tr>
+        <tr><td>Electivas</td></tr>
+        <tr><td>Robótica Móvil</td><td>Descargar</td></tr></table>"""
+        self.assertEqual(p.plan_planificacion_por_anio(html), [
+            ("Programación I", 1), ("Lógica", 1), ("Arquitectura del Computador", 2)])
+
+    def test_una_fila_de_otra_forma_deja_el_plan_sin_leer(self):
+        html = """<table><tr><td>Primer año</td></tr>
+        <tr><td>Programación I</td><td>Descargar</td></tr>
+        <tr><td>Materia suelta sin enlace</td><td>Programa</td></tr>
+        <tr><td>Segundo año</td></tr><tr><td>Lógica</td><td>Descargar</td></tr></table>"""
+        self.assertEqual(p.plan_planificacion_por_anio(html), [])
+
+
 class PlanesSitios(unittest.TestCase):
+    def test_una_sigla_con_puntos_conserva_sus_mayusculas(self):
+        materias = []
+        p._agregar(materias, "A.L.G.A.", 1)
+        p._agregar(materias, "ALGEBRA Y GEOMETRIA ANALITICA", 1)
+        self.assertEqual(materias, [("A.L.G.A", 1), ("Álgebra y Geometría Analítica", 1)])
+
     def test_upc_un_acordeon_por_anio(self):
         html = """<div class="jet-accordion__item"><span class="jet-toggle__label-text">Primer Año</span>
         <div class="jet-toggle__content"><ul><li>Pedagogía</li><li>Optativa 1</li></ul></div></div>
         <div class="jet-accordion__item"><span class="jet-toggle__label-text">Segundo año</span>
         <div class="jet-toggle__content"><ul><li>Danza clásica\xa02</li></ul></div></div>"""
         self.assertEqual(p.plan_upc(html), [("Pedagogía", 1), ("Danza clásica 2", 2)])
+
+    def test_palermo_un_bloque_por_anio(self):
+        html = """<div class="curso "><div class="cuadro-rojo year">1<span>er año</span></div>
+        <ul class="bloque"><li><ul><li><a href="x"><strong class="nombremateria">Diseño <br>de Indumentaria I
+        <em>026149 - 020429</em></strong><strong>INSPIRAR</strong><br>Composición textil</a></li>
+        <li><a><strong class="nombremateria">Dibujo<em>1 - 2</em></strong></a></li></ul></li></ul></div>
+        <div class="curso "><div class="year">2<span>do año</span></div>
+        <ul class="bloque"><li><a><strong class="nombremateria">Taller de Moda IV<em>3</em></strong></a></li></ul></div>"""
+        self.assertEqual(p.plan_palermo(html), [("Diseño de Indumentaria I", 1), ("Dibujo", 1), ("Taller de Moda IV", 2)])
 
     def test_uns_corta_en_las_optativas(self):
         html = """<table><tr><td>PRIMER AÑO</td></tr></table>
@@ -169,6 +206,25 @@ ANUAL     QUÍMICA LEGAL"""
                          [("Análisis Matemático I", 1), ("Filosofía", 1), ("Derecho Procesal Penal", 2),
                           ("Química Legal", 3)])
 
+    def test_ucasal_plan_detallado_con_encabezado_en_cada_hoja(self):
+        # The second page repeats the heading, and its year reads "3   Año" with no degree sign.
+        texto = """                                  PLAN DE ESTUDIO Y CORRELATIVIDADES DETALLADAS
+            CARRERA:   31    - PROFESORADO EN EDUCACIÓN FÍSICA
+ 1° Año
+01 0490    GIMNASIA FORMATIVA         4    0 Anual
+07 0850    DESARROLLO PSICO-          3    0 Anual
+           MOTRIZ
+                                                                                   Página 1 de 2
+\f                                  PLAN DE ESTUDIO Y CORRELATIVIDADES DETALLADAS
+            CARRERA:   31    - PROFESORADO EN EDUCACIÓN FÍSICA
+ 2° Año
+97 0130    PRÁCTICA I                 2    0 Anual
+3   Año
+97 0131    PRÁCTICA II                2    0 Anual    Reg.      97 0130   PRÁCTICA I
+                                                                                   Página 2 de 2"""
+        self.assertEqual(p.plan_ucasal(texto), [("Gimnasia Formativa", 1), ("Desarrollo Psico-motriz", 1),
+                                                ("Práctica I", 2), ("Práctica II", 3)])
+
     def test_ucasal_nombres_abreviados_o_cortados_no_se_leen(self):
         self.assertEqual(p.plan_ucasal("  AÑO\n1° SEM.   Dº PROC CIVIL I\n          FILOSOFÍA"), [])
         # (The detailed-prerequisites sheets name each unit whole, wrapped over lines; a name cut short is dropped.)
@@ -298,6 +354,16 @@ Código   Asignatura                 Régimen         Horas
         <tr><td colspan="3">Segundo año</td></tr><tr><td>09</td><td>Teoría Política II</td><td>Cuatrimestral</td></tr></table>"""
         self.assertEqual(p.plan_tabla_por_columna(html), [("Sociología Política", 1), ("Teoría Política II", 2)])
 
+    def test_tabla_por_columna_con_cuatrimestres_dentro_del_anio(self):
+        html = """<table><tr><td>Código</td><td>Unidad curricular</td><td>Modalidad</td></tr>
+        <tr><td colspan="3">Primer Año</td></tr><tr><td colspan="3">Primer cuatrimestre</td></tr>
+        <tr><td>01</td><td>Salud Colectiva</td><td>Cuatrimestral</td></tr>
+        <tr><td colspan="3">Segundo cuatrimestre</td></tr><tr><td>05</td><td>Nutrición I</td><td>Cuatrimestral</td></tr>
+        <tr><td colspan="3">Segundo Año</td></tr><tr><td colspan="3">Primer cuatrimestre</td></tr>
+        <tr><td>08</td><td>Nutrición II</td><td>Cuatrimestral</td></tr>
+        <tr><td colspan="3">Materias obligatorias comunes</td></tr><tr><td>-</td><td>Idioma</td><td>-</td></tr></table>"""
+        self.assertEqual(p.plan_tabla_por_columna(html), [("Salud Colectiva", 1), ("Nutrición I", 1), ("Nutrición II", 2)])
+
     def test_sin_la_numeracion_romana(self):
         html = """<p><strong>Primer año</strong></p><ul><li>VI.- Derecho del Trabajo I</li><li>XI. Inglés I</li></ul>"""
         self.assertEqual(p.plan_titulo_y_lista(html), [("Derecho del Trabajo I", 1), ("Inglés I", 1)])
@@ -383,6 +449,28 @@ LICENCIATURA EN CRIMINOLOGÍA                                    CIENCIAS JURÍD
                                                         "Núcleo de Orientación en Periodismo")), [])
         self.assertEqual(p.plan_unq_cursos(html + """<table><tr><td>Sexto cuatrimestre</td></tr>
         <tr><td>Lógica</td><td>6</td><td>12</td></tr></table>"""), [])
+
+
+class PlanUcc(unittest.TestCase):
+    def _tarjeta(self, anio, nombres):
+        return (f'<div class="card"><div class="card-header"><div class="card-header-text">{anio}</div></div>'
+                '<div class="collapse"><div class="card-body"><ul>'
+                + "".join(f"<li>{n}</li>" for n in nombres) + "</ul></div></div></div>")
+
+    def test_una_tarjeta_por_anio(self):
+        html = ('<div class="card-header"><div class="card-header-text">Contacto</div></div>'
+                + self._tarjeta("Primer año", ["Filosofía de la naturaleza", "Latin I"])
+                + self._tarjeta("Segundo año", ["Ética"]))
+        self.assertEqual(p.plan_ucc(html), [("Filosofía de la naturaleza", 1), ("Latin I", 1), ("Ética", 2)])
+
+    def test_sin_tarjeta_por_anio_no_hay_plan(self):
+        # Ingeniería Mecánica: the subjects grouped by area, the year named in some groups only.
+        html = '<div class="text-white">Primer año</div><ul><li>MATERIALES I</li><li>MECÁNICA</li></ul>'
+        self.assertEqual(p.plan_ucc(html), [])
+
+    def test_un_anio_que_falta_no_es_el_plan_entero(self):
+        html = self._tarjeta("Primer año", ["Lógica"]) + self._tarjeta("Tercer año", ["Metafísica"])
+        self.assertEqual(p.plan_ucc(html), [])
 
 
 if __name__ == "__main__":
@@ -543,6 +631,100 @@ Formato: módulo - taller
             ("Pensamiento Filosófico", 1),
             ("Práctica Profesional Docente I. Práctica docente vinculada con escenarios y contextos", 1),
             ("Ciencias Sociales y su didáctica I", 2)])
+
+
+class PlanDenominacionUbicacion(unittest.TestCase):
+    def test_mendoza_2025_unidades_con_salto_de_pagina(self):
+        texto = """
+Denominación: 3. Historia Universal I
+
+Ubicación en el mapa curricular: primer año
+Régimen de cursado: anual
+
+                                  74
+\fFormato curricular: asignatura
+Denominación: 4. PROCESOS DEMOGRÁFICOS EN EL TIEMPO Y EN
+ESPACIO
+Ubicación en el mapa curricular: primer año
+Denominación: 9. Epistemología de las Ciencias Sociales
+ Ubicación en el diseño curricular: segundo año
+Denominación: 10. Historia Argentina I
+ Localización en el diseño curricular: Segundo año
+Denominación: 12. GEOGRAFÍA FÍSICA II
+Ubicación en el mapa curricular: segundo año
+Denominación: 11. Sin ubicación
+Régimen de cursado: anual
+"""
+        self.assertEqual(p.plan_denominacion_ubicacion(texto), [
+            ("Historia Universal I", 1),
+            ("Procesos demográficos en el tiempo y en espacio", 1),
+            ("Epistemología de las Ciencias Sociales", 2),
+            ("Historia Argentina I", 2),
+            ("Geografía física II", 2)])
+
+
+class PlanCamposYDescriptores(unittest.TestCase):
+    def test_nombres_de_la_tabla_y_anio_de_los_descriptores(self):
+        texto = """
+  Campo                               Nombre                           Formato     HCS        HCC
+
+                       Matemática Aplicada                                  Módulo       60            40
+
+  GENERAL              Inglés Técnico                                       Taller       90            60
+
+Subtotal General                                                                       150       100
+
+                     Contabilidad                                   Módulo   120           80
+PRÁCTICAS
+PROFESIONALIZ Práctica Profesionalizante I                   Taller   120           80
+ANTES
+5.3 Descriptores por espacio curricular
+    PRIMER AÑO
+
+   1. Matemática aplicada:
+Conjuntos numéricos.
+   2. Inglés técnico
+Finalidades formativas (A1–A2):
+   3. Práctica profesionalizante I
+1. Un punto numerado dentro del texto.
+       SEGUNDO AÑO
+   4. Contabilidad:
+"""
+        self.assertEqual(p.plan_campos_y_descriptores(texto), [
+            ("Matemática Aplicada", 1), ("Inglés Técnico", 1), ("Práctica Profesionalizante I", 1),
+            ("Contabilidad", 2)])
+
+    def test_sin_el_anio_de_alguna_unidad_no_hay_plan(self):
+        texto = """
+Matemática Aplicada                                  Módulo       60            40
+Contabilidad                                   Módulo   120           80
+    PRIMER AÑO
+   1. Matemática aplicada:
+"""
+        self.assertEqual(p.plan_campos_y_descriptores(texto), [])
+
+
+class PlanDescriptoresEnMayusculas(unittest.TestCase):
+    def test_nombres_de_los_titulos_numerados_por_anio(self):
+        texto = """
+Primer año
+ 1 Química General e   Asignatura   3   45
+PRIMER AÑO
+
+   1. QUÍMICA GENERAL E INORGÁNICA
+Materia. Sistemas materiales.
+   2. ANÁLISIS SENSORIAL I
+SEGUNDO AÑO
+   3. ANÁLISIS SENSORIAL II
+   5. TITULO FUERA DE ORDEN
+   4. QUÍMICA, FÍSICA
+RÉGIMEN DE CORRELATIVIDADES
+TERCER AÑO
+   5. NO ENTRA
+"""
+        self.assertEqual(p.plan_descriptores_en_mayusculas(texto), [
+            ("Química general e inorgánica", 1), ("Análisis sensorial I", 1),
+            ("Análisis sensorial II", 2), ("Química, física", 2)])
 
 
 class PlanCordoba(unittest.TestCase):
@@ -831,6 +1013,22 @@ class PlanTablasPorAnio(unittest.TestCase):
         self.assertEqual(p.plan_tablas_por_anio("<html><body><table><tr><td>Nombre</td></tr></table></body></html>"), [])
 
 
+class PlanFcpolitPorAnio(unittest.TestCase):
+    # UNR's Ciencia Política pages: an h4 per year, one subject per table row.
+    HTML = ("<html><head><title>Licenciatura en Gestión Universitaria - Facultad de Ciencia Política y RRII - UNR</title></head><body>"
+            "<h3>Plan de Estudios</h3><h4>Primer Año</h4>"
+            "<table><tr><td>Historia social del sistema universitario argentino</td></tr>"
+            "<tr><td>Economía</td></tr></table>"
+            "<h4>Segundo Año</h4>"
+            "<table><tr><td>Administración y Gestión Universitaria</td></tr></table>"
+            "</body></html>")
+
+    def test_lee_las_materias_por_anio_de_la_pagina(self):
+        self.assertEqual(p.plan_fcpolit_por_anio(self.HTML), [
+            ("Historia social del sistema universitario argentino", 1), ("Economía", 1),
+            ("Administración y Gestión Universitaria", 2)])
+
+
 class PlanUpDyc(unittest.TestCase):
     def test_materias_con_codigo_por_anio_hasta_el_titulo_final(self):
         from rumbo_scraper.parsers.planes_sitios import plan_up_dyc
@@ -862,6 +1060,28 @@ class PlanUnpaz(unittest.TestCase):
         self.assertEqual(p.plan_unpaz(texto), [
             ("Taller de edición", 1), ("Taller de realización y producción audiovisual I", 1),
             ("Producción operativa integral", 1)])
+
+
+    def test_a_second_table_of_a_year_without_its_name(self):
+        # Puericultura y Crianza: the second year's page break repeats the
+        # header but not "Segundo año"; "Tercer año" names the next table.
+        cabeza = "                                      Código     Asignatura                                        Régimen                 Semanales"
+        texto = "\n".join([
+            cabeza,
+            "             Primer año",
+            "                                      01         Puericultura 1                                    Cuatrimestral           4hs                 -",
+            cabeza,
+            "             Segundo año",
+            "                                      11         Anatomía y fisiología de la lactancia             Cuatrimestral           4hs                 -",
+            cabeza,
+            "                                      17         Comunicación en el campo de la salud              Cuatrimestral           3hs                 -",
+            cabeza,
+            "Tercer año",
+            "                                      22         Bioética                                          Cuatrimestral           4hs                 -",
+        ])
+        self.assertEqual(p.plan_unpaz(texto), [
+            ("Puericultura 1", 1), ("Anatomía y fisiología de la lactancia", 2),
+            ("Comunicación en el campo de la salud", 2), ("Bioética", 3)])
 
 
 class PlanUnso(unittest.TestCase):
@@ -1127,6 +1347,65 @@ TERCER AÑO
             ("Práctica profesionalizante 2: intervenciones en el campo profesional", 2),
             ("Comunicación, tecnología y sociedad", 3)])
 
+    def test_carga_horaria_en_hs_y_nombres_con_las_tildes_del_documento(self):
+        # Psicopedagogía (PBA): headings in capitals without accents, "Carga Horaria: 64 HS", and the
+        # practice units named with their axis; the structure tables carry the accents.
+        texto = """PRIMER AÑO
+
+PSICOLOGIA DEL DESARROLLO I
+
+                    Carga horaria: 64 Horas
+
+PRACTICA PROFESIONAL II- EJE INTRODUCCION AL DIAGNOSTICO
+PSICOPEDAGOGICO
+
+                    Carga horaria: 96 Horas
+
+SEGUNDO AÑO
+
+TALLER DE EVALUACIÓN
+
+                    Carga horaria: 32 Horas
+
+TERCER AÑO
+
+PSICOPATOLOGIA
+
+                    Carga horaria: 64 Horas
+
+CUARTO AÑO
+
+PREVENCION, DIAGNOSTICO Y TRATAMIENTO PSICOPEDAGOGICO
+
+                    Carga Horaria: 96HS
+
+PRACTICA PROFESIONAL IV
+
+                    Carga Horaria: 192 hs.
+
+Psicología del desarrollo I. Diagnóstico y prevención. Psicopatología. Práctica Psicopedagógico
+"""
+        self.assertEqual(p.plan_carga_horaria_con_tildes(texto), [
+            ("Psicología del desarrollo I", 1), ("Práctica Profesional II", 1),
+            ("Taller de evaluación", 2), ("Psicopatología", 3),
+            ("Prevención, diagnóstico y tratamiento psicopedagógico", 4), ("Práctica Profesional IV", 4)])
+
+    def test_rotulo_de_seccion_y_perfil_docente_no_son_del_titulo(self):
+        # Trabajo Social (PBA): the unit that opens a section has its label, and the previous unit's profile, above it.
+        texto = """PRIMER AÑO
+
+DERECHO
+
+                    Carga horaria: 64 horas
+
+Perfil Docente:
+Abogado
+ESPACIO DE LA FORMACIÓN ESPECÍFICA
+TRABAJO SOCIAL I
+                    Carga horaria: 96 horas
+"""
+        self.assertEqual(p.plan_carga_horaria(texto), [("Derecho", 1), ("Trabajo social I", 1)])
+
     def test_unidad_en_mayusculas_partida_antes_o_dentro_del_titulo(self):
         texto = """PRIMER AÑO
 SUJETOS DE LA RECREACIÓN - Carga horaria: 2 horas reloj por semana
@@ -1219,4 +1498,293 @@ class PlanUcasalCorrelatividades(unittest.TestCase):
         self.assertEqual(p.plan_ucasal(texto), [
             ("Didáctica General", 1), ("Sujeto del Aprendizaje", 1),
             ("Práctica I: Contexto, Comunidad y Escuela", 1),
-            ("Psicología del Desarrollo Infantil", 2), ("Práctica II: Currículum", 2)])
+            ("Psicología del Desarrollo Infantil", 2), ("Práctica II: Curriculum", 2)])
+
+    def test_nombre_cortado_tras_un_conector_sigue_en_la_linea_que_empieza_con_un_numero(self):
+        texto = """                    PLAN DE ESTUDIO Y CORRELATIVIDADES DETALLADAS
+ 1° Año
+08 0100 DIDÁCTICA GENERAL        4    0 Anual
+ 2° Año
+08 0200 DIDÁCTICA ESPECIAL       4    0 Anual
+ 3° Año
+08 2040 PRÁCTICA III:            7    0 Anual
+        PRÁCTICA DE LA
+        ENSEÑANZA EN EL
+        JARDÍN MATERNAL, 2 Y
+        3 AÑO
+"""
+        self.assertEqual(p.plan_ucasal(texto), [
+            ("Didáctica General", 1), ("Didáctica Especial", 2),
+            ("Práctica III: Práctica de la Enseñanza en el Jardín Maternal, 2 y 3 Año", 3)])
+
+
+class PlanFazUnt(unittest.TestCase):
+    _HTML = """<div>Primer Año</div><div>primer cuatrimestre</div>
+    <p>(201) Matemática</p><p>(202) Botánica</p>
+    <p>Segundo Año</p><p>(207) Físico Química</p><p>Correlativas Regulares:</p><p>(202) Botánica; (201) Matemática</p>
+    <p>(--) Electiva 1</p><p>(209) Optativa 2</p>
+    <p>(210) Ecología General (207) Físico Química</p>"""
+
+    def test_las_correlativas_no_son_materias(self):
+        self.assertEqual(p.plan_faz_unt(self._HTML), [
+            ("Matemática", 1), ("Botánica", 1), ("Físico Química", 2), ("Ecología General", 2)])
+
+    def test_las_orientaciones_no_son_del_plan(self):
+        html = self._HTML + "<p>4) Orientaciones - Orientación Salud Pública</p><p>(855) Administración Sanitaria</p>"
+        self.assertEqual(len(p.plan_faz_unt(html)), 4)
+
+    def test_una_pagina_con_dos_planes_no_se_lee(self):
+        self.assertEqual(p.plan_faz_unt("<p>Plan 2003</p><p>Plan de Estudio 2024</p>" + self._HTML), [])
+
+
+class PlanFacetModulosUntTest(unittest.TestCase):
+    _HTML = ("<table><tr><td>AÑO</td><td>MÓDULO</td><td>ASIGNATURA</td><td>HORAS</td></tr>"
+             "<tr><td rowspan='5'>1°</td><td rowspan='2'>I</td><td>Cálculo I</td><td>96</td></tr>"
+             "<tr><td>Física I</td><td>96</td></tr>"
+             "<tr><td rowspan='3'>II</td><td>Cálculo II</td><td>80</td></tr>"
+             "<tr><td>Informática</td><td>64</td></tr>"
+             "<tr><td>Física II</td><td>96</td></tr>"
+             "<tr><td rowspan='2'>2°</td><td rowspan='2'>III</td><td>Cálculo III</td><td>96</td></tr>"
+             "<tr><td>Programación I</td><td>96</td></tr></table>")
+
+    def test_el_anio_y_el_modulo_ocupan_varias_filas(self):
+        self.assertEqual(p.plan_facet_modulos_unt(self._HTML),
+                         [("Cálculo I", 1), ("Física I", 1), ("Cálculo II", 1), ("Informática", 1),
+                          ("Física II", 1), ("Cálculo III", 2), ("Programación I", 2)])
+
+    def test_el_anio_en_cifras_romanas(self):
+        html = ("<table><tr><td>I</td><td>I</td><td>Cálculo I</td><td>6</td></tr>"
+                "<tr><td>II</td><td>8</td><td>III</td><td>Cálculo III</td><td>6</td></tr></table>")
+        self.assertEqual(p.plan_facet_modulos_unt(html), [("Cálculo I", 1), ("Cálculo III", 2)])
+
+
+class PlanFacetUntTest(unittest.TestCase):
+    @staticmethod
+    def _tabla(encabezado, *filas):
+        celdas = "".join(f"<tr><td>{n}</td><td>6</td><td>96</td></tr>" for n in filas)
+        return f"<table><tr><td><strong>{encabezado}</strong></td><td>Horas</td><td>Total</td></tr>{celdas}</table>"
+
+    def test_una_tabla_por_cuatrimestre(self):
+        html = (self._tabla("Primer año<p>Primer Cuatrimestre</p>", "Cálculo I", "Física I", "Total Cuatrimestre")
+                + self._tabla("Segundo año<p>Segundo Cuatrimestre</p>", "Cálculo III"))
+        self.assertEqual(p.plan_facet_unt(html), [("Cálculo I", 1), ("Física I", 1), ("Cálculo III", 2)])
+
+    def test_las_tablas_sin_anio_no_son_materias(self):
+        html = self._tabla("Exigencias adicionales", "Proyecto Final") + self._tabla("Primer año", "Cálculo I")
+        self.assertEqual(p.plan_facet_unt(html), [("Cálculo I", 1)])
+
+
+class PlanFbaUnlpHuecos(unittest.TestCase):
+    def test_electives_slots_are_left_out_and_lowercase_name_is_kept(self):
+        html = ("<body><p>Primer año</p><p>Piano I</p><p>Asignatura optable</p>"
+                "<p>Asignatura a elección</p><p>Segundo año</p><p>pasantía</p></body>")
+        self.assertEqual(p._plan_fba_unlp(html), [("Piano I", 1), ("Pasantía", 2)])
+
+
+class PlanIngUnlpam(unittest.TestCase):
+    def test_lee_anios_y_deja_las_actividades_sin_anio(self):
+        fila = '<tr><td><a href="javascript:sendData(\'x\',\'n\')">%s</a></td><td>90</td><td><ul></ul></td></tr>'
+        html = ("<table><tr><th>Nombre</th></tr>"
+                '<tr><th class="table-danger">Primer Año</th></tr><tr><th class="table-info">Primer Cuatrimestre</th></tr>'
+                + fila % "Álgebra" + fila % "Física I"
+                + '<tr><th class="table-danger">Segundo Año</th></tr>' + fila % "Estabilidad I"
+                + '<tr><th>Actividades</th></tr><tr><td>Inglés I</td><td>70</td></tr></table>')
+        self.assertEqual(p.plan_ing_unlpam(html), [("Álgebra", 1), ("Física I", 1), ("Estabilidad I", 2)])
+
+    def test_un_plan_sin_primer_anio_no_es_el_plan(self):
+        html = ('<table><tr><th class="table-danger">Segundo Año</th></tr>'
+                '<tr><td><a href="#">Estabilidad I</a></td><td>80</td></tr></table>')
+        self.assertEqual(p.plan_ing_unlpam(html), [])
+
+
+class PlanVetUnlpam(unittest.TestCase):
+    def test_lee_los_anios_y_corta_en_las_orientaciones(self):
+        html = ("<div><p>Primer Año</p><p>Primer Cuatrimestre</p><p>Biología general</p><p>Dra. A B</p><p>Ver programa</p>"
+                "<p>Anuales</p><p>Física biológica</p><p>Dr. C D</p>"
+                "<p>Segundo Año</p><p>Segundo Cuatrimestre</p><p>Bioestadística</p><p>Ing. E F</p>"
+                "<p>Orientación en Producción Animal (Obligatorio)</p><p>Director/a: X</p>"
+                "<p>Segundo Cuatrimestre</p><p>Organización profesional</p><p>Mg. G H</p></div>")
+        self.assertEqual(p.plan_vet_unlpam(html), [("Biología general", 1), ("Física biológica", 1), ("Bioestadística", 2)])
+
+    def test_sin_primer_anio_no_es_el_plan(self):
+        self.assertEqual(p.plan_vet_unlpam("<p>Segundo Año</p><p>Anuales</p><p>Fisiología</p>"), [])
+
+
+class PlanEnteroConLetraDeMateria(unittest.TestCase):
+    def test_la_letra_de_una_materia_partida_no_es_un_corte(self):
+        from rumbo_scraper.database.planes_documentos import _parece_el_plan_entero
+        materias = [("Análisis Matemático I - a", 1)] + [(f"Materia {n}", 1 + n // 3) for n in range(3, 24)]
+        materias = [(m, min(a, 4)) for m, a in materias]
+        self.assertTrue(_parece_el_plan_entero("Ingeniería en Sistemas", materias, 5))
+
+
+class PlanUcseNombreEnDosRenglones(unittest.TestCase):
+    TEXTO = (
+        "PLAN DE ESTUDIOS                          ALCANCES DEL TÍTULO\n\n"
+        "Primer año                                El Técnico está habilitado para:\n"
+        "£ Semiótica\n"
+        "£ antropología filosófica y cultural\n"
+        "Segundo año\n"
+        "£ Pensamiento político, económico\n"
+        "y social contemporáneo\n"
+        "£ Radio\n"
+    )
+
+    def test_el_nombre_que_sigue_en_el_margen_se_une_y_se_abre_con_mayuscula(self):
+        self.assertEqual(p.plan_ucse(self.TEXTO), [
+            ("Semiótica", 1), ("Antropología filosófica y cultural", 1),
+            ("Pensamiento político, económico y social contemporáneo", 2), ("Radio", 2)])
+
+
+class PlanTablasPdfPorAnio(unittest.TestCase):
+    def test_el_lector_del_pdf_no_se_pisa_con_el_de_paginas(self):
+        # Both read "tables per year"; the PDF's takes a path, the page's an
+        # HTML text. A later definition of the same name once hid the PDF's
+        # (Santiago del Estero's designs read 0 units).
+        self.assertTrue(getattr(p.plan_tablas_pdf_por_anio, "ruta", False))
+        self.assertFalse(getattr(p.plan_tablas_por_anio, "ruta", False))
+
+
+class PlanCodigoYAnio(unittest.TestCase):
+    TEXTO = """                                  Primer Año
+01.01   Introducción a la Arquitectura          ANUAL.                  9          30              270            27
+01.05   Matemáticas I                           CUAT.                 2,5          16               40             4
+                                                                     22,5                          680            68
+
+                      Segundo año
+02.07   Análisis Proyectual I                   ANUAL.                 9           30              270            27
+02.11   Geometría Descriptiva                   ANUAL.                 3           30               90             9
+Carga horaria de asignaturas obligatorias Ciclo Básico              2190          219
+V.3.3. Ciclo Superior
+                    Cuarto año
+4.19    Proyecto Arquitectónico I             ANUAL.                   9            30               270            27
+                    Sexto año
+06.30 Idioma Moderno
+V.3.5. Áreas de Conocimientos
+07.01   Esto ya no es del plan                 ANUAL.                   9            30               270            27
+"""
+
+    def test_filas_numeradas_por_anio_hasta_las_areas(self):
+        self.assertEqual(p.plan_codigo_y_anio(self.TEXTO), [
+            ("Introducción a la Arquitectura", 1), ("Matemáticas I", 1),
+            ("Análisis Proyectual I", 2), ("Geometría Descriptiva", 2),
+            ("Proyecto Arquitectónico I", 4), ("Idioma Moderno", 6)])
+
+    def test_un_codigo_de_otro_anio_no_deja_leer_el_plan(self):
+        self.assertEqual(p.plan_codigo_y_anio("Primer Año\n02.07   Análisis Proyectual I   ANUAL.   9\n"), [])
+
+    def test_sin_encabezado_de_anio_no_hay_filas(self):
+        self.assertEqual(p.plan_codigo_y_anio("01.01   Introducción a la Arquitectura   ANUAL.   9\n"), [])
+
+    def test_el_lector_vuelve_al_general_si_no_reconoce_el_formato(self):
+        self.assertTrue(getattr(p.plan_codigo_y_anio, "respaldo", False))
+
+
+class PlanMallaPorAnio(unittest.TestCase):
+    def test_un_encabezado_por_anio_y_un_parrafo_por_materia(self):
+        html = """<div class="fusion-column-wrapper"><div class="fusion-text-3"><h2><span>1° Año</span></h2></div>
+        <div class="fusion-text-4"><p><a href="x.pdf">Lingüística</a></p><p>Eufonía</p></div></div>
+        <div class="fusion-column-wrapper"><div class="fusion-text-5"><h2><span>2° Año</span></h2></div>
+        <div class="fusion-text-6"><p>Fonación I</p></div></div>"""
+        self.assertEqual(p.plan_malla_por_anio(html), [("Lingüística", 1), ("Eufonía", 1), ("Fonación I", 2)])
+
+    def test_una_optativa_sin_nombre_no_deja_leer_el_plan(self):
+        html = """<div class="fusion-column-wrapper"><div class="fusion-text-3"><h2>1° Año</h2></div>
+        <div class="fusion-text-4"><p>Eufonía</p></div></div>
+        <div class="fusion-column-wrapper"><div class="fusion-text-5"><h2>2° Año</h2></div>
+        <div class="fusion-text-6"><p>Optativa</p><p>Fonación I</p></div></div>"""
+        self.assertEqual(p.plan_malla_por_anio(html), [])
+
+    def test_sin_primer_anio_no_es_el_plan(self):
+        html = """<div class="fusion-column-wrapper"><div class="fusion-text-5"><h2>2° Año</h2></div>
+        <div class="fusion-text-6"><p>Fonación I</p></div></div>"""
+        self.assertEqual(p.plan_malla_por_anio(html), [])
+
+
+class PlanParrafoPorAnio(unittest.TestCase):
+    CABECERA = '<h2 class="titulo-carrera"><a href="/licenciaturatrabajosocial">trabajo social</a></h2>'
+
+    def pagina(self, cuerpo, cabecera=CABECERA):
+        return f'<div class="field-name-body"><div class="field-item">{cabecera}{cuerpo}</div></div>'
+
+    def test_un_parrafo_por_anio_con_su_cuatrimestre_y_anuales(self):
+        html = self.pagina("""<p><span>Primer año</span><br /><em>Primer cuatrimestre</em><br />
+        Introducción al Trabajo Social<br />(<b>Son 2 asignaturas</b>)</p>
+        <p><em>Segundo cuatrimestre</em><br />Concepciones Filosóficas<br /><strong><em>Materias anuales</em></strong><br />
+        Desarrollo Económico - Social</p>
+        <p><span>Segundo año</span><br />Teoría Social Contemporánea</p>""")
+        self.assertEqual(p.plan_parrafo_por_anio(html), [("Introducción al Trabajo Social", 1), ("Concepciones Filosóficas", 1),
+                                                          ("Desarrollo Económico - Social", 1), ("Teoría Social Contemporánea", 2)])
+
+    def test_una_materia_partida_en_dos_lineas_es_una_sola(self):
+        html = self.pagina("""<p><span>Primer año</span><br />Seminario de Sistematización y<br />Redacción de tesina</p>
+        <p><span>Segundo año</span><br />Teoría Social Contemporánea</p>""")
+        self.assertEqual(p.plan_parrafo_por_anio(html), [("Seminario de Sistematización y Redacción de tesina", 1),
+                                                          ("Teoría Social Contemporánea", 2)])
+
+    def test_las_casillas_que_pueden_cursarse_toda_la_carrera_no_dejan_leer_el_plan(self):
+        html = self.pagina("""<p><span>Primer año</span><br />Concepciones Filosóficas</p>
+        <p><strong><em>Materias que pueden cursarse durante toda la carrera</em></strong><br />
+        Computación, Idioma, Cursos Libres (I y II),<br />Seminarios Optativos (I y II).</p>""")
+        self.assertEqual(p.plan_parrafo_por_anio(html), [])
+
+    def test_otra_carrera_de_la_facultad_no_se_lee(self):
+        html = self.pagina("""<p><span>Primer año</span><br />Sociología General</p>""",
+                           cabecera='<h2 class="titulo-carrera">sociologia</h2>')
+        self.assertEqual(p.plan_parrafo_por_anio(html), [])
+
+    def test_sin_primer_anio_no_es_el_plan(self):
+        html = self.pagina("""<p><span>Segundo año</span><br />Teoría Social Contemporánea</p>""")
+        self.assertEqual(p.plan_parrafo_por_anio(html), [])
+
+
+class PlanUnrafPorCuatrimestre(unittest.TestCase):
+    def test_un_encabezado_por_cuatrimestre_dos_por_anio(self):
+        html = """<html><body><nav>PLAN DE ESTUDIO</nav><article>
+        <h3>PLAN DE ESTUDIO</h3>
+        <p>PRIMER CUATRIMESTRE</p><p>Lectura y Escritura académica</p><p>Inglés I</p>
+        <p>SEGUNDO CUATRIMESTRE</p><p>Química Orgánica</p>
+        <p>3º Cuatrimestre</p><p>Microeconomía</p>
+        <p>Artículo anterior: Tecnicatura en Mecatrónica</p>
+        </article></body></html>"""
+        self.assertEqual(p.plan_unraf_por_cuatrimestre(html), [
+            ("Lectura y Escritura académica", 1), ("Inglés I", 1), ("Química Orgánica", 1),
+            ("Microeconomía", 2)])
+
+    def test_una_electiva_sin_nombre_deja_el_plan_sin_leer(self):
+        html = """<h3>PLAN DE ESTUDIO</h3><p>PRIMER CUATRIMESTRE</p><p>Inglés I</p>
+        <p>SEGUNDO CUATRIMESTRE</p><p>Electiva 1</p><p>Lógica</p>"""
+        self.assertEqual(p.plan_unraf_por_cuatrimestre(html), [])
+
+    def test_unidad_curricular_electiva_tampoco_se_lee(self):
+        html = """<h3>Plan de estudios</h3><p>1º Cuatrimestre</p><p>Inglés I</p>
+        <p>2º Cuatrimestre</p><p>Unidad curricular electiva I</p>"""
+        self.assertEqual(p.plan_unraf_por_cuatrimestre(html), [])
+
+    def test_cuatrimestres_fuera_de_orden_no_son_el_plan(self):
+        html = """<h3>PLAN DE ESTUDIO</h3><p>PRIMER CUATRIMESTRE</p><p>Inglés I</p>
+        <p>TERCER CUATRIMESTRE</p><p>Lógica</p>"""
+        self.assertEqual(p.plan_unraf_por_cuatrimestre(html), [])
+
+    def test_una_pagina_por_anios_no_se_lee(self):
+        html = """<h3>Plan de estudios</h3><p>Ciclo de Formación General: orientado a la nivelación.</p>
+        <p>Primer año</p><p>Análisis Matemático</p>"""
+        self.assertEqual(p.plan_unraf_por_cuatrimestre(html), [])
+
+
+class PlanUdePorCuatrimestre(unittest.TestCase):
+    def test_el_requisito_del_final_no_es_una_materia(self):
+        texto = "\n".join([
+            "  PLAN DE ESTUDIO",
+            "  1· CUATRIMESTRE" + " " * 26 + "2· CUATRIMESTRE",
+            "1  Pedagogía".ljust(43) + "Planeamiento Integral de la Educación",
+            "   Didáctica".ljust(43) + "Didáctica de Nivel Superior",
+            "2  Evaluación Educativa",
+            "    REQUISITO",
+            "    › Título de grado universitario legalizado.",
+            "Título de Grado",
+            "Profesor Universitario // 1 y ½ año",
+        ])
+        self.assertEqual(p.plan_ude(texto), [
+            ("Pedagogía", 1), ("Planeamiento Integral de la Educación", 1),
+            ("Didáctica", 1), ("Didáctica de Nivel Superior", 1), ("Evaluación Educativa", 2)])
