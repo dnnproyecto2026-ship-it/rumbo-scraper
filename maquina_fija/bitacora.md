@@ -3368,3 +3368,10 @@
 - Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1116 OK. `planes_documentos UADER` (vista previa) da 0 planes.
 - UADER (`js`): las páginas de `ingresantes.uader.edu.ar` enlazan el anexo de la resolución ministerial en Drive. Revisados los PDF: escaneados sin texto (Artes Visuales, Filosofía, Geografía, Inglés, Italiano, Psicología, Teatro, Educación Inicial); tabla sin encabezados de año, nombres partidos y correlativas mezcladas (Francés, Lengua y Literatura, Portugués); Historia con años pero códigos y nombres partidos en varias líneas; Educación Tecnológica sin documento enlazado. Las 13 en `planes_sin_cargar.json`; `cola_sin_motivo UADER` 5 (antes 18).
 - Quedan sin motivo: Educación Especial, Educación Primaria, Música, Interpretación Instrumental y TU en Acompañamiento Terapéutico (sin revisar). Nada cargado, nada en producción. Push: falla sin GitHub.
+
+## 2026-11-05 (530) — Austral: 3 planes cargados (137 materias)
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1116 OK.
+- Austral (`pdf_con_texto`): `planes_documentos Austral` da Marketing & Management (42, 10/12/11/9), Lic. en Psicología (49, 5 años) y Lic. en Enfermería (46, 5.º año). Las 137 materias son literales en sus PDF (cotejo con `pdftotext -raw`); Enfermería dice «Duración: 4 ½ años» y la base tiene 4.0 (no se tocó). Cargadas; `verificar_catalogo Austral` corrido; exportado (`Archivo: data/catalogo_depurado.json`).
+- Pendientes sin motivo registrado (8): Comunicación, Diseño y Marketing con orientación en Comunicación y Diseño tienen PDF limpio en dos columnas con nombres partidos en dos líneas («Gestión de Negocios en la Ind. / de Contenidos») que el lector rechaza: falta lector de columnas con nombres partidos o `planes_manuales`. Ciencia Política, Organización y Gestión Educativa, Agronegocios, Desarrollo de Software, Relaciones Internacionales (PDF escaneado) sin revisar. La base tiene además materias basura viejas de Austral (por ejemplo «Bello/uni00A0») para limpiar.
+- Listo para cargar en producción: Austral Marketing & Management, Psicología y Enfermería (lote de 1 universidad). Sin credenciales aquí. Push: falla sin GitHub.
