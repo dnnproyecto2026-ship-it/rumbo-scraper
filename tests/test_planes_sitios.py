@@ -39,6 +39,15 @@ class PlanesSitios(unittest.TestCase):
         <div class="jet-toggle__content"><ul><li>Danza clásica\xa02</li></ul></div></div>"""
         self.assertEqual(p.plan_upc(html), [("Pedagogía", 1), ("Danza clásica 2", 2)])
 
+    def test_palermo_un_bloque_por_anio(self):
+        html = """<div class="curso "><div class="cuadro-rojo year">1<span>er año</span></div>
+        <ul class="bloque"><li><ul><li><a href="x"><strong class="nombremateria">Diseño <br>de Indumentaria I
+        <em>026149 - 020429</em></strong><strong>INSPIRAR</strong><br>Composición textil</a></li>
+        <li><a><strong class="nombremateria">Dibujo<em>1 - 2</em></strong></a></li></ul></li></ul></div>
+        <div class="curso "><div class="year">2<span>do año</span></div>
+        <ul class="bloque"><li><a><strong class="nombremateria">Taller de Moda IV<em>3</em></strong></a></li></ul></div>"""
+        self.assertEqual(p.plan_palermo(html), [("Diseño de Indumentaria I", 1), ("Dibujo", 1), ("Taller de Moda IV", 2)])
+
     def test_uns_corta_en_las_optativas(self):
         html = """<table><tr><td>PRIMER AÑO</td></tr></table>
         <table><tr><td>9001 INTRODUCCION AL DERECHO</td><td>64hs.</td><td></td></tr></table>

@@ -5791,5 +5791,25 @@
   "https://www.austral.edu.ar/rosario/grado/adminsiones/lds-landing/"
  ],
  "revisado": "2026-11-05"
+},
+{
+ "universidad": "UP",
+ "carrera": "Diseño de Calzado",
+ "carrera_id": null,
+ "motivo": "La página de la carrera enlaza como plan la página de Diseño de Moda (Diseño Textil e Indumentaria), que no nombra el calzado: sus materias son las de indumentaria y no se cargan como plan de Calzado.",
+ "documentos": [
+  "https://www.palermo.edu/dyc/diseno_textil_indumentaria/plan.html"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UP",
+ "carrera": "Licenciatura en Diseño Gráfico",
+ "carrera_id": null,
+ "motivo": "La página del plan tiene años 1 a 3 comunes y cinco bloques de cuarto año, uno por orientación (Imagen Empresaria, Editorial, Packaging, Publicitario, Ilustración): no hay una lista única de materias por año y cargar todas mezclaría las orientaciones.",
+ "documentos": [
+  "https://www.palermo.edu/dyc/diseno_grafico/plan.html"
+ ],
+ "revisado": "2026-11-05"
 }
 ]

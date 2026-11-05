@@ -1130,6 +1130,8 @@ _PLANES_EN_LA_PAGINA += (("vet.unlpam.edu.ar", planes_sitios.plan_vet_unlpam),)
 _PLANES_EN_LA_PAGINA += (("unraf.edu.ar", planes_sitios.plan_unraf_por_cuatrimestre),)
 # The UCC's career pages: an accordion card per year over its subjects (the area-grouped pages give nothing).
 _PLANES_EN_LA_PAGINA += (("ucc.edu.ar", planes_sitios.plan_ucc),)
+# Palermo's plan pages (the page of the career links "Plan de estudios" as a page of its own).
+_PLANES_EN_LA_PAGINA += (("palermo.edu", planes_sitios.plan_palermo),)
 
 
 if __name__ == "__main__":

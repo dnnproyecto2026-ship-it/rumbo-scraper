@@ -3395,3 +3395,11 @@
 - Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1119 OK. `planes_documentos Austral` (vista previa) da 0 planes.
 - Austral: `plan_folleto_columnas` lee el PDF de Marketing con orientación en Comunicación y Diseño (49 materias) pero un nombre partido en dos líneas («Historia y Análisis de Tendencias / Socioculturales Latinoamericanas») no se distingue por la geometría de dos materias: no se carga. OGE: 19 materias por capacidad, sin año. RRII: PDF escaneado (1 carácter de texto). Agronegocios y Desarrollo de Software (Rosario): sin plan enlazado. Las 5 en `planes_sin_cargar.json`; `cola_sin_motivo Austral` = 0.
 - Nada cargado, nada en producción. Push: falla sin GitHub.
+
+## 2026-11-05 (534) — UP: 2 planes cargados (83 materias), 2 registradas como pendientes
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1119 OK (1120 con el nuevo).
+- UP (`plan_en_otra_pagina`): nuevo lector `plan_palermo` (una caja `div.curso` por año; el nombre es `strong.nombremateria` sin los códigos `<em>`). Cargadas Diseño y Estéticas de la Moda (38; 10/10/10/8) y Diseño y Negocios de la Moda (45; 10/10/10/10/5), con nombres tomados literalmente del HTML. `verificar_catalogo UP` corrido; exportado (`Archivo: data/catalogo_depurado.json`).
+- Diseño de Calzado: la vista previa le asignaba el plan de Moda (la página enlaza el plan de Textil e Indumentaria, que no nombra el calzado): sacado antes de cargar y registrado como pendiente. Diseño Gráfico: años 1-3 comunes y cinco cuartos años por orientación: pendiente. Ambas en `planes_sin_cargar.json`.
+- Sin motivo en UP: Lic. en Humanidades y Ciencias Sociales (plan en `orientaciones.html`, sin revisar).
+- Listo para cargar en producción: UP Estéticas de la Moda y Negocios de la Moda (lote de 1 universidad). Sin credenciales aquí. Push: falla sin GitHub.

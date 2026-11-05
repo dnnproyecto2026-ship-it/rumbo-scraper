@@ -8926,3 +8926,21 @@ def plan_favaloro_pdf(texto: str) -> list[tuple[str, int]]:
         if anio and fila:
             _agregar(materias, fila.group(1), anio)
     return materias
+
+
+def plan_palermo(html: str) -> list[tuple[str, int]]:
+    """Palermo's plan pages: a box per year, each subject a link whose name is a
+    ``strong.nombremateria`` over its codes (``<em>``), its keyword and its blurb.
+    The name is split by a line break ("Diseño <br>de Indumentaria I"). A page
+    without those boxes gives nothing."""
+    materias: list[tuple[str, int]] = []
+    for caja in BeautifulSoup(html, "html.parser").select("div.curso"):
+        titulo = caja.select_one(".year")
+        anio = re.match(r"\s*(\d)", titulo.get_text(" ", strip=True)) if titulo else None
+        if not anio:
+            continue
+        for nombre in caja.select("strong.nombremateria"):
+            for codigo in nombre.find_all("em"):
+                codigo.decompose()
+            _agregar(materias, clean_text(nombre.get_text(" ", strip=True)), int(anio.group(1)))
+    return materias
