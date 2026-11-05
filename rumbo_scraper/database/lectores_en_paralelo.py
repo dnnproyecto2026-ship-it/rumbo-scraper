@@ -1,6 +1,6 @@
 """The readers of plan documents and pages, several universities at once, with code only.
 
-    python -m rumbo_scraper.database.lectores_en_paralelo [--paralelo 6] [--apply] [SIGLA ...]
+    python -m rumbo_scraper.database.lectores_en_paralelo [--paralelo 6] [--apply] [--escaneados] [SIGLA ...]
 
 Each university is a process of its own (``planes_documentos`` with the preview file of that university), so
 the sites are read at the same time and one slow or blocked site does not hold the others. The politeness delay
@@ -23,9 +23,24 @@ def _planes_de(salida: str) -> int:
     return int(m.group(1)) if m else 0
 
 
-def leer_una(sigla: str, aplicar: bool) -> tuple[str, int, str]:
+MODULOS = {False: "rumbo_scraper.database.planes_documentos", True: "rumbo_scraper.database.planes_escaneados"}
+
+
+def con_escaneados() -> list[str]:
+    """The universities the survey found a scanned plan in (``pdf_escaneado``): the ones to read by OCR."""
+    import csv
+    from pathlib import Path
+
+    sondeo = Path("entregables/avance/sondeo_universidades.csv")
+    if not sondeo.exists():
+        return []
+    with sondeo.open(encoding="utf-8-sig") as archivo:
+        return sorted({f["universidad"] for f in csv.DictReader(archivo, delimiter=";") if f["motivo"] == "pdf_escaneado"})
+
+
+def leer_una(sigla: str, aplicar: bool, escaneados: bool = False) -> tuple[str, int, str]:
     """(university, plans found, what to say about it)."""
-    base = [sys.executable, "-m", "rumbo_scraper.database.planes_documentos"]
+    base = [sys.executable, "-m", MODULOS[escaneados]]
     vista = subprocess.run(base + [sigla], capture_output=True, text=True, timeout=3600)
     n = _planes_de(vista.stdout)
     if not n:
@@ -41,16 +56,17 @@ def main() -> None:
     parser.add_argument("siglas", nargs="*")
     parser.add_argument("--paralelo", type=int, default=6)
     parser.add_argument("--apply", action="store_true")
+    parser.add_argument("--escaneados", action="store_true", help="los planes escaneados, leídos por OCR")
     args = parser.parse_args()
-    siglas = args.siglas
-    if not siglas:
+    siglas = args.siglas or (con_escaneados() if args.escaneados else [])
+    if not siglas and not args.escaneados:
         from rumbo_scraper.database.supabase import get_supabase_client, select_all
 
         siglas = sorted(u["nombre_corto"] for u in select_all(get_supabase_client().table("universidades").select("nombre_corto"))
                         if u.get("nombre_corto"))
     total = 0
     with ThreadPoolExecutor(max_workers=args.paralelo) as pool:
-        for sigla, n, dicho in pool.map(lambda s: leer_una(s, args.apply), siglas):
+        for sigla, n, dicho in pool.map(lambda s: leer_una(s, args.apply, args.escaneados), siglas):
             total += n
             print(f"{sigla:10} {dicho}", flush=True)
     print(f"{total} planes en {len(siglas)} universidades")

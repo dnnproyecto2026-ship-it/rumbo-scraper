@@ -28,6 +28,12 @@ from rumbo_scraper.database import planes_documentos as pd
 from rumbo_scraper.parsers import ocr
 
 HALLADOS = Path("data/planes_escaneados.json")
+
+
+def hallados_de(universidades: list[str]) -> Path:
+    """The preview file of a run: the shared one with no university named, else one of its own, so runs of different
+    universities at the same time do not write over each other."""
+    return Path(f"data/planes_escaneados_{'_'.join(sorted(universidades))}.json") if universidades else HALLADOS
 VOCABULARIO = Path("data/vocabulario_materias.txt")
 SIN_TEXTO = 100   # characters a document's first pages have when it is only images
 
@@ -51,13 +57,13 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
 
     def texto(archivo: Path) -> str:
         propio = texto_propio(archivo)
-        return propio if len(propio.strip()) >= SIN_TEXTO else ocr.texto(archivo)[:20000]
+        return propio if len(propio.strip()) >= SIN_TEXTO else ocr.texto_del_plan(archivo)[:20000]
 
     def leer_documento(archivo: Path, documento: str, carrera: str = "") -> list[tuple[str, int | None]]:
         if len(texto_propio(archivo).strip()) >= SIN_TEXTO:
             return []
         escaneados.add(documento)
-        return ocr.plan_escaneado(ocr.texto(archivo), conocidas)
+        return ocr.plan_escaneado(ocr.texto_del_plan(archivo), conocidas)
 
     pd._texto, pd._leer_documento = texto, leer_documento
     try:
@@ -76,10 +82,10 @@ def main() -> None:
     from rumbo_scraper.database.supabase import get_supabase_client
     client = get_supabase_client()
     if args.apply:
-        planes = json.loads(HALLADOS.read_text())
+        planes = json.loads(hallados_de(args.universidades).read_text())
     else:
         planes = leer(client, set(args.universidades))
-        HALLADOS.write_text(json.dumps(planes, ensure_ascii=False, indent=1) + "\n")
+        hallados_de(args.universidades).write_text(json.dumps(planes, ensure_ascii=False, indent=1) + "\n")
 
     filas = []
     for plan in planes.values():

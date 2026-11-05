@@ -38,6 +38,10 @@ _CUATRIMESTRE_EN_LA_LINEA = re.compile(
 _FILA_CON_CODIGO = re.compile(r"^\W{0,3}[A-Z]{1,3}\d{1,3}\b")
 _ANIO_EN_LA_LINEA = re.compile(
     r"(?i)^\W*((?:primer|primero|segundo|tercer|tercero|cuarto|quinto|sexto)\s+a[ñn]o|\d\s*[°ºo]?\s*a[ñn]o)\b")
+# A year heading as OCR gives it, glued ("Primeraño") or followed by the other column's first row.
+_ROTULO = re.compile(r"(?i)^\W*(primer|segundo|tercer|cuarto|quinto|sexto)\s*a[ñn]o\b")
+_NOMBRE_DEL_ANIO = {1: "Primer", 2: "Segundo", 3: "Tercer", 4: "Cuarto", 5: "Quinto", 6: "Sexto"}
+_VINETA = re.compile(r"^\W*[Oo0]{1,2}(?=\s|[A-ZÁÉÍÓÚ])\s*")
 # What a table row carries besides the name: codes, hours, terms, marks.
 _RESTO = re.compile(
     r"(?i)\b(anual|cuatrimestral|semestral|bimestral|obligatori[ao]|optativ[ao]|presencial|virtual|hs\.?|horas?)\b"
@@ -165,19 +169,106 @@ def _numerales(texto: str) -> str:
     return re.sub(r"\bler\b", "1er", texto)
 
 
+def normalizar_rotulos(texto_leido: str) -> str:
+    """The text with every year heading on a line of its own, written "Primer año": OCR glues it ("Primeraño")
+    or leaves the next column's first row after it."""
+    lineas: list[str] = []
+    for linea in texto_leido.splitlines():
+        rotulo = _ROTULO.match(linea)
+        if not rotulo:
+            lineas.append(linea)
+            continue
+        lineas.append(f"{rotulo.group(1).capitalize()} año")
+        resto = linea[rotulo.end():].strip()
+        if resto:
+            lineas.append(resto)
+    return "\n".join(lineas)
+
+
+def _ancla(linea: str) -> str | None:
+    """The first two words of a bullet row, to find it again in another reading of the same page."""
+    palabras = comparison_key(_VINETA.sub("", clean_text(linea))).split()[:2]
+    return " ".join(palabras) if len(palabras) == 2 and all(len(p) > 2 for p in palabras) else None
+
+
+def unir_rotulos(columnas: str, plano: str) -> str:
+    """The reading by columns with the year headings it lost. Reading the page by columns keeps each list whole
+    but can drop a heading set in a band; reading it as a whole page keeps that heading, maybe glued to the
+    other column's row ("Cuarto año ODiagnosticar ..."), and its own column's row is the next line's start.
+    Each heading the first reading lacks goes back before that row, looked for after the previous year's
+    heading (the years follow one another down the column)."""
+    lineas = normalizar_rotulos(columnas).splitlines()
+    originales = [l for l in plano.splitlines() if l.strip()]
+
+    def donde(anio: int) -> int | None:
+        return next((k for k, l in enumerate(lineas) if (m := _ROTULO.match(l)) and anio_de(f"{m.group(1)} año") == anio), None)
+
+    for i, linea in enumerate(originales):
+        rotulo = _ROTULO.match(linea)
+        anio = anio_de(f"{rotulo.group(1)} año") if rotulo else None
+        if not anio or donde(anio) is not None:
+            continue
+        ancla = next((a for a in (_ancla(c) for c in originales[i + 1:i + 4]) if a), None)
+        anterior = donde(anio - 1)
+        if not ancla or anterior is None:
+            continue
+        for j, otra in enumerate(lineas[anterior + 1:], anterior + 1):
+            if comparison_key(_VINETA.sub("", clean_text(otra))).startswith(ancla):
+                lineas.insert(j, f"{_NOMBRE_DEL_ANIO[anio]} año")
+                break
+    return "\n".join(lineas)
+
+
+def texto_del_plan(documento: Path, paginas: int = PAGINAS) -> str:
+    """A scanned plan's text, each page read by columns (a plan in two or three columns keeps each list whole)
+    with the year headings the whole-page reading finds. Kept next to the document (``<documento>.ocr2.txt``)."""
+    guardado = documento.with_suffix(documento.suffix + ".ocr2.txt")
+    if guardado.exists():
+        return guardado.read_text()
+    partes: list[str] = []
+    with tempfile.TemporaryDirectory() as carpeta:
+        for pagina in range(1, paginas + 1):
+            imagen = Path(carpeta) / f"p{pagina}"
+            hecho = subprocess.run(["pdftoppm", "-r", "300", "-gray", "-png", "-singlefile", "-f", str(pagina),
+                                    "-l", str(pagina), str(documento), str(imagen)], capture_output=True)
+            png = imagen.with_suffix(".png")
+            if hecho.returncode != 0 or not png.exists():
+                break
+            plano = subprocess.run(["tesseract", str(png), "-", "-l", "spa", "--psm", "4"], capture_output=True, text=True).stdout
+            partes.append(unir_rotulos(_lectura(png.read_bytes()), plano))
+    resultado = "\f".join(partes)
+    guardado.write_text(resultado)
+    return resultado
+
+
 def vocabulario(nombres: set[str]) -> dict[str, str]:
     """Known subjects by their comparison key: the key a line is matched on,
     the name it is written as."""
     conocidas: dict[str, str] = {}
-    for nombre in nombres:
+    for nombre in sorted(nombres):
         clave = comparison_key(nombre)
         if len(clave) >= 5 and len(clave.split()) <= 12:
-            conocidas.setdefault(clave, nombre)
+            # Of the ways one name is written, the one with its accents: another university's plan may have lost them.
+            if clave not in conocidas or _tildes(nombre) > _tildes(conocidas[clave]):
+                conocidas[clave] = nombre
     return conocidas
+
+
+def _tildes(nombre: str) -> int:
+    return sum(ch in "áéíóúñüÁÉÍÓÚÑÜ" for ch in nombre)
+
+
+# Where a plan's list ends: the next section of a brochure ("ALCANCES DEL TÍTULO", in capitals), and the elective
+# slots ("Optativa I", which are slots and not subjects) with the list of options one of them heads ("Optativa 1 -
+# Complementación de Especialidades"), which runs to the next year heading.
+_OTRA_SECCION = re.compile(r"^\W*(?:ALCANCES|PERFIL|REQUISITOS|SALIDA|CAMPO|DURACI[ÓO]N|T[ÍI]TULO)\b")
+_OPTATIVA = re.compile(r"(?i)^\W*[Oo0]{0,2}\s*optativ")
 
 
 def _candidata(linea: str) -> str:
     candidata = clean_text(re.sub(r"\s{2,}", " ", _RESTO.sub(" ", linea))).strip(" .,;:-–()")
+    # The bullet misread as a letter ("C Investigación Operativa").
+    candidata = re.sub(r"^[A-Za-z]\s+(?=[A-ZÁÉÍÓÚ][a-záéíóú])", "", candidata)
     # The row's format after the name: "Física I A" (asignatura), "... T" (taller).
     return re.sub(r"(?<=\S)\s+(?:A|T|P|PPS|ECE)$", "", candidata)
 
@@ -213,6 +304,7 @@ def plan_escaneado(texto_leido: str, conocidas: dict[str, str]) -> list[tuple[st
     periodos: list[tuple[str, int]] = []
     faltantes = 0
     anio = None
+    en_opciones = False
     for linea in texto_leido.splitlines():
         linea = clean_text(linea)
         if not linea:
@@ -221,8 +313,17 @@ def plan_escaneado(texto_leido: str, conocidas: dict[str, str]) -> list[tuple[st
         if periodo:
             periodos.append(periodo)
             anio = periodo[1] if periodo[0] == "anio" else (periodo[1] + 1) // 2
+            en_opciones = False
             continue
         if anio is None:
+            continue
+        if _OTRA_SECCION.match(linea):
+            anio = None
+            continue
+        if _OPTATIVA.match(linea):
+            en_opciones = en_opciones or bool(re.search(r"\S\s*[-–]\s*\S", linea))
+            continue
+        if en_opciones:
             continue
         candidata = _candidata(linea)
         hallada = _parece_un_nombre(candidata) and process.extractOne(

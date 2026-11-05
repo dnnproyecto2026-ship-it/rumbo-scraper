@@ -12,3 +12,11 @@ class LectoresEnParalelo(unittest.TestCase):
     def test_cada_grupo_de_universidades_tiene_su_archivo(self):
         self.assertEqual(str(hallados_de(["UNR", "UDA"])), "data/planes_documentos_UDA_UNR.json")
         self.assertEqual(str(hallados_de([])), "data/planes_documentos.json")
+
+
+class Escaneados(unittest.TestCase):
+    def test_cada_grupo_de_universidades_tiene_su_archivo_tambien_en_el_ocr(self):
+        from rumbo_scraper.database.planes_escaneados import hallados_de as de_ocr
+
+        self.assertEqual(str(de_ocr(["UNaM", "UCSE"])), "data/planes_escaneados_UCSE_UNaM.json")
+        self.assertEqual(str(de_ocr([])), "data/planes_escaneados.json")
