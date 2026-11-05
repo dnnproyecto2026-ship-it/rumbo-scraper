@@ -5700,6 +5700,50 @@ def plan_unl(html: str) -> list[tuple[str, int]]:
     return vistas
 
 
+def plan_unl_anio_por_materia(html: str) -> list[tuple[str, int]]:
+    """The UNL's face-to-face careers that mark the year on each subject, not
+    in a heading: under "plan de estudios" each subject is a "•" line, wrapped
+    over several, ending in its year ("(2° Año)", "(3o año)"). An elective
+    ("Seminario Optativo I", "Asignatura Electiva I") has no year and is a
+    choice, not a subject; any other bullet without a year rejects the plan.
+    A line starting with "*" (a note on the career) ends it."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    titulo = next((p for p in soup.select("p.meta-carreras") if clean_text(p.get_text()).lower() == "plan de estudios"), None)
+    if titulo is None:
+        return []
+    lineas = []
+    for hermano in titulo.find_next_siblings():
+        lineas += [clean_text(t) for t in hermano.get_text("\n").split("\n")]
+    materias: list[tuple[str, int]] = []
+    abierta = ""
+    for linea in lineas:
+        if not linea:
+            continue
+        if linea.startswith("*"):
+            break
+        if linea.startswith(("•", "·")):
+            if abierta and not re.match(r"(?i)(seminario |asignatura )?(optativ|electiv)", abierta):
+                return []
+            abierta = clean_text(linea.lstrip("•· "))
+        elif abierta:
+            abierta = clean_text(f"{abierta} {linea}")
+        else:
+            continue
+        cierre = re.match(r"(?i)(.+?)\s*\((\d)\s*[°ºo]\s*a[ñn]o\)$", abierta)
+        if cierre:
+            if (cierre.group(1), int(cierre.group(2))) not in materias:
+                materias.append((cierre.group(1), int(cierre.group(2))))
+            abierta = ""
+    if abierta and not re.match(r"(?i)(seminario |asignatura )?(optativ|electiv)", abierta):
+        return []
+    return materias
+
+
+def plan_unl_pagina(html: str) -> list[tuple[str, int]]:
+    """The UNL's careers pages: the year as a heading, or on each subject."""
+    return plan_unl(html) or plan_unl_anio_por_materia(html)
+
+
 def plan_ub(cajas: str) -> list[tuple[str, int]]:
     """The UB's career brochures (``-bbox-layout``): a column per two years,
     each year's heading ("PRIMER AÑO") over its terms and their subjects,

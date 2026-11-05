@@ -4981,5 +4981,165 @@
      "https://www.unlam.edu.ar/wp-content/uploads/2024/08/TECNICATURA-EN-DISENO-GRAFICO-Y-DIGITAL-PLAN-DE-ESTUDIOS.pdf"
    ],
    "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Abogacía",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre (solo «Ciclo Inicial» y «Ciclo Superior»): no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/abogacia/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Analista Industrial",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre (solo «Ciclo Inicial» y «Ciclo Superior»): no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/analista-industrial/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Licenciatura en Ciencia de Datos",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre (ciclo básico y ciclo superior de optativas por área): no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/licenciatura-en-ciencia-de-datos/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Licenciatura en Física",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre (solo «Ciclo Inicial» y «Ciclo Superior»; optativas sin nombre): no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/licenciatura-en-fisica/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Químico Analista Universitario",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre (solo «Ciclo Inicial» y «Ciclo Superior»): no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/2222-2/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Tecnicatura Universitaria en Arreglos Musicales",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre: no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/tecnicatura-en-arreglos-musicales/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Tecnicatura Universitaria en Comercio Internacional y Logística",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre: no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/tecnicatura-universitaria-en-comercio-internacional-y-logistica/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Tecnicatura Universitaria en Gestión Deportiva",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre (optativas sin nombre): no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/tecnicatura-universitaria-en-gestion-deportiva/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Tecnicatura Universitaria en Informática aplicada a la Gráfica y Animación Digital",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre: no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/%ef%bb%bf-tecnicatura-en-informatica-aplicada-a-la-grafica-y-a-la-animacion-digital/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Tecnicatura Universitaria en Tecnología de Carnes",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre: no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/tecnicatura-universitaria-tecnologia-de-carnes/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Tecnicatura en Administración y Gestión Pública",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre: no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/tecnicatura-en-administracion-y-gestion-publica/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Tecnicatura en Seguridad Contra Incendios",
+   "carrera_id": null,
+   "motivo": "La página de la carrera lista las asignaturas bajo «plan de estudios» sin año ni cuatrimestre (18 asignaturas numeradas): no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/tecnicatura-en-seguridad-contra-incendios/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Medicina",
+   "carrera_id": null,
+   "motivo": "La página lista las asignaturas por ciclos (Promoción de la Salud, Prevención de la Enfermedad, …) y sin año, con electivas sin nombre: no se puede asignar año a cada una sin inferirlo, así que no se carga.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/medicina/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Tecnicatura Universitaria en Control y Auditoría Gubernamental",
+   "carrera_id": null,
+   "motivo": "La sección «plan de estudios» de la página solo dice «Consultar aquí», sin enlace a un plan ni lista de asignaturas.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/tecnicatura-universitaria-en-control-y-auditoria-gubernamental/"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Licenciatura en Administración de Salud",
+   "carrera_id": null,
+   "motivo": "La página describe los ciclos sin listar asignaturas; el único documento enlazado es el cuadro de correlatividades del plan 2004 (FBCB), con nombres partidos en varias líneas y de un plan anterior al vigente: los nombres no se pueden comprobar.",
+   "documentos": [
+     "https://www.fbcb.unl.edu.ar/wp-content/uploads/2017/08/Correlatividades-LAS.pdf"
+   ],
+   "revisado": "2026-11-05"
+ },
+ {
+   "universidad": "UNL",
+   "carrera": "Tecnicatura en Diseño y Programación de Videojuegos",
+   "carrera_id": null,
+   "motivo": "El PDF del plan (Res. CS 193) es una imagen escaneada, sin texto: los nombres no se pueden comprobar literalmente.",
+   "documentos": [
+     "https://www.unl.edu.ar/carreras/tecnicatura-en-diseno-y-programacion-de-videojuegos-2/"
+   ],
+   "revisado": "2026-11-05"
  }
 ]
