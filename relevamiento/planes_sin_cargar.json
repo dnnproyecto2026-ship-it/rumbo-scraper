@@ -5291,5 +5291,455 @@
    "https://ingresantes.uader.edu.ar/node/63"
   ],
   "revisado": "2026-11-05"
- }
+ },
+{
+ "universidad": "USPT",
+ "carrera": "Abogacía",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777390948649-ptXf4aQI.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Arquitectura",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777385947743-aWwTU1Za.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Contador Público",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391042987-FO7cEXG7.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Guía de Montaña",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777385585772-fBjArWEq.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Alto Rendimiento Deportivo",
+ "carrera_id": null,
+ "motivo": "El sitio no tiene página propia de la carrera (la dirección devuelve el listado general) y el listado no la incluye: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Ciencia Política",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777390992347-n-tuH4zI.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Ciencia de Datos",
+ "carrera_id": null,
+ "motivo": "El sitio no tiene página propia de la carrera (la dirección devuelve el listado general) y el listado no la incluye: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Ciencia y Tecnología de Alimentos",
+ "carrera_id": null,
+ "motivo": "El sitio no tiene página propia de la carrera (la dirección devuelve el listado general) y el listado no la incluye: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Comercio Exterior",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391023120-QV3woR7m.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Diseño Industrial",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777386118591-8MxyjyJX.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Diseño Textil e Indumentaria",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777386136372-V55Om-Dk.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Educación Inicial",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777390519606-zsTqVvjY.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Educación Musical",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777390650028-83voa5XL.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Educación Primaria",
+ "carrera_id": null,
+ "motivo": "La página de la carrera no enlaza ningún plan de estudios: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras/licenciatura-en-educacion-primaria"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Energías Renovables",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391425689-_mWEliUJ.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Finanzas",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391095253-5__6LFi4.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Fonoaudiología",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777385817485-5-1HLXoD.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Gestión Deportiva",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777385600461-Yal99QMk.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Gestión de Empresas Agroindustriales",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777385729975-4p4YJ2Cb.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Gestión de Entidades Culturales",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777390279374-95EzyNyy.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Kinesiología",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777385858187--du7UPuv.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Periodismo",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391112227-J1LHST3R.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Protocolo, Ceremonial y Organización de Eventos",
+ "carrera_id": null,
+ "motivo": "La página de la carrera no enlaza ningún plan de estudios: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras/licenciatura-en-protocolo-ceremonial-y-organizacion-de-eventos"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Relaciones Internacionales",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391187138-7NzeFn4g.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Seguridad Ciudadana",
+ "carrera_id": null,
+ "motivo": "La página de la carrera no enlaza ningún plan de estudios: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras/licenciatura-en-seguridad-ciudadana"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Seguridad Penitenciaria",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777390725406-UQpNnRNa.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Licenciatura en Turismo",
+ "carrera_id": null,
+ "motivo": "El sitio no tiene página propia de la carrera (la dirección devuelve el listado general) y el listado no la incluye: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Medicina",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777385837952-dGDtF5id.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Procuración",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391130482-1fPIC74Z.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Profesorado Universitario",
+ "carrera_id": null,
+ "motivo": "El sitio no tiene página propia de la carrera (la dirección devuelve el listado general) y el listado no la incluye: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Profesorado Universitario con Título de Base",
+ "carrera_id": null,
+ "motivo": "La página de la carrera no enlaza ningún plan de estudios: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras/profesorado-universitario-con-titulo-de-base"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Profesorado Universitario de Educación Inicial",
+ "carrera_id": null,
+ "motivo": "El sitio no tiene página propia de la carrera (la dirección devuelve el listado general) y el listado no la incluye: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Profesorado Universitario en Educación Musical",
+ "carrera_id": null,
+ "motivo": "La página de la carrera no enlaza ningún plan de estudios: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras/profesorado-universitario-en-educacion-musical"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Profesorado de Educación Primaria",
+ "carrera_id": null,
+ "motivo": "El sitio no tiene página propia de la carrera (la dirección devuelve el listado general) y el listado no la incluye: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Profesorado de Inglés",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391151788-sbKXJNkS.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Tecnicatura Universitaria en Corretaje Inmobiliario",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391065780-Xp4sXjZ3.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Tecnicatura Universitaria en Protocolo Ceremonial y Organización de Eventos",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391174451-ruij7OuK.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Tecnicatura en Administración en Farmacia",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391590257--QwHjgr-.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Tecnicatura en Administración en Salud",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777387698868-MQVns9kH.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Tecnicatura en Bromatología",
+ "carrera_id": null,
+ "motivo": "El sitio no tiene página propia de la carrera (la dirección devuelve el listado general) y el listado no la incluye: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Tecnicatura en Emergencias Médicas",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777385798000-5GTV7WUj.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Tecnicatura en Guardaparque",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1778754362758-pZyrpyMd.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Tecnicatura en Paisajismo",
+ "carrera_id": null,
+ "motivo": "La página de la carrera no enlaza ningún plan de estudios: no hay plan publicado que leer.",
+ "documentos": [
+  "https://www.uspt.edu.ar/carreras/tecnicatura-en-paisajismo"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Tecnicatura en Seguridad Ciudadana",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391628529-uzNCoA17.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "USPT",
+ "carrera": "Tecnicatura en Seguridad Penitenciaria",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudios que enlaza la página es una imagen escaneada, sin capa de texto: no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391695356-H3l1Icx8.pdf"
+ ],
+ "revisado": "2026-11-05"
+}
 ]
