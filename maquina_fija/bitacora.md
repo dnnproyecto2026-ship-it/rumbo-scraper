@@ -3381,3 +3381,11 @@
 - Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1116 OK. `planes_documentos USPT` (vista previa) da 0 planes.
 - USPT (el sondeo decía `sin_plan_publicado`, pero no es cierto): las páginas `uspt.edu.ar/carreras/<carrera>` enlazan el plan en PDF (api.uspt.edu.ar). Bajados con el visitante del repo los 31 PDF enlazados: todos escaneados, sin capa de texto (`pdftotext` = 0 caracteres), no se pueden cotejar. 6 páginas sin plan enlazado (Educación Primaria, Protocolo, Seguridad Ciudadana, Prof. con Título de Base, Prof. en Educación Musical, Paisajismo); 8 sin página propia en el sitio (Alto Rendimiento Deportivo, Ciencia de Datos, Alimentos, Turismo, Prof. Universitario, Prof. Univ. Educación Inicial, Prof. Educación Primaria, Bromatología).
 - Las 45 en `planes_sin_cargar.json`; cola sin motivo 722 → 677. Si algún día hay OCR en el repo, los 31 PDF escaneados son candidatos a `planes_manuales`. Nada cargado, nada en producción. Push: falla sin GitHub.
+
+## 2026-11-05 (532) — Austral: Comunicación, Diseño y Ciencia Política cargadas (128 materias)
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1116 OK (1119 con los nuevos).
+- Austral (`pdf_con_texto`): `plan_folleto_columnas` no leía los folletos de Comunicación y Diseño porque el título «1° AÑO» viene dibujado dos veces («11°° AAÑÑOO»); ahora lo toma. Además corta la columna ante un hueco vertical grande (la leyenda «Avanzá más rápido…» se colaba como materia) y descarta «Materias optativas (360 horas)». Vista previa: Comunicación 47 (10/13/11/13), Diseño 43 (12/13/9/9), Ciencia Política 38 (10/12/12/4), cotejadas con los PDF. `verificar_catalogo Austral`: las 128 verificadas; exportado (`Archivo: data/catalogo_depurado.json`).
+- Diseño: las «Electiva I–VI» quedan fuera (lugares de elección, como las «Optativa»).
+- Siguen sin motivo (5): Marketing con orientación en Comunicación y Diseño (PDF en dos columnas con año 3 partido; tiene materias basura viejas «/uni00A0» para limpiar), Org. y Gestión Educativa (el PDF no da años), Relaciones Internacionales (escaneado), Agronegocios y Desarrollo de Software (sin revisar).
+- Listo para cargar en producción: Austral Comunicación, Diseño y Ciencia Política (lote de 1 universidad). Sin credenciales aquí. Push: falla sin GitHub.

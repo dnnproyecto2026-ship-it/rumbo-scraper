@@ -54,6 +54,21 @@ class FolletoDeAustral(unittest.TestCase):
         self.assertEqual(_leer(lineas), [("Costos", 1), ("Doctrina social", 1),
                                          ("Teología II", 1), ("Ética", 1)])
 
+    def test_titulo_de_anio_dibujado_dos_veces(self):
+        # Comunicación: the first heading is drawn twice for a fake bold ("11°° AAÑÑOO").
+        lineas = [(40, 50, "11°° AAÑÑOO"), (40, 62, "Antropología"), (40, 76, "Teología I"),
+                  (300, 50, "2º AÑO"), (300, 62, "Ética"), (300, 76, "Bioética")]
+        self.assertEqual(_leer(lineas), [("Antropología", 1), ("Teología I", 1), ("Ética", 2), ("Bioética", 2)])
+
+    def test_leyenda_lejos_debajo_de_la_ultima_materia_no_es_materia(self):
+        lineas = [(40, 50, "1º AÑO"), (40, 62, "Costos"), (40, 76, "Ética"), (40, 90, "Teología II"),
+                  (40, 104, "Estadística"), (40, 300, "Avanzá más rápido en tu carrera")]
+        self.assertEqual(_leer(lineas), [("Costos", 1), ("Ética", 1), ("Teología II", 1), ("Estadística", 1)])
+
+    def test_materias_optativas_con_horas_no_es_materia(self):
+        lineas = [(40, 50, "1º AÑO"), (40, 62, "Costos"), (40, 76, "Ética"), (40, 90, "Materias optativas (360 horas)")]
+        self.assertEqual(_leer(lineas), [("Costos", 1), ("Ética", 1)])
+
 
 class NombreCortado(unittest.TestCase):
     def test_coma_o_parentesis_abierto_al_final(self):

@@ -7423,6 +7423,13 @@ _CORTADO_EN = re.compile(r"(?i)\s(?:y|e|o|u|de|del|la|las|el|los|en|con|para|a|a
 _CONTINUA = re.compile(r"^(?:[a-záéíóúñ]|(?:y|e|o|u|de|del|la|las|el|los|en|con|para|a)\s)")
 
 
+def _sin_duplicar(texto: str) -> str:
+    """A word whose every letter is doubled ("AAÑÑOO") is one drawn twice."""
+    if len(texto) >= 4 and len(texto) % 2 == 0 and texto[0::2] == texto[1::2]:
+        return texto[0::2]
+    return texto
+
+
 def plan_folleto_columnas(ruta: str) -> list[tuple[str, int]]:
     """A brochure's plan laid out in columns of years (Austral's): a heading
     per year ("1º AÑO", "PRIMER AÑO") over its subjects, two or three years
@@ -7447,8 +7454,9 @@ def plan_folleto_columnas(ruta: str) -> list[tuple[str, int]]:
             cabezas = []
             for i, p in enumerate(palabras[:-1]):
                 siguiente = palabras[i + 1]
-                m = _ANIO_EN_FOLLETO.match(p["text"])
-                if m and siguiente["text"].upper() == "AÑO" and abs(siguiente["top"] - p["top"]) < 3:
+                # (A heading drawn twice for a fake bold comes out doubled: "11°° AAÑÑOO".)
+                m = _ANIO_EN_FOLLETO.match(_sin_duplicar(p["text"]))
+                if m and _sin_duplicar(siguiente["text"]).upper() == "AÑO" and abs(siguiente["top"] - p["top"]) < 3:
                     anio = int(m.group(1)) if m.group(1) else _ORDINAL_DEL_ANIO[m.group(2).lower()]
                     cabezas.append({"anio": anio, "x0": p["x0"], "top": p["top"],
                                     "bottom": max(p["bottom"], siguiente["bottom"])})
@@ -7479,6 +7487,9 @@ def plan_folleto_columnas(ruta: str) -> list[tuple[str, int]]:
                 tras_vineta = False
                 anterior = None
                 for linea in lineas:
+                    # A gap of well over a line below the last subject leaves the list (a legend or footer follows).
+                    if paso and anterior is not None and items and linea[0]["top"] - anterior > 1.8 * paso:
+                        break
                     pegada = bool(paso and anterior is not None and linea[0]["top"] - anterior < 0.85 * paso)
                     anterior = linea[0]["top"]
                     # A wide gap leaves the name: what follows is a legend beside it ("Cursada").
@@ -7492,7 +7503,7 @@ def plan_folleto_columnas(ruta: str) -> list[tuple[str, int]]:
                         continue
                     # "Optativa" alone is a choice's place, not a subject; a
                     # remark below it ("y adaptarse según...") is not its name.
-                    if re.match(r"(?i)^optativas?(?:\s+(?:[IVX]+|\d+))?$", texto):
+                    if re.match(r"(?i)^(?:materias\s+)?optativas?(?:\s+(?:[IVX]+|\d+|\(\d+\s*horas\)))?$", texto):
                         tras_vineta = True
                         continue
                     letras = [c for c in texto if c.isalpha()]
