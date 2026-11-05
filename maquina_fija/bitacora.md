@@ -3389,3 +3389,9 @@
 - Diseño: las «Electiva I–VI» quedan fuera (lugares de elección, como las «Optativa»).
 - Siguen sin motivo (5): Marketing con orientación en Comunicación y Diseño (PDF en dos columnas con año 3 partido; tiene materias basura viejas «/uni00A0» para limpiar), Org. y Gestión Educativa (el PDF no da años), Relaciones Internacionales (escaneado), Agronegocios y Desarrollo de Software (sin revisar).
 - Listo para cargar en producción: Austral Comunicación, Diseño y Ciencia Política (lote de 1 universidad). Sin credenciales aquí. Push: falla sin GitHub.
+
+## 2026-11-05 (533) — Austral: 5 carreras registradas como pendientes
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1119 OK. `planes_documentos Austral` (vista previa) da 0 planes.
+- Austral: `plan_folleto_columnas` lee el PDF de Marketing con orientación en Comunicación y Diseño (49 materias) pero un nombre partido en dos líneas («Historia y Análisis de Tendencias / Socioculturales Latinoamericanas») no se distingue por la geometría de dos materias: no se carga. OGE: 19 materias por capacidad, sin año. RRII: PDF escaneado (1 carácter de texto). Agronegocios y Desarrollo de Software (Rosario): sin plan enlazado. Las 5 en `planes_sin_cargar.json`; `cola_sin_motivo Austral` = 0.
+- Nada cargado, nada en producción. Push: falla sin GitHub.

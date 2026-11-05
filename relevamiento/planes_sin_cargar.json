@@ -5741,5 +5741,55 @@
   "https://api.uspt.edu.ar/media/carreras/planes-estudio/1777391695356-H3l1Icx8.pdf"
  ],
  "revisado": "2026-11-05"
+},
+{
+ "universidad": "Austral",
+ "carrera": "Marketing con orientación en Comunicación y Diseño",
+ "carrera_id": null,
+ "motivo": "El PDF del plan pone las materias en columnas por año, pero un nombre partido en dos líneas (Historia y Análisis de Tendencias / Socioculturales Latinoamericanas) no se distingue de dos materias por la geometría, y el pie del folleto nombra la Licenciatura en Marketing: no se puede cotejar cada nombre entero, no se carga.",
+ "documentos": [
+  "https://www.austral.edu.ar/wp-content/uploads/2023/06/PDE-MCD-2026.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "Austral",
+ "carrera": "Licenciatura en Organización y Gestión Educativa",
+ "carrera_id": null,
+ "motivo": "El PDF del plan lista 19 materias numeradas por capacidades, sin año ni cuatrimestre, con ciclo de cursada en quarters: no se pueden ubicar por año, no se carga.",
+ "documentos": [
+  "https://www.austral.edu.ar/wp-content/uploads/2023/01/Plan-de-Estudios.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "Austral",
+ "carrera": "Licenciatura en Relaciones Internacionales",
+ "carrera_id": null,
+ "motivo": "El PDF del plan de estudio es una imagen escaneada, sin capa de texto (pdftotext da 1 carácter): no se puede cotejar cada materia contra el documento, no se carga.",
+ "documentos": [
+  "https://www.austral.edu.ar/wp-content/uploads/2023/01/Plan-de-estudio-Relaciones-Internacionales-2024.pdf"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "Austral",
+ "carrera": "Agronegocios",
+ "carrera_id": null,
+ "motivo": "La página de admisión de Rosario menciona el plan de estudio pero no enlaza ningún documento ni lista las materias por año (sondeo y lectura de la página): no hay con qué cotejar, no se carga.",
+ "documentos": [
+  "https://www.austral.edu.ar/rosario/grado/admisiones/lag/"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "Austral",
+ "carrera": "Desarrollo de Software",
+ "carrera_id": null,
+ "motivo": "La página de admisión de Rosario menciona el plan de estudio pero no enlaza ningún documento ni lista las materias por año (sondeo y lectura de la página): no hay con qué cotejar, no se carga.",
+ "documentos": [
+  "https://www.austral.edu.ar/rosario/grado/adminsiones/lds-landing/"
+ ],
+ "revisado": "2026-11-05"
 }
 ]
