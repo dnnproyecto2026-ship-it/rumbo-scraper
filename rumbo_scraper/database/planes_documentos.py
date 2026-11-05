@@ -68,6 +68,12 @@ from rumbo_scraper.spiders.visitante import Visitante
 
 CACHE = Path("data/planes_documentos")
 HALLADOS = Path("data/planes_documentos.json")
+
+
+def hallados_de(universidades: list[str]) -> Path:
+    """The preview file of a run: the shared one when no university is named, else one of its own, so runs of
+    different universities at the same time do not write over each other."""
+    return Path(f"data/planes_documentos_{'_'.join(sorted(universidades))}.json") if universidades else HALLADOS
 # Sites with a reader of their own where the general one, year by year, still
 # reads the careers theirs does not (checked by hand, 2026-09-28).
 _RESPALDO_POR_ANIOS = ("unl.edu.ar", "uncuyo.edu.ar", "uncoma.edu.ar", "servicios.uns.edu.ar",
@@ -884,7 +890,7 @@ def main() -> None:
         # for a career that has its subjects by now (a second --apply, or a
         # preview of other universities run since, wrote the file).
         from rumbo_scraper.database.supabase import select_all
-        planes = {cid: plan for cid, plan in json.loads(HALLADOS.read_text()).items()
+        planes = {cid: plan for cid, plan in json.loads(hallados_de(args.universidades).read_text()).items()
                   if not args.universidades or plan["universidad"] in args.universidades}
         if planes:
             ya = {m["carrera_id"] for m in select_all(client.table("materias").select("carrera_id").in_(
@@ -893,7 +899,7 @@ def main() -> None:
                 print(f"(ya tiene materias: {planes.pop(cid)['carrera']['nombre_carrera']})", flush=True)
     else:
         planes = leer(client, set(args.universidades))
-        HALLADOS.write_text(json.dumps(planes, ensure_ascii=False, indent=1) + "\n")
+        hallados_de(args.universidades).write_text(json.dumps(planes, ensure_ascii=False, indent=1) + "\n")
 
     filas = []
     por_universidad: dict[str, int] = defaultdict(int)

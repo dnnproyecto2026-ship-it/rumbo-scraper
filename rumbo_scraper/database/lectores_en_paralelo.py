@@ -1,0 +1,60 @@
+"""The readers of plan documents and pages, several universities at once, with code only.
+
+    python -m rumbo_scraper.database.lectores_en_paralelo [--paralelo 6] [--apply] [SIGLA ...]
+
+Each university is a process of its own (``planes_documentos`` with the preview file of that university), so
+the sites are read at the same time and one slow or blocked site does not hold the others. The politeness delay
+between requests is still kept per site. Without siglas, every university of the scraper's base is read. Without
+``--apply`` it only previews. Verifying what was written (``verificar_catalogo``) is not done here: it writes the
+one shared file of verifications, so the nightly cycle does it, one university after the other.
+"""
+
+from __future__ import annotations
+
+import argparse
+import re
+import subprocess
+import sys
+from concurrent.futures import ThreadPoolExecutor
+
+
+def _planes_de(salida: str) -> int:
+    m = re.search(r"Planes: (\d+)", salida)
+    return int(m.group(1)) if m else 0
+
+
+def leer_una(sigla: str, aplicar: bool) -> tuple[str, int, str]:
+    """(university, plans found, what to say about it)."""
+    base = [sys.executable, "-m", "rumbo_scraper.database.planes_documentos"]
+    vista = subprocess.run(base + [sigla], capture_output=True, text=True, timeout=3600)
+    n = _planes_de(vista.stdout)
+    if not n:
+        return sigla, 0, "sin planes nuevos" if vista.returncode == 0 else "falló: " + vista.stderr.strip().splitlines()[-1][:120]
+    if aplicar:
+        puesta = subprocess.run(base + [sigla, "--apply"], capture_output=True, text=True, timeout=3600)
+        return sigla, n, ("cargados " if puesta.returncode == 0 else "FALLÓ al cargar ") + str(n)
+    return sigla, n, f"{n} planes a cargar (vista previa)"
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("siglas", nargs="*")
+    parser.add_argument("--paralelo", type=int, default=6)
+    parser.add_argument("--apply", action="store_true")
+    args = parser.parse_args()
+    siglas = args.siglas
+    if not siglas:
+        from rumbo_scraper.database.supabase import get_supabase_client, select_all
+
+        siglas = sorted(u["nombre_corto"] for u in select_all(get_supabase_client().table("universidades").select("nombre_corto"))
+                        if u.get("nombre_corto"))
+    total = 0
+    with ThreadPoolExecutor(max_workers=args.paralelo) as pool:
+        for sigla, n, dicho in pool.map(lambda s: leer_una(s, args.apply), siglas):
+            total += n
+            print(f"{sigla:10} {dicho}", flush=True)
+    print(f"{total} planes en {len(siglas)} universidades")
+
+
+if __name__ == "__main__":
+    main()
