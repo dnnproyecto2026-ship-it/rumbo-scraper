@@ -22,7 +22,7 @@ class PlanPorSemestres(unittest.TestCase):
         <p>PRACTICA DOCENTE I</p><p>PRACTICA DOCENTE I</p><p>Descargar programa</p>
         <p>Contacto</p>"""
         self.assertEqual(plan_por_semestres(html), [("Sistema Educativo e Instituciones Escolares", 1),
-                                                    ("Enseñanzas y Curriculum", 1), ("Práctica Docente I", 2)])
+                                                    ("Enseñanzas y Currículum", 1), ("Práctica Docente I", 2)])
 
 
 class PlanFamaf(unittest.TestCase):

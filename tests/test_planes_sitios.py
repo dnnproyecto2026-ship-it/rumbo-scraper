@@ -1498,7 +1498,7 @@ class PlanUcasalCorrelatividades(unittest.TestCase):
         self.assertEqual(p.plan_ucasal(texto), [
             ("Didáctica General", 1), ("Sujeto del Aprendizaje", 1),
             ("Práctica I: Contexto, Comunidad y Escuela", 1),
-            ("Psicología del Desarrollo Infantil", 2), ("Práctica II: Curriculum", 2)])
+            ("Psicología del Desarrollo Infantil", 2), ("Práctica II: Currículum", 2)])
 
     def test_nombre_cortado_tras_un_conector_sigue_en_la_linea_que_empieza_con_un_numero(self):
         texto = """                    PLAN DE ESTUDIO Y CORRELATIVIDADES DETALLADAS
