@@ -243,6 +243,8 @@ _PLAN_EN_UN_MARCO = (("fhycs.unju.edu.ar", planes_sitios.plan_list_group),)
 # The UDC's pages of a Licenciatura and its Tecnicatura: each career's part
 # (after the general reader, which gave both the same plan).
 _PLANES_EN_LA_PAGINA += (("udc.edu.ar", planes_sitios.plan_udc),)
+# UNSJ Filosofía, Humanidades y Artes: each subject ends in its term ("Anual", "Semestral (1º)").
+_PLANES_EN_LA_PAGINA += (("ffha.unsj.edu.ar", planes_sitios.plan_unsj_regimen),)
 
 _PLAN_EN_OTRA_PAGINA = (# UNT Exactas y Tecnología: Informática's plan page, a table per term.
                         ("facet.unt.edu.ar", re.compile(r"/ingenieriainformatica/plan-de-estudios/?$"), planes_sitios.plan_facet_unt),

@@ -3348,3 +3348,10 @@
 - Registradas como pendientes (15) en `planes_sin_cargar.json`: páginas con la lista sin año (Abogacía, Analista Industrial, Ciencia de Datos, Física, Químico Analista, Arreglos Musicales, Comercio Internacional, Gestión Deportiva, Informática gráfica y animación, Carnes, Adm. y Gestión Pública, Seg. contra Incendios), Medicina (ciclos), Control y Auditoría («Consultar aquí»), Adm. de Salud (correlatividades 2004 con nombres partidos) y Videojuegos (PDF escaneado).
 - Quedan 2 de UNL sin motivo (Matemática Aplicada y Prof. de Biología: fuentes caídas, reintentar otro día).
 - Listo para cargar en producción: UNL Licenciatura en Trabajo Social (lote de 1). Sin credenciales aquí. Push: falla sin GitHub.
+
+## 2026-11-05 (527) — UNSJ: Licenciatura en Turismo cargada (32 materias)
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1112 OK (1115 con los nuevos).
+- UNSJ (`plan_en_pagina`): la página de Turismo (ffha.unsj.edu.ar) marca el régimen al final de cada materia y a veces junta dos en una línea. Nuevo lector `plan_unsj_regimen` (años sin saltos; línea que no corta limpio termina la lista). Vista previa 32 materias (6/7/7/6/6), cotejadas con la página; cargadas; `verificar_catalogo UNSJ` OK; exportado (`Archivo: data/catalogo_depurado.json`).
+- No cargada: Tecnicatura Universitaria en Turismo (la página no da su plan propio, solo el ciclo básico sin años). Quedan 32 de UNSJ sin motivo (sondeo: sin_plan_publicado/caídas).
+- Listo para cargar en producción: UNSJ Licenciatura en Turismo (lote de 1). Sin credenciales aquí. Push: falla sin GitHub.

@@ -5739,6 +5739,47 @@ def plan_unl_anio_por_materia(html: str) -> list[tuple[str, int]]:
     return materias
 
 
+_REGIMEN_UNSJ = re.compile(r"\s+(?:Anual|Semestral(?:\s*\(\s*\d\s*[°ºo]\s*\))?)(?=\s|$)")
+
+
+def plan_unsj_regimen(html: str) -> list[tuple[str, int]]:
+    """The UNSJ's Filosofía, Humanidades y Artes career pages: under "PLAN DE
+    ESTUDIO" a heading per year ("PRIMER AÑO") over its subjects, each ending in
+    its term ("Anual", "Semestral (1º)"); the page sometimes runs two subjects
+    on one line, and the term tells where the first ends. A line that does not
+    break cleanly into subjects ends the list (the news that follow it); the
+    years must run 1, 2, 3... without a gap."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    lineas = [clean_text(t) for t in soup.get_text("\n").split("\n")]
+    inicio = next((i for i, t in enumerate(lineas) if re.fullmatch(r"(?i)plan de estudios?:?", t)), None)
+    if inicio is None:
+        return []
+    materias: list[tuple[str, int]] = []
+    anio = 0
+    for linea in lineas[inicio + 1:]:
+        if not linea:
+            continue
+        if re.fullmatch(r"(?i)(?:primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o", linea):
+            siguiente = anio_de(linea)
+            if siguiente != anio + 1:
+                return []
+            anio = siguiente
+            continue
+        if not anio:
+            return []
+        cortes = list(_REGIMEN_UNSJ.finditer(linea))
+        if not cortes or linea[cortes[-1].end():].strip():
+            break
+        desde = 0
+        for corte in cortes:
+            nombre = clean_text(linea[desde:corte.start()])
+            desde = corte.end()
+            if not nombre or (nombre, anio) in materias:
+                return []
+            materias.append((nombre, anio))
+    return materias
+
+
 def plan_unl_pagina(html: str) -> list[tuple[str, int]]:
     """The UNL's careers pages: the year as a heading, or on each subject."""
     return plan_unl(html) or plan_unl_anio_por_materia(html)
