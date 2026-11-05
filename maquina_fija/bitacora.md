@@ -3409,3 +3409,9 @@
 - Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1120 OK. `cola_sin_motivo` da 0 en UCASAL, UCH, UNComa, UNLu y UNDelta; UNL tenía 2 sin motivo.
 - UNL: Profesorado de Biología (la página solo enlaza un PDF de fhuc.unl.edu.ar que da 404) y Lic. en Matemática Aplicada (sin página ni plan en unl.edu.ar, 404). Ambas en `planes_sin_cargar.json`; `cola_sin_motivo UNL` = 0. La fila de Biología en el sondeo decía «caída»: ahora es enlace roto, reintentar si el PDF reaparece.
 - Sin motivo siguen: UP Lic. en Humanidades y Ciencias Sociales (plan en `orientaciones.html`, sin revisar). Nada cargado, nada en producción. Push: falla sin GitHub.
+
+## 2026-11-05 (536) — UP: Humanidades y Ciencias Sociales registrada como pendiente
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1120 OK.
+- UP Lic. en Humanidades y Ciencias Sociales: `orientaciones.html` solo lista electivas por orientación (Arte, Sociología, Política…) y la página de la carrera describe un plan flexible e individualizado; no hay materias por año que cotejar. En `planes_sin_cargar.json`; `cola_sin_motivo UP` = 0.
+- Nada cargado, nada en producción. Siguen sin motivo: UPC 2, UPSO 1, USAL 1, UdeMM 1 y el resto de la cola (646 → 645). Push: falla sin GitHub.

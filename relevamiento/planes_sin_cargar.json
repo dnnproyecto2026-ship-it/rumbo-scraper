@@ -5829,5 +5829,15 @@
  "motivo": "La carrera figura en la guía del Ministerio pero unl.edu.ar no tiene página ni plan publicado con ese nombre (https://www.unl.edu.ar/carreras/licenciatura-en-matematica-aplicada/ responde 404, verificado el 2026-11-05).",
  "documentos": [],
  "revisado": "2026-11-05"
+},
+{
+ "universidad": "UP",
+ "carrera": "Licenciatura en Humanidades y Ciencias Sociales",
+ "carrera_id": null,
+ "motivo": "Plan flexible sin materias por año: la página de la carrera y orientaciones.html solo listan electivas por orientación (Arte, Sociología, Política, etc.) y dicen que el alumno arma un plan individualizado; no hay plan por año que cotejar (verificado el 2026-11-05).",
+ "documentos": [
+  "https://www.palermo.edu/cienciassociales/humanidades-ciencias-sociales/orientaciones.html"
+ ],
+ "revisado": "2026-11-05"
 }
 ]
