@@ -3362,3 +3362,9 @@
 - UDA (`plan_en_pagina`): los dos ciclos de complementación (18 meses) listan sus materias sin numerar bajo cada año. Nuevo respaldo en `plan_uda` (`_plan_uda_sin_numerar`): solo lee si lo listado suma lo que la página declara («N materias»). Enfermería: 8 = 8 (5/3), pero el cargador no toma planes de menos de 10 materias; Tecnologías de la Salud: declara 15 y lista 14 (8/6), incompleto. Ambas en `planes_sin_cargar.json`; `cola_sin_motivo UDA` = 0.
 - Nada cargado, nada en producción. Push: falla sin GitHub.
 
+
+## 2026-11-05 (529) — UADER: 13 profesorados registrados como pendientes
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1116 OK. `planes_documentos UADER` (vista previa) da 0 planes.
+- UADER (`js`): las páginas de `ingresantes.uader.edu.ar` enlazan el anexo de la resolución ministerial en Drive. Revisados los PDF: escaneados sin texto (Artes Visuales, Filosofía, Geografía, Inglés, Italiano, Psicología, Teatro, Educación Inicial); tabla sin encabezados de año, nombres partidos y correlativas mezcladas (Francés, Lengua y Literatura, Portugués); Historia con años pero códigos y nombres partidos en varias líneas; Educación Tecnológica sin documento enlazado. Las 13 en `planes_sin_cargar.json`; `cola_sin_motivo UADER` 5 (antes 18).
+- Quedan sin motivo: Educación Especial, Educación Primaria, Música, Interpretación Instrumental y TU en Acompañamiento Terapéutico (sin revisar). Nada cargado, nada en producción. Push: falla sin GitHub.
