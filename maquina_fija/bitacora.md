@@ -3403,3 +3403,9 @@
 - Diseño de Calzado: la vista previa le asignaba el plan de Moda (la página enlaza el plan de Textil e Indumentaria, que no nombra el calzado): sacado antes de cargar y registrado como pendiente. Diseño Gráfico: años 1-3 comunes y cinco cuartos años por orientación: pendiente. Ambas en `planes_sin_cargar.json`.
 - Sin motivo en UP: Lic. en Humanidades y Ciencias Sociales (plan en `orientaciones.html`, sin revisar).
 - Listo para cargar en producción: UP Estéticas de la Moda y Negocios de la Moda (lote de 1 universidad). Sin credenciales aquí. Push: falla sin GitHub.
+
+## 2026-11-05 (535) — UNL: 2 carreras registradas como pendientes
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1120 OK. `cola_sin_motivo` da 0 en UCASAL, UCH, UNComa, UNLu y UNDelta; UNL tenía 2 sin motivo.
+- UNL: Profesorado de Biología (la página solo enlaza un PDF de fhuc.unl.edu.ar que da 404) y Lic. en Matemática Aplicada (sin página ni plan en unl.edu.ar, 404). Ambas en `planes_sin_cargar.json`; `cola_sin_motivo UNL` = 0. La fila de Biología en el sondeo decía «caída»: ahora es enlace roto, reintentar si el PDF reaparece.
+- Sin motivo siguen: UP Lic. en Humanidades y Ciencias Sociales (plan en `orientaciones.html`, sin revisar). Nada cargado, nada en producción. Push: falla sin GitHub.

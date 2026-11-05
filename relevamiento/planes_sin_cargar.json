@@ -5811,5 +5811,23 @@
   "https://www.palermo.edu/dyc/diseno_grafico/plan.html"
  ],
  "revisado": "2026-11-05"
+},
+{
+ "universidad": "UNL",
+ "carrera": "Profesorado de Biología",
+ "carrera_id": null,
+ "motivo": "La página de la carrera solo enlaza el plan de estudios en un PDF de fhuc.unl.edu.ar que hoy responde 404 (verificado el 2026-11-05); no hay otro documento ni lista de materias publicada.",
+ "documentos": [
+  "https://www.unl.edu.ar/carreras/profesorado-en-biologia/"
+ ],
+ "revisado": "2026-11-05"
+},
+{
+ "universidad": "UNL",
+ "carrera": "Licenciatura en Matemática Aplicada",
+ "carrera_id": null,
+ "motivo": "La carrera figura en la guía del Ministerio pero unl.edu.ar no tiene página ni plan publicado con ese nombre (https://www.unl.edu.ar/carreras/licenciatura-en-matematica-aplicada/ responde 404, verificado el 2026-11-05).",
+ "documentos": [],
+ "revisado": "2026-11-05"
 }
 ]
