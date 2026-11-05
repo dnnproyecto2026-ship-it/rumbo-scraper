@@ -3340,3 +3340,11 @@
 - Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1110 OK.
 - UNLaM (`pdf_con_texto`): `planes_documentos UNLaM` da 21 materias (8/9/4), todas literales en el PDF, pero el encabezado del plan dice «Cantidad de Materias 31». Faltan 10 en el documento: plan incompleto, no se carga. Registradas las dos filas de la cola (Diseño Gráfico y Digital y Tecnicatura en Diseño Gráfico y Digital) en `planes_sin_cargar.json`; cola total 758 (antes 760).
 - Quedan 5 de UNLaM sin motivo (Ing. Mecánica, TU en Web, Electrónica, Espacios Virtuales, Políticas Públicas; el sondeo dice `sin_plan_publicado`). Nada cargado, nada en producción. Push: falla sin GitHub.
+
+## 2026-11-05 (526) — UNL: Trabajo Social cargada (32 materias); 15 registradas como pendientes
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests: 1112 OK.
+- UNL: la página de Trabajo Social marca el año en cada materia («(3° Año)»), no en un encabezado. Nuevo lector `plan_unl_anio_por_materia` (vía `plan_unl_pagina`): viñetas partidas en varias líneas, electivas sin año fuera, cualquier otra viñeta sin año rechaza el plan. Vista previa: 32 materias (7/7/6/7/5), cotejadas una a una con la página; cargadas en la base del scraper; `verificar_catalogo UNL`: 32 verificadas. Exportado (`Archivo: data/catalogo_depurado.json`).
+- Registradas como pendientes (15) en `planes_sin_cargar.json`: páginas con la lista sin año (Abogacía, Analista Industrial, Ciencia de Datos, Física, Químico Analista, Arreglos Musicales, Comercio Internacional, Gestión Deportiva, Informática gráfica y animación, Carnes, Adm. y Gestión Pública, Seg. contra Incendios), Medicina (ciclos), Control y Auditoría («Consultar aquí»), Adm. de Salud (correlatividades 2004 con nombres partidos) y Videojuegos (PDF escaneado).
+- Quedan 2 de UNL sin motivo (Matemática Aplicada y Prof. de Biología: fuentes caídas, reintentar otro día).
+- Listo para cargar en producción: UNL Licenciatura en Trabajo Social (lote de 1). Sin credenciales aquí. Push: falla sin GitHub.
