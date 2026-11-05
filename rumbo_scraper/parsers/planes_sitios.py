@@ -8104,7 +8104,28 @@ def plan_uda(html: str) -> list[tuple[str, int]]:
         fila = re.match(r"^(\d{1,2})\s*\.\s*(\S.*)$", linea)
         if fila and anio:
             _agregar(materias, re.sub(r"\s*\*+\s*$", "", fila.group(2)), anio)
+    if not materias:
+        materias = _plan_uda_sin_numerar(lineas, primeros[-1])
     return desde_el_primero(materias)
+
+
+def _plan_uda_sin_numerar(lineas: list[str], inicio: int) -> list[tuple[str, int]]:
+    """The UDA's complementation cycles: the subjects are bare lines under
+    each year heading, up to the "Modular"/"CURSADO …" line. The page states
+    how many subjects the career has ("8 materias"): a plan that does not
+    add up to it is not read."""
+    declaradas = {int(m.group(1)) for t in lineas if (m := re.fullmatch(r"(\d{1,2}) materias", t))}
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for linea in lineas[inicio:]:
+        if re.match(r"(?i)(modular|cursado|la carrera|informes|sede|consultas|condici)", linea):
+            break
+        cabecera = re.fullmatch(r"(?i)(primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o", linea)
+        if cabecera:
+            anio = anio_de(linea)
+        elif anio:
+            _agregar(materias, linea, anio)
+    return materias if len(declaradas) == 1 and len(materias) in declaradas else []
 
 
 def plan_ucsf(html: str) -> list[tuple[str, int]]:

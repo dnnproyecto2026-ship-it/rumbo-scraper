@@ -5141,5 +5141,25 @@
      "https://www.unl.edu.ar/carreras/tecnicatura-en-diseno-y-programacion-de-videojuegos-2/"
    ],
    "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UDA",
+  "carrera": "Licenciatura en Enfermería",
+  "carrera_id": null,
+  "motivo": "La página es la de un ciclo de complementación curricular de 18 meses: lista 8 materias (5 en primer año, 3 en segundo, las que declara), sin la formación de grado. El cargador no toma planes de menos de 10 materias y la carrera de la base no dice si es el ciclo; no se carga.",
+  "documentos": [
+   "https://www.uda.edu.ar/index.php/oferta-educativa-fcm-2025/ciclos-de-complementacion-curricular/licenciatura-en-enfermeria"
+  ],
+  "revisado": "2026-11-05"
+ },
+ {
+  "universidad": "UDA",
+  "carrera": "Licenciatura en Tecnologías de la Salud",
+  "carrera_id": null,
+  "motivo": "Ciclo de complementación curricular de 18 meses: la página declara «15 materias» pero lista 14 (8 en primer año, 6 en segundo): plan incompleto, no se carga.",
+  "documentos": [
+   "https://www.uda.edu.ar/index.php/oferta-educativa-fcm-2025/ciclos-de-complementacion-curricular/licenciatura-en-tecnologias-de-la-salud"
+  ],
+  "revisado": "2026-11-05"
  }
 ]

@@ -559,6 +559,16 @@ class PlanUda(unittest.TestCase):
         self.assertEqual(plan_uda("<main>" + una + una + "</main>"),
                          [("Dibujo Pericial", 1), ("Química Forense I", 1), ("Balística Forense", 2)])
 
+    def test_ciclo_con_materias_sin_numerar_solo_si_suman_lo_declarado(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_uda
+        def pagina(n):
+            return ("<main><p>MATERIAS</p><p>%d materias</p><p>Plan de estudio</p><p>PRIMER AÑO</p><p>Ciencias Biomédicas</p>"
+                    "<p>Docencia para la Salud</p><p>SEGUNDO AÑO</p><p>Organización y Administración</p>"
+                    "<p>Modular</p><p>La carrera se cursa los sábados</p></main>" % n)
+        self.assertEqual(plan_uda(pagina(3)), [("Ciencias Biomédicas", 1), ("Docencia para la Salud", 1),
+                                               ("Organización y Administración", 2)])
+        self.assertEqual(plan_uda(pagina(4)), [])
+
 
 class PlanUcsf(unittest.TestCase):
     def test_nombre_en_dos_vinetas_se_une(self):

@@ -3355,3 +3355,10 @@
 - UNSJ (`plan_en_pagina`): la página de Turismo (ffha.unsj.edu.ar) marca el régimen al final de cada materia y a veces junta dos en una línea. Nuevo lector `plan_unsj_regimen` (años sin saltos; línea que no corta limpio termina la lista). Vista previa 32 materias (6/7/7/6/6), cotejadas con la página; cargadas; `verificar_catalogo UNSJ` OK; exportado (`Archivo: data/catalogo_depurado.json`).
 - No cargada: Tecnicatura Universitaria en Turismo (la página no da su plan propio, solo el ciclo básico sin años). Quedan 32 de UNSJ sin motivo (sondeo: sin_plan_publicado/caídas).
 - Listo para cargar en producción: UNSJ Licenciatura en Turismo (lote de 1). Sin credenciales aquí. Push: falla sin GitHub.
+
+## 2026-11-05 (528) — UDA: Enfermería y Tecnologías de la Salud registradas como pendientes
+
+- Arranque: sin `PARAR`; sin procesos ajenos. Tests OK.
+- UDA (`plan_en_pagina`): los dos ciclos de complementación (18 meses) listan sus materias sin numerar bajo cada año. Nuevo respaldo en `plan_uda` (`_plan_uda_sin_numerar`): solo lee si lo listado suma lo que la página declara («N materias»). Enfermería: 8 = 8 (5/3), pero el cargador no toma planes de menos de 10 materias; Tecnologías de la Salud: declara 15 y lista 14 (8/6), incompleto. Ambas en `planes_sin_cargar.json`; `cola_sin_motivo UDA` = 0.
+- Nada cargado, nada en producción. Push: falla sin GitHub.
+
