@@ -25,6 +25,9 @@ from typing import Any
 
 SONDEO = Path("entregables/avance/sondeo_universidades.csv")
 SALIDA = Path("data/planes_ia.csv")
+CUOTA = Path("data/planes_ia_cuota.json")
+MODELO = "haiku"      # extracting a plan's subjects from its text is a small task: the cheapest model does it
+DIARIO = 120          # careers asked per day at most, so the credits do not run out
 CAMPOS = ["universidad", "carrera", "duracion_anios", "donde_buscar", "pista", "link_del_plan_usado",
           "materias (una por renglón: año | nombre)", "cargado_por", "revisado_por", "notas", "nombre_universidad",
           "carrera_id"]
@@ -125,6 +128,24 @@ def texto_original(fuente: Any, link: str) -> str:
     return ""
 
 
+def cuota_de_hoy(diario: int = DIARIO, ruta: Path = CUOTA) -> int:
+    """How many more careers may be asked today."""
+    from datetime import date
+
+    usadas = 0
+    if ruta.exists():
+        datos = json.loads(ruta.read_text())
+        usadas = datos.get("usadas", 0) if datos.get("fecha") == str(date.today()) else 0
+    return max(0, diario - usadas)
+
+
+def gastar_cuota(n: int, ruta: Path = CUOTA) -> None:
+    from datetime import date
+
+    ya = DIARIO - cuota_de_hoy(DIARIO, ruta)
+    ruta.write_text(json.dumps({"fecha": str(date.today()), "usadas": ya + n}))
+
+
 def respuesta_a_materias(salida: str) -> tuple[list[tuple[str, int | None]], str]:
     """The subjects of the JSON an AI session answered, or the reason it gave none."""
     cuerpo = re.search(r"\{.*\}", salida, re.S)
@@ -164,7 +185,7 @@ def _preguntar(tarea: dict[str, Any]) -> dict[str, Any]:
     prompt = INSTRUCCIONES.format(carrera=tarea["carrera"], texto=texto,
                                   duracion=f"{tarea['duracion']} años" if tarea["duracion"] else "duración no indicada")
     try:
-        salida = subprocess.run(["claude", "-p", "--model", "sonnet"], input=prompt, capture_output=True, text=True,
+        salida = subprocess.run(["claude", "-p", "--model", MODELO], input=prompt, capture_output=True, text=True, encoding="utf-8",
                                 timeout=420).stdout
     except Exception as error:
         return {**tarea, "materias": [], "motivo": f"falló la sesión: {type(error).__name__}"}
@@ -178,6 +199,7 @@ def main() -> None:
     parser.add_argument("--paralelo", type=int, default=3)
     parser.add_argument("--limite", type=int, default=60)
     parser.add_argument("--desde", type=int, default=0)
+    parser.add_argument("--diario", type=int, default=DIARIO, help="tope de carreras por día")
     parser.add_argument("--preparar", action="store_true", help="arma la lista de tareas desde producción")
     args = parser.parse_args()
     if args.preparar:
@@ -199,6 +221,10 @@ def main() -> None:
                   if (not args.siglas or t["universidad"] in set(args.siglas)) and t["carrera_id"] not in con_materias
                   and t["universidad"] in universidades
                   and (t["universidad"], t["carrera"]) not in intentadas][args.desde:args.desde + args.limite]
+    permitidas = cuota_de_hoy(args.diario)
+    if len(tareas) > permitidas:
+        print(f"tope diario: {permitidas} carreras más hoy (de {len(tareas)})", flush=True)
+        tareas = tareas[:permitidas]
     print(f"{len(tareas)} carreras con documento para leer", flush=True)
 
     fuentes: dict[str, Any] = {}
@@ -216,6 +242,7 @@ def main() -> None:
 
     with ThreadPoolExecutor(max_workers=args.paralelo) as pool:
         respuestas = list(pool.map(_preguntar, legibles))
+    gastar_cuota(len(legibles))
 
     SALIDA.parent.mkdir(parents=True, exist_ok=True)
     with VEREDICTOS.open("a", newline="", encoding="utf-8-sig") as archivo:
@@ -233,7 +260,7 @@ def main() -> None:
                 continue
             escritor.writerow({"universidad": r["universidad"], "carrera": r["carrera"], "duracion_anios": r["duracion"] or "",
                                "link_del_plan_usado": r["link"], "materias (una por renglón: año | nombre)": a_renglones(r["materias"]),
-                               "cargado_por": "IA lector en lote (sesión de Claude; cotejo literal)", "revisado_por": "",
+                               "cargado_por": f"IA lector en lote ({MODELO}; cotejo literal)", "revisado_por": "",
                                "notas": "", "nombre_universidad": r["nombre_universidad"], "carrera_id": r["carrera_id"]})
     print(f"{sum(1 for r in respuestas if r['materias'])} propuestas -> {SALIDA}; "
           f"verificarlas: python -m rumbo_scraper.database.planes_manuales {SALIDA} [--apply]")

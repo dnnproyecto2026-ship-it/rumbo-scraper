@@ -26,3 +26,23 @@ class PlanesIa(unittest.TestCase):
     def test_renglones_con_y_sin_anio(self):
         self.assertEqual(a_renglones([("A", 1), ("B", 2)]), "1 | A\n2 | B")
         self.assertEqual(a_renglones([("A", None)]), "A")
+
+
+class CuotaDiaria(unittest.TestCase):
+    def test_el_tope_baja_con_lo_gastado_y_se_renueva_cada_dia(self):
+        import json
+        import tempfile
+        from datetime import date, timedelta
+        from pathlib import Path
+
+        from rumbo_scraper.database import planes_ia
+
+        with tempfile.TemporaryDirectory() as carpeta:
+            ruta = Path(carpeta) / "cuota.json"
+            self.assertEqual(planes_ia.cuota_de_hoy(100, ruta), 100)
+            planes_ia.DIARIO = 100
+            planes_ia.gastar_cuota(30, ruta)
+            planes_ia.gastar_cuota(25, ruta)
+            self.assertEqual(planes_ia.cuota_de_hoy(100, ruta), 45)
+            ruta.write_text(json.dumps({"fecha": str(date.today() - timedelta(days=1)), "usadas": 99}))
+            self.assertEqual(planes_ia.cuota_de_hoy(100, ruta), 100)

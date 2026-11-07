@@ -1,0 +1,64 @@
+﻿universidad;url;carrera;lector;materias;anios_leidos;duracion_prod;estado;ofertas_sin_plan
+UCASAL;https://www.ucasal.edu.ar/landing/ingreso/carreras/licenciatura-en-educacion-fisica?from=landing;Licenciatura en Educación Física;plan_texto_por_anio;63;4;4.0;coincide;1
+UCASAL;https://www.ucasal.edu.ar/landing/ingreso/carreras/tecnicatura-univ-en-produccion-de-bio-imagenes?from=landing;Tecnicatura Universitaria en Producción de Bioimágenes (sede Jujuy);plan_texto_por_anio;52;3;3.0;coincide;1
+UNaM;https://www.facfor.unam.edu.ar/carreras/tecnico-universitario-guardaparques/;Técnico Universitario Guardaparque;plan_texto_por_anio;50;3;2.5;revisar;1
+UNC;https://lenguas.unc.edu.ar/carreras-de-grado/lic-lenguayliteratura-inglesas;Licenciatura en Lengua y Literatura Italianas;plan_en_lista;42;5;5.0;coincide;2
+UNC;https://lenguas.unc.edu.ar/carreras-de-grado/prof-aleman;Traductorado Público Nacional de Alemán;plan_en_lista;40;5;5.0;coincide;1
+UNC;https://www.eco.unc.edu.ar/carreras-de-grado-estudios/profesorado-en-cs-economicas;Profesorado en Ciencias Económicas;plan_en_lista;41;2;;revisar;1
+UNC;https://www.odo.unc.edu.ar/carrera/nuevo-plan-de-estudio;Odontología;plan_anios_y_renglones;46;5;5.0;coincide;1
+UNCuyo;https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-ciencias-basicas-con-orientacion-en-biologia_4511;Licenciatura en Ciencias Básicas con Orientación en Biología;plan_fba_unlp;52;5;5.0;coincide;1
+UNCuyo;https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-ciencias-basicas-con-orientacion-en-fisica_9482;Licenciatura en Ciencias Básicas con Orientación en Física;plan_fba_unlp;59;5;5.0;coincide;1
+UNCuyo;https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-ciencias-basicas-con-orientacion-en-matematica_7016;Licenciatura en Ciencias Básicas con Orientación en Matemática;plan_fba_unlp;45;5;5.0;coincide;1
+UNCuyo;https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-ciencias-basicas-con-orientacion-en-quimica;Licenciatura en Ciencias Básicas con Orientación en Química;plan_fba_unlp;65;5;5.0;coincide;1
+UNCuyo;https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-comunicacion-social;Licenciatura en Comunicación Social;plan_fahce_unlp;14;2;5.0;revisar;1
+UNCuyo;https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-seguridad-publica_7557;Licenciatura en Seguridad Pública;plan_en_lista;64;4;4.0;coincide;1
+UNCuyo;https://www.uncuyo.edu.ar/estudios/carrera/profesorado-de-grado-universitario-en-ciencias-basicas-con-orientacion-en-biologia;Profesorado de Grado Universitario en Ciencias Básicas con Orientación en Biología;plan_fba_unlp;65;5;4.5;revisar;1
+UNCuyo;https://www.uncuyo.edu.ar/estudios/carrera/profesorado-de-grado-universitario-en-ciencias-basicas-con-orientacion-en-fisica;Profesorado de Grado Universitario en Ciencias Básicas con Orientación en Física;plan_fba_unlp;59;5;4.5;revisar;1
+UNCuyo;https://www.uncuyo.edu.ar/estudios/carrera/profesorado-de-grado-universitario-en-ciencias-basicas-con-orientacion-en-matematica;Profesorado de Grado Universitario en Ciencias Básicas con Orientación en Matemática;plan_fba_unlp;55;5;4.5;revisar;1
+UNCuyo;https://www.uncuyo.edu.ar/estudios/carrera/profesorado-de-grado-universitario-en-ciencias-basicas-con-orientacion-en-quimica;Profesorado de Grado Universitario en Ciencias Básicas con Orientación en Química;plan_fba_unlp;61;5;4.5;revisar;1
+UNCuyo;https://www.uncuyo.edu.ar/estudios/carrera/profesorado-universitario-en-quimica;Profesorado Universitario en Química;plan_en_lista;40;4;4.0;coincide;1
+UNER;https://www.ingenieria.uner.edu.ar/ingenieria-en-transporte/;Ingeniería en Transporte;plan_fahce_unlp;52;5;5.0;coincide;1
+UNL;https://www.unl.edu.ar/carreras/licenciatura-en-administracion-de-salud/;Licenciatura en Administración de Salud;plan_en_lista;39;5;4.0;revisar;1
+UNL;https://www.unl.edu.ar/carreras/tecnicatura-universitaria-en-administracion-de-la-salud/;Tecnicatura Universitaria en Administración de Salud;plan_en_lista;24;3;2.5;revisar;1
+UNLP;https://fba.unlp.edu.ar/composicion/;Profesorado en Música con Orientación Composición;plan_fahce_unlp;49;5;5.0;coincide;2
+UNLP;https://fba.unlp.edu.ar/direccion-coral/;Profesorado de Música con orientación en Dirección Coral;plan_fba_unlp;58;5;5.0;coincide;2
+UNLP;https://fba.unlp.edu.ar/direccion-orquestal/;Profesorado en Música or. Dirección Orquestal;plan_fba_unlp;59;5;5.0;coincide;2
+UNLP;https://fba.unlp.edu.ar/educacion-musical/;Profesorado de Música con orientación en Educación Musical;plan_fba_unlp;52;5;5.0;coincide;2
+UNLP;https://fba.unlp.edu.ar/guitarra/;Profesorado de Música con orientación en Guitarra;plan_fba_unlp;46;5;5.0;coincide;2
+UNLP;https://fba.unlp.edu.ar/licenciatura-en-artes-audiovisuales/;Licenciatura en Artes Audiovisuales or. Teoría y Crítica;plan_fhu_unse;47;5;5.0;coincide;4
+UNLP;https://fba.unlp.edu.ar/licenciatura-en-artes-visualea/;Licenciatura en Artes Plásticas or. Pintura;plan_fhu_unse;38;5;5.0;coincide;7
+UNLP;https://fba.unlp.edu.ar/musica-popular/;Profesorado de Música con Orientación en Música Popular;plan_fhu_unse;37;5;5.0;coincide;2
+UNLP;https://fba.unlp.edu.ar/piano/;Profesorado de Música con orientación en Piano;plan_fba_unlp;55;5;5.0;coincide;2
+UNLP;https://fba.unlp.edu.ar/profesorado-en-artes-visuales/;Profesorado en Artes Plásticas or. Pintura;plan_fhu_unse;39;5;5.0;coincide;7
+UNLP;https://www.fahce.unlp.edu.ar/facultad/secretarias-y-prosecretarias/academica/deptos/bibliotecologia/carreras/licenciatura-en-bibliotecologia-y-ciencia-de-la-informacion;Licenciatura en Bibliotecología y Ciencia de la Información;plan_en_lista;45;5;5.0;coincide;1
+UNLP;https://www.fahce.unlp.edu.ar/facultad/secretarias-y-prosecretarias/academica/deptos/ciencias-de-la-educacion/carreras/licenciatura-en-ciencias-de-la-educacion;Licenciatura en Ciencias de la Educación;plan_anios_y_renglones;40;5;5.0;coincide;1
+UNLPam;http://www.vet.unlpam.edu.ar/academico?id=6;Medicina Veterinaria;plan_en_lista;191;6;5.0;revisar;1
+UNLZ;https://www.economicas.unlz.edu.ar/nuevosite/index.php/contador-publico/;Contador Público;plan_en_lista;135;5;5.0;coincide;1
+UNLZ;https://www.economicas.unlz.edu.ar/nuevosite/index.php/licenciatura-en-administracion/;Licenciatura en Administración;plan_en_lista;130;5;5.0;coincide;1
+UNMdP;https://humanidades.mdp.edu.ar/departamento-de-lenguas-modernas/traductorado-publico-en-ingles;Traductorado Público de Inglés;plan_fhu_unse;44;4;4.0;coincide;1
+UNNE;https://vet.unne.edu.ar/iaea-carrera/;Tecnicatura en Administración de Empresas;plan_en_lista;156;3;2.5;revisar;1
+UNNE;https://www.artes.unne.edu.ar/index.php/estudiantes/carreras/licenciatura-en-gestion-y-desarrollo-cultural;Tecnicatura en Gestión y Desarrollo Cultural;plan_texto_por_anio;118;5;3.0;revisar;1
+UNNE;https://www.artes.unne.edu.ar/index.php/estudiantes/carreras/licenciatura-en-turismo;Tecnicatura en Turismo;plan_texto_por_anio;135;5;3.0;revisar;1
+UNNE;https://www.eco.unne.edu.ar/licenciatura-relaciones-laborales/;Licenciatura en Relaciones Laborales;plan_unne;32;5;5.0;coincide;1
+UNR;https://fcm.unr.edu.ar/fonoaudiologia-informacion/;Licenciatura en Fonoaudiología;plan_en_lista;220;3;5.0;revisar;1
+UNR;https://fhumyar.unr.edu.ar/licenciatura-en-bellas-artes/;Licenciatura en Bellas Artes;plan_en_lista;62;5;5.0;coincide;1
+UNR;https://fhumyar.unr.edu.ar/licenciatura-en-letras/;Licenciatura en Letras;plan_en_lista;57;5;5.0;coincide;1
+UNR;https://fhumyar.unr.edu.ar/profesorado-en-bellas-artes/;Profesorado en Bellas Artes;plan_en_lista;49;4;4.0;coincide;1
+UNR;https://fhumyar.unr.edu.ar/tecnicatura-en-acordeon/;Tecnicatura Universitaria en Interpretación de Acordeón;plan_en_lista;27;3;3.0;coincide;1
+UNR;https://fhumyar.unr.edu.ar/tecnicatura-en-bajo-electrico/;Tecnicatura Universitaria en Interpretación de Bajo Eléctrico;plan_en_lista;31;3;3.0;coincide;1
+UNR;https://fhumyar.unr.edu.ar/tecnicatura-en-guitarra-electrica/;Tecnicatura Universitaria en Interpretación de Guitarra Eléctrica;plan_en_lista;31;3;3.0;coincide;1
+UNR;https://fpsico.unr.edu.ar/carreras/tecnicatura-universitaria-en-acompanamiento-terapeutico/;Tecnicatura Universitaria en Acompañamiento Terapéutico;plan_en_lista;19;2;1.0;revisar;1
+UNR;https://www.fder.unr.edu.ar/secretaria-academica/carreras-de-grado/;Derecho;plan_en_lista;63;4;6.0;revisar;2
+UNR;https://www.fder.unr.edu.ar/secretaria-de-graduados/carreras_posgrado/#notariado;Notariado;plan_en_lista;1330;6;;revisar;1
+UNSa;https://ing.unsa.edu.ar/ingenieria-industrial;Ingeniería Industrial;plan_en_lista;53;5;5.0;coincide;1
+UNSJ;https://www.ffha.unsj.edu.ar/?page_id=335;Licenciatura en Turismo;plan_en_lista;29;5;5.0;coincide;1
+UNT;http://www.unt.edu.ar/expount/facultades-y-escuelas/instituto-superior-de-musica/profesorado-en-musica-con-orientacion-en-direccion-coral/;Profesorado de Música con orientación en Dirección Coral;plan_fba_unlp;48;4;4.0;coincide;1
+UNT;http://www.unt.edu.ar/expount/facultades-y-escuelas/instituto-superior-de-musica/profesorado-en-musica-con-orientacion-en-educacion-musical/;Profesorado de Música con orientación en Educación Musical;plan_fba_unlp;47;4;4.0;coincide;1
+UNT;http://www.unt.edu.ar/expount/facultades-y-escuelas/instituto-superior-de-musica/profesorado-en-musica-con-orientacion-en-instrumento/;Profesorado en Música Orientación Instrumento;plan_fba_unlp;49;4;4.0;coincide;1
+UNT;https://csnat.unt.edu.ar/arqueologia/;Licenciatura en Arqueología;plan_fba_unlp;47;5;5.0;coincide;1
+UNT;https://csnat.unt.edu.ar/tecnicatura-universitaria-en-documentacion-y-museologia-arqueologica/;Tecnicatura Universitaria en Documentación y Museología Arqueológica;plan_fba_unlp;33;3;3.0;coincide;1
+UNT;https://www.artes.unt.edu.ar/carreras/licenciatura-en-teatro-2/;Licenciatura en Teatro;plan_en_lista;189;5;5.0;coincide;1
+UNT;https://www.artes.unt.edu.ar/carreras/tecnicatura-universitaria-en-actuacion-teatral/;Tecnicatura Universitaria en Actuación Teatral;plan_en_lista;151;3;3.0;coincide;1
+UNT;https://www.escueladecine.unt.edu.ar/plan-de-estudio/#page-content;Tecnicatura Universitaria en Medios Audiovisuales;plan_fba_unlp;130;5;3.0;revisar;2
+UNT;https://www.faz.unt.edu.ar/_carrera/ingenieria-agronomica#section-0;Ingeniería Agronómica;plan_en_lista;148;5;5.0;coincide;1
+UNT;https://www.faz.unt.edu.ar/_carrera/ingenieria-zootecnista;Ingeniería Zootecnista;plan_en_lista;104;5;5.0;coincide;1
