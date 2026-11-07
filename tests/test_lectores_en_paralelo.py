@@ -20,3 +20,16 @@ class Escaneados(unittest.TestCase):
 
         self.assertEqual(str(de_ocr(["UNaM", "UCSE"])), "data/planes_escaneados_UCSE_UNaM.json")
         self.assertEqual(str(de_ocr([])), "data/planes_escaneados.json")
+
+
+class UnaUniversidadQueFalla(unittest.TestCase):
+    def test_el_tiempo_agotado_de_una_no_corta_a_las_demas(self):
+        import subprocess
+        from unittest import mock
+
+        from rumbo_scraper.database import lectores_en_paralelo as lp
+
+        with mock.patch.object(lp, "_leer_una", side_effect=subprocess.TimeoutExpired("x", 1)):
+            self.assertEqual(lp.leer_una("UNAJ", True, True)[:2], ("UNAJ", 0))
+        with mock.patch.object(lp, "_leer_una", side_effect=RuntimeError("x")):
+            self.assertIn("falló", lp.leer_una("UNAJ", True, True)[2])

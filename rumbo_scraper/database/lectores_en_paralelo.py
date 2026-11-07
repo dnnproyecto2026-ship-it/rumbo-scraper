@@ -39,14 +39,25 @@ def con_escaneados() -> list[str]:
 
 
 def leer_una(sigla: str, aplicar: bool, escaneados: bool = False) -> tuple[str, int, str]:
-    """(university, plans found, what to say about it)."""
+    """(university, plans found, what to say about it). A university that fails or takes too long is said so and
+    the others go on."""
+    try:
+        return _leer_una(sigla, aplicar, escaneados)
+    except subprocess.TimeoutExpired:
+        return sigla, 0, "tiempo agotado (sigue en la próxima vuelta)"
+    except Exception as error:
+        return sigla, 0, f"falló: {type(error).__name__}"
+
+
+def _leer_una(sigla: str, aplicar: bool, escaneados: bool) -> tuple[str, int, str]:
     base = [sys.executable, "-m", MODULOS[escaneados]]
-    vista = subprocess.run(base + [sigla], capture_output=True, text=True, timeout=3600)
+    limite = 4 * 3600 if escaneados else 3600
+    vista = subprocess.run(base + [sigla], capture_output=True, text=True, timeout=limite)
     n = _planes_de(vista.stdout)
     if not n:
         return sigla, 0, "sin planes nuevos" if vista.returncode == 0 else "falló: " + vista.stderr.strip().splitlines()[-1][:120]
     if aplicar:
-        puesta = subprocess.run(base + [sigla, "--apply"], capture_output=True, text=True, timeout=3600)
+        puesta = subprocess.run(base + [sigla, "--apply"], capture_output=True, text=True, timeout=limite)
         return sigla, n, ("cargados " if puesta.returncode == 0 else "FALLÓ al cargar ") + str(n)
     return sigla, n, f"{n} planes a cargar (vista previa)"
 
