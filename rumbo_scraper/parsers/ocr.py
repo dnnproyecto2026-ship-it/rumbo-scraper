@@ -343,3 +343,73 @@ def plan_escaneado(texto_leido: str, conocidas: dict[str, str]) -> list[tuple[st
     if not materias or faltantes > FALTANTES * (len(materias) + faltantes):
         return []
     return desde_el_primero(materias)
+
+
+_FILA_NUMERADA = re.compile(r"^\s*(\d{1,3})[.)]?\s+(?=[A-Za-zÁÉÍÓÚÑ])(.+?)\s*$")
+_CONECTORES = {"de", "del", "la", "las", "los", "el", "y", "e", "en", "a", "para", "con", "al", "o", "u", "por", "su"}
+def _ilegible(nombre: str) -> bool:
+    """A name a font the text cannot decode made up of other scripts' letters, control marks or U+FFFD: Spanish needs
+    nothing above the Latin-1 letters."""
+    return "\ufffd" in nombre or any(ord(c) < 32 or (ord(c) > 0xFF and c.isalpha()) for c in nombre)
+
+
+def filas_del_plan(texto_leido: str) -> tuple[list[tuple[str, int]], str]:
+    """The plan of a document with text (not a scan): a row per subject with its order number
+    ("12   Derecho Procesal Penal   7-12   Cuatrimestral"), under the year it belongs to ("1° AÑO", "Segundo año"; a term
+    heading is a year's half). The text is exact, so the names need no vocabulary: what makes the plan whole is
+    that the order numbers run from 1 with no gap, the year headings follow one another from the first, and no row
+    is garbled (a font the text cannot decode). A name the cell wraps goes on in the next line. Nothing is
+    returned when the structure is not this one."""
+    lineas = [clean_text(l.replace("\f", " ")) for l in texto_leido.splitlines()]
+    periodos = [p for p in (_periodo(l) for l in lineas if l) if p]
+    por_anio = any(tipo == "anio" for tipo, _ in periodos)
+    filas: list[list] = []   # [number, name, year]
+    anio = None
+    for linea in texto_leido.splitlines():
+        crudo = linea.replace("\f", " ")
+        linea = clean_text(crudo)
+        if not linea:
+            continue
+        periodo = _periodo(linea)
+        if periodo:
+            if periodo[0] == "anio":
+                anio = periodo[1]
+            elif not por_anio:
+                anio = (periodo[1] + 1) // 2
+            continue
+        fila = _FILA_NUMERADA.match(crudo.strip())
+        if fila:
+            nombre = re.split(r"\s{2,}", fila.group(2).strip())[0]
+            nombre = clean_text(_RESTO.sub(" ", nombre)).strip(" .,;:-–")
+            if _ilegible(nombre):
+                return [], "fila ilegible"
+            if not _parece_un_nombre(nombre):
+                continue   # (a numbered line that is not a subject: an article, a note)
+            if anio is None:
+                continue   # (before any year heading: an index or an article, not the plan)
+            filas.append([int(fila.group(1)), nombre, anio])
+            continue
+        # A wrapped name: the next line of the same cell, short, that continues the one above.
+        palabras = linea.split()
+        if filas and 1 <= len(palabras) <= 6 and not _ilegible(linea) and not re.match(r"(?i)^(facultad|licenciatura|carrera|plan)\b", linea):
+            anterior = filas[-1][1].split()[-1].lower()
+            if anterior in _CONECTORES or linea[0].islower():
+                filas[-1][1] = f"{filas[-1][1]} {linea}"
+    if len(filas) < 8:
+        return [], "menos de 8 filas"
+    numeros = [f[0] for f in filas]
+    if numeros[0] != 1:
+        return [], f"la numeración empieza en {numeros[0]}"
+    if numeros != list(range(numeros[0], numeros[0] + len(numeros))):
+        return [], "la numeración tiene saltos o repeticiones"
+    nombres = [f[1].lower() for f in filas]
+    if len(set(nombres)) != len(nombres):
+        return [], "nombres repetidos"
+    anios = sorted({f[2] for f in filas})
+    if anios != list(range(1, anios[-1] + 1)):
+        return [], "los años no son consecutivos"
+    return [(f[1], f[2]) for f in filas], ""
+
+
+def plan_de_filas(texto_leido: str) -> list[tuple[str, int]]:
+    return filas_del_plan(texto_leido)[0]

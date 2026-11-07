@@ -66,3 +66,23 @@ class OcrPorColumnas(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PlanDeFilas(unittest.TestCase):
+    TEXTO = "\n".join(
+        ["PLAN DE ESTUDIOS", "Primer año"] + [f"{n}   Materia numero{chr(96 + n)} de prueba   -   Cuatrimestral" for n in range(1, 5)]
+        + ["Segundo año"] + [f"{n}   Otra materia{chr(96 + n)} de estudio   {n - 1}   Anual" for n in range(5, 9)])
+
+    def test_filas_numeradas_bajo_rotulos_de_anio(self):
+        plan = ocr.plan_de_filas(self.TEXTO)
+        self.assertEqual(len(plan), 8)
+        self.assertEqual({a for _, a in plan}, {1, 2})
+
+    def test_un_salto_en_la_numeracion_no_se_toma(self):
+        self.assertEqual(ocr.plan_de_filas(self.TEXTO.replace("\n6   ", "\n9   ")), [])
+
+    def test_una_fila_ilegible_no_se_toma(self):
+        self.assertEqual(ocr.plan_de_filas(self.TEXTO.replace("Materia numeroa", "ťýƩōǽĚýĚōŻŰ")), [])
+
+    def test_una_fila_sin_rotulo_de_anio_antes_no_cuenta_y_el_plan_no_arranca_en_uno(self):
+        self.assertEqual(ocr.plan_de_filas("\n".join(self.TEXTO.splitlines()[:1] + self.TEXTO.splitlines()[2:])), [])

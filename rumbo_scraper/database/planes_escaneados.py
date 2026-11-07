@@ -30,10 +30,22 @@ from rumbo_scraper.parsers import ocr
 HALLADOS = Path("data/planes_escaneados.json")
 
 
-def hallados_de(universidades: list[str]) -> Path:
+def hallados_de(universidades: list[str], nativos: bool = False) -> Path:
     """The preview file of a run: the shared one with no university named, else one of its own, so runs of different
     universities at the same time do not write over each other."""
-    return Path(f"data/planes_escaneados_{'_'.join(sorted(universidades))}.json") if universidades else HALLADOS
+    nombre = "planes_nativos" if nativos else "planes_escaneados"
+    return Path(f"data/{nombre}_{'_'.join(sorted(universidades))}.json") if universidades else Path(f"data/{nombre}.json")
+
+
+def _texto_nativo(archivo: Path) -> str:
+    """A PDF's own text as it is laid out (``pdftotext -layout``), page after page."""
+    import subprocess
+
+    try:
+        return subprocess.run(["pdftotext", "-layout", "-l", "60", str(archivo), "-"], capture_output=True, text=True,
+                              timeout=120).stdout
+    except Exception:
+        return ""
 VOCABULARIO = Path("data/vocabulario_materias.txt")
 SIN_TEXTO = 100   # characters a document's first pages have when it is only images
 
@@ -50,7 +62,7 @@ def _vocabulario(client: Any) -> dict[str, str]:
     return ocr.vocabulario(nombres)
 
 
-def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
+def leer(client: Any, solo: set[str], nativos: bool = False) -> dict[str, dict[str, Any]]:
     conocidas = _vocabulario(client)
     escaneados: set[str] = set()
     texto_propio, leer_propio = pd._texto, pd._leer_documento
@@ -61,6 +73,13 @@ def leer(client: Any, solo: set[str]) -> dict[str, dict[str, Any]]:
 
     def leer_documento(archivo: Path, documento: str, carrera: str = "") -> list[tuple[str, int | None]]:
         if len(texto_propio(archivo).strip()) >= SIN_TEXTO:
+            if not nativos or leer_propio(archivo, documento, carrera):
+                return []   # (what the sites' own readers take, ``planes_documentos`` loads)
+            leido = ocr.plan_de_filas(_texto_nativo(archivo))
+            if leido:
+                escaneados.add(documento)
+            return leido
+        if nativos:
             return []
         escaneados.add(documento)
         return ocr.plan_escaneado(ocr.texto_del_plan(archivo), conocidas)
@@ -77,15 +96,17 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Cargar los planes publicados como documento escaneado")
     parser.add_argument("--apply", action="store_true", help=f"Escribir lo que dejó la vista previa en {HALLADOS}")
     parser.add_argument("universidades", nargs="*", help="Nombres cortos; todas si se omite")
+    parser.add_argument("--nativos", action="store_true",
+                        help="los PDF con texto que ningún lector del sitio lee, por vocabulario (no los escaneados)")
     args = parser.parse_args()
 
     from rumbo_scraper.database.supabase import get_supabase_client
     client = get_supabase_client()
     if args.apply:
-        planes = json.loads(hallados_de(args.universidades).read_text())
+        planes = json.loads(hallados_de(args.universidades, args.nativos).read_text())
     else:
-        planes = leer(client, set(args.universidades))
-        hallados_de(args.universidades).write_text(json.dumps(planes, ensure_ascii=False, indent=1) + "\n")
+        planes = leer(client, set(args.universidades), args.nativos)
+        hallados_de(args.universidades, args.nativos).write_text(json.dumps(planes, ensure_ascii=False, indent=1) + "\n")
 
     filas = []
     for plan in planes.values():
