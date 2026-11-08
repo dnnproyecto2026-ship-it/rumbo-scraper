@@ -51,6 +51,7 @@ TEXTO:
 
 
 TAREAS = Path("data/planes_ia_tareas.csv")
+DESCUBIERTAS = Path("data/planes_ia_tareas_descubiertas.csv")
 VEREDICTOS = Path("data/planes_ia_veredictos.csv")
 
 
@@ -214,13 +215,18 @@ def main() -> None:
     intentadas = set()
     if VEREDICTOS.exists():
         with VEREDICTOS.open(encoding="utf-8-sig") as archivo:
-            intentadas = {(f[0], f[1]) for f in csv.reader(archivo, delimiter=";") if len(f) > 1}
-    with TAREAS.open(encoding="utf-8-sig") as archivo:
+            intentadas = {(f[0], f[1], f[2]) for f in csv.reader(archivo, delimiter=";") if len(f) > 2}
+    filas_de_tareas = []
+    for ruta in (DESCUBIERTAS, TAREAS):   # (the links found in the site first: the survey's own were the ones that did not give the plan)
+        if ruta.exists():
+            with ruta.open(encoding="utf-8-sig") as archivo:
+                filas_de_tareas += list(csv.DictReader(archivo, delimiter=";"))
+    if True:
         tareas = [{**t, "duracion": float(t["duracion"]) if t["duracion"] else None, "sitio": universidades[t["universidad"]]["sitio_web"]}
-                  for t in csv.DictReader(archivo, delimiter=";")
+                  for t in filas_de_tareas
                   if (not args.siglas or t["universidad"] in set(args.siglas)) and t["carrera_id"] not in con_materias
                   and t["universidad"] in universidades
-                  and (t["universidad"], t["carrera"]) not in intentadas][args.desde:args.desde + args.limite]
+                  and (t["universidad"], t["carrera"], t["link"]) not in intentadas][args.desde:args.desde + args.limite]
     permitidas = cuota_de_hoy(args.diario)
     if len(tareas) > permitidas:
         print(f"tope diario: {permitidas} carreras más hoy (de {len(tareas)})", flush=True)

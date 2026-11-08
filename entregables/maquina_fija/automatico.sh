@@ -15,6 +15,11 @@ echo "=== $(date '+%F %H:%M') planes escaneados (OCR)"
 .venv/bin/python -m rumbo_scraper.database.lectores_en_paralelo --escaneados --paralelo 2 --apply
 # What no reader could read: Haiku proposes the subjects (a cap of careers a day keeps the credits), and a plan is
 # taken only if every name is written in the document (planes_manuales checks it).
+# First where each pending career's plan is, found in its university's own site (media library and sitemap), with code only.
+if [ -s data/planes_ia_tareas.csv ]; then
+  echo "=== $(date '+%F %H:%M') búsqueda de documentos en los sitios"
+  .venv/bin/python -m rumbo_scraper.database.descubrir_enlaces
+fi
 if command -v claude >/dev/null 2>&1 && [ -s data/planes_ia_tareas.csv ]; then
   echo "=== $(date '+%F %H:%M') respaldo con Haiku (tope diario)"
   .venv/bin/python -m rumbo_scraper.database.planes_ia --limite 40 --paralelo 4 \
