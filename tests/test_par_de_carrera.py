@@ -1,0 +1,27 @@
+import unittest
+
+from rumbo_scraper.database.par_de_carrera import par_en_catalogo
+
+
+class ParDeCarrera(unittest.TestCase):
+    def test_los_casos_reales_que_se_perdian(self):
+        for nombre, catalogo in [("Licenciatura en Ciencia Política", "Ciencia Política"),
+                                 ("Tecnicatura en Gestión de PyMEs", "Tecnicatura en Gestión de Pymes"),
+                                 ("Profesorado Universitario de Educación Inicial", "Profesorado Universitario en Educación Inicial"),
+                                 ("Licenciatura en Lengua y Literatura Inglesa", "Licenciatura en Lengua y Literatura Inglesas"),
+                                 ("Traductorado Público de Inglés", "Traductorado Público en Inglés"),
+                                 ("Tecnicatura Universitaria en Producción Agropecuaria", "Tecnicatura Superior Universitaria en Producción Agropecuaria"),
+                                 ("Diseño y Estéticas de la Moda", "Diseño y Estéticas de la Moda (Diseño de Moda y Producción)")]:
+            self.assertEqual(par_en_catalogo(nombre, [catalogo, "Otra Carrera"]), catalogo)
+
+    def test_titulos_distintos_nunca_son_la_misma_carrera(self):
+        self.assertIsNone(par_en_catalogo("Tecnicatura en Turismo", ["Licenciatura en Turismo"]))
+        self.assertIsNone(par_en_catalogo("Profesorado de Historia", ["Licenciatura en Historia"]))
+
+    def test_con_dos_posibles_no_elige_salvo_que_uno_tenga_el_mismo_titulo(self):
+        self.assertIsNone(par_en_catalogo("Licenciatura en Diseño", ["Diseño", "Diseño (Sede Centro)"]))
+        self.assertEqual(par_en_catalogo("Licenciatura en Diseño", ["Diseño", "Licenciatura en Diseño Web", "Licenciatura de Diseño"]), "Licenciatura de Diseño")
+
+    def test_palabras_de_mas_no_son_la_misma_carrera(self):
+        self.assertIsNone(par_en_catalogo("Licenciatura en Gestión de Tecnología de la Información", ["Licenciatura en Gestión de la Tecnología"]))
+        self.assertIsNone(par_en_catalogo("Tecnicatura universitaria en Sistemas Digitales", ["Tecnicatura Universitaria en Agroalimentos"]))
