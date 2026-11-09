@@ -12,9 +12,10 @@ class Tablero(unittest.TestCase):
                  {"catalogo": "terciarios", "clave": "Salta", "nombre": "", "universidad_id": "b",
                   "url": "", "con_plan": False, "con_titulo": False, "con_duracion": False}]
         docs = {d["path"]: d["data"] for d in documentos(filas, {"https://unr/y": "pdf_escaneado"})}
-        unr = docs["filas/universidades-unr"]
+        filas_de = {c: {f["clave"]: f for f in docs[f"catalogos/{c}"]["filas"]} for c in ("universidades", "terciarios")}
+        unr = filas_de["universidades"]["UNR"]
         self.assertEqual((unr["ofertas"], unr["con_plan"], unr["con_duracion"]), (2, 1, 1))
         self.assertEqual(unr["motivos"], {"pdf_escaneado": 1})
-        self.assertEqual(docs["filas/terciarios-salta"]["motivos"], {"sin_pagina": 1})
+        self.assertEqual(filas_de["terciarios"]["Salta"]["motivos"], {"sin_pagina": 1})
         self.assertEqual(docs["catalogos/universidades"]["ofertas"], 2)
         self.assertEqual(docs["catalogos/cursos"]["ofertas"], 0)

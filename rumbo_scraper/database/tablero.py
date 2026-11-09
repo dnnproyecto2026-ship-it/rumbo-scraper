@@ -6,14 +6,13 @@ Every catalogue Rumbo publishes, each with what its offers have (a plan, a degre
 missing where the survey knows: universities and university institutes by institution, tertiary institutes by
 province (1,600 institutes are too many rows to read), postgraduates by university. Courses are listed with no rows:
 production has no such level yet. The result goes to ``data/tablero.json`` as the documents the board reads
-(``catalogos/<catalogo>`` and ``filas/<id>``), ready for a batch write.
+(``catalogos/<catalogo>``, each with its rows), ready for one batch write.
 """
 
 from __future__ import annotations
 
 import csv
 import json
-import re
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
@@ -70,21 +69,21 @@ def documentos(filas: list[dict], motivos: dict[str, str]) -> list[dict]:
     ahora = datetime.now(timezone.utc).isoformat(timespec="seconds")
     salida = []
     totales: dict[str, Counter] = defaultdict(Counter)
+    filas_de: dict[str, list[dict]] = defaultdict(list)
     for (catalogo, clave), g in sorted(grupos.items()):
         g["instituciones"] = len(instituciones[(catalogo, clave)])
         g["motivos"] = dict(g["motivos"])
         for campo in ("ofertas", "con_plan", "con_titulo", "con_duracion", "instituciones"):
             totales[catalogo][campo] += g[campo]
         totales[catalogo].update({f"motivo:{k}": n for k, n in g["motivos"].items()})
-        ident = re.sub(r"[^a-z0-9]+", "-", f"{catalogo}-{clave}".lower()).strip("-")
-        salida.append({"op": "set", "path": f"filas/{ident}", "data": g})
+        filas_de[catalogo].append({k: v for k, v in g.items() if k != "catalogo"})
     for catalogo, (titulo, descripcion, unidad) in CATALOGOS.items():
         t = totales.get(catalogo, Counter())
         salida.append({"op": "set", "path": f"catalogos/{catalogo}", "data": {
             "catalogo": catalogo, "titulo": titulo, "descripcion": descripcion, "unidad": unidad,
             "orden": list(CATALOGOS).index(catalogo), "actualizado": ahora,
             **{c: t[c] for c in ("ofertas", "con_plan", "con_titulo", "con_duracion", "instituciones")},
-            "motivos": {k.split(":", 1)[1]: n for k, n in t.items() if k.startswith("motivo:")}}})
+            "motivos": {k.split(":", 1)[1]: n for k, n in t.items() if k.startswith("motivo:")}, "filas": filas_de.get(catalogo, [])}})
     return salida
 
 
