@@ -234,18 +234,30 @@ def main() -> None:
         tareas = tareas[:permitidas]
     print(f"{len(tareas)} carreras con documento para leer", flush=True)
 
-    fuentes: dict[str, Any] = {}
+    # The documents are fetched site by site at the same time (a site is asked one at a time, politely): a slow site
+    # does not hold the others.
+    por_sitio: dict[str, list[dict[str, Any]]] = {}
+    for t in tareas:
+        por_sitio.setdefault(t["sitio"], []).append(t)
+
+    def traer(grupo: tuple[str, list[dict[str, Any]]]) -> list[tuple[dict[str, Any], str]]:
+        sitio, lista = grupo
+        fuente = Fuentes(sitio)
+        try:
+            return [(t, texto_original(fuente, t["link"])) for t in lista]
+        finally:
+            fuente.close()
+
     legibles = []
     sin_texto: list[dict[str, Any]] = []
-    for t in tareas:
-        texto = texto_original(fuentes.setdefault(t["sitio"], Fuentes(t["sitio"])), t["link"])
-        if len(texto) > 800:
-            legibles.append({**t, "texto": texto})
-        else:
-            sin_texto.append(t)
-            print(f"  sin texto: {t['universidad']} {t['carrera'][:50]}", flush=True)
-    for f in fuentes.values():
-        f.close()
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for resultados in pool.map(traer, por_sitio.items()):
+            for t, texto in resultados:
+                if len(texto) > 800:
+                    legibles.append({**t, "texto": texto})
+                else:
+                    sin_texto.append(t)
+                    print(f"  sin texto: {t['universidad']} {t['carrera'][:50]}", flush=True)
 
     with ThreadPoolExecutor(max_workers=args.paralelo) as pool:
         respuestas = list(pool.map(_preguntar, legibles))
