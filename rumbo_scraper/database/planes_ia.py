@@ -27,7 +27,7 @@ SONDEO = Path("entregables/avance/sondeo_universidades.csv")
 SALIDA = Path("data/planes_ia.csv")
 CUOTA = Path("data/planes_ia_cuota.json")
 MODELO = "haiku"      # extracting a plan's subjects from its text is a small task: the cheapest model does it
-DIARIO = 120          # careers asked per day at most, so the credits do not run out
+DIARIO = 360          # careers asked per day at most, so the credits do not run out (it was 120 before the discovered links made it worth more)
 CAMPOS = ["universidad", "carrera", "duracion_anios", "donde_buscar", "pista", "link_del_plan_usado",
           "materias (una por renglón: año | nombre)", "cargado_por", "revisado_por", "notas", "nombre_universidad",
           "carrera_id"]

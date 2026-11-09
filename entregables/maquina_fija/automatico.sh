@@ -22,7 +22,7 @@ if [ -s data/planes_ia_tareas.csv ]; then
 fi
 if command -v claude >/dev/null 2>&1 && [ -s data/planes_ia_tareas.csv ]; then
   echo "=== $(date '+%F %H:%M') respaldo con Haiku (tope diario)"
-  .venv/bin/python -m rumbo_scraper.database.planes_ia --limite 40 --paralelo 4 \
+  .venv/bin/python -m rumbo_scraper.database.planes_ia --limite 90 --paralelo 8 \
     && .venv/bin/python -m rumbo_scraper.database.planes_manuales data/planes_ia.csv --apply
 fi
 echo "=== $(date '+%F %H:%M') fin"
