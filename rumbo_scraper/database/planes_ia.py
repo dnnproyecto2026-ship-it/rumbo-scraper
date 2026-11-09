@@ -19,6 +19,8 @@ import csv
 import json
 import re
 import subprocess
+import tempfile
+import threading
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any
@@ -26,6 +28,7 @@ from typing import Any
 SONDEO = Path("entregables/avance/sondeo_universidades.csv")
 SALIDA = Path("data/planes_ia.csv")
 CUOTA = Path("data/planes_ia_cuota.json")
+PAUSA = 1.5
 MODELO = "haiku"      # extracting a plan's subjects from its text is a small task: the cheapest model does it
 DIARIO = 360          # careers asked per day at most, so the credits do not run out (it was 120 before the discovered links made it worth more)
 CAMPOS = ["universidad", "carrera", "duracion_anios", "donde_buscar", "pista", "link_del_plan_usado",
@@ -109,25 +112,58 @@ def preparar(siglas: list[str]) -> None:
     print(f"{len(filas)} carreras de {len(set(f['universidad'] for f in filas))} universidades -> {TAREAS}")
 
 
-def texto_original(fuente: Any, link: str) -> str:
-    """The document's text with its case and accents. ``Fuentes.leer`` gives the plain text the verifier compares
-    with (lower case, no accents), and an AI that copies names from it writes them that way: the page's HTML or
-    the PDF's own text is what it reads. A document known only by its plain text (a picture) gives nothing."""
+def texto_original(cliente: Any, link: str) -> str:
+    """The document's text with its case and accents, read once: a page's text, or a PDF's own (``pdftotext``). A
+    scanned PDF gives next to nothing: reading it is ``planes_escaneados``'s work, not worth a session's."""
     from rumbo_scraper import verificacion as v
-    from rumbo_scraper.database.verificar_catalogo import _texto_del_pdf
 
-    leido = fuente.leer(link)
-    if not leido["ok"]:
-        return ""
-    if leido.get("html"):
-        return v.texto_de_html(leido["html"])
     try:
-        respuesta = fuente.visitante.client.get(link)
+        respuesta = cliente.get(link)
     except Exception:
         return ""
-    if respuesta.status_code == 200 and (respuesta.content[:5] == b"%PDF-" or link.lower().split("?")[0].endswith(".pdf")):
-        return _texto_del_pdf(respuesta.content)
+    if respuesta.status_code != 200:
+        return ""
+    if respuesta.content[:5] == b"%PDF-":
+        with tempfile.NamedTemporaryFile(suffix=".pdf") as archivo:
+            archivo.write(respuesta.content)
+            archivo.flush()
+            try:
+                return subprocess.run(["pdftotext", "-layout", "-l", "60", archivo.name, "-"], capture_output=True,
+                                      text=True, errors="replace", timeout=120).stdout
+            except Exception:
+                return ""
+    return v.texto_de_html(respuesta.text)
+
+
+def vale_la_pena(texto: str, carrera: str) -> str:
+    """Why a document is not worth a session ("" when it is): it does not name the career, or nothing in it reads
+    like a plan. Menus and other careers' pages were more than half of what the sessions were asked."""
+    from rumbo_scraper.database.descubrir_enlaces import _plano, palabras_de
+
+    plano = _plano(texto)
+    palabras = palabras_de(carrera)
+    if palabras and sum(p in plano for p in palabras) < max(1, round(len(palabras) * 0.75)):
+        return "descartado sin IA: el documento no nombra la carrera"
+    if len(re.findall(r"\b(?:ano|anos|cuatrimestre|semestre|asignaturas?|materias?|plan de estudios?)\b", plano)) < 3:
+        return "descartado sin IA: no parece un plan"
     return ""
+
+
+_MARCA_DEL_PLAN = re.compile(r"(?i)plan de estudios?|estructura curricular|primer\s+a[ñn]o|1\s*[°ºer]*\s*a[ñn]o|primer\s+cuatrimestre")
+
+
+def recortar(texto: str, maximo: int = MAXIMO_DE_TEXTO) -> str:
+    """A long document from where its plan starts: a resolution's plan is often past what a session is sent."""
+    if len(texto) <= maximo:
+        return texto
+    marca = _MARCA_DEL_PLAN.search(texto)
+    desde = max(0, marca.start() - 500) if marca else 0
+    # (A resolution names its plan first in its articles: the plan is at the last mention that still leaves room.)
+    for otra in _MARCA_DEL_PLAN.finditer(texto):
+        if otra.start() > len(texto) - maximo:
+            break
+        desde = max(0, otra.start() - 500) if re.match(r"(?i)primer|1", otra.group(0)) else desde
+    return texto[desde:desde + maximo]
 
 
 def cuota_de_hoy(diario: int = DIARIO, ruta: Path = CUOTA) -> int:
@@ -182,17 +218,52 @@ def a_renglones(materias: list[tuple[str, int | None]]) -> str:
     return "\n".join(f"{a} | {n}" if a else n for n, a in materias)
 
 
-def _preguntar(tarea: dict[str, Any]) -> dict[str, Any]:
-    texto = tarea["texto"][:MAXIMO_DE_TEXTO]
-    prompt = INSTRUCCIONES.format(carrera=tarea["carrera"], texto=texto,
-                                  duracion=f"{tarea['duracion']} años" if tarea["duracion"] else "duración no indicada")
+# The session asks for nothing but the answer: no tools, no settings, no skills, no project around it. A plain
+# ``claude -p`` in the repository sent some 48,000 tokens of context with each question; this sends about 560.
+COMANDO = ["claude", "-p", "--model", MODELO, "--output-format", "json", "--tools", "", "--no-session-persistence",
+           "--system-prompt", "Respondés solo con el JSON que se te pide.", "--setting-sources", "",
+           "--strict-mcp-config", "--disable-slash-commands"]
+_SIN_CUOTA = threading.Event()
+
+
+def _sin_invalidos(texto: str) -> str:
+    """The text without what cannot be sent: a PDF's text can carry lone surrogates, which no encoding writes."""
+    return texto.encode("utf-8", "ignore").decode("utf-8")
+
+
+def leer_sobre(salida: str) -> tuple[str, str]:
+    """(the session's answer, why there is none). The reason is empty when there is an answer."""
     try:
-        salida = subprocess.run(["claude", "-p", "--model", MODELO], input=prompt, capture_output=True, text=True, encoding="utf-8",
-                                timeout=420).stdout
+        sobre = json.loads(salida)
+    except ValueError:
+        return "", "la sesión no devolvió JSON"
+    resultado = str(sobre.get("result") or "")
+    if sobre.get("is_error") or not resultado:
+        return "", resultado[:120] or "la sesión falló"
+    return resultado, ""
+
+
+def _preguntar(tarea: dict[str, Any]) -> dict[str, Any]:
+    """The answer about one career. ``transitorio`` marks a failure of the session, not a verdict on the document:
+    it is not recorded, and the career is asked again in a later run."""
+    if _SIN_CUOTA.is_set():
+        return {**tarea, "materias": [], "motivo": "sin cuota", "transitorio": True, "preguntada": False}
+    prompt = _sin_invalidos(INSTRUCCIONES.format(
+        carrera=tarea["carrera"], texto=recortar(tarea["texto"]),
+        duracion=f"{tarea['duracion']} años" if tarea["duracion"] else "duración no indicada"))
+    try:
+        with tempfile.TemporaryDirectory() as carpeta:   # (nothing of the repository around the session)
+            salida = subprocess.run(COMANDO, input=prompt, capture_output=True, text=True, encoding="utf-8",
+                                    errors="replace", timeout=420, cwd=carpeta).stdout
     except Exception as error:
-        return {**tarea, "materias": [], "motivo": f"falló la sesión: {type(error).__name__}"}
-    materias, motivo = respuesta_a_materias(salida)
-    return {**tarea, "materias": materias, "motivo": motivo}
+        return {**tarea, "materias": [], "motivo": f"falló la sesión: {type(error).__name__}", "transitorio": True, "preguntada": True}
+    respuesta, falla = leer_sobre(salida)
+    if falla:
+        if re.search(r"(?i)limit|quota|credit|not logged", falla):
+            _SIN_CUOTA.set()
+        return {**tarea, "materias": [], "motivo": falla, "transitorio": True, "preguntada": True}
+    materias, motivo = respuesta_a_materias(respuesta)
+    return {**tarea, "materias": materias, "motivo": motivo, "transitorio": False, "preguntada": True}
 
 
 def main() -> None:
@@ -227,10 +298,14 @@ def main() -> None:
                   for t in filas_de_tareas
                   if (not args.siglas or t["universidad"] in set(args.siglas)) and t["carrera_id"] not in con_materias
                   and t["universidad"] in universidades and t["link"]
-                  and (t["universidad"], t["carrera"], t["link"]) not in intentadas][args.desde:args.desde + args.limite]
-    permitidas = cuota_de_hoy(args.diario)
+                  and (t["universidad"], t["carrera"], t["link"]) not in intentadas]
+    # One link per career in a run, the likeliest (the discovered ones come first, in their order): the next is asked
+    # only if this one gives nothing.
+    vistas: set[str] = set()
+    tareas = [t for t in tareas if not (t["carrera_id"] in vistas or vistas.add(t["carrera_id"]))]
+    permitidas = min(cuota_de_hoy(args.diario), args.limite)
     if len(tareas) > permitidas:
-        print(f"tope diario: {permitidas} carreras más hoy (de {len(tareas)})", flush=True)
+        print(f"{permitidas} carreras en esta corrida (de {len(tareas)} pendientes)", flush=True)
         tareas = tareas[:permitidas]
     print(f"{len(tareas)} carreras con documento para leer", flush=True)
 
@@ -241,35 +316,44 @@ def main() -> None:
         por_sitio.setdefault(t["sitio"], []).append(t)
 
     def traer(grupo: tuple[str, list[dict[str, Any]]]) -> list[tuple[dict[str, Any], str]]:
-        sitio, lista = grupo
-        fuente = Fuentes(sitio)
-        try:
-            return [(t, texto_original(fuente, t["link"])) for t in lista]
-        finally:
-            fuente.close()
+        import time
+
+        from rumbo_scraper.spiders.visitante import Visitante
+
+        with Visitante(timeout=30) as visitante:
+            leidos = []
+            for t in grupo[1]:
+                leidos.append((t, texto_original(visitante.client, t["link"])))
+                time.sleep(PAUSA)
+            return leidos
 
     legibles = []
-    sin_texto: list[dict[str, Any]] = []
+    descartadas: list[dict[str, Any]] = []
     with ThreadPoolExecutor(max_workers=8) as pool:
         for resultados in pool.map(traer, por_sitio.items()):
             for t, texto in resultados:
-                if len(texto) > 800:
-                    legibles.append({**t, "texto": texto})
+                motivo = "sin texto legible (imagen, caída o muy corto)" if len(texto) <= 800 else vale_la_pena(texto, t["carrera"])
+                if motivo:
+                    descartadas.append({**t, "motivo": motivo})
                 else:
-                    sin_texto.append(t)
-                    print(f"  sin texto: {t['universidad']} {t['carrera'][:50]}", flush=True)
+                    legibles.append({**t, "texto": texto})
+    print(f"{len(legibles)} para preguntar, {len(descartadas)} descartadas sin gastar una sesión", flush=True)
 
     with ThreadPoolExecutor(max_workers=args.paralelo) as pool:
         respuestas = list(pool.map(_preguntar, legibles))
-    gastar_cuota(len(legibles))
+    gastar_cuota(sum(1 for r in respuestas if r["preguntada"]))
+    transitorias = [r for r in respuestas if r["transitorio"]]
+    if transitorias:
+        print(f"{len(transitorias)} sin respuesta de la sesión (se preguntan otra vez): {transitorias[0]['motivo']}", flush=True)
+    respuestas = [r for r in respuestas if not r["transitorio"]]
 
     SALIDA.parent.mkdir(parents=True, exist_ok=True)
     with VEREDICTOS.open("a", newline="", encoding="utf-8-sig") as archivo:
         veredictos = csv.writer(archivo, delimiter=";")
         for r in respuestas:
             veredictos.writerow([r["universidad"], r["carrera"], r["link"], len(r["materias"]), r["motivo"]])
-        for t in sin_texto:
-            veredictos.writerow([t["universidad"], t["carrera"], t["link"], 0, "sin texto legible (imagen, caída o muy corto)"])
+        for t in descartadas:
+            veredictos.writerow([t["universidad"], t["carrera"], t["link"], 0, t["motivo"]])
     with SALIDA.open("w", newline="", encoding="utf-8-sig") as archivo:
         escritor = csv.DictWriter(archivo, fieldnames=CAMPOS, delimiter=";")
         escritor.writeheader()

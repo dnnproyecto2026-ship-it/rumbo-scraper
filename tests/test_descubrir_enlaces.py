@@ -22,3 +22,10 @@ class DescubrirEnlaces(unittest.TestCase):
 
     def test_sin_repetidas(self):
         self.assertEqual(mejores(["https://u/x/medicina", "https://u/x/medicina"], "Medicina"), ["https://u/x/medicina"])
+
+
+class OtroTitulo(unittest.TestCase):
+    def test_el_documento_de_otro_titulo_va_ultimo(self):
+        dire = ["https://u.edu.ar/uploads/plan-licenciatura-turismo.pdf", "https://u.edu.ar/uploads/plan-tecnicatura-turismo.pdf"]
+        self.assertEqual(mejores(dire, "Tecnicatura en Turismo")[0], dire[1])
+        self.assertEqual(mejores(dire, "Licenciatura en Turismo")[0], dire[0])

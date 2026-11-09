@@ -51,11 +51,23 @@ def nombra(direccion: str, carrera: str) -> bool:
     return all(p in texto for p in palabras)
 
 
-def puntaje(direccion: str) -> tuple:
-    """The likeliest first: a PDF over a page, one called a plan, the newest (the year in its path)."""
+_TITULOS = {"licenciatura": r"lic(?:enciatura|enciado)?", "tecnicatura": r"tec(?:nicatura|nico)?", "profesorado": r"prof(?:esorado)?"}
+
+
+def otro_titulo(direccion: str, carrera: str) -> bool:
+    """Whether an address names a degree other than the career's: "Licenciatura en Turismo" for a Tecnicatura en Turismo.
+    The words that tell careers apart leave the degree out, and such documents were the commonest wrong one."""
+    texto, nombre = _plano(unquote(urlparse(direccion).path)), _plano(carrera)
+    propio = next((t for t in _TITULOS if t in nombre), None)
+    return any(t != propio and re.search(rf"\b{patron}\b", texto) for t, patron in _TITULOS.items())
+
+
+def puntaje(direccion: str, carrera: str = "") -> tuple:
+    """The likeliest first: not another degree's, a PDF over a page, one called a plan, the newest (the year in its path)."""
     ruta = unquote(urlparse(direccion).path).lower()
     anios = [int(a) for a in re.findall(r"(?<!\d)(20[12]\d)(?!\d)", ruta)]
-    return (ruta.split("?")[0].endswith(".pdf"), bool(re.search(r"plan|curricul|malla", ruta)), max(anios, default=0))
+    return (not otro_titulo(direccion, carrera), ruta.split("?")[0].endswith(".pdf"), bool(re.search(r"plan|curricul|malla", ruta)),
+            max(anios, default=0))
 
 
 def mejores(candidatas: list[str], carrera: str, cuantas: int = POR_CARRERA) -> list[str]:
@@ -65,7 +77,7 @@ def mejores(candidatas: list[str], carrera: str, cuantas: int = POR_CARRERA) -> 
         if c not in vistas and nombra(c, carrera):
             vistas.add(c)
             utiles.append(c)
-    return sorted(utiles, key=puntaje, reverse=True)[:cuantas]
+    return sorted(utiles, key=lambda d: puntaje(d, carrera), reverse=True)[:cuantas]
 
 
 class Sitio:

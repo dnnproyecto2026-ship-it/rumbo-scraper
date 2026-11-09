@@ -46,3 +46,34 @@ class CuotaDiaria(unittest.TestCase):
             self.assertEqual(planes_ia.cuota_de_hoy(100, ruta), 45)
             ruta.write_text(json.dumps({"fecha": str(date.today() - timedelta(days=1)), "usadas": 99}))
             self.assertEqual(planes_ia.cuota_de_hoy(100, ruta), 100)
+
+
+class LecturaOptimizada(unittest.TestCase):
+    def test_el_sobre_de_la_sesion(self):
+        from rumbo_scraper.database.planes_ia import leer_sobre
+
+        self.assertEqual(leer_sobre('{"result": "{\\"ok\\": 1}", "is_error": false}'), ('{"ok": 1}', ""))
+        self.assertEqual(leer_sobre('{"result": "Not logged in", "is_error": true}'), ("", "Not logged in"))
+        self.assertEqual(leer_sobre("no json")[1], "la sesión no devolvió JSON")
+
+    def test_los_caracteres_invalidos_no_rompen_el_envio(self):
+        from rumbo_scraper.database.planes_ia import _sin_invalidos
+
+        _sin_invalidos("Materia \ud83d rara").encode("utf-8")
+
+    def test_descarta_sin_gastar_lo_que_no_nombra_la_carrera_o_no_es_un_plan(self):
+        from rumbo_scraper.database.planes_ia import vale_la_pena
+
+        plan = "Licenciatura en Enfermería. Plan de estudios. Primer año: Anatomía. Segundo año: Fisiología. Asignaturas."
+        self.assertEqual(vale_la_pena(plan, "Licenciatura en Enfermería"), "")
+        self.assertIn("no nombra", vale_la_pena(plan, "Licenciatura en Geología"))
+        self.assertIn("no parece", vale_la_pena("Enfermería: contacto, teléfono y novedades", "Licenciatura en Enfermería"))
+
+    def test_recorta_desde_donde_empieza_el_plan(self):
+        from rumbo_scraper.database.planes_ia import recortar
+
+        texto = "x" * 1000 + " Primer año Anatomía " + "y" * 1000
+        self.assertEqual(recortar(texto, 5000), texto)
+        corto = recortar("z" * 3000 + " Primer año Anatomía " + "y" * 3000, 1500)
+        self.assertIn("Primer año Anatomía", corto)
+        self.assertLessEqual(len(corto), 1500)
