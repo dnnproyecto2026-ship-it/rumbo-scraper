@@ -40,6 +40,20 @@ _NO_ES_MATERIA = re.compile(r"(?i)descarg|^director|cuotas?\b|^otros? requisitos
                             r"|^conoc[ée]\b|^ejes? centrales$")
 
 
+_DE_MENU = re.compile(r"(?i)^(ingreso|ingresantes|graduados|egresados|publicaciones|novedades|noticias|contacto|inicio|autoridades|institucional|"
+                      r"extensi[oó]n|biblioteca|alumnos|estudiantes|docentes|inscripci[oó]n|requisitos|preguntas frecuentes|campus virtual|"
+                      r"especializaci[oó]n|maestr[ií]a|doctorado|posgrados?)$")
+_CORTADO = re.compile(r"(?i)\b(de|del|la|las|los|el|en|y|e|con|para|a|al|por)$")
+
+
+def parece_un_menu(materias: list[str]) -> bool:
+    """A site's menu read as a plan ("Ingreso; Graduados; Publicaciones; Durante la"): every word of it is on the page, so
+    the verifier cannot tell. Two menu items, or one with few subjects, or a fifth of the names cut short."""
+    menu = sum(bool(_DE_MENU.match(m.strip())) for m in materias)
+    cortados = sum(bool(_CORTADO.search(m.strip())) for m in materias)
+    return menu >= 2 or (menu == 1 and len(materias) <= 6) or cortados * 5 > len(materias)
+
+
 def leer(client: Any, solo: set[str] = frozenset(), documentos: bool = False) -> list[dict[str, Any]]:
     from rumbo_scraper.database.supabase import select_all
 
@@ -87,10 +101,11 @@ def leer(client: Any, solo: set[str] = frozenset(), documentos: bool = False) ->
                             fuente = documento
                             break
                 # "3.Gestión Medioambiental", "1-Teoría...", "\"Inglés\"": a number, quotes.
-                materias = [re.sub(r'^\d{1,2}\s*[.\-)]\s*|^["“]|["”]$', "", m).strip() for m in materias]
+                # ("01 Introducción a la Bioética": a number with no mark, UNC's.)
+                materias = [re.sub(r'^\d{1,2}\s*[.\-)]\s*|^\d{2}\s+(?=[A-ZÁÉÍÓÚ])|^["“]|["”]$', "", m).strip() for m in materias]
                 materias = [m for m in materias if not _NO_ES_MATERIA.search(m)]
                 # A plan of three lines is a fragment, not the programme's plan.
-                if len(materias) < 4:
+                if len(materias) < 4 or parece_un_menu(materias):
                     materias = []
                 if materias:
                     u = corto.get(p["universidad_id"], "")

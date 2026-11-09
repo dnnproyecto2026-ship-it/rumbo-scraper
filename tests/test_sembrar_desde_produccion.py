@@ -20,3 +20,11 @@ class TipoDePosgrado(unittest.TestCase):
         self.assertEqual(tipo_de_posgrado("Especialización en Cirugía"), "Especialización")
         self.assertEqual(tipo_de_posgrado("Doctorado en Física"), "Doctorado")
         self.assertIsNone(tipo_de_posgrado("Programa de actualización"))
+
+
+class MenuComoPlan(unittest.TestCase):
+    def test_un_menu_no_es_un_plan(self):
+        from rumbo_scraper.database.planes_posgrados import parece_un_menu
+
+        self.assertTrue(parece_un_menu(["Ingreso", "Graduados", "Publicaciones", "Durante la", "Especialización"]))
+        self.assertFalse(parece_un_menu(["Documental Periodístico I", "Crónica Periodística", "Guión Documental", "Diseño de Sonido"]))
