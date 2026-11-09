@@ -13,7 +13,7 @@ while [ ! -f maquina_fija/PARAR ]; do
 
   if [ -f maquina_fija/SIN_CLAUDE ]; then
     bash entregables/maquina_fija/automatico.sh >> maquina_fija/automatico.log 2>&1
-    sleep 900
+    sleep 300
     continue
   fi
 

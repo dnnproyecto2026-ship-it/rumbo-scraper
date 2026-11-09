@@ -1,13 +1,9 @@
 #!/bin/bash
-# The automatic cycle: four lines of work at the same time, each with its own log. Universities (plan readers, OCR, the
+# The automatic cycle: four lines of work at the same time, all the time, each with its own log. Universities (plan readers, OCR, the
 # search of each site, and Haiku only for what no reader could read), tertiary institutes (their province's designs) and
-# postgraduates (degree, duration and plan from their own pages). At most once every six hours. It writes only the
+# postgraduates (degree, duration and plan from their own pages). Each line starts again as soon as it ends. It writes only the
 # scraper's base; production is loaded by the cycle on the person's Mac, after verifying.
 cd "$(dirname "$0")/../.." || exit 1
-ESTADO=maquina_fija/automatico_ultimo
-ahora=$(date +%s)
-if [ -f "$ESTADO" ] && [ $((ahora - $(cat "$ESTADO"))) -lt 21600 ]; then exit 0; fi
-echo "$ahora" > "$ESTADO"
 export PYTHONPATH=.
 export PATH="$HOME/.local/bin:$PATH"
 PY=.venv/bin/python
@@ -40,8 +36,10 @@ linea_cursos() {
   paso "proveedores de cursos, todos a la vez"; $PY -m rumbo_scraper.database.cursos_en_paralelo && date +%F > maquina_fija/cursos_ultimo
   paso "fin"
 }
-linea_universidades >> maquina_fija/linea_universidades.log 2>&1 &
-linea_cursos >> maquina_fija/linea_cursos.log 2>&1 &
-linea_terciarios >> maquina_fija/linea_terciarios.log 2>&1 &
-linea_posgrados >> maquina_fija/linea_posgrados.log 2>&1 &
-wait
+# Each line runs again as soon as it ends (the loop calls this every few minutes): a line still running is left alone,
+# and a slow one does not hold the others. What keeps a site from being read twice in a row is each reader's own rule.
+lanzar() {
+  local linea=$1
+  ( flock -n 9 || exit 0; "linea_$linea" >> "maquina_fija/linea_$linea.log" 2>&1 ) 9> "maquina_fija/linea_$linea.lock" &
+}
+for l in universidades terciarios posgrados cursos; do lanzar "$l"; done
