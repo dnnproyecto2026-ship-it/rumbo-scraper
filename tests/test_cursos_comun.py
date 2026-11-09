@@ -39,3 +39,17 @@ class Proveedores(unittest.TestCase):
     def test_una_pagina_sin_datos_no_es_un_curso(self):
         self.assertIsNone(ficha_dh("<h1>Nosotros</h1>", "https://www.digitalhouse.com/productos/x/y"))
         self.assertIsNone(ficha_henry("<h1>Blog</h1>", "https://www.soyhenry.com/x"))
+
+
+class Avisos(unittest.TestCase):
+    def test_un_aviso_es_una_linea_con_fecha_linea_que_y_por_que(self):
+        import tempfile
+        from pathlib import Path
+
+        from rumbo_scraper import avisos
+
+        with tempfile.TemporaryDirectory() as carpeta:
+            avisos.AVISOS = Path(carpeta) / "avisos.log"
+            avisos.avisar("lectores", "UNR", "no terminó a tiempo")
+            campos = avisos.AVISOS.read_text().strip().split("\t")
+            self.assertEqual(campos[1:], ["lectores", "UNR", "no terminó a tiempo"])

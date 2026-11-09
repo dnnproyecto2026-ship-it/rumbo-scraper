@@ -13,18 +13,24 @@ import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
+from rumbo_scraper.avisos import avisar
+
 LECTORES = {"coderhouse": "rumbo_scraper.spiders.cursos_coderhouse", "digitalhouse": "rumbo_scraper.spiders.cursos_digitalhouse",
             "henry": "rumbo_scraper.spiders.cursos_henry", "educacionit": "rumbo_scraper.spiders.cursos_educacionit"}
-LIMITE = 3600
+LIMITE = 1800
 
 
 def correr(proveedor: str) -> tuple[str, str]:
     try:
         hecho = subprocess.run([sys.executable, "-m", LECTORES[proveedor]], capture_output=True, text=True, timeout=LIMITE)
     except subprocess.TimeoutExpired:
+        avisar("cursos", proveedor, "no terminó a tiempo: se salteó y sigue mañana")
         return proveedor, "tiempo agotado"
     lineas = (hecho.stdout or hecho.stderr).strip().splitlines()
-    return proveedor, (lineas[-1] if lineas else "sin salida") if hecho.returncode == 0 else "falló: " + (lineas[-1] if lineas else "")
+    if hecho.returncode != 0:
+        avisar("cursos", proveedor, "falló: " + (lineas[-1] if lineas else "sin salida")[:160])
+        return proveedor, "falló: " + (lineas[-1] if lineas else "")
+    return proveedor, lineas[-1] if lineas else "sin salida"
 
 
 def main() -> None:

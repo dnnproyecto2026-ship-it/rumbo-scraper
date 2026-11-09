@@ -53,18 +53,23 @@ def con_pdf_con_texto() -> list[str]:
 def leer_una(sigla: str, aplicar: bool, escaneados: bool = False, nativos: bool = False) -> tuple[str, int, str]:
     """(university, plans found, what to say about it). A university that fails or takes too long is said so and
     the others go on."""
+    from rumbo_scraper.avisos import avisar
+
+    linea = "OCR" if escaneados else "texto de PDF" if nativos else "lectores"
     try:
         return _leer_una(sigla, aplicar, escaneados, nativos)
     except subprocess.TimeoutExpired:
+        avisar(linea, sigla, "no terminó a tiempo: se salteó y sigue en la próxima vuelta")
         return sigla, 0, "tiempo agotado (sigue en la próxima vuelta)"
     except Exception as error:
+        avisar(linea, sigla, f"falló: {type(error).__name__}")
         return sigla, 0, f"falló: {type(error).__name__}"
 
 
 def _leer_una(sigla: str, aplicar: bool, escaneados: bool, nativos: bool = False) -> tuple[str, int, str]:
     base = [sys.executable, "-m", MODULOS[escaneados or nativos]]
     extra = ["--nativos"] if nativos else []
-    limite = 4 * 3600 if escaneados or nativos else 3600
+    limite = 2 * 3600 if escaneados or nativos else 1800
     vista = subprocess.run(base + extra + [sigla], capture_output=True, text=True, timeout=limite)
     n = _planes_de(vista.stdout)
     if not n:

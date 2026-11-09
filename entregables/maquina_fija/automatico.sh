@@ -38,10 +38,19 @@ linea_cursos() {
 }
 # Each line runs again as soon as it ends (the loop calls this every few minutes): a line still running is left alone,
 # and a slow one does not hold the others. What keeps a site from being read twice in a row is each reader's own rule.
+# A whole line that runs longer than its limit is stopped and warned of (maquina_fija/avisos.log): something in it hangs.
+declare -A LIMITE=([universidades]=6h [terciarios]=3h [posgrados]=6h [cursos]=2h [vigilancia]=2h)
+avisar() { printf '%s\t%s\t%s\t%s\n' "$(date '+%F %H:%M')" "$1" "línea completa" "$2" >> maquina_fija/avisos.log; }
 lanzar() {
   local linea=$1
-  ( flock -n 9 || exit 0; "linea_$linea" >> "maquina_fija/linea_$linea.log" 2>&1 ) 9> "maquina_fija/linea_$linea.lock" &
+  ( flock -n 9 || exit 0
+    timeout --kill-after=120 "${LIMITE[$linea]}" bash "$0" __linea "$linea" >> "maquina_fija/linea_$linea.log" 2>&1
+    codigo=$?
+    [ "$codigo" -eq 124 ] || [ "$codigo" -eq 137 ] && avisar "$linea" "no terminó en ${LIMITE[$linea]}: se cortó y vuelve a empezar"
+  ) 9> "maquina_fija/linea_$linea.lock" &
 }
+# (Called as ``automatico.sh __linea NAME`` it runs that one line, so a limit can stop it.)
+if [ "${1:-}" = "__linea" ]; then "linea_$2"; exit; fi
 linea_vigilancia() {
   bash entregables/vps/vigilancia_sin_ia.sh
 }
