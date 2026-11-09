@@ -112,6 +112,26 @@ class Sitio:
         self._mapa = direcciones
         return direcciones
 
+    def biblioteca(self, paginas: int = 40) -> list[str]:
+        """Every PDF of a WordPress media library, read once a hundred at a time (a request per career became one
+        pass per site, matched here afterwards)."""
+        if getattr(self, "_biblioteca", None) is not None:
+            return self._biblioteca
+        direcciones: list[str] = []
+        for pagina in range(1, paginas + 1):
+            r = self._get(f"/wp-json/wp/v2/media?per_page=100&page={pagina}&mime_type=application/pdf&_fields=source_url")
+            if r is None or r.status_code != 200:
+                break
+            try:
+                lote = [m["source_url"] for m in r.json() if isinstance(m, dict) and m.get("source_url")]
+            except ValueError:
+                break
+            direcciones += lote
+            if len(lote) < 100:
+                break
+        self._biblioteca = direcciones
+        return direcciones
+
     def medios(self, carrera: str) -> list[str]:
         """The PDFs of a WordPress media library whose title or name has the career's words."""
         palabras = palabras_de(carrera)[:3]
@@ -130,7 +150,7 @@ def descubrir_de(sitio_web: str, carreras: list[str]) -> dict[str, list[str]]:
     sitio = Sitio(sitio_web)
     resultado = {}
     for carrera in carreras:
-        encontradas = mejores(sitio.medios(carrera) + sitio.mapa(), carrera)
+        encontradas = mejores(sitio.biblioteca() + sitio.mapa(), carrera)
         if encontradas:
             resultado[carrera] = encontradas
     return resultado
@@ -155,7 +175,7 @@ def main() -> None:
         return sigla, lista, descubrir_de(sitios[sigla], [t["carrera"] for t in lista])
 
     filas = []
-    with ThreadPoolExecutor(max_workers=6) as pool:
+    with ThreadPoolExecutor(max_workers=24) as pool:
         for sigla, lista, hallado in pool.map(trabajar, sorted(por_universidad.items())):
             n = 0
             for t in lista:
@@ -164,10 +184,15 @@ def main() -> None:
                         filas.append({**{c: t[c] for c in CAMPOS if c != "link"}, "link": link})
                         n += 1
             print(f"{sigla:10} {len(lista):3} carreras, {len(hallado)} con documentos o páginas que las nombran ({n} enlaces)", flush=True)
+    # A run of some universities keeps what an earlier run found for the others.
+    conservadas = []
+    if siglas and SALIDA.exists():
+        with SALIDA.open(encoding="utf-8-sig") as archivo:
+            conservadas = [f for f in csv.DictReader(archivo, delimiter=";") if f["universidad"] not in siglas]
     with SALIDA.open("w", newline="", encoding="utf-8-sig") as archivo:
         escritor = csv.DictWriter(archivo, fieldnames=CAMPOS, delimiter=";")
         escritor.writeheader()
-        escritor.writerows(filas)
+        escritor.writerows(conservadas + filas)
     print(f"{len(filas)} enlaces nuevos -> {SALIDA}")
 
 
