@@ -75,9 +75,9 @@ def preparar(siglas: list[str]) -> None:
         sondeo = {f["url"]: f for f in csv.DictReader(archivo, delimiter=";")}
     with psycopg.connect(url_de_la_base(), autocommit=True) as conexion:
         conexion.execute("set statement_timeout = 120000")
-        sql = """select u.nombre_corto, c.nombre, o.url_oficial from ofertas_publicadas op join ofertas o on o.id = op.oferta_id
+        sql = """select u.nombre_corto, c.nombre, coalesce(o.url_oficial, '') from ofertas_publicadas op join ofertas o on o.id = op.oferta_id
             join carreras c on c.id = o.carrera_id join universidades u on u.id = o.universidad_id
-            where c.nivel in ('grado', 'pregrado') and (u.nombre_corto = any(%s) or cardinality(%s::text[]) = 0) and coalesce(o.url_oficial, '') <> ''
+            where c.nivel in ('grado', 'pregrado') and (u.nombre_corto = any(%s) or cardinality(%s::text[]) = 0)
               and not exists (select 1 from planes_estudio pe join planes_materias pm on pm.plan_id = pe.id
                               where pe.oferta_id = o.id and pe.vigente)"""
         with conexion.cursor() as cursor:
@@ -93,9 +93,10 @@ def preparar(siglas: list[str]) -> None:
     hechas, filas = set(), []
     for sigla, carrera, url in sin_plan:
         fila = sondeo.get(url)
-        enlace = enlace_candidato(fila["motivo"], url, fila["enlace"]) if fila else None
+        # (An offer without a page, or whose page gives no plan, is still a task: the search of the site may find one.)
+        enlace = (enlace_candidato(fila["motivo"], url, fila["enlace"]) if fila else None) or ""
         base = por_nombre.get((sigla, _clave(carrera)))
-        if not enlace or not base or base["id"] in hechas:
+        if not base or base["id"] in hechas:
             continue
         hechas.add(base["id"])
         filas.append({"universidad": sigla, "nombre_universidad": sitios[sigla]["nombre_oficial"], "carrera": base["nombre_carrera"],
@@ -225,7 +226,7 @@ def main() -> None:
         tareas = [{**t, "duracion": float(t["duracion"]) if t["duracion"] else None, "sitio": universidades[t["universidad"]]["sitio_web"]}
                   for t in filas_de_tareas
                   if (not args.siglas or t["universidad"] in set(args.siglas)) and t["carrera_id"] not in con_materias
-                  and t["universidad"] in universidades
+                  and t["universidad"] in universidades and t["link"]
                   and (t["universidad"], t["carrera"], t["link"]) not in intentadas][args.desde:args.desde + args.limite]
     permitidas = cuota_de_hoy(args.diario)
     if len(tareas) > permitidas:
