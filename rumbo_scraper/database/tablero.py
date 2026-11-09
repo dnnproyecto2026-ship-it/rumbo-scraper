@@ -39,7 +39,7 @@ CATALOGOS = {
     "institutos_universitarios": ("Institutos universitarios", "Grado y pregrado de los institutos universitarios", "instituto"),
     "terciarios": ("Terciarios", "Institutos superiores no universitarios, por provincia", "provincia"),
     "posgrados": ("Posgrados", "Especializaciones, maestrías, doctorados y diplomaturas", "universidad"),
-    "cursos": ("Cursos", "Todavía no relevados: producción no tiene este nivel", ""),
+    "cursos": ("Cursos", "Plataformas de formación (Coderhouse, Digital House, EducaciónIT, Henry): relevados, todavía no en producción", "proveedor"),
 }
 
 
@@ -87,6 +87,26 @@ def documentos(filas: list[dict], motivos: dict[str, str]) -> list[dict]:
     return salida
 
 
+def documento_de_cursos(carpeta: Path = Path("data/cursos")) -> dict:
+    """The courses catalogue, from each provider's file: production has no such level yet. Its measures are its own
+    (a course has no plan of years): with a syllabus (none taken: each provider gives it behind a form), with a level,
+    with a duration."""
+    filas, tot = [], Counter()
+    for archivo in sorted(carpeta.glob("*.json")):
+        datos = json.loads(archivo.read_text())
+        cursos = datos.get("cursos") or []
+        fila = {"clave": datos["proveedor"], "nombre": datos.get("fuente") or "", "ofertas": len(cursos), "con_plan": 0,
+                "con_titulo": sum(1 for c in cursos if c.get("nivel")), "con_duracion": sum(1 for c in cursos if c.get("duracion_semanas")),
+                "instituciones": 1, "motivos": {"temario_tras_formulario": len(cursos)} if cursos else {}}
+        filas.append(fila)
+        tot.update({k: fila[k] for k in ("ofertas", "con_plan", "con_titulo", "con_duracion", "instituciones")})
+    titulo, descripcion, unidad = CATALOGOS["cursos"]
+    return {"catalogo": "cursos", "titulo": titulo, "descripcion": descripcion, "unidad": unidad, "orden": list(CATALOGOS).index("cursos"),
+            "actualizado": datetime.now(timezone.utc).isoformat(timespec="seconds"), **tot,
+            "motivos": {"temario_tras_formulario": tot["ofertas"]} if tot["ofertas"] else {}, "filas": filas,
+            "etiquetas": {"plan": "Con temario", "titulo": "Con nivel", "duracion": "Con duración"}}
+
+
 def main() -> None:
     import psycopg
     from psycopg.rows import dict_row
@@ -98,7 +118,8 @@ def main() -> None:
         filas = conexion.execute(POR_OFERTA).fetchall()
     for f in filas:
         f["universidad_id"] = str(f["universidad_id"])
-    salida = documentos(filas, motivos_por_pagina())
+    salida = [d for d in documentos(filas, motivos_por_pagina()) if d["path"] != "catalogos/cursos"]
+    salida.append({"op": "set", "path": "catalogos/cursos", "data": documento_de_cursos()})
     SALIDA.write_text(json.dumps(salida, ensure_ascii=False))
     print(f"{len(salida)} documentos -> {SALIDA}")
 
