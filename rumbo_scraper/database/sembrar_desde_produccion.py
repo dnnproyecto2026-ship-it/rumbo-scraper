@@ -52,7 +52,9 @@ order by o.universidad_id, c.nombre, o.url_oficial nulls last
 def tipo_de_posgrado(nombre: str) -> str | None:
     """The kind a programme's name says."""
     bajo = nombre.lower()
-    for palabra, tipo in (("doctorado", "doctorado"), ("maestr", "maestria"), ("magister", "maestria"), ("especializaci", "especializacion")):
+    # (Written as the readers look for them: ``planes_posgrados`` takes only these three.)
+    for palabra, tipo in (("doctorado", "Doctorado"), ("maestr", "Maestría"), ("magister", "Maestría"), ("especializaci", "Especialización"),
+                          ("diplomatura", "Diplomatura")):
         if palabra in bajo:
             return tipo
     return None
