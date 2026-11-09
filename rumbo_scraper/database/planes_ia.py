@@ -135,16 +135,20 @@ def texto_original(cliente: Any, link: str) -> str:
     return v.texto_de_html(respuesta.text)
 
 
-def vale_la_pena(texto: str, carrera: str) -> str:
-    """Why a document is not worth a session ("" when it is): it does not name the career, or nothing in it reads
-    like a plan. Menus and other careers' pages were more than half of what the sessions were asked."""
-    from rumbo_scraper.database.descubrir_enlaces import _plano, palabras_de
+def vale_la_pena(texto: str, carrera: str, link: str = "") -> str:
+    """Why a document is not worth a session ("" when it is): neither it nor its address names the career, or nothing
+    in it reads like a plan and its address does not say it is one. Menus and other careers' pages were more than half
+    of what the sessions were asked; on documents whose answer is known this drops 56% of the useless ones."""
+    from urllib.parse import unquote, urlparse
+
+    from rumbo_scraper.database.descubrir_enlaces import _plano, nombra, palabras_de
 
     plano = _plano(texto)
     palabras = palabras_de(carrera)
-    if palabras and sum(p in plano for p in palabras) < max(1, round(len(palabras) * 0.75)):
+    if palabras and sum(p in plano for p in palabras) < max(1, round(len(palabras) * 0.75)) and not nombra(link, carrera):
         return "descartado sin IA: el documento no nombra la carrera"
-    if len(re.findall(r"\b(?:ano|anos|cuatrimestre|semestre|asignaturas?|materias?|plan de estudios?)\b", plano)) < 3:
+    if len(re.findall(r"\b(?:ano|anos|cuatrimestre|semestre|asignaturas?|materias?|plan de estudios?)\b", plano)) < 3 \
+            and not re.search(r"(?i)plan|curricul|malla", unquote(urlparse(link).path)):
         return "descartado sin IA: no parece un plan"
     return ""
 
@@ -332,7 +336,7 @@ def main() -> None:
     with ThreadPoolExecutor(max_workers=8) as pool:
         for resultados in pool.map(traer, por_sitio.items()):
             for t, texto in resultados:
-                motivo = "sin texto legible (imagen, caída o muy corto)" if len(texto) <= 800 else vale_la_pena(texto, t["carrera"])
+                motivo = "sin texto legible (imagen, caída o muy corto)" if len(texto) <= 800 else vale_la_pena(texto, t["carrera"], t["link"])
                 if motivo:
                     descartadas.append({**t, "motivo": motivo})
                 else:

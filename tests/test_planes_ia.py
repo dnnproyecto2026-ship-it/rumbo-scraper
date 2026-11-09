@@ -77,3 +77,13 @@ class LecturaOptimizada(unittest.TestCase):
         corto = recortar("z" * 3000 + " Primer año Anatomía " + "y" * 3000, 1500)
         self.assertIn("Primer año Anatomía", corto)
         self.assertLessEqual(len(corto), 1500)
+
+
+class FiltroConLaDireccion(unittest.TestCase):
+    def test_la_direccion_que_nombra_la_carrera_o_dice_plan_no_se_descarta(self):
+        from rumbo_scraper.database.planes_ia import vale_la_pena
+
+        sin_nombre = "Primer año: Anatomía. Segundo año: Fisiología. Tercer año: Asignaturas."
+        self.assertEqual(vale_la_pena(sin_nombre, "Medicina", "https://u.edu.ar/carreras/medicina"), "")
+        self.assertIn("no nombra", vale_la_pena(sin_nombre, "Medicina", "https://u.edu.ar/carreras/abogacia"))
+        self.assertEqual(vale_la_pena("Medicina. Texto muy breve.", "Medicina", "https://u.edu.ar/Plan-Medicina.pdf"), "")
