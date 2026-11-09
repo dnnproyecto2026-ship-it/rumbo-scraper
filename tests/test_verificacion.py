@@ -237,5 +237,6 @@ class FuenteDeUnInstitutoSinSitio(unittest.TestCase):
         self.assertTrue(es_oficial("https://isfdyt89-bue.infd.edu.ar/sitio/x.pdf", ""))
         self.assertFalse(es_oficial("https://iseta.edu.ar/x.pdf", None))
         self.assertFalse(es_oficial(None, None))
-        # With a site of its own, only that site is its source.
-        self.assertFalse(es_oficial("https://abc.gob.ar/x.pdf", "https://iseta.edu.ar"))
+        # With a site of its own too: its province's design is its plan (the plan of 29/10).
+        self.assertTrue(es_oficial("https://abc.gob.ar/x.pdf", "https://iseta.edu.ar"))
+        self.assertFalse(es_oficial("https://otra.edu.ar/x.pdf", "https://iseta.edu.ar"))

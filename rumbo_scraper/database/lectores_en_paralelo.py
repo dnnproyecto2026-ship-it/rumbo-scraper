@@ -87,8 +87,9 @@ def main() -> None:
     if not siglas and not (args.escaneados or args.nativos):
         from rumbo_scraper.database.supabase import get_supabase_client, select_all
 
-        siglas = sorted(u["nombre_corto"] for u in select_all(get_supabase_client().table("universidades").select("nombre_corto"))
-                        if u.get("nombre_corto"))
+        # (The tertiary institutes follow their province's designs: their line is ``planes_disenos``.)
+        siglas = sorted(u["nombre_corto"] for u in select_all(get_supabase_client().table("universidades").select("nombre_corto,tipo_institucion"))
+                        if u.get("nombre_corto") and u.get("tipo_institucion") != "instituto_terciario")
     total = 0
     with ThreadPoolExecutor(max_workers=args.paralelo) as pool:
         for sigla, n, dicho in pool.map(lambda s: leer_una(s, args.apply, args.escaneados, args.nativos), siglas):

@@ -80,7 +80,7 @@ def preparar(siglas: list[str]) -> None:
         conexion.execute("set statement_timeout = 120000")
         sql = """select u.nombre_corto, c.nombre, coalesce(o.url_oficial, '') from ofertas_publicadas op join ofertas o on o.id = op.oferta_id
             join carreras c on c.id = o.carrera_id join universidades u on u.id = o.universidad_id
-            where c.nivel in ('grado', 'pregrado') and (u.nombre_corto = any(%s) or cardinality(%s::text[]) = 0)
+            where c.nivel in ('grado', 'pregrado') and u.tipo_institucion in ('universidad', 'instituto_universitario') and (u.nombre_corto = any(%s) or cardinality(%s::text[]) = 0)
               and not exists (select 1 from planes_estudio pe join planes_materias pm on pm.plan_id = pe.id
                               where pe.oferta_id = o.id and pe.vigente)"""
         with conexion.cursor() as cursor:

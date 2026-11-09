@@ -1,6 +1,6 @@
 """Fill the scraper's base with the work still to do, from production (read-only).
 
-    python -m rumbo_scraper.database.sembrar_desde_produccion [SIGLA ...]
+    python -m rumbo_scraper.database.sembrar_desde_produccion [--terciarios | --posgrados] [SIGLA ...]
 
 The scraper's base is where plans are read and verified before they go to production. A new, empty one does not
 need the whole catalogue scraped again: production already has it. What is left to do is the offers of grado and
@@ -18,7 +18,7 @@ SIN_PLAN = """
 select o.id, o.universidad_id, o.carrera_id, o.sede_id, o.modalidad, o.titulo_otorgado, o.duracion_anios, o.url_oficial
 from ofertas_publicadas op join ofertas o on o.id = op.oferta_id
 join carreras c on c.id = o.carrera_id join universidades u on u.id = o.universidad_id
-where c.nivel in ('grado', 'pregrado') and u.tipo_institucion in ('universidad', 'instituto_universitario')
+where c.nivel in ('grado', 'pregrado') and u.tipo_institucion = any(%s)
   and not exists (select 1 from planes_estudio pe join planes_materias pm on pm.plan_id = pe.id
                   where pe.oferta_id = o.id and pe.vigente)
 """
@@ -40,6 +40,50 @@ def sin_repetir(filas: list[dict[str, Any]], *claves: str) -> list[dict[str, Any
     return resultado
 
 
+POSGRADOS_PENDIENTES = """
+select distinct on (o.universidad_id, c.nombre) o.universidad_id, c.nombre, o.titulo_otorgado, o.duracion_anios, o.modalidad, o.url_oficial
+from ofertas_publicadas op join ofertas o on o.id = op.oferta_id join carreras c on c.id = o.carrera_id
+where c.nivel = 'posgrado' and (coalesce(o.duracion_anios, 0) = 0 or coalesce(o.titulo_otorgado, '') = ''
+  or not exists (select 1 from planes_estudio pe join planes_materias pm on pm.plan_id = pe.id where pe.oferta_id = o.id and pe.vigente))
+order by o.universidad_id, c.nombre, o.url_oficial nulls last
+"""
+
+
+def tipo_de_posgrado(nombre: str) -> str | None:
+    """The kind a programme's name says."""
+    bajo = nombre.lower()
+    for palabra, tipo in (("doctorado", "doctorado"), ("maestr", "maestria"), ("magister", "maestria"), ("especializaci", "especializacion")):
+        if palabra in bajo:
+            return tipo
+    return None
+
+
+def sembrar_posgrados(conexion, siglas: set[str]) -> None:
+    """The postgraduates still missing a duration, a degree or a plan, with what production knows of them: the readers
+    fill only what is empty."""
+    from rumbo_scraper.database.supabase import get_supabase_client, select_all
+
+    filas = conexion.execute(POSGRADOS_PENDIENTES).fetchall()
+    universidades = conexion.execute(
+        "select id, nombre_oficial, nombre_corto, tipo_gestion, tipo_institucion, anio_fundacion, sitio_web from universidades "
+        "where id = any(%s)", (list({f["universidad_id"] for f in filas}),)).fetchall()
+    if siglas:
+        universidades = [u for u in universidades if u["nombre_corto"] in siglas]
+    base = get_supabase_client()
+    for lote in por_lotes(sin_repetir([{k: u[k] for k in ("nombre_oficial", "nombre_corto", "tipo_gestion", "tipo_institucion",
+                                                          "anio_fundacion", "sitio_web")} for u in universidades], "nombre_oficial")):
+        base.table("universidades").upsert(lote, on_conflict="nombre_oficial").execute()
+    nuevas = {u["nombre_oficial"]: u["id"] for u in select_all(base.table("universidades").select("id,nombre_oficial"))}
+    de = {u["id"]: nuevas[u["nombre_oficial"]] for u in universidades}
+    programas = sin_repetir([{"universidad_id": de[f["universidad_id"]], "nombre_programa": f["nombre"], "tipo_posgrado": tipo_de_posgrado(f["nombre"]),
+                              "titulo_otorgado": f["titulo_otorgado"] or None, "modalidad": f["modalidad"], "url_oficial": f["url_oficial"],
+                              "duracion_meses": round(float(f["duracion_anios"]) * 12) if f["duracion_anios"] else None}
+                             for f in filas if f["universidad_id"] in de], "universidad_id", "nombre_programa")
+    for lote in por_lotes(programas):
+        base.table("posgrados").upsert(lote, on_conflict="universidad_id,nombre_programa").execute()
+    print(f"sembrados: {len(universidades)} universidades, {len(programas)} posgrados pendientes")
+
+
 def main() -> None:
     import psycopg
     from psycopg.rows import dict_row
@@ -50,7 +94,10 @@ def main() -> None:
     siglas = set(a for a in sys.argv[1:] if not a.startswith("--"))
     with psycopg.connect(url_de_la_base(), autocommit=True, row_factory=dict_row) as conexion:
         conexion.execute("set statement_timeout = 180000")
-        ofertas = conexion.execute(SIN_PLAN).fetchall()
+        tipos = ["instituto_terciario"] if "--terciarios" in sys.argv else ["universidad", "instituto_universitario"]
+        if "--posgrados" in sys.argv:
+            return sembrar_posgrados(conexion, siglas)
+        ofertas = conexion.execute(SIN_PLAN, (tipos,)).fetchall()
         ids_u = list({o["universidad_id"] for o in ofertas})
         universidades = conexion.execute(
             "select id, nombre_oficial, nombre_corto, tipo_gestion, tipo_institucion, anio_fundacion, sitio_web "
