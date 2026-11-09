@@ -151,6 +151,8 @@ def descubrir_de(sitio_web: str, carreras: list[str]) -> dict[str, list[str]]:
     resultado = {}
     for carrera in carreras:
         encontradas = mejores(sitio.biblioteca() + sitio.mapa(), carrera)
+        if not encontradas:   # (a library of more than 4,000 PDFs is read in part: ask the site for this career's own)
+            encontradas = mejores(sitio.medios(carrera), carrera)
         if encontradas:
             resultado[carrera] = encontradas
     return resultado
