@@ -42,4 +42,7 @@ lanzar() {
   local linea=$1
   ( flock -n 9 || exit 0; "linea_$linea" >> "maquina_fija/linea_$linea.log" 2>&1 ) 9> "maquina_fija/linea_$linea.lock" &
 }
-for l in universidades terciarios posgrados cursos; do lanzar "$l"; done
+linea_vigilancia() {
+  bash entregables/vps/vigilancia_sin_ia.sh
+}
+for l in universidades terciarios posgrados cursos vigilancia; do lanzar "$l"; done

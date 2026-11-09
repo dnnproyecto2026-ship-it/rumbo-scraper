@@ -9,7 +9,8 @@ cd "$(dirname "$0")/../.." || exit 1
 mkdir -p maquina_fija
 SALIDA=maquina_fija/ultimo_ciclo.log
 while [ ! -f maquina_fija/PARAR ]; do
-  bash entregables/vps/vigilancia_sin_ia.sh >> maquina_fija/lanzador.log 2>&1
+  # (Without Claude the watch of known sites is one more line of automatico.sh, beside the others, not before them.)
+  [ -f maquina_fija/SIN_CLAUDE ] || bash entregables/vps/vigilancia_sin_ia.sh >> maquina_fija/lanzador.log 2>&1
 
   if [ -f maquina_fija/SIN_CLAUDE ]; then
     bash entregables/maquina_fija/automatico.sh >> maquina_fija/automatico.log 2>&1
