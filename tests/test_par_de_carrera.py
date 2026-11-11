@@ -25,3 +25,10 @@ class ParDeCarrera(unittest.TestCase):
     def test_palabras_de_mas_no_son_la_misma_carrera(self):
         self.assertIsNone(par_en_catalogo("Licenciatura en Gestión de Tecnología de la Información", ["Licenciatura en Gestión de la Tecnología"]))
         self.assertIsNone(par_en_catalogo("Tecnicatura universitaria en Sistemas Digitales", ["Tecnicatura Universitaria en Agroalimentos"]))
+
+    def test_la_modalidad_no_distingue_una_carrera(self):
+        self.assertEqual(par_en_catalogo("Doctorado en Educación", ["Doctorado en Educación - Presencial / Híbrida", "Doctorado en Física"]),
+                         "Doctorado en Educación - Presencial / Híbrida")
+        self.assertEqual(par_en_catalogo("Maestría en Periodismo Documental", ["Maestría en Periodismo Documental - Presencial / Híbrida"]),
+                         "Maestría en Periodismo Documental - Presencial / Híbrida")
+        self.assertIsNone(par_en_catalogo("Maestría en Periodismo", ["Maestría en Periodismo Documental - Presencial / Híbrida"]))

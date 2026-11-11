@@ -14,7 +14,9 @@ import re
 from rumbo_scraper.normalizers.text import comparison_key
 
 _VACIAS = {"de", "del", "la", "las", "los", "el", "en", "para", "y", "e", "a", "al", "superior", "universitaria", "universitario",
-           "ciclo", "con"}
+           "ciclo", "con",
+           # How it is taken is not which career it is ("Doctorado en Educación - Presencial / Híbrida"):
+           "presencial", "hibrida", "hibrido", "virtual", "online", "distancia", "semipresencial", "modalidad"}
 _TITULOS = {"licenciatura", "licenciado", "licenciada", "tecnicatura", "tecnico", "tecnica", "profesorado", "profesor", "profesora",
             "ingenieria", "ingeniero", "traductorado", "traductor", "contador", "abogacia", "medicina", "doctorado", "maestria",
             "especializacion", "diplomatura", "bachillerato", "analista", "martillero", "escribania", "arquitectura"}
