@@ -27,7 +27,7 @@ _MISMO_TITULO = {"licenciado": "licenciatura", "licenciada": "licenciatura", "te
 def _palabras(nombre: str) -> tuple[frozenset[str], frozenset[str]]:
     """(the words that tell the career, its degree words). A plural is its singular ("Inglesas", "Inglesa")."""
     sin_aclaracion = re.sub(r"\([^)]*\)", " ", nombre)
-    palabras = [p[:-1] if len(p) > 4 and p.endswith("s") else p for p in comparison_key(sin_aclaracion).split()]
+    palabras = [p[:-1] if len(p) > 4 and p.endswith("s") else p for p in re.findall(r"[a-z0-9]+", comparison_key(sin_aclaracion))]
     titulos = {_MISMO_TITULO.get(p, p) for p in palabras if p in _TITULOS}
     return frozenset(p for p in palabras if p not in _VACIAS and p not in _TITULOS), frozenset(titulos)
 
