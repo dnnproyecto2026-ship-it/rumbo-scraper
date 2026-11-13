@@ -30,7 +30,7 @@ SALIDA = Path("data/planes_ia.csv")
 CUOTA = Path("data/planes_ia_cuota.json")
 PAUSA = 1.5
 MODELO = "haiku"      # extracting a plan's subjects from its text is a small task: the cheapest model does it
-DIARIO = 360          # careers asked per day at most, so the credits do not run out (it was 120 before the discovered links made it worth more)
+DIARIO = 1500         # careers asked per day at most (raised from 360 by the user on 2026-11-13: speed over saving)
 CAMPOS = ["universidad", "carrera", "duracion_anios", "donde_buscar", "pista", "link_del_plan_usado",
           "materias (una por renglón: año | nombre)", "cargado_por", "revisado_por", "notas", "nombre_universidad",
           "carrera_id"]
@@ -273,8 +273,8 @@ def _preguntar(tarea: dict[str, Any]) -> dict[str, Any]:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Planes propuestos por una IA, para verificar con planes_manuales")
     parser.add_argument("siglas", nargs="*", help="sin siglas: todas las universidades")
-    parser.add_argument("--paralelo", type=int, default=3)
-    parser.add_argument("--limite", type=int, default=60)
+    parser.add_argument("--paralelo", type=int, default=8)
+    parser.add_argument("--limite", type=int, default=400)
     parser.add_argument("--desde", type=int, default=0)
     parser.add_argument("--diario", type=int, default=DIARIO, help="tope de carreras por día")
     parser.add_argument("--preparar", action="store_true", help="arma la lista de tareas desde producción")

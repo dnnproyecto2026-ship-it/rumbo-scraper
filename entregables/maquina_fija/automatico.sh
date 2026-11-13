@@ -16,7 +16,7 @@ linea_universidades() {
     paso "búsqueda de documentos en los sitios"; $PY -m rumbo_scraper.database.descubrir_enlaces
     if command -v claude >/dev/null 2>&1; then
       paso "respaldo con Haiku (tope diario)"
-      $PY -m rumbo_scraper.database.planes_ia --limite 90 --paralelo 8 && $PY -m rumbo_scraper.database.planes_manuales data/planes_ia.csv --apply
+      $PY -m rumbo_scraper.database.planes_ia --limite 400 --paralelo 8 && $PY -m rumbo_scraper.database.planes_manuales data/planes_ia.csv --apply
     fi
   fi
   paso "fin"
