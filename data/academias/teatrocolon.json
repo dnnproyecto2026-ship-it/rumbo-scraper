@@ -1,0 +1,119 @@
+{
+ "nombre": "Instituto Superior de Arte del Teatro Colón",
+ "descripcion": "Danza, canto, música de orquesta, dirección escénica de ópera y artes escenotécnicas",
+ "sitio": "https://teatrocolon.org.ar",
+ "ciudad": "Ciudad de Buenos Aires",
+ "provincia": "Ciudad de Buenos Aires",
+ "areas": [
+  "danza",
+  "canto lírico",
+  "música",
+  "ópera",
+  "artes escenotécnicas"
+ ],
+ "programas": [
+  {
+   "nombre": "Academia Coral",
+   "titulo": null,
+   "tipo": "Carrera",
+   "duracion_anios": null,
+   "sedes": [
+    "CABA"
+   ],
+   "url": "https://teatrocolon.org.ar/academia-coral-inscripcion-2026-sede-caba-tecnicatura-superior-en-canto-de-coro-lirico/"
+  },
+  {
+   "nombre": "Academia Orquestal",
+   "titulo": null,
+   "tipo": "Carrera",
+   "duracion_anios": null,
+   "sedes": [
+    "CABA",
+    "Mar del Plata"
+   ],
+   "url": "https://teatrocolon.org.ar/academia-orquestal-inscripcion-2026-sede-caba/"
+  },
+  {
+   "nombre": "Artes escenotécnicas – caracterización",
+   "titulo": null,
+   "tipo": "Carrera",
+   "duracion_anios": null,
+   "sedes": [
+    "CABA"
+   ],
+   "url": "https://teatrocolon.org.ar/artes-escenotecnicas-caracterizacion-inscripcion-2026-sede-caba-tecnicatura-superior-en-caracterizacion-teatral/"
+  },
+  {
+   "nombre": "Artes escenotécnicas",
+   "titulo": null,
+   "tipo": "Carrera",
+   "duracion_anios": null,
+   "sedes": [
+    "CABA"
+   ],
+   "url": "https://teatrocolon.org.ar/artes-escenotecnicas-pintura-escenografica-inscripcion-2026-tecnicatura-superior-en-realizacion-escenografica-pintura/"
+  },
+  {
+   "nombre": "Canto – Primer ciclo",
+   "titulo": null,
+   "tipo": "Carrera",
+   "duracion_anios": null,
+   "sedes": [
+    "CABA"
+   ],
+   "url": "https://teatrocolon.org.ar/canto-primer-ciclo-inscripcion-2026-sede-caba/"
+  },
+  {
+   "nombre": "Canto – Segundo ciclo",
+   "titulo": null,
+   "tipo": "Carrera",
+   "duracion_anios": null,
+   "sedes": [
+    "CABA"
+   ],
+   "url": "https://teatrocolon.org.ar/canto-segundo-ciclo-inscripcion-2026-sede-caba/"
+  },
+  {
+   "nombre": "Dirección escénica de Ópera",
+   "titulo": null,
+   "tipo": "Carrera",
+   "duracion_anios": null,
+   "sedes": [
+    "CABA"
+   ],
+   "url": "https://teatrocolon.org.ar/direccion-escenica-de-opera-inscripcion-2026-sede-caba-tecnicatura-superior-en-direccion-escenica-de-opera/"
+  },
+  {
+   "nombre": "Especialización en Música de Cámara Vocal – Canto y Piano",
+   "titulo": "Especialización en Música de Cámara Vocal",
+   "tipo": "Carrera",
+   "duracion_anios": null,
+   "sedes": [
+    "CABA"
+   ],
+   "url": "https://teatrocolon.org.ar/especializacion-en-musica-de-camara-vocal-canto-y-piano-inscripcion-2026/"
+  },
+  {
+   "nombre": "Especialización en Ópera Barroca – Canto y Bajo continuo en clave",
+   "titulo": "Especialización en Ópera Barroca",
+   "tipo": "Carrera",
+   "duracion_anios": null,
+   "sedes": [
+    "CABA"
+   ],
+   "url": "https://teatrocolon.org.ar/especializacion-en-opera-barroca-canto-y-bajo-continuo-en-clave-inscripcion-2026/"
+  },
+  {
+   "nombre": "Preparación musical de Ópera",
+   "titulo": null,
+   "tipo": "Carrera",
+   "duracion_anios": null,
+   "sedes": [
+    "CABA"
+   ],
+   "url": "https://teatrocolon.org.ar/preparacion-musical-de-opera-inscripcion-2026-sede-caba-tecnicatura-superior-en-preparacion-musical-de-opera/"
+  }
+ ],
+ "pais": "ar",
+ "fecha": "2026-11-15"
+}

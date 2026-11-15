@@ -39,6 +39,7 @@ CATALOGOS = {
     "institutos_universitarios": ("Institutos universitarios", "Grado y pregrado de los institutos universitarios", "instituto"),
     "terciarios": ("Terciarios", "Institutos superiores no universitarios, por provincia", "provincia"),
     "posgrados": ("Posgrados", "Especializaciones, maestrías, doctorados y diplomaturas", "universidad"),
+    "academias": ("Academias de arte", "Escuelas privadas de actuación, música, cine y danza fuera del padrón oficial: relevadas, todavía no en producción", "academia"),
     "cursos": ("Cursos", "Plataformas de formación (Coderhouse, Digital House, EducaciónIT, Henry): relevados, todavía no en producción", "proveedor"),
 }
 
@@ -107,6 +108,25 @@ def documento_de_cursos(carpeta: Path = Path("data/cursos")) -> dict:
             "etiquetas": {"plan": "Con temario", "titulo": "Con nivel", "duracion": "Con duración"}}
 
 
+def documento_de_academias(carpeta: Path = Path("data/academias")) -> dict:
+    """The arts academies catalogue, from each academy's file: a row per academy, its programs and the durations known."""
+    filas, tot = [], Counter()
+    for archivo in sorted(carpeta.glob("*.json")):
+        datos = json.loads(archivo.read_text())
+        programas = datos.get("programas") or []
+        fila = {"clave": archivo.stem, "nombre": datos["nombre"], "ofertas": len(programas), "con_plan": 0,
+                "con_titulo": sum(1 for p in programas if p.get("titulo") or p.get("tipo")),
+                "con_duracion": sum(1 for p in programas if p.get("duracion_anios")), "instituciones": 1,
+                "motivos": {"sin_plan_publicado": len(programas)} if programas else {}}
+        filas.append(fila)
+        tot.update({k: fila[k] for k in ("ofertas", "con_plan", "con_titulo", "con_duracion", "instituciones")})
+    titulo, descripcion, unidad = CATALOGOS["academias"]
+    return {"catalogo": "academias", "titulo": titulo, "descripcion": descripcion, "unidad": unidad, "orden": list(CATALOGOS).index("academias"),
+            "actualizado": datetime.now(timezone.utc).isoformat(timespec="seconds"), **tot,
+            "motivos": {"sin_plan_publicado": tot["ofertas"]} if tot["ofertas"] else {}, "filas": filas,
+            "etiquetas": {"plan": "Con plan", "titulo": "Con tipo", "duracion": "Con duración"}}
+
+
 def main() -> None:
     import psycopg
     from psycopg.rows import dict_row
@@ -118,8 +138,9 @@ def main() -> None:
         filas = conexion.execute(POR_OFERTA).fetchall()
     for f in filas:
         f["universidad_id"] = str(f["universidad_id"])
-    salida = [d for d in documentos(filas, motivos_por_pagina()) if d["path"] != "catalogos/cursos"]
+    salida = [d for d in documentos(filas, motivos_por_pagina()) if d["path"] not in ("catalogos/cursos", "catalogos/academias")]
     salida.append({"op": "set", "path": "catalogos/cursos", "data": documento_de_cursos()})
+    salida.append({"op": "set", "path": "catalogos/academias", "data": documento_de_academias()})
     SALIDA.write_text(json.dumps(salida, ensure_ascii=False))
     print(f"{len(salida)} documentos -> {SALIDA}")
 

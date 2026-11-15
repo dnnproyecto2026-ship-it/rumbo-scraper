@@ -1,0 +1,44 @@
+{
+ "nombre": "Actors Studio Teatro (Escuela de Carlos Gandolfo)",
+ "descripcion": "Escuela de actuación, Método Gandolfo, desde 1956",
+ "sitio": "https://actors-studio.org",
+ "ciudad": "Ciudad de Buenos Aires",
+ "provincia": "Ciudad de Buenos Aires",
+ "areas": [
+  "actuación"
+ ],
+ "programas": [
+  {
+   "nombre": "Curso anual de actuación",
+   "tipo": "Curso anual",
+   "duracion_anios": 1.0,
+   "url": "https://actors-studio.org/clases-y-cursos-de-teatro/clases-de-teatro/"
+  },
+  {
+   "nombre": "Seminario de técnica actoral",
+   "tipo": "Seminario",
+   "duracion_anios": null,
+   "url": "https://actors-studio.org/seminario-de-tecnica-actoral/"
+  },
+  {
+   "nombre": "Seminario de subpersonalidades",
+   "tipo": "Seminario",
+   "duracion_anios": null,
+   "url": "https://actors-studio.org/seminario-de-subpersonalidades/"
+  },
+  {
+   "nombre": "Creación de la emoción de un personaje",
+   "tipo": "Seminario",
+   "duracion_anios": null,
+   "url": "https://actors-studio.org/creacion-de-la-emocion-de-un-personaje/"
+  },
+  {
+   "nombre": "Análisis de texto (trabajo de mesa)",
+   "tipo": "Seminario",
+   "duracion_anios": null,
+   "url": "https://actors-studio.org/clases-y-cursos-de-teatro/seminario-de-analisis-de-un-texto-trabajo-de-mesa/"
+  }
+ ],
+ "pais": "ar",
+ "fecha": "2026-11-15"
+}

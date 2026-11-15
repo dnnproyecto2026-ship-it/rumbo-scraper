@@ -1,0 +1,61 @@
+{
+ "nombre": "Otro Mundo",
+ "descripcion": "Academia de arte de Cris Morena",
+ "sitio": "https://otromundo.com.ar",
+ "ciudad": "Martínez",
+ "provincia": "Buenos Aires",
+ "areas": [
+  "artes escénicas",
+  "música",
+  "producción audiovisual"
+ ],
+ "programas": [
+  {
+   "nombre": "Camino de Artes Escénicas",
+   "tipo": "Camino",
+   "duracion_anios": 4.0,
+   "duracion_texto": "4 años",
+   "edad": "17 a 25 años",
+   "horas_semanales": "20",
+   "url": "https://otromundo.com.ar/camino-de-las-artes-escenicas"
+  },
+  {
+   "nombre": "Camino de la Música",
+   "tipo": "Camino",
+   "duracion_anios": 4.0,
+   "duracion_texto": "4 años",
+   "edad": "17 a 25 años",
+   "horas_semanales": "20",
+   "url": "https://otromundo.com.ar/camino-de-la-musica"
+  },
+  {
+   "nombre": "Camino de Producción Audiovisual",
+   "tipo": "Camino",
+   "duracion_anios": 4.0,
+   "duracion_texto": "4 años",
+   "edad": "17 a 25 años",
+   "horas_semanales": "20",
+   "url": "https://otromundo.com.ar/camino-de-produccion-audiovisual"
+  },
+  {
+   "nombre": "Aventura de las Artes Escénicas",
+   "tipo": "Aventura",
+   "duracion_anios": null,
+   "duracion_texto": null,
+   "edad": "8 a 18 años",
+   "horas_semanales": null,
+   "url": "https://otromundo.com.ar/aventura-de-las-artes-escenicas"
+  },
+  {
+   "nombre": "Aventura de la Música",
+   "tipo": "Aventura",
+   "duracion_anios": null,
+   "duracion_texto": null,
+   "edad": "8 a 18 años",
+   "horas_semanales": null,
+   "url": "https://otromundo.com.ar/aventura-de-la-musica"
+  }
+ ],
+ "pais": "ar",
+ "fecha": "2026-11-15"
+}

@@ -1,0 +1,27 @@
+{
+ "nombre": "Escuela Agustín Alezzo",
+ "descripcion": "Escuela de formación actoral, desde 1966",
+ "sitio": "https://agustinalezzoescuela.com",
+ "ciudad": "Ciudad de Buenos Aires",
+ "provincia": "Ciudad de Buenos Aires",
+ "areas": [
+  "actuación"
+ ],
+ "programas": [
+  {
+   "nombre": "Formación actoral",
+   "tipo": "Formación profesional",
+   "duracion_anios": null,
+   "niveles": 4,
+   "url": "https://agustinalezzoescuela.com/"
+  },
+  {
+   "nombre": "Taller para adolescentes, niñas y niños",
+   "tipo": "Taller",
+   "duracion_anios": null,
+   "url": "https://agustinalezzoescuela.com/"
+  }
+ ],
+ "pais": "ar",
+ "fecha": "2026-11-15"
+}
