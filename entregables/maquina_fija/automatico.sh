@@ -9,9 +9,16 @@ export PATH="$HOME/.local/bin:$PATH"
 PY=.venv/bin/python
 paso() { echo "=== $(date '+%F %H:%M') $1"; }
 
-linea_universidades() {
+# Engines: each is a line of its own, with its own lock and its own short window, all at the same time (the VPS has 8 cores).
+linea_uni_codigo() {
   paso "lectores de código"; $PY -m rumbo_scraper.database.lectores_en_paralelo --paralelo 6 --apply
+  paso "fin"
+}
+linea_uni_ocr() {
   paso "planes escaneados (OCR)"; $PY -m rumbo_scraper.database.lectores_en_paralelo --escaneados --paralelo 2 --apply
+  paso "fin"
+}
+linea_uni_haiku() {
   if [ -s data/planes_ia_tareas.csv ]; then
     paso "búsqueda de documentos en los sitios"; $PY -m rumbo_scraper.database.descubrir_enlaces
     if command -v claude >/dev/null 2>&1; then
@@ -25,9 +32,17 @@ linea_terciarios() {
   paso "diseños provinciales"; $PY -m rumbo_scraper.database.planes_disenos --apply
   paso "fin"
 }
-linea_posgrados() {
+linea_pos_datos() {
   paso "datos de cada posgrado"; $PY -m rumbo_scraper.database.completar_posgrados && $PY -m rumbo_scraper.database.completar_posgrados --apply
+  paso "fin"
+}
+linea_pos_planes() {
   paso "planes de posgrado"; $PY -m rumbo_scraper.database.planes_posgrados && $PY -m rumbo_scraper.database.planes_posgrados --apply
+  paso "fin"
+}
+linea_academias() {
+  [ "$(cat maquina_fija/academias_ultimo 2>/dev/null)" = "$(date +%F)" ] && return
+  paso "academias de arte"; $PY -m rumbo_scraper.spiders.academias && date +%F > maquina_fija/academias_ultimo
   paso "fin"
 }
 linea_cursos() {
@@ -39,7 +54,7 @@ linea_cursos() {
 # Each line runs again as soon as it ends (the loop calls this every few minutes): a line still running is left alone,
 # and a slow one does not hold the others. What keeps a site from being read twice in a row is each reader's own rule.
 # A whole line that runs longer than its limit is stopped and warned of (maquina_fija/avisos.log): something in it hangs.
-declare -A LIMITE=([universidades]=6h [terciarios]=3h [posgrados]=6h [cursos]=2h [vigilancia]=2h)
+declare -A LIMITE=([uni_codigo]=2h [uni_ocr]=1h [uni_haiku]=1h [terciarios]=1h [pos_datos]=1h [pos_planes]=2h [academias]=30m [cursos]=1h [vigilancia]=1h)
 avisar() { printf '%s\t%s\t%s\t%s\n' "$(date '+%F %H:%M')" "$1" "línea completa" "$2" >> maquina_fija/avisos.log; }
 lanzar() {
   local linea=$1
@@ -54,4 +69,4 @@ if [ "${1:-}" = "__linea" ]; then "linea_$2"; exit; fi
 linea_vigilancia() {
   bash entregables/vps/vigilancia_sin_ia.sh
 }
-for l in universidades terciarios posgrados cursos vigilancia; do lanzar "$l"; done
+for l in uni_codigo uni_ocr uni_haiku terciarios pos_datos pos_planes academias cursos vigilancia; do lanzar "$l"; done
