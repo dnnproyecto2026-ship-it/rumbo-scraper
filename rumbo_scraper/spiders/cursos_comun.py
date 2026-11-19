@@ -138,6 +138,12 @@ def leer_todo(proveedor: str, pais: str, sitio: Sitio, paginas: list[str], ficha
             cursos.append({"proveedor": proveedor, **hallada, "url": url})
         else:
             sin_ficha.append(url)
+    if not cursos and salida.exists() and json.loads(salida.read_text()).get("cursos"):
+        # A run that read nothing (the site did not answer) must not erase what an earlier one read.
+        from rumbo_scraper.avisos import avisar
+        avisar("cursos", proveedor, "no leyó ningún curso: se conserva el archivo anterior")
+        print(f"{proveedor}: no leyó ningún curso; se conserva {salida}")
+        return salida
     salida.write_text(json.dumps({"proveedor": proveedor, "pais": pais, "fecha": date.today().isoformat(), "fuente": sitio.base,
                                   "cursos": cursos, "sin_ficha": sin_ficha, "prohibidas_por_robots": prohibidas},
                                  ensure_ascii=False, indent=1))
