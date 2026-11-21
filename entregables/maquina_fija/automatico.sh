@@ -71,9 +71,9 @@ lanzar() {
     [ "$codigo" -eq 124 ] || [ "$codigo" -eq 137 ] && avisar "$linea" "no terminó en ${LIMITE[$linea]}: se cortó y vuelve a empezar"
   ) 9> "maquina_fija/linea_$linea.lock" &
 }
-# (Called as ``automatico.sh __linea NAME`` it runs that one line, so a limit can stop it.)
-if [ "${1:-}" = "__linea" ]; then "linea_$2"; exit; fi
 linea_vigilancia() {
   bash entregables/vps/vigilancia_sin_ia.sh
 }
+# (Called as ``automatico.sh __linea NAME`` it runs that one line, so a limit can stop it.)
+if [ "${1:-}" = "__linea" ]; then "linea_$2"; exit; fi
 for l in uni_codigo uni_ocr uni_haiku uni_enlaces terciarios pos_datos pos_planes academias cursos vigilancia; do lanzar "$l"; done
