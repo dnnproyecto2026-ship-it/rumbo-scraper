@@ -156,6 +156,16 @@ def _renglones(materias: list[dict[str, Any]]) -> str:
     return "\n".join(f"{m['anio']} | {m['nombre']}" if m.get("anio") else str(m["nombre"]) for m in materias)
 
 
+def _ya_tiene_materias(cliente: Any, carrera_id: str) -> bool:
+    """The career already has subjects in the base (the task list is refreshed once a day and goes stale)."""
+    if cliente is None or not carrera_id:
+        return False
+    try:
+        return bool(cliente.table("materias").select("id").eq("carrera_id", carrera_id).limit(1).execute().data)
+    except Exception:  # the base unreachable: follow the link and let planes_manuales decide
+        return False
+
+
 def leer_universidad(sigla: str, filas: list[dict[str, str]]) -> list[dict[str, str]]:
     from rumbo_scraper.catalogo import buscar
     from rumbo_scraper.spiders.generico import Lector
@@ -168,7 +178,15 @@ def leer_universidad(sigla: str, filas: list[dict[str, str]]) -> list[dict[str, 
     lector = Lector(universidad)
     hallados = []
     try:
+        from rumbo_scraper.database.supabase import get_supabase_client
+        cliente = get_supabase_client()
+    except Exception:
+        cliente = None
+    try:
         for f in filas:
+            if _ya_tiene_materias(cliente, f["carrera_id"]):
+                _anotar_visto(f["carrera_id"])
+                continue
             try:
                 materias, donde = seguir(lector, f["inicio"], f["carrera"], universidad.nombre_oficial)
             except Exception as error:  # one broken page does not stop the university
