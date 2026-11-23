@@ -11,11 +11,15 @@ paso() { echo "=== $(date '+%F %H:%M') $1"; }
 
 # Engines: each is a line of its own, with its own lock and its own short window, all at the same time (the VPS has 8 cores).
 linea_uni_codigo() {
-  paso "lectores de código"; $PY -m rumbo_scraper.database.lectores_en_paralelo --paralelo 6 --apply
+  paso "lectores de código"; $PY -m rumbo_scraper.database.lectores_en_paralelo --paralelo 4 --apply
+  paso "fin"
+}
+linea_inst_univ() {
+  paso "institutos universitarios"; $PY -m rumbo_scraper.database.lectores_en_paralelo --paralelo 3 --apply CEMIC IUNIR IB IUGNA IUSM IUCBC IUPFA IUPS IUCSB IUSE ESEADE
   paso "fin"
 }
 linea_uni_ocr() {
-  paso "planes escaneados (OCR)"; $PY -m rumbo_scraper.database.lectores_en_paralelo --escaneados --paralelo 2 --apply
+  paso "planes escaneados (OCR)"; nice -n 10 $PY -m rumbo_scraper.database.lectores_en_paralelo --escaneados --paralelo 2 --apply
   paso "fin"
 }
 linea_uni_haiku() {
@@ -61,7 +65,7 @@ linea_cursos() {
 # Each line runs again as soon as it ends (the loop calls this every few minutes): a line still running is left alone,
 # and a slow one does not hold the others. What keeps a site from being read twice in a row is each reader's own rule.
 # A whole line that runs longer than its limit is stopped and warned of (maquina_fija/avisos.log): something in it hangs.
-declare -A LIMITE=([uni_codigo]=2h [uni_ocr]=1h [uni_haiku]=1h [uni_enlaces]=2h [terciarios]=1h [pos_datos]=1h [pos_planes]=2h [academias]=30m [cursos]=1h [vigilancia]=1h)
+declare -A LIMITE=([uni_codigo]=40m [inst_univ]=30m [uni_ocr]=45m [uni_haiku]=30m [uni_enlaces]=40m [terciarios]=30m [pos_datos]=40m [pos_planes]=40m [academias]=30m [cursos]=40m [vigilancia]=30m)
 avisar() { printf '%s\t%s\t%s\t%s\n' "$(date '+%F %H:%M')" "$1" "línea completa" "$2" >> maquina_fija/avisos.log; }
 lanzar() {
   local linea=$1
@@ -76,4 +80,4 @@ linea_vigilancia() {
 }
 # (Called as ``automatico.sh __linea NAME`` it runs that one line, so a limit can stop it.)
 if [ "${1:-}" = "__linea" ]; then "linea_$2"; exit; fi
-for l in uni_codigo uni_ocr uni_haiku uni_enlaces terciarios pos_datos pos_planes academias cursos vigilancia; do lanzar "$l"; done
+for l in uni_codigo inst_univ uni_ocr uni_haiku uni_enlaces terciarios pos_datos pos_planes academias cursos vigilancia; do lanzar "$l"; done
