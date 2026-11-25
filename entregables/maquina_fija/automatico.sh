@@ -65,7 +65,7 @@ linea_cursos() {
 # Each line runs again as soon as it ends (the loop calls this every few minutes): a line still running is left alone,
 # and a slow one does not hold the others. What keeps a site from being read twice in a row is each reader's own rule.
 # A whole line that runs longer than its limit is stopped and warned of (maquina_fija/avisos.log): something in it hangs.
-declare -A LIMITE=([uni_codigo]=75m [inst_univ]=30m [uni_ocr]=75m [uni_haiku]=30m [uni_enlaces]=40m [terciarios]=30m [pos_datos]=40m [pos_planes]=40m [academias]=30m [cursos]=40m [vigilancia]=30m)
+declare -A LIMITE=([uni_codigo]=75m [inst_univ]=30m [uni_ocr]=100m [uni_haiku]=30m [uni_enlaces]=40m [terciarios]=30m [pos_datos]=75m [pos_planes]=40m [academias]=30m [cursos]=40m [vigilancia]=30m)
 avisar() { printf '%s\t%s\t%s\t%s\n' "$(date '+%F %H:%M')" "$1" "línea completa" "$2" >> maquina_fija/avisos.log; }
 lanzar() {
   local linea=$1
