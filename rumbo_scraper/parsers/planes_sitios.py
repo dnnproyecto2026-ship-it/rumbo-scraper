@@ -8989,3 +8989,28 @@ def plan_indice_numerado(texto: str) -> list[tuple[str, int]]:
             continue
         _agregar(materias, nombre, anio)
     return desde_el_primero(sorted(materias, key=lambda m: m[1]))
+
+
+_PREFIJO_DE_MODULO = re.compile(r"(?i)^(?:(?:primer|segundo|tercer|cuarto)\s+año\s+)?"
+                                r"(?:campo\s+de\s+(?:la\s+)?formaci[oó]n\s+(?:general|espec[ií]fica|de\s+fundamento)\s+)?"
+                                r"(?:m[oó]dulo\s*:\s*)?")
+_NO_ES_UNIDAD = re.compile(r"(?i)^(?:trayecto\b|integrado\s+por\b)")
+_PALABRA_CORTA = {"de", "y", "en", "a", "la", "el", "e", "o", "u", "al", "un", "su", "se", "lo", "i", "ii", "iii", "iv", "v",
+                  "vi", "1", "2", "3", "4", "tic", "tv", "ia", "es", "no", "ii:", "i:", "-", "–"}
+
+
+def plan_pba_tecnicatura(texto: str) -> list[tuple[str, int]]:
+    """A Buenos Aires tertiary technical design (``plan_carga_horaria_con_tildes``) with the table's own labels taken
+    off its names ("Primer año Módulo: Economía" is "Economía"), the lines that describe a track left out, and
+    nothing at all when the file's text comes with its words broken apart ("M at em át ica")."""
+    materias: list[tuple[str, int]] = []
+    for nombre, anio in plan_carga_horaria_con_tildes(texto):
+        nombre = _PREFIJO_DE_MODULO.sub("", nombre).strip()
+        # (The accents' vocabulary takes "de" and "el" for the verb and the pronoun in some of these files.)
+        nombre = re.sub(r"\bdé\b", "de", re.sub(r"(?<![.:]) él\b", " el", nombre))
+        if not nombre or _NO_ES_UNIDAD.match(nombre):
+            continue
+        materias.append((nombre[0].upper() + nombre[1:], anio))
+    palabras = [p.lower().strip(".,()") for n, _ in materias for p in n.split()]
+    sueltas = [p for p in palabras if 0 < len(p) <= 2 and p not in _PALABRA_CORTA and not p.isdigit()]
+    return [] if palabras and len(sueltas) / len(palabras) > 0.03 else materias

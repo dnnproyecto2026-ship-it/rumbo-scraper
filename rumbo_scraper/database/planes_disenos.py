@@ -66,6 +66,87 @@ def _especial(orientacion: str) -> Any:
 # school map gives it.
 DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
     "Buenos Aires": {
+        "Tecnicatura Superior en Administración Agropecuaria": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Administracion%20Agropecuaria%20-%20Res.%205032-19%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Hotelería": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Hoteler%C3%ADa%20Res%202685-20%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Administración con Orientación en Marketing": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Adm.%20con%20Orientacion%20en%20Marketing%20-%20Res.%205834_03%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Administración Pública": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Administracion%20Publica%20-%20Res.%20457-23%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Comunicación Multimedial": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Comunicaci%C3%B3n%20Multimedial%20-%20Res.%206179_03%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Producción Agrícola Ganadera": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Producci%C3%B3n%20Agr%C3%ADcola%20Ganadera%20-%20Res.%204343-19%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Bibliotecología": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Bibliotecologia%20-%20Res.%205497-23%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Emergencias de Salud": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Emergencias%20de%20Salud%20-%20Res.%2042-17%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Hemoterapia": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Hemoterapia%20-%20Res.%201789_09%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Publicidad": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Publicidad%20-%20Res%203805_06%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Gestoría": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Gestor%C3%ADa%20-%20Res.%204103_03%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Gestión Cultural": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Gesti%C3%B3n%20Cultural%20-%20Res.%20686_07%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Salud con Especialidad en Cardiología": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Salud%20con%20Especialidad%20en%20Cardiolog%C3%ADa%20-%20Res.%201687-06%20Res%204274-08%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Esterilización": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Esterilizaci%C3%B3n%20-%20Res.%20530_09%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Farmacia Hospitalaria": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Farmacia%20Hospitalaria%20-%20Res.%205621-19%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Construcciones Navales": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Construcciones%20Navales%20-%20Res.%20678_07%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Comercio Internacional": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Comercio%20Internacional.%20Res.%205310-24%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Industrias Agroalimentarias": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Industrias%20Agroalimentarias%20-%20Res.%203373_06%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Paisajismo": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Paisajismo%20-%20Res.%203808_06%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Administración con Orientación en Cooperativas y Mutuales": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Adm.%20%20con%20Orient.%20Cooperativas%20y%20mutuales%20-%20Res.%204033_05%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Bibliotecología en Instituciones Educativas": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Bibliotecolog%C3%ADa%20de%20Instituciones%20Educativas%20-%20Res.%205498-23%20y%20Res.%204021-24%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Locución": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Locuci%C3%B3n%20-%20Res.%202368_07%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Administración con Orientación en Comercio Exterior": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Adm.%20con%20Orientacion%20en%20Comercio%20Exterior%20-%20Res.%205836_03%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Promoción y Desarrollo de Emprendimientos Agropecuarios": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Promoci%C3%B3n%20y%20Desarrollo%20de%20Emprendimientos%20Agropecuarios-%20Res.%203365_06%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Análisis, Desarrollo y Programación de Aplicaciones": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20An%C3%A1lisis%2C%20Desarrollo%20y%20Programaci%C3%B3n%20de%20Aplicaciones%20-%20Res.%206175-03%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Recursos Humanos": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Recursos%20Humanos%20-%20Res.%205311-24%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
+        "Tecnicatura Superior en Paleontología": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Paleontolog%C3%ADa%20-%20Res.%202785-20%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tecnicatura),
         _SECUNDARIA + "Matemática": (_PBA + "2026-08/Matem%C3%A1tica.pdf", planes_sitios.plan_diseno_pba),
         _SECUNDARIA + "Lengua y Literatura": (_PBA + "2026-08/Lengua%20y%20literatura.pdf",
                                               planes_sitios.plan_diseno_pba),
