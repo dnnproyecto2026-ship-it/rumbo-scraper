@@ -286,6 +286,11 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
         "Profesorado de Educación Física": (_CBA + "D_CURRICULAR_FINAL_DE_ED_FISICA_2013.pdf",
                                             functools.partial(planes_sitios.plan_cordoba, "EDUCACIÓN FÍSICA")),
     },
+    "Río Negro": {
+        "Profesorado de Educación Primaria": (
+            "https://ifdvregina-rng.infd.edu.ar/sitio/wp-content/uploads/2020/08/primaria_18-11-15.pdf",
+            planes_sitios.plan_indice_numerado),
+    },
     "Catamarca": {
         "Profesorado de Educación Primaria": (
             "https://iescubas-cat.infd.edu.ar/sitio/wp-content/uploads/2021/05/"

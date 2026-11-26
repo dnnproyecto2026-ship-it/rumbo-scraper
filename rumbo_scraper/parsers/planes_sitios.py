@@ -8956,3 +8956,36 @@ def plan_palermo(html: str) -> list[tuple[str, int]]:
                 codigo.decompose()
             _agregar(materias, clean_text(nombre.get_text(" ", strip=True)), int(anio.group(1)))
     return materias
+
+
+_LINEA_DE_INDICE = re.compile(r"^\s*(\d+(?:\.\d+){1,5})\.?\s+(.+?)[\s.]*Pág\.?\s*\d+\s*$")
+_ANIO_EN_EL_INDICE = re.compile(r"(?i)\s*\(?\s*\b(primer|segundo|tercer|cuarto|quinto)\s+año\b\s*\)?\s*$")
+_ORDEN_DEL_ANIO = {"primer": 1, "segundo": 2, "tercer": 3, "cuarto": 4, "quinto": 5}
+
+
+def plan_indice_numerado(texto: str) -> list[tuple[str, int]]:
+    """A design whose numbered index names every unit and its year: after the
+    unit ("Matemática y su Didáctica I (Primer año)", "Práctica Docente I
+    PRIMER AÑO") or as the section it is listed under ("6.2.1 PRIMER AÑO",
+    then "6.2.1.3 Pedagogía"; Río Negro's Primaria). A numbered line with no
+    year of either kind is a chapter's heading, not a unit."""
+    materias: list[tuple[str, int]] = []
+    seccion: tuple[str, int] | None = None
+    for linea in texto.splitlines():
+        m = _LINEA_DE_INDICE.match(linea)
+        if not m:
+            continue
+        numero, nombre = m.group(1), " ".join(m.group(2).split())
+        con_anio = _ANIO_EN_EL_INDICE.search(nombre)
+        if con_anio:
+            nombre = nombre[:con_anio.start()].strip()
+            anio = _ORDEN_DEL_ANIO[con_anio.group(1).lower()]
+            if not nombre:  # "6.2.1 PRIMER AÑO": the section its units hang from
+                seccion = (numero + ".", anio)
+                continue
+        elif seccion and numero.startswith(seccion[0]):
+            anio = seccion[1]
+        else:
+            continue
+        _agregar(materias, nombre, anio)
+    return desde_el_primero(sorted(materias, key=lambda m: m[1]))
