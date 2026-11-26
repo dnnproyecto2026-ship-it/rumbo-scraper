@@ -2567,18 +2567,20 @@ def _filas_con_codigo(texto_con_columnas: str, anio_de: Any, corte: re.Pattern, 
 
 
 _ANIO_DE_TABLA_PDF = re.compile(r"(?i)^\s*(primer|segundo|tercer|cuarto|quinto|sexto)\s+año\b")
-_COLUMNA_DE_UNIDADES = re.compile(r"(?i)^(unidades?|espacios?)\s+curricular(es)?$|^asignaturas?$")
+_COLUMNA_DE_UNIDADES = re.compile(r"(?i)^(unidad(es)?|espacios?)\s+curricular(es)?$|^asignaturas?$")
 
 
 def plan_tablas_pdf_por_anio(ruta: str) -> list[tuple[str, int]]:
     """A design laid out as a table per year (``pdfplumber``), the year in
     its first row ("PRIMER AÑO (1056 horas cátedras – 704 horas reloj)") and
     a column of its units ("UNIDADES CURRICULARES"; Santiago del Estero's
-    Primaria). The institution's own slots ("1 espacio cuatrimestral") are
-    not a unit of the plan."""
+    Primaria, Catamarca's "Unidad Curricular"). The institution's own slots
+    ("1 espacio cuatrimestral") are not a unit of the plan. A first year whose
+    heading is outside its table (Catamarca's Inicial) is the table of units
+    just before the second year's, and only when no table says the first."""
     import pdfplumber
 
-    materias: list[tuple[str, int]] = []
+    tablas: list[tuple[int | None, tuple[int, int], list[list[str]]]] = []
     with pdfplumber.open(ruta) as pdf:
         for pagina in pdf.pages:
             for tabla in pagina.extract_tables():
@@ -2587,12 +2589,22 @@ def plan_tablas_pdf_por_anio(ruta: str) -> list[tuple[str, int]]:
                              if (m := _ANIO_DE_TABLA_PDF.match(c))), None)
                 columna = next(((i, j) for i, fila in enumerate(filas[:4]) for j, c in enumerate(fila)
                                 if _COLUMNA_DE_UNIDADES.match(c)), None)
-                if not anio or not columna:
-                    continue
-                for fila in filas[columna[0] + 1:]:
-                    nombre = fila[columna[1]] if columna[1] < len(fila) else ""
-                    if nombre and not re.match(r"(?i)^\d+\s+espacios?\b", nombre):
-                        _agregar(materias, nombre, anio)
+                if columna:
+                    tablas.append((anio, columna, filas))
+    if not any(anio == 1 for anio, _, _ in tablas):
+        for n in range(1, len(tablas)):
+            anterior = tablas[n - 1]
+            if tablas[n][0] == 2 and anterior[0] is None:
+                tablas[n - 1] = (1, anterior[1], anterior[2])
+                break
+    materias: list[tuple[str, int]] = []
+    for anio, columna, filas in tablas:
+        if not anio:
+            continue
+        for fila in filas[columna[0] + 1:]:
+            nombre = fila[columna[1]] if columna[1] < len(fila) else ""
+            if nombre and not re.match(r"(?i)^\d+\s+espacios?\b", nombre):
+                _agregar(materias, nombre, anio)
     return desde_el_primero(materias)
 
 

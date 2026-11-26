@@ -287,6 +287,12 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
                                             functools.partial(planes_sitios.plan_cordoba, "EDUCACIÓN FÍSICA")),
     },
     "Catamarca": {
+        "Profesorado de Educación Primaria": (
+            "https://iescubas-cat.infd.edu.ar/sitio/wp-content/uploads/2021/05/"
+            "DCJ-Profesorado-de-Educacion-Primaria-2018.pdf", planes_sitios.plan_tablas_pdf_por_anio),
+        "Profesorado de Educación Inicial": (
+            "https://iescubas-cat.infd.edu.ar/sitio/wp-content/uploads/2021/05/"
+            "DCJ-Profesorado-de-Educacion-Inicial-2018-2.pdf", planes_sitios.plan_tablas_pdf_por_anio),
         # The Lineamientos (2016) of the IES Belén's site; the Diseño Curricular 2018 on the same site is a
         # scan with the same units and the same 2928 hours.
         "Tecnicatura Superior en Enfermería": (
