@@ -6347,5 +6347,95 @@
    "https://www.fi.unsj.edu.ar/panel_fi/archivos/carreras_grado/de629a53-aaa3-11f0-b777-96b8d93456aa.pdf"
   ],
   "revisado": "2026-11-29"
+ },
+ {
+  "universidad": "UNaM",
+  "carrera": "Arquitectura, Urbanismo y Territorio",
+  "carrera_id": null,
+  "motivo": "El plan oficial es un PDF escaneado (sin texto).",
+  "documentos": [
+   "https://www.fayd.unam.edu.ar/sites/default/files/block/attach/AUT-Resol%20093-2026.pdf"
+  ],
+  "revisado": "2026-11-29"
+ },
+ {
+  "universidad": "UNaM",
+  "carrera": "Licenciatura en Comunicación Social",
+  "carrera_id": null,
+  "motivo": "La página ordena las materias por ciclos (Introductorio, Desarrollo, Orientación), no por años: no se puede saber el año de cada materia.",
+  "documentos": [
+   "https://www.fhycs.unam.edu.ar/portada/licenciatura-en-comunicacion-social/"
+  ],
+  "revisado": "2026-11-29"
+ },
+ {
+  "universidad": "UNaM",
+  "carrera": "Licenciatura en Letras",
+  "carrera_id": null,
+  "motivo": "La página ordena las materias por ciclos (Introductorio, Desarrollo, Orientación), no por años: no se puede saber el año de cada materia.",
+  "documentos": [
+   "https://www.fhycs.unam.edu.ar/portada/licenciatura-en-letras/"
+  ],
+  "revisado": "2026-11-29"
+ },
+ {
+  "universidad": "UNaM",
+  "carrera": "Profesorado de Educación Tecnológica",
+  "carrera_id": null,
+  "motivo": "El plan oficial es un PDF escaneado (sin texto).",
+  "documentos": [
+   "https://www.fayd.unam.edu.ar/sites/default/files/block/attach/PET-Plan%20de%20estudio%20RCD%2095-2024.pdf"
+  ],
+  "revisado": "2026-11-29"
+ },
+ {
+  "universidad": "UNaM",
+  "carrera": "Profesorado en Artes Plásticas",
+  "carrera_id": null,
+  "motivo": "El plan oficial es un PDF escaneado (sin texto).",
+  "documentos": [
+   "https://www.fayd.unam.edu.ar/sites/default/files/block/attach/PAP-Plan%20de%20estudio%20RCD%20093-2024.pdf"
+  ],
+  "revisado": "2026-11-29"
+ },
+ {
+  "universidad": "UNaM",
+  "carrera": "Profesorado en Letras",
+  "carrera_id": null,
+  "motivo": "La página ordena las materias por ciclos (Introductorio, Desarrollo, Orientación), no por años: no se puede saber el año de cada materia.",
+  "documentos": [
+   "https://www.fhycs.unam.edu.ar/portada/profesorado-en-letras/"
+  ],
+  "revisado": "2026-11-29"
+ },
+ {
+  "universidad": "UNaM",
+  "carrera": "Técnico Universitario en Producción Agropecuaria",
+  "carrera_id": null,
+  "motivo": "No se encontró el plan publicado: no career page on fcf.unam.edu.ar (old URL 404, not in careers list; only news items mention the Tecnicatura)",
+  "documentos": [
+   "https://www.fcf.unam.edu.ar/carreras/"
+  ],
+  "revisado": "2026-11-29"
+ },
+ {
+  "universidad": "UNaM",
+  "carrera": "Técnico en Equipamiento Agroindustrial",
+  "carrera_id": null,
+  "motivo": "No se encontró el plan publicado: TUEA panel on FIO Carreras page says 'Sin inscripción actual'; its 'Resumido/Completo' links wrongly point to TUIE (Instalaciones Eléctricas) files and Res 38/18 link is not a PDF; Rumbo's URL (id=98)",
+  "documentos": [
+   "https://www.fio.unam.edu.ar/index.php?option=com_sppagebuilder&view=page&id=12&Itemid=556"
+  ],
+  "revisado": "2026-11-29"
+ },
+ {
+  "universidad": "UNaM",
+  "carrera": "Técnico en Medios Audiovisuales y Fotografía",
+  "carrera_id": null,
+  "motivo": "El plan oficial es un PDF escaneado (sin texto).",
+  "documentos": [
+   "https://www.fayd.unam.edu.ar/sites/default/files/block/attach/MAF-Plan%20de%20estudio%20RCD%2097-2024.pdf"
+  ],
+  "revisado": "2026-11-29"
  }
 ]
