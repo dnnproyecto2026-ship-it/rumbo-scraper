@@ -8072,7 +8072,7 @@ def plan_ucu(html: str) -> list[tuple[str, int]]:
         if anio is None:
             continue
         # The plan ends at its next heading: a long line, or one that closes with a colon.
-        if len(linea) > 90 or linea.endswith(":") or re.match(r"(?i)(?:facultad|escuela|departamento) de\b|(?:perfil|t[íi]tulo|alcances|requisitos|salida|contacto|consultas|solicit[áa]|duraci[óo]n|modalidad\b|sede|inscrip)", linea):
+        if len(linea) > 90 or linea.endswith(":") or re.match(r"(?i)(?:facultad|escuela|departamento) de\b|(?:elegir|solicit[aá]|consult[aá]|complet[aá])\b|(?:perfil|t[íi]tulo|alcances|requisitos|salida|contacto|consultas|solicit[áa]|duraci[óo]n|modalidad\b|sede|inscrip)", linea):
             break
         if not optativas:
             _agregar(materias, linea, anio)

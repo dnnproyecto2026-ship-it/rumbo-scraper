@@ -512,7 +512,7 @@ class PlanUcu(unittest.TestCase):
                 "<h4>Primer Año</h4><h5>Primer cuatrimestre:</h5><p>Contabilidad I</p><p>Matemática I</p>"
                 "<h5>Segundo cuatrimestre</h5><p>Contabilidad II</p><p>Optativas</p><p>Bancos</p>"
                 "<h4>Segundo Año</h4><h5>Primer cuatrimestre</h5><p>Contabilidad III</p>"
-                "<p>Facultad de Ciencias Económicas</p><p>Marketing</p></main>")
+                "<p>Elegir Centro Regional para consulta</p><p>Facultad de Ciencias Económicas</p><p>Marketing</p></main>")
         self.assertEqual(plan_ucu(html), [("Contabilidad I", 1), ("Matemática I", 1),
                                           ("Contabilidad II", 1), ("Contabilidad III", 2)])
 
