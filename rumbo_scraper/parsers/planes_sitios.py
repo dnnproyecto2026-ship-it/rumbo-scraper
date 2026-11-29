@@ -6340,6 +6340,35 @@ def plan_tabla_anio_orden(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_eco_unca(js: str, carrera: str) -> list[tuple[str, int]]:
+    """UNCA Económicas' site is built by script: its bundle maps each career
+    to the view that shows it (``{id:"Contador Público",component:Oi}``), the
+    view groups an array of rows by their year (``Ti.reduce(...)``), and each
+    row is ``{Año:"PRIMER AÑO",Código:"151",Asignatura:"Teoría Contable",...}``.
+    Only rows under a year count: the optativas, the notes, the final
+    integration space and the knowledge accreditation are not a year's
+    subjects. A subject given by its chairs ("Derecho Civil (Cátedra A)",
+    "(Cátedra B)") is one subject."""
+    vista = re.search(r'\{id:"' + re.escape(carrera) + r'",component:([\w$]+)\}', js or "")
+    if not vista:
+        return []
+    funcion = re.search(r"function " + re.escape(vista.group(1)) + r"\([^)]*\)\{.{0,300}?([\w$]+)\.reduce\(", js, re.S)
+    if not funcion:
+        return []
+    arreglo = re.search(r"[^\w$]" + re.escape(funcion.group(1)) + r"=\[(\{A\u00f1o:.*?)\}\]", js, re.S)
+    if not arreglo:
+        return []
+    materias: list[tuple[str, int]] = []
+    for fila in re.finditer(r'A\u00f1o:"([^"]*)",C\u00f3digo:"[^"]*",Asignatura:"([^"]*)"', arreglo.group(1)):
+        rotulo = fila.group(1)
+        ordinal = re.search(r"(?i)\b(primer|segundo|tercer|cuarto|quinto|sexto)\s+a[nñ]o\b", rotulo)
+        if not ordinal or re.search(r"(?i)acreditaci", rotulo):
+            continue
+        nombre = re.sub(r"(?i)\s*\(c[aá]tedra\s+\w\)\s*$", "", fila.group(2))
+        _agregar(materias, nombre, _ORDINALES[ordinal.group(1).lower()])
+    return desde_el_primero(materias)
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order

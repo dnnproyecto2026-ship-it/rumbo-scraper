@@ -763,3 +763,18 @@ class PlanUncaUnjuTests(unittest.TestCase):
 <tr><td></td><td>800</td></tr></table>"""
         self.assertEqual(plan_tabla_anio_orden(html), [
             ("Filosofía y Epistemología", 1), ("Teoría de los Sistemas Operativos", 1), ("Didáctica y Currículum", 2)])
+
+    def test_eco_unca_vista_de_cada_carrera(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_eco_unca
+
+        js = ('let A=[{id:"Contador Público",component:Oi}];'
+              'Ti=[{Año:"PRIMER AÑO",Código:"151",Asignatura:"Teoría Contable",Horas_Sem:"4"},'
+              '{Año:"PRIMER AÑO",Código:"152",Asignatura:"Derecho Civil (Cátedra A)",Horas_Sem:"4"},'
+              '{Año:"PRIMER AÑO",Código:"",Asignatura:"Derecho Civil (Cátedra B)",Horas_Sem:"4"},'
+              '{Año:"SEGUNDO AÑO",Código:"156",Asignatura:"Derecho Comercial",Horas_Sem:"4"},'
+              '{Año:"Optativas",Código:"190",Asignatura:"Marketing",Horas_Sem:"4"},'
+              '{Año:"ACREDITACIÓN DE CONOCIMIENTOS AL FINALIZAR EL CICLO BÁSICO",Código:"",Asignatura:"Inglés",Horas_Sem:""}],'
+              'x=1;function Oi(l,s){ua(s,!1);let e=na([]);Aa(()=>{j(e,Ti.reduce((d,u)=>d,{}))})}')
+        self.assertEqual(plan_eco_unca(js, "Contador Público"), [
+            ("Teoría Contable", 1), ("Derecho Civil", 1), ("Derecho Comercial", 2)])
+        self.assertEqual(plan_eco_unca(js, "Licenciatura en Economía"), [])
