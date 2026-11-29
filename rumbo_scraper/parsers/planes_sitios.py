@@ -9014,3 +9014,67 @@ def plan_pba_tecnicatura(texto: str) -> list[tuple[str, int]]:
     palabras = [p.lower().strip(".,()") for n, _ in materias for p in n.split()]
     sueltas = [p for p in palabras if 0 < len(p) <= 2 and p not in _PALABRA_CORTA and not p.isdigit()]
     return [] if palabras and len(sueltas) / len(palabras) > 0.03 else materias
+
+
+_UNIDAD_NUMERADA = re.compile(r"^(\d{1,2})\s*\.\s*(\D.*)$")
+_NO_CONTINUA = re.compile(r"(?i)^(sub\s*total|total|[1-5]\s*[°º]|campo|fundament|general|espec[ií]fica|pr[aá]ctica\s+prof|"
+                          r"trayecto|a[ñn]o|unidad|m[oó]dulos?|cobertura|\d)|cuatri")
+
+
+def unidades_numeradas_por_anio(filas: list[list[str]]) -> list[tuple[str, int]]:
+    """The units of a table that numbers them, a column per term, a "Sub Total" row closing each year and a "Total"
+    row the plan. Nothing unless the numbers run from 1 without a gap: that is what says the table was read whole."""
+    unidades: dict[int, list] = {}
+    abajo: dict[int, int] = {}
+    anio, cerrado = 1, False
+    for fila in filas:
+        celdas = [" ".join((c or "").split()) for c in fila]
+        primera = next((c for c in celdas if c), "")
+        if unidades and re.match(r"(?i)^sub\s*total", primera):
+            anio, abajo = anio + 1, {}
+            continue
+        if unidades and re.match(r"(?i)^total\b", primera):
+            cerrado = True
+            break
+        numeradas = False
+        for j, celda in enumerate(celdas):
+            m = _UNIDAD_NUMERADA.match(celda)
+            if not m:
+                continue
+            numero = int(m.group(1))
+            if numero not in unidades and (unidades or numero == 1):
+                unidades[numero] = [m.group(2), anio]
+                abajo[j], numeradas = numero, True
+        if not numeradas:
+            # A name that goes on in the next row, under the same column.
+            for j, celda in enumerate(celdas):
+                if celda and j in abajo and not _NO_CONTINUA.search(celda):
+                    unidades[abajo[j]][0] += " " + celda
+    if not cerrado or len(unidades) < 15 or sorted(unidades) != list(range(1, len(unidades) + 1)):
+        return []
+    def limpio(nombre: str) -> str:
+        # An asterisk and its footnote's number go; a course's own number ("Arte Culinario 2") stays. A word the
+        # cell broke with a hyphen ("mineralo- gía") is one word again.
+        return re.sub(r"(?<=[a-záéíóúñ])- (?=[a-záéíóúñ])", "", re.sub(r"\s*\*+\d?", "", nombre)).strip()
+
+    return [(limpio(unidades[n][0]), unidades[n][1]) for n in sorted(unidades)]
+
+
+def plan_pba_numerado(ruta: str) -> list[tuple[str, int]]:
+    """A Buenos Aires design of the 2022-2025 resolutions: its "Estructura curricular" numbers every unit."""
+    import pdfplumber
+
+    filas: list[list[str]] = []
+    with pdfplumber.open(ruta) as pdf:
+        for pagina in pdf.pages[:40]:
+            for tabla in pagina.extract_tables():
+                if filas or any(_UNIDAD_NUMERADA.match(" ".join((c or "").split())) and (c or "").strip().startswith("1")
+                                for fila in tabla for c in fila):
+                    filas += tabla
+            leidas = unidades_numeradas_por_anio(filas)
+            if leidas:
+                return leidas
+    return []
+
+
+plan_pba_numerado.ruta = True  # type: ignore[attr-defined]

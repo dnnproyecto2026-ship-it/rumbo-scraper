@@ -66,6 +66,18 @@ def _especial(orientacion: str) -> Any:
 # school map gives it.
 DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
     "Buenos Aires": {
+        "Tecnicatura Superior en Servicios Gastronómicos": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Servicios%20Gastron%C3%B3micos%20-%20Res.%206176-25%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_numerado),
+        "Tecnicatura Superior en Gestión de Energías Renovables": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Gesti%C3%B3n%20de%20energias%20Renovables%20Res.%202729_22%20y%206185_25%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_numerado),
+        "Tecnicatura Superior en Gastronomía": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Gastronomia%20-%20Res.%206193_25%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_numerado),
+        "Tecnicatura Superior en Minería": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Mineria%20-%20Res.%203834-22%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_numerado),
         "Tecnicatura Superior en Administración Agropecuaria": (
             "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Administracion%20Agropecuaria%20-%20Res.%205032-19%20y%20Anexos.pdf",
             planes_sitios.plan_pba_tecnicatura),
