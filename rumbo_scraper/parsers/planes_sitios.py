@@ -6689,6 +6689,24 @@ def plan_fce_unju_columnas(texto: str, columna: int) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_programa_fceqyn(html: str) -> list[tuple[str, int]]:
+    """UNaM Exactas' "Programa" page of each career: a table per year,
+    headed "1º Año" just above it, its rows "Materia | Profesor Responsable
+    | Equipo de Cátedra | Resolución". The subject is the first cell; the
+    header row is not one."""
+    materias: list[tuple[str, int]] = []
+    for tabla in BeautifulSoup(html or "", "html.parser").find_all("table"):
+        titulo = tabla.find_previous(["h1", "h2", "h3", "h4", "h5", "h6", "strong"])
+        anio = anio_de(_texto(titulo)) if titulo else None
+        if not anio:
+            continue
+        for fila in tabla.find_all("tr"):
+            celdas = [_texto(c) for c in fila.find_all(["td", "th"])]
+            if celdas and celdas[0] and not re.fullmatch(r"(?i)materias?|asignaturas?", celdas[0]):
+                _agregar(materias, celdas[0], anio)
+    return desde_el_primero(materias)
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order

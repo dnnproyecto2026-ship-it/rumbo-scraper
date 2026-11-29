@@ -913,3 +913,14 @@ class PlanFcejuFceduTests(unittest.TestCase):
             ("Auditoria I", 2), ("Impuestos II", 2)])
         self.assertEqual(plan_fce_unju_columnas(texto, 1), [
             ("Introducción a la Contabilidad", 1), ("Teoría General de la Administración", 1), ("Marketing", 2)])
+
+
+class PlanProgramaFceqynTests(unittest.TestCase):
+    def test_tabla_por_anio(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_programa_fceqyn
+
+        html = """<h3>1º Año</h3><table><tr><td>Materia</td><td>Profesor Responsable</td><td>Resolución</td></tr>
+<tr><td>Algoritmo y Estructura de Datos I</td><td>Vialey, Mario R.</td><td>409-15</td></tr></table>
+<h3>2º Año</h3><table><tr><td>Materia</td><td>Profesor Responsable</td></tr>
+<tr><td>Matemática III</td><td>Matiauda, Mario</td></tr></table>"""
+        self.assertEqual(plan_programa_fceqyn(html), [("Algoritmo y Estructura de Datos I", 1), ("Matemática III", 2)])
