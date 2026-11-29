@@ -6202,6 +6202,9 @@ def plan_umendoza_pagina(html: str) -> list[tuple[str, int]]:
     a year ("CONDICIÓN FINAL DE EGRESO", "ÁREAS DE ORIENTACIÓN") ends the plan."""
     soup = BeautifulSoup(html or "", "html.parser")
     for panel in soup.select(".fl-tabs-panel-content"):
+        por_semestre = plan_umendoza_semestres(panel.get_text("\n"))
+        if por_semestre:
+            return por_semestre
         materias: list[tuple[str, int]] = []
         anio = None
         for elemento in panel.find_all(["h2", "h3", "h4", "p"]):
@@ -6225,6 +6228,36 @@ def plan_umendoza_pagina(html: str) -> list[tuple[str, int]]:
         if materias:
             return desde_el_primero(materias)
     return []
+
+
+def plan_umendoza_semestres(texto: str) -> list[tuple[str, int]]:
+    """A UMendoza plan whose every subject carries its semester ("Currículum
+    I (S1)", the Profesorado para Profesionales'): its headings say "PRIMER
+    AÑO", "SEGUNDO AÑO", "TERCER AÑO" but are the three semesters the page
+    says the cycle lasts, so the year is the semester's (S1 and S2 the first,
+    S3 the second). The "Optativa" slot and the list of optativas after it are
+    choices, not subjects. A plan with a subject without its semester is not
+    read this way."""
+    materias: list[tuple[str, int]] = []
+    sin_semestre = False
+    dentro = False
+    for linea in texto.split("\n"):
+        linea = clean_text(linea)
+        if re.fullmatch(r"(?i)(?:primer|segundo|tercer|cuarto|quinto|sexto) a[nñ]o", linea):
+            dentro = True
+            continue
+        if not dentro or not linea:
+            continue
+        m = re.fullmatch(r"(.+?)\s*\(S(\d)\)", linea)
+        if not m:
+            if re.fullmatch(r"(?i)optativas?|requisitos? de ingreso\b.*", linea):
+                break
+            sin_semestre = True
+            continue
+        if re.fullmatch(r"(?i)optativas?", m.group(1)):
+            continue
+        _agregar(materias, m.group(1), (int(m.group(2)) + 1) // 2)
+    return [] if sin_semestre else materias
 
 
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:

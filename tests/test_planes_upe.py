@@ -51,6 +51,17 @@ class PlanUmendozaPagina(unittest.TestCase):
         self.assertEqual(plan_umendoza_pagina(html), [
             ("Derecho Romano", 1), ("Introducción al Derecho", 1), ("Derecho Civil – Parte General", 2)])
 
+    def test_anios_que_son_semestres(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_umendoza_pagina
+
+        html = """<div class="fl-tabs-panel-content"><h2>Plan de estudio</h2><p>(S) = materia con régimen de dictado semestral.</p>
+<h4>PRIMER AÑO</h4><p>Sujeto del Aprendizaje I (S1)<br/>Currículum I (S1)</p>
+<h4>SEGUNDO AÑO</h4><p>Currículum II (S2)</p>
+<h4>TERCER AÑO</h4><p>Residencia e Investigación (S3)<br/>Optativa (S3)</p>
+<h4>Optativas</h4><p>Evaluación de los Aprendizajes</p><h4>Requisito de ingreso al Profesorado</h4></div>"""
+        self.assertEqual(plan_umendoza_pagina(html), [
+            ("Sujeto del Aprendizaje I", 1), ("Currículum I", 1), ("Currículum II", 1), ("Residencia e Investigación", 2)])
+
 
 class PlanFhuUnse(unittest.TestCase):
     def test_modulos_y_numeros_fuera(self):
