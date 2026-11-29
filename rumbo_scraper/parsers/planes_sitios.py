@@ -6260,6 +6260,53 @@ def plan_umendoza_semestres(texto: str) -> list[tuple[str, int]]:
     return [] if sin_semestre else materias
 
 
+def plan_fts_uner(html: str) -> list[tuple[str, int]]:
+    """UNER Trabajo Social's career pages: an accordion item per year
+    ("Primer año"), each subject an item of its list written with its
+    credits ("Teoría Social (6 créditos) VER PROGRAMA", its correlatives
+    under it). Only items with their credits are subjects: the "CRÉDITOS
+    LIBRES" note and the language accreditation's levels are not."""
+    materias: list[tuple[str, int]] = []
+    for item in BeautifulSoup(html or "", "html.parser").select(".eael-accordion-list"):
+        titulo = item.select_one(".eael-accordion-tab-title")
+        anio = anio_de(_texto(titulo)) if titulo else None
+        if not anio:
+            continue
+        for li in item.select(".eael-accordion-content li"):
+            m = re.match(r"(.+?)\s*\(\s*\d+\s*cr[ée]ditos?\s*\)", _texto(li))
+            if m:
+                _agregar(materias, m.group(1), anio)
+    return desde_el_primero(materias)
+
+
+def plan_fcal_uner(html: str) -> list[tuple[str, int]]:
+    """UNER Ciencias de la Alimentación's plan pages: a table per year,
+    headed by a row of its own ("Primer Año"), its rows two terms side by
+    side ("Cod. | MODULO 1 | HORAS/SEM | HORAS TOTALES" twice). A subject is
+    a code followed by its name; the totals and the "Normativa
+    complementaria" table are not subjects."""
+    materias: list[tuple[str, int]] = []
+    anio = None
+    codigos: list[int] = []
+    for fila in BeautifulSoup(html or "", "html.parser").select("table tr"):
+        celdas = [_texto(c) for c in fila.find_all(["td", "th"])]
+        if len(celdas) == 1:
+            anio = anio_de(celdas[0])
+            codigos = []
+            continue
+        # (The header row says where each term's codes are.)
+        if any(re.fullmatch(r"(?i)c[oó]d\.?", c) for c in celdas):
+            codigos = [i for i, c in enumerate(celdas) if re.fullmatch(r"(?i)c[oó]d\.?", c)]
+            continue
+        if not anio:
+            continue
+        for i in codigos:
+            if i + 1 < len(celdas) and re.fullmatch(r"\d{1,4}", celdas[i]) \
+                    and re.search(r"[A-Za-zÁÉÍÓÚáéíóúÑñ]{3}", celdas[i + 1]):
+                _agregar(materias, celdas[i + 1], anio)
+    return desde_el_primero(materias)
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order

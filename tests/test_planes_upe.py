@@ -712,3 +712,33 @@ class PlanUnlNivelesTest(unittest.TestCase):
         self.assertEqual(plan[1], ("Materia numero A", 1))
         self.assertEqual(plan[-1], ("Materia numero N", 4))
         self.assertEqual(plan_econo_unlp("\n".join(filas[:6])), [])
+
+
+class PlanUnerTests(unittest.TestCase):
+    def test_fts_solo_materias_con_creditos(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_fts_uner
+
+        html = """<div class="eael-accordion-list"><div class="eael-accordion-header"><span class="eael-accordion-tab-title">Primer año</span></div>
+<div class="eael-accordion-content"><ul><li>Teoría Social (6 créditos) <a href="#">VER PROGRAMA</a></li></ul><p>CRÉDITOS LIBRES: 9</p></div></div>
+<div class="eael-accordion-list"><div class="eael-accordion-header"><span class="eael-accordion-tab-title">Segundo año</span></div>
+<div class="eael-accordion-content"><ul><li><span>Teoría Política II (7 créditos) <a href="#">VER PROGRAMA</a><br/><span><em>Correlativa</em>: Teoría Política I</span></span></li>
+<li><span>Derecho </span>Constitucional (6 créditos)</li></ul></div></div>
+<div class="eael-accordion-list"><div class="eael-accordion-header"><span class="eael-accordion-tab-title">Acreditación de Idioma extranjero</span></div>
+<div class="eael-accordion-content"><ul><li>Inglés – Nivel I</li></ul></div></div>"""
+        self.assertEqual(plan_fts_uner(html), [
+            ("Teoría Social", 1), ("Teoría Política II", 2), ("Derecho Constitucional", 2)])
+
+    def test_fcal_dos_cuatrimestres_por_fila(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_fcal_uner
+
+        html = """<table><tr><td>Primer Año</td></tr>
+<tr><td>Cod.</td><td>MODULO 1</td><td>HORAS/ SEM</td><td>HORAS TOTALES</td><td>Cod.</td><td>MODULO 2</td><td>HORAS/ SEM</td><td>HORAS TOTALES</td></tr>
+<tr><td>1</td><td>Matemática Básica</td><td>5</td><td>75</td><td>8</td><td>Física I</td><td>6</td><td>90</td></tr>
+<tr><td></td><td>25</td><td>375</td><td></td><td>25</td><td>375</td></tr>
+<tr><td>Segundo Año</td></tr>
+<tr><td>Cod.</td><td>MODULO 3</td><td>HORAS/ SEM</td><td>HORAS TOTALES</td></tr>
+<tr><td>6201</td><td>QUIMICA ORGANICA</td><td>6</td><td>90</td></tr></table>
+<table><tr><td>Normativa complementaria</td></tr><tr><td>Resolución C.D. N° 410/24</td></tr></table>"""
+        plan = plan_fcal_uner(html)
+        self.assertEqual([a for _, a in plan], [1, 1, 2])
+        self.assertEqual(plan[:2], [("Matemática Básica", 1), ("Física I", 1)])
