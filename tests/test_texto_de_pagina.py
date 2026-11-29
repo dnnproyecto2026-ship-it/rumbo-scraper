@@ -13,9 +13,13 @@ class TextoDePagina(unittest.TestCase):
             ruta.write_text(json.dumps([{"universidad": "UNMdP", "carrera": "Gestión Cultural", "nombres": ["Recursos"]}]))
             filas = [{"carrera_o_programa": c, "nombre_materia": n} for c, n in (
                 ("Gestión Cultural", "Jojobet Giriş"), ("Gestión Cultural", "Recursos"), ("Gestión Cultural", "Patrimonio Cultural"),
-                ("Otra", "Recursos"), ("Otra", "Menú"), ("Otra", "Contactanos"), ("Otra", "Pornografía Infantil en Entornos Digitales"))]
+                ("Otra", "Recursos"), ("Otra", "Menú"), ("Otra", "Contactanos"), ("Otra", "Pornografía Infantil en Entornos Digitales"),
+                ("Otra", "Progreso: 50% completado"), ("Otra", "2do. Cuatrimestre"), ("Otra", "Registrarse"), ("Otra", "Asignatura"),
+                ("Otra", "Res.CONEAU: RESFC-2018-102-APN-CONEAU#ME"), ("Otra", "Evaluación y Acreditación Universitaria (CONEAU)"),
+                ("Otra", "Materias Optativas"), ("Otra", "Segundo Año de Inglés"))]
             self.assertEqual([m["nombre_materia"] for m in sin_texto_de_pagina("UNMdP", filas, ruta)],
-                             ["Patrimonio Cultural", "Recursos", "Menú", "Pornografía Infantil en Entornos Digitales"])
+                             ["Patrimonio Cultural", "Recursos", "Menú", "Pornografía Infantil en Entornos Digitales",
+                              "Evaluación y Acreditación Universitaria (CONEAU)", "Materias Optativas", "Segundo Año de Inglés"])
 
 
 if __name__ == "__main__":

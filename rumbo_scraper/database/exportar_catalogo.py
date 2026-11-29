@@ -422,7 +422,12 @@ TEXTO_DE_PAGINA = Path("relevamiento/texto_de_pagina.json")
 _NUNCA_ES_MATERIA = re.compile(
     r"(?i)jojobet|giri[sş]|\bcasino\b|^(?:cerrar|cont[aá]ctanos|preguntas frecuentes|te reconocemos asignaturas\b.*|"
     r"d[eé]janos tus datos\b.*|complet[aá] (?:tus datos|el formulario)\b.*|solicit[aá] informaci[oó]n\b.*|"
-    r"atenci[oó]n de lunes\b.*|pre-?inscripci[oó]n abierta\b.*|cuerpo (?:docente|de profesores)\b.*)$")
+    r"atenci[oó]n de lunes\b.*|pre-?inscripci[oó]n abierta\b.*|cuerpo (?:docente|de profesores)\b.*|"
+    # An events box, a progress bar, a term's or year's heading, and the CONEAU line under a programme's name.
+    r"registrarse|ver agenda completa|m[aá]s info|pr[oó]ximos eventos|testimonios(?: de graduados)?|reuni[oó]n informativa\b.*|"
+    r"caf[eé] virtual\b.*|elegir centro regional\b.*|progreso: *\d+% completado|\d+% online|"
+    r"[1-6](?:er|do|ro|to|vo)\.? *(?:a[nñ]o|cuatrimestre|semestre)|materias?|asignaturas?|"
+    r"(?:n\.?o\s*)?res(?:\.|oluci[oó]n)?\s*coneau\b.*|acreditaci[oó]n coneau por\b.*|acreditado por resoluci[oó]n de coneau\b.*|resfc-.*)$")
 
 
 def sin_texto_de_pagina(sigla: str, materias: list[dict[str, Any]], ruta: Path = TEXTO_DE_PAGINA) -> list[dict[str, Any]]:
