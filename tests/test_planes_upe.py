@@ -742,3 +742,24 @@ class PlanUnerTests(unittest.TestCase):
         plan = plan_fcal_uner(html)
         self.assertEqual([a for _, a in plan], [1, 1, 2])
         self.assertEqual(plan[:2], [("Matemática Básica", 1), ("Física I", 1)])
+
+
+class PlanUncaUnjuTests(unittest.TestCase):
+    def test_arqueologia_unca_bloques_por_anio(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_arqueologia_unca
+
+        html = """<div class="ciclo-bloque" data-anio="1"><div class="ciclo-titulo">CICLO BÁSICO COMÚN — Primer Año</div>
+<div class="materia-item"><span class="mat-num">1</span><span class="mat-nombre">Antropología general</span><span class="mat-formato">Asignatura</span></div></div>
+<div class="ciclo-bloque" data-anio="2"><div class="materia-item"><span class="mat-num">7</span><span class="mat-nombre">Teoría Antropológica I</span></div></div>"""
+        self.assertEqual(plan_arqueologia_unca(html), [("Antropología general", 1), ("Teoría Antropológica I", 2)])
+
+    def test_tabla_anio_que_abarca_sus_filas(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_tabla_anio_orden
+
+        html = """<table><tr><th>Año</th><th>Orden</th><th>Materia</th><th>Carga Horaria</th></tr>
+<tr><td rowspan="2">1°</td><td>01</td><td>Filosofía y Epistemología</td><td>50</td></tr>
+<tr><td>02</td><td>Teoría de los Sistemas Operativos</td><td>100</td></tr>
+<tr><td rowspan="2">2°</td><td>07</td><td>Didáctica y Currículum</td><td>50</td></tr>
+<tr><td></td><td>800</td></tr></table>"""
+        self.assertEqual(plan_tabla_anio_orden(html), [
+            ("Filosofía y Epistemología", 1), ("Teoría de los Sistemas Operativos", 1), ("Didáctica y Currículum", 2)])

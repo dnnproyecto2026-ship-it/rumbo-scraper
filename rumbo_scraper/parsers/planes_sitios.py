@@ -6307,6 +6307,39 @@ def plan_fcal_uner(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_arqueologia_unca(html: str) -> list[tuple[str, int]]:
+    """UNCA's school of Arqueología's career pages: a block per year
+    (``.ciclo-bloque`` with its ``data-anio``, "CICLO BÁSICO COMÚN — Primer
+    Año"), a row per curricular space (``.materia-item``: its number, its
+    name, its format, its hours, its correlatives)."""
+    materias: list[tuple[str, int]] = []
+    for bloque in BeautifulSoup(html or "", "html.parser").select(".ciclo-bloque[data-anio]"):
+        if not re.fullmatch(r"\d", bloque["data-anio"].strip()):
+            continue
+        for item in bloque.select(".materia-item"):
+            nombre = item.select_one(".mat-nombre")
+            if nombre and _texto(nombre):
+                _agregar(materias, _texto(nombre), int(bloque["data-anio"]))
+    return desde_el_primero(materias)
+
+
+def plan_tabla_anio_orden(html: str) -> list[tuple[str, int]]:
+    """A table "Año | Orden | Materia | ..." whose year cell spans its rows
+    ("1°" on the first row of the year only): a subject is a row with its
+    order number ("01") then its name; the totals row has none."""
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for fila in BeautifulSoup(html or "", "html.parser").select("table tr"):
+        celdas = [_texto(c) for c in fila.find_all(["td", "th"])]
+        if celdas and re.fullmatch(r"\d\s*[°º]", celdas[0]):
+            anio = int(celdas[0][0])
+            celdas = celdas[1:]
+        if anio and len(celdas) >= 2 and re.fullmatch(r"\d{1,2}", celdas[0]) \
+                and re.search(r"[A-Za-zÁÉÍÓÚáéíóúÑñ]{3}", celdas[1]):
+            _agregar(materias, celdas[1], anio)
+    return desde_el_primero(materias)
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order
