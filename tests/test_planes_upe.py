@@ -853,9 +853,9 @@ class PlanPdfUncaTests(unittest.TestCase):
             "1.01 Introducción a la Contabilidad                         6       84            -",
             "1.03 Instituciones del Derecho I                           4,5      63            -",
             "        Primer cuatrimestre",
-            "01.01            Algoritmos                8        128        172       12       Cuatrimestral",
+            "01.04            Algoritmos                8        128        172       12       Cuatrimestral",
             "              Organización de",
-            "01.02          Computadoras                7        112       163         11      Cuatrimestral",
+            "01.05          Computadoras                7        112       163         11      Cuatrimestral",
             "  antes de comenzar el cursado de 5to año de la carrera.",
             "2.09    Geografía Turística II        6                 84"])
         self.assertEqual(plan_codigos_con_anio(texto), [
