@@ -6369,6 +6369,66 @@ def plan_eco_unca(js: str, carrera: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_exactas_unsj(texto: str) -> list[tuple[str, int]]:
+    """UNSJ Exactas' career brochures (``-layout`` text): under "plan de
+    estudios", two columns of years ("1º AÑO" ... "4º AÑO" beside them), each
+    a row per subject: its number, its name, its term ("1er Cuatrimestre",
+    "Anual"). A name the column wrapped goes on in the line below, at the
+    name's place. The plan ends at its "requisitos"."""
+    lineas = texto.splitlines()
+    inicio = next((i for i, l in enumerate(lineas) if re.fullmatch(r"\s*plan de estudios?\s*", l, re.I)), None)
+    if inicio is None:
+        return []
+    cabecera = re.compile(r"([1-6])\s*[º°o]\s*A[ÑN]O\b")
+    termino = r"(?:\s*\*+\s*|\s{2,}|\s+(?=\d\s*(?:er|do)\b))(?:\d\s*(?:er|do|ro|to)?\s*cuatrimestre|anual|semestral|cuatrim\w*|\d\s*(?:er|do)?\s*semestre)\b.*"
+    fila = re.compile(r"\s*(\d{1,2})\s+(\S.*?)\**(?:" + termino + r")?$", re.I)
+    # The right column starts where its first year heading does.
+    corte = None
+    for linea in lineas[inicio + 1:]:
+        cab = list(cabecera.finditer(linea))
+        if len(cab) >= 2:
+            corte = cab[1].start()
+            break
+        if cab and cab[0].start() > 20:
+            corte = cab[0].start()
+            break
+    anio = {0: None, 1: None}
+    ultima: dict[int, list] = {0: None, 1: None}
+    filas: list[list] = []
+    for linea in lineas[inicio + 1:]:
+        if re.match(r"\s*requisitos\b", linea, re.I):
+            break
+        partes = [linea[:corte], linea[corte:]] if corte else [linea, ""]
+        for lado, parte in enumerate(partes):
+            if not parte.strip():
+                continue
+            cab = cabecera.search(parte)
+            if cab:
+                anio[lado] = int(cab.group(1))
+                ultima[lado] = None
+                continue
+            m = fila.fullmatch(parte)
+            if m and anio[lado]:
+                ultima[lado] = [int(m.group(1)), m.group(2).strip(), anio[lado]]
+                filas.append(ultima[lado])
+            elif ultima[lado] and not re.match(r"\s*\d", parte) and len(
+                    resto := re.sub(termino + "$", "", parte, flags=re.I).strip(" *")) < 40 and resto and (
+                    re.fullmatch(r"\s{2,}[a-záéíóúñ].*", parte) or _CONECTOR_FINAL.search(ultima[lado][1]) or ultima[lado][1].endswith(",")):
+                ultima[lado][1] += " " + resto
+                ultima[lado] = None
+            elif re.search(r"(?i)universidad|facultad", parte):
+                ultima[lado] = None
+    numeros = [f[0] for f in filas]
+    # The rows are numbered one after another: as many rows as the last number (a brochure may
+    # print a number twice, Física's "13 Probabilidad" and "13 Análisis Numérico", in place of the next).
+    if not filas or len(filas) != max(numeros) or len(set(numeros)) < len(filas) - 1:
+        return []
+    materias: list[tuple[str, int]] = []
+    for numero, nombre, a in sorted(filas, key=lambda f: (f[2], f[0])):
+        _agregar(materias, nombre, a)
+    return desde_el_primero(materias)
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order

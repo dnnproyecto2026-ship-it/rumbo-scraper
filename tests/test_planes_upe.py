@@ -778,3 +778,20 @@ class PlanUncaUnjuTests(unittest.TestCase):
         self.assertEqual(plan_eco_unca(js, "Contador Público"), [
             ("Teoría Contable", 1), ("Derecho Civil", 1), ("Derecho Comercial", 2)])
         self.assertEqual(plan_eco_unca(js, "Licenciatura en Economía"), [])
+
+    def test_exactas_unsj_dos_columnas(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_exactas_unsj
+
+        texto = "\n".join([
+            "  plan de estudios",
+            "1º AÑO                                                2º AÑO",
+            " 1   Análisis Matemático I        Semestral              4 Física II                        Semestral",
+            " 2 Fotointerpretación y                                   5 Biología de Microorganismos,     2do Cuatrimestre",
+            "    Sensores Remotos             Cuatrimstral                Protistas y Hongos **",
+            " 3 Álgebra y Geometría ** 1er Cuatrimestre                6 Ondas                            Semestral",
+            "Facultad de Ciencias Exactas,             Universidad Nacional",
+            "requisitos",
+            " 9 No es materia                 Semestral"])
+        self.assertEqual(plan_exactas_unsj(texto), [
+            ("Análisis Matemático I", 1), ("Fotointerpretación y Sensores Remotos", 1), ("Álgebra y Geometría", 1),
+            ("Física II", 2), ("Biología de Microorganismos, Protistas y Hongos", 2), ("Ondas", 2)])
