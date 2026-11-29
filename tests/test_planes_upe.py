@@ -843,3 +843,21 @@ class PlanPdfUncaTests(unittest.TestCase):
         self.assertEqual(plan_numerados_bajo_anios(texto), [
             ("Introducción a la Geología", 1), ("Matemática", 1), ("Estratigrafía y Geología Histórica", 2),
             ("Geología Económica de Proyectos", 2), ("Metodología profesional", 2)])
+
+    def test_codigos_anio_punto_numero(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_codigos_con_anio
+
+        texto = "\n".join([
+            "                     PRIMER AÑO                            CARGA HORARIA   CORRELATIVA",
+            "Cód.                  Primer cuatrimestre              Semanal     Total",
+            "1.01 Introducción a la Contabilidad                         6       84            -",
+            "1.03 Instituciones del Derecho I                           4,5      63            -",
+            "        Primer cuatrimestre",
+            "01.01            Algoritmos                8        128        172       12       Cuatrimestral",
+            "              Organización de",
+            "01.02          Computadoras                7        112       163         11      Cuatrimestral",
+            "  antes de comenzar el cursado de 5to año de la carrera.",
+            "2.09    Geografía Turística II        6                 84"])
+        self.assertEqual(plan_codigos_con_anio(texto), [
+            ("Introducción a la Contabilidad", 1), ("Instituciones del Derecho I", 1), ("Algoritmos", 1),
+            ("Organización de Computadoras", 1), ("Geografía Turística II", 2)])

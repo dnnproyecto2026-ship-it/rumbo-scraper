@@ -6438,8 +6438,10 @@ def plan_codigos_con_anio(texto: str) -> list[tuple[str, int]]:
     E HIGIENE Y") goes on with the piece below. Totals, optativas, the
     language accreditation and the final work have no code and are not
     read. Only a code's first row counts: the hours table repeats them."""
-    codigo = re.compile(r"^\s*(?:\d\s*[°º])?\s*(?!IF-)([A-Z]{2,3})-(\d)(\d{3})(?![\d-])\s*(.*)$")
-    fuera = re.compile(r"(?i)total|optativa|electiva|idioma|trabajo final|pr[aá]ctica profesional|a[nñ]o\s+c[oó]digo|ordenanza|p[aá]gina|^IF-")
+    # ("EL-1001": UNCA Tecnología; "1.01", "01.03", "2.09": UNER Administración.)
+    codigo = re.compile(r"^\s*(?:\d\s*[°º])?\s*(?:(?!IF-)([A-Z]{2,3})-(\d)(\d{3})(?![\d-])|()0?([1-6])\.(\d{2})(?![\d.,]))\s*(.*)$")
+    fuera = re.compile(r"(?i)total|optativa|electiva|idioma|trabajo final|pr[aá]ctica profesional|a[nñ]o\s+c[oó]digo|ordenanza|"
+                       r"p[aá]gina|^IF-|cuatrimestr|semestr|unidad curricular|cr[eé]ditos|horas|carga|asignatura|cód")
     vistos: set[str] = set()
     filas: list[list] = []
     pendientes: list[str] = []
@@ -6447,17 +6449,19 @@ def plan_codigos_con_anio(texto: str) -> list[tuple[str, int]]:
     for linea in texto.splitlines():
         m = codigo.match(linea)
         if m:
-            clave = f"{m.group(1)}-{m.group(2)}{m.group(3)}"
+            anio_del_codigo = int(m.group(2) or m.group(5))
+            clave = f"{m.group(1) or ''}-{anio_del_codigo}{m.group(3) or m.group(6)}"
+            resto_de_fila = m.group(7)
             if clave in vistos:
                 pendientes, sigue = [], None
                 continue
             vistos.add(clave)
-            propio = re.split(r"\s{2,}", m.group(4).strip())[0] if m.group(4).strip() else ""
+            propio = re.split(r"\s{2,}", resto_de_fila.strip())[0] if resto_de_fila.strip() else ""
             propio = re.sub(r"(?i)\s+\d\s*[°º]\s*cuatr\.?$", "", propio)
             # (The term alone is not a name: "1° CUATR", "C-1", "A", "(#)".)
             if re.fullmatch(r"(?i)\d\s*[°º]\s*cuatr\.?|c-\d|a|\(#\)|anual", propio):
                 propio = ""
-            fila = [" ".join(pendientes + [propio]).strip(), int(m.group(2))]
+            fila = [" ".join(pendientes + [propio]).strip(), anio_del_codigo]
             filas.append(fila)
             pendientes = []
             sigue = fila if (not propio or _CONECTOR_FINAL.search(fila[0])) else None
@@ -6467,7 +6471,7 @@ def plan_codigos_con_anio(texto: str) -> list[tuple[str, int]]:
         # (The header's own pieces: "HS. SEMANA", "CORRELATI-VAS".)
         if not cuerpo or fuera.search(cuerpo) or len(pieza) - len(pieza.lstrip()) < 6 or len(cuerpo) < 4 \
                 or re.fullmatch(r"(?i)hs\.?.*|semana\w*|correlati\w*|r[eé]gimen|asignatura", cuerpo) \
-                or not re.fullmatch(r"[A-ZÁÉÍÓÚÑÜ0-9 ,.()/-]+", cuerpo):
+                or not re.fullmatch(r"[A-ZÁÉÍÓÚÑÜ][A-ZÁÉÍÓÚÑÜa-záéíóúñü0-9 ,.()/-]*", cuerpo):
             pendientes, sigue = [], None if not cuerpo else sigue
             if cuerpo:
                 sigue = None
