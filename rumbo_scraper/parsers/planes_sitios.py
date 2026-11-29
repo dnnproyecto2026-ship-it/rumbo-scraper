@@ -6561,6 +6561,119 @@ def plan_numerados_bajo_anios(texto: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_fcedu_uner(texto: str) -> list[tuple[str, int]]:
+    """UNER Educación's plan sheets (``-layout`` text): a heading per term
+    ("PRIMER AÑO | 1° cuatrimestre"), a line per subject with its credits and
+    weekly hours. The lists of "Asignaturas optativas" offer a choice and
+    are not read, nor the free credits or the intermediate degree's line."""
+    encabezado = re.compile(r"^\s*(PRIMER|SEGUNDO|TERCER|CUARTO|QUINTO|SEXTO)\s+A[ÑN]O\s*\|", re.I)
+    materias: list[tuple[str, int]] = []
+    anio = None
+    optativas = False
+    for linea in texto.splitlines():
+        e = encabezado.match(linea)
+        if e:
+            anio, optativas = _ORDINALES[e.group(1).lower()], False
+            continue
+        if re.search(r"(?i)asignaturas optativas", linea):
+            optativas = True
+            continue
+        m = re.match(r"^\s{6,}([A-ZÁÉÍÓÚÑ].*?)\s{2,}\d+(?:[.,]\d+)?\s+\d+(?:[.,]\d+)?\s*$", linea)
+        if anio and m and not optativas and not re.search(r"(?i)cr[eé]ditos libres|t[ií]tulo", m.group(1)):
+            _agregar(materias, m.group(1), anio)
+    return desde_el_primero(materias)
+
+
+def plan_fce_unju(texto: str) -> list[tuple[str, int]]:
+    """UNJu Económicas' plans (``-layout`` text): under each term's heading
+    ("PRIMER AÑO – PRIMER CUATRIMESTRE") a row per subject, its code ("L1",
+    "A12") then its name, which the narrow cell breaks word by word into
+    the lines below ("CONTABILIDAD    Y" / "ADMINISTRACIÓN" / "PARA" /
+    "ECONOMISTAS"), then its term ("Cuatrimestral", "Anual"). The pieces
+    below a row, at the name's column and before the term's, finish its
+    name."""
+    encabezado = re.compile(r"^\s*(PRIMER|SEGUNDO|TERCER|CUARTO|QUINTO|SEXTO)\s+A[ÑN]O\b", re.I)
+    fila = re.compile(r"^(\s*)([A-Z]{1,2}\d{1,2})\s+(.*?)\s*(Cuatrimestral|Anual|Semestral)\b")
+    filas: list[list] = []
+    anio = None
+    actual = None
+    for linea in texto.splitlines():
+        e = encabezado.match(linea)
+        if e:
+            anio, actual = _ORDINALES[e.group(1).lower()], None
+            continue
+        m = fila.match(linea)
+        if m and anio:
+            actual = [m.group(3), anio, linea.index(m.group(4))]
+            filas.append(actual)
+            continue
+        if actual is None:
+            continue
+        cuerpo = linea[:actual[2]].strip() if len(linea) > 0 else ""
+        if not cuerpo:
+            if not linea.strip():
+                continue
+            actual = None
+            continue
+        if re.fullmatch(r"[A-Za-zÁÉÍÓÚÑÜáéíóúñü][A-Za-zÁÉÍÓÚÑÜáéíóúñü ,.()-]*", cuerpo) and not fila.match(linea) \
+                and len(linea) - len(linea.lstrip()) >= 3:
+            actual[0] = f"{actual[0]} {cuerpo}"
+        else:
+            actual = None
+    materias: list[tuple[str, int]] = []
+    for nombre, a, _ in filas:
+        _agregar(materias, re.sub(r"\s+", " ", nombre), a)
+    return desde_el_primero(materias)
+
+
+def plan_fce_unju_columnas(texto: str, columna: int) -> list[tuple[str, int]]:
+    """UNJu Económicas' Plan 2000 (``-layout`` text), two careers side by side
+    under "ESTRUCTURA CURRICULAR": Contador Público on the left (codes
+    "C1"...), Licenciado en Administración on the right ("A1"...). Each term
+    is headed "1ER AÑO 1ER CUATRIMESTRE" in both columns; a row is its code,
+    its name (justified, so its words may be far apart) and its weekly
+    hours; a name the cell wrapped goes on in the line below. ``columna`` is
+    0 for the left career, 1 for the right one."""
+    lineas = texto.splitlines()
+    inicio = next((i for i, l in enumerate(lineas) if "ESTRUCTURA CURRICULAR" in l), None)
+    if inicio is None:
+        return []
+    corte = None
+    for linea in lineas[inicio:inicio + 6]:
+        m = re.search(r"\S.*?\s{3,}(\S)", linea)
+        if m and re.search(r"(?i)a[nñ]o|contador|licenciad", linea):
+            corte = m.start(1)
+            break
+    if corte is None:
+        return []
+    encabezado = re.compile(r"^\s*(\d)\s*(?:ER|DO|RO|TO|°|º)\s+A[ÑN]O\b", re.I)
+    fila = re.compile(r"^\s*([A-Z]\d{1,2})\s+(.+?)\s+\d+\s*$")
+    filas: list[list] = []
+    anio = None
+    actual = None
+    for linea in lineas[inicio:]:
+        parte = linea[:corte] if columna == 0 else linea[corte:]
+        e = encabezado.match(parte)
+        if e:
+            anio, actual = int(e.group(1)), None
+            continue
+        m = fila.match(parte)
+        if m and anio:
+            actual = [m.group(2), anio]
+            filas.append(actual)
+            continue
+        cuerpo = parte.strip()
+        if actual and cuerpo and re.fullmatch(r"[A-Za-zÁÉÍÓÚÑÜáéíóúñü][A-Za-zÁÉÍÓÚÑÜáéíóúñü ,.()-]*", cuerpo) \
+                and not re.search(r"(?i)total|horas|materias|contador|licenciad", cuerpo):
+            actual[0] = f"{actual[0]} {cuerpo}"
+        else:
+            actual = None
+    materias: list[tuple[str, int]] = []
+    for nombre, a in filas:
+        _agregar(materias, re.sub(r"\s+", " ", nombre), a)
+    return desde_el_primero(materias)
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order

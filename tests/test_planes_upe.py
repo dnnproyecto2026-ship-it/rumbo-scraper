@@ -861,3 +861,34 @@ class PlanPdfUncaTests(unittest.TestCase):
         self.assertEqual(plan_codigos_con_anio(texto), [
             ("Introducción a la Contabilidad", 1), ("Instituciones del Derecho I", 1), ("Algoritmos", 1),
             ("Organización de Computadoras", 1), ("Geografía Turística II", 2)])
+
+
+class PlanFcejuFceduTests(unittest.TestCase):
+    def test_fcedu_uner_sin_optativas(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_fcedu_uner
+
+        texto = "\n".join([
+            "         PRIMER AÑO | 1° cuatrimestre                                                Créditos      Horas semanales",
+            "             Historia del Pensamiento                                                   6                 4",
+            "                             Asignaturas optativas (1/2)",
+            "             Lectura, Escritura y Oralidad                                              4                 3",
+            "         SEGUNDO AÑO | 1° cuatrimestre",
+            "             Epistemología                                                              6                 4",
+            "             Créditos Libres del Área de la Formación Práctica                          5                 4"])
+        self.assertEqual(plan_fcedu_uner(texto), [("Historia del Pensamiento", 1), ("Epistemología", 2)])
+
+    def test_fce_unju_nombres_partidos_palabra_por_palabra(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_fce_unju
+
+        texto = "\n".join([
+            "PRIMER AÑO – PRIMER CUATRIMESTRE",
+            "L3     CONTABILIDAD    Y Cuatrimestral    64     -              Presencial",
+            "       ADMINISTRACIÓN",
+            "       PARA",
+            "SEGUNDO AÑO – PRIMER CUATRIMESTRE",
+            "L25  Metodología de la Cuatrimestral      96   L17, L13 Y L9    Presencial",
+            "     investigación",
+            "L31  OPTATIVA           Cuatrimestral          96          -                Presencial",
+            "OTROS REQUISITOS"])
+        self.assertEqual([n for n, _ in plan_fce_unju(texto)][:2], [
+            "Contabilidad y Administración para", "Metodología de la investigación"])
