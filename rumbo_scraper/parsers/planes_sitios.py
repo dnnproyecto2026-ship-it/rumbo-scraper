@@ -6651,11 +6651,26 @@ def plan_fce_unju_columnas(texto: str, columna: int) -> list[tuple[str, int]]:
     filas: list[list] = []
     anio = None
     actual = None
+    vistos: set[str] = set()
     for linea in lineas[inicio:]:
-        parte = linea[:corte] if columna == 0 else linea[corte:]
-        e = encabezado.match(parte)
-        if e:
-            anio, actual = int(e.group(1)), None
+        # (The right column does not start at the same place on every page: a row is cut where the
+        # other career's code is.)
+        otro = re.search(r"\s{2,}([A-Z]\d{1,2})\s", linea[12:])
+        donde = 12 + otro.start() if otro and re.match(r"\s*[A-Z]\d{1,2}\s", linea) else corte
+        parte = linea[:donde] if columna == 0 else linea[donde:]
+        codigo = re.match(r"\s*([A-Z]\d{1,2})\s", parte)
+        if codigo:
+            # (The plan's other tables list the codes again, from the first; the plan itself may print
+            # one twice, the Administración's "A8".)
+            if codigo.group(1)[1:] == "1" and codigo.group(1) in vistos:
+                break
+            vistos.add(codigo.group(1))
+        # (A term's heading is in both columns: the first one is the left career's, the second the right one's.)
+        cabeceras = list(re.finditer(r"(\d)\s*(?:ER|DO|RO|TO|°|º)\s+A[ÑN]O\b", linea, re.I))
+        if len(cabeceras) > columna:
+            anio, actual = int(cabeceras[columna].group(1)), None
+            continue
+        if cabeceras:
             continue
         m = fila.match(parte)
         if m and anio:

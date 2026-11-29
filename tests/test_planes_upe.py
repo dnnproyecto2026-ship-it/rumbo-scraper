@@ -892,3 +892,24 @@ class PlanFcejuFceduTests(unittest.TestCase):
             "OTROS REQUISITOS"])
         self.assertEqual([n for n, _ in plan_fce_unju(texto)][:2], [
             "Contabilidad y Administración para", "Metodología de la investigación"])
+
+    def test_fce_unju_dos_carreras_en_columnas(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_fce_unju_columnas
+
+        texto = "\n".join([
+            "ESTRUCTURA CURRICULAR",
+            " CONTADOR PÚBLICO                                  LICENCIADO EN ADMINISTRACIÓN",
+            " 1ER AÑO 1ER CUATRIMESTRE                          1ER AÑO 1ER CUATRIMESTRE",
+            " C1    Introducción a la Contabilidad      7       A1    Introducción a la Contabilidad    7",
+            " C2    Teoría     General      de     la   7       A2    Teoría     General    de     la   7",
+            "       Administración                                    Administración",
+            "       Total Horas                         20            Total Horas                       20",
+            "2DO AÑO 1ER CUATRIMESTRE                      2DO AÑO 1ER CUATRIMESTRE",
+            "C3   Auditoria I                   6         A3    Marketing                      6",
+            "C4   Impuestos II                  6",
+            "               C1       Introducción a la Contabilidad"])
+        self.assertEqual(plan_fce_unju_columnas(texto, 0), [
+            ("Introducción a la Contabilidad", 1), ("Teoría General de la Administración", 1),
+            ("Auditoria I", 2), ("Impuestos II", 2)])
+        self.assertEqual(plan_fce_unju_columnas(texto, 1), [
+            ("Introducción a la Contabilidad", 1), ("Teoría General de la Administración", 1), ("Marketing", 2)])
