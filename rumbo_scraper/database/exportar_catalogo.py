@@ -417,6 +417,25 @@ def materias_contradichas(ruta: Path = VERIFICACIONES) -> set[tuple[str, str, st
 MAS_POR_ANIO = 20
 
 
+TEXTO_DE_PAGINA = Path("relevamiento/texto_de_pagina.json")
+# What no plan calls a subject, whatever the university: a site's own buttons and forms, and the gambling spam injected in a page.
+_NUNCA_ES_MATERIA = re.compile(
+    r"(?i)jojobet|giri[sş]|\bcasino\b|^(?:cerrar|cont[aá]ctanos|preguntas frecuentes|te reconocemos asignaturas\b.*|"
+    r"d[eé]janos tus datos\b.*|complet[aá] (?:tus datos|el formulario)\b.*|solicit[aá] informaci[oó]n\b.*|"
+    r"atenci[oó]n de lunes\b.*|pre-?inscripci[oó]n abierta\b.*|cuerpo (?:docente|de profesores)\b.*)$")
+
+
+def sin_texto_de_pagina(sigla: str, materias: list[dict[str, Any]], ruta: Path = TEXTO_DE_PAGINA) -> list[dict[str, Any]]:
+    """Without the page's own text read as subjects: what never is one, and
+    the names of a menu or a staff list already found in a career's plan
+    (``relevamiento/texto_de_pagina.json``: university, career, names), so a
+    new reading of the same page does not bring them back."""
+    filas = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else []
+    vistos = {(f["universidad"], comparison_key(f["carrera"]), comparison_key(n)) for f in filas for n in f["nombres"]}
+    return [m for m in materias if not _NUNCA_ES_MATERIA.search(m["nombre_materia"].strip())
+            and (sigla, comparison_key(m["carrera_o_programa"]), comparison_key(m["nombre_materia"])) not in vistos]
+
+
 def sin_planes_amontonados(materias: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """The subjects, without the plans that have a year with more than
     ``MAS_POR_ANIO``: a wrong plan is worse than none."""
@@ -704,9 +723,10 @@ def exportar(client: Any) -> dict[str, Any]:
             "nombre_materia": materia, "carrera_o_programa": programa,
             "anio_cursada": m["anio_cursada"], "descripcion_breve": m["descripcion_breve"],
         })
-    for datos in por_uni.values():
+    siglas = {u["id"]: u.get("nombre_corto") for u in universidades}
+    for universidad_id, datos in por_uni.items():
         datos["materias"] = sin_planes_repartidos(sin_planes_salteados(sin_planes_amontonados(
-            sin_filas_sin_anio(datos["materias"]))))
+            sin_filas_sin_anio(sin_texto_de_pagina(siglas.get(universidad_id), datos["materias"])))))
 
     for b in becas:
         por_uni[b["universidad_id"]]["becas"].append({
