@@ -6307,5 +6307,45 @@
    "https://www.fayd.unam.edu.ar/sites/default/files/block/attach/LAP-Plan%20de%20estudio%20RCD%2094-2024.pdf"
   ],
   "revisado": "2026-11-29"
+ },
+ {
+  "universidad": "UNCA",
+  "carrera": "Tecnicatura en Gestión de Riesgo Higiene y Seguridad Laboral",
+  "carrera_id": null,
+  "motivo": "El plan es un PDF escaneado con capa de OCR defectuosa: los nombres salen deformados (\"Informdtica\", \"Qulmica general\").",
+  "documentos": [
+   "https://tecno.unca.edu.ar/wp-content/uploads/2025/02/Ord-CS-003-2013-PE-Tecn.Univ_.Gest_.-Riesgos-Hig.-Seg.-Trabajo.pdf"
+  ],
+  "revisado": "2026-11-29"
+ },
+{
+  "universidad": "UNER",
+  "carrera": "Ingeniería Agronómica",
+  "carrera_id": null,
+  "motivo": "El único plan con texto es el 2004 y su capa de OCR deforma los nombres (\"Ouímica\", \"Edafoloeía\"); el plan 2023 está sólo en Google Drive (no es sitio oficial).",
+  "documentos": [
+   "https://fca.uner.edu.ar/wp-content/uploads/2022/02/02_-_PLAN_DE_ESTUDIOS_2004_y_modif__009_y_204-comprimido.pdf"
+  ],
+  "revisado": "2026-11-29"
+ },
+{
+  "universidad": "UNER",
+  "carrera": "Licenciatura en Turismo",
+  "carrera_id": null,
+  "motivo": "En el anexo de la Res. CS 187/17 la columna \"Obligatoria/Optativa\" queda pegada a los nombres y los nombres partidos se cruzan entre filas: no se lee sin adivinar.",
+  "documentos": [
+   "https://www.fcad.uner.edu.ar/wp-content/uploads/2021/10/RES_CS187_17.pdf"
+  ],
+  "revisado": "2026-11-29"
+ },
+{
+  "universidad": "UNCA",
+  "carrera": "Ingeniería de Minas",
+  "carrera_id": null,
+  "motivo": "El plan 2023 tiene filas sin nombre y continuaciones ambiguas (\"GESTIÓN Y ADMINISTRACIÓN\" / \"DE EMPRESAS\" queda pegado a la fila siguiente): no se lee sin adivinar.",
+  "documentos": [
+   "https://www.fi.unsj.edu.ar/panel_fi/archivos/carreras_grado/de629a53-aaa3-11f0-b777-96b8d93456aa.pdf"
+  ],
+  "revisado": "2026-11-29"
  }
 ]
