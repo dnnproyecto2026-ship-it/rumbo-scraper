@@ -795,3 +795,51 @@ class PlanUncaUnjuTests(unittest.TestCase):
         self.assertEqual(plan_exactas_unsj(texto), [
             ("Análisis Matemático I", 1), ("Fotointerpretación y Sensores Remotos", 1), ("Álgebra y Geometría", 1),
             ("Física II", 2), ("Biología de Microorganismos, Protistas y Hongos", 2), ("Ondas", 2)])
+
+
+class PlanPdfUncaTests(unittest.TestCase):
+    def test_codigos_con_anio_y_nombres_partidos(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_codigos_con_anio
+
+        texto = "\n".join([
+            "AÑO    CÓDIGO                ASIGNATURA            RÉGIMEN    BLQ      HS",
+            "      EL-1001   ALGEBRA Y GEOMETRÍA ANALÍTICA I    1° CUATR    CB      75      -",
+            "1°    EL-1002   FÍSICA I                           1° CUATR    CB      90      -",
+            "                         TOTAL HORAS 1° AÑO                           780",
+            "      EL-2001   SISTEMAS DE CONTROL I                1° CUATR     TB    90",
+            "                ECONOMÍA Y ORGANIZACIÓN",
+            "      EL-2005   INDUSTRIAL                           2° CUATR     C     60",
+            "      EL-2006   CAMPOS Y ONDAS ELECTROMAGNÉTICAS 2° CUATR         TA    90",
+            "                GESTIÓN AMBIENTAL E HIGIENE Y",
+            "      EL-2009                                        2° CUATR     C     60",
+            "                SEGURIDAD",
+            "                OPTATIVA 1                           1° CUATR     TA     75",
+            "                                                          IF-2023-00036495-UNCA-REC",
+            "  EL-1001 ALGEBRA Y GEOMETRÍA ANALÍTICA I         7     TB       90"])
+        self.assertEqual([n for n, _ in plan_codigos_con_anio(texto)], [
+            "Álgebra y Geometría Analítica I", "Física I", "Sistemas de Control I",
+            "Economía y Organización Industrial", "Campos y Ondas Electromagnéticas",
+            "Gestión Ambiental e Higiene y Seguridad"])
+
+    def test_numerados_bajo_anios(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_numerados_bajo_anios
+
+        texto = "\n".join([
+            "1º AÑO",
+            "Código Asignaturas                                     Régimen       Horas",
+            "1       INTRODUCCIÓN A LA GEOLOGÍA                     Anual         7           210",
+            "2       MATEMÁTICA                                     Anual         6           180",
+            "Cantidad total de horas 1° Año                                                   750",
+            "2º AÑO",
+            "3       ESTRATIGRAFÍA Y GEOLOGÍA           2º C        6         90    13 y 14",
+            "        HISTÓRICA",
+            "         GEOLOGÍA ECONÓMICA DE",
+            "4                                                   1º C         4           60",
+            "         PROYECTOS",
+            "5       OPTATIVA I                                  1º C         4           60",
+            "6    Metodología profesional Cuatrimestral          4      64",
+            "CUADRO I: Asignaturas Optativas",
+            "1   RIESGOS GEOLÓGICOS"])
+        self.assertEqual(plan_numerados_bajo_anios(texto), [
+            ("Introducción a la Geología", 1), ("Matemática", 1), ("Estratigrafía y Geología Histórica", 2),
+            ("Geología Económica de Proyectos", 2), ("Metodología profesional", 2)])

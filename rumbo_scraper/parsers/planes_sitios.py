@@ -6429,6 +6429,134 @@ def plan_exactas_unsj(texto: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_codigos_con_anio(texto: str) -> list[tuple[str, int]]:
+    """UNCA Tecnología's plans (``-layout`` text): a row per subject whose
+    code carries its year ("EL-1001", "MN-3004": the first figure), then the
+    name, then its term ("1° CUATR", "C-1", "A"). A name the cell wrapped
+    has pieces in lines of their own: a piece above a code goes with that
+    code, and a row left empty or ending on a connector ("GESTIÓN AMBIENTAL
+    E HIGIENE Y") goes on with the piece below. Totals, optativas, the
+    language accreditation and the final work have no code and are not
+    read. Only a code's first row counts: the hours table repeats them."""
+    codigo = re.compile(r"^\s*(?:\d\s*[°º])?\s*(?!IF-)([A-Z]{2,3})-(\d)(\d{3})(?![\d-])\s*(.*)$")
+    fuera = re.compile(r"(?i)total|optativa|electiva|idioma|trabajo final|pr[aá]ctica profesional|a[nñ]o\s+c[oó]digo|ordenanza|p[aá]gina|^IF-")
+    vistos: set[str] = set()
+    filas: list[list] = []
+    pendientes: list[str] = []
+    sigue: list | None = None
+    for linea in texto.splitlines():
+        m = codigo.match(linea)
+        if m:
+            clave = f"{m.group(1)}-{m.group(2)}{m.group(3)}"
+            if clave in vistos:
+                pendientes, sigue = [], None
+                continue
+            vistos.add(clave)
+            propio = re.split(r"\s{2,}", m.group(4).strip())[0] if m.group(4).strip() else ""
+            propio = re.sub(r"(?i)\s+\d\s*[°º]\s*cuatr\.?$", "", propio)
+            # (The term alone is not a name: "1° CUATR", "C-1", "A", "(#)".)
+            if re.fullmatch(r"(?i)\d\s*[°º]\s*cuatr\.?|c-\d|a|\(#\)|anual", propio):
+                propio = ""
+            fila = [" ".join(pendientes + [propio]).strip(), int(m.group(2))]
+            filas.append(fila)
+            pendientes = []
+            sigue = fila if (not propio or _CONECTOR_FINAL.search(fila[0])) else None
+            continue
+        pieza = re.sub(r"^\s*\d\s*[°º]", "", linea)
+        cuerpo = re.split(r"\s{2,}", pieza.strip())[0] if pieza.strip() else ""
+        # (The header's own pieces: "HS. SEMANA", "CORRELATI-VAS".)
+        if not cuerpo or fuera.search(cuerpo) or len(pieza) - len(pieza.lstrip()) < 6 or len(cuerpo) < 4 \
+                or re.fullmatch(r"(?i)hs\.?.*|semana\w*|correlati\w*|r[eé]gimen|asignatura", cuerpo) \
+                or not re.fullmatch(r"[A-ZÁÉÍÓÚÑÜ0-9 ,.()/-]+", cuerpo):
+            pendientes, sigue = [], None if not cuerpo else sigue
+            if cuerpo:
+                sigue = None
+            continue
+        if sigue is not None:
+            sigue[0] = f"{sigue[0]} {cuerpo}".strip()
+            if not _CONECTOR_FINAL.search(sigue[0]):
+                sigue = None
+        else:
+            pendientes.append(cuerpo)
+    if not filas or any(not f[0] or _CONECTOR_FINAL.search(f[0]) for f in filas):
+        return []
+    materias: list[tuple[str, int]] = []
+    for nombre, anio in filas:
+        _agregar(materias, nombre, anio)
+    return desde_el_primero(materias)
+
+
+def plan_numerados_bajo_anios(texto: str) -> list[tuple[str, int]]:
+    """A plan of studies' table (``-layout`` text) under year headings ("1º
+    AÑO", "PRIMER AÑO:"), a row per subject numbered one after another
+    through the whole plan ("1", "01", "13"), then its name, its term and
+    hours. A name the cell wrapped goes on in the line below ("ESTRATIGRAFÍA
+    Y GEOLOGÍA" / "HISTÓRICA"); a row whose name cell is empty has it
+    centred, the lines just above and below it (UNCA Geología's
+    "GEOLOGÍA ECONÓMICA DE" / "29" / "PROYECTOS"). Optativas, totals and
+    footnotes are not subjects; the plan ends at the electives' table
+    ("CUADRO I"). A plan whose numbers skip or repeat is not read."""
+    encabezado = re.compile(r"^\s*(?:([1-6])\s*[º°]\s*A[ÑN]O|(PRIMER|SEGUNDO|TERCER|CUARTO|QUINTO|SEXTO)\s+A[ÑN]O)\s*:?\s*$", re.I)
+    fila = re.compile(r"^\s*(\d{1,2})(?:\s+(.*))?$")
+    termino = re.compile(r"(?i)\s+(?:\d\s*[º°]\s*c(?:uatr\.?)?|anual|cuatrimestral|semestral|#)(?:\s.*)?$")
+    items: list[list] = []
+    anio = None
+    for linea in texto.splitlines():
+        if re.match(r"\s*cuadro\b", linea, re.I):
+            break
+        e = encabezado.match(linea)
+        if e:
+            anio = int(e.group(1)) if e.group(1) else _ORDINALES[e.group(2).lower()]
+            items.append(["corte"])
+            continue
+        if anio is None:
+            continue
+        m = fila.match(linea)
+        resto = termino.sub("", " " + (m.group(2) or "")).strip() if m else ""
+        if m and (not resto or re.match(r"[A-Za-zÁÉÍÓÚÑ(]", resto)):
+            nombre = termino.sub("", " " + re.split(r"\s{2,}", resto)[0]).strip() if resto else ""
+            items.append(["fila", int(m.group(1)), nombre, anio])
+            continue
+        cuerpo = re.split(r"\s{2,}", linea.strip())[0] if linea.strip() else ""
+        if cuerpo and re.fullmatch(r"[A-Za-zÁÉÍÓÚÑÜáéíóúñü][A-Za-zÁÉÍÓÚÑÜáéíóúñü ,.()/-]*|\(\*+\)", cuerpo) \
+                and len(linea) - len(linea.lstrip()) >= 4 and not re.search(
+                    r"(?i)total|optativa|c[oó]digo|asignatura|t[ií]tulo|carga|p[aá]gina|modalidad|r[eé]gimen|"
+                    r"semanal|horaria|correlativ|obs\.|dictado", cuerpo):
+            items.append(["pieza", cuerpo])
+        elif cuerpo:
+            items.append(["corte"])
+    usadas: set[int] = set()
+    for i, item in enumerate(items):
+        if item[0] != "fila" or item[2]:
+            continue
+        # A row with no name: its name is centred on it.
+        if i > 0 and items[i - 1][0] == "pieza":
+            item[2] = items[i - 1][1]
+            usadas.add(i - 1)
+        if i + 1 < len(items) and items[i + 1][0] == "pieza":
+            item[2] = f"{item[2]} {items[i + 1][1]}".strip()
+            usadas.add(i + 1)
+    ultima = None
+    for i, item in enumerate(items):
+        if item[0] == "fila":
+            ultima = item
+        elif item[0] == "pieza" and i not in usadas and ultima is not None and items[i - 1][0] in ("fila", "pieza"):
+            if not re.fullmatch(r"\(\*+\)", item[1]):
+                ultima[2] = f"{ultima[2]} {item[1]}"
+        elif item[0] == "corte":
+            ultima = None
+    filas = [it for it in items if it[0] == "fila"]
+    if not filas or [f[1] for f in filas] != list(range(filas[0][1], filas[0][1] + len(filas))):
+        return []
+    materias: list[tuple[str, int]] = []
+    for _, numero, nombre, a in filas:
+        nombre = re.sub(r"\s*\(\*+\)\s*$", "", nombre)
+        if not nombre or _CONECTOR_FINAL.search(nombre):
+            return []
+        _agregar(materias, nombre, a)
+    return desde_el_primero(materias)
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order
