@@ -247,6 +247,27 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
     # Santa Fe's designs (Res. 528/09 and 529/09), as its Escuela Normal
     # Superior N° 35 publishes them on its INFoD site.
     "Santa Fe": {
+        "Profesorado de Matemática": (
+            "https://isp22-sfe.infd.edu.ar/sitio/wp-content/uploads/2020/03/Dise\u00f1o-Matematica-2016_RM_2090-_15_ANEXO_VII_Matematica-1-1.pdf",
+            planes_sitios.plan_formato_ubicacion),
+        "Profesorado de Biología": (
+            "https://isp4lt-sfe.infd.edu.ar/sitio/wp-content/uploads/2022/03/Estructura-curricular-2090-Biologia.pdf",
+            planes_sitios.plan_tablas_pdf_con_titulo),
+        "Profesorado de Historia": (
+            "https://isp22-sfe.infd.edu.ar/sitio/wp-content/uploads/2020/03/Dise\u00f1o-Historia-Disen_o_Curricular_Profesorado_de_Historia.pdf",
+            planes_sitios.plan_tablas_pdf_con_titulo),
+        "Profesorado de Ciencias de la Administración": (
+            "https://isp6-sfe.infd.edu.ar/sitio/wp-content/uploads/2020/12/ANEXO-III-Ciencias-de-la-Administraci\u00f3n.pdf",
+            planes_sitios.plan_formato_ubicacion),
+        "Profesorado de Economía": (
+            "https://isp6-sfe.infd.edu.ar/sitio/wp-content/uploads/sitio/RM_2090-_15_ANEXO_IV_Economia_RECIBIDO_30_DE_nOVIEM_2015.pdf",
+            planes_sitios.plan_tablas_pdf_con_titulo),
+        "Profesorado de Geografía": (
+            "https://isp2-sfe.infd.edu.ar/sitio/wp-content/uploads/sitio/2016_RM_2090-15_ANEXO_VI_Geografia.pdf",
+            planes_sitios.plan_formato_ubicacion),
+        "Profesorado de Física": (
+            "https://isp2-sfe.infd.edu.ar/sitio/wp-content/uploads/2025/04/DISENO-CURRICULAR-FISICA-2015.pdf",
+            planes_sitios.plan_tablas_pdf_con_titulo),
         "Profesorado de Educación Primaria": (
             "https://ens35-sfe.infd.edu.ar/sitio/wp-content/uploads/2026/03/Diseno-curricular-Prof.-Ed.-Primaria-528-09.pdf",
             planes_sitios.plan_listas_sfe),
@@ -274,6 +295,9 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
     # Chaco's and Chubut's, as their institutes publish them on their INFoD
     # sites (Chaco: ISP "Juan Mantovani"; Chubut: IES 813 and ISFD 804).
     "Chaco": {
+        "Profesorado de Matemática": (
+            "https://insmachagai-cha.infd.edu.ar/sitio/wp-content/uploads/2020/09/DC-MATEMaTICA.pdf",
+            planes_sitios.plan_formato_ubicacion),
         "Profesorado de Educación Inicial": ("https://ispmantovani-cha.infd.edu.ar/sitio/wp-content/uploads/sitio/DISENO_PROF._EDUC_INICIAL..pdf", planes_sitios.plan_formato_ubicacion),
         "Profesorado de Educación Primaria": ("https://ispmantovani-cha.infd.edu.ar/sitio/wp-content/uploads/sitio/DISEN_O_PRIMARIA2.pdf", planes_sitios.plan_formato_ubicacion),
         # Its Lengua y Literatura (Res. 6565/14), as the IES de Machagai publishes it.

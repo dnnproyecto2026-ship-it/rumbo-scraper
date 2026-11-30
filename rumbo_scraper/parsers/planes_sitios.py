@@ -6789,6 +6789,26 @@ def plan_hum_unne(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_fce_unp(html: str) -> list[tuple[str, int]]:
+    """UNPSJB Económicas' career pages: a table per term, headed "Año 1 · 1°
+    Cuatrimestre" just above it, its rows "Código | Asignatura | Hs sem. | Hs
+    totales | Correlativas". A subject is a row with its code; the mark
+    after some names ("Contabilidad I +") is not part of them. A page whose
+    terms are headed by cycle (Administración's "Ciclo Inicial") is not
+    read: its cycles are not years."""
+    materias: list[tuple[str, int]] = []
+    for tabla in BeautifulSoup(html or "", "html.parser").find_all("table"):
+        titulo = tabla.find_previous(string=re.compile(r"(?i)a[nñ]o\s*\d\s*·"))
+        anio = re.search(r"(?i)a[nñ]o\s*(\d)", titulo) if titulo else None
+        if not anio:
+            continue
+        for fila in tabla.find_all("tr"):
+            celdas = [_texto(c) for c in fila.find_all(["td", "th"])]
+            if len(celdas) >= 2 and re.fullmatch(r"\d{2,4}", celdas[0]) and celdas[1]:
+                _agregar(materias, re.sub(r"\s*\+\s*$", "", celdas[1]), int(anio.group(1)))
+    return desde_el_primero(materias)
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order
