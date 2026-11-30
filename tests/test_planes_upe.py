@@ -1113,3 +1113,15 @@ class PlanFceUnlpamTests(unittest.TestCase):
             "                  1.1     Introducción a la Contabilidad"])
         self.assertEqual(plan_fce_unlpam(texto), [
             ("Introducción a la Contabilidad", 1), ("Historia Económica y Social, General y Argentina", 1), ("Microeconomía", 2)])
+
+
+class PlanUmazaTests(unittest.TestCase):
+    def test_semestres_y_anios(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_semestres_umaza
+
+        html = "<p>PRIMER SEMESTRE</p><p>Salud Pública</p><p>TERCER SEMESTRE</p><p>Ética y Bioética</p>" \
+               "<p>Horas totales Licenciatura: 1200 horas</p><p>Otra</p>"
+        self.assertEqual(plan_semestres_umaza(html), [("Salud Pública", 1), ("Ética y Bioética", 2)])
+        html = "<p>Primer año</p><p>Química</p><p>PAFU Programa de Actividad Física Universitaria</p>" \
+               "<p>Segundo año</p><p>Dermatología</p><p>Título: Podólogo</p>"
+        self.assertEqual(plan_semestres_umaza(html), [("Química", 1), ("Dermatología", 2)])

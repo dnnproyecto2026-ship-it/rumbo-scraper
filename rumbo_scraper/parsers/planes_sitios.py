@@ -7076,6 +7076,33 @@ def plan_fce_unlpam(texto: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_semestres_umaza(html: str) -> list[tuple[str, int]]:
+    """UMaza's career pages laid out by semester ("PRIMER SEMESTRE" ...
+    "CUARTO SEMESTRE", its completion cycles; "Primer semestre" ... in
+    Educación Inicial), a line per subject. A semester's year is half its
+    number, rounded up. The plan ends at the hours' total, the curricular
+    design or the degree."""
+    lineas = [clean_text(l) for l in BeautifulSoup(html or "", "html.parser").get_text("\n", strip=True).split("\n")]
+    materias: list[tuple[str, int]] = []
+    semestre = None
+    for linea in lineas:
+        m = re.fullmatch(r"(?i)(primer|segundo|tercer|cuarto|quinto|sexto)\s+(semestre|a[nñ]o)", linea)
+        if m:
+            numero = _ORDINALES[m.group(1).lower()]
+            # (Podología's pages go by year: a year is its first semester.)
+            semestre = numero if m.group(2).lower() == "semestre" else 2 * numero - 1
+            continue
+        if semestre is None:
+            continue
+        if re.match(r"(?i)horas totales|dise[nñ]o curricular|t[ií]tulo\b|carga horaria", linea):
+            break
+        # (Podología's university physical activity programme is a requirement, not a subject.)
+        if re.match(r"(?i)pafu\b", linea):
+            continue
+        _agregar(materias, linea, (semestre + 1) // 2)
+    return desde_el_primero(materias)
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order

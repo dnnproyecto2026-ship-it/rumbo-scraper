@@ -7997,5 +7997,35 @@
    "https://fhaycs-uader.edu.ar/oferta-academica/licenciaturas/licenciatura-en-interpretacion-instrumental"
   ],
   "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UMaza",
+  "carrera": "Licenciatura en Comunicación Social",
+  "carrera_id": null,
+  "motivo": "La página sólo lista el cuarto año (ciclo después de la tecnicatura de tres años); el resto del plan no está publicado como lista.",
+  "documentos": [
+   "https://www.umaza.edu.ar/landings/comunicacionsocial/inicio"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UMaza",
+  "carrera": "Licenciatura en Matemática",
+  "carrera_id": null,
+  "motivo": "Ciclo de complementación de un año con una lista corrida que incluye el curso nivelatorio, sin años ni semestres.",
+  "documentos": [
+   "https://www.umaza.edu.ar/landings/matematica/inicio"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UMaza",
+  "carrera": "Licenciatura en Educación Física",
+  "carrera_id": null,
+  "motivo": "Ciclo de complementación de doce meses con una lista corrida de materias, sin años ni semestres.",
+  "documentos": [
+   "https://www.umaza.edu.ar/landings/educacionfisicaadistancia/inicio"
+  ],
+  "revisado": "2026-11-30"
  }
 ]
