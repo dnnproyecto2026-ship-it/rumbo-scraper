@@ -7201,6 +7201,54 @@ def plan_unq_periodos(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_exactas_unlp(texto: str) -> list[tuple[str, int]]:
+    """UNLP Exactas' plan sheets (``-layout`` text): a heading per year
+    ("PRIMER AÑO") and per semester, a row per subject: its SIU code
+    ("A0201"), its name, its previous subjects' codes and its weekly hours.
+    A name the cell wrapped goes on in the line below, alone at the names'
+    column. Optativas and the electives' lists after the plan are left out."""
+    encabezado = re.compile(r"^\s*(PRIMER|SEGUNDO|TERCER|CUARTO|QUINTO|SEXTO)\s+A[ÑN]O\s*$")
+    fila = re.compile(r"^\s*([A-Z]{1,2}\d{3,4})\s+(\S.*?)(?:\s{3,}.*)?$")
+    materias: list[list] = []
+    anio = None
+    ultima = None
+    vistos: set[str] = set()
+    for linea in texto.splitlines():
+        e = encabezado.match(linea)
+        if e:
+            anio, ultima = _ORDINALES[e.group(1).lower()], None
+            continue
+        if anio is None:
+            continue
+        if re.match(r"(?i)\s*(?:asignaturas optativas|optativas|electivas)\b", linea):
+            break
+        m = fila.match(linea)
+        if m:
+            if m.group(1) in vistos:
+                break
+            vistos.add(m.group(1))
+            ultima = [m.group(2).strip(), anio]
+            materias.append(ultima)
+            continue
+        cuerpo = re.split(r"\s{3,}", linea.strip())[0] if linea.strip() else ""
+        if ultima and cuerpo and re.fullmatch(r"[a-záéíóúñA-ZÁÉÍÓÚÑ][\w ,.()/-]*", cuerpo) \
+                and not re.match(r"(?i)(?:primer|segundo)\s+semestre|anual", cuerpo) \
+                and not re.search(r"(?i)facultad|universidad", cuerpo) \
+                and (_CONECTOR_FINAL.search(ultima[0]) or cuerpo[:1].islower()):
+            ultima[0] = f"{ultima[0]} {cuerpo}"
+        elif cuerpo:
+            ultima = None
+    resultado: list[tuple[str, int]] = []
+    for nombre, a in materias:
+        # ("Materia Optativa: 1 a elección", "Materias Optativas (*): 2 a elección totales": a choice.)
+        if re.match(r"(?i)materias?\s+optativas?", nombre):
+            continue
+        if _CONECTOR_FINAL.search(nombre):
+            return []
+        _agregar(resultado, nombre, a)
+    return desde_el_primero(resultado)
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order

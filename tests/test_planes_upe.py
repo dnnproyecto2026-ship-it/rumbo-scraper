@@ -1157,3 +1157,20 @@ class PlanUnqPeriodosTests(unittest.TestCase):
 <tr><td></td><td></td><td>Totales</td><td>40</td></tr></table>"""
         self.assertEqual(plan_unq_periodos(html), [
             ("Lectura y escritura académica", 1), ("Fundamentos Teóricos", 2), ("Audioperceptiva I", 1)])
+
+
+class PlanExactasUnlpTests(unittest.TestCase):
+    def test_codigo_siu_por_anio(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_exactas_unlp
+
+        texto = "\n".join([
+            "                                                     PRIMER AÑO",
+            "                                                    Primer semestre",
+            "   A0201        Álgebra, Cálculo Numérico y Geometría Analítica              -                   8h",
+            "   A0202                        Análisis Matemático I                        -                   8h",
+            "                                                    SEGUNDO AÑO",
+            "   A0204                                Física I                      A0201-A0202                8h",
+            "   A0299        Materia Optativa: 1 a elección",
+            "   A0201        Álgebra"])
+        self.assertEqual(plan_exactas_unlp(texto), [
+            ("Álgebra, Cálculo Numérico y Geometría Analítica", 1), ("Análisis Matemático I", 1), ("Física I", 2)])
