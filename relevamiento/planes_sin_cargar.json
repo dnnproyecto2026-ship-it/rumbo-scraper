@@ -8027,5 +8027,25 @@
    "https://www.umaza.edu.ar/landings/educacionfisicaadistancia/inicio"
   ],
   "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UDC",
+  "carrera": "Tecnicatura Universitaria en Acompañamiento Terapéutico",
+  "carrera_id": null,
+  "motivo": "El plan es a distancia con espacios presenciales (al menos 75% a distancia) y Rumbo publica la oferta como presencial: no se carga hasta aclarar la modalidad.",
+  "documentos": [
+   "https://udc.edu.ar/carreras/acompanamiento-terapeutico/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UDC",
+  "carrera": "Tecnicatura Universitaria en Enfermería",
+  "carrera_id": null,
+  "motivo": "La página lista juntos los años de la Tecnicatura y los de la Licenciatura (cinco años) sin separar cuáles forman la Tecnicatura; el PDF tiene una capa de OCR con errores.",
+  "documentos": [
+   "https://udc.edu.ar/carreras/enfermeria/"
+  ],
+  "revisado": "2026-11-30"
  }
 ]
