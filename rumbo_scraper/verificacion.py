@@ -54,6 +54,8 @@ def dominio(url: str | None) -> str:
 OTROS_DOMINIOS = {"untref.edu.ar": {"untrefvirtual.edu.ar"}, "hospitalitaliano.edu.ar": {"hospitalitaliano.org.ar"},
                   "undef.edu.ar": {"iua.edu.ar", "mil.ar", "esgn.edu.ar", "escueladenautica.edu.ar"},
                   "unr.edu.ar": {"ips.edu.ar"},
+                  # UADER's Humanidades has its own domain, linked from uader.edu.ar's home.
+                  "uader.edu.ar": {"fhaycs-uader.edu.ar"},
                   # UNSO's files are served by its system's domain (api.unsanisidro.edu.ar).
                   "unso.edu.ar": {"unsanisidro.edu.ar"}}
 # Another site of the same body, by its host (its domain is everyone's): the

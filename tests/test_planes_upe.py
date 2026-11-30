@@ -1075,3 +1075,24 @@ class PlanIngUnrcTests(unittest.TestCase):
         plan = plan_ing_unrc(html)
         self.assertEqual(plan[-1], ("Laboratorio de Mediciones", 2))
         self.assertEqual(len(plan), 11)
+
+
+class PlanUaderUnlpamTests(unittest.TestCase):
+    def test_fhaycs_corta_en_las_opciones(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_fhaycs_uader
+
+        html = "<p>PLAN DE ESTUDIOS</p><p>1º</p><p>Pedagogía. (1º Cuatrimestre)</p><p>2º</p><p>Semiótica. (Anual)</p>" \
+               "<p>Seminarios temáticos optativos</p><p>Sistema Braille</p><p>Inglés</p>"
+        self.assertEqual(plan_fhaycs_uader(html), [("Pedagogía", 1), ("Semiótica", 2)])
+
+    def test_fhaycs_un_solo_anio_rotulado(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_fhaycs_uader
+
+        self.assertEqual(plan_fhaycs_uader("<p>PLAN DE ESTUDIOS</p><p>1º</p><p>Instrumento I. (Anual)</p><p>Instrumento II</p>"), [])
+
+    def test_programas_salud_unlpam(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_programas_salud_unlpam
+
+        html = "<p>1°año</p><p>El cuerpo humano</p><p>- (</p><p>rectificación disponible aquí</p><p>)</p>" \
+               "<p>2°año</p><p>Geriatría</p><p>Artículo siguiente: Programas Medicina</p><p>Otra cosa</p>"
+        self.assertEqual(plan_programas_salud_unlpam(html), [("El cuerpo humano", 1), ("Geriatría", 2)])

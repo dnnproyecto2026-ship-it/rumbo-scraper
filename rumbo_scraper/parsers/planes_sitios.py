@@ -6960,6 +6960,57 @@ def plan_ing_unrc(html: str) -> list[tuple[str, int]]:
     return desde_el_primero([(n, a) for n, a in materias if not re.search(r"\sE\d$", n)])
 
 
+def plan_fhaycs_uader(html: str) -> list[tuple[str, int]]:
+    """UADER Humanidades' career pages: after "PLAN DE ESTUDIOS" a line per
+    year ("1º", "2º") and one per subject with its term after it
+    ("Pedagogía. (1º Cuatrimestre)", "(Anual)"). The plan ends at the
+    languages to choose ("Dos niveles de idiomas a elegir") or the page's
+    footer. A page that marks only its first year (the rest in unlabelled
+    blocks) is not read: its subjects would all fall in the first."""
+    lineas = [clean_text(l) for l in BeautifulSoup(html or "", "html.parser").get_text("\n", strip=True).split("\n")]
+    inicio = next((i for i, l in enumerate(lineas) if re.fullmatch(r"(?i)plan de estudios?", l)), None)
+    if inicio is None:
+        return []
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for linea in lineas[inicio + 1:]:
+        # (The choices after the plan: "Espacios curriculares optativos", "Seminarios temáticos optativos",
+        # "Otro Requisito", "Niveles de Idioma".)
+        if re.match(r"(?i)©|dos niveles de idiomas|idiomas a elegir|niveles de idioma|otros? requisitos?$|"
+                    r"(?:espacios curriculares|seminarios(?: tem[aá]ticos)?)\s+optativos", linea):
+            break
+        m = re.fullmatch(r"([1-6])\s*[º°]", linea)
+        if m:
+            anio = int(m.group(1))
+            continue
+        if anio:
+            nombre = re.sub(r"\s*\((?:\d\s*[º°]\s*cuatrimestre|anual|cuatrimestral)\)\s*$", "", linea, flags=re.I)
+            _agregar(materias, nombre.rstrip(". "), anio)
+    if len({a for _, a in materias}) < 2:
+        return []
+    return desde_el_primero(materias)
+
+
+def plan_programas_salud_unlpam(html: str) -> list[tuple[str, int]]:
+    """UNLPam Salud's "Programas" pages: a heading per year ("1°año") and a
+    line per subject, each a link to its programme; the leftovers of a
+    correction's link ("- (", "rectificación disponible aquí", ")") are not
+    subjects. The list ends at the page's "Artículo siguiente"."""
+    lineas = [clean_text(l) for l in BeautifulSoup(html or "", "html.parser").get_text("\n", strip=True).split("\n")]
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for linea in lineas:
+        if re.match(r"(?i)art[ií]culo siguiente|siguiente$", linea):
+            break
+        m = re.fullmatch(r"(?i)([1-6])\s*[°º]\s*a[nñ]o", linea)
+        if m:
+            anio = int(m.group(1))
+            continue
+        if anio and not re.fullmatch(r"(?i)-?\s*\(?|\)|rectificaci[oó]n disponible aqu[ií]", linea):
+            _agregar(materias, linea, anio)
+    return desde_el_primero(materias)
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order
