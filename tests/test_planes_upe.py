@@ -1125,3 +1125,20 @@ class PlanUmazaTests(unittest.TestCase):
         html = "<p>Primer año</p><p>Química</p><p>PAFU Programa de Actividad Física Universitaria</p>" \
                "<p>Segundo año</p><p>Dermatología</p><p>Título: Podólogo</p>"
         self.assertEqual(plan_semestres_umaza(html), [("Química", 1), ("Dermatología", 2)])
+
+
+class PlanFiUnmdpTests(unittest.TestCase):
+    def test_nombre_centrado_y_seccion_mayuscula(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_fi_unmdp
+
+        texto = "\n".join([
+            "                                          PRIMER AÑO",
+            "  Algebra I-A                          INGM104 96 6 Introducción a la Ciencia y la Ingeniería",
+            "  Sistemas de Representación para",
+            "                                       ING2104 48     3 Introducción a la Ciencia",
+            "  Ingeniería",
+            "                                          SEGUNDO AÑO",
+            "2 Física A                              INGF101 96 6",
+            "                                                      Algebra I-A"])
+        self.assertEqual(plan_fi_unmdp(texto), [
+            ("Algebra I-A", 1), ("Sistemas de Representación para Ingeniería", 1), ("Física A", 2)])

@@ -8047,5 +8047,135 @@
    "https://udc.edu.ar/carreras/enfermeria/"
   ],
   "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNMdP",
+  "carrera": "Ingeniería en Materiales",
+  "carrera_id": null,
+  "motivo": "La planilla del Plan 2024 tiene un nombre partido en dos renglones que no se reconstruye sin adivinar (\"... Propiedad Intelectual en el\" / ...): queda para revisar a mano.",
+  "documentos": [
+   "https://owncloud.fi.mdp.edu.ar/index.php/s/xE1SIBlA8DqrehB/download"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNMdP",
+  "carrera": "Tecnicatura Universitaria en Protección de Datos",
+  "carrera_id": null,
+  "motivo": "No se encontró el plan publicado: Página de preinscripción: 2 años, 4 cuatrimestres, '18 asignaturas' más Trabajo Final, régimen promocional, pero NO lista las asignaturas ni hay enlac",
+  "documentos": [
+   "https://derecho.mdp.edu.ar/index.php/2026/06/20/preinscripcion-a-tecnicatura-universitaria-en-proteccion-de-datos/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNMdP",
+  "carrera": "Licenciatura en Gestión Cultural",
+  "carrera_id": null,
+  "motivo": "El plan es un PDF escaneado (sin texto).",
+  "documentos": [
+   "https://faud.mdp.edu.ar/wp-content/uploads/OCS-709-10-plan-de-estudios-licenciatura-gestion-cultural-faud.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNMdP",
+  "carrera": "Profesorado en Bibliotecología y Documentación",
+  "carrera_id": null,
+  "motivo": "El plan es un PDF escaneado (sin texto).",
+  "documentos": [
+   "https://humanidades.mdp.edu.ar/wp-content/uploads/2023/04/OCS-951-1991-Plan-Profesorado-en-Bibliotecologia-y-Documentacion.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNMdP",
+  "carrera": "Licenciatura en Bibliotecología y Documentación",
+  "carrera_id": null,
+  "motivo": "No se encontró el plan publicado: Ciclo de licenciatura a distancia, 2 años, requiere título previo de bibliotecario. La pestaña 'Materias por año' lista en HTML solo el recorrido de c",
+  "documentos": [
+   "https://humanidades.mdp.edu.ar/departamento-de-ciencia-de-la-informacion/licenciatura-en-bibliotecologia-y-documentacion/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNMdP",
+  "carrera": "Ingeniería en Alimentos",
+  "carrera_id": null,
+  "motivo": "La planilla del Plan 2024 tiene un nombre partido en dos renglones que no se reconstruye sin adivinar (\"... Propiedad Intelectual en el\" / ...): queda para revisar a mano.",
+  "documentos": [
+   "https://owncloud.fi.mdp.edu.ar/index.php/s/LuM4QyXII4JvQeO/download"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNMdP",
+  "carrera": "Ingeniería Humana",
+  "carrera_id": null,
+  "motivo": "No se encontró el plan publicado: No es una carrera: es la cátedra 'Ingeniería Humana' (cód. 730, Ciclo de Desarrollo) de la carrera Diseño Industrial de FAUD. Sin plan propio. Sitio f",
+  "documentos": [
+   "https://faud.mdp.edu.ar/catedra/ingenieria-humana/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNMdP",
+  "carrera": "Tecnicatura Universitaria en Industria de Bebidas",
+  "carrera_id": null,
+  "motivo": "El plan publicado no tiene un formato que los lectores tomen enteros (ciclos, tablas mezcladas o lista sin años claros).",
+  "documentos": [
+   "https://fca.mdp.edu.ar/wp-content/uploads/2026/05/Archivo-1-TUIB-Plan-de-estudios-web.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNMdP",
+  "carrera": "Ingeniería Mecánica",
+  "carrera_id": null,
+  "motivo": "La planilla del Plan 2024 tiene un nombre partido en dos renglones que no se reconstruye sin adivinar (\"... Propiedad Intelectual en el\" / ...): queda para revisar a mano.",
+  "documentos": [
+   "https://owncloud.fi.mdp.edu.ar/index.php/s/f4Y5j2cLvJkGyYt/download"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNMdP",
+  "carrera": "Medicina",
+  "carrera_id": null,
+  "motivo": "El plan publicado no tiene un formato que los lectores tomen enteros (ciclos, tablas mezcladas o lista sin años claros).",
+  "documentos": [
+   "https://digesto.mdp.edu.ar/archivos/66535.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNMdP",
+  "carrera": "Tecnicatura Universitaria en Ciencia de Datos",
+  "carrera_id": null,
+  "motivo": "El plan publicado no tiene un formato que los lectores tomen enteros (ciclos, tablas mezcladas o lista sin años claros).",
+  "documentos": [
+   "https://exactas.mdp.edu.ar/estudiantes/tucd-plan-de-estudios/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNMdP",
+  "carrera": "Ingeniería Química",
+  "carrera_id": null,
+  "motivo": "La planilla del Plan 2024 tiene un nombre partido en dos renglones que no se reconstruye sin adivinar (\"... Propiedad Intelectual en el\" / ...): queda para revisar a mano.",
+  "documentos": [
+   "https://owncloud.fi.mdp.edu.ar/index.php/s/jPUWmYJlBPkDHO4/download"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNMdP",
+  "carrera": "Licenciatura en Psicología",
+  "carrera_id": null,
+  "motivo": "El plan publicado no tiene un formato que los lectores tomen enteros (ciclos, tablas mezcladas o lista sin años claros).",
+  "documentos": [
+   "https://psicologia.mdp.edu.ar/academica/planes-de-estudio/"
+  ],
+  "revisado": "2026-11-30"
  }
 ]

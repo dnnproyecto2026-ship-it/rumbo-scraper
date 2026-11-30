@@ -7103,6 +7103,71 @@ def plan_semestres_umaza(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_fi_unmdp(texto: str) -> list[tuple[str, int]]:
+    """UNMdP Ingeniería's "Plan de Estudios 2024" sheets (``-layout`` text):
+    a heading per year ("PRIMER AÑO"), a row per subject: its term's number
+    in the margin, its name, its code ("INGM101", "ING3201"), hours, credits
+    and correlatives to the right. A name the cell wrapped is centred on its
+    code's row, whose own name cell is then empty: its lines just above and
+    below, left of the codes' column, are the name."""
+    codigo = re.compile(r"\bING[A-Z]?\d{3,4}\b")
+    lineas = texto.splitlines()
+    columna = None
+    for linea in lineas:
+        m = codigo.search(linea)
+        if m:
+            columna = m.start()
+            break
+    if columna is None:
+        return []
+
+    def izquierda(linea: str) -> str:
+        """The name's cell: the first run of text, if it starts left of the codes (the term's number
+        in the margin is not part of it; the correlatives, further right, are not either)."""
+        linea = re.sub(r"^\s{0,2}\d{1,2}\s", "   ", linea)
+        if not linea.strip() or len(linea) - len(linea.lstrip()) >= columna - 4:
+            return ""
+        return clean_text(re.split(r"\s{3,}", linea.strip())[0])
+
+    items: list[list] = []
+    anio = None
+    for linea in lineas:
+        cab = re.fullmatch(r"\s*(PRIMER|SEGUNDO|TERCER|CUARTO|QUINTO|SEXTO)\s+A[ÑN]O\s*", linea)
+        if cab:
+            anio = _ORDINALES[cab.group(1).lower()]
+            items.append(["corte"])
+            continue
+        if anio is None:
+            continue
+        m = codigo.search(linea)
+        if m:
+            items.append(["fila", izquierda(linea[:m.start()]), anio])
+            continue
+        texto_izq = izquierda(linea)
+        if texto_izq and re.match(r"[A-ZÁÉÍÓÚÑa-záéíóúñ]", texto_izq):
+            items.append(["pieza", texto_izq])
+        elif linea.strip():
+            items.append(["otro"])
+    usadas: set[int] = set()
+    for i, it in enumerate(items):
+        if it[0] == "fila" and not it[1]:
+            if i > 0 and items[i - 1][0] == "pieza" and i - 1 not in usadas:
+                it[1] = items[i - 1][1]
+                usadas.add(i - 1)
+            if i + 1 < len(items) and items[i + 1][0] == "pieza":
+                it[1] = f"{it[1]} {items[i + 1][1]}".strip()
+                usadas.add(i + 1)
+    materias: list[tuple[str, int]] = []
+    for it in items:
+        if it[0] != "fila":
+            continue
+        # ("Algebra I-A", "Física A": a capital letter alone is a section, not the connector "a".)
+        if not it[1] or re.search(r"(?:\b(?:de|del|el|la|las|los|y|e|en|con|para|por|a)|[(-])$", it[1]):
+            return []
+        _agregar(materias, it[1], it[2])
+    return desde_el_primero(materias)
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order
