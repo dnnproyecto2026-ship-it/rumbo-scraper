@@ -310,6 +310,12 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
     # Chaco's and Chubut's, as their institutes publish them on their INFoD
     # sites (Chaco: ISP "Juan Mantovani"; Chubut: IES 813 and ISFD 804).
     "Chaco": {
+        "Profesorado de Geografía": (
+            "https://inspampadelinfierno-cha.infd.edu.ar/sitio/wp-content/uploads/2026/05/Diseno-Curricular-Geografia.pdf",
+            planes_sitios.plan_indice_por_anio),
+        "Profesorado de Historia": (
+            "https://ispcelli-cha.infd.edu.ar/sitio/wp-content/uploads/2020/03/DISE\u00d1O-HISTORIA.pdf",
+            planes_sitios.plan_indice_por_anio),
         "Profesorado de Matemática": (
             "https://insmachagai-cha.infd.edu.ar/sitio/wp-content/uploads/2020/09/DC-MATEMaTICA.pdf",
             planes_sitios.plan_formato_ubicacion),
