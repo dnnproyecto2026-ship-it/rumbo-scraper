@@ -6901,5 +6901,475 @@
    "https://fce.unse.edu.ar/?q=lic-en-matematica"
   ],
   "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Profesorado de Ciencias de la Educación",
+  "carrera_id": null,
+  "motivo": "No se encontró el plan en un sitio de la UNC: Pagina oficial (4 anios) solo enlaza folleto y 'Plan de Estudio completo' en Google Drive (fuera de unc.edu.ar); en el dominio no hay lista de materias por anio",
+  "documentos": [
+   "https://sitio.ffyh.unc.edu.ar/escuelacienciaseducacion/carreras/profesorado-en-ciencias-de-la-educacion/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Técnico Superior Universitario en Gestión Financiera",
+  "carrera_id": null,
+  "motivo": "El sitio de la facultad pide resolver un desafío anti-bots (Anubis) o no resuelve: no se intenta saltarlo.",
+  "documentos": [
+   "https://mb.unc.edu.ar/?page_id=454"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Analista Universitario de Sistemas Informáticos",
+  "carrera_id": null,
+  "motivo": "El sitio de la facultad pide resolver un desafío anti-bots (Anubis) o no resuelve: no se intenta saltarlo.",
+  "documentos": [
+   "https://mb.unc.edu.ar/?page_id=450"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Tecnicatura Universitaria en Diseño del Paisaje",
+  "carrera_id": null,
+  "motivo": "El sitio de la facultad pide resolver un desafío anti-bots (Anubis) o no resuelve: no se intenta saltarlo.",
+  "documentos": [
+   "https://faud.unc.edu.ar/tecnicatura-universitaria-en-diseno-del-piasaje"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Profesorado en Educación Plástica y Visual",
+  "carrera_id": null,
+  "motivo": "La resolución es una imagen con capa de OCR defectuosa (\"Dibujo JI\", \"Pintura 11\").",
+  "documentos": [
+   "https://artes.unc.edu.ar/files/Profesorado-en-Artes-Plásticas-y-Visuales-.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Archivología",
+  "carrera_id": null,
+  "motivo": "El plan es una imagen escaneada (o con OCR sin acentos y con errores).",
+  "documentos": [
+   "https://sitio.ffyh.unc.edu.ar/archivologia/wp-content/blogs.dir/147/files/sites/19/2026/02/plan_de_estudios_2000_archivologia-2.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Bibliotecólogo",
+  "carrera_id": null,
+  "motivo": "Es el título intermedio de la Licenciatura en Bibliotecología y Documentación; la página junta 4º y 5º año y no marca qué materias forman el título intermedio.",
+  "documentos": [
+   "https://sitio.ffyh.unc.edu.ar/bibliotecologia/plan-de-estudio/plan-de-estudio-vigente/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Educación Musical",
+  "carrera_id": null,
+  "motivo": "El plan es una imagen escaneada (o con OCR sin acentos y con errores).",
+  "documentos": [
+   "https://artes.unc.edu.ar/wp-content/blogs.dir/2/files/sites/2/RHCS_810_2012-Lic-en-Educ-Musical.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Técnico Superior Universitario en Administración de Cooperativas y Mutuales",
+  "carrera_id": null,
+  "motivo": "El sitio de la facultad pide resolver un desafío anti-bots (Anubis) o no resuelve: no se intenta saltarlo.",
+  "documentos": [
+   "https://mb.unc.edu.ar/?page_id=452"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Ciencias de la Educación",
+  "carrera_id": null,
+  "motivo": "No se encontró el plan en un sitio de la UNC: 5 anios; mismo caso que el Profesorado: plan completo solo en Google Drive (fuera de unc.edu.ar), sin lista por anio en el dominio. Ciclo de Licenciatura (otra ",
+  "documentos": [
+   "https://sitio.ffyh.unc.edu.ar/escuelacienciaseducacion/carreras/profesorado-en-ciencias-de-la-educacion/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Comunicador Visual",
+  "carrera_id": null,
+  "motivo": "El sitio de la facultad pide resolver un desafío anti-bots (Anubis) o no resuelve: no se intenta saltarlo.",
+  "documentos": [
+   "https://carreras.monserrat.unc.edu.ar/comunicacion-visual/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Tecnicatura en Instrumentación Quirúrgica",
+  "carrera_id": null,
+  "motivo": "No se encontró el plan en un sitio de la UNC: URL de Rumbo da 404; el sitio oficial de la Escuela de Tecnologia Medica (FCM) solo lista Laboratorio Clinico e Histopatologia y Produccion de Bio Imagenes; bus",
+  "documentos": [
+   "https://tecnologia.fcm.unc.edu.ar/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Composición Musical",
+  "carrera_id": null,
+  "motivo": "El plan es una imagen escaneada (o con OCR sin acentos y con errores).",
+  "documentos": [
+   "https://artes.unc.edu.ar/files/LCM-ORIEN-LENG-CONT-RHCS_1039_2010-lic-en-composicion.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Interpretación Instrumental",
+  "carrera_id": null,
+  "motivo": "El plan es una imagen escaneada (o con OCR sin acentos y con errores).",
+  "documentos": [
+   "https://artes.unc.edu.ar/wp-content/blogs.dir/2/files/sites/2/LIC.-INTERPRETACION-INSTRUMENTAL-RD_136_2012_organized.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Antropología",
+  "carrera_id": null,
+  "motivo": "La lista por años mezcla requisitos y rótulos (\"Prueba de suficiencia de idioma extranjero\", \"Área Social\", \"Contenidos mínimos de los espacios curriculares\").",
+  "documentos": [
+   "https://sitio.ffyh.unc.edu.ar/antropologia/informacion/sobre-el-plan/programa/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Ingeniería Mecánica e Ingeniería Electromecánica",
+  "carrera_id": null,
+  "motivo": "En Rumbo es una sola carrera y la facultad publica dos (Ingeniería Mecánica e Ingeniería Electromecánica), cada una con su plan 2025: hay que separar la oferta antes de cargar.",
+  "documentos": [
+   "https://fcefyn.unc.edu.ar/facultad/secretarias/academica/escuelas/escuela-de-ingenieria-mecanica-electricista/carrera-ingenieria-mecanica/plan-de-estudios-2025/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Técnico Superior Universitario en Recursos Humanos",
+  "carrera_id": null,
+  "motivo": "El sitio de la facultad pide resolver un desafío anti-bots (Anubis) o no resuelve: no se intenta saltarlo.",
+  "documentos": [
+   "https://mb.unc.edu.ar/?page_id=456"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Profesorado de Historia",
+  "carrera_id": null,
+  "motivo": "Misma planilla que la Licenciatura (plan 1986): espacios sin nombre y nombres partidos.",
+  "documentos": [
+   "https://sitio.ffyh.unc.edu.ar/escueladehistoria/wp-content/blogs.dir/136/files/sites/16/2014/12/Profesorado-Historia-2017.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Técnico Superior Universitario en Comercialización",
+  "carrera_id": null,
+  "motivo": "El sitio de la facultad pide resolver un desafío anti-bots (Anubis) o no resuelve: no se intenta saltarlo.",
+  "documentos": [
+   "https://mb.unc.edu.ar/?page_id=458"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Lengua y Literatura Inglesa",
+  "carrera_id": null,
+  "motivo": "Las materias dictadas en dos cátedras (\"Lengua Inglesa I\": Cátedra A y B) aparecen sólo como \"Cátedra A\"/\"Cátedra B\": no sale el plan entero.",
+  "documentos": [
+   "https://lenguas.unc.edu.ar/carreras-de-grado/lic-lenguayliteratura-inglesas"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Martillero y Corredor Público",
+  "carrera_id": null,
+  "motivo": "El sitio de la facultad pide resolver un desafío anti-bots (Anubis) o no resuelve: no se intenta saltarlo.",
+  "documentos": [
+   "https://carreras.monserrat.unc.edu.ar/martillero-publico/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Filosofía",
+  "carrera_id": null,
+  "motivo": "Planilla con espacios optativos sin nombre y nombres partidos arriba y abajo del código.",
+  "documentos": [
+   "https://sitio.ffyh.unc.edu.ar/escueladefilosofia/wp-content/blogs.dir/101/files/sites/23/2023/12/licenciatura_filosofia_pdf.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Historia",
+  "carrera_id": null,
+  "motivo": "La planilla (plan 1986) tiene muchos espacios sin nombre (\"1º Materia Conexa\", \"2º Materia optativa\") y nombres partidos arriba y abajo del código.",
+  "documentos": [
+   "https://sitio.ffyh.unc.edu.ar/escueladehistoria/wp-content/blogs.dir/136/files/sites/16/2014/12/Licenciatura-en-Historia-1993-1.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Tecnicatura en Laboratorio y Hemoterapia",
+  "carrera_id": null,
+  "motivo": "La página de Rumbo da 404 y la escuela sólo publica \"Técnico de Laboratorio Clínico e Histopatología\"; no se pudo confirmar que sea la misma carrera.",
+  "documentos": [
+   "https://tecnologia.fcm.unc.edu.ar/laboratorio-clinico-e-histopatologia/plan-de-estudio-laboratorio-nuevo/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Profesorado de Filosofía",
+  "carrera_id": null,
+  "motivo": "El plan es una imagen escaneada (o con OCR sin acentos y con errores).",
+  "documentos": [
+   "https://sitio.ffyh.unc.edu.ar/escueladefilosofia/wp-content/blogs.dir/101/files/sites/23/2023/12/profesorado-filosofia-corregido.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Técnico Superior en Bromatología",
+  "carrera_id": null,
+  "motivo": "El sitio de la facultad pide resolver un desafío anti-bots (Anubis) o no resuelve: no se intenta saltarlo.",
+  "documentos": [
+   "https://carreras.monserrat.unc.edu.ar/tecnicatura-superior-en-bromatologia/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Tecnicatura Universitaria en Informática",
+  "carrera_id": null,
+  "motivo": "El plan es un folleto PDF cuya lista de materias es una imagen; la lectura por OCR no encuentra los nombres.",
+  "documentos": [
+   "https://www.ucse.edu.ar/wp-content/uploads/2023/10/Tec.-informatica-2023.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Licenciatura en Comunicación Social",
+  "carrera_id": null,
+  "motivo": "El plan es un folleto PDF cuya lista de materias es una imagen; la lectura por OCR no encuentra los nombres.",
+  "documentos": [
+   "https://www.ucse.edu.ar/wp-content/uploads/2024/10/Lic-en-Comunicacion-Social.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Tecnicatura Universitaria en Periodismo y Tecnologías de la Comunicación",
+  "carrera_id": null,
+  "motivo": "El plan es un folleto PDF cuya lista de materias es una imagen; la lectura por OCR no encuentra los nombres.",
+  "documentos": [
+   "https://www.ucse.edu.ar/wp-content/uploads/2024/10/Lic-en-Comunicacion-Social.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Tecnicatura Universitaria en Arreglos Musicales",
+  "carrera_id": null,
+  "motivo": "El plan es un folleto PDF cuya lista de materias es una imagen; la lectura por OCR no encuentra los nombres.",
+  "documentos": [
+   "https://www.ucse.edu.ar/wp-content/uploads/2024/11/Tec.-en-arreglos-musicales.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Tecnicatura Universitaria en Community Management",
+  "carrera_id": null,
+  "motivo": "El plan es un folleto PDF cuya lista de materias es una imagen; la lectura por OCR no encuentra los nombres.",
+  "documentos": [
+   "https://www.ucse.edu.ar/wp-content/uploads/2024/10/Lic-en-Comunicacion-Social.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Escribanía",
+  "carrera_id": null,
+  "motivo": "El plan es un folleto PDF cuya lista de materias es una imagen; la lectura por OCR no encuentra los nombres.",
+  "documentos": [
+   "https://www.ucse.edu.ar/wp-content/uploads/2026/09/Escribania.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Licenciatura en Relaciones Internacionales",
+  "carrera_id": null,
+  "motivo": "El plan es un folleto PDF cuya lista de materias es una imagen; la lectura por OCR no encuentra los nombres.",
+  "documentos": [
+   "https://www.ucse.edu.ar/wp-content/uploads/2025/10/Lic.-Relaciones-Internacionales.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Licenciatura en Psicología",
+  "carrera_id": null,
+  "motivo": "El plan es un folleto PDF cuya lista de materias es una imagen; la lectura por OCR no encuentra los nombres.",
+  "documentos": [
+   "https://www.ucse.edu.ar/wp-content/uploads/2021/12/Lic.-Psicologia.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Tecnicatura Universitaria en Automatización y Robótica",
+  "carrera_id": null,
+  "motivo": "El plan es un folleto PDF cuya lista de materias es una imagen; la lectura por OCR no encuentra los nombres.",
+  "documentos": [
+   "https://www.ucse.edu.ar/wp-content/uploads/2023/08/Plan-de-estudio-Tec.-Robotica.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Ingeniería en Informática",
+  "carrera_id": null,
+  "motivo": "El plan es un folleto PDF cuya lista de materias es una imagen; la lectura por OCR no encuentra los nombres.",
+  "documentos": [
+   "https://www.ucse.edu.ar/wp-content/uploads/2023/10/Ingenieria-en-informatica-202.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Tecnicatura Universitaria en Diseño Multimedial",
+  "carrera_id": null,
+  "motivo": "El plan es un folleto PDF cuya lista de materias es una imagen; la lectura por OCR no encuentra los nombres.",
+  "documentos": [
+   "https://www.ucse.edu.ar/wp-content/uploads/2024/10/Lic-en-Comunicacion-Social.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Ingeniería Electrónica",
+  "carrera_id": null,
+  "motivo": "El plan es un folleto PDF cuya lista de materias es una imagen; la lectura por OCR no encuentra los nombres.",
+  "documentos": [
+   "https://www.ucse.edu.ar/wp-content/uploads/2022/09/Ingenieria-electronica.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Licenciatura en Diseño de la Comunicación Visual",
+  "carrera_id": null,
+  "motivo": "El plan es un folleto PDF cuya lista de materias es una imagen; la lectura por OCR no encuentra los nombres.",
+  "documentos": [
+   "https://www.ucse.edu.ar/wp-content/uploads/2025/10/Lic.-Diseno-Comunicacion-Visual.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Tecnicatura Universitaria en Martillero Público, Corredor y Administrador de Consorcios",
+  "carrera_id": null,
+  "motivo": "El plan es un folleto PDF cuya lista de materias es una imagen; la lectura por OCR no encuentra los nombres.",
+  "documentos": [
+   "https://www.ucse.edu.ar/wp-content/uploads/2025/12/Tec.-Martillero.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Licenciatura en Ciencias Aplicadas",
+  "carrera_id": null,
+  "motivo": "El plan es un folleto PDF cuya lista de materias es una imagen; la lectura por OCR no encuentra los nombres.",
+  "documentos": [
+   "https://www.ucse.edu.ar/wp-content/uploads/2024/08/Licenciatura-en-Ciencias-Aplicadas.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Tecnicatura Universitaria en Gestión y Ciencias Jurídicas",
+  "carrera_id": null,
+  "motivo": "No hay plan publicado: El boton 'Descargar Plan de Estudios' apunta a '#' (sin archivo); la pagina solo trae titulo, alcance y perfil; 2,5 anios presencial, Santiago del Estero.",
+  "documentos": [
+   "https://www.ucse.edu.ar/tecnicatura-universitaria-en-gestion-y-ciencias-juridicas/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Procuración",
+  "carrera_id": null,
+  "motivo": "El plan es un folleto PDF cuya lista de materias es una imagen; la lectura por OCR no encuentra los nombres.",
+  "documentos": [
+   "https://www.ucse.edu.ar/wp-content/uploads/2021/12/Procuracion.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Profesorado en Univ. en Comunicación Social",
+  "carrera_id": null,
+  "motivo": "El plan es un folleto PDF cuya lista de materias es una imagen; la lectura por OCR no encuentra los nombres.",
+  "documentos": [
+   "https://www.ucse.edu.ar/wp-content/uploads/2020/07/prof-com-soc.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Tecnicatura Universitaria en Bibliotecología",
+  "carrera_id": null,
+  "motivo": "El plan es un folleto PDF cuya lista de materias es una imagen; la lectura por OCR no encuentra los nombres.",
+  "documentos": [
+   "https://www.ucse.edu.ar/wp-content/uploads/2025/11/Tecnicatura-Universitaria-en-Bibliotecologia.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Tecnicatura Universitaria en Logística y Transporte",
+  "carrera_id": null,
+  "motivo": "No hay plan publicado: El PDF enlazado (https://www.ucse.edu.ar/wp-content/uploads/2025/03/Logistica-y-transporte.pdf) es un folleto de 1 pagina sin capa de texto con solo titulo, dur",
+  "documentos": [
+   "https://www.ucse.edu.ar/tecnicatura-universitaria-logistica-transporte/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCSE",
+  "carrera": "Tecnicatura Universitaria en Emergencias Médicas",
+  "carrera_id": null,
+  "motivo": "El plan es un folleto PDF cuya lista de materias es una imagen; la lectura por OCR no encuentra los nombres.",
+  "documentos": [
+   "https://www.ucse.edu.ar/wp-content/uploads/2024/05/Tecnicatura-Emergencia-Medica.pdf"
+  ],
+  "revisado": "2026-11-30"
  }
 ]
