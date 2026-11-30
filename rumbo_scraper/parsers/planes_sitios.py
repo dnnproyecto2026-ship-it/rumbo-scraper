@@ -6767,6 +6767,28 @@ def plan_fio_unam(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_hum_unne(html: str) -> list[tuple[str, int]]:
+    """UNNE Humanidades' career pages: an accordion item per year, titled
+    "Primer nivel — 6 asignaturas" (or "Primer año — 9 asignaturas · 726 hs
+    reloj", "Primer nivel · Ciclo inicial — 4 asignaturas"), its list one
+    subject an item. A level is a year. The title's count is the page's own
+    and is not checked: the list is what the plan names."""
+    materias: list[tuple[str, int]] = []
+    for item in BeautifulSoup(html or "", "html.parser").select(".elementor-accordion-item"):
+        titulo = item.select_one(".elementor-accordion-title, .elementor-tab-title")
+        ordinal = re.match(r"(?i)\s*(primer|segundo|tercer|cuarto|quinto|sexto)\w*\s+(?:nivel|a[nñ]o)\b", _texto(titulo)) \
+            if titulo else None
+        if not ordinal:
+            continue
+        anio = _ORDINALES[ordinal.group(1).lower()]
+        for li in item.select(".elementor-tab-content li"):
+            # (Educación Inicial's items go on with the term, the hours and the correlatives:
+            # "Teoría de la Educación 1.º cuatrimestre · 96 hs Sin correlativas.")
+            nombre = re.split(r"\s+(?:\d\.?\s*[º°]?\s*cuatrimestre|anual|introducci[oó]n)\s*·", _texto(li), flags=re.I)[0]
+            _agregar(materias, nombre, anio)
+    return desde_el_primero(materias)
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order

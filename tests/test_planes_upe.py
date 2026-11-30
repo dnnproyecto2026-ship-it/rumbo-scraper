@@ -974,3 +974,17 @@ class PlanFcfUnamTests(unittest.TestCase):
 <table><tr><td>2</td><td>1º C.</td><td>TALLER II</td><td>6</td></tr></table>
 <table><tr><td>1</td><td>1º C.</td><td>MATEMÁTICA</td><td>-</td></tr></table>"""
         self.assertEqual(plan_fio_unam(html), [("Matemática", 1), ("Taller II", 2)])
+
+
+class PlanHumUnneTests(unittest.TestCase):
+    def test_acordeon_por_nivel(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_hum_unne
+
+        html = """<div class="elementor-accordion-item"><div class="elementor-tab-title"><a class="elementor-accordion-title">Primer nivel — 2 asignaturas</a></div>
+<div class="elementor-tab-content"><ul><li>Lógica I</li><li>Teoría de la Educación 1.º cuatrimestre · 96 hs Sin correlativas.</li></ul></div></div>
+<div class="elementor-accordion-item"><div class="elementor-tab-title"><a class="elementor-accordion-title">Segundo año — 9 asignaturas · 726 hs reloj</a></div>
+<div class="elementor-tab-content"><ul><li>Taller inicial: La Educación Inicial Introducción · 30 hs Sin correlativas.</li></ul></div></div>
+<div class="elementor-accordion-item"><div class="elementor-tab-title"><a class="elementor-accordion-title">Área I</a></div>
+<div class="elementor-tab-content"><ul><li>No es de un año</li></ul></div></div>"""
+        self.assertEqual(plan_hum_unne(html), [
+            ("Lógica I", 1), ("Teoría de la Educación", 1), ("Taller inicial: La Educación Inicial", 2)])
