@@ -6437,5 +6437,15 @@
    "https://www.fayd.unam.edu.ar/sites/default/files/block/attach/MAF-Plan%20de%20estudio%20RCD%2097-2024.pdf"
   ],
   "revisado": "2026-11-29"
+ },
+ {
+  "universidad": "UNaM",
+  "carrera": "Tecnicatura Universitaria en Sistemas de Información Geográfica y Teledetección",
+  "carrera_id": null,
+  "motivo": "Desde 2026 la carrera se dicta a distancia y Rumbo publica la oferta como presencial; su plan está en un PDF escaneado y la página no lista materias por año.",
+  "documentos": [
+   "https://www.fcf.unam.edu.ar/carreras/tec-univ-sist-infor-geo-tele/"
+  ],
+  "revisado": "2026-11-30"
  }
 ]
