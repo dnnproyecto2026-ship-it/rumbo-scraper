@@ -965,3 +965,12 @@ class PlanFcfUnamTests(unittest.TestCase):
 <ul><li>Biología</li><li>Botánica</li></ul><h3>SEGUNDO AÑO</h3><ul><li>Diversidad Animal</li></ul>
 <h3>TERCER AÑO</h3><ul><li>Pasantía</li></ul><h3>Contacto</h3><ul><li>Técnico en Producción Agropecuaria</li></ul>"""
         self.assertEqual(plan_fcf_unam(html), [("Biología", 1), ("Botánica", 1), ("Diversidad Animal", 2), ("Pasantía", 3)])
+
+    def test_fio_tabla_por_anio_hasta_las_correlativas(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_fio_unam
+
+        html = """<table><tr><td>Cód.</td><td>Rég. Dict.</td><td>Asignatura</td></tr>
+<tr><td>1</td><td>1º C.</td><td>MATEMÁTICA</td><td>6</td></tr><tr><td></td><td></td><td>TOTAL</td><td>780</td></tr></table>
+<table><tr><td>2</td><td>1º C.</td><td>TALLER II</td><td>6</td></tr></table>
+<table><tr><td>1</td><td>1º C.</td><td>MATEMÁTICA</td><td>-</td></tr></table>"""
+        self.assertEqual(plan_fio_unam(html), [("Matemática", 1), ("Taller II", 2)])

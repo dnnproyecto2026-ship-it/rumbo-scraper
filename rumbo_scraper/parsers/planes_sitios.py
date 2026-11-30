@@ -6745,6 +6745,28 @@ def plan_fcf_unam(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_fio_unam(html: str) -> list[tuple[str, int]]:
+    """UNaM Ingeniería (Oberá)'s plan articles: a table per year, in order,
+    its rows "Cód. | Rég. Dict. | Asignatura | horas", the subjects numbered
+    one after another through the plan. The correlatives' tables after them
+    number the subjects again from 1: there the plan ends."""
+    materias: list[tuple[str, int]] = []
+    anio = 0
+    ultimo = 0
+    for tabla in BeautifulSoup(html or "", "html.parser").find_all("table"):
+        filas = [[_texto(c) for c in tr.find_all(["td", "th"])] for tr in tabla.find_all("tr")]
+        numeradas = [f for f in filas if len(f) >= 3 and re.fullmatch(r"\d{1,2}", f[0]) and f[2]]
+        if not numeradas:
+            continue
+        if int(numeradas[0][0]) != ultimo + 1:
+            break
+        anio += 1
+        for f in numeradas:
+            ultimo = int(f[0])
+            _agregar(materias, f[2], anio)
+    return desde_el_primero(materias)
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order
@@ -9603,8 +9625,9 @@ _NO_ES_FILA_DE_UNIDAD = re.compile(r"(?i)^(campo\b|unidad(es)?\s+curricular|tota
 
 
 def plan_tablas_pdf_con_titulo(ruta: str) -> list[tuple[str, int]]:
-    """A design with the year as a heading above each year's table ("PRIMER AÑO") and a column of its units, which
-    goes on in the next page's table (Santa Fe's resolution 2090/15). It ends where the years start again."""
+    """A design with the year as a heading ("PRIMER AÑO", above its table or as one of its rows) and a column of its
+    units, which goes on in the next page's table (Santa Fe's resolution 2090/15). It ends where the years start
+    again."""
     import pdfplumber
 
     materias: list[tuple[str, int]] = []
@@ -9616,30 +9639,41 @@ def plan_tablas_pdf_con_titulo(ruta: str) -> list[tuple[str, int]]:
                 continue
             titulos = [(l["top"], _ORDINALES[m.group(1).lower()]) for l in pagina.extract_text_lines()
                        if (m := _TITULO_DE_ANIO.match(l["text"]))]
-            tablas = sorted(pagina.find_tables(), key=lambda t: t.bbox[1])
-            for tabla in tablas:
+            for tabla in sorted(pagina.find_tables(), key=lambda t: t.bbox[1]):
                 while titulos and titulos[0][0] < tabla.bbox[1]:
-                    nuevo = titulos.pop(0)[1]
-                    if materias and nuevo < (anio or 0):
-                        return desde_el_primero(materias)
-                    anio, columna = nuevo, None
+                    anio = titulos.pop(0)[1]
                 filas = [[" ".join((c or "").split()) for c in fila] for fila in tabla.extract()]
-                cabeza = next(((i, j) for i, fila in enumerate(filas[:3]) for j, c in enumerate(fila)
-                               if _COLUMNA_DE_UNIDADES.match(c)), None)
-                if cabeza:
-                    columna, filas = cabeza[1], filas[cabeza[0] + 1:]
-                if not anio or columna is None:
-                    continue
                 for fila in filas:
-                    nombre = fila[columna] if columna < len(fila) else ""
+                    primera = next((c for c in fila if c), "")
+                    if (m := _TITULO_DE_ANIO.match(primera)):
+                        nuevo = _ORDINALES[m.group(1).lower()]
+                        if materias and nuevo < (anio or 0):
+                            return desde_el_primero(materias)
+                        anio = nuevo
+                        continue
+                    cabeza = next((j for j, c in enumerate(fila) if _COLUMNA_DE_UNIDADES.match(c)), None)
+                    if cabeza is not None:
+                        columna = cabeza
+                        continue
+                    if not anio or columna is None or columna >= len(fila):
+                        continue
+                    nombre = fila[columna]
+                    if not nombre or _NO_ES_FILA_DE_UNIDAD.match(nombre):
+                        continue
                     # (A unit's row says its hours; a heading that spans the row does not.)
-                    if nombre and not _NO_ES_FILA_DE_UNIDAD.match(nombre) and any(
-                            re.search(r"\d", c) for j, c in enumerate(fila) if j != columna):
-                        _agregar(materias, nombre, anio)
-            for _, nuevo in titulos:  # headings below the page's last table open the next page's
-                if materias and nuevo < (anio or 0):
-                    return desde_el_primero(materias)
-                anio, columna = nuevo, None
+                    if any(re.search(r"\d", c) for j, c in enumerate(fila) if j != columna):
+                        _agregar(materias, re.sub(r"(?i)^uccv\s*:\s*(\w)", lambda m: "UCCV: " + m.group(1).upper(), nombre),
+                                 anio)
+                        materias[-1:] = [(re.sub(r"(?i)^uccv\s*:\s*(\w)", lambda m: "UCCV: " + m.group(1).upper(), n), a)
+                                         for n, a in materias[-1:]]
+                    elif materias and re.search(r"(?i)(?::|\b(?:de|del|la|el|las|los|y|en))$", materias[-1][0]):
+                        # The name went on in the next row ("PRÁCTICA DOCENTE III: LA" / "CLASE...").
+                        resto = [] 
+                        _agregar(resto, nombre, anio)
+                        if resto:
+                            materias[-1] = (materias[-1][0] + " " + resto[0][0], materias[-1][1])
+                # The years a table's rows opened are not applied again as headings.
+                titulos = [t for t in titulos if t[0] > tabla.bbox[3]]
     return desde_el_primero(materias)
 
 
