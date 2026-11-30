@@ -6805,7 +6805,9 @@ def plan_fce_unp(html: str) -> list[tuple[str, int]]:
         for fila in tabla.find_all("tr"):
             celdas = [_texto(c) for c in fila.find_all(["td", "th"])]
             if len(celdas) >= 2 and re.fullmatch(r"\d{2,4}", celdas[0]) and celdas[1]:
-                _agregar(materias, re.sub(r"\s*\+\s*$", "", celdas[1]), int(anio.group(1)))
+                # ("Política Económica · A distancia": how it is taught, Economía's.)
+                nombre = re.sub(r"\s*·\s*(?:a distancia|presencial|virtual|h[ií]brid\w*)\s*$", "", celdas[1], flags=re.I)
+                _agregar(materias, re.sub(r"\s*\+\s*$", "", nombre), int(anio.group(1)))
     return desde_el_primero(materias)
 
 

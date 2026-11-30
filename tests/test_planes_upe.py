@@ -988,3 +988,19 @@ class PlanHumUnneTests(unittest.TestCase):
 <div class="elementor-tab-content"><ul><li>No es de un año</li></ul></div></div>"""
         self.assertEqual(plan_hum_unne(html), [
             ("Lógica I", 1), ("Teoría de la Educación", 1), ("Taller inicial: La Educación Inicial", 2)])
+
+
+class PlanFceUnpTests(unittest.TestCase):
+    def test_tabla_por_cuatrimestre_y_anio(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_fce_unp
+
+        html = """<h4>Año 1 · 1° Cuatrimestre</h4><table><tr><th>Código</th><th>Asignatura</th><th>Hs sem.</th></tr>
+<tr><td>111</td><td>Contabilidad I +</td><td>6</td></tr></table>
+<h4>Año 2 · 1° Cuatrimestre</h4><table><tr><td>2101</td><td>Política Económica · A distancia</td><td>4</td></tr></table>"""
+        self.assertEqual(plan_fce_unp(html), [("Contabilidad I", 1), ("Política Económica", 2)])
+
+    def test_ciclos_no_son_anios(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_fce_unp
+
+        html = """<h4>Ciclo Inicial · 1° Cuatrimestre</h4><table><tr><td>111</td><td>Introducción a la Administración</td></tr></table>"""
+        self.assertEqual(plan_fce_unp(html), [])
