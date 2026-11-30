@@ -955,3 +955,13 @@ class PlanCodigosUnamTests(unittest.TestCase):
             "6.1 RÉGIMEN DE CORRELATIVIDADES"])
         self.assertEqual(plan_codigos_con_anio(texto), [
             ("Introducción al conocimiento científico", 1), ("Cultura y Cuidado", 1), ("Microbiología y parasitología", 2)])
+
+
+class PlanFcfUnamTests(unittest.TestCase):
+    def test_anios_y_cuatrimestres(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_fcf_unam
+
+        html = """<h2>PLAN DE ESTUDIO</h2><h3>PRIMER AÑO</h3><p>Primer Cuatrimestre</p><p>Segundo Cuatrimestre</p>
+<ul><li>Biología</li><li>Botánica</li></ul><h3>SEGUNDO AÑO</h3><ul><li>Diversidad Animal</li></ul>
+<h3>TERCER AÑO</h3><ul><li>Pasantía</li></ul><h3>Contacto</h3><ul><li>Técnico en Producción Agropecuaria</li></ul>"""
+        self.assertEqual(plan_fcf_unam(html), [("Biología", 1), ("Botánica", 1), ("Diversidad Animal", 2), ("Pasantía", 3)])

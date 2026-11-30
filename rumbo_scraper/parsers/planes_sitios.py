@@ -6720,6 +6720,31 @@ def plan_programa_fceqyn(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_fcf_unam(html: str) -> list[tuple[str, int]]:
+    """UNaM Forestales' career pages: under "PLAN DE ESTUDIO" a heading per
+    year ("PRIMER AÑO"), its terms' headings ("Primer Cuatrimestre", not
+    subjects) and a line per subject. The plan ends at the page's
+    "Contacto" or its link to the whole plan; a numbered line ("1. Botánica")
+    is written without its number."""
+    lineas = BeautifulSoup(html or "", "html.parser").get_text("\n", strip=True).split("\n")
+    inicio = next((i for i, l in enumerate(lineas) if re.fullmatch(r"(?i)plan de estudios?", l.strip())), None)
+    if inicio is None:
+        return []
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for linea in lineas[inicio + 1:]:
+        linea = clean_text(linea)
+        if re.match(r"(?i)contacto$|plan de estudios? completo|m[aá]s carreras", linea):
+            break
+        if anio_de(linea) and len(linea) < 20:
+            anio = anio_de(linea)
+            continue
+        if re.fullmatch(r"(?i)(?:primer|segundo)\s+cuatrimestre|anual", linea) or not anio:
+            continue
+        _agregar(materias, re.sub(r"^\d{1,2}\s*[.)-]\s*", "", linea), anio)
+    return desde_el_primero(materias)
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order
