@@ -32,3 +32,15 @@ class ParDeCarrera(unittest.TestCase):
         self.assertEqual(par_en_catalogo("Maestría en Periodismo Documental", ["Maestría en Periodismo Documental - Presencial / Híbrida"]),
                          "Maestría en Periodismo Documental - Presencial / Híbrida")
         self.assertIsNone(par_en_catalogo("Maestría en Periodismo", ["Maestría en Periodismo Documental - Presencial / Híbrida"]))
+
+
+class MismaCarreraTests(unittest.TestCase):
+    def test_nombre_mas_largo_del_catalogo(self):
+        from rumbo_scraper.database.par_de_carrera import par_en_catalogo
+
+        self.assertEqual(par_en_catalogo("Licenciatura en Sistemas", ["Licenciatura en Sistemas de Información", "Analista"]),
+                         "Licenciatura en Sistemas de Información")
+        self.assertEqual(par_en_catalogo("Contador Público", ["Contador Público Nacional"]), "Contador Público Nacional")
+        # (Only when the catalogue has that name; its own exact name first.)
+        self.assertIsNone(par_en_catalogo("Contador Público", ["Licenciatura en Economía"]))
+        self.assertEqual(par_en_catalogo("Contador Público", ["Contador Público", "Contador Público Nacional"]), "Contador Público")
