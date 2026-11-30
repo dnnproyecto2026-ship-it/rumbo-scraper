@@ -1047,3 +1047,19 @@ class PlanLsiUnneTests(unittest.TestCase):
                "<p>• Química Física II</p><p>(Bimestral)</p><p>TECERO AÑO</p><p>ANUALES</p>" \
                "<p>Modelado Molecular  (Bimestral)</p><p>Otros requisitos</p><p>Inglés</p>"
         self.assertEqual(plan_lineas_unne(html), [("Química General", 1), ("Química Física II", 2), ("Modelado Molecular", 3)])
+
+
+class PlanUnseSeccionesTests(unittest.TestCase):
+    def test_seccion_de_la_carrera(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_seccion_fhu_unse
+
+        html = "<p>PROFESORADO EN EDUCACIÓN PARA LA SALUD</p><p>1° AÑO</p><p>1º Cuatrimestre</p><p>Pedagogía.</p>" \
+               "<p>2° AÑO</p><p>Didáctica General I</p><p>TECNICATURA EN EDUCACIÓN PARA LA SALUD</p><p>1° AÑO</p><p>Otra</p>"
+        self.assertEqual(plan_seccion_fhu_unse(html, "PROFESORADO EN EDUCACIÓN PARA LA SALUD"),
+                         [("Pedagogía", 1), ("Didáctica General I", 2)])
+
+    def test_fcf_unse_solo_lineas_con_codigo(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_fcf_unse
+
+        html = "<p>Primer Año</p><p>511 Matemática</p><p>Segundo Año</p><p>519 Física</p><p>×</p><p>Close</p><p>Ingresar</p>"
+        self.assertEqual(plan_fcf_unse(html), [("Matemática", 1), ("Física", 2)])

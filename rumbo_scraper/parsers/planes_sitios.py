@@ -6892,6 +6892,49 @@ def plan_lineas_unne(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_seccion_fhu_unse(html: str, seccion: str) -> list[tuple[str, int]]:
+    """UNSE Humanidades' "Asignaturas" pages that hold more than one career
+    (Educación para la Salud: the Profesorado's and the Tecnicatura's): the
+    career's section starts at its heading in capitals ("PROFESORADO EN
+    EDUCACIÓN PARA LA SALUD"), with "1° AÑO" headings, their terms' headings
+    (not subjects) and a line per subject. The section ends at the next
+    career's heading or the page's "Sitios"."""
+    lineas = [clean_text(l) for l in BeautifulSoup(html or "", "html.parser").get_text("\n", strip=True).split("\n")]
+    clave = comparison_key(seccion)
+    inicio = next((i for i, l in enumerate(lineas) if l.isupper() and comparison_key(l) == clave), None)
+    if inicio is None:
+        return []
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for linea in lineas[inicio + 1:]:
+        if re.fullmatch(r"(?i)sitios|enlaces", linea) or (linea.isupper() and re.match(r"(?i)(?:profesorado|tecnicatura|licenciatura)\b", linea)):
+            break
+        m = re.fullmatch(r"(?i)([1-6])\s*[°º]\s*a[nñ]o", linea)
+        if m:
+            anio = int(m.group(1))
+            continue
+        if anio and not re.fullmatch(r"(?i)\d\s*(?:[°º]|er|do)\s*cuatrimestre", linea):
+            _agregar(materias, linea.rstrip(". "), anio)
+    return desde_el_primero(materias)
+
+
+def plan_fcf_unse(html: str) -> list[tuple[str, int]]:
+    """UNSE Forestales' course pages: under each year ("Primer Año") a line
+    per subject with its code ("511 Matemática"). Only coded lines are
+    subjects; the page's menu and footer after them are not."""
+    lineas = [clean_text(l) for l in BeautifulSoup(html or "", "html.parser").get_text("\n", strip=True).split("\n")]
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for linea in lineas:
+        if anio_de(linea) and len(linea) < 15:
+            anio = anio_de(linea)
+            continue
+        m = re.fullmatch(r"(\d{3})\s+(\S.*)", linea)
+        if anio and m:
+            _agregar(materias, m.group(2), anio)
+    return desde_el_primero(materias)
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order

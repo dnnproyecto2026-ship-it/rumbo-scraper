@@ -6861,5 +6861,45 @@
   "motivo": "Un seminario anual tiene un nombre que es una lista de cultivos (\"Mecanización de cultivos extensivos (arroz, soja, trigo, maíz. Girasol) y forrajeras (...)\") que el lector no toma como nombre: el plan quedaría incompleto.",
   "documentos": [],
   "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNSE",
+  "carrera": "Profesorado Universitario en Educación para la Salud",
+  "carrera_id": null,
+  "motivo": "La página de asignaturas muestra cinco años (5° año: Residencia Docente) y la oferta y el folleto de la facultad dicen cuatro: no se carga hasta saber cuál vale.",
+  "documentos": [
+   "https://fhu.unse.edu.ar/index.php/asigsalud"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNSE",
+  "carrera": "Tecnicatura Universitaria en Educación para la Salud (3 años)",
+  "carrera_id": null,
+  "motivo": "Su sección de la página mezcla los rótulos de módulos con las materias y llega a un cuarto año en una carrera de dos o tres: no se lee sin adivinar.",
+  "documentos": [
+   "https://fhu.unse.edu.ar/index.php/asigsalud"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNSE",
+  "carrera": "Enfermería Universitaria",
+  "carrera_id": null,
+  "motivo": "Es el título intermedio de la Licenciatura en Enfermería; la página publica el plan de la Licenciatura y no marca qué materias forman el título intermedio.",
+  "documentos": [
+   "https://fhu.unse.edu.ar/index.php/asignenfermeria"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNSE",
+  "carrera": "Licenciatura en Matemática",
+  "carrera_id": null,
+  "motivo": "La tabla del plan da las optativas con sus contenidos pegados (\"Optativa II*( SISTEMAS FORMALES Y LÓGICA )\") y omite otras: no sale el plan entero.",
+  "documentos": [
+   "https://fce.unse.edu.ar/?q=lic-en-matematica"
+  ],
+  "revisado": "2026-11-30"
  }
 ]
