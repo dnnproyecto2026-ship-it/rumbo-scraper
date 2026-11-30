@@ -1174,3 +1174,33 @@ class PlanExactasUnlpTests(unittest.TestCase):
             "   A0201        Álgebra"])
         self.assertEqual(plan_exactas_unlp(texto), [
             ("Álgebra, Cálculo Numérico y Geometría Analítica", 1), ("Análisis Matemático I", 1), ("Física I", 2)])
+
+
+class PlanNumeradosUnajTests(unittest.TestCase):
+    def test_pieza_que_abre_el_nombre_y_tabla_siguiente(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_numerados_bajo_anios
+
+        texto = "\n".join([
+            "                                         Primer Año",
+            "  1      Taller de Lectura y Escritura    Cuatrimestral      4          NO",
+            "         Desarrollo y Sociedad:",
+            "  2      problemas y debates            Cuatrimestral         4              ---",
+            "         contemporáneos",
+            "         Conocimiento Científico y",
+            "  3      Metodología de la                Cuatrimestral      4          NO",
+            "         Investigación",
+            "                                      Segundo Año",
+            "  4      Matemática                       Cuatrimestral      4          NO",
+            "  1      Optativa A                       Cuatrimestral      4          NO"])
+        self.assertEqual([n for n, _ in plan_numerados_bajo_anios(texto)], [
+            "Taller de Lectura y Escritura", "Desarrollo y Sociedad: problemas y debates contemporáneos",
+            "Conocimiento Científico y Metodología de la Investigación", "Matemática"])
+
+    def test_letras_en_orden(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_letras_bajo_anios
+
+        texto = "\n".join(["PRIMER AÑO", " A                 Biología              Cuatrimestral      4",
+                           " B              Salud Pública            Cuatrimestral      4", "SEGUNDO AÑO",
+                           " C Enfermería en Cuidados Críticos I Cuatrimestral        8"])
+        self.assertEqual(plan_letras_bajo_anios(texto), [
+            ("Biología", 1), ("Salud Pública", 1), ("Enfermería en Cuidados Críticos I", 2)])

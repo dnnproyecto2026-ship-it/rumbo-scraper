@@ -6531,11 +6531,14 @@ def plan_numerados_bajo_anios(texto: str) -> list[tuple[str, int]]:
         m = fila.match(linea)
         resto = termino.sub("", " " + (m.group(2) or "")).strip() if m else ""
         if m and (not resto or re.match(r"[A-Za-zÁÉÍÓÚÑ(]", resto)):
+            # (Another table numbered from 1 again after the plan, its optativas: the plan ends there.)
+            if int(m.group(1)) == 1 and any(it[0] == "fila" for it in items):
+                break
             nombre = termino.sub("", " " + re.split(r"\s{2,}", resto)[0]).strip() if resto else ""
             items.append(["fila", int(m.group(1)), nombre, anio])
             continue
         cuerpo = re.split(r"\s{2,}", linea.strip())[0] if linea.strip() else ""
-        if cuerpo and re.fullmatch(r"[A-Za-zÁÉÍÓÚÑÜáéíóúñü][A-Za-zÁÉÍÓÚÑÜáéíóúñü ,.()/-]*|\(\*+\)", cuerpo) \
+        if cuerpo and re.fullmatch(r"[A-Za-zÁÉÍÓÚÑÜáéíóúñü][A-Za-zÁÉÍÓÚÑÜáéíóúñü ,.:()/-]*|\(\*+\)", cuerpo) \
                 and len(linea) - len(linea.lstrip()) >= 4 and not re.search(
                     r"(?i)total|optativa|c[oó]digo|asignatura|t[ií]tulo|carga|p[aá]gina|modalidad|r[eé]gimen|"
                     r"semanal|horaria|correlativ|obs\.|dictado", cuerpo):
@@ -6553,6 +6556,13 @@ def plan_numerados_bajo_anios(texto: str) -> list[tuple[str, int]]:
         if i + 1 < len(items) and items[i + 1][0] == "pieza":
             item[2] = f"{item[2]} {items[i + 1][1]}".strip()
             usadas.add(i + 1)
+    # A piece ending on a connector just above a row opens that row's name ("Conocimiento Científico y" /
+    # "6  Metodología de la" / "Investigación": UNAJ).
+    for i, item in enumerate(items):
+        if item[0] == "pieza" and i not in usadas and (_CONECTOR_FINAL.search(item[1]) or item[1].endswith(":")) \
+                and i + 1 < len(items) and items[i + 1][0] == "fila" and items[i + 1][2]:
+            items[i + 1][2] = f"{item[1]} {items[i + 1][2]}"
+            usadas.add(i)
     ultima = None
     for i, item in enumerate(items):
         if item[0] == "fila":
@@ -7247,6 +7257,24 @@ def plan_exactas_unlp(texto: str) -> list[tuple[str, int]]:
             return []
         _agregar(resultado, nombre, a)
     return desde_el_primero(resultado)
+
+
+def plan_letras_bajo_anios(texto: str) -> list[tuple[str, int]]:
+    """A plan table like ``plan_numerados_bajo_anios``'s whose rows are lettered
+    in order instead of numbered ("A  Biología", "B  Salud Pública", ...,
+    "AA ..."; UNSAdA's): each row's letters are its place in the order, and
+    the numbered reading does the rest, its check of an unbroken order
+    included."""
+    def numero(letras: str) -> int:
+        n = 0
+        for letra in letras:
+            n = n * 26 + (ord(letra) - 64)
+        return n
+
+    # (Its letters may stand one space from the name: "AE Enfermería en Cuidados Críticos I".)
+    lineas = [re.sub(r"^(\s*)([A-Z]{1,2})(?=\s{2,}|\s*$|\s[A-ZÁÉÍÓÚÑ][a-záéíóúñ])", lambda m: m.group(1) + str(numero(m.group(2))), linea)
+              for linea in texto.splitlines()]
+    return plan_numerados_bajo_anios("\n".join(lineas))
 
 
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:

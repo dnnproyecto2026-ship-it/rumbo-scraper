@@ -9037,5 +9037,405 @@
    "https://www.ucongreso.edu.ar/carrera/locucion/"
   ],
   "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNDEF",
+  "carrera": "Tecnicatura Universitaria Militar en Armamento",
+  "carrera_id": null,
+  "motivo": "No se encontró el plan publicado: undef.edu.ar (oferta Facultad de Ingenieria del Ejercito) solo da ficha (titulo, duracion 2,5 anios, perfil, alcances), sin plan. La Escuela de Subofi",
+  "documentos": [
+   "https://esesc.ejercito.mil.ar/?p=info_academica&id=21"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNDEF",
+  "carrera": "Tecnicatura Universitaria Militar en Seguridad y Defensa de Medios Aeroespaciales",
+  "carrera_id": null,
+  "motivo": "No se encontró el plan publicado: Solo ficha en undef.edu.ar (2 anios, presencial, RR UNDEF 403/2025, sede ESFAE Ezeiza). Sitios de la Facultad de la Fuerza Aerea (facfa.faa.mil.ar/ofe",
+  "documentos": [
+   "https://undef.edu.ar/oferta-academica/oferta-academica-facultad-dela-fuerza-aerea/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNDEF",
+  "carrera": "Tecnicatura Universitaria Militar en Electrónica",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://esesc.ejercito.mil.ar/assets/docs/planes_estudio/Tecnicatura%20Universitaria%20Militar%20en%20Electr%C3%B3nica.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNDEF",
+  "carrera": "Tecnicatura Universitaria Naval en Interpretación Musical",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://www.essa.armada.mil.ar/musicos.html"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNDEF",
+  "carrera": "Tecnicatura Universitaria en Sistemas de Infantería de Marina",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://www.essa.armada.mil.ar/infanteria_de_marina.html"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNDEF",
+  "carrera": "Tecnicatura Universitaria Militar en Construcciones e Instalaciones Fijas",
+  "carrera_id": null,
+  "motivo": "No se encontró el plan publicado: undef.edu.ar solo ficha (2,5 anios). En esesc.ejercito.mil.ar (id=20) la pestana 'PLAN DE ESTUDIO' enlaza https://esesc.ejercito.mil.ar/assets/docs/pl",
+  "documentos": [
+   "https://esesc.ejercito.mil.ar/?p=info_academica&id=20"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNDEF",
+  "carrera": "Tecnicatura Universitaria Militar en Tecnología Mecánica",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://esesc.ejercito.mil.ar/assets/docs/planes_estudio/Tecnicatura%20Universitaria%20Militar%20en%20Tecnolog%C3%ADa%20Mec%C3%A1nica.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNDEF",
+  "carrera": "Tecnicatura en Geomática",
+  "carrera_id": null,
+  "motivo": "El plan es un PDF escaneado (sin texto).",
+  "documentos": [
+   "https://www.fie.undef.edu.ar/wp-content/uploads/2024/10/programaGeomatica.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNDEF",
+  "carrera": "Tecnicatura Universitaria Militar en Informática",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://esesc.ejercito.mil.ar/assets/docs/planes_estudio/Tecnicatura%20Universitaria%20Militar%20en%20Inform%C3%A1tica.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNDEF",
+  "carrera": "Tecnicatura Universitaria Militar en Aeronaves",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://esesc.ejercito.mil.ar/assets/docs/planes_estudio/Tecnicatura%20Universitaria%20Militar%20en%20Aeronaves.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "IUSM",
+  "carrera": "Tecnicatura Universitaria en Navegación con Orientación en Electricidad",
+  "carrera_id": null,
+  "motivo": "El certificado del sitio no verifica (falla la conexión segura): no se intenta saltarlo.",
+  "documentos": [
+   "https://iusm.edu.ar/carreras/18"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "IUSM",
+  "carrera": "Tecnicatura Universitaria en Navegación con Orientación en Motores",
+  "carrera_id": null,
+  "motivo": "El certificado del sitio no verifica (falla la conexión segura): no se intenta saltarlo.",
+  "documentos": [
+   "https://iusm.edu.ar/carreras/19"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "IUSM",
+  "carrera": "Tecnicatura Universitaria en Navegación con Orientación en Protección de Buques e Instalaciones Portuarias",
+  "carrera_id": null,
+  "motivo": "El certificado del sitio no verifica (falla la conexión segura): no se intenta saltarlo.",
+  "documentos": [
+   "https://iusm.edu.ar/carreras/20"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "IUSM",
+  "carrera": "Tecnicatura Universitaria en Gestión Administrativa de Bienes y Servicios del Estado",
+  "carrera_id": null,
+  "motivo": "El certificado del sitio no verifica (falla la conexión segura): no se intenta saltarlo.",
+  "documentos": [
+   "https://iusm.edu.ar/carreras/22"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "IUSM",
+  "carrera": "Analista Universitario/a en Seguridad del Trabajo en Buques y Ámbito Portuario",
+  "carrera_id": null,
+  "motivo": "El certificado del sitio no verifica (falla la conexión segura): no se intenta saltarlo.",
+  "documentos": [
+   "https://iusm.edu.ar/carreras/16"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "IUSM",
+  "carrera": "Licenciatura en Seguridad Marítima",
+  "carrera_id": null,
+  "motivo": "El certificado del sitio no verifica (falla la conexión segura): no se intenta saltarlo.",
+  "documentos": [
+   "https://iusm.edu.ar/carreras/23"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "IUSM",
+  "carrera": "Tecnicatura Universitaria en Comunicaciones de Control y Seguridad del Tráfico Marítimo, Fluvial y Lacustre",
+  "carrera_id": null,
+  "motivo": "El certificado del sitio no verifica (falla la conexión segura): no se intenta saltarlo.",
+  "documentos": [
+   "https://iusm.edu.ar/carreras/17"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "IUSM",
+  "carrera": "Licenciatura en Administración y Contabilidad del Sector Público con orientación en Administración Marítima",
+  "carrera_id": null,
+  "motivo": "El certificado del sitio no verifica (falla la conexión segura): no se intenta saltarlo.",
+  "documentos": [
+   "https://iusm.edu.ar/carreras/24"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "IUSM",
+  "carrera": "Tecnicatura Universitaria en Salvamento y Protección Ambiental",
+  "carrera_id": null,
+  "motivo": "El certificado del sitio no verifica (falla la conexión segura): no se intenta saltarlo.",
+  "documentos": [
+   "https://iusm.edu.ar/carreras/21"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNSAdA",
+  "carrera": "Licenciatura en Gestión del Patrimonio Cultural",
+  "carrera_id": null,
+  "motivo": "El plan es un PDF escaneado (sin texto).",
+  "documentos": [
+   "https://www.unsada.edu.ar/images/academico/programas/2020/RES_420-19_LIC_EN_GESTIN_DEL_PATRIMONIO_CULTURAL.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNSAdA",
+  "carrera": "Licenciatura en Enfermería",
+  "carrera_id": null,
+  "motivo": "Los nombres partidos en varios renglones de la planilla no aparecen seguidos en el texto del documento: la verificación no los encuentra.",
+  "documentos": [
+   "https://www.unsada.edu.ar/images/academico/programas/LIC_ENFERMERIA_DI_139-2026.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNSAdA",
+  "carrera": "Licenciatura en Gestión Educativa",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://www.unsada.edu.ar/images/academico/programas/gestion_educativa_programa.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNSAdA",
+  "carrera": "Ingeniería Zootecnista",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://www.unsada.edu.ar/images/academico/documentacion/Plan_Ingenieria_Zootecnista.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNSAdA",
+  "carrera": "Tecnicatura Universitaria en Acompañamiento Terapéutico",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://www.unsada.edu.ar/images/academico/programas/2019/AT_programa.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNSAdA",
+  "carrera": "Tecnicatura Universitaria en Gerontología",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://www.unsada.edu.ar/images/academico/programas/2020/RES_608-20_-_TEC_UNIV_EN_GERONTOLOGA.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNSAdA",
+  "carrera": "Tecnicatura Universitaria en Gestión del Patrimonio Cultural",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://www.unsada.edu.ar/images/academico/Res_Min_Edu/TUGPC-RES_19-19.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNSAdA",
+  "carrera": "Tecnicatura Universitaria en Podología",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://www.unsada.edu.ar/images/academico/programas/2020/RES_600-20_-_TEC_UNIV_EN_PODOLOGA.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNIPE",
+  "carrera": "Tecnicatura Universitaria en Gestión por Evidencia e Inteligencia Territorial",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://unipe.edu.ar/images/phocadownload/oa2023/tec_gestionxevidencia_web.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNIPE",
+  "carrera": "Profesorado de Educación Primaria",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://unipe.edu.ar/images/plan_carrera/prof_educacion_primaria.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNIPE",
+  "carrera": "Licenciatura en Humanidades",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://unipe.edu.ar/images/phocadownload/oa25/lic_humanidades.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNIPE",
+  "carrera": "Profesorado de Informática",
+  "carrera_id": null,
+  "motivo": "El plan es un PDF escaneado (sin texto).",
+  "documentos": [
+   "https://unipe.edu.ar/images/phocadownload/planes/RCS-45-2020_prof_informatica.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNIPE",
+  "carrera": "Profesorado de Educación Inicial",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://unipe.edu.ar/images/plan_carrera/prof_educacion_inicial.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNIPE",
+  "carrera": "Profesorado de Educación Secundaria en Matemática",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://unipe.edu.ar/images/plan_carrera/prof_educacion_secundaria_matematica.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNIPE",
+  "carrera": "Profesorado de Educación Física",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://unipe.edu.ar/images/plan_carrera/prof_educacion_fisica.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNIPE",
+  "carrera": "Profesorado de Educación Secundaria en Física",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://unipe.edu.ar/images/plan_carrera/prof_educacion_secundaria_fisica.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNAJ",
+  "carrera": "Tecnicatura Universitaria en Farmacia Hospitalaria",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://www.unaj.edu.ar/wp-content/uploads/2020/02/TUFH_Nuevo-sistema-Cohorte-2020.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNAJ",
+  "carrera": "Tecnicatura en Emergencias Sanitarias y Desastres",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://www.unaj.edu.ar/wp-content/uploads/2025/03/TESD_Version-con-correlatividades-nuevas-PDF-1.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNAJ",
+  "carrera": "Licenciatura en Enfermería",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://www.unaj.edu.ar/wp-content/uploads/2018/11/Licenciatura-en-Enfermeria_Plan-2018.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNAJ",
+  "carrera": "Licenciatura en Administración",
+  "carrera_id": null,
+  "motivo": "El listado de asignaturas llega a cuarto año y la oferta dura cinco: no es seguro que sea el plan entero.",
+  "documentos": [
+   "https://www.unaj.edu.ar/wp-content/uploads/2020/03/Sistema-de-correlatividades_Lic-en-Administracion.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNAJ",
+  "carrera": "Licenciatura en Gestión Ambiental",
+  "carrera_id": null,
+  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "documentos": [
+   "https://www.unaj.edu.ar/wp-content/uploads/2021/02/Asignaturas-y-corelatividades-Gestion-Ambiental.pdf"
+  ],
+  "revisado": "2026-11-30"
  }
 ]
