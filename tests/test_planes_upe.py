@@ -1204,3 +1204,4 @@ class PlanNumeradosUnajTests(unittest.TestCase):
                            " C Enfermería en Cuidados Críticos I Cuatrimestral        8"])
         self.assertEqual(plan_letras_bajo_anios(texto), [
             ("Biología", 1), ("Salud Pública", 1), ("Enfermería en Cuidados Críticos I", 2)])
+

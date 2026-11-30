@@ -2682,36 +2682,6 @@
  },
  {
   "universidad": "UNJu",
-  "carrera": "Licenciatura en Economía Política",
-  "carrera_id": "146c07ae-a51d-438f-9826-0271024ca1c4",
-  "motivo": "El PDF oficial (Res. ME 4360/17) escribe mal una materia (\"ITRODUCCIÓN A LAS CIENCIAS SOCIALES\" por Introducción) y parte los nombres en varios renglones; con el nombre correcto el cotejo literal la rechaza y con la errata no se carga. Pendiente hasta que la facultad corrija el documento.",
-  "documentos": [
-   "http://www.fce.unju.edu.ar/sites/default/files/PLAN%20LEP.pdf"
-  ],
-  "revisado": "2026-10-30"
- },
- {
-  "universidad": "UNJu",
-  "carrera": "Licenciatura en Administración",
-  "carrera_id": "60d16ce3-aaa7-4f49-9e8a-cf81fe8f9a55",
-  "motivo": "El único plan publicado es el Plan 2000 (Res. CA 119/99), en dos columnas Contador/Licenciado con nombres partidos en renglones, códigos repetidos (A8) y erratas (\"Análisis Sico Social\"); no se puede confirmar que siga vigente. Pendiente de confirmación de la facultad.",
-  "documentos": [
-   "http://www.fce.unju.edu.ar/sites/default/files/PLAN%20DE%20ESTUDIOS%202000%20LA%20CPN.pdf"
-  ],
-  "revisado": "2026-10-30"
- },
- {
-  "universidad": "UNJu",
-  "carrera": "Contador Público",
-  "carrera_id": "801cd366-4836-4d15-87c6-57e6eb7c83d2",
-  "motivo": "El único plan publicado es el Plan 2000 (Res. CA 119/99), en dos columnas Contador/Licenciado con nombres partidos en renglones; de 1999, sin forma de confirmar que siga vigente. Pendiente de confirmación de la facultad.",
-  "documentos": [
-   "http://www.fce.unju.edu.ar/sites/default/files/PLAN%20DE%20ESTUDIOS%202000%20LA%20CPN.pdf"
-  ],
-  "revisado": "2026-10-30"
- },
- {
-  "universidad": "UNJu",
   "carrera": "Analista Programador Universitario",
   "carrera_id": "7d28f65e-ff41-4799-8bda-0f537b64bc74",
   "motivo": "El plan de estudios vigente de la Facultad de Ingeniería está publicado solo como archivo de Google Drive (fuera del dominio de la universidad, que el cargador no acepta); la página de programas de materias lista asignaturas sin año ni plan por carrera. Pendiente hasta que la facultad lo publique en su dominio.",
@@ -9635,16 +9605,6 @@
   "motivo": "No se encontró el plan publicado: Articulo de novedades (API id=4208): solo prosa, ciclo de 1 año para Lic. en Psicologia; sin materias ni PDF",
   "documentos": [
    "https://www.unimoron.edu.ar/area/um/4208/licenciatura-en-psicopedagog%C3%ADa-para-psic%C3%B3logos"
-  ],
-  "revisado": "2026-11-30"
- },
- {
-  "universidad": "UNS",
-  "carrera": "Licenciatura en Obstetricia",
-  "carrera_id": null,
-  "motivo": "El plan publicado no sale entero con los lectores (sin años claros, por áreas o ciclos, o una tabla que se mezcla con el resto de la página).",
-  "documentos": [
-   "http://servicios.uns.edu.ar/grado/plan.asp?dependen=18&carrera=213"
   ],
   "revisado": "2026-11-30"
  },
