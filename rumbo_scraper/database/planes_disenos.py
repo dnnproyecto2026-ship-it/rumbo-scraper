@@ -66,6 +66,9 @@ def _especial(orientacion: str) -> Any:
 # school map gives it.
 DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
     "Buenos Aires": {
+        "Profesorado de Educación Secundaria en Inglés": (
+            "https://isfd18-bue.infd.edu.ar/sitio/wp-content/uploads/2020/03/Dise\u00f1o-Curricular-Prof-de-Ingles.pdf",
+            planes_sitios.plan_formato_ubicacion),
         "Tecnicatura Superior en Servicios Gastronómicos": (
             "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Servicios%20Gastron%C3%B3micos%20-%20Res.%206176-25%20y%20Anexos.pdf",
             planes_sitios.plan_pba_numerado),
@@ -247,6 +250,15 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
     # Santa Fe's designs (Res. 528/09 and 529/09), as its Escuela Normal
     # Superior N° 35 publishes them on its INFoD site.
     "Santa Fe": {
+        "Profesorado de Lengua y Literatura": (
+            "https://isp15-sfe.infd.edu.ar/sitio/wp-content/uploads/2024/09/Profesorado-en-Lengua-y-Literatura.pdf",
+            planes_sitios.plan_tablas_pdf_con_titulo),
+        "Profesorado de Inglés": (
+            "https://isp4-sfe.infd.edu.ar/sitio/wp-content/uploads/2022/02/DISENO-CURRICULAR-INGLES_ANEXO-XIV-DECRETO-N\u00b0-696-01.pdf",
+            planes_sitios.plan_tablas_pdf_con_titulo),
+        "Profesorado de Educación Tecnológica": (
+            "https://ens46-sfe.infd.edu.ar/sitio/wp-content/uploads/2018/10/Res_2719-14_Anexo_DISE\u00d1O_CURRICULAR_PROFESORADO_DE__EDUCACI\u00d3N_TECNOL\u00d3GICA.pdf",
+            planes_sitios.plan_formato_ubicacion),
         "Profesorado de Matemática": (
             "https://isp22-sfe.infd.edu.ar/sitio/wp-content/uploads/2020/03/Dise\u00f1o-Matematica-2016_RM_2090-_15_ANEXO_VII_Matematica-1-1.pdf",
             planes_sitios.plan_formato_ubicacion),
@@ -278,6 +290,9 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
     # Salta's (Res. 537 and 538 of 2009), as its Dirección General de
     # Educación Superior publishes them on its INFoD site.
     "Salta": {
+        "Profesorado de Educación Secundaria en Lengua y Literatura": (
+            "https://ies6043-sal.infd.edu.ar/sitio/wp-content/uploads/sitio/Res._3126_Prof_de_Educ_Secundaria_en_Lengua_y_Literatura_2014_Anexo.pdf",
+            planes_sitios.plan_formato_ubicacion),
         "Profesorado de Educación Inicial": (
             _SALTA + "Disenio_Curricular_Educacion_Inicial__Resolucion_537.pdf", planes_sitios.plan_codigos_salta),
         "Profesorado de Educación Primaria": (
@@ -306,16 +321,46 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
             planes_sitios.plan_indice_por_anio),
     },
     "Chubut": {
+        "Profesorado de Química": (
+            "https://isfd803-chu.infd.edu.ar/sitio/wp-content/uploads/sitio/Profesorado_de_Quimica.pdf",
+            planes_sitios.plan_formato_ubicacion),
+        "Profesorado de Física": (
+            "https://isfd803-chu.infd.edu.ar/sitio/wp-content/uploads/sitio/Profesorado_de_Fisica.pdf",
+            planes_sitios.plan_formato_ubicacion),
+        "Profesorado de Lengua y Literatura": (
+            "https://ies813pabloluppi-chu.infd.edu.ar/sitio/wp-content/uploads/2018/11/Expte-6609.13-Dise\u00f1o-Curricular-Profesorado-de-Ed.-Secundaria-en-Lengua-y-Literatura.pdf",
+            planes_sitios.plan_formato_ubicacion),
+        "Profesorado de Biología": (
+            "https://isfd804-chu.infd.edu.ar/sitio/wp-content/uploads/2019/03/Dise\u00f1o_Curricular_Profesorado_de_Ed._Secundaria_en_Biologia.pdf",
+            planes_sitios.plan_formato_ubicacion),
+        "Profesorado de Música": (
+            "https://ies818artistica-chu.infd.edu.ar/sitio/wp-content/uploads/2019/07/Anexo-I-DC-Profesorado-de-M\u00fasica.pdf",
+            planes_sitios.plan_formato_ubicacion),
+        "Profesorado de Educación Especial": (
+            "https://ies813pabloluppi-chu.infd.edu.ar/sitio/wp-content/uploads/2023/04/Diseno-Curricular_Profesorado-Educacion-Especial_DI_Res-315_2014.pdf",
+            planes_sitios.plan_formato_ubicacion),
+        "Profesorado de Artes Visuales": (
+            "https://ies818artistica-chu.infd.edu.ar/sitio/wp-content/uploads/2019/07/Anexo-I-DC-Profesorado-de-Artes-Visuales.pdf",
+            planes_sitios.plan_formato_ubicacion),
+        "Profesorado de Teatro": (
+            "https://isfd805-chu.infd.edu.ar/sitio/wp-content/uploads/sitio/Anexo_I_DC_Profesorado_de_Teatro.pdf",
+            planes_sitios.plan_formato_ubicacion),
         "Profesorado de Educación Primaria": ("https://ies813pabloluppi-chu.infd.edu.ar/sitio/wp-content/uploads/sitio/Disen_o_Curricular_Profesorado_de_Educacion_Primaria.pdf", planes_sitios.plan_formato_ubicacion),
         "Profesorado de Educación Inicial": ("https://isfd804-chu.infd.edu.ar/sitio/wp-content/uploads/sitio/Diseno_Curricular_Nivel_Inicial_1.pdf", planes_sitios.plan_formato_ubicacion),
         "Profesorado de Educación Especial con orientación en Discapacidad Intelectual": ("https://isfd804-chu.infd.edu.ar/sitio/wp-content/uploads/sitio/Res._ME_315.14_Anexo_I_Disen_o_Curricular_Prof.Ed.Especial_Or._Disc.Int..pdf", planes_sitios.plan_formato_ubicacion),
     },
     # Tucumán's, La Rioja's and Neuquén's, as their institutes publish them.
     "Tucumán": {
+        "Profesorado de Música": (
+            "https://des-tuc.infd.edu.ar/sitio/wp-content/uploads/sitio/Res._307_-_Profesorado_de_Musica_con_Orientacion_en_Educacio.pdf",
+            planes_sitios.plan_tablas_pdf_con_titulo),
         "Profesorado de Educación Primaria": ("https://iesfa-tuc.infd.edu.ar/sitio/wp-content/uploads/sitio/Disenio_Curricular_Prof.Primaria.pdf", planes_sitios.plan_formato_ubicacion),
         "Profesorado de Educación Inicial": ("https://iesmarchetti-tuc.infd.edu.ar/sitio/wp-content/uploads/sitio/Disen_o_Curricular_Educ._Inicial.pdf", planes_sitios.plan_formato_ubicacion),
     },
     "La Rioja": {
+        "Profesorado de Biología": (
+            "https://ifmoreno-lrj.infd.edu.ar/sitio/wp-content/uploads/sitio/DCJ_BIOLOGIA_2014_version_definitiva.pdf",
+            planes_sitios.plan_formato_ubicacion),
         "Profesorado de Educación Primaria": ("https://ifdcjvgonzalez-lrj.infd.edu.ar/sitio/wp-content/uploads/2019/03/Diseño-Curricular-Educación-Primaria.pdf", planes_sitios.plan_formato_ubicacion),
     },
     # Jujuy's, as the IFDC N° 3 publishes it (its "Estructura curricular").
@@ -327,6 +372,15 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
     # Santiago del Estero's (2015), as its institutes publish them: the
     # ISJEM its Primaria's structure, the ENS Belgrano its Inicial's design.
     "Santiago del Estero": {
+        "Profesorado de Biología": (
+            "https://ifd9-sgo.infd.edu.ar/sitio/wp-content/uploads/sitio/DCJ_BIOLOGIA_2017.pdf",
+            planes_sitios.plan_tablas_pdf_por_anio),
+        "Profesorado de Matemática": (
+            "https://ies8-sgo.infd.edu.ar/sitio/wp-content/uploads/sitio/DCJ_Matematica_2017.pdf",
+            planes_sitios.plan_tablas_pdf_por_anio),
+        "Profesorado de Física": (
+            "https://ies8-sgo.infd.edu.ar/sitio/wp-content/uploads/2020/04/Dise\u00f1o-Fisica-2017-actualizado.pdf",
+            planes_sitios.plan_tablas_pdf_por_anio),
         "Profesorado de Educación Primaria": (
             "https://isjem-sgo.infd.edu.ar/sitio/wp-content/uploads/2020/04/"
             "ESTRUCTURA-CURRICULAR-PARA-EL-PROFESORADO-DE-EDUCACI%C3%93N-PRIMARIA.pdf",
@@ -349,6 +403,9 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
     # Mendoza's Primaria (its 2023 update), as the Instituto del Bicentenario
     # publishes it on its INFoD site (mendoza.edu.ar).
     "Mendoza": {
+        "Profesorado de Inglés": (
+            "https://ens9002-infd.mendoza.edu.ar/sitio/wp-content/uploads/2024/10/ANEXO-Profesorado-de-Ingles-2-1.pdf",
+            planes_sitios.plan_tablas_pdf_con_titulo),
         "Profesorado de Educación Primaria": (
             "https://institutodelbicentenario-infd.mendoza.edu.ar/sitio/wp-content/uploads/2024/09/"
             "Diseno-Curicular-Profesorado-de-Educacion-Primaria-2023.pdf",
@@ -404,9 +461,17 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
                                             functools.partial(planes_sitios.plan_cordoba, "EDUCACIÓN FÍSICA")),
     },
     "Río Negro": {
+        "Profesorado de Matemática": (
+            "https://ifdroca-rng.infd.edu.ar/sitio/wp-content/uploads/sitio/Matematica-ANEXO_I.pdf",
+            planes_sitios.plan_indice_numerado),
         "Profesorado de Educación Primaria": (
             "https://ifdvregina-rng.infd.edu.ar/sitio/wp-content/uploads/2020/08/primaria_18-11-15.pdf",
             planes_sitios.plan_indice_numerado),
+    },
+    "Formosa": {
+        "Profesorado de Economía": (
+            "https://des-for.infd.edu.ar/sitio/wp-content/uploads/sitio/DCJ_ECONOMIA.pdf",
+            planes_sitios.plan_tablas_pdf_con_titulo),
     },
     "Catamarca": {
         "Profesorado de Educación Primaria": (
