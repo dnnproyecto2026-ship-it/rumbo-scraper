@@ -6815,6 +6815,31 @@ def plan_fce_unp(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_lsi_unne(html: str, intermedio: bool = False) -> list[tuple[str, int]]:
+    """UNNE Exactas' Sistemas de Información page: one table, a row per year
+    ("PRIMER AÑO") over the numbered subjects ("1 | Álgebra | Cuatrimestral
+    | 128 | Presencial"). A row "Obtención del título de pregrado Analista
+    Programador Universitario" closes the intermediate degree's part: with
+    ``intermedio`` the plan ends there."""
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for tabla in BeautifulSoup(html or "", "html.parser").find_all("table"):
+        for fila in tabla.find_all("tr"):
+            celdas = [_texto(c) for c in fila.find_all(["td", "th"])]
+            if not celdas:
+                continue
+            if re.search(r"(?i)obtenci[oó]n del t[ií]tulo", celdas[0]):
+                if intermedio:
+                    return desde_el_primero(materias)
+                continue
+            if len(celdas) == 1 and anio_de(celdas[0]):
+                anio = anio_de(celdas[0])
+                continue
+            if anio and len(celdas) >= 2 and re.fullmatch(r"\d{1,2}", celdas[0]) and celdas[1]:
+                _agregar(materias, celdas[1], anio)
+    return [] if intermedio else desde_el_primero(materias)
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order

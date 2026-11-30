@@ -1019,3 +1019,16 @@ class PlanNumeradosUnrnTests(unittest.TestCase):
         self.assertEqual(plan_numerados_bajo_anios(texto), [
             ("Fundamentos de Ciencias de la Tierra I", 1), ("Lectura y Escritura Académica I", 1),
             ("Práctica Profesional Supervisada", 2)])
+
+
+class PlanLsiUnneTests(unittest.TestCase):
+    def test_titulo_intermedio_hasta_su_fila(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_lsi_unne
+
+        html = """<table><tr><td>N°</td><td>LSI 2023</td><td>Regimen</td></tr><tr><td>PRIMER AÑO</td></tr>
+<tr><td>1</td><td>Álgebra</td><td>Cuatrimestral</td></tr><tr><td>SEGUNDO AÑO</td></tr>
+<tr><td>2</td><td>Programación Avanzada</td><td>Cuatrimestral</td></tr>
+<tr><td>Obtención del título de pregrado Analista Programador Universitario</td></tr><tr><td>TERCER AÑO</td></tr>
+<tr><td>3</td><td>Redes de Datos</td><td>Cuatrimestral</td></tr></table>"""
+        self.assertEqual(plan_lsi_unne(html), [("Álgebra", 1), ("Programación Avanzada", 2), ("Redes de Datos", 3)])
+        self.assertEqual(plan_lsi_unne(html, True), [("Álgebra", 1), ("Programación Avanzada", 2)])
