@@ -1142,3 +1142,18 @@ class PlanFiUnmdpTests(unittest.TestCase):
             "                                                      Algebra I-A"])
         self.assertEqual(plan_fi_unmdp(texto), [
             ("Algebra I-A", 1), ("Sistemas de Representación para Ingeniería", 1), ("Física A", 2)])
+
+
+class PlanUnqPeriodosTests(unittest.TestCase):
+    def test_semestres_y_cuatrimestres(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_unq_periodos
+
+        html = """<table><tr><td>Primer Semestre</td></tr><tr><td>Lectura y escritura académica</td><td>10</td></tr>
+<tr><td>Total de horas 270 hs.</td></tr><tr><td>Tercer Semestre</td></tr>
+<tr><td>Terapia Ocupacional</td><td>Fundamentos Teóricos</td><td>8</td><td>4 hs.</td></tr></table>
+<table><tr><td>Nº</td><td>Requisitos</td><td>Cursos 2º Cuatrimestre</td><td>Créditos</td></tr>
+<tr><td>4</td><td>—</td><td>Audioperceptiva I.</td><td>8</td></tr>
+<tr><td>5</td><td>—</td><td>Cursos ofrecidos por el Área de Comunicación</td><td>8</td></tr>
+<tr><td></td><td></td><td>Totales</td><td>40</td></tr></table>"""
+        self.assertEqual(plan_unq_periodos(html), [
+            ("Lectura y escritura académica", 1), ("Fundamentos Teóricos", 2), ("Audioperceptiva I", 1)])

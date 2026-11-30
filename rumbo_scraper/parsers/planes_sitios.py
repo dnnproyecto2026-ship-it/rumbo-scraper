@@ -7168,6 +7168,39 @@ def plan_fi_unmdp(texto: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_unq_periodos(html: str) -> list[tuple[str, int]]:
+    """UNQ's career pages laid out by period: a row "Primer Semestre" over
+    its subjects (Terapia Ocupacional), or a table per term headed "Cursos 1º
+    Cuatrimestre" (Música y Tecnología). In a subject's row the name is the
+    last text cell before the numbers (an area may come first: "Terapia
+    Ocupacional | Fundamentos Teóricos ... | 8 | ..."). A period's year is
+    half its number, rounded up; the totals' rows are not subjects."""
+    materias: list[tuple[str, int]] = []
+    periodo = None
+    for fila in BeautifulSoup(html or "", "html.parser").select("table tr"):
+        celdas = [_texto(c) for c in fila.find_all(["td", "th"])]
+        if not celdas:
+            continue
+        cabecera = next((re.search(r"(?i)(primer|segundo|tercer|cuarto|quinto|sexto|s[eé]ptimo|octavo|noveno|d[eé]cimo)\s+"
+                                   r"(?:semestre|cuatrimestre)|(\d{1,2})\s*[º°]\s*(?:semestre|cuatrimestre)", c)
+                         for c in celdas if re.search(r"(?i)semestre|cuatrimestre", c) and len(c) < 40), None)
+        if cabecera:
+            periodo = _CUATRIMESTRES.get(cabecera.group(1).lower()) if cabecera.group(1) else int(cabecera.group(2))
+            continue
+        if periodo is None or re.match(r"(?i)total", celdas[0]):
+            continue
+        nombre = None
+        for celda in celdas:
+            if re.fullmatch(r"[\d.,\s]+(?:hs\.?)?", celda) and nombre:
+                break
+            if re.search(r"[A-Za-zÁÉÍÓÚáéíóúñÑ]{3}", celda) and celda != "—":
+                nombre = celda
+        # ("Cursos ofrecidos por el Área de Comunicación": an elective to choose, not a subject.)
+        if nombre and not re.match(r"(?i)cursos (?:ofrecidos|correspondientes)\b|totales?$", nombre):
+            _agregar(materias, nombre.rstrip(". "), (periodo + 1) // 2)
+    return desde_el_primero(materias)
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order
