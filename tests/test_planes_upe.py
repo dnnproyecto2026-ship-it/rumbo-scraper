@@ -1096,3 +1096,20 @@ class PlanUaderUnlpamTests(unittest.TestCase):
         html = "<p>1°año</p><p>El cuerpo humano</p><p>- (</p><p>rectificación disponible aquí</p><p>)</p>" \
                "<p>2°año</p><p>Geriatría</p><p>Artículo siguiente: Programas Medicina</p><p>Otra cosa</p>"
         self.assertEqual(plan_programas_salud_unlpam(html), [("El cuerpo humano", 1), ("Geriatría", 2)])
+
+
+class PlanFceUnlpamTests(unittest.TestCase):
+    def test_codigo_anio_punto_y_nombre_centrado(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_fce_unlpam
+
+        texto = "\n".join([
+            "  Año     Cuat.   Cód.           Obligación curricular               Carácter Cursada",
+            "                  1.1    Introducción a la Contabilidad              Teórico",
+            "                         Historia Económica y Social,",
+            "                  1.4                                                 Teórico",
+            "                         General y Argentina",
+            "                  2.1    Microeconomía                               Teórico     1.1",
+            "  Año     Cuat.   Cód.            Obligación curricular                Carácter",
+            "                  1.1     Introducción a la Contabilidad"])
+        self.assertEqual(plan_fce_unlpam(texto), [
+            ("Introducción a la Contabilidad", 1), ("Historia Económica y Social, General y Argentina", 1), ("Microeconomía", 2)])

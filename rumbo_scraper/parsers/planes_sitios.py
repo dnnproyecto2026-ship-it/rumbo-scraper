@@ -7011,6 +7011,71 @@ def plan_programas_salud_unlpam(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_fce_unlpam(texto: str) -> list[tuple[str, int]]:
+    """UNLPam Económicas' correlatives sheets (``-layout`` text): columns "Año
+    | Cuat. | Cód. | Obligación curricular | Carácter | ...", a row per
+    subject with its code ("1.4": year and number). The name is the first
+    run of text after the code (the next column is three spaces or more
+    away). A name the cell wrapped is centred on its row: the lines just
+    above and below, at the names' column, go with a row whose own cell is
+    empty, and a line left over goes with the row above it. The columns move
+    from page to page: each page's header gives them again."""
+    codigo = re.compile(r"^(\s{4,}|.{0,20}?\s)([1-6])\.(\d{1,2})(?=\s)")
+    items: list[list] = []
+    vistos: set[str] = set()
+    columna = None
+    for linea in texto.splitlines():
+        cab = re.search(r"(?i)obligaci[oó]n curricular", linea)
+        if cab:
+            columna = cab.start()
+            items.append(["corte"])
+            continue
+        if columna is None or not linea.strip():
+            continue
+        m = codigo.match(linea)
+        if m and m.end() <= columna + 2:
+            clave = f"{m.group(2)}.{m.group(3)}"
+            if clave in vistos:
+                break
+            vistos.add(clave)
+            resto = linea[m.end():]
+            nombre = re.split(r"\s{3,}", resto.strip())[0] if resto.strip() and len(resto) - len(resto.lstrip()) < 12 else ""
+            if re.fullmatch(r"(?i)te[oó]rico(?:-pr[aá]ctico)?|pr[aá]ctico", nombre):
+                nombre = ""
+            items.append(["fila", nombre, int(m.group(2))])
+            continue
+        sangria = len(linea) - len(linea.lstrip())
+        cuerpo = re.split(r"\s{3,}", linea.strip())[0]
+        if abs(sangria - columna) <= 10 and re.fullmatch(r"[A-ZÁÉÍÓÚÑa-záéíóúñ][\w ,.()/-]*", cuerpo) \
+                and not re.fullmatch(r"(?i)te[oó]rico(?:-pr[aá]ctico)?|pr[aá]ctico", cuerpo):
+            items.append(["pieza", cuerpo])
+        else:
+            items.append(["corte"])
+    usadas: set[int] = set()
+    for i, it in enumerate(items):
+        if it[0] == "fila" and not it[1]:
+            if i > 0 and items[i - 1][0] == "pieza":
+                it[1] = items[i - 1][1]
+                usadas.add(i - 1)
+            if i + 1 < len(items) and items[i + 1][0] == "pieza":
+                it[1] = f"{it[1]} {items[i + 1][1]}".strip()
+                usadas.add(i + 1)
+    ultima = None
+    for i, it in enumerate(items):
+        if it[0] == "fila":
+            ultima = it
+        elif it[0] == "pieza" and i not in usadas and ultima is not None:
+            ultima[1] = f"{ultima[1]} {it[1]}"
+        elif it[0] == "corte":
+            ultima = None
+    materias: list[tuple[str, int]] = []
+    for _, nombre, anio in [it for it in items if it[0] == "fila"]:
+        if not nombre or _CONECTOR_FINAL.search(nombre) or nombre.endswith(","):
+            return []
+        _agregar(materias, nombre, anio)
+    return desde_el_primero(materias)
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order
