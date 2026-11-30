@@ -6439,18 +6439,21 @@ def plan_codigos_con_anio(texto: str) -> list[tuple[str, int]]:
     language accreditation and the final work have no code and are not
     read. Only a code's first row counts: the hours table repeats them."""
     # ("EL-1001": UNCA Tecnología; "1.01", "01.03", "2.09": UNER Administración.)
-    codigo = re.compile(r"^\s*(?:\d\s*[°º])?\s*(?:(?!IF-)([A-Z]{2,3})-(\d)(\d{3})(?![\d-])|()0?([1-6])\.(\d{2})(?![\d.,]))\s*(.*)$")
+    # ("IN111 ANUAL ÁLGEBRA ...": UNaM Ingeniería, the term before the name; "1-1": UNaM Enfermería.)
+    codigo = re.compile(r"^\s*(?:\d\s*[°º])?\s*(?:(?!IF-)([A-Z]{2,3})-?(\d)(\d{2,3})(?![\d-])|()0?([1-6])(\.\d{2}|-\d{1,2})(?![\d.,]))"
+                        r"\s*(?:(?:ANUAL|CUAT\w*|\d\s*[°º]?\s*C\.?)\s{2,})?(.*)$")
     fuera = re.compile(r"(?i)total|optativa|electiva|idioma|trabajo final|pr[aá]ctica profesional|a[nñ]o\s+c[oó]digo|ordenanza|"
                        r"p[aá]gina|^IF-|cuatrimestr|semestr|unidad curricular|cr[eé]ditos|horas|carga|asignatura|cód")
     vistos: set[str] = set()
     filas: list[list] = []
     pendientes: list[str] = []
     sigue: list | None = None
+    columna: int | None = None
     for linea in texto.splitlines():
         m = codigo.match(linea)
         if m:
             anio_del_codigo = int(m.group(2) or m.group(5))
-            clave = f"{m.group(1) or ''}-{anio_del_codigo}{m.group(3) or m.group(6)}"
+            clave = f"{m.group(1) or ''}-{anio_del_codigo}{m.group(3) or m.group(6)[1:]}"
             resto_de_fila = m.group(7)
             if clave in vistos:
                 pendientes, sigue = [], None
@@ -6461,16 +6464,26 @@ def plan_codigos_con_anio(texto: str) -> list[tuple[str, int]]:
             # (The term alone is not a name: "1° CUATR", "C-1", "A", "(#)".)
             if re.fullmatch(r"(?i)\d\s*[°º]\s*cuatr\.?|c-\d|a|\(#\)|anual", propio):
                 propio = ""
+            # (Only the correlatives on the row, "IN111-IN112-": its name is in the lines around it.)
+            if re.match(r"[A-Z]{2,3}-?\d{3}", propio):
+                propio = ""
+            if propio:
+                columna = linea.find(propio, m.start(7))
             fila = [" ".join(pendientes + [propio]).strip(), anio_del_codigo]
             filas.append(fila)
             pendientes = []
             sigue = fila if (not propio or _CONECTOR_FINAL.search(fila[0])) else None
             continue
-        pieza = re.sub(r"^\s*\d\s*[°º]", "", linea)
+        # (A year in the margin, or the row's term before its name, is blanked, keeping the columns.)
+        pieza = re.sub(r"^(\s*)((?:\d\s*[°º]\s*C\.?|ANUAL)(?=\s{2})|\d\s*[°º](?!\s*C))",
+                       lambda m: m.group(1) + " " * len(m.group(2)), linea)
         cuerpo = re.split(r"\s{2,}", pieza.strip())[0] if pieza.strip() else ""
         # (The header's own pieces: "HS. SEMANA", "CORRELATI-VAS".)
-        if not cuerpo or fuera.search(cuerpo) or len(pieza) - len(pieza.lstrip()) < 6 or len(cuerpo) < 4 \
-                or re.fullmatch(r"(?i)hs\.?.*|semana\w*|correlati\w*|r[eé]gimen|asignatura", cuerpo) \
+        sangria = len(pieza) - len(pieza.lstrip())
+        # (A piece is at the names' column: the correlatives, further right, are not one.)
+        if not cuerpo or fuera.search(cuerpo) or sangria < 6 or len(cuerpo) < 4 or anio_de(cuerpo) \
+                or (columna is not None and abs(sangria - columna) > 10) \
+                or re.fullmatch(r"(?i)hs\.?.*|semana\w*|correlati\w*|r[eé]gimen|asignatura|dict\.?|r[eé]g\.?", cuerpo) \
                 or not re.fullmatch(r"[A-ZÁÉÍÓÚÑÜ][A-ZÁÉÍÓÚÑÜa-záéíóúñü0-9 ,.()/-]*", cuerpo):
             pendientes, sigue = [], None if not cuerpo else sigue
             if cuerpo:
@@ -9558,3 +9571,51 @@ def plan_pba_numerado(ruta: str) -> list[tuple[str, int]]:
 
 
 plan_pba_numerado.ruta = True  # type: ignore[attr-defined]
+
+
+_TITULO_DE_ANIO = re.compile(r"(?i)^\s*(primer|segundo|tercer|cuarto|quinto)\s+año\s*$")
+_NO_ES_FILA_DE_UNIDAD = re.compile(r"(?i)^(campo\b|unidad(es)?\s+curricular|total\b|hs\b|horas\b|carga\b|formato\b)")
+
+
+def plan_tablas_pdf_con_titulo(ruta: str) -> list[tuple[str, int]]:
+    """A design with the year as a heading above each year's table ("PRIMER AÑO") and a column of its units, which
+    goes on in the next page's table (Santa Fe's resolution 2090/15). It ends where the years start again."""
+    import pdfplumber
+
+    materias: list[tuple[str, int]] = []
+    anio: int | None = None
+    columna: int | None = None
+    with pdfplumber.open(ruta) as pdf:
+        for pagina in pdf.pages:
+            if not (anio or re.search(r"(?i)primer\s+año", pagina.extract_text() or "")):
+                continue
+            titulos = [(l["top"], _ORDINALES[m.group(1).lower()]) for l in pagina.extract_text_lines()
+                       if (m := _TITULO_DE_ANIO.match(l["text"]))]
+            tablas = sorted(pagina.find_tables(), key=lambda t: t.bbox[1])
+            for tabla in tablas:
+                while titulos and titulos[0][0] < tabla.bbox[1]:
+                    nuevo = titulos.pop(0)[1]
+                    if materias and nuevo < (anio or 0):
+                        return desde_el_primero(materias)
+                    anio, columna = nuevo, None
+                filas = [[" ".join((c or "").split()) for c in fila] for fila in tabla.extract()]
+                cabeza = next(((i, j) for i, fila in enumerate(filas[:3]) for j, c in enumerate(fila)
+                               if _COLUMNA_DE_UNIDADES.match(c)), None)
+                if cabeza:
+                    columna, filas = cabeza[1], filas[cabeza[0] + 1:]
+                if not anio or columna is None:
+                    continue
+                for fila in filas:
+                    nombre = fila[columna] if columna < len(fila) else ""
+                    # (A unit's row says its hours; a heading that spans the row does not.)
+                    if nombre and not _NO_ES_FILA_DE_UNIDAD.match(nombre) and any(
+                            re.search(r"\d", c) for j, c in enumerate(fila) if j != columna):
+                        _agregar(materias, nombre, anio)
+            for _, nuevo in titulos:  # headings below the page's last table open the next page's
+                if materias and nuevo < (anio or 0):
+                    return desde_el_primero(materias)
+                anio, columna = nuevo, None
+    return desde_el_primero(materias)
+
+
+plan_tablas_pdf_con_titulo.ruta = True  # type: ignore[attr-defined]

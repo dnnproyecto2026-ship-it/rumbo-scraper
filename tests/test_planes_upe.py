@@ -924,3 +924,34 @@ class PlanProgramaFceqynTests(unittest.TestCase):
 <h3>2º Año</h3><table><tr><td>Materia</td><td>Profesor Responsable</td></tr>
 <tr><td>Matemática III</td><td>Matiauda, Mario</td></tr></table>"""
         self.assertEqual(plan_programa_fceqyn(html), [("Algoritmo y Estructura de Datos I", 1), ("Matemática III", 2)])
+
+
+class PlanCodigosUnamTests(unittest.TestCase):
+    def test_codigo_regimen_y_nombre_en_otro_renglon(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_codigos_con_anio
+
+        texto = "\n".join([
+            "     CÓD.           RÉG.                                                  PARA CURSAR",
+            "                    DICT.                                                 REGULARIZADA",
+            "    IN111          ANUAL           ÁLGEBRA Y GEOMETRÍA ANALÍTICA          -",
+            "    IN211           1º C.          CÁLCULO 2                              IN111",
+            "    IN212                                                                 IN111-IN112-",
+            "                    2º C.          MATEMÁTICA APLICADA",
+            "",
+            "    IN-261          2º C.          INGENIERÍA E INDUSTRIAS                IN121"])
+        self.assertEqual(plan_codigos_con_anio(texto), [
+            ("Álgebra y Geometría Analítica", 1), ("Cálculo 2", 2), ("Matemática Aplicada", 2),
+            ("Ingeniería e Industrias", 2)])
+
+    def test_codigo_anio_guion(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_codigos_con_anio
+
+        texto = "\n".join([
+            "                                            Primer Año",
+            " 1-1    Introducción al conocimiento científico",
+            " 1-2    Cultura y Cuidado",
+            "                                            Segundo Año",
+            " 2-1    Microbiología y parasitología",
+            "6.1 RÉGIMEN DE CORRELATIVIDADES"])
+        self.assertEqual(plan_codigos_con_anio(texto), [
+            ("Introducción al conocimiento científico", 1), ("Cultura y Cuidado", 1), ("Microbiología y parasitología", 2)])
