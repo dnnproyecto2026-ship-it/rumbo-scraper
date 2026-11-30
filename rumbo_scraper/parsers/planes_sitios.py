@@ -6935,6 +6935,31 @@ def plan_fcf_unse(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+def plan_ing_unrc(html: str) -> list[tuple[str, int]]:
+    """UNRC Ingeniería's plan pages ("grado-*_plan.php"): under each year
+    ("PRIMER AÑO") its terms and a line per subject, with its code ("0401
+    Calculo I") on some pages and without it on others; the reading that
+    gives more subjects is the page's. The footnote mark "(*)" before the
+    optativas, the footnote itself ("(*) Las correlativas dependerán ...")
+    and the electives of each orientation ("Redes de Acceso E1": a choice,
+    not the plan's) are left out."""
+    lineas = [clean_text(l) for l in BeautifulSoup(html or "", "html.parser").get_text("\n", strip=True).split("\n")]
+    sin_codigo = [(n, a) for n, a in plan_por_anios(html)
+                  if not re.match(r"(?i)\(\*\)\s*las correlativas", n)
+                  and not re.fullmatch(r"(?i)(?:\(\*\)\s*)?optativa\s+[IVX]+", n)]
+    con_codigo: list[tuple[str, int]] = []
+    anio = None
+    for linea in lineas:
+        if anio_de(linea) and len(linea) < 15:
+            anio = anio_de(linea)
+            continue
+        m = re.fullmatch(r"(\d{4})\s+(\S.*)", linea)
+        if anio and m:
+            _agregar(con_codigo, m.group(2), anio)
+    materias = con_codigo if len(desde_el_primero(con_codigo)) > len(sin_codigo) else sin_codigo
+    return desde_el_primero([(n, a) for n, a in materias if not re.search(r"\sE\d$", n)])
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order

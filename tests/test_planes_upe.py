@@ -1063,3 +1063,15 @@ class PlanUnseSeccionesTests(unittest.TestCase):
 
         html = "<p>Primer Año</p><p>511 Matemática</p><p>Segundo Año</p><p>519 Física</p><p>×</p><p>Close</p><p>Ingresar</p>"
         self.assertEqual(plan_fcf_unse(html), [("Matemática", 1), ("Física", 2)])
+
+
+class PlanIngUnrcTests(unittest.TestCase):
+    def test_con_codigo_y_sin_electivas(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_ing_unrc
+
+        filas = "".join(f"<p>04{n:02d} Materia {chr(65 + n)}</p>" for n in range(10))
+        html = "<p>PRIMER AÑO</p><p>Primer Cuatrimestre</p>" + filas + \
+               "<p>SEGUNDO AÑO</p><p>0626 Laboratorio de Mediciones</p><p>Redes de Acceso E1</p><p>0700 Radio Comunicación E1</p>"
+        plan = plan_ing_unrc(html)
+        self.assertEqual(plan[-1], ("Laboratorio de Mediciones", 2))
+        self.assertEqual(len(plan), 11)
