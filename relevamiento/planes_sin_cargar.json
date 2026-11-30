@@ -7731,5 +7731,45 @@
    "https://www.ucc.edu.ar/carreras/profesorado-filosofia-humanidades/"
   ],
   "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Letras Modernas",
+  "carrera_id": null,
+  "motivo": "La resolución es una imagen con capa de OCR y no trae una lista de materias por año que se pueda leer.",
+  "documentos": [
+   "https://sitio.ffyh.unc.edu.ar/escueladeletras/wp-content/blogs.dir/110/files/sites/18/2026/04/PLAN-DE-ESTUDIOS-LICENCIATURA-EN-LETRAS-MODERNAS.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Profesorado en Educación Musical",
+  "carrera_id": null,
+  "motivo": "La resolución es una imagen con capa de OCR; la página dice plan 2024 y el PDF enlazado es de 2010-2012.",
+  "documentos": [
+   "https://artes.unc.edu.ar/files/PEM-2013-RHCD_151_2013.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Geografía",
+  "carrera_id": null,
+  "motivo": "Plan flexible: un trayecto introductorio y materias \"concurrentes\" elegidas de otras unidades académicas, sin lista por año; el texto es OCR con errores.",
+  "documentos": [
+   "https://sitio.ffyh.unc.edu.ar/deptodegeografia/wp-content/blogs.dir/111/files/sites/20/2013/10/RES.-15_2011_Texto-Ordenado-del-Plan-de-Estudios-de-la-Licenciatura-en-Geografía.pdf"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNC",
+  "carrera": "Licenciatura en Teatro",
+  "carrera_id": null,
+  "motivo": "La resolución es una imagen con capa de OCR; no sale una lista por año completa.",
+  "documentos": [
+   "https://artes.unc.edu.ar/files/Lic-en-Teatro.pdf"
+  ],
+  "revisado": "2026-11-30"
  }
 ]
