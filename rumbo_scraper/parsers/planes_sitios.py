@@ -6568,6 +6568,10 @@ def plan_numerados_bajo_anios(texto: str) -> list[tuple[str, int]]:
     materias: list[tuple[str, int]] = []
     for _, numero, nombre, a in filas:
         nombre = re.sub(r"\s*\(\*+\)\s*$", "", nombre)
+        # (UNRN Geología: the next term's heading on the row, "... (CM1) SEGUNDO CUATRIMESTRE", and the
+        # subject's code in brackets.)
+        nombre = re.sub(r"(?i)\s+(?:(?:primer|segundo)\s+cuatrimestre|anual)\s*$", "", nombre)
+        nombre = re.sub(r"\s*\([A-Z]{2,4}\d{1,3}\)\s*$", "", nombre)
         if not nombre or _CONECTOR_FINAL.search(nombre):
             return []
         _agregar(materias, nombre, a)

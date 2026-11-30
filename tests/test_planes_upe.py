@@ -1004,3 +1004,18 @@ class PlanFceUnpTests(unittest.TestCase):
 
         html = """<h4>Ciclo Inicial · 1° Cuatrimestre</h4><table><tr><td>111</td><td>Introducción a la Administración</td></tr></table>"""
         self.assertEqual(plan_fce_unp(html), [])
+
+
+class PlanNumeradosUnrnTests(unittest.TestCase):
+    def test_codigo_y_termino_al_final(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_numerados_bajo_anios
+
+        texto = "\n".join([
+            "1º AÑO",
+            "1   Fundamentos de Ciencias de la Tierra I (GEO1)      6   96",
+            "2   Lectura y Escritura Académica I (CM1) SEGUNDO CUATRIMESTRE",
+            "2º AÑO",
+            "3   Práctica Profesional Supervisada (GEO51) ANUAL     4   64"])
+        self.assertEqual(plan_numerados_bajo_anios(texto), [
+            ("Fundamentos de Ciencias de la Tierra I", 1), ("Lectura y Escritura Académica I", 1),
+            ("Práctica Profesional Supervisada", 2)])
