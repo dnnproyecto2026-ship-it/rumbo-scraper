@@ -7371,5 +7371,365 @@
    "https://www.ucse.edu.ar/wp-content/uploads/2024/05/Tecnicatura-Emergencia-Medica.pdf"
   ],
   "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Ingeniería Agronómica",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/ingenieria-agronomica_2546"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Licenciatura en Dirección Coral",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-direccion-coral"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Licenciatura en Diseño Gráfico",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/diseno-grafico"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Profesorado de Grado Universitario en Música",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/profesorado-de-grado-universitario-en-musica_6413"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Profesorado de Grado Universitario en Diseño",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/profesorado-de-grado-universitario-en-diseno_3860"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Ingeniería en Recursos Naturales Renovables",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/ingenieria-en-recursos-naturales-renovables"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Licenciatura en Instrumento Violín, Viola, Violoncello, Contrabajo, Arpa, Flauta, Oboe, Clarinete, Fagot, Saxofón, Trompa, Trompeta, Trombón o Percusión",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-instrumento-violin-viola-violoncello-contrabajo-arpa-flauta-oboe-clarinete-fagot-saxofon-trompa-trompeta-trombon-o-percusion_9943"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Licenciatura en Cerámica Artística",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-ceramica-artistica"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Licenciatura en Órgano",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-organo"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Licenciatura en Diseño Industrial",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/diseno-industrial_2693"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Profesorado de Grado Universitario en Cerámica Artística",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/profesorado-de-grado-universitario-en-ceramica-artistica_4979"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Licenciatura en Piano o Guitarra",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-piano-o-guitarra"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Licenciatura en Canto",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/licenciatura-en-canto"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Profesorado de Grado Universitario en Historia del Arte",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/profesorado-de-grado-universitario-en-historia-del-arte_4350"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UMendoza",
+  "carrera": "Licenciatura en Emprendimientos Inmobiliarios",
+  "carrera_id": null,
+  "motivo": "El plan da cada espacio como área y número con un rótulo abreviado (\"MARKETING 3 Mercado Inmobi.\") y suma seis semestres, mientras la oferta dice dos años.",
+  "documentos": [
+   "https://um.edu.ar/carreras/licenciatura-en-emprendimientos-inmobiliarios/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UMendoza",
+  "carrera": "Tecnicatura Universitaria en Desarrollo de Software",
+  "carrera_id": null,
+  "motivo": "La página de la carrera no publica el plan: La pagina de la carrera (um.edu.ar) tiene solo pestanas Presentacion/Perfil/Regimen u Objetivos/Perfil; no hay pestana \"Plan de estudio\" ni PDF enlaza",
+  "documentos": [
+   "https://um.edu.ar/carreras/tecnicatura-universitaria-en-desarrollo-de-software/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UMendoza",
+  "carrera": "Tecnicatura en Desarrollo de Videojuegos",
+  "carrera_id": null,
+  "motivo": "La página de la carrera no publica el plan: La pagina de la carrera (um.edu.ar) tiene solo pestanas Presentacion/Perfil/Regimen u Objetivos/Perfil; no hay pestana \"Plan de estudio\" ni PDF enlaza",
+  "documentos": [
+   "https://um.edu.ar/carreras/tecnicatura-en-desarrollo-de-videojuegos/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UMendoza",
+  "carrera": "Arquitectura y Urbanismo",
+  "carrera_id": null,
+  "motivo": "El PDF del plan no tiene un formato que los lectores tomen (tabla por año con electivas); queda para un lector propio.",
+  "documentos": [
+   "https://um.edu.ar/carreras/arquitectura-y-urbanismo/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UMendoza",
+  "carrera": "Licenciatura en Diseño de Interiores",
+  "carrera_id": null,
+  "motivo": "La página muestra un bloque genérico de ciclos, idéntico en varias carreras, no el plan propio de esta.",
+  "documentos": [
+   "https://um.edu.ar/carreras/diseno-de-interiores/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UMendoza",
+  "carrera": "Tecnicatura en Desarrollo de Aplicaciones Web",
+  "carrera_id": null,
+  "motivo": "La página de la carrera no publica el plan: La pagina de la carrera (um.edu.ar) tiene solo pestanas Presentacion/Perfil/Regimen u Objetivos/Perfil; no hay pestana \"Plan de estudio\" ni PDF enlaza",
+  "documentos": [
+   "https://um.edu.ar/carreras/tecnicatura-en-desarrollo-de-aplicaciones-web/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UMendoza",
+  "carrera": "Licenciatura en Diseño Gráfico",
+  "carrera_id": null,
+  "motivo": "La página muestra un bloque genérico de ciclos, idéntico en varias carreras, no el plan propio de esta.",
+  "documentos": [
+   "https://um.edu.ar/carreras/diseno-grafico/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UMendoza",
+  "carrera": "Corredor Inmobiliario. Título complementario de Arquitectura",
+  "carrera_id": null,
+  "motivo": "La página de la carrera no publica el plan: Pagina sin lista de materias: duracion 3 semestres (sabados 8:30-13:30) + examen Practica Integrada 1; menciona seminarios de competencia 1 y 2 y tall",
+  "documentos": [
+   "https://um.edu.ar/carreras/corredor-inmobiliario-titulo-complementario-de-arquitectura/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UMendoza",
+  "carrera": "Licenciatura en Psicología",
+  "carrera_id": null,
+  "motivo": "El plan es un PDF escaneado (sin texto).",
+  "documentos": [
+   "https://um.edu.ar/carreras/licenciatura-en-psicologia/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UMendoza",
+  "carrera": "Tecnicatura Universitaria en Mantenimiento Agroindustrial",
+  "carrera_id": null,
+  "motivo": "La página de la carrera no publica el plan: La pagina de la carrera (um.edu.ar) tiene solo pestanas Presentacion/Perfil/Regimen u Objetivos/Perfil; no hay pestana \"Plan de estudio\" ni PDF enlaza",
+  "documentos": [
+   "https://um.edu.ar/carreras/tecnicatura-universitaria-en-mantenimiento-agroindustrial/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UMendoza",
+  "carrera": "Tecnicatura Universitaria en Sonido y Acústica",
+  "carrera_id": null,
+  "motivo": "La página de la carrera no publica el plan: La pagina de la carrera (um.edu.ar) tiene solo pestanas Presentacion/Perfil/Regimen u Objetivos/Perfil; no hay pestana \"Plan de estudio\" ni PDF enlaza",
+  "documentos": [
+   "https://um.edu.ar/carreras/tecnicatura-universitaria-en-sonido-y-acustica/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCC",
+  "carrera": "Licenciatura en Bioinformática",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://ucc.edu.ar/carreras/bioinformatica/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCC",
+  "carrera": "Licenciatura en Psicopedagogía",
+  "carrera_id": null,
+  "motivo": "La página de la carrera no publica el plan: Ciclo para docentes, 3 anios, cursado flexible con encuentros virtuales cada 15 dias. La pagina solo describe \"Caracteristicas del plan\" en prosa (cam",
+  "documentos": [
+   "https://ucc.edu.ar/carreras/psicopedagogia-docentes/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCC",
+  "carrera": "Ingeniería en Informática",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.ucc.edu.ar/carreras/ingenieria-informatica/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCC",
+  "carrera": "Ingeniería Industrial",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.ucc.edu.ar/carreras/ingenieria-industrial/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCC",
+  "carrera": "Licenciatura en Filosofía",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.ucc.edu.ar/carreras/filosofia/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCC",
+  "carrera": "Profesorado de Filosofía",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.ucc.edu.ar/carreras/filosofia-profesorado/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCC",
+  "carrera": "Ingeniería en Computación",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.ucc.edu.ar/carreras/ingenieria-computacion/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCC",
+  "carrera": "Ingeniería Electrónica",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.ucc.edu.ar/carreras/ingenieria-electronica/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCC",
+  "carrera": "Ingeniería Civil",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.ucc.edu.ar/carreras/ingenieria-civil/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCC",
+  "carrera": "Licenciatura en Filosofía y Humanidades",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.ucc.edu.ar/carreras/filosofia-humanidades/"
+  ],
+  "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UCC",
+  "carrera": "Profesorado en Filosofía y Humanidades",
+  "carrera_id": null,
+  "motivo": "La página lista las materias sin años (por área, etapa o en una lista corrida): no se puede saber el año de cada una.",
+  "documentos": [
+   "https://www.ucc.edu.ar/carreras/profesorado-filosofia-humanidades/"
+  ],
+  "revisado": "2026-11-30"
  }
 ]
