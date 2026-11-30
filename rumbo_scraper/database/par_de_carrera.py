@@ -34,9 +34,11 @@ def _palabras(nombre: str) -> tuple[frozenset[str], frozenset[str]]:
 
 # Names production gives a career and the catalogue keeps longer, checked one by one against the career's own page
 # (UNNE's and UNaM's "Licenciatura en Sistemas" is their Licenciatura en Sistemas de Información; UNLPam's "Contador
-# Público", its Contador Público Nacional). Used only when the university's catalogue has that name.
+# Público", its Contador Público Nacional; UNRC's "Ingeniería Eléctrica", its Ingeniería Electricista). Used only when
+# the university's catalogue has that name.
 _MISMA_CARRERA = {"Licenciatura en Sistemas": "Licenciatura en Sistemas de Información",
-                  "Contador Público": "Contador Público Nacional"}
+                  "Contador Público": "Contador Público Nacional",
+                  "Ingeniería Eléctrica": "Ingeniería Electricista"}
 
 
 def par_en_catalogo(nombre: str, catalogo: list[str]) -> str | None:
