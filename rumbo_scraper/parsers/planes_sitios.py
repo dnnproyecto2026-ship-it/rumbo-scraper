@@ -6840,6 +6840,58 @@ def plan_lsi_unne(html: str, intermedio: bool = False) -> list[tuple[str, int]]:
     return [] if intermedio else desde_el_primero(materias)
 
 
+_ANIO_UNNE = re.compile(r"(?i)^(primer|segundo|ter?c?er?o?|cuarto|quinto|sexto)\s+a[nñ]o$")
+
+
+def _anio_unne(linea: str) -> int | None:
+    """"PRIMER AÑO" ... "SEXTO AÑO", also UNNE Química's "TECERO AÑO"."""
+    m = _ANIO_UNNE.match(linea.strip())
+    if not m:
+        return None
+    clave = m.group(1).lower()
+    return 3 if clave.startswith("te") else _ORDINALES[clave]
+
+
+def plan_vet_unne(html: str) -> list[tuple[str, int]]:
+    """UNNE Veterinarias' plan page: under each year ("Primer Año") each
+    subject's name, then "Docentes:" and its teachers. A subject is the line
+    just before a "Docentes:"."""
+    lineas = [clean_text(l) for l in BeautifulSoup(html or "", "html.parser").get_text("\n", strip=True).split("\n")]
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for i, linea in enumerate(lineas):
+        if _anio_unne(linea):
+            anio = _anio_unne(linea)
+            continue
+        if anio and i + 1 < len(lineas) and re.fullmatch(r"(?i)docentes?:?", lineas[i + 1]):
+            _agregar(materias, linea, anio)
+    return desde_el_primero(materias)
+
+
+def plan_lineas_unne(html: str) -> list[tuple[str, int]]:
+    """UNNE Exactas' and Agrarias' plan pages: under each year ("PRIMER AÑO")
+    its terms' headings ("PRIMER CUATRIMESTRE", "1er. CUATRIMESTRE",
+    "ANUALES": not subjects, the year goes on) and a line per subject, maybe
+    bulleted. "(Bimestral)", alone or after a name, is how it is taught. The
+    plan ends at its "Otros requisitos" or "Equipo"."""
+    lineas = [clean_text(l) for l in BeautifulSoup(html or "", "html.parser").get_text("\n", strip=True).split("\n")]
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for linea in lineas:
+        if _anio_unne(linea):
+            anio = _anio_unne(linea)
+            continue
+        if not anio:
+            continue
+        if re.match(r"(?i)otros requisitos|equipo\b|secretar[ií]a", linea):
+            break
+        linea = re.sub(r"(?i)\s*\(bimestral\)\s*$", "", linea.lstrip("•· ").strip())
+        if not linea or re.fullmatch(r"(?i)(?:primer|segundo|\d\s*(?:er|do)\.?)\s+cuatrimestre|anuales", linea):
+            continue
+        _agregar(materias, linea, anio)
+    return desde_el_primero(materias)
+
+
 def plan_fhu_unse(html: str) -> list[tuple[str, int]]:
     """The UNSE Humanidades' "Asignaturas" page of each career: the subjects
     under their years ("1º AÑO", "PRIMER AÑO"), maybe numbered in order

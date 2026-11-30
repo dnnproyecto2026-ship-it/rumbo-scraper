@@ -6853,5 +6853,13 @@
   "motivo": "La página de asignaturas pega nombres entre sí (\"Finanzas PúblicasIngl\") y parte otros (\"Tributos Locales y Procedimientos\" / \"Provincial\").",
   "documentos": [],
   "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNNE",
+  "carrera": "Tecnicatura Universitaria en Mecanización Agraria",
+  "carrera_id": null,
+  "motivo": "Un seminario anual tiene un nombre que es una lista de cultivos (\"Mecanización de cultivos extensivos (arroz, soja, trigo, maíz. Girasol) y forrajeras (...)\") que el lector no toma como nombre: el plan quedaría incompleto.",
+  "documentos": [],
+  "revisado": "2026-11-30"
  }
 ]

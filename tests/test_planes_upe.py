@@ -1032,3 +1032,18 @@ class PlanLsiUnneTests(unittest.TestCase):
 <tr><td>3</td><td>Redes de Datos</td><td>Cuatrimestral</td></tr></table>"""
         self.assertEqual(plan_lsi_unne(html), [("Álgebra", 1), ("Programación Avanzada", 2), ("Redes de Datos", 3)])
         self.assertEqual(plan_lsi_unne(html, True), [("Álgebra", 1), ("Programación Avanzada", 2)])
+
+    def test_vet_unne_materia_antes_de_docentes(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_vet_unne
+
+        html = "<p>Primer Año</p><p>Bioestadística</p><p>Docentes:</p><p>SANCHEZ, SEBASTIAN - PROFESOR ADJUNTO</p>" \
+               "<p>Segundo Año</p><p>Genética</p><p>Docentes:</p><p>X, Y</p>"
+        self.assertEqual(plan_vet_unne(html), [("Bioestadística", 1), ("Genética", 2)])
+
+    def test_lineas_unne_con_errata_y_bimestral(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_lineas_unne
+
+        html = "<p>PRIMER AÑO</p><p>PRIMER CUATRIMESTRE</p><p>Química General</p><p>SEGUNDO AÑO</p>" \
+               "<p>• Química Física II</p><p>(Bimestral)</p><p>TECERO AÑO</p><p>ANUALES</p>" \
+               "<p>Modelado Molecular  (Bimestral)</p><p>Otros requisitos</p><p>Inglés</p>"
+        self.assertEqual(plan_lineas_unne(html), [("Química General", 1), ("Química Física II", 2), ("Modelado Molecular", 3)])
