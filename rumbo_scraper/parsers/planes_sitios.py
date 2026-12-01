@@ -10171,6 +10171,52 @@ _TITULO_DE_ANIO = re.compile(r"(?i)^\s*(primer|segundo|tercer|cuarto|quinto)\s+a
 _NO_ES_FILA_DE_UNIDAD = re.compile(r"(?i)^(campo\b|unidad(es)?\s+curricular|total\b|hs\b|horas\b|carga\b|formato\b)")
 
 
+def _plan_niveles_en_bloques(filas: list[list[str | None]]) -> list[tuple[str, int]]:
+    """Rows of a table of levels (UNLP Arquitectura's Plan VI/24): blocks parted
+    by a row with no label, code or name, each a level, whose label ("Nivel III") may stand in any of
+    its rows; a row is a subject when it has a code. A block after the last
+    labelled one is the following level (the plan's last semester, "cinco años y
+    un semestre")."""
+    romanos = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6, "VII": 7}
+    bloques: list[list[list[str]]] = [[]]
+    for fila in filas:
+        celdas = [clean_text((c or "").replace("\n", " ")) for c in fila]
+        # (The row that parts them may carry the level's hours, "728".)
+        if not any(celdas[:3]):
+            bloques.append([])
+        else:
+            bloques[-1].append(celdas)
+    materias: list[tuple[str, int]] = []
+    nivel = None
+    for bloque in bloques:
+        rotulos = {romanos[m.group(1)] for celdas in bloque for c in celdas[:1]
+                   for m in [re.search(r"\bNivel\s+([IVX]+)\b", c)] if m and m.group(1) in romanos}
+        filas_con_codigo = [celdas for celdas in bloque if len(celdas) > 2 and re.fullmatch(r"\d{3}", celdas[1])]
+        if not filas_con_codigo:
+            continue
+        if len(rotulos) > 1:
+            return []
+        nivel = rotulos.pop() if rotulos else (nivel + 1 if nivel else None)
+        if nivel is None:
+            return []
+        for celdas in filas_con_codigo:
+            _agregar(materias, celdas[2], nivel)
+    return materias
+
+
+def plan_fau_unlp(ruta: str) -> list[tuple[str, int]]:
+    """UNLP Arquitectura's plan (PDF): the table of its subjects by level."""
+    import pdfplumber
+
+    filas: list[list[str | None]] = []
+    with pdfplumber.open(ruta) as pdf:
+        for pagina in pdf.pages:
+            for tabla in pagina.extract_tables({"text_x_tolerance": 1}):
+                if any(re.fullmatch(r"\d{3}", (c or "").strip()) for fila in tabla for c in fila[1:2]):
+                    filas += tabla + [[]]
+    return _plan_niveles_en_bloques(filas)
+
+
 def plan_tablas_pdf_con_titulo(ruta: str) -> list[tuple[str, int]]:
     """A design with the year as a heading ("PRIMER AÑO", above its table or as one of its rows) and a column of its
     units, which goes on in the next page's table (Santa Fe's resolution 2090/15). It ends where the years start

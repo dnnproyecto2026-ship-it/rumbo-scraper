@@ -1221,3 +1221,19 @@ class PlanFahceAniosTests(unittest.TestCase):
 
         html = "<main><p>1º AÑO</p><p>Sociología General</p><p>2º AÑO</p><p>TALLER I (un</p><p>anual- o dos</p></main>"
         self.assertEqual(_plan_fahce_anios(html), [])
+
+
+class PlanNivelesEnBloquesTests(unittest.TestCase):
+    def test_rotulo_en_cualquier_fila_y_el_ultimo_bloque_es_el_nivel_siguiente(self):
+        from rumbo_scraper.parsers.planes_sitios import _plan_niveles_en_bloques
+
+        filas = [["", "Cód.", "Asignatura"], ["Ciclo Inicial", "611", "Arquitectura I"], ["Nivel I", "612", "Teoría I"],
+                 ["", "", "", "728"], ["Nivel II", "621", "Arquitectura II"], ["", "", ""],
+                 [None, "664", "Trabajo Final de Carrera"]]
+        self.assertEqual(_plan_niveles_en_bloques(filas),
+                         [("Arquitectura I", 1), ("Teoría I", 1), ("Arquitectura II", 2), ("Trabajo Final de Carrera", 3)])
+
+    def test_dos_rotulos_en_un_bloque_no_se_leen(self):
+        from rumbo_scraper.parsers.planes_sitios import _plan_niveles_en_bloques
+
+        self.assertEqual(_plan_niveles_en_bloques([["Nivel I", "611", "Arquitectura I"], ["Nivel II", "621", "Arquitectura II"]]), [])
