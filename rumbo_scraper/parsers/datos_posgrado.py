@@ -192,6 +192,18 @@ _DURACION_EN_FRASE = (
     re.compile(r"(?i)\b(?:se\s+cursa|se\s+desarrolla|se\s+dicta|se\s+extiende|se\s+realiza)\s+(?:en|a\s+lo\s+largo\s+de|durante)\s+"
                + _CANTIDAD + r"\s*(?:\([^)]{1,15}\)\s*)?" + _UNIDAD + r"\b"),
 )
+# Where a page says how long it lasts without the word "duración": in brackets beside the hours ("(2 AÑOS 900 hs)",
+# "(1 AÑO – 400 horas)"), in months in brackets ("(30 meses)"), or as the terms the programme is organised in ("organizada en
+# tres cuatrimestres", "distribuidas en dos semestres"). Each is about the programme itself, so they are read before the
+# filter that turns away what the page says of other degrees.
+_DURACION_SIN_LA_PALABRA = (
+    re.compile(r"(?i)\(\s*" + _CANTIDAD + r"\s*(a[ñn]os?)\s*[–\-,.]?\s*\d{2,4}\s*(?:hs|horas)\b[^)]*\)"),
+    re.compile(r"(?i)\(\s*" + _CANTIDAD + r"\s*(meses)\s*\)"),
+    re.compile(r"(?i)\b(?:organizad[ao]s?|distribuid[ao]s?|estructurad[ao]s?|se\s+organiza|se\s+estructura|consta\s+de[^.;]{0,60})"
+               r"\s+en\s+" + _CANTIDAD + r"\s*(cuatrimestres|semestres)\b"),
+    re.compile(r"(?i)^\s*" + _CANTIDAD + r"\s*(cuatrimestres|semestres)\s*\.?\s*$"),
+    re.compile(r"(?i)\b(?:durante|en|por|de)\s+" + _CANTIDAD + r"\s*(a[ñn]os?)\s+acad[eé]micos\b"),
+)
 # What the degree the applicant already holds lasts is not the programme's:
 # "título de grado universitario de 4 años de duración".
 _OTRA_DURACION = re.compile(r"(?i)t[íi]tulo|grado|requisit|admisi|ingres|aspirante|postula|egresad|"
@@ -223,11 +235,24 @@ def _maximo_de_meses(programa: str) -> int:
     return 48
 
 
+def _duracion_con_palabras(valor: str | None) -> int | None:
+    """A label's value that writes its number in words ("cuatro cuatrimestres", "dos años"), when it gives one value."""
+    halladas = {_meses(m.group(1), m.group(2)) for m in re.finditer(r"(?i)\b" + _CANTIDAD + r"\s*" + _UNIDAD + r"\b", valor or "")}
+    halladas.discard(None)
+    return halladas.pop() if len(halladas) == 1 else None
+
+
 def duracion_mencionada(lineas: list[str], programa: str) -> int | None:
     """The months a sentence gives the programme ("tiene una duración de dos
     años", "cuatro cuatrimestres de duración", "se cursa en 18 meses"), when
     the page gives one value only and not about another degree."""
     halladas = set()
+    for linea in lineas:
+        for patron in _DURACION_SIN_LA_PALABRA:
+            for match in patron.finditer(linea):
+                meses = _meses(match.group(1), match.group(2))
+                if meses and minimo_de_meses(programa) <= meses <= _maximo_de_meses(programa):
+                    halladas.add(meses)
     for i, linea in enumerate(lineas):
         # A requirement broken over two lines: "título de grado de" and, on
         # the next, "cuatro (4) años de duración como mínimo".
@@ -252,6 +277,8 @@ def datos_de_posgrado(html: str, programa: str) -> dict[str, object]:
     meses = _primero(lineas, _ROTULO_DE_DURACION, generico.duracion_meses)
     if not meses or not minimo_de_meses(programa) <= meses <= 72:
         meses = duracion_mencionada(lineas, programa)
+    if not meses or not minimo_de_meses(programa) <= meses <= 72:
+        meses = _primero(lineas, _ROTULO_DE_DURACION, _duracion_con_palabras)
     return {
         "titulo_otorgado": titulo_de_posgrado(lineas, programa),
         "duracion_meses": meses if meses and minimo_de_meses(programa) <= meses <= 72 else None,

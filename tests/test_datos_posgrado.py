@@ -128,3 +128,33 @@ class DatosDePosgrado(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class DuracionSinLaPalabra(unittest.TestCase):
+    def test_entre_parentesis_junto_a_las_horas(self):
+        from rumbo_scraper.parsers.datos_posgrado import duracion_mencionada
+
+        self.assertEqual(duracion_mencionada(["Maestría en Prevención", "(2 AÑOS 900 hs)"], "Maestría en Prevención"), 24)
+        self.assertEqual(duracion_mencionada(["(1 AÑO – 400 horas)"], "Especialización en Gestión"), 12)
+
+    def test_en_cuatrimestres_o_semestres_de_la_organizacion(self):
+        from rumbo_scraper.parsers.datos_posgrado import duracion_mencionada
+
+        self.assertEqual(duracion_mencionada(["La carrera está organizada en tres cuatrimestres"], "Especialización en Salud"), 18)
+        self.assertEqual(duracion_mencionada(["4 Cuatrimestres"], "Especialización en Políticas Públicas"), 24)
+        self.assertEqual(duracion_mencionada(["consta de 8 asignaturas distribuidas en 3 cuatrimestres y un trabajo"],
+                                             "Diplomatura en Ajedrez"), 18)
+
+    def test_lo_que_pide_o_cuenta_de_otro_titulo_no_es_la_duracion(self):
+        from rumbo_scraper.parsers.datos_posgrado import duracion_mencionada
+
+        for linea in ("Mayores de 25 años", "Título de grado universitario de un cursado de 4 años o más",
+                      "La UP es #1 en América Latina entre las universidades menores a 50 años",
+                      "Plazo de presentación del Trabajo Final: un año"):
+            self.assertIsNone(duracion_mencionada([linea], "Maestría en Algo"), linea)
+
+    def test_la_etiqueta_con_el_numero_en_palabras(self):
+        from rumbo_scraper.parsers.datos_posgrado import datos_de_posgrado
+
+        html = "<html><body><h1>Maestría en Crítica y Difusión de las Artes</h1><p>Duración de cursada: cuatro cuatrimestres</p></body></html>"
+        self.assertEqual(datos_de_posgrado(html, "Maestría en Crítica y Difusión de las Artes")["duracion_meses"], 24)
