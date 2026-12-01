@@ -458,6 +458,8 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
                                    functools.partial(planes_sitios.plan_cordoba, "BIOLOGÍA")),
         _SECUNDARIA + "Química": (_CBA + "DCurricular_Biol_Fis_Quim_2015.pdf",
                                   functools.partial(planes_sitios.plan_cordoba, "QUÍMICA")),
+        _SECUNDARIA + "Física": (_CBA + "DCurricular_Biol_Fis_Quim_2015.pdf",
+                                 functools.partial(planes_sitios.plan_cordoba, "FÍSICA")),
         _SECUNDARIA + "Historia": (_CBA + "2018-PROFESORADO_DE_EDUCACION_SECUNDARIA_EN__HISTORIA.pdf",
                                    functools.partial(planes_sitios.plan_cordoba, "HISTORIA")),
         _SECUNDARIA + "Geografía": (_CBA + "2018-PROFESORADO_DE_EDUCACION_SECUNDARIA_EN_GEOGRAFIA.pdf",

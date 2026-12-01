@@ -1790,3 +1790,30 @@ class PlanUdePorCuatrimestre(unittest.TestCase):
         self.assertEqual(p.plan_ude(texto), [
             ("Pedagogía", 1), ("Planeamiento Integral de la Educación", 1),
             ("Didáctica", 1), ("Didáctica de Nivel Superior", 1), ("Evaluación Educativa", 2)])
+
+
+class PlanCordobaFilas(unittest.TestCase):
+    def test_la_linea_sobre_un_nombre_que_sigue_en_minuscula_es_de_esa_fila(self):
+        from rumbo_scraper.parsers import planes_sitios as p
+
+        texto = "\n".join([
+            "PROFESORADO DE EDUCACIÓN SECUNDARIA EN FÍSICA: 1º AÑO",
+            "CAMPOS DE LA FORMACIÓN                  Cátedra    Cátedra",
+            "                                 CAMPO DE LA FORMACIÓN GENERAL",
+            "Pedagogía                                 4         128              0                4            Asignatura",
+            "                                                                                                     anual",
+            "Problemáticas Socioantropológicas",
+            "en Educación                              3         96               1                4             Seminario",
+            "                                                                                                     anual",
+            "Total: 2 Unidades Curriculares            7         224              1                8"])
+        self.assertEqual(p.plan_cordoba("FÍSICA", texto),
+                         [("Pedagogía", 1), ("Problemáticas Socioantropológicas en Educación", 1)])
+
+    def test_el_encabezado_con_la_errata_de_un_anio_se_lee(self):
+        from rumbo_scraper.parsers import planes_sitios as p
+
+        texto = "\n".join([
+            "PROFESORADO DE EDUCACIÓNSECUNDARIA EN FÍSICA: 1º AÑO",
+            "Pedagogía                                 4         128              0                4            Asignatura",
+            "Total: 1 Unidades Curriculares            4         128              0                4"])
+        self.assertEqual(p.plan_cordoba("FÍSICA", texto), [("Pedagogía", 1)])

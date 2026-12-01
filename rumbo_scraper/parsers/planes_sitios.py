@@ -7577,6 +7577,8 @@ def plan_cordoba(encabezado: str, texto: str) -> list[tuple[str, int]]:
     Curriculares" closing it. Only the years whose heading ``encabezado``
     matches (one document holds Inicial and Primaria), and only when every
     year has as many units as its total says: else nothing."""
+    # (The document's own typo: "EDUCACIÓNSECUNDARIA EN FÍSICA: 4º AÑO" leaves the year without its heading.)
+    texto = re.sub(r"EDUCACI[ÓO]N(?=SECUNDARIA)", r"EDUCACIÓN ", texto)
     materias: list[tuple[str, int]] = []
     anio = 0
     bloque: list[str] = []
@@ -7615,7 +7617,12 @@ def plan_cordoba(encabezado: str, texto: str) -> list[tuple[str, int]]:
             if h:
                 propio = linea[:h.start()].strip()
                 if propio:
-                    if filas:
+                    if filas and sueltas and propio[:1].islower():
+                        # The line over a row whose name goes on in lower case is this row's own first line
+                        # ("Problemáticas Socioantropológicas" / "en Educación  3  96"), not the row above's.
+                        filas[-1] += sueltas[:-1]
+                        propio = " ".join(sueltas[-1:] + [propio])
+                    elif filas:
                         filas[-1] += sueltas
                     else:
                         propio = " ".join(sueltas + [propio])
