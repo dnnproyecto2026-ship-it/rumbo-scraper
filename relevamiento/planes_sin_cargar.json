@@ -5912,26 +5912,6 @@
  },
  {
   "universidad": "UNER",
-  "carrera": "Tecnicatura Universitaria en Desarrollo Web",
-  "carrera_id": null,
-  "motivo": "El plan publicado (Res. CS 315/24) es de modalidad a distancia y Rumbo publica la oferta como presencial: no se carga hasta aclarar la modalidad.",
-  "documentos": [
-   "https://www.fcad.uner.edu.ar/wp-content/uploads/2024/11/RESOLUCION-C.S.-315_24-Tecnicatura-Universitaria-en-Desarrollo-Web-.pdf"
-  ],
-  "revisado": "2026-11-29"
- },
- {
-  "universidad": "UNER",
-  "carrera": "Tecnicatura Universitaria en Organización de Empresas Agropecuarias",
-  "carrera_id": null,
-  "motivo": "El plan legible (Res. CS 031/25) es el de modalidad a distancia; el presencial (Res. 362/14) está escaneado. Rumbo publica la oferta como presencial.",
-  "documentos": [
-   "https://digesto.uner.edu.ar/documento.view.php?cod=169371"
-  ],
-  "revisado": "2026-11-29"
- },
- {
-  "universidad": "UNER",
   "carrera": "Tecnicatura Universitaria en Química",
   "carrera_id": null,
   "motivo": "El sitio de la facultad no responde (sin conexión, no es un bloqueo a bots): Facultad de Bioquimica (fb.uner.edu.ar): connection failed at TCP level (network unreachable to 200.61.249.68 from this host, also in browser pane); not an HTTP block, retry from another network",
@@ -6225,26 +6205,6 @@
   "motivo": "La página sólo trae 1º a 3º año; el plan completo es un PDF escaneado de 39 páginas.",
   "documentos": [
    "https://escuelasalud.unju.edu.ar/oferta-academica/medicina/"
-  ],
-  "revisado": "2026-11-29"
- },
- {
-  "universidad": "UNJu",
-  "carrera": "Profesorado de Filosofía",
-  "carrera_id": null,
-  "motivo": "Profesorado y Licenciatura comparten una sola lista en la página; cargada sólo para la Licenciatura (un plan idéntico en dos carreras se descarta al exportar).",
-  "documentos": [
-   "https://www.fhycs.unju.edu.ar/ingreso/carreras/ProfLicFilosofia.html"
-  ],
-  "revisado": "2026-11-29"
- },
- {
-  "universidad": "UNJu",
-  "carrera": "Profesorado en Letras",
-  "carrera_id": null,
-  "motivo": "La página sólo publica la lista de la Licenciatura en Letras.",
-  "documentos": [
-   "https://www.fhycs.unju.edu.ar/ingreso/carreras/LicLetras.html"
   ],
   "revisado": "2026-11-29"
  },
@@ -7995,16 +7955,6 @@
   "motivo": "Ciclo de complementación de doce meses con una lista corrida de materias, sin años ni semestres.",
   "documentos": [
    "https://www.umaza.edu.ar/landings/educacionfisicaadistancia/inicio"
-  ],
-  "revisado": "2026-11-30"
- },
- {
-  "universidad": "UDC",
-  "carrera": "Tecnicatura Universitaria en Acompañamiento Terapéutico",
-  "carrera_id": null,
-  "motivo": "El plan es a distancia con espacios presenciales (al menos 75% a distancia) y Rumbo publica la oferta como presencial: no se carga hasta aclarar la modalidad.",
-  "documentos": [
-   "https://udc.edu.ar/carreras/acompanamiento-terapeutico/"
   ],
   "revisado": "2026-11-30"
  },
