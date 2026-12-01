@@ -38,7 +38,11 @@ def _palabras(nombre: str) -> tuple[frozenset[str], frozenset[str]]:
 # the university's catalogue has that name.
 _MISMA_CARRERA = {"Licenciatura en Sistemas": "Licenciatura en Sistemas de Información",
                   "Contador Público": "Contador Público Nacional",
-                  "Ingeniería Eléctrica": "Ingeniería Electricista"}
+                  "Ingeniería Eléctrica": "Ingeniería Electricista",
+                  # Tertiary institutes, where the catalogue kept what each site wrote: "Agrícolo" for "Agrícola", and the
+                  # older name of the same technical career in Buenos Aires (Res. 1221/15).
+                  "Tecnicatura Superior en Producción Agrícola Ganadera": "Tecnicatura Superior en Producción Agrícolo Ganadera",
+                  "Tecnicatura Superior en Acompañamiento Terapéutico": "Tecnicatura Superior en Acompañante Terapéutico"}
 
 
 def par_en_catalogo(nombre: str, catalogo: list[str]) -> str | None:

@@ -44,3 +44,16 @@ class MismaCarreraTests(unittest.TestCase):
         # (Only when the catalogue has that name; its own exact name first.)
         self.assertIsNone(par_en_catalogo("Contador Público", ["Licenciatura en Economía"]))
         self.assertEqual(par_en_catalogo("Contador Público", ["Contador Público", "Contador Público Nacional"]), "Contador Público")
+
+
+class ErratasDeLosTerciarios(unittest.TestCase):
+    def test_la_erreta_y_el_nombre_viejo_son_la_misma_carrera(self):
+        from rumbo_scraper.database.par_de_carrera import par_en_catalogo
+
+        self.assertEqual(par_en_catalogo("Tecnicatura Superior en Producción Agrícola Ganadera",
+                                         ["Tecnicatura Superior en Producción Agrícolo Ganadera", "Tecnicatura Superior en Turismo"]),
+                         "Tecnicatura Superior en Producción Agrícolo Ganadera")
+        self.assertEqual(par_en_catalogo("Tecnicatura Superior en Acompañamiento Terapéutico",
+                                         ["Tecnicatura Superior en Acompañante Terapéutico"]),
+                         "Tecnicatura Superior en Acompañante Terapéutico")
+        self.assertIsNone(par_en_catalogo("Tecnicatura Superior en Acompañamiento Terapéutico", ["Tecnicatura Superior en Turismo"]))
