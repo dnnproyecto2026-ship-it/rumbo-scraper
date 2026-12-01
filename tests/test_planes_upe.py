@@ -1237,3 +1237,33 @@ class PlanNivelesEnBloquesTests(unittest.TestCase):
         from rumbo_scraper.parsers.planes_sitios import _plan_niveles_en_bloques
 
         self.assertEqual(_plan_niveles_en_bloques([["Nivel I", "611", "Arquitectura I"], ["Nivel II", "621", "Arquitectura II"]]), [])
+
+
+class PlanExactasUnlpNucleosTests(unittest.TestCase):
+    TEXTO = """
+                                                  PRIMER AÑO
+                                              Primer semestre
+   A0201           Álgebra, Cálculo Numérico y Geometría               -                   8h
+                                   Analítica
+   A0202                      Análisis Matemático I                    -                   8h
+                                                  SEGUNDO AÑO
+   A0207                              Física II                   A0204-A0205              8h
+                                                  TERCER AÑO
+   Q0201                      Química Orgánica II                   A0212                  8h
+                                               CUARTO AÑO
+   Q0304                       Química Ambiental                  A0208-A0213              4h
+                                               QUINTO AÑO
+   Q0309                          Trabajo Final                        -                    13 h
+                                                                                           totales
+                                               NÚCLEO B
+                                               CUARTO AÑO
+   Q0211                        Electroanalítica I                  Q0207                    6h
+   Q0304                       Química Ambiental                  A0208-A0213                4h
+"""
+
+    def test_nombre_partido_horas_y_nucleos(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_exactas_unlp
+
+        self.assertEqual(plan_exactas_unlp(self.TEXTO), [
+            ("Álgebra, Cálculo Numérico y Geometría Analítica", 1), ("Análisis Matemático I", 1),
+            ("Física II", 2), ("Química Orgánica II", 3), ("Química Ambiental", 4), ("Trabajo Final", 5), ("Electroanalítica I", 4)])

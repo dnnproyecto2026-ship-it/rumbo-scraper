@@ -7259,6 +7259,7 @@ def plan_exactas_unlp(texto: str) -> list[tuple[str, int]]:
     materias: list[list] = []
     anio = None
     ultima = None
+    nucleos = False
     vistos: set[str] = set()
     for linea in texto.splitlines():
         e = encabezado.match(linea)
@@ -7269,19 +7270,35 @@ def plan_exactas_unlp(texto: str) -> list[tuple[str, int]]:
             continue
         if re.match(r"(?i)\s*(?:asignaturas optativas|optativas|electivas)\b", linea):
             break
+        # Química's orientations ("NÚCLEO A" to "D") after the common years:
+        # their subjects all, each once (a subject is in the same year in each).
+        if re.fullmatch(r"\s*N[ÚU]CLEO\s+[A-Z]\s*", linea):
+            nucleos, ultima = True, None
+            continue
         m = fila.match(linea)
         if m:
             if m.group(1) in vistos:
-                break
+                if not nucleos:
+                    break
+                ultima = None
+                continue
             vistos.add(m.group(1))
             ultima = [m.group(2).strip(), anio]
             materias.append(ultima)
+            inicio_del_nombre = m.start(2)
+            fin_del_nombre = m.start(2) + len(m.group(2).strip())
             continue
         cuerpo = re.split(r"\s{3,}", linea.strip())[0] if linea.strip() else ""
-        if ultima and cuerpo and re.fullmatch(r"[a-záéíóúñA-ZÁÉÍÓÚÑ][\w ,.()/-]*", cuerpo) \
+        sangria = len(linea) - len(linea.lstrip())
+        # (A line at the hours' column, "totales" under "320 h", is not the name's;
+        # one alone under the name, "Analítica" under "Álgebra, Cálculo Numérico y
+        # Geometría", ends it.)
+        if ultima and cuerpo and sangria < fin_del_nombre and re.fullmatch(r"[a-záéíóúñA-ZÁÉÍÓÚÑ][\w ,.()/-]*", cuerpo) \
+                and not re.match(r"[A-Z]{1,2}\d{3,4}\b", cuerpo) \
                 and not re.match(r"(?i)(?:primer|segundo)\s+semestre|anual", cuerpo) \
                 and not re.search(r"(?i)facultad|universidad", cuerpo) \
-                and (_CONECTOR_FINAL.search(ultima[0]) or cuerpo[:1].islower()):
+                and (_CONECTOR_FINAL.search(ultima[0]) or cuerpo[:1].islower()
+                     or (cuerpo == linea.strip() and sangria >= inicio_del_nombre)):
             ultima[0] = f"{ultima[0]} {cuerpo}"
         elif cuerpo:
             ultima = None
