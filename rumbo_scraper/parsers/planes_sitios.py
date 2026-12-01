@@ -3398,10 +3398,43 @@ def plan_fba_unlp(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(_plan_fba_unlp(html))
 
 
+def _plan_fahce_anios(html: str) -> list[tuple[str, int]]:
+    """A Humanidades career page listing its subjects under year headings
+    ("1º AÑO"), one per line. The lists "to choose from" after the plan (an
+    optativa, the languages' "CAPACITACIONES") end it: they are choices, not
+    the plan's subjects."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    raiz = soup.find("main") or soup.find("article") or soup
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for linea in raiz.get_text("\n", strip=True).split("\n"):
+        linea = clean_text(linea)
+        m = re.fullmatch(r"(?i)([1-6])\s*[º°]\s*a[nñ]o", linea)
+        if m:
+            anio = int(m.group(1))
+            continue
+        if anio is None:
+            continue
+        if re.search(r"(?i)a elegir entre|capacitaci[oó]n(?:es)? en idiomas|^archivos$", linea):
+            break
+        _agregar(materias, linea, anio)
+    # Pieces of a cell's note ("TALLER I (un", "anual- o dos"), a term's heading or a cut "Una" read as subjects
+    # (Sociología's, Bibliotecología's pages): the lines are not one subject each there.
+    if any(nombre[:1].islower() or nombre.count("(") != nombre.count(")") or re.match(r"(?i)(\d\w*\s+cuatrimestre|una)\b", nombre)
+           for nombre, _ in materias):
+        return []
+    return desde_el_primero(materias)
+
+
 def plan_fahce_unlp(html: str) -> list[tuple[str, int]]:
     """UNLP's Humanidades: as Bellas Artes, but a row "Una MATERIA OPTATIVA A
     a elegir entre" lists its options inside the cell; one of them is taken,
     not all, so the options go with it."""
+    # A page that gives its years ("1º AÑO" ... "5º AÑO": the Ciencias Exactas
+    # y Naturales department's profesorados) is read by them.
+    anios = _plan_fahce_anios(html)
+    if anios:
+        return anios
     # The list of its chairs, where the page has one, reads cleaner than its
     # tables (Sociología's: "TALLER I (un", "anual- o dos"), though it has no
     # years.

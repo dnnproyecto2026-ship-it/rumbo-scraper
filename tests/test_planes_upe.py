@@ -1205,3 +1205,18 @@ class PlanNumeradosUnajTests(unittest.TestCase):
         self.assertEqual(plan_letras_bajo_anios(texto), [
             ("Biología", 1), ("Salud Pública", 1), ("Enfermería en Cuidados Críticos I", 2)])
 
+
+
+class PlanFahceAniosTests(unittest.TestCase):
+    def test_anios_y_corte_en_las_opciones(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_fahce_unlp
+
+        html = "<main><p>1º AÑO</p><p>ANÁLISIS MATEMÁTICO I</p><p>2º AÑO</p><p>FÍSICA GENERAL I</p>" \
+               "<p>Una OPTATIVA I a elegir entre</p><p>INVESTIGACIÓN EDUCATIVA II</p></main>"
+        self.assertEqual(plan_fahce_unlp(html), [("Análisis Matemático I", 1), ("Física General I", 2)])
+
+    def test_pedazos_de_celda_no_se_leen_por_anio(self):
+        from rumbo_scraper.parsers.planes_sitios import _plan_fahce_anios
+
+        html = "<main><p>1º AÑO</p><p>Sociología General</p><p>2º AÑO</p><p>TALLER I (un</p><p>anual- o dos</p></main>"
+        self.assertEqual(_plan_fahce_anios(html), [])
