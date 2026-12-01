@@ -23,9 +23,9 @@ import argparse
 import hashlib
 import json
 import re
+import threading
 import time
 from collections import Counter, defaultdict
-import threading
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
@@ -232,7 +232,34 @@ def _sin_encabezados(texto: str) -> str:
                     if l.strip() and forma(l) not in repetidas)
 
 
+# A scanned document takes minutes to read by OCR, and a province's design is the source of dozens of careers: each
+# document is read once, and a scanned one is kept on disk for the next run.
+_LEIDOS: dict[str, str] = {}
+_CANDADOS: dict[str, threading.Lock] = {}
+_CANDADO = threading.Lock()
+LECTURAS_POR_OCR = Path("data/ocr_cache")
+
+
 def _texto_del_pdf(contenido: bytes) -> str:
+    clave = hashlib.md5(contenido).hexdigest()
+    with _CANDADO:
+        candado = _CANDADOS.setdefault(clave, threading.Lock())
+    with candado:
+        if clave not in _LEIDOS:
+            guardado = LECTURAS_POR_OCR / f"{clave}.txt"
+            if guardado.exists():
+                _LEIDOS[clave] = guardado.read_text()
+            else:
+                texto, escaneado = _leer_pdf(contenido)
+                if escaneado:
+                    LECTURAS_POR_OCR.mkdir(parents=True, exist_ok=True)
+                    guardado.write_text(texto)
+                _LEIDOS[clave] = texto
+        return _LEIDOS[clave]
+
+
+def _leer_pdf(contenido: bytes) -> tuple[str, bool]:
+    """(the document's text, whether it had to be read by OCR)."""
     import io
 
     import pdfplumber
@@ -284,9 +311,10 @@ def _texto_del_pdf(contenido: bytes) -> str:
     except Exception:
         pass
     texto = " ".join(partes)
+    escaneado = len(re.findall(r"[A-Za-z]", texto)) < 200
     # A scanned plan (Edición's at the UBA: thirteen page pictures, no
     # text): its pages, read by OCR.
-    if len(re.findall(r"[A-Za-z]", texto)) < 200:
+    if escaneado:
         from rumbo_scraper.parsers.ocr import texto as texto_escaneado
 
         with tempfile.TemporaryDirectory() as carpeta:
@@ -301,7 +329,7 @@ def _texto_del_pdf(contenido: bytes) -> str:
                            capture_output=True, timeout=300)
             for imagen in sorted(Path(carpeta).glob("p-*.png")):
                 texto += " " + texto_de_imagen(imagen.read_bytes())
-    return texto
+    return texto, escaneado
 
 
 def _dominios(url: str) -> tuple[str, ...]:
