@@ -141,6 +141,19 @@ class SinPlanesRepartidos(unittest.TestCase):
         quedan = {m["carrera_o_programa"] for m in sin_planes_repartidos(materias)}
         self.assertEqual(quedan, {"Maestría en X Bs As", "Maestría en X Rosario"})
 
+    def test_profesorado_y_licenciatura_de_una_disciplina_comparten_la_lista(self):
+        from rumbo_scraper.database.exportar_catalogo import sin_planes_repartidos
+
+        materias = [{"carrera_o_programa": c, "nombre_materia": f"M{i}", "anio_cursada": 1}
+                    for c in ("Licenciatura en Filosofía", "Profesorado de Filosofía", "Profesorado de Historia")
+                    for i in range(12)]
+        quedan = {m["carrera_o_programa"] for m in sin_planes_repartidos(materias)}
+        # (Filosofía's two degrees keep it; Historia's Profesorado with Filosofía's list is another career's plan.)
+        self.assertEqual(quedan, set())
+        materias = [m for m in materias if m["carrera_o_programa"] != "Profesorado de Historia"]
+        quedan = {m["carrera_o_programa"] for m in sin_planes_repartidos(materias)}
+        self.assertEqual(quedan, {"Licenciatura en Filosofía", "Profesorado de Filosofía"})
+
 
 if __name__ == "__main__":
     unittest.main()

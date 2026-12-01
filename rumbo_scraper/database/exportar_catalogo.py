@@ -452,6 +452,17 @@ def sin_planes_amontonados(materias: list[dict[str, Any]]) -> list[dict[str, Any
     return [m for m in materias if m["carrera_o_programa"] not in amontonados]
 
 
+def _profesorado_y_licenciatura(a: str, b: str) -> bool:
+    """The Profesorado and the Licenciatura of one discipline ("Profesorado de
+    Filosofía", "Licenciatura en Filosofía"): a faculty may publish a single
+    page and a single list for both (UNJu Humanidades'), and they share it
+    rightly."""
+    from rumbo_scraper.database.par_de_carrera import _palabras
+
+    (propias_a, titulo_a), (propias_b, titulo_b) = _palabras(a), _palabras(b)
+    return bool(propias_a) and propias_a == propias_b and {*titulo_a, *titulo_b} == {"profesorado", "licenciatura"}
+
+
 def sin_planes_repartidos(materias: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """The subjects, without a plan several different careers share whole:
     one faculty's list handed to each of its careers (the UNLP's Psicología,
@@ -471,6 +482,7 @@ def sin_planes_repartidos(materias: list[dict[str, Any]]) -> list[dict[str, Any]
     for programas in grupos.values():
         if len(programas) > 1 and any(
                 SequenceMatcher(None, comparison_key(a), comparison_key(b)).ratio() < 0.8
+                and not _profesorado_y_licenciatura(a, b)
                 for i, a in enumerate(programas) for b in programas[i + 1:]):
             repartidos |= set(programas)
     return [m for m in materias if m["carrera_o_programa"] not in repartidos]
