@@ -5724,27 +5724,46 @@ def plan_unl(html: str) -> list[tuple[str, int]]:
         lineas += [clean_text(t) for t in hermano.get_text("\n").split("\n")]
     materias: list[list] = []
     anio, ultima = None, None
+    # After a heading or a lone "•" a line without its mark is a subject
+    # (Nutrición's "Segundo cuatrimestre" / "Epidemiología general y nutricional").
+    nombre_suelto = False
     for linea in lineas:
         if not linea:
             continue
         encontrado = anio_de(linea)
         if encontrado and re.fullmatch(r"(?i)\S+\s+a[ñn]o:?|\d\s*[°º]?\s*a[ñn]o:?", linea):
-            anio, ultima = encontrado, None
-        elif linea.startswith(("•", "·")) and anio:
+            anio, ultima, nombre_suelto = encontrado, None, True
+        # A term's or a cycle's heading inside a year ("Primer cuatrimestre", "CICLO SUPERIOR").
+        elif anio and re.fullmatch(r"(?i)(?:primer|segundo)\s+cuatrimestre|ciclo\s+\w+|(?:primer|segundo|tercer)\s+ciclo", linea):
+            ultima, nombre_suelto = None, True
+        elif linea in ("•", "·") and anio:
+            ultima, nombre_suelto = None, True
+        elif (linea.startswith(("•", "·")) or (nombre_suelto and len(linea) < 80 and not linea.endswith(".")
+                                               and not re.match(r"(?i)[+©*]|pod[ée]s|m[áa]s informaci|descarga", linea))) and anio:
             ultima = [clean_text(linea.lstrip("•· ")), anio]
             materias.append(ultima)
+            nombre_suelto = False
         # A line of its own that is neither is the last name's next piece
-        # ("Servicios de Información y Referencia" / "Especializada").
+        # ("Servicios de Información y Referencia" / "Especializada"), also
+        # when it ends the name with a point ("... y Corredor" / "de Comercio.").
         # A note on the career ("*Carrera compartida entre FCA, FCV y FCE.") ends the plan.
-        elif (ultima and len(linea) < 60 and not linea.endswith(".")
-              and not re.match(r"(?i)[+©*]|pod[ée]s|m[áa]s informaci", linea)):
-            ultima[0] = clean_text(f"{ultima[0]} {linea}")
+        elif (ultima and len(linea) < 60
+              and (not linea.endswith(".") or linea[:1].islower() or _CONECTOR_FINAL.search(ultima[0]))
+              and not re.match(r"(?i)[+©*→]|pod[ée]s|m[áa]s informaci|descarga de archivos|al finalizar|consult", linea)
+              and not re.search(r"(?i)\bdeber[áa]n?\b|\bse obtiene\b", linea)):
+            ultima[0] = clean_text(f"{ultima[0]} {linea}").rstrip(".")
         elif materias:
             break
+    for materia in materias:
+        # "Piano I (Anual)", "Ética (segundo cuatrimestre)": when it is taken.
+        materia[0] = re.sub(r"(?i)\s*\((?:anual|cuatrimestral|(?:primer|segundo)\s+cuatrimestre)\)$", "", materia[0])
     vistas: list[tuple[str, int]] = []
     for nombre, anio in materias:
-        # An elective ("Optativa I") is a choice, not a subject.
-        if (nombre, anio) not in vistas and not re.match(r"(?i)optativa|electiva", nombre):
+        # An elective ("Optativa I", "Asignatura Optativa I (4 créditos)", "Seminario
+        # optativo de la Orientación ...") is a choice, not a subject; so is a
+        # language among several ("Idioma extranjero “A” (Alemán, ...").
+        if (nombre, anio) not in vistas and not re.search(r"(?i)\b(?:optativ|electiv)[oa]s?\b", nombre) \
+                and nombre.count("(") == nombre.count(")"):
             vistas.append((nombre, anio))
     return vistas
 

@@ -1267,3 +1267,17 @@ class PlanExactasUnlpNucleosTests(unittest.TestCase):
         self.assertEqual(plan_exactas_unlp(self.TEXTO), [
             ("Álgebra, Cálculo Numérico y Geometría Analítica", 1), ("Análisis Matemático I", 1),
             ("Física II", 2), ("Química Orgánica II", 3), ("Química Ambiental", 4), ("Trabajo Final", 5), ("Electroanalítica I", 4)])
+
+
+class PlanUnlCuatrimestresTests(unittest.TestCase):
+    def test_cuatrimestres_vineta_suelta_y_notas(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_unl
+
+        html = ('<p class="meta-carreras">Plan de estudios</p><div>'
+                "PRIMER AÑO<br>Primer cuatrimestre<br>•Piano I (Anual)<br>•Percepción musical y entrenamiento<br>auditivo I<br>"
+                "SEGUNDO CICLO<br>SEGUNDO AÑO<br>Segundo cuatrimestre<br>Epidemiología general y nutricional<br>•<br>"
+                "Ética (segundo cuatrimestre)<br>•Asignatura Optativa I (4 créditos)*<br>•Estatuto del Martillero Público y Corredor<br>"
+                "de Comercio.<br>•Tesina<br>Los alumnos deberán acreditar un idioma<br>descarga de archivos</div>")
+        self.assertEqual(plan_unl(html), [
+            ("Piano I", 1), ("Percepción musical y entrenamiento auditivo I", 1), ("Epidemiología general y nutricional", 2),
+            ("Ética", 2), ("Estatuto del Martillero Público y Corredor de Comercio", 2), ("Tesina", 2)])
