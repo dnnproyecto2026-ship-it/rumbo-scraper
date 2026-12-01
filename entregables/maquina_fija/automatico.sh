@@ -44,7 +44,7 @@ linea_terciarios() {
   paso "fin"
 }
 linea_pos_datos() {
-  paso "datos de cada posgrado"; $PY -m rumbo_scraper.database.completar_posgrados && $PY -m rumbo_scraper.database.completar_posgrados --apply
+  paso "datos de cada posgrado"; timeout 3300 $PY -m rumbo_scraper.database.completar_posgrados; $PY -m rumbo_scraper.database.completar_posgrados --apply
   paso "fin"
 }
 linea_pos_planes() {

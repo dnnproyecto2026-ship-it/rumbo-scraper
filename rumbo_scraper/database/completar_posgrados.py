@@ -20,7 +20,7 @@ import json
 import re
 import time
 from collections import Counter, defaultdict
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
@@ -42,7 +42,7 @@ _NO_ES_SU_PAGINA = re.compile(r"\?view=article|/tag/|/noticias?/")
 CAMPOS = ("titulo_otorgado", "duracion_meses", "modalidad")
 
 
-def leer(client: Any, solo: set[str] = frozenset()) -> list[dict[str, Any]]:
+def leer(client: Any, solo: set[str] = frozenset(), guardar: Any = None) -> list[dict[str, Any]]:
     from rumbo_scraper.database.supabase import select_all
 
     corto = {u["id"]: u.get("nombre_corto") or "" for u in select_all(
@@ -80,8 +80,14 @@ def leer(client: Any, solo: set[str] = frozenset()) -> list[dict[str, Any]]:
                                      "programa": p["nombre_programa"], "url": p["url_oficial"], **datos})
         return hallados
 
+    # Each site's findings are kept as soon as the site is done: a run the engine's window cuts short keeps what it read.
+    todos: list[dict[str, Any]] = []
     with ThreadPoolExecutor(max_workers=SITIOS_A_LA_VEZ) as pool:
-        return [h for lote in pool.map(un_sitio, por_sitio.values()) for h in lote]
+        for futuro in as_completed([pool.submit(un_sitio, programas) for programas in por_sitio.values()]):
+            todos += futuro.result()
+            if guardar:
+                guardar(todos)
+    return todos
 
 
 MAX_PDFS = 3
@@ -182,8 +188,16 @@ def main() -> None:
     if args.apply:
         print("Escritos:", dict(aplicar(client, json.loads(HALLADOS.read_text()))))
         return
-    hallados = leer(client, set(args.universidades))
-    HALLADOS.write_text(json.dumps(hallados, ensure_ascii=False, indent=1) + "\n")
+    # What earlier runs found stays (the writer only fills empty fields), so a run cut short loses nothing.
+    previos = {h["posgrado_id"]: h for h in (json.loads(HALLADOS.read_text()) if HALLADOS.exists() else [])}
+
+    def guardar(nuevos: list[dict[str, Any]]) -> None:
+        unidos = {**previos, **{h["posgrado_id"]: h for h in nuevos}}
+        HALLADOS.write_text(json.dumps(list(unidos.values()), ensure_ascii=False, indent=1) + "\n")
+
+    hallados = leer(client, set(args.universidades), guardar)
+    guardar(hallados)
+    hallados = json.loads(HALLADOS.read_text())
     cuenta = Counter(c for h in hallados for c in CAMPOS if c in h)
     print(f"Con datos: {len(hallados)} {dict(cuenta)} — vista previa en {HALLADOS}", flush=True)
 
