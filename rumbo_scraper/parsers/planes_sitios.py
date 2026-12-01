@@ -114,6 +114,9 @@ def _agregar(materias: list[tuple[str, int]], nombre: str, anio: int | None) -> 
         nombre = con_tildes(nombre)
     # "Anatomía Ii": the numeral of a subject's part is written in capitals.
     nombre = re.sub(r"(?i)\b(i{1,3}|iv|vi{0,3}|ix|x)\b(?=\s*$|\s*[:(-])", lambda m: m.group(1).upper(), nombre)
+    # Two subjects in one, "MATEMÁTICA III/PROBABILIDADES Y ESTADÍSTICA" (UNLP
+    # Humanidades): "Matemática III/Probabilidades y Estadística".
+    nombre = re.sub(r"(?i)\b(i{1,3}|iv|vi{0,3}|ix|x)/([a-záéíóúñ])", lambda m: f"{m.group(1).upper()}/{m.group(2).upper()}", nombre)
     # And of a part of that part: "ANALISIS MATEMATICO II A" (UdeMM) is
     # "Análisis Matemático II A", not "... Ii a".
     nombre = re.sub(r"(?i)\b(i{1,3}|iv|vi{0,3}|ix|x)\s+([a-d])$", lambda m: f"{m.group(1).upper()} {m.group(2).upper()}", nombre)
@@ -3417,7 +3420,8 @@ def _plan_fahce_anios(html: str) -> list[tuple[str, int]]:
             continue
         if re.search(r"(?i)a elegir entre|capacitaci[oó]n(?:es)? en idiomas|^archivos$", linea):
             break
-        _agregar(materias, linea, anio)
+        # "ANÁLISIS DE DATOS (ex Tratamiento de datos y diseño experimental)": its former name.
+        _agregar(materias, re.sub(r"(?i)\s*\(ex\b[^)]*\)\s*$", "", linea), anio)
     # Pieces of a cell's note ("TALLER I (un", "anual- o dos"), a term's heading or a cut "Una" read as subjects
     # (Sociología's, Bibliotecología's pages): the lines are not one subject each there.
     if any(nombre[:1].islower() or nombre.count("(") != nombre.count(")") or re.match(r"(?i)(\d\w*\s+cuatrimestre|una)\b", nombre)

@@ -1212,8 +1212,9 @@ class PlanFahceAniosTests(unittest.TestCase):
         from rumbo_scraper.parsers.planes_sitios import plan_fahce_unlp
 
         html = "<main><p>1º AÑO</p><p>ANÁLISIS MATEMÁTICO I</p><p>2º AÑO</p><p>FÍSICA GENERAL I</p>" \
-               "<p>Una OPTATIVA I a elegir entre</p><p>INVESTIGACIÓN EDUCATIVA II</p></main>"
-        self.assertEqual(plan_fahce_unlp(html), [("Análisis Matemático I", 1), ("Física General I", 2)])
+               "<p>ANÁLISIS DE DATOS (ex Tratamiento de datos)</p><p>MATEMÁTICA III/PROBABILIDADES Y ESTADÍSTICA</p><p>Una OPTATIVA I a elegir entre</p><p>INVESTIGACIÓN EDUCATIVA II</p></main>"
+        self.assertEqual(plan_fahce_unlp(html), [("Análisis Matemático I", 1), ("Física General I", 2), ("Análisis de Datos", 2),
+                          ("Matemática III/Probabilidades y Estadística", 2)])
 
     def test_pedazos_de_celda_no_se_leen_por_anio(self):
         from rumbo_scraper.parsers.planes_sitios import _plan_fahce_anios
