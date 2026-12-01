@@ -26,7 +26,7 @@ from pathlib import Path
 from rumbo_scraper.normalizers.text import clean_text, comparison_key
 from rumbo_scraper.parsers.planes_sitios import anio_de, desde_el_primero
 
-PAGINAS = 40
+PAGINAS = 60
 PARECIDO = 90       # rapidfuzz ratio a line needs to be taken as a known subject
 FALTANTES = 0.05    # share of name-like lines under a year that may be unknown
 

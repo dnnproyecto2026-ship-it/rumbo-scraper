@@ -66,6 +66,9 @@ def _especial(orientacion: str) -> Any:
 # school map gives it.
 DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
     "Buenos Aires": {
+        "Tecnicatura Superior en Acompañamiento Terapéutico": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Acompa%C3%B1amiento%20Terap%C3%A9utico%20-%20Res.%201221_15%20y%20Anexos.pdf",
+            planes_sitios.plan_modulos_ocr),
         "Profesorado de Educación Secundaria en Inglés": (
             "https://isfd18-bue.infd.edu.ar/sitio/wp-content/uploads/2020/03/Dise\u00f1o-Curricular-Prof-de-Ingles.pdf",
             planes_sitios.plan_formato_ubicacion),

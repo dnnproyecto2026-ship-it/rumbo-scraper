@@ -10188,3 +10188,82 @@ def plan_tablas_pdf_con_titulo(ruta: str) -> list[tuple[str, int]]:
 
 
 plan_tablas_pdf_con_titulo.ruta = True  # type: ignore[attr-defined]
+
+
+_CARGA_DE_MODULO_OCR = re.compile(r"(?i)^carga\s+horaria\s*:")
+_CAMPO_EN_EL_TITULO = re.compile(r"(?i)^campo\s+de\s+(?:la\s+)?formaci[oó]n\s+(?:(general)|de\s+fundamento|"
+                                 r"espec[ií]fica|de\s+la\s+pr[aá]ctica\s+profesionalizante)\s*")
+
+
+def _sin_marcas(nombre: str) -> str:
+    """A name without the loose letter or mark the OCR left at its end ("Vitales o"): not a course's numeral."""
+    return re.sub(r"(?:\s+(?:[^\w\s]+|(?!(?:I|V)\b)[^\W\d_]))+\s*$", "", nombre).strip(" .;:|-'")
+
+
+def modulos_por_carga_horaria(texto: str) -> list[tuple[str, int]]:
+    """A scanned Buenos Aires design (its OCR text): each module's title in capitals right over "Carga horaria:",
+    with the OCR's loose marks between them, and each year opening with its field of general formation. A title is
+    written as the same document writes it elsewhere in small letters ("SALUDO MENTAL" is the "Salud Mental" of its
+    list of correlatives). The first year's "Prácticas Profesionalizantes 1", whose own line the OCR may lose, is
+    taken from the document naming it when the later ones are read."""
+    from rapidfuzz import fuzz, process
+
+    lineas = [linea.strip() for linea in texto.replace("\f", "\n").splitlines()]
+    limpias: dict[str, str] = {}
+    for linea in lineas:
+        sin_vineta = re.sub(r"^[^\wÁÉÍÓÚÑ]+", "", linea).strip(" .;:|")
+        if 5 <= len(sin_vineta) <= 90 and not sin_vineta.isupper() and sin_vineta[:1].isupper():
+            limpias.setdefault(comparison_key(sin_vineta), sin_vineta)
+    frecuencia = Counter(comparison_key(texto).split())
+    materias: list[tuple[str, int]] = []
+    anio = 0
+    for i, linea in enumerate(lineas):
+        if not _CARGA_DE_MODULO_OCR.match(linea):
+            continue
+        titulo: list[str] = []
+        for anterior in reversed(lineas[max(0, i - 8):i]):
+            letras = [c for c in anterior if c.isalpha()]
+            mayusculas = len(letras) > 3 and sum(c.isupper() for c in letras) / len(letras) > 0.7
+            largo = max((len(p) for p in re.findall(r"[^\W\d_]+", anterior)), default=0)
+            if mayusculas and largo >= 4 and not re.match(r"(?i)^(primer|segundo|tercer)", anterior):
+                titulo.insert(0, anterior)
+                continue
+            prosa = len(re.findall(r"[a-záéíóúñ]{3,}", anterior)) >= 3
+            if prosa or (titulo and (not anterior or mayusculas)):
+                break
+        nombre = " ".join(titulo)
+        campo = _CAMPO_EN_EL_TITULO.match(nombre)
+        if not anio or (campo and campo.group(1)):
+            anio += 1
+        nombre = _CAMPO_EN_EL_TITULO.sub("", nombre)
+        nombre = re.sub(r"(?:\s+(?:[^\w\s]+|\b\w{1,2}\b))+\s*$", lambda m: m.group(0) if re.search(r"\b(?:\d|I{1,3}|IV)\b", m.group(0)) else "", nombre).strip(" :|.-'")
+        if len(nombre) < 5:
+            continue
+        practica = re.match(r"(?i)^pr[aá]cticas?\s+profe\s?sionalizantes?\s*(\d)", nombre)
+        if practica:
+            _agregar(materias, f"Prácticas Profesionalizantes {practica.group(1)}", anio)
+            continue
+        variantes = [nombre] + [limpias[c] for c, _, _ in process.extract(
+            comparison_key(nombre), limpias.keys(), scorer=fuzz.ratio, score_cutoff=88, limit=6)]
+        elegida = max((_sin_marcas(v) for v in variantes), key=lambda v: (min(
+            (frecuencia[p] for p in comparison_key(v).split() if len(p) > 2), default=0), v != v.upper()))
+        _agregar(materias, elegida, anio)
+    nombres = {n for n, _ in materias}
+    if ("Prácticas Profesionalizantes 1" not in nombres and "Prácticas Profesionalizantes 2" in nombres
+            and re.search(r"(?i)pr[aá]ctica\w*\s+profesionalizantes?\s*1\b", texto)):
+        primeras = [n for n, (_, a) in enumerate(materias) if a == 1]
+        if primeras:
+            materias.insert(primeras[-1] + 1, ("Prácticas Profesionalizantes 1", 1))
+    return desde_el_primero(materias)
+
+
+def plan_modulos_ocr(ruta: str) -> list[tuple[str, int]]:
+    """``modulos_por_carga_horaria`` over the scanned file, read by OCR."""
+    from pathlib import Path
+
+    from rumbo_scraper.parsers.ocr import texto
+
+    return modulos_por_carga_horaria(texto(Path(ruta), paginas=60))
+
+
+plan_modulos_ocr.ruta = True  # type: ignore[attr-defined]
