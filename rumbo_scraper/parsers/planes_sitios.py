@@ -7502,6 +7502,73 @@ def plan_unlar_ocr(texto: str) -> list[tuple[str, int]]:
     return materias
 
 
+def plan_undec_columnas(ruta: str) -> list[tuple[str, int]]:
+    """The UNdeC's plan sheets (PDF, one graphic per career): a column per year, headed
+    "1er año", "2do año"..., in one or two bands of the page; each subject is a block of lines
+    ending in its term ("... - 1º cuatrimestre", "Anual", or the term alone on the next line).
+    The words are placed by position: a word belongs to the heading whose centre is nearest, in
+    the band of headings above it."""
+    import pdfplumber
+
+    ordinal = {"1er": 1, "2do": 2, "3er": 3, "4to": 4, "5to": 5, "6to": 6}
+    materias: list[tuple[str, int]] = []
+    with pdfplumber.open(ruta) as pdf:
+        for pagina in pdf.pages:
+            palabras = pagina.extract_words(x_tolerance=2, y_tolerance=2)
+            encabezados = []
+            for i, w in enumerate(palabras):
+                if w["text"].lower() in ordinal and i + 1 < len(palabras) and palabras[i + 1]["text"].lower() == "año" \
+                        and abs(palabras[i + 1]["top"] - w["top"]) < 3:
+                    encabezados.append((ordinal[w["text"].lower()], (w["x0"] + palabras[i + 1]["x1"]) / 2, w["top"]))
+            if not encabezados:
+                continue
+            bandas = sorted({round(t / 5) for _, _, t in encabezados})
+            por_columna: dict[tuple[int, int], list[dict]] = {}
+            for w in palabras:
+                if w["text"].lower() in ordinal or w["text"].lower() == "año":
+                    if any(abs(w["top"] - t) < 3 for _, _, t in encabezados):
+                        continue
+                arriba = [(round(t / 5), a, x) for a, x, t in encabezados if t < w["top"] - 1]
+                if not arriba:
+                    continue
+                banda = max(b for b, _, _ in arriba)
+                centro = (w["x0"] + w["x1"]) / 2
+                anio = min(((abs(centro - x), a) for b, a, x in arriba if b == banda), default=(0, None))[1]
+                if anio is None:
+                    continue
+                por_columna.setdefault((banda, anio), []).append(w)
+            for (_, anio), ws in sorted(por_columna.items(), key=lambda kv: (kv[0][0], kv[0][1])):
+                lineas: list[str] = []
+                actual = None
+                for w in sorted(ws, key=lambda w: (round(w["top"] / 3), w["x0"])):
+                    if actual is not None and abs(w["top"] - actual[0]) < 3:
+                        actual[1].append(w["text"])
+                    else:
+                        actual = [w["top"], [w["text"]]]
+                        lineas.append(actual)
+                pendiente: list[str] = []
+                for _, partes in lineas:
+                    linea = " ".join(partes)
+                    m = re.search(r"(?:\s*[-–]\s*)?(?:[12]\s*[º°o]\s*cuatrimestre|anual)\s*$", linea, re.I)
+                    if m:
+                        pendiente.append(linea[: m.start()].strip(" -–"))
+                        nombre = clean_text(" ".join(p for p in pendiente if p)).strip(" -–")
+                        pendiente = []
+                        # ("Optativa I": a place to choose, not a subject.)
+                        if nombre and not re.match(r"(?i)optativa\b", nombre):
+                            materias.append((nombre, anio))
+                    else:
+                        pendiente.append(linea)
+                if pendiente:
+                    return []
+    for k, (nombre, anio) in enumerate(materias):
+        if nombre.isupper():
+            from rumbo_scraper.parsers.guias_nacionales import con_tildes
+
+            materias[k] = (con_tildes(nombre), anio)
+    return materias
+
+
 def plan_letras_bajo_anios(texto: str) -> list[tuple[str, int]]:
     """A plan table like ``plan_numerados_bajo_anios``'s whose rows are lettered
     in order instead of numbered ("A  Biología", "B  Salud Pública", ...,

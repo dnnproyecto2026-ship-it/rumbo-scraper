@@ -1419,3 +1419,31 @@ Génesis y características de las geoformas.
         from rumbo_scraper.parsers.planes_sitios import plan_unlar_ocr
 
         self.assertEqual(plan_unlar_ocr(self.TEXTO.replace("03. Geomorfología", "04. Geomorfología")), [])
+
+
+class PlanUndecColumnasTests(unittest.TestCase):
+    def test_columnas_por_anio_con_el_cuatrimestre_en_otra_linea(self):
+        from unittest import mock
+        from rumbo_scraper.parsers import planes_sitios as p
+
+        def w(texto, x0, top, ancho=60):
+            return {"text": texto, "x0": x0, "x1": x0 + ancho, "top": top}
+
+        palabras = [w("1er", 380, 10), w("año", 450, 10), w("2do", 1110, 10), w("año", 1180, 10),
+                    w("INTRODUCCIÓN", 140, 40, 200), w("A", 350, 40, 20), w("LA", 380, 40, 30), w("BIOLOGÍA", 420, 40, 100), w("-", 530, 40, 10),
+                    w("1º", 560, 46, 20), w("cuatrimestre", 590, 46, 120),
+                    w("MICROBIOLOGÍA", 880, 40, 200), w("AGRÍCOLA", 1090, 40, 100),
+                    w("1º", 880, 70, 20), w("cuatrimestre", 910, 70, 120),
+                    w("OPTATIVA", 880, 100, 100), w("I", 990, 100, 10), w("-", 1010, 100, 10), w("Anual", 1030, 100, 50)]
+
+        class Pagina:
+            def extract_words(self, **kw):
+                return palabras
+
+        class Pdf:
+            pages = [Pagina()]
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+
+        with mock.patch("pdfplumber.open", return_value=Pdf()):
+            self.assertEqual(p.plan_undec_columnas("x.pdf"), [("Introducción a la Biología", 1), ("Microbiología Agrícola", 2)])
