@@ -7791,6 +7791,143 @@ def plan_iugna(texto: str) -> list[tuple[str, int]]:
     return materias
 
 
+_REGIMEN_UADER = re.compile(r"(?i)^(?:cuatrimestral|anual|c[12]|-{2,3})$")
+
+
+def _plan_uader_paginas(paginas: list[dict], filas: int | None = None) -> list[tuple[str, int]]:
+    """The rows of a UADER plan's tables, from each page's words inside them: a heading per
+    year ("PRIMER AÑO", "1º Año"), rows whose term ("Cuatrimestral", "Anual", "C1") stands in
+    its own column, and the name centred on it, in as many lines as it takes: from a cell's
+    first line, its last is as far below the term as the first is above. A page is ``palabras``
+    (its words within the tables, with ``text``, ``x0``, ``top``) and ``titulos`` (year, top).
+    A single cell that does not close, and the plan is not read (a row lost leaves its lines to
+    the next, which then does not close)."""
+    materias: list[tuple[str, int]] = []
+    anio = None
+    omitidas = 0
+    leidas = 0
+    requisitos = False  # past "OTROS REQUISITOS": asked for the degree, of no year
+    for pagina in paginas:
+        palabras = pagina["palabras"]
+        titulos = sorted((top, a) for a, top in pagina["titulos"])
+        anclas = [w for w in palabras if _REGIMEN_UADER.match(w["text"])]
+        if not anclas:
+            if titulos:
+                anio = titulos[-1][1]
+            continue
+        # The terms' column: where most of those words stand.
+        columna = sorted(w["x0"] for w in anclas)[len(anclas) // 2]
+        anclas = sorted((w for w in anclas if abs(w["x0"] - columna) < 40), key=lambda w: w["top"])
+        # (Centred in it: "Cuatrimestral" begins further left than "Anual".)
+        columna = min(w["x0"] for w in anclas)
+        izquierda = [w for w in palabras if w["x0"] < columna - 4]
+        codigos = [w for w in izquierda if re.fullmatch(r"\d{1,3}|\d{6}|\d{5}", w["text"])]
+        codigo_x = min((w["x0"] for w in codigos), default=None)
+        columna_codigo = [w for w in codigos if codigo_x is not None and w["x0"] - codigo_x < 14]
+        con_codigo = len(columna_codigo) >= max(3, len(anclas) // 2)
+        nombres = [w for w in izquierda if not (con_codigo and w["x0"] - codigo_x < 34 and re.fullmatch(r"\d+", w["text"]))]
+        lineas: list[tuple[float, list[dict]]] = []
+        for w in sorted(nombres, key=lambda w: (w["top"], w["x0"])):
+            if lineas and w["top"] - lineas[-1][0] < 3:
+                lineas[-1][1].append(w)
+            else:
+                lineas.append((w["top"], [w]))
+        rotulo = re.compile(r"(?i)^(?:(?:primer|segundo|tercer|cuarto|quinto)\s+a[ñn]o|[1-5]\s*[º°]\s*a[ñn]o|c[óo]d(?:igo)?\.?(?:\s+asignatura)?|asignaturas?|otros\s+requisitos|carrera\b|carga(?:\s+horaria)?|horaria|semanal|total|r[ée]gimen|dedicaci[óo]n|correlat.*|siu)\b")
+        lineas = [(t, li) for t, li in lineas
+                  if not rotulo.match(" ".join(w["text"] for w in sorted(li, key=lambda w: w["x0"])))]
+        k = 0
+        anterior = desde = float("-inf")
+        for ancla in anclas:
+            previos = [a for t, a in titulos if t < ancla["top"]]
+            if previos:
+                anio = previos[-1]
+            # What stands above a year's heading (an introduction, a degree) is not the next row's.
+            nuevos = [t for t, _ in titulos if anterior < t < ancla["top"]]
+            while nuevos and k < len(lineas) and lineas[k][0] < nuevos[-1]:
+                k += 1
+            anterior = ancla["top"]
+            if k >= len(lineas) or lineas[k][0] > ancla["top"] + 3:
+                return []
+            primera = lineas[k][0]
+            fin = 2 * ancla["top"] - primera
+            propias = []
+            while k < len(lineas) and lineas[k][0] <= fin + 3:
+                propias.append(lineas[k])
+                k += 1
+            if abs(propias[-1][0] - fin) > 4.5 or anio is None:
+                return []
+            nombre = clean_text(" ".join(w["text"] for _, li in propias for w in sorted(li, key=lambda w: w["x0"])))
+            leidas += 1
+            if any(t for t, _ in titulos if desde < t < primera):
+                requisitos = False
+            if any(desde < t < primera for t in pagina.get("requisitos", [])):
+                requisitos = True
+            desde = ancla["top"]
+            if requisitos:
+                continue
+            antes = len(materias)
+            _agregar(materias, nombre, anio)
+            if len(materias) == antes:
+                # (A place to choose is left out, and a subject the year already has, listed
+                # again among the requirements; anything else dropped spoils the plan.)
+                repetida = any(a == anio and n.casefold() == nombre.casefold() for n, a in materias)
+                if not repetida and not re.search(r"(?i)optativ|electiv", nombre):
+                    return []
+                omitidas += 1
+        # (What is left under the last row: the degree, the requirements' captions.)
+        if k < len(lineas) and lineas[k][0] - anterior < 16:
+            return []
+        if titulos:
+            anio = titulos[-1][1]
+    anios = sorted({a for _, a in materias})
+    # Every row the document's own text shows was read: a table missed would leave fewer.
+    if filas is not None and leidas != filas:
+        return []
+    if not materias or anios != list(range(anios[0], anios[-1] + 1)):
+        return []
+    return materias
+
+
+def plan_uader_tablas(ruta: str) -> list[tuple[str, int]]:
+    """A UADER plan (PDF): the tables headed by "Asignatura", up to what follows them."""
+    import subprocess
+
+    import pdfplumber
+
+    ordinales = {"primer": 1, "segundo": 2, "tercer": 3, "cuarto": 4, "quinto": 5}
+    paginas: list[dict] = []
+    empezo = False
+    with pdfplumber.open(ruta) as pdf:
+        for pagina in pdf.pages:
+            tablas = [t for t in pagina.find_tables()
+                      if empezo or sum(1 for fila in t.extract() for c in fila if c and _REGIMEN_UADER.match(c.strip())) >= 3
+                      or any(re.search(r"(?i)asignatura", c or "") for fila in t.extract()[:6] for c in fila)]
+            palabras = pagina.extract_words(x_tolerance=1.5, y_tolerance=2)
+            lineas: dict[int, list[dict]] = {}
+            for w in palabras:
+                lineas.setdefault(round(w["top"] / 3), []).append(w)
+            titulos = []
+            requisitos = []
+            for li in lineas.values():
+                texto = " ".join(w["text"] for w in sorted(li, key=lambda w: w["x0"]))
+                if re.match(r"(?i)\s*otros\s+requisitos", texto):
+                    requisitos.append(min(w["top"] for w in li))
+                m = re.fullmatch(r"(?i)(primer|segundo|tercer|cuarto|quinto)\s+a[ñn]o|([1-5])\s*[º°]\s*a[ñn]o", texto.strip())
+                if m:
+                    titulos.append((ordinales[m.group(1).lower()] if m.group(1) else int(m.group(2)), min(w["top"] for w in li)))
+            if not tablas:
+                if empezo:
+                    paginas.append({"palabras": [], "titulos": titulos})
+                continue
+            empezo = True
+            dentro = [w for w in palabras
+                      if any(t.bbox[0] - 2 <= w["x0"] <= t.bbox[2] and t.bbox[1] - 2 <= w["top"] <= t.bbox[3] for t in tablas)]
+            paginas.append({"palabras": dentro, "titulos": titulos, "requisitos": requisitos})
+    texto = subprocess.run(["pdftotext", "-layout", ruta, "-"], capture_output=True, text=True).stdout
+    filas = len(re.findall(r"(?i)(?:cuatrimestral|anual|\bc[12]\b|---)\s+\d", texto))
+    return _plan_uader_paginas(paginas, filas)
+
+
 def plan_letras_bajo_anios(texto: str) -> list[tuple[str, int]]:
     """A plan table like ``plan_numerados_bajo_anios``'s whose rows are lettered
     in order instead of numbered ("A  Biología", "B  Salud Pública", ...,

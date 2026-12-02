@@ -1522,3 +1522,34 @@ Carga horaria total: 176 horas reloj
         self.assertEqual(_letras("ABC+Calibri", 0.529, "sica"), "fí")
         self.assertEqual(_letras("ABC+Calibri-Bold", 0.585, "tulo"), "tí")
         self.assertEqual(_letras("ABC+Arial", 0.557, "co"), ROTA)
+
+
+class PlanEnDriveAvaladoTests(unittest.TestCase):
+    ID = "1NrsbvQGvnU5Ee6a-9Xgq-z7EC-UAHUOV"
+
+    def _fuentes(self, html):
+        class Fuentes:
+            def leer(self, url, avalada=False):
+                return {"ok": True, "html": html, "texto": ""}
+        return Fuentes()
+
+    def test_solo_si_la_pagina_oficial_enlaza_ese_archivo(self):
+        from rumbo_scraper.database.planes_manuales import enlazado_desde_la_universidad
+
+        link = f"https://drive.google.com/file/d/{self.ID}/view?usp=drive_link"
+        pagina = "https://ingresantes.uader.edu.ar/node/19"
+        self.assertEqual(enlazado_desde_la_universidad(link, pagina, "https://uader.edu.ar", self._fuentes(f'<a href="{link}">Plan</a>')),
+                         f"https://drive.google.com/uc?export=download&id={self.ID}")
+        self.assertIsNone(enlazado_desde_la_universidad(link, pagina, "https://uader.edu.ar", self._fuentes("<p>sin enlace</p>")))
+        self.assertIsNone(enlazado_desde_la_universidad(link, "https://otro.com/p", "https://uader.edu.ar", self._fuentes(link)))
+        self.assertIsNone(enlazado_desde_la_universidad("https://ejemplo.com/plan.pdf", pagina, "https://uader.edu.ar", self._fuentes(link)))
+
+    def test_filas_de_uader_con_menos_de_las_que_muestra_el_texto_no_se_leen(self):
+        from rumbo_scraper.parsers.planes_sitios import _plan_uader_paginas
+
+        def w(texto, x0, top):
+            return {"text": texto, "x0": x0, "top": top}
+        pagina = {"palabras": [w("Bioquímica", 100, 50), w("Anual", 300, 50), w("Teoría", 100, 70), w("Social", 100, 90), w("Anual", 300, 80)],
+                  "titulos": [(1, 30)], "requisitos": []}
+        self.assertEqual(_plan_uader_paginas([pagina], 2), [("Bioquímica", 1), ("Teoría Social", 1)])
+        self.assertEqual(_plan_uader_paginas([pagina], 3), [])

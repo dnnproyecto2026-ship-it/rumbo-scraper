@@ -93,6 +93,22 @@ def _plan_corto_entero(materias: list[tuple[str, int | None]], duracion: float |
     return set(anios) == set(range(1, max(anios) + 1)) and (not duracion or max(anios) >= math.ceil(duracion))
 
 
+_ARCHIVO_DE_DRIVE = re.compile(r"^https://drive\.google\.com/(?:file/d/|(?:uc|open)\?(?:[^#]*&)?id=)([\w-]{20,})")
+
+
+def enlazado_desde_la_universidad(link: str, pagina: str, sitio_web: str, fuentes: Any) -> str | None:
+    """Where to read a plan the university keeps in Google Drive, when its own page links that very
+    file (``pagina``, the row's ``donde_buscar``, on the university's domain); ``None`` otherwise.
+    A file in Drive is not the university's site: only its own page's link vouches for it."""
+    m = _ARCHIVO_DE_DRIVE.match(link)
+    if not m or not v.es_oficial(pagina, sitio_web):
+        return None
+    leida = fuentes.leer(pagina)
+    if not (leida["ok"] and m.group(1) in leida.get("html", "")):
+        return None
+    return f"https://drive.google.com/uc?export=download&id={m.group(1)}"
+
+
 def revisar(fila: dict[str, str], carrera: dict[str, Any] | None, universidad: dict[str, Any] | None,
             con_materias: set[str], fuentes: Any) -> tuple[str, list[tuple[str, int | None]], bool]:
     """The reason a row is sent back ("" when it is taken), its subjects, and
@@ -104,8 +120,11 @@ def revisar(fila: dict[str, str], carrera: dict[str, Any] | None, universidad: d
     link = (fila.get("link_del_plan_usado") or "").strip()
     if not link:
         return "falta el link del plan usado", [], False
+    avalado = None
     if not v.es_oficial(link, universidad["sitio_web"]):
-        return f"el link no es del sitio oficial ({urlparse(link).netloc})", [], False
+        avalado = enlazado_desde_la_universidad(link, (fila.get("donde_buscar") or "").strip(), universidad["sitio_web"], fuentes)
+        if not avalado:
+            return f"el link no es del sitio oficial ({urlparse(link).netloc})", [], False
     cargo, reviso = (fila.get("cargado_por") or "").strip(), (fila.get("revisado_por") or "").strip()
     # A row an AI reader or a common reader proposed needs no second person: every name is in the document.
     por_ia = cargo.lower().startswith(("ia", "lector"))
@@ -119,7 +138,7 @@ def revisar(fila: dict[str, str], carrera: dict[str, Any] | None, universidad: d
     # The document read as the verifier reads it (a picture, by OCR); every
     # subject must be written in it. Only a picture copied by two people may
     # go on their word when its OCR does not read a name.
-    leida = fuentes.leer(link)
+    leida = fuentes.leer(avalado, avalada=True) if avalado else fuentes.leer(link)
     faltan = [n for n, _ in materias if not v.dice(leida["texto"], n)] if leida["ok"] else []
     if not (imagen and not por_ia):
         if not leida["ok"]:
