@@ -7928,6 +7928,99 @@ def plan_uader_tablas(ruta: str) -> list[tuple[str, int]]:
     return _plan_uader_paginas(paginas, filas)
 
 
+_ANIO_UNISAL = re.compile(r"(?i)\b(primer|segundo|tercer|cuarto|quinto)\s+a[ñn]o\b")
+_ORDINALES_UNISAL = {"primer": 1, "segundo": 2, "tercer": 3, "cuarto": 4, "quinto": 5}
+
+
+def _plan_unisal_filas(tablas: list[tuple[str, list[list]]]) -> list[list[tuple[str, int]]]:
+    """The programmes in UNISAL's tables, given in reading order, each with the text standing
+    above it. A row is a code, the subject and its term ("Cuatrimestral", "Anual"; a requirement
+    of the degree says "--" and is no subject), or, in the tecnicaturas, year, term, code and
+    name. A programme starts at code 1 and its codes run whole: a gap, and none is read."""
+    programas: list[tuple[list[int], list[tuple[str, int]]]] = []
+    anio = None
+    for encima, filas in tablas:
+        titulo = _ANIO_UNISAL.findall(encima or "")
+        if titulo:
+            anio = _ORDINALES_UNISAL[titulo[-1].lower()]
+        for fila in filas:
+            celdas = [(c or "").strip() for c in fila]
+            m = _ANIO_UNISAL.fullmatch(celdas[0]) if celdas else None
+            if m:
+                anio = _ORDINALES_UNISAL[m.group(1).lower()]
+                continue
+            if len(celdas) >= 4 and re.fullmatch(r"[1-5]\s*º", celdas[0]) and re.fullmatch(r"\d{1,2}", celdas[2]):
+                partes = [(celdas[2], celdas[3], "Cuatrimestral", int(celdas[0][0]))]
+            elif len(celdas) >= 3 and celdas[1] and celdas[2] and re.search(r"(?m)^(?:[A-ZÁÉÍÓÚÑ]+ )?\d{1,2}\b|^\d{1,2}\b", celdas[0]):
+                codigos, nombres, plazos = (c.split("\n") for c in celdas[:3])
+                numeros = re.findall(r"\d{1,2}", celdas[0])
+                # (A narrow code column takes the first letters of the name's lines with it.)
+                letras = re.findall(r"[A-ZÁÉÍÓÚÑ]+", celdas[0])
+                if len(numeros) == 1 and letras:
+                    if len(letras) != len(nombres):
+                        return []
+                    codigos, nombres = numeros, ["\n".join(a + b for a, b in zip(letras, nombres))]
+                elif len(codigos) == 1:
+                    nombres = [celdas[1]]
+                if len(codigos) != len(nombres):
+                    return []
+                plazos = plazos if len(plazos) == len(codigos) else [celdas[2]] * len(codigos)
+                partes = [(c, n, p, anio) for c, n, p in zip(codigos, nombres, plazos)]
+            else:
+                continue
+            for codigo, nombre, plazo, del_anio in partes:
+                numero = int(re.match(r"\d+", codigo).group())
+                if numero == 1 and (not programas or programas[-1][0][-1] > 1):
+                    programas.append(([], []))
+                if not programas or del_anio is None:
+                    return []
+                codigos_vistos, materias = programas[-1]
+                codigos_vistos.append(numero)
+                if not re.match(r"(?i)\s*(?:cuatrimestral|anual)", plazo):
+                    continue
+                nombre = clean_text(re.sub(r"-\n(?=\w)", "", nombre).replace("\n", " "))
+                antes = len(materias)
+                _agregar(materias, nombre, del_anio)
+                if len(materias) == antes:
+                    if not re.search(r"(?i)optativ|electiv", nombre):
+                        return []
+                else:
+                    # (An acronym the brochure writes in capitals.)
+                    materias[-1] = (re.sub(r"\bPps\b", "PPS", materias[-1][0]), del_anio)
+    salida = []
+    for codigos, materias in programas:
+        if sorted(set(codigos)) != list(range(1, max(codigos) + 1)):
+            return []
+        anios = sorted({a for _, a in materias})
+        if not materias or anios != list(range(1, anios[-1] + 1)):
+            return []
+        salida.append(materias)
+    return salida
+
+
+def plan_unisal_tablas(ruta: str) -> list[list[tuple[str, int]]]:
+    """UNISAL's plans (PDF brochures): the programmes in them, left to right. Pages repeated
+    word for word are read once."""
+    import pdfplumber
+
+    tablas: list[tuple[str, list[list]]] = []
+    vistas: set[str] = set()
+    with pdfplumber.open(ruta) as pdf:
+        for pagina in pdf.pages:
+            # Column by column, as a folded brochure is read.
+            halladas = sorted(pagina.find_tables(), key=lambda t: (round(t.bbox[0] / 100), t.bbox[1]))
+            contenido = repr([t.extract() for t in halladas])
+            if contenido in vistas:
+                continue
+            vistas.add(contenido)
+            for k, tabla in enumerate(halladas):
+                x0, arriba, x1, _ = tabla.bbox
+                desde = max((t.bbox[3] for t in halladas[:k] if abs(t.bbox[0] - x0) < 50 and t.bbox[3] <= arriba), default=0)
+                encima = pagina.crop((max(x0, 0), desde, min(x1, pagina.width), max(arriba, desde + 0.1))).extract_text() or ""
+                tablas.append((encima, tabla.extract()))
+    return _plan_unisal_filas(tablas)
+
+
 def plan_letras_bajo_anios(texto: str) -> list[tuple[str, int]]:
     """A plan table like ``plan_numerados_bajo_anios``'s whose rows are lettered
     in order instead of numbered ("A  Biología", "B  Salud Pública", ...,

@@ -1553,3 +1553,16 @@ class PlanEnDriveAvaladoTests(unittest.TestCase):
                   "titulos": [(1, 30)], "requisitos": []}
         self.assertEqual(_plan_uader_paginas([pagina], 2), [("Bioquímica", 1), ("Teoría Social", 1)])
         self.assertEqual(_plan_uader_paginas([pagina], 3), [])
+
+
+class PlanUnisalTests(unittest.TestCase):
+    def test_un_programa_empieza_en_el_codigo_1_y_sus_codigos_van_enteros(self):
+        from rumbo_scraper.parsers.planes_sitios import _plan_unisal_filas
+
+        tabla = ("PRIMER AÑO", [["1° CUATRIMESTRE", None, None], ["1 P", "SICOLOGÍA GENERAL", "Cuatrimestral"],
+                                ["I\n2\nE", "NGLÉS\nSCRITO", "Cuatrimestral"], ["SEGUNDO AÑO", None, None],
+                                ["3", "DERECHO ADMINISTRA-\nTIVO", "Anual"], ["4", "ELECTIVA I", "Cuatrimestral"],
+                                ["5", "EXAMEN DE IDIOMA", "—"]])
+        self.assertEqual(_plan_unisal_filas([tabla]),
+                         [[("Psicología General", 1), ("Inglés Escrito", 1), ("Derecho Administrativo", 2)]])
+        self.assertEqual(_plan_unisal_filas([("PRIMER AÑO", [["1", "Álgebra", "Anual"], ["3", "Física", "Anual"]])]), [])

@@ -2092,8 +2092,11 @@
   "universidad": "UADER",
   "carrera": "Profesorado en Psicología",
   "carrera_id": "17b7e47a-ad7d-43d0-80e9-dd20d67ebf86",
-  "motivo": "El plan se publica como enlace a Google Drive; planes_manuales ya lo acepta si la ficha oficial lo enlaza, pero esta ficha todavía no se procesó.",
-  "documentos": [],
+  "motivo": "El plan que enlaza la ficha oficial (Google Drive) es un PDF escaneado, sin texto: no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/81",
+   "https://drive.google.com/file/d/1m30bWdsteDOsxZfuskXIl8CELlvzC59v/view?usp=drive_link"
+  ],
   "revisado": "2026-12-02"
  },
  {
@@ -2111,8 +2114,11 @@
   "universidad": "UADER",
   "carrera": "Profesorado en Teatro",
   "carrera_id": "1a8d6246-1f2a-42bd-abdb-6fe20859b99c",
-  "motivo": "El plan se publica como enlace a Google Drive; planes_manuales ya lo acepta si la ficha oficial lo enlaza, pero esta ficha todavía no se procesó.",
-  "documentos": [],
+  "motivo": "El plan que enlaza la ficha oficial (Google Drive) es un PDF escaneado, sin texto: no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/82",
+   "https://drive.google.com/file/d/1ZrP4-8jjqusTd8pUPDQq_AIKwP0qCqjy/view?usp=drive_link"
+  ],
   "revisado": "2026-12-02"
  },
  {
@@ -2158,14 +2164,6 @@
  },
  {
   "universidad": "UADER",
-  "carrera": "Profesorado en Historia",
-  "carrera_id": "3edcfd92-4580-4355-81b4-57b9d3bcbdda",
-  "motivo": "El plan se publica como enlace a Google Drive; planes_manuales ya lo acepta si la ficha oficial lo enlaza, pero esta ficha todavía no se procesó.",
-  "documentos": [],
-  "revisado": "2026-12-02"
- },
- {
-  "universidad": "UADER",
   "carrera": "Licenciatura en Administración Pública",
   "carrera_id": "4679bf35-4048-4dc0-a18c-668c34da428e",
   "motivo": "Plan en Drive con texto, pero solo rotula el 4º año; repartir el resto de las materias en años sería inferirlo.",
@@ -2201,16 +2199,22 @@
   "universidad": "UADER",
   "carrera": "Profesorado en Artes Visuales",
   "carrera_id": "50d83934-ada7-4936-bfa0-c0f1dccc27e6",
-  "motivo": "El plan se publica como enlace a Google Drive; planes_manuales ya lo acepta si la ficha oficial lo enlaza, pero esta ficha todavía no se procesó.",
-  "documentos": [],
+  "motivo": "El plan que enlaza la ficha oficial (Google Drive) es un PDF escaneado, sin texto: no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/67",
+   "https://drive.google.com/file/d/1O_9Fq0FPzv1hpbiP93xiSbHjdTkkmQcF/view?usp=drive_link"
+  ],
   "revisado": "2026-12-02"
  },
  {
   "universidad": "UADER",
   "carrera": "Profesorado en Educación Inicial",
   "carrera_id": "529a7714-5cc5-4e7c-8463-4a40eb2d8ab1",
-  "motivo": "El plan se publica como enlace a Google Drive; planes_manuales ya lo acepta si la ficha oficial lo enlaza, pero esta ficha todavía no se procesó.",
-  "documentos": [],
+  "motivo": "El plan que enlaza la ficha oficial (Google Drive) es un PDF escaneado, sin texto: no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/84",
+   "https://drive.google.com/file/d/1uFsrwKhepEYy6MO1JZicPQsfTexRM0sd/view?usp=drive_link"
+  ],
   "revisado": "2026-12-02"
  },
  {
@@ -2272,16 +2276,22 @@
   "universidad": "UADER",
   "carrera": "Profesorado en Portugués",
   "carrera_id": "635ec6da-c238-4aa6-baf2-3b4e816160a0",
-  "motivo": "El plan se publica como enlace a Google Drive; planes_manuales ya lo acepta si la ficha oficial lo enlaza, pero esta ficha todavía no se procesó.",
-  "documentos": [],
+  "motivo": "El anexo ministerial que enlaza la ficha oficial (Google Drive) tiene texto pero no rotula los años: repartir las materias sería inferirlo.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/80",
+   "https://drive.google.com/file/d/1UD3cAvomqMy28sbAJTEWgxy5JIXv7IGK/view?usp=drive_link"
+  ],
   "revisado": "2026-12-02"
  },
  {
   "universidad": "UADER",
   "carrera": "Profesorado en Educación Primaria",
   "carrera_id": "67131093-fc01-4796-83ea-56557a8a804c",
-  "motivo": "El plan se publica como enlace a Google Drive; planes_manuales ya lo acepta si la ficha oficial lo enlaza, pero esta ficha todavía no se procesó.",
-  "documentos": [],
+  "motivo": "El plan que enlaza la ficha oficial (Google Drive) es un PDF escaneado, sin texto: no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/85",
+   "https://drive.google.com/file/d/1JI46xgaLaAbTZ1_QlU0wDxv9sGsX16E5/view?usp=drive_link"
+  ],
   "revisado": "2026-12-02"
  },
  {
@@ -2321,8 +2331,11 @@
   "universidad": "UADER",
   "carrera": "Profesorado en Geografía",
   "carrera_id": "735b3a41-0308-4247-9039-8adb076e5d5f",
-  "motivo": "El plan se publica como enlace a Google Drive; planes_manuales ya lo acepta si la ficha oficial lo enlaza, pero esta ficha todavía no se procesó.",
-  "documentos": [],
+  "motivo": "El plan que enlaza la ficha oficial (Google Drive) es un PDF escaneado, sin texto: no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/74",
+   "https://drive.google.com/file/d/1-sl4ZUZNxmKmexP7_iodcE-yxjLiNt4B/view?usp=drive_link"
+  ],
   "revisado": "2026-12-02"
  },
  {
@@ -2351,8 +2364,11 @@
   "universidad": "UADER",
   "carrera": "Profesorado en Inglés",
   "carrera_id": "7fd888ba-035c-4758-aef2-51080a098e5b",
-  "motivo": "El plan se publica como enlace a Google Drive; planes_manuales ya lo acepta si la ficha oficial lo enlaza, pero esta ficha todavía no se procesó.",
-  "documentos": [],
+  "motivo": "El plan que enlaza la ficha oficial (Google Drive) es un PDF escaneado, sin texto: no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/76",
+   "https://drive.google.com/file/d/1jY2E3aVduZOID2We248L9baawb45SIRR/view?usp=drive_link"
+  ],
   "revisado": "2026-12-02"
  },
  {
@@ -2500,8 +2516,10 @@
   "universidad": "UADER",
   "carrera": "Profesorado en Educación Tecnológica",
   "carrera_id": "b8fb52ab-2458-4964-aca5-b2bf615964da",
-  "motivo": "El plan se publica como enlace a Google Drive; planes_manuales ya lo acepta si la ficha oficial lo enlaza, pero esta ficha todavía no se procesó.",
-  "documentos": [],
+  "motivo": "La ficha oficial no enlaza ningún archivo de plan.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/63"
+  ],
   "revisado": "2026-12-02"
  },
  {
@@ -2551,8 +2569,11 @@
   "universidad": "UADER",
   "carrera": "Profesorado en Italiano",
   "carrera_id": "c1dd4e1f-3271-420b-ace3-0a6b7c901a17",
-  "motivo": "El plan se publica como enlace a Google Drive; planes_manuales ya lo acepta si la ficha oficial lo enlaza, pero esta ficha todavía no se procesó.",
-  "documentos": [],
+  "motivo": "El plan que enlaza la ficha oficial (Google Drive) es un PDF escaneado, sin texto: no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/78",
+   "https://drive.google.com/file/d/16lCOY8oGheH0Cj5PfMl8WjJoiOMgNfYE/view?usp=drive_link"
+  ],
   "revisado": "2026-12-02"
  },
  {
@@ -2570,8 +2591,11 @@
   "universidad": "UADER",
   "carrera": "Profesorado en Filosofía",
   "carrera_id": "d1455df0-1552-4095-9513-2fa7068cc7a9",
-  "motivo": "El plan se publica como enlace a Google Drive; planes_manuales ya lo acepta si la ficha oficial lo enlaza, pero esta ficha todavía no se procesó.",
-  "documentos": [],
+  "motivo": "El plan que enlaza la ficha oficial (Google Drive) es un PDF escaneado, sin texto: no se carga.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/72",
+   "https://drive.google.com/file/d/1eaZC55RFfna__FyaiLpnu7KxifhvGp7c/view?usp=drive_link"
+  ],
   "revisado": "2026-12-02"
  },
  {
@@ -2615,16 +2639,22 @@
   "universidad": "UADER",
   "carrera": "Profesorado en Francés",
   "carrera_id": "f90bdba7-2682-4858-af94-fa306dd9f1e1",
-  "motivo": "El plan se publica como enlace a Google Drive; planes_manuales ya lo acepta si la ficha oficial lo enlaza, pero esta ficha todavía no se procesó.",
-  "documentos": [],
+  "motivo": "El anexo ministerial que enlaza la ficha oficial (Google Drive) tiene texto pero no rotula los años: repartir las materias sería inferirlo.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/73",
+   "https://drive.google.com/file/d/1Kt3AYN8ZvYLREONwguh3BiP41O3deth8/view?usp=drive_link"
+  ],
   "revisado": "2026-12-02"
  },
  {
   "universidad": "UADER",
   "carrera": "Profesorado en Lengua y Literatura",
   "carrera_id": "fe6002af-e249-427d-97d7-4eb176664325",
-  "motivo": "El plan se publica como enlace a Google Drive; planes_manuales ya lo acepta si la ficha oficial lo enlaza, pero esta ficha todavía no se procesó.",
-  "documentos": [],
+  "motivo": "El anexo ministerial que enlaza la ficha oficial (Google Drive) tiene texto pero no rotula los años: repartir las materias sería inferirlo.",
+  "documentos": [
+   "https://ingresantes.uader.edu.ar/node/79",
+   "https://drive.google.com/file/d/1ifOeJnJTuQQMFhNMyw6qP-uK390s3R9C/view?usp=drive_link"
+  ],
   "revisado": "2026-12-02"
  },
  {
@@ -5123,131 +5153,132 @@
   "universidad": "UADER",
   "carrera": "Profesorado de Artes Visuales",
   "carrera_id": null,
-  "motivo": "El plan es un PDF escaneado (sin texto): no se carga.",
+  "motivo": "El plan que enlaza la ficha oficial (Google Drive) es un PDF escaneado, sin texto: no se carga.",
   "documentos": [
-   "https://ingresantes.uader.edu.ar/node/67"
+   "https://ingresantes.uader.edu.ar/node/67",
+   "https://drive.google.com/file/d/1O_9Fq0FPzv1hpbiP93xiSbHjdTkkmQcF/view?usp=drive_link"
   ],
-  "revisado": "2026-11-05"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UADER",
   "carrera": "Profesorado de Filosofía",
   "carrera_id": null,
-  "motivo": "El plan es un PDF escaneado (sin texto): no se carga.",
+  "motivo": "El plan que enlaza la ficha oficial (Google Drive) es un PDF escaneado, sin texto: no se carga.",
   "documentos": [
-   "https://ingresantes.uader.edu.ar/node/72"
+   "https://ingresantes.uader.edu.ar/node/72",
+   "https://drive.google.com/file/d/1eaZC55RFfna__FyaiLpnu7KxifhvGp7c/view?usp=drive_link"
   ],
-  "revisado": "2026-11-05"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UADER",
   "carrera": "Profesorado de Geografía",
   "carrera_id": null,
-  "motivo": "El plan es un PDF escaneado (sin texto): no se carga.",
+  "motivo": "El plan que enlaza la ficha oficial (Google Drive) es un PDF escaneado, sin texto: no se carga.",
   "documentos": [
-   "https://ingresantes.uader.edu.ar/node/74"
+   "https://ingresantes.uader.edu.ar/node/74",
+   "https://drive.google.com/file/d/1-sl4ZUZNxmKmexP7_iodcE-yxjLiNt4B/view?usp=drive_link"
   ],
-  "revisado": "2026-11-05"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UADER",
   "carrera": "Profesorado de Inglés",
   "carrera_id": null,
-  "motivo": "El plan es un PDF escaneado (sin texto): no se carga.",
+  "motivo": "El plan que enlaza la ficha oficial (Google Drive) es un PDF escaneado, sin texto: no se carga.",
   "documentos": [
-   "https://ingresantes.uader.edu.ar/node/76"
+   "https://ingresantes.uader.edu.ar/node/76",
+   "https://drive.google.com/file/d/1jY2E3aVduZOID2We248L9baawb45SIRR/view?usp=drive_link"
   ],
-  "revisado": "2026-11-05"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UADER",
   "carrera": "Profesorado de Italiano",
   "carrera_id": null,
-  "motivo": "El plan es un PDF escaneado (sin texto): no se carga.",
+  "motivo": "El plan que enlaza la ficha oficial (Google Drive) es un PDF escaneado, sin texto: no se carga.",
   "documentos": [
-   "https://ingresantes.uader.edu.ar/node/78"
+   "https://ingresantes.uader.edu.ar/node/78",
+   "https://drive.google.com/file/d/16lCOY8oGheH0Cj5PfMl8WjJoiOMgNfYE/view?usp=drive_link"
   ],
-  "revisado": "2026-11-05"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UADER",
   "carrera": "Profesorado de Psicología",
   "carrera_id": null,
-  "motivo": "El plan es un PDF escaneado (sin texto): no se carga.",
+  "motivo": "El plan que enlaza la ficha oficial (Google Drive) es un PDF escaneado, sin texto: no se carga.",
   "documentos": [
-   "https://ingresantes.uader.edu.ar/node/81"
+   "https://ingresantes.uader.edu.ar/node/81",
+   "https://drive.google.com/file/d/1m30bWdsteDOsxZfuskXIl8CELlvzC59v/view?usp=drive_link"
   ],
-  "revisado": "2026-11-05"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UADER",
   "carrera": "Profesorado de Teatro",
   "carrera_id": null,
-  "motivo": "El plan es un PDF escaneado (sin texto): no se carga.",
+  "motivo": "El plan que enlaza la ficha oficial (Google Drive) es un PDF escaneado, sin texto: no se carga.",
   "documentos": [
-   "https://ingresantes.uader.edu.ar/node/82"
+   "https://ingresantes.uader.edu.ar/node/82",
+   "https://drive.google.com/file/d/1ZrP4-8jjqusTd8pUPDQq_AIKwP0qCqjy/view?usp=drive_link"
   ],
-  "revisado": "2026-11-05"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UADER",
   "carrera": "Profesorado de Educación Inicial",
   "carrera_id": null,
-  "motivo": "El plan es un PDF escaneado (sin texto): no se carga.",
+  "motivo": "El plan que enlaza la ficha oficial (Google Drive) es un PDF escaneado, sin texto: no se carga.",
   "documentos": [
-   "https://ingresantes.uader.edu.ar/node/84"
+   "https://ingresantes.uader.edu.ar/node/84",
+   "https://drive.google.com/file/d/1uFsrwKhepEYy6MO1JZicPQsfTexRM0sd/view?usp=drive_link"
   ],
-  "revisado": "2026-11-05"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UADER",
   "carrera": "Profesorado de Francés",
   "carrera_id": null,
-  "motivo": "El anexo de la resolución ministerial es una tabla sin encabezados de año, con nombres de materia partidos en varias líneas y correlativas mezcladas: no se carga.",
+  "motivo": "El anexo ministerial que enlaza la ficha oficial (Google Drive) tiene texto pero no rotula los años: repartir las materias sería inferirlo.",
   "documentos": [
-   "https://ingresantes.uader.edu.ar/node/73"
+   "https://ingresantes.uader.edu.ar/node/73",
+   "https://drive.google.com/file/d/1Kt3AYN8ZvYLREONwguh3BiP41O3deth8/view?usp=drive_link"
   ],
-  "revisado": "2026-11-05"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UADER",
   "carrera": "Profesorado de Lengua y Literatura",
   "carrera_id": null,
-  "motivo": "El anexo de la resolución ministerial es una tabla sin encabezados de año, con nombres de materia partidos en varias líneas y correlativas mezcladas: no se carga.",
+  "motivo": "El anexo ministerial que enlaza la ficha oficial (Google Drive) tiene texto pero no rotula los años: repartir las materias sería inferirlo.",
   "documentos": [
-   "https://ingresantes.uader.edu.ar/node/79"
+   "https://ingresantes.uader.edu.ar/node/79",
+   "https://drive.google.com/file/d/1ifOeJnJTuQQMFhNMyw6qP-uK390s3R9C/view?usp=drive_link"
   ],
-  "revisado": "2026-11-05"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UADER",
   "carrera": "Profesorado de Portugués",
   "carrera_id": null,
-  "motivo": "El anexo de la resolución ministerial es una tabla sin encabezados de año, con nombres de materia partidos en varias líneas y correlativas mezcladas: no se carga.",
+  "motivo": "El anexo ministerial que enlaza la ficha oficial (Google Drive) tiene texto pero no rotula los años: repartir las materias sería inferirlo.",
   "documentos": [
-   "https://ingresantes.uader.edu.ar/node/80"
+   "https://ingresantes.uader.edu.ar/node/80",
+   "https://drive.google.com/file/d/1UD3cAvomqMy28sbAJTEWgxy5JIXv7IGK/view?usp=drive_link"
   ],
-  "revisado": "2026-11-05"
- },
- {
-  "universidad": "UADER",
-  "carrera": "Profesorado de Historia",
-  "carrera_id": null,
-  "motivo": "El anexo de la resolución ministerial tiene encabezados de año, pero los códigos y nombres de materia vienen partidos en varias líneas: no se puede cotejar cada nombre, no se carga.",
-  "documentos": [
-   "https://ingresantes.uader.edu.ar/node/75"
-  ],
-  "revisado": "2026-11-05"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UADER",
   "carrera": "Profesorado de Educación Tecnológica",
   "carrera_id": null,
-  "motivo": "La página no enlaza ningún documento de plan: no hay plan publicado que leer.",
+  "motivo": "La ficha oficial no enlaza ningún archivo de plan.",
   "documentos": [
    "https://ingresantes.uader.edu.ar/node/63"
   ],
-  "revisado": "2026-11-05"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "USPT",
@@ -10266,46 +10297,6 @@
   "revisado": "2026-11-30"
  },
  {
-  "universidad": "UNISAL",
-  "carrera": "Tecnicatura Universitaria en Comunicación Digital",
-  "carrera_id": null,
-  "motivo": "El plan publicado no sale entero con los lectores (sin años claros, por áreas o ciclos, o una tabla que se mezcla con el resto de la página).",
-  "documentos": [
-   "https://drive.google.com/file/d/1-skCGi3-DXbiHETTfj16rvKxQ8KOzjnB/view"
-  ],
-  "revisado": "2026-11-30"
- },
- {
-  "universidad": "UNISAL",
-  "carrera": "Licenciatura en Comunicación",
-  "carrera_id": null,
-  "motivo": "El plan publicado no sale entero con los lectores (sin años claros, por áreas o ciclos, o una tabla que se mezcla con el resto de la página).",
-  "documentos": [
-   "https://drive.google.com/file/d/1-wL0RYkK7Ytwh1RVWp9F-Z6Q9BoiYUvU/view"
-  ],
-  "revisado": "2026-11-30"
- },
- {
-  "universidad": "UNISAL",
-  "carrera": "Abogacía",
-  "carrera_id": null,
-  "motivo": "El plan publicado no sale entero con los lectores (sin años claros, por áreas o ciclos, o una tabla que se mezcla con el resto de la página).",
-  "documentos": [
-   "https://drive.google.com/file/d/1rz9wSIeqO7e-GUwZhk4oHk0POJ18JIS7/view"
-  ],
-  "revisado": "2026-11-30"
- },
- {
-  "universidad": "UNISAL",
-  "carrera": "Licenciatura en Psicología",
-  "carrera_id": null,
-  "motivo": "El plan publicado no sale entero con los lectores (sin años claros, por áreas o ciclos, o una tabla que se mezcla con el resto de la página).",
-  "documentos": [
-   "https://drive.google.com/file/d/1sWEyzjM6yM0aa5SnVtN4GmJizGop6TuM/view"
-  ],
-  "revisado": "2026-11-30"
- },
- {
   "universidad": "IB",
   "carrera": "Licenciatura en Física",
   "carrera_id": null,
@@ -10489,11 +10480,12 @@
   "universidad": "UADER",
   "carrera": "Profesorado de Educación Primaria",
   "carrera_id": null,
-  "motivo": "El plan publicado no sale entero con los lectores (sin años claros, por áreas o ciclos, o una tabla que se mezcla con el resto de la página).",
+  "motivo": "El plan que enlaza la ficha oficial (Google Drive) es un PDF escaneado, sin texto: no se carga.",
   "documentos": [
-   "https://fhaycs-uader.edu.ar/oferta-academica/profesorados/profesorado-en-educacion-primaria"
+   "https://ingresantes.uader.edu.ar/node/85",
+   "https://drive.google.com/file/d/1JI46xgaLaAbTZ1_QlU0wDxv9sGsX16E5/view?usp=drive_link"
   ],
-  "revisado": "2026-11-30"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNPSJB",
