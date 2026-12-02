@@ -596,3 +596,47 @@ def plan_fcjs(html: str) -> list[str]:
             return nombres
     lista = [li.get_text(" ", strip=True) for ol in soup.find_all("ol") for li in ol.find_all("li", recursive=False)]
     return _nombres_de_plan([n for n in lista if len(n) <= 120])
+
+
+_COLUMNA_UNQ = re.compile(r"(?i)^(asignaturas?|(n[úu]cleos|ejes) y asignaturas|denominaci[óo]n|materias?|cursos?|"
+                          r"seminarios tem[áa]ticos de aprendizaje|cursos obligatorios)$")
+_NO_ES_CURSO_UNQ = re.compile(r"(?i)obligatori|optativ|electiv|n[úu]cleo|\btotal|^ciclo|^asignaturas? de formaci[óo]n|^cursos? b[áa]sicos|asignaturas$|\bhoras\b|^m[óo]dulos?\b|^eje\b|^cursos?$")
+
+
+def _grilla(tabla) -> list[list[str]]:
+    """A table's rows with every cell in its column: a cell spanning rows or columns holds its places."""
+    ocupadas: dict[tuple[int, int], str] = {}
+    filas = tabla.find_all("tr")
+    for i, fila in enumerate(filas):
+        j = 0
+        for celda in fila.find_all(["td", "th"]):
+            while (i, j) in ocupadas:
+                j += 1
+            texto = " ".join(celda.get_text(" ", strip=True).split())
+            ancho, alto = (int(celda.get(k) or 1) if str(celda.get(k) or 1).isdigit() else 1 for k in ("colspan", "rowspan"))
+            for di in range(min(alto, 60)):
+                for dj in range(min(ancho, 20)):
+                    ocupadas[i + di, j + dj] = texto
+            j += ancho
+    columnas = 1 + max((j for _, j in ocupadas), default=-1)
+    return [[ocupadas.get((i, j), "") for j in range(columnas)] for i in range(len(filas))]
+
+
+def plan_unq(html: str) -> list[str]:
+    """UNQ's plan tables: the column headed "Asignatura" (or the like) of each table under "Plan de estudios"."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    titulo = next((h for h in soup.find_all(re.compile("^h[1-6]$"))
+                   if re.search(r"(?i)plan de estudio|estructura curricular", h.get_text())), None)
+    if titulo is None:
+        return []
+    nombres: list[str] = []
+    for tabla in titulo.find_all_next("table"):
+        grilla = _grilla(tabla)
+        for i, fila in enumerate(grilla[:3]):
+            columna = next((j for j, c in enumerate(fila) if _COLUMNA_UNQ.match(c)), None)
+            if columna is not None:
+                # A row of one cell across the table is a heading, not a course.
+                nombres += [f[columna] for f in grilla[i + 1:]
+                            if len(set(f)) > 1 and not _NO_ES_CURSO_UNQ.search(f[columna])]
+                break
+    return _nombres_de_plan(nombres)

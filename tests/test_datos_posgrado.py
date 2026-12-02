@@ -3,7 +3,7 @@
 import unittest
 
 from rumbo_scraper.spiders.generico import _enlace_al_plan
-from rumbo_scraper.parsers.datos_posgrado import datos_de_posgrado, limpio, nombra_el_programa, titulo_mencionado, duracion_mencionada, plan_de_posgrado, plan_fiuba, plan_unlu, plan_untref, plan_usal, plan_fcjs
+from rumbo_scraper.parsers.datos_posgrado import datos_de_posgrado, limpio, nombra_el_programa, titulo_mencionado, duracion_mencionada, plan_de_posgrado, plan_fiuba, plan_unlu, plan_untref, plan_usal, plan_fcjs, plan_unq
 
 LISTA_DE_DATOS = """
 <html><head><title>Universidad Nacional de X</title></head><body>
@@ -248,6 +248,13 @@ class PlanesPorSitio(unittest.TestCase):
         self.assertEqual(plan_fcjs(numerados), self.NOMBRES)
         con_creditos = "<p>» Plan</p>" + "".join(f"<p>{n} (5 UCAs)</p>" for n in self.NOMBRES)
         self.assertEqual(plan_fcjs(con_creditos), self.NOMBRES)
+
+    def test_unq_la_columna_de_asignaturas_aunque_una_celda_abarque_filas(self):
+        filas = (f"<tr><td rowspan='4'>Módulo</td><td>1</td><td>{self.NOMBRES[0]}</td><td>20</td></tr>"
+                 + "".join(f"<tr><td>{i}</td><td>{n}</td><td>20</td></tr>" for i, n in enumerate(self.NOMBRES[1:], 2))
+                 + "<tr><td colspan='4'>Cursos electivos</td></tr><tr><td>Total</td><td></td><td>Total de horas</td><td>80</td></tr>")
+        html = f"<h3>Plan de estudios</h3><table><tr><td>Módulos</td><td>Nº</td><td>Asignatura</td><td>Horas</td></tr>{filas}</table>"
+        self.assertEqual(plan_unq(html), self.NOMBRES)
 
     def test_el_menu_de_electivas_no_es_el_plan(self):
         html = ('<a href="/academica/asignaturas-electivas/">Asignaturas electivas</a>'

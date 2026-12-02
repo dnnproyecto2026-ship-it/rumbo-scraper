@@ -31,7 +31,8 @@ from rumbo_scraper.database.completar_posgrados import _NO_ES_SU_PAGINA, _docume
 from rumbo_scraper.spiders.generico import _enlace_al_plan
 from rumbo_scraper.parsers.datos_posgrado import (nombra_el_programa, plan_con_horas_entre_parentesis, plan_con_materias_rotuladas,
                                                   plan_de_posgrado, plan_economicas_uba, plan_en_lineas, plan_fiuba,
-                                                  plan_unlu, plan_untref, plan_usal, plan_fcjs)
+                                                  plan_unlu, plan_untref, plan_usal, plan_fcjs,
+                                                  plan_unq)
 from rumbo_scraper.parsers.unidad import es_la_pagina_de
 from rumbo_scraper.spiders.visitante import Visitante
 
@@ -65,7 +66,7 @@ def _dominios_de(url: str) -> tuple[str, ...]:
 
 # Sites whose plan has a layout of its own, read by its reader.
 _LECTORES_PROPIOS = {"economicas.uba.ar": plan_economicas_uba, "untref.edu.ar": plan_untref, "unlu.edu.ar": plan_unlu,
-                     "usal.edu.ar": plan_usal}
+                     "usal.edu.ar": plan_usal, "unq.edu.ar": plan_unq}
 
 
 def _plan_propio(html: str, url: str) -> list[str]:
