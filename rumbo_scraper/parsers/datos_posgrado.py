@@ -450,7 +450,7 @@ def plan_con_materias_rotuladas(html: str) -> list[str]:
 
 _PAGINA_DE_PLAN_FIUBA = re.compile(r"<h1[^>]*>[^<]*(?:Plan de estudios|Asignaturas)</h1>")
 _OPCIONALES = re.compile(r"(?i)optativ|electiv|opcional")
-_DETALLE_DE_CURSO = re.compile(r"(?i)^[.•·\-–\s]*(docentes?|resumen de contenidos|contenidos|temas)\b")
+_DETALLE_DE_CURSO = re.compile(r"(?i)^[.•·\-–\s]*(docentes?|resumen de contenidos\b|contenidos\b|temas:)")
 _NO_ES_CURSO = re.compile(r"(?i)^(inicio|cursada|se cursa|la |el |los |las |es |en |aprobar|abarca|materias |asignaturas|primer|segundo|"
                           r"tercer|cuarto|\d|formato|cantidad|programa de contenidos|ver m[áa]s|elaborar|defender|cursos? (b[áa]sicos|avanzados)$|seminarios$|bloque|m[óo]dulo|ciclo|curso de nivelaci[óo]n$)|requisito|\bhoras\b|cr[ée]ditos")
 
