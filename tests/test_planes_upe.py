@@ -1352,3 +1352,43 @@ class PlanIngenieriaUnlamTests(unittest.TestCase):
         from rumbo_scraper.parsers.planes_sitios import plan_ingenieria_unlam
 
         self.assertEqual(plan_ingenieria_unlam(self.PAGINA.replace("Segundo año", "Tercer año")), [])
+
+
+class PlanDocxCuatrimestresTests(unittest.TestCase):
+    def _docx(self, filas, duracion="3 años"):
+        import io, tempfile, zipfile
+
+        def celda(t):
+            return f"<w:tc><w:p><w:r><w:t>{t}</w:t></w:r></w:p></w:tc>"
+        cuerpo = f"<w:p><w:r><w:t>Duración de la Carrera</w:t></w:r></w:p><w:p><w:r><w:t>{duracion}</w:t></w:r></w:p><w:tbl>"
+        cuerpo += "".join("<w:tr>" + "".join(celda(c) for c in f) + "</w:tr>" for f in filas) + "</w:tbl>"
+        xml = ('<?xml version="1.0"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
+               f"<w:body>{cuerpo}</w:body></w:document>")
+        ruta = tempfile.NamedTemporaryFile(suffix=".docx", delete=False).name
+        with zipfile.ZipFile(ruta, "w") as z:
+            z.writestr("word/document.xml", xml)
+        return ruta
+
+    FILAS = [["Cód.", "Asignaturas"], ["Primer cuatrimestre"], ["1", "Organización Industrial"], ["Segundo cuatrimestre"],
+             ["2", "Física General"], ["Tercer cuatrimestre"], ["3", "Electrotecnia"], ["Cuarto cuatrimestre"], ["4", "Mecánica"],
+             ["Quinto cuatrimestre"], ["5", "Idioma Nivel II"], ["Sexto cuatrimestre"], ["6", "Asignaturas Optativas, Electivas y/o Afines"],
+             ["", "Trabajo Final"]]
+
+    def test_dos_cuatrimestres_por_anio_sin_el_casillero_de_optativas(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_docx_cuatrimestres
+
+        self.assertEqual(plan_docx_cuatrimestres(self._docx(self.FILAS)), [
+            ("Organización Industrial", 1), ("Física General", 1), ("Electrotecnia", 2), ("Mecánica", 2),
+            ("Idioma Nivel II", 3), ("Trabajo Final", 3)])
+
+    def test_si_no_llega_a_la_duracion_declarada_no_se_lee(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_docx_cuatrimestres
+
+        self.assertEqual(plan_docx_cuatrimestres(self._docx(self.FILAS, duracion="4 años")), [])
+
+    def test_el_verificador_lee_el_texto_de_un_word(self):
+        from rumbo_scraper.database.verificar_catalogo import _texto_del_docx
+
+        texto = _texto_del_docx(open(self._docx(self.FILAS), "rb").read())
+        self.assertIn("Organización Industrial", texto)
+        self.assertIn("Trabajo Final", texto)

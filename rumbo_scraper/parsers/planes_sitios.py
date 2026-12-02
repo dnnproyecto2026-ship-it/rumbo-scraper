@@ -7424,6 +7424,50 @@ def plan_ingenieria_unlam(html: str) -> list[tuple[str, int]]:
     return materias
 
 
+def plan_docx_cuatrimestres(ruta: str) -> list[tuple[str, int]]:
+    """A plan sheet in Word (UNDAV's tecnicaturas a distancia): one table whose rows are the
+    subjects, numbered 1, 2, 3..., under a row per term ("Primer cuatrimestre" ...), two terms
+    to the year; the sheet says its length ("Duración de la Carrera: 3 años"), which the last term
+    must reach. The slot of the electives ("Asignaturas Optativas, Electivas y/o Afines") is a
+    choice, not a subject; the final work, a row of its own without a number, is one. The
+    numbers must run without a gap."""
+    import zipfile
+    from xml.etree import ElementTree as ET
+
+    w = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+    raiz = ET.fromstring(zipfile.ZipFile(ruta).read("word/document.xml"))
+    texto = " ".join("".join(t.text or "" for t in p.iter(w + "t")) for p in raiz.iter(w + "p"))
+    duracion = re.search(r"Duraci[oó]n de la Carrera\s+(\d+)\s+a[ñn]os", texto)
+    ordinales = {"primer": 1, "segundo": 2, "tercer": 3, "cuarto": 4, "quinto": 5, "sexto": 6, "séptimo": 7, "octavo": 8}
+    materias: list[tuple[str, int]] = []
+    numeros: list[int] = []
+    cuatrimestre = 0
+    for tr in raiz.iter(w + "tr"):
+        celdas = [clean_text("".join(t.text or "" for t in tc.iter(w + "t"))) for tc in tr.iter(w + "tc")]
+        if not celdas or not any(celdas):
+            continue
+        m = re.fullmatch(r"(?i)(primer|segundo|tercer|cuarto|quinto|sexto|s[ée]ptimo|octavo)\s+cuatrimestre", celdas[0])
+        if m:
+            cuatrimestre = ordinales[m.group(1).lower()] if m.group(1).lower() in ordinales else ordinales["séptimo"]
+            continue
+        if not cuatrimestre or len(celdas) < 2:
+            continue
+        nombre = celdas[1]
+        if re.fullmatch(r"\d{1,3}", celdas[0]) and nombre:
+            if re.match(r"(?i)asignaturas? optativas?", nombre):
+                numeros.append(int(celdas[0]))
+                continue
+            numeros.append(int(celdas[0]))
+            materias.append((nombre, (cuatrimestre + 1) // 2))
+        elif not celdas[0] and re.fullmatch(r"(?i)trabajo final", nombre):
+            materias.append((nombre, (cuatrimestre + 1) // 2))
+    if not materias or numeros != list(range(1, len(numeros) + 1)):
+        return []
+    if not duracion or max(a for _, a in materias) != int(duracion.group(1)):
+        return []
+    return materias
+
+
 def plan_letras_bajo_anios(texto: str) -> list[tuple[str, int]]:
     """A plan table like ``plan_numerados_bajo_anios``'s whose rows are lettered
     in order instead of numbered ("A  Biología", "B  Salud Pública", ...,

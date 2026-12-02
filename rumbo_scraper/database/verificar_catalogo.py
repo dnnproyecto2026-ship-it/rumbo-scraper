@@ -132,6 +132,13 @@ class Fuentes:
 
             leido = texto_de_imagen(respuesta.content)
             return {"ok": bool(leido.strip()), "html": "", "texto": v.plano(leido)}
+        # A plan in Word (UNDAV's tecnicaturas): its paragraphs and the rows of its tables.
+        if "wordprocessingml" in tipo or url.lower().split("?")[0].endswith(".docx"):
+            try:
+                leido = _texto_del_docx(respuesta.content)
+            except Exception:
+                return {"ok": False, "html": "", "texto": ""}
+            return {"ok": bool(leido.strip()), "html": "", "texto": v.plano(leido)}
         # A catalogue's spreadsheet (INET's institutes per degree): its cells.
         if "spreadsheet" in tipo or url.lower().split("?")[0].endswith(".xlsx"):
             from rumbo_scraper.parsers.terciarios_inet import filas_de_la_planilla
@@ -238,6 +245,46 @@ _LEIDOS: dict[str, str] = {}
 _CANDADOS: dict[str, threading.Lock] = {}
 _CANDADO = threading.Lock()
 LECTURAS_POR_OCR = Path("data/ocr_cache")
+
+
+def _texto_del_docx(contenido: bytes) -> str:
+    """The text of a Word document (UNDAV publishes its tecnicaturas' plans as ``.docx``): each
+    paragraph, and each row of a table with its cells side by side, one after the other."""
+    import io
+    import zipfile
+    from xml.etree import ElementTree as ET
+
+    w = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+    raiz = ET.fromstring(zipfile.ZipFile(io.BytesIO(contenido)).read("word/document.xml"))
+
+    def texto(nodo: Any) -> str:
+        return " ".join("".join(t.text or "" for t in nodo.iter(w + "t")).split())
+
+    trozos: list[str] = []
+    for nodo in raiz.iter():
+        if nodo.tag == w + "tr":
+            trozos.append(" ".join(c for c in (texto(tc) for tc in nodo.findall(w + "tc")) if c))
+        elif nodo.tag == w + "p" and not any(a.tag == w + "tc" for a in _ancestros(raiz, nodo)):
+            trozos.append(texto(nodo))
+    return "\n".join(t for t in trozos if t)
+
+
+def _ancestros(raiz: Any, nodo: Any) -> list[Any]:
+    """The elements that contain ``nodo`` in the tree under ``raiz``."""
+    camino: list[Any] = []
+
+    def buscar(actual: Any) -> bool:
+        if actual is nodo:
+            return True
+        for hijo in actual:
+            camino.append(actual)
+            if buscar(hijo):
+                return True
+            camino.pop()
+        return False
+
+    buscar(raiz)
+    return camino
 
 
 def _texto_del_pdf(contenido: bytes) -> str:
