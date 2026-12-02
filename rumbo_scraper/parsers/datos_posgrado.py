@@ -640,3 +640,22 @@ def plan_unq(html: str) -> list[str]:
                             if len(set(f)) > 1 and not _NO_ES_CURSO_UNQ.search(f[columna])]
                 break
     return _nombres_de_plan(nombres)
+
+
+def plan_ucasal(html: str) -> list[str]:
+    """UCASAL's plan: folding blocks under "PLAN DE ESTUDIO", each headed by its unit's name over a "+"; the teaching
+    staff ends it."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    for fuera in soup(["script", "style", "nav", "header", "footer"]):
+        fuera.extract()
+    lineas = [" ".join(l.split()) for l in soup.get_text("\n", strip=True).split("\n")]
+    inicio = next((i for i, l in enumerate(lineas) if l == "PLAN DE ESTUDIO"), None)
+    if inicio is None:
+        return []
+    nombres: list[str] = []
+    for i in range(inicio + 1, len(lineas) - 1):
+        if re.match(r"(?i)cuerpo docente|director", lineas[i]):
+            break
+        if lineas[i + 1] == "+" and lineas[i] != "+" and len(lineas[i]) <= 120:
+            nombres.append(lineas[i])
+    return _nombres_de_plan([n for n in nombres if not re.match(r"(?i)(seminarios$|actividades extracurriculares|curso de nivelaci)", n)])
