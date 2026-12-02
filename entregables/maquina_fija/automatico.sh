@@ -48,7 +48,7 @@ linea_pos_datos() {
   paso "fin"
 }
 linea_pos_planes() {
-  paso "planes de posgrado"; $PY -m rumbo_scraper.database.planes_posgrados && $PY -m rumbo_scraper.database.planes_posgrados --apply
+  paso "planes de posgrado"; timeout 1800 $PY -m rumbo_scraper.database.planes_posgrados; $PY -m rumbo_scraper.database.planes_posgrados --apply
   paso "fin"
 }
 linea_academias() {

@@ -21,12 +21,13 @@ import json
 import re
 import time
 from collections import Counter, defaultdict
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 
 from rumbo_scraper.database.completar_posgrados import _NO_ES_SU_PAGINA, _documentos
+from rumbo_scraper.spiders.generico import _enlace_al_plan
 from rumbo_scraper.parsers.datos_posgrado import nombra_el_programa, plan_de_posgrado, plan_economicas_uba, plan_en_lineas
 from rumbo_scraper.parsers.unidad import es_la_pagina_de
 from rumbo_scraper.spiders.visitante import Visitante
@@ -54,7 +55,19 @@ def parece_un_menu(materias: list[str]) -> bool:
     return menu >= 2 or (menu == 1 and len(materias) <= 6) or cortados * 5 > len(materias)
 
 
-def leer(client: Any, solo: set[str] = frozenset(), documentos: bool = False) -> list[dict[str, Any]]:
+def _dominios_de(url: str) -> tuple[str, ...]:
+    host = (urlparse(url).hostname or "").removeprefix("www.")
+    return (host, host.split(".", 1)[-1]) if host.count(".") > 2 else (host,)
+
+
+def sin_paginas_repetidas(hallados: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """A plan page that came out for two programmes is a list or a common cycle, the plan of neither (the page of a
+    programme itself, read once, is always its own)."""
+    veces = Counter(h["fuente"] for h in hallados if h["fuente"] != h["url"])
+    return [h for h in hallados if h["fuente"] == h["url"] or veces[h["fuente"]] == 1]
+
+
+def leer(client: Any, solo: set[str] = frozenset(), documentos: bool = False, guardar: Any = None) -> list[dict[str, Any]]:
     from rumbo_scraper.database.supabase import select_all
 
     corto = {u["id"]: u.get("nombre_corto") or "" for u in select_all(
@@ -88,6 +101,14 @@ def leer(client: Any, solo: set[str] = frozenset(), documentos: bool = False) ->
                 # A site whose plan has a layout of its own, read by its reader.
                 propio = plan_economicas_uba(html) if "economicas.uba.ar" in p["url_oficial"] else []
                 materias, fuente = propio or plan_de_posgrado(html), p["url_oficial"]
+                # The plan the page leaves to a page of its own ("Plan de estudios", linked): the verifier follows the same
+                # link, so the subjects are found there.
+                if not materias:
+                    enlace = _enlace_al_plan(html, p["url_oficial"], _dominios_de(p["url_oficial"]))
+                    if enlace:
+                        otra = visitante.get(enlace)
+                        time.sleep(PAUSA)
+                        materias, fuente = (plan_de_posgrado(otra) if otra else []), enlace
                 # A plan's PDF flattens its table: names run into their
                 # columns and teachers' names in (tried 2026-09-28, 17 plans,
                 # most unusable). Only on request.
@@ -116,8 +137,14 @@ def leer(client: Any, solo: set[str] = frozenset(), documentos: bool = False) ->
                                      "url": p["url_oficial"], "fuente": fuente, "materias": materias})
         return hallados
 
+    # Each site's findings are kept as soon as the site is done: a run the engine's window cuts short keeps what it read.
+    todos: list[dict[str, Any]] = []
     with ThreadPoolExecutor(max_workers=SITIOS_A_LA_VEZ) as pool:
-        return [h for lote in pool.map(un_sitio, por_sitio.values()) for h in lote]
+        for futuro in as_completed([pool.submit(un_sitio, programas) for programas in por_sitio.values()]):
+            todos += futuro.result()
+            if guardar:
+                guardar(sin_paginas_repetidas(todos))
+    return sin_paginas_repetidas(todos)
 
 
 def aplicar(client: Any, hallados: list[dict[str, Any]]) -> int:
@@ -149,8 +176,16 @@ def main() -> None:
     if args.apply:
         print("Materias escritas:", aplicar(client, json.loads(HALLADOS.read_text())))
         return
-    hallados = leer(client, set(args.universidades), args.documentos)
-    HALLADOS.write_text(json.dumps(hallados, ensure_ascii=False, indent=1) + "\n")
+    # What earlier runs found stays (the writer writes only a programme with no subjects), so a run cut short loses nothing.
+    previos = {h["posgrado_id"]: h for h in (json.loads(HALLADOS.read_text()) if HALLADOS.exists() else [])}
+
+    def guardar(nuevos: list[dict[str, Any]]) -> None:
+        unidos = {**previos, **{h["posgrado_id"]: h for h in nuevos}}
+        HALLADOS.write_text(json.dumps(list(unidos.values()), ensure_ascii=False, indent=1) + "\n")
+
+    hallados = leer(client, set(args.universidades), args.documentos, guardar)
+    guardar(hallados)
+    hallados = json.loads(HALLADOS.read_text())
     print(f"Posgrados con plan: {len(hallados)}, materias: {sum(len(h['materias']) for h in hallados)}"
           f" — vista previa en {HALLADOS}", flush=True)
 
