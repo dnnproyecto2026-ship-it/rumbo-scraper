@@ -489,3 +489,78 @@ def plan_fiuba(html: str) -> list[str]:
             nombres.append(linea)
     nombres = list(dict.fromkeys(nombres))
     return nombres if len(nombres) >= 4 else []
+
+
+_NO_ES_FILA_DE_PLAN = re.compile(r"(?i)\b(sub)?total|^electiva|^optativa|^seminarios? (optativos?|electivos?)|^horas\b|^c[óo]digo|requisito|^equipo")
+
+
+def _nombres_de_plan(nombres: list[str]) -> list[str]:
+    limpios = [" ".join(unescape(n).split()).strip(" .;:*-–•") for n in nombres]
+    limpios = [n for n in limpios if 3 < len(n) <= 150 and n[0].isupper() and not _NO_ES_FILA_DE_PLAN.search(n)]
+    limpios = list(dict.fromkeys(limpios))
+    return limpios if len(limpios) >= 4 else []
+
+
+def _celdas(fila: str) -> list[str]:
+    return [" ".join(unescape(re.sub(r"<[^>]+>", " ", c)).split()) for c in re.findall(r"(?is)<td\b[^>]*>(.*?)</td>", fila)]
+
+
+def plan_unlu(html: str) -> list[str]:
+    """UNLu's plan table: a code, then the seminar's name; the optional areas are left out."""
+    nombres: list[str] = []
+    for tabla in re.findall(r"(?is)<table\b[^>]*>.*?</table>", html or ""):
+        if not re.search(r"Denominaci|Actividad Acad|Plan de [Ee]studios", tabla):
+            continue
+        optativa = False
+        for fila in re.findall(r"(?is)<tr\b[^>]*>.*?</tr>", tabla):
+            celdas = _celdas(fila)
+            if not celdas or len(celdas) == 1:
+                titulo = unescape(re.sub(r"<[^>]+>", " ", fila))
+                optativa = bool(re.search(r"(?i)optativ|electiv", titulo))
+            elif not optativa:
+                # A cell spanning the term can come before the code.
+                nombres += [celdas[i + 1] for i, c in enumerate(celdas[:-1]) if re.fullmatch(r"\d{4,6}", c)
+                            and not celdas[i + 1].isdigit()][:1]
+    return _nombres_de_plan(nombres)
+
+
+def plan_usal(html: str) -> list[str]:
+    """USAL's plan block: one bullet per subject, under the heading of its area; optional contents are left out."""
+    bloque = re.search(r"""(?is)<div class=['"][^'"]*\bpropuesta-plan['"][^>]*>(.*?)</div>""", html or "")
+    if not bloque:
+        return []
+    nombres: list[str] = []
+    optativa = False
+    texto = re.sub(r"(?i)<br\s*/?>|</p>|</li>|</strong>|</h\d>", "\n", bloque.group(1))
+    for linea in unescape(re.sub(r"<[^>]+>", " ", texto)).split("\n"):
+        linea = linea.strip()
+        if linea.startswith("•"):
+            if not optativa:
+                nombres.append(linea)
+        elif linea:
+            optativa = bool(re.search(r"(?i)optativ|electiv", linea))
+    if not nombres:
+        # A table headed "Materias" (or the like): its first column.
+        for tabla in re.findall(r"(?is)<table\b[^>]*>.*?</table>", bloque.group(1)):
+            filas = [_celdas(f) for f in re.findall(r"(?is)<tr\b[^>]*>.*?</tr>", tabla)]
+            if filas and filas[0] and re.fullmatch(r"(?i)(materias?|asignaturas?|seminarios?|cursos?)", filas[0][0]):
+                nombres += [f[0] for f in filas[1:] if len(f) == len(filas[0])]
+    return _nombres_de_plan(nombres)
+
+
+def plan_untref(html: str) -> list[str]:
+    """UNTREF's plan: after "Plan de estudios", either a table of name and hours or a dashed line per subject; it ends
+    at the optional subjects or the team."""
+    inicio = re.search(r"(?i)>\s*(Plan de estudios|PROGRAMA DE ASIGNATURAS)", html or "")
+    if not inicio:
+        return []
+    resto = html[inicio.start():]
+    fin = re.search(r"(?i)>\s*(MATERIAS OPTATIVAS|SEMINARIOS OPTATIVOS|Equipo\s*<|Cuerpo docente\s*<|Director[a]?\s*:?\s*<)", resto)
+    if not fin:
+        return []
+    resto = resto[:fin.start() + 1]
+    de_tabla = [c[0] for c in map(_celdas, re.findall(r"(?is)<tr\b[^>]*>.*?</tr>", resto))
+                if len(c) == 2 and re.fullmatch(r"\d{1,3}( ?h(s|oras)?\.?)?", c[1])]
+    texto = re.sub(r"(?i)<br\s*/?>|</p>|</li>|</h\d>|</div>", "\n", resto)
+    con_guion = [l.strip() for l in unescape(re.sub(r"<[^>]+>", " ", texto)).split("\n") if re.match(r"\s*[-–]\s+\S", l)]
+    return _nombres_de_plan(de_tabla) or _nombres_de_plan(con_guion)

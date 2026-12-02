@@ -2,7 +2,7 @@
 
 import unittest
 
-from rumbo_scraper.parsers.datos_posgrado import datos_de_posgrado, limpio, nombra_el_programa, titulo_mencionado, duracion_mencionada, plan_de_posgrado, plan_fiuba
+from rumbo_scraper.parsers.datos_posgrado import datos_de_posgrado, limpio, nombra_el_programa, titulo_mencionado, duracion_mencionada, plan_de_posgrado, plan_fiuba, plan_unlu, plan_untref, plan_usal
 
 LISTA_DE_DATOS = """
 <html><head><title>Universidad Nacional de X</title></head><body>
@@ -210,6 +210,36 @@ class PlanFiuba(unittest.TestCase):
 
     def test_otra_pagina_no_se_lee(self):
         self.assertEqual(plan_fiuba("<h1>Contacto</h1><p>Aaaaa<br/>Bbbbb<br/>Ccccc<br/>Ddddd</p>"), [])
+
+
+class PlanesPorSitio(unittest.TestCase):
+    NOMBRES = ["Historia Social", "Antropología", "Economía Política", "Seminario de Tesis"]
+
+    def test_unlu_el_nombre_tras_su_codigo_sin_las_optativas(self):
+        filas = "".join(f"<tr><td>2510{i}</td><td>{n}</td><td>60</td></tr>" for i, n in enumerate(self.NOMBRES))
+        html = ("<table><tr><th>Código</th><th>Denominación</th></tr>" + filas
+                + "<tr><th colspan=3>Área: Seminarios optativos</th></tr><tr><td>25200</td><td>Cine</td><td>20</td></tr></table>")
+        self.assertEqual(plan_unlu(html), self.NOMBRES)
+
+    def test_usal_las_vinetas_de_su_bloque(self):
+        html = ("<div class='x propuesta-plan'><p><strong>Área</strong><br />" + "<br />".join(f"• {n}" for n in self.NOMBRES)
+                + "</p><p><strong>Contenidos optativos</strong><br />• Cine</p></div><p>• Fuera</p>")
+        self.assertEqual(plan_usal(html), self.NOMBRES)
+
+    def test_usal_la_primera_columna_de_la_tabla_de_materias(self):
+        filas = "".join(f"<tr><td>{n}</td><td>70 Hs.</td></tr>" for n in self.NOMBRES)
+        html = f"<div class='propuesta-plan'><table><tr><td><b>Materias</b></td><td>Carga</td></tr>{filas}</table></div>"
+        self.assertEqual(plan_usal(html), self.NOMBRES)
+
+    def test_untref_la_tabla_de_nombre_y_horas_sin_subtotales(self):
+        filas = "".join(f"<tr><td>{n}</td><td><b>48</b></td></tr>" for n in self.NOMBRES)
+        html = f"<h3>Plan de estudios</h3><table>{filas}<tr><td>Subtotal</td><td>192</td></tr></table><h3>Equipo</h3>"
+        self.assertEqual(plan_untref(html), self.NOMBRES)
+
+    def test_untref_las_lineas_con_guion_hasta_las_optativas(self):
+        html = ("<h3>Plan de estudios</h3><p>" + "<br/>".join(f"- {n}" for n in self.NOMBRES)
+                + "</p><p>MATERIAS OPTATIVAS</p><p>- Cine</p>")
+        self.assertEqual(plan_untref(html), self.NOMBRES)
 
 
 if __name__ == "__main__":

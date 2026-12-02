@@ -29,7 +29,8 @@ from urllib.parse import urlparse
 from rumbo_scraper.database.completar_posgrados import _NO_ES_SU_PAGINA, _documentos
 from rumbo_scraper.spiders.generico import _enlace_al_plan
 from rumbo_scraper.parsers.datos_posgrado import (nombra_el_programa, plan_con_horas_entre_parentesis, plan_con_materias_rotuladas,
-                                                  plan_de_posgrado, plan_economicas_uba, plan_en_lineas, plan_fiuba)
+                                                  plan_de_posgrado, plan_economicas_uba, plan_en_lineas, plan_fiuba,
+                                                  plan_unlu, plan_untref, plan_usal)
 from rumbo_scraper.parsers.unidad import es_la_pagina_de
 from rumbo_scraper.spiders.visitante import Visitante
 
@@ -59,6 +60,19 @@ def parece_un_menu(materias: list[str]) -> bool:
 def _dominios_de(url: str) -> tuple[str, ...]:
     host = (urlparse(url).hostname or "").removeprefix("www.")
     return (host, host.split(".", 1)[-1]) if host.count(".") > 2 else (host,)
+
+
+# Sites whose plan has a layout of its own, read by its reader.
+_LECTORES_PROPIOS = {"economicas.uba.ar": plan_economicas_uba, "untref.edu.ar": plan_untref, "unlu.edu.ar": plan_unlu,
+                     "usal.edu.ar": plan_usal}
+
+
+def _plan_propio(html: str, url: str) -> list[str]:
+    host = urlparse(url).hostname or ""
+    for dominio, lector in _LECTORES_PROPIOS.items():
+        if host == dominio or host.endswith("." + dominio):
+            return lector(html)
+    return []
 
 
 def _plan_enlazado(html: str, url: str) -> list[str]:
@@ -107,7 +121,7 @@ def leer(client: Any, solo: set[str] = frozenset(), documentos: bool = False, gu
                                     or nombra_el_programa(html, p["nombre_programa"])):
                     continue
                 # A site whose plan has a layout of its own, read by its reader.
-                propio = plan_economicas_uba(html) if "economicas.uba.ar" in p["url_oficial"] else []
+                propio = _plan_propio(html, p["url_oficial"])
                 materias, fuente = propio or plan_de_posgrado(html) or plan_con_horas_entre_parentesis(html) \
                     or plan_con_materias_rotuladas(html), p["url_oficial"]
                 # The plan the page leaves to a page of its own ("Plan de estudios", linked): the verifier follows the same
