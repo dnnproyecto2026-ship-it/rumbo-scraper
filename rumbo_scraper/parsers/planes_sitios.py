@@ -7468,6 +7468,40 @@ def plan_docx_cuatrimestres(ruta: str) -> list[tuple[str, int]]:
     return materias
 
 
+def plan_unlar_ocr(texto: str) -> list[tuple[str, int]]:
+    """A UNLaR plan annex (a scanned ordinance, read by OCR): after the plan's summary, the
+    minimum contents by year: a heading per year ("Primer año") and a numbered heading per
+    subject ("01. Geología general (Anual 120 hs.)", "04. Matemática I (1º cuatrimestre, 90 hs.)").
+    The subjects are those whose numbers run 1, 2, 3... without a gap or a repeat, from the first
+    "Primer año" that is followed by "01."; OCR reads a number wrong now and then, so a plan whose
+    numbers do not run whole is not taken."""
+    anio = None
+    materias: list[tuple[str, int]] = []
+    esperado = 1
+    en_contenidos = False
+    for linea in (texto or "").splitlines():
+        linea = clean_text(linea)
+        m = re.fullmatch(r"(?i)(primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o", linea)
+        if m:
+            anio = _NUMERO_DE_ANIO[m.group(1).lower()]
+            continue
+        fila = re.match(r"^(\d{1,2})\s*[.,]\s+(\S.*?)\s*\(([^()]*\bhs?\b\.?[^()]*)\)?\s*$", linea)
+        if fila and anio is not None:
+            numero = int(fila.group(1))
+            if numero == 1 and not en_contenidos:
+                en_contenidos = True
+            if not en_contenidos:
+                continue
+            if numero != esperado:
+                return []
+            esperado += 1
+            _agregar(materias, fila.group(2), anio)
+    anios = [a for _, a in materias]
+    if not materias or anios != sorted(anios) or sorted(set(anios)) != list(range(1, max(anios) + 1)):
+        return []
+    return materias
+
+
 def plan_letras_bajo_anios(texto: str) -> list[tuple[str, int]]:
     """A plan table like ``plan_numerados_bajo_anios``'s whose rows are lettered
     in order instead of numbered ("A  Biología", "B  Salud Pública", ...,

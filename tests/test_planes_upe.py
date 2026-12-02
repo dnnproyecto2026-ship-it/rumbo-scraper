@@ -1392,3 +1392,30 @@ class PlanDocxCuatrimestresTests(unittest.TestCase):
         texto = _texto_del_docx(open(self._docx(self.FILAS), "rb").read())
         self.assertIn("Organización Industrial", texto)
         self.assertIn("Trabajo Final", texto)
+
+
+class PlanUnlarOcrTests(unittest.TestCase):
+    TEXTO = """ANEXO UNICO - ORDENANZA N" 206
+PLAN DE ESTUDIOS CARRERA GEOLOGÍA
+Primer año
+01. Geología general (Anual 120 hs.)
+La Tierra en el cosmos. El tiempo en geología.
+02. Tecnologías de la computación aplicadas a la geología I (1º cuatrimestre, 60 hs.)
+Informática. Concepto.
+Lic. Eduardo D. Varas
+Secretario Relator Técnico
+Segundo año
+03. Geomorfología (1º Cuatrimestre, 105 hs.)
+Génesis y características de las geoformas.
+"""
+
+    def test_asignaturas_numeradas_bajo_cada_anio(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_unlar_ocr
+
+        self.assertEqual(plan_unlar_ocr(self.TEXTO), [
+            ("Geología general", 1), ("Tecnologías de la computación aplicadas a la geología I", 1), ("Geomorfología", 2)])
+
+    def test_un_numero_perdido_no_se_lee(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_unlar_ocr
+
+        self.assertEqual(plan_unlar_ocr(self.TEXTO.replace("03. Geomorfología", "04. Geomorfología")), [])
