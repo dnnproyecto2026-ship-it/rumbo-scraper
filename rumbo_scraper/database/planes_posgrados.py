@@ -30,7 +30,7 @@ from rumbo_scraper.database.completar_posgrados import _NO_ES_SU_PAGINA, _docume
 from rumbo_scraper.spiders.generico import _enlace_al_plan
 from rumbo_scraper.parsers.datos_posgrado import (nombra_el_programa, plan_con_horas_entre_parentesis, plan_con_materias_rotuladas,
                                                   plan_de_posgrado, plan_economicas_uba, plan_en_lineas, plan_fiuba,
-                                                  plan_unlu, plan_untref, plan_usal)
+                                                  plan_unlu, plan_untref, plan_usal, plan_fcjs)
 from rumbo_scraper.parsers.unidad import es_la_pagina_de
 from rumbo_scraper.spiders.visitante import Visitante
 
@@ -77,6 +77,8 @@ def _plan_propio(html: str, url: str) -> list[str]:
 
 def _plan_enlazado(html: str, url: str) -> list[str]:
     """The plan a programme's linked page lists; FIUBA's has a layout of its own."""
+    if "fcjs.unl.edu.ar" in url:
+        return plan_fcjs(html)
     if "fi.uba.ar" in url:
         return plan_fiuba(html)
     return plan_de_posgrado(html) or plan_con_horas_entre_parentesis(html) or plan_con_materias_rotuladas(html)

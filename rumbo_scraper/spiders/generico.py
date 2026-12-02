@@ -522,7 +522,8 @@ def _enlace_al_plan(html: str, pagina: str, dominios: tuple[str, ...]) -> str | 
         label = clean_text(anchor.get_text(" ", strip=True))
         href = clean_text(anchor["href"])
         junto = re.sub(r"[-_]+", " ", f"{label} {href}")
-        if not _PLAN.search(junto):
+        # A university-wide list of electives in a menu (UNL) is nobody's plan.
+        if not _PLAN.search(junto) or "asignaturas electivas" in junto.lower():
             continue
         url = urljoin(pagina, href).split("#")[0]
         if url.lower().endswith(".pdf") or not _es_propio(url, dominios):

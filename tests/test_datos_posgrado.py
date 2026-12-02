@@ -2,7 +2,8 @@
 
 import unittest
 
-from rumbo_scraper.parsers.datos_posgrado import datos_de_posgrado, limpio, nombra_el_programa, titulo_mencionado, duracion_mencionada, plan_de_posgrado, plan_fiuba, plan_unlu, plan_untref, plan_usal
+from rumbo_scraper.spiders.generico import _enlace_al_plan
+from rumbo_scraper.parsers.datos_posgrado import datos_de_posgrado, limpio, nombra_el_programa, titulo_mencionado, duracion_mencionada, plan_de_posgrado, plan_fiuba, plan_unlu, plan_untref, plan_usal, plan_fcjs
 
 LISTA_DE_DATOS = """
 <html><head><title>Universidad Nacional de X</title></head><body>
@@ -240,6 +241,19 @@ class PlanesPorSitio(unittest.TestCase):
         html = ("<h3>Plan de estudios</h3><p>" + "<br/>".join(f"- {n}" for n in self.NOMBRES)
                 + "</p><p>MATERIAS OPTATIVAS</p><p>- Cine</p>")
         self.assertEqual(plan_untref(html), self.NOMBRES)
+
+    def test_derecho_unl_modulos_numerados_y_nombres_con_creditos(self):
+        numerados = "<p>Inicio » Plan de Estudios</p>" + "".join(
+            f"<p>Módulo {i}:</p><p>{n} (2UCAs)</p>" for i, n in enumerate(self.NOMBRES, 1)) + "<p>descarga de archivos</p>"
+        self.assertEqual(plan_fcjs(numerados), self.NOMBRES)
+        con_creditos = "<p>» Plan</p>" + "".join(f"<p>{n} (5 UCAs)</p>" for n in self.NOMBRES)
+        self.assertEqual(plan_fcjs(con_creditos), self.NOMBRES)
+
+    def test_el_menu_de_electivas_no_es_el_plan(self):
+        html = ('<a href="/academica/asignaturas-electivas/">Asignaturas electivas</a>'
+                '<a href="https://www.fcjs.unl.edu.ar/x/plan-de-estudios/">Consultar</a>')
+        self.assertEqual(_enlace_al_plan(html, "https://www.unl.edu.ar/carreras/x/", ("unl.edu.ar",)),
+                         "https://www.fcjs.unl.edu.ar/x/plan-de-estudios/")
 
 
 if __name__ == "__main__":

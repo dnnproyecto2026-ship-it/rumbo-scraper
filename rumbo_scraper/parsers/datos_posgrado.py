@@ -564,3 +564,35 @@ def plan_untref(html: str) -> list[str]:
     texto = re.sub(r"(?i)<br\s*/?>|</p>|</li>|</h\d>|</div>", "\n", resto)
     con_guion = [l.strip() for l in unescape(re.sub(r"<[^>]+>", " ", texto)).split("\n") if re.match(r"\s*[-–]\s+\S", l)]
     return _nombres_de_plan(de_tabla) or _nombres_de_plan(con_guion)
+
+
+_MARCA_FCJS = re.compile(r"(?i)^(?:m[óo]dulo|materia|unidad|secci[óo]n)\s*(?:n[º°]\s*)?(?:\d{1,2}|[IVXL]{1,5})\s*(?:[:.\-–]|$)\s*(.*)$")
+_CREDITOS_FCJS = re.compile(r"(?i)\s*\([^()]*(?:UCAs?\b|\bhoras\b|\bhs\b)[^()]*\)\.?$")
+
+
+def plan_fcjs(html: str) -> list[str]:
+    """A plan page of UNL's law school: modules numbered ("Módulo 3: name", the name sometimes on the next line), names
+    with their credits in brackets, or a list."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    texto = soup.get_text("\n", strip=True)
+    if "»" not in texto:
+        return []
+    texto = re.split(r"(?i)descarga de archivos|©", texto[texto.rfind("»"):])[0]
+    lineas = [" ".join(l.split()) for l in texto.split("\n")]
+    numeradas: list[str] = []
+    for i, linea in enumerate(lineas):
+        marca = _MARCA_FCJS.match(linea)
+        if not marca:
+            continue
+        nombre = marca.group(1).strip() or (lineas[i + 1] if i + 1 < len(lineas) else "")
+        if _MARCA_FCJS.match(nombre):
+            nombre = _MARCA_FCJS.match(nombre).group(1)
+        numeradas.append(_CREDITOS_FCJS.sub("", nombre))
+    con_creditos = [_CREDITOS_FCJS.sub("", l) for l in lineas
+                    if _CREDITOS_FCJS.search(l) and len(_CREDITOS_FCJS.sub("", l)) > 4 and len(l) <= 160]
+    for nombres in (numeradas, con_creditos):
+        nombres = _nombres_de_plan([n for n in nombres if ". " not in n[:20] or len(n) < 100])
+        if nombres:
+            return nombres
+    lista = [li.get_text(" ", strip=True) for ol in soup.find_all("ol") for li in ol.find_all("li", recursive=False)]
+    return _nombres_de_plan([n for n in lista if len(n) <= 120])
