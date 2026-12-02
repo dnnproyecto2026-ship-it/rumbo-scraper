@@ -6248,7 +6248,7 @@
   ],
   "revisado": "2026-11-29"
  },
-{
+ {
   "universidad": "UNER",
   "carrera": "Ingeniería Agronómica",
   "carrera_id": null,
@@ -6258,7 +6258,7 @@
   ],
   "revisado": "2026-11-29"
  },
-{
+ {
   "universidad": "UNER",
   "carrera": "Licenciatura en Turismo",
   "carrera_id": null,
@@ -6268,7 +6268,7 @@
   ],
   "revisado": "2026-11-29"
  },
-{
+ {
   "universidad": "UNCA",
   "carrera": "Ingeniería de Minas",
   "carrera_id": null,
@@ -9312,31 +9312,31 @@
   "universidad": "UNAJ",
   "carrera": "Tecnicatura Universitaria en Farmacia Hospitalaria",
   "carrera_id": null,
-  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "motivo": "El PDF (Cohorte 2020, 23 asignaturas por año) parte una palabra en dos celdas («FARMACOTECNI» / «A I»): dos nombres no se reconstruyen sin adivinar. No se carga.",
   "documentos": [
    "https://www.unaj.edu.ar/wp-content/uploads/2020/02/TUFH_Nuevo-sistema-Cohorte-2020.pdf"
   ],
-  "revisado": "2026-11-30"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNAJ",
   "carrera": "Tecnicatura en Emergencias Sanitarias y Desastres",
   "carrera_id": null,
-  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "motivo": "El plan del PDF (versión con correlatividades nuevas, 22 asignaturas) llega a tercer año, pero la página de la carrera dice «Duración: 2 años y 6 meses» (Plan 2012) y la base 2 años: no coinciden. No se carga hasta saber cuál es la duración vigente.",
   "documentos": [
    "https://www.unaj.edu.ar/wp-content/uploads/2025/03/TESD_Version-con-correlatividades-nuevas-PDF-1.pdf"
   ],
-  "revisado": "2026-11-30"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNAJ",
   "carrera": "Licenciatura en Enfermería",
   "carrera_id": null,
-  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
+  "motivo": "El PDF (Plan 2018, 47 asignaturas) repite la numeración 42-44 en tres bloques de «Orientación» a elegir (Trasplante, Neonatal, Cuidados Críticos, Violencia y Salud, Cuidados Domiciliarios, Neurociencias): un plan único mezclaría orientaciones. No se carga.",
   "documentos": [
    "https://www.unaj.edu.ar/wp-content/uploads/2018/11/Licenciatura-en-Enfermeria_Plan-2018.pdf"
   ],
-  "revisado": "2026-11-30"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNAJ",
@@ -9345,16 +9345,6 @@
   "motivo": "El listado de asignaturas llega a cuarto año y la oferta dura cinco: no es seguro que sea el plan entero.",
   "documentos": [
    "https://www.unaj.edu.ar/wp-content/uploads/2020/03/Sistema-de-correlatividades_Lic-en-Administracion.pdf"
-  ],
-  "revisado": "2026-11-30"
- },
- {
-  "universidad": "UNAJ",
-  "carrera": "Licenciatura en Gestión Ambiental",
-  "carrera_id": null,
-  "motivo": "El plan publicado no sale entero con los lectores (nombres partidos que no se reconstruyen sin adivinar, orientaciones o tablas mezcladas).",
-  "documentos": [
-   "https://www.unaj.edu.ar/wp-content/uploads/2021/02/Asignaturas-y-corelatividades-Gestion-Ambiental.pdf"
   ],
   "revisado": "2026-11-30"
  },
@@ -10312,21 +10302,21 @@
   "universidad": "UNLaM",
   "carrera": "Tecnicatura en Electrónica",
   "carrera_id": null,
-  "motivo": "El plan publicado no sale entero con los lectores (sin años claros, por áreas o ciclos, o una tabla que se mezcla con el resto de la página).",
+  "motivo": "La página del plan (ingenieria.unlam.edu.ar, idArticulo=37) es la de la orientación en sonido y grabación (30 asignaturas en 2 años) y trae tres «Proyecto final … (x)» a elegir y un nombre cortado («Mapas de ruido, parámetros»): no es un plan único. No se carga.",
   "documentos": [
    "https://ingenieria.unlam.edu.ar/index.php?seccion=3&idArticulo=37"
   ],
-  "revisado": "2026-11-30"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNLaM",
   "carrera": "Tecnicatura Universitaria en Web",
   "carrera_id": null,
-  "motivo": "El plan publicado no sale entero con los lectores (sin años claros, por áreas o ciclos, o una tabla que se mezcla con el resto de la página).",
+  "motivo": "La página del plan (ingenieria.unlam.edu.ar, idArticulo=36) lista 20 asignaturas hasta el 5.º cuatrimestre (1.728 h, 2 años y medio), pero la base y la guía del Ministerio dicen 2 años. No se carga hasta saber cuál es la duración vigente (el lector plan_ingenieria_unlam la lee entera).",
   "documentos": [
    "https://ingenieria.unlam.edu.ar/index.php?seccion=3&idArticulo=36"
   ],
-  "revisado": "2026-11-30"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNLaM",
@@ -10335,16 +10325,6 @@
   "motivo": "No se encontró el plan publicado: Rumbo URL returns 404; tried slug variants on unlam.edu.ar and artesymedios.unlam.edu.ar (404) and site search; career is new (Escuela de Artes, Medio",
   "documentos": [
    "https://www.unlam.edu.ar/academicas/tecnicatura-en-politicas-publicas-y-gestion-ciudadana/"
-  ],
-  "revisado": "2026-11-30"
- },
- {
-  "universidad": "UNLaM",
-  "carrera": "Ingeniería Mecánica",
-  "carrera_id": null,
-  "motivo": "El plan publicado no sale entero con los lectores (sin años claros, por áreas o ciclos, o una tabla que se mezcla con el resto de la página).",
-  "documentos": [
-   "https://www.unlam.edu.ar/wp-content/uploads/2024/08/Ingenieria-Mecanica-PLAN-DE-ESTUDIOS.pdf"
   ],
   "revisado": "2026-11-30"
  },
@@ -10510,31 +10490,11 @@
  },
  {
   "universidad": "UNDAV",
-  "carrera": "Tecnicatura Universitaria en Mantenimiento Industrial del Sector Automotriz",
-  "carrera_id": null,
-  "motivo": "El plan publicado no sale entero con los lectores (sin años claros, por áreas o ciclos, o una tabla que se mezcla con el resto de la página).",
-  "documentos": [
-   "https://www.undav.edu.ar/general/recursos/adjuntos/39317.docx"
-  ],
-  "revisado": "2026-11-30"
- },
- {
-  "universidad": "UNDAV",
   "carrera": "Licenciatura en Enfermería",
   "carrera_id": null,
   "motivo": "El plan publicado no sale entero con los lectores (sin años claros, por áreas o ciclos, o una tabla que se mezcla con el resto de la página).",
   "documentos": [
    "https://www.undav.edu.ar/general/recursos/adjuntos/29680.pdf"
-  ],
-  "revisado": "2026-11-30"
- },
- {
-  "universidad": "UNDAV",
-  "carrera": "Tecnicatura Universitaria en Seguridad e Higiene de la Industria Mecánico-Automotriz",
-  "carrera_id": null,
-  "motivo": "El plan publicado no sale entero con los lectores (sin años claros, por áreas o ciclos, o una tabla que se mezcla con el resto de la página).",
-  "documentos": [
-   "https://www.undav.edu.ar/general/recursos/adjuntos/39316.docx"
   ],
   "revisado": "2026-11-30"
  },
@@ -10697,5 +10657,461 @@
    "https://www.eucs.unsj.edu.ar/panel_eucs/archivos/secciones/fbba998f-fcf1-11ee-bacc-467e7f6ad264.pdf"
   ],
   "revisado": "2026-11-30"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Arquitectura",
+  "carrera_id": "0e0d5309-dd5d-4f0c-8da5-dc0889b402ab",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Contador Público",
+  "carrera_id": "56c55b4f-8b37-4b79-a4f9-12f0af6a3ada",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Ingeniería Ambiental",
+  "carrera_id": "abe79eb8-8ccc-4cb4-925b-f692d2a635e3",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Ingeniería Biomédica",
+  "carrera_id": "c473e3fb-6e39-4f44-b9e7-0dff55f11ac5",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Ingeniería Electrónica",
+  "carrera_id": "af43463d-56ef-4127-9788-97ea25739e32",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Ingeniería Industrial",
+  "carrera_id": "75b72b27-5780-431f-bba9-0232cc9eef1a",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Ingeniería Nuclear",
+  "carrera_id": "fcbd9b7a-1318-4dc9-8eb9-7e3acbb6d344",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Ingeniería en Agrobiotecnología",
+  "carrera_id": "147f8a3e-205f-4167-8b25-36f4c65effd7",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Ingeniería en Alimentos",
+  "carrera_id": "82ec8fb1-7d3d-43f9-9077-fcfbf8d54ce5",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Ingeniería en Energía",
+  "carrera_id": "ed6f750e-ae3d-46ce-bbbc-374f378e96ca",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Ingeniería en Materiales",
+  "carrera_id": "f03b76c6-67cc-48aa-a1bb-d65b16c13056",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Ingeniería en Sistemas Espaciales",
+  "carrera_id": "135ce60f-1e3a-4afd-a500-ce27757199e0",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Ingeniería en Telecomunicaciones",
+  "carrera_id": "f624fc53-e2d5-4858-8fdc-a31ac327ca9f",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Ingeniería en Transporte",
+  "carrera_id": "cf3124d5-f8d8-423e-b198-40d43e74a76f",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Administración Pública",
+  "carrera_id": "6ad8672d-61fd-4925-9510-daffe45bc53f",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Administración y Gestión Empresarial",
+  "carrera_id": "d6778057-c334-460c-8559-2e4e9e4909ae",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Antropología Social y Cultural",
+  "carrera_id": "692ce36f-9efc-4602-b084-c0d93cc16db2",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Artes Escénicas",
+  "carrera_id": "40d7df65-72a0-45b4-a94b-b2a729731b30",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Biotecnología",
+  "carrera_id": "cb2af5cb-b610-4b16-b5f1-b21e23379e5e",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Ciencia Política",
+  "carrera_id": "fc969297-4d8f-48e0-a3a6-f423ade86c26",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Ciencia de Datos",
+  "carrera_id": "bd477727-dfcd-4170-998e-cb91e8558654",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Cine Documental",
+  "carrera_id": "48b9b25f-d238-472c-abde-b563b2c0ec36",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Conservación y Restauración del Patrimonio Cultural",
+  "carrera_id": "519f918f-0b72-4353-822d-53364db9c030",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Desarrollo de Software",
+  "carrera_id": "d69a578c-e289-48b3-8a91-ce9039b72300",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Economía",
+  "carrera_id": "087030be-54f9-4424-84db-15828e72da23",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Economía del Conocimiento",
+  "carrera_id": "b19f2b32-fa09-49c0-a9ec-3d34dfb859c3",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Educación",
+  "carrera_id": "5d073f52-2074-4b2f-9f4a-7be17f4fb175",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Enfermería",
+  "carrera_id": "cd3194f3-10a9-439d-8f58-79c5f1ba86f9",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Estudios de la Comunicación",
+  "carrera_id": "d8a78f01-6cc2-4ae7-9ec1-d298f580f894",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Filosofía",
+  "carrera_id": "3407e826-e8b9-432b-98f7-ce4d187c3c2d",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Fotografía",
+  "carrera_id": "97da8564-17d1-4d2a-8e30-7d16ae89ed4d",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Física Médica",
+  "carrera_id": "903f1375-af6e-44f7-814c-91212418d6f0",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Gestión y Tecnología Ferroviaria",
+  "carrera_id": "50cd0932-308b-4bea-8463-f0e5f604e250",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Historia",
+  "carrera_id": "1aea6c87-cc5b-4f2d-ad83-be4bc70d3f64",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Letras",
+  "carrera_id": "5d9ab7cf-4b99-41cd-89bd-b35c59f93632",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Música Argentina",
+  "carrera_id": "5521f75b-35e4-4b2d-850b-86858e691bd6",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Ortesis y Prótesis",
+  "carrera_id": "60391081-a42e-4b65-a7c6-5e57ef1cea02",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Prácticas Artísticas Contemporáneas",
+  "carrera_id": "62353272-5e1e-4329-97a1-1c12d223fb9b",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Psicopedagogía",
+  "carrera_id": "2cd54415-a8e3-41ca-a7ea-3dd9b9611fd5",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Relaciones Internacionales",
+  "carrera_id": "52bbacd4-8a90-4b6b-9c2f-ccc99b23d3a8",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Sociología",
+  "carrera_id": "c5383a87-d97a-4ac6-9366-8c9b3348de07",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Terapia Ocupacional",
+  "carrera_id": "4c04f5ce-4960-4466-b72c-1bbb7391f46b",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Licenciatura en Turismo",
+  "carrera_id": "c31f4a63-8e67-4133-bb00-1143e18cb162",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Martillero Público y Corredor de Comercio",
+  "carrera_id": "e9066b31-5977-45a0-85af-661a8d6ad716",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Profesorado Universitario de Ciencia Política",
+  "carrera_id": "5f65b343-1781-43d5-9a64-e3a282ee64be",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Profesorado Universitario en Historia",
+  "carrera_id": "a273ef3e-48f2-4f3d-9608-a0fd98c01deb",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Profesorado Universitario en Letras",
+  "carrera_id": "65ad254c-1403-400d-a4ef-60461792e527",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Profesorado de Ciencias de la Educación",
+  "carrera_id": "1acb58b3-900d-4cf0-aff1-ef7c33234bfe",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Profesorado de Filosofía",
+  "carrera_id": "32496db3-9d98-407f-b065-006efdd020a8",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Tecnicatura Universitaria en Acompañamiento Terapéutico",
+  "carrera_id": "f75ca61d-46df-4852-baba-fba3c1afcbd7",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Tecnicatura Universitaria en Animación 3D y Efectos Visuales",
+  "carrera_id": "1b7df201-b39f-4ec1-8a07-9bc25582796b",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Tecnicatura Universitaria en Aplicaciones Nucleares",
+  "carrera_id": "efd28dca-0333-45f9-88bb-b468e4ee07e6",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Tecnicatura Universitaria en Diagnóstico por Imágenes",
+  "carrera_id": "9a6f870b-719e-4d22-9f16-2e80a1f0eb8f",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Tecnicatura Universitaria en Guía de Turismo",
+  "carrera_id": "d23a7517-b94c-43a7-9b23-87810faa1cbc",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Tecnicatura Universitaria en Laboratorio",
+  "carrera_id": "240ef908-aec8-4619-9be2-69e3b3dbf667",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Tecnicatura Universitaria en Programación Informática",
+  "carrera_id": "8a44b712-5b14-431d-bac9-4301e5167259",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNSAM",
+  "carrera": "Tecnicatura Universitaria en Redes Informáticas",
+  "carrera_id": "c2a3ad67-1012-4419-bac6-04fa864b16c1",
+  "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
+  "documentos": [],
+  "revisado": "2026-12-01"
  }
 ]
