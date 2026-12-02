@@ -158,3 +158,23 @@ class DuracionSinLaPalabra(unittest.TestCase):
 
         html = "<html><body><h1>Maestría en Crítica y Difusión de las Artes</h1><p>Duración de cursada: cuatro cuatrimestres</p></body></html>"
         self.assertEqual(datos_de_posgrado(html, "Maestría en Crítica y Difusión de las Artes")["duracion_meses"], 24)
+
+
+class PlanConHorasEntreParentesis(unittest.TestCase):
+    def test_nombres_con_sus_horas_y_nombre_partido_en_dos_lineas(self):
+        from rumbo_scraper.parsers.datos_posgrado import plan_con_horas_entre_parentesis
+
+        html = ("<html><body><h2>Plan de estudios</h2><p>Carga horaria total: 704 horas, 44 créditos</p>"
+                "<p>PRIMER CICLO (192 hs)</p><p>2 seminarios obligatorios</p>"
+                "<p>Mito y religión en el mundo antiguo (64 hs.)</p>"
+                "<p>Economía y sociedad en la Antigüedad</p><p>(64 hs.)</p>"
+                "<p>Artes griegas y romanas (64 hs.)</p>"
+                "<p>Orientaciones de la filosofía antigua (64 hs.)</p></body></html>")
+        self.assertEqual(plan_con_horas_entre_parentesis(html), [
+            "Mito y religión en el mundo antiguo", "Economía y sociedad en la Antigüedad", "Artes griegas y romanas",
+            "Orientaciones de la filosofía antigua"])
+
+    def test_menos_de_cuatro_no_es_un_plan(self):
+        from rumbo_scraper.parsers.datos_posgrado import plan_con_horas_entre_parentesis
+
+        self.assertEqual(plan_con_horas_entre_parentesis("<p>Seminario de método (32 hs.)</p><p>Taller de tesis (64 hs.)</p>"), [])

@@ -400,3 +400,29 @@ def plan_en_lineas(lineas: list[str], documento: bool = False) -> list[str]:
         if 4 <= len(materias) <= 40 and not any(_NO_ES_UN_PLAN.search(m) for m in materias):
             return materias
     return []
+
+
+_NOMBRE_CON_HORAS = re.compile(r"^(?P<nombre>[A-ZÁÉÍÓÚÑ¿\"“][^()]{4,120}?)\s*\(\s*\d{1,3}\s*(?:hs?|horas)\.?\s*\)\.?$")
+_SOLO_HORAS = re.compile(r"^\(\s*\d{1,3}\s*(?:hs?|horas)\.?\s*\)\.?$")
+_NO_ES_UNA_MATERIA_CON_HORAS = re.compile(r"(?i)carga\s+horaria|total|cr[ée]ditos|obligatori|optativ|\bhoras\b|^\d|\bciclo\b|^eje\b|^orientaci[oó]n\b|^tronco\b|^tramo\b|^n[úu]cleo\b|^trayecto\b|^m[óo]dulo\s+\d")
+
+
+def plan_con_horas_entre_parentesis(html: str) -> list[str]:
+    """A plan that lists each subject with its hours in brackets ("Mito y religión en el mundo antiguo (64 hs.)"), the
+    name sometimes broken over the line before the brackets ("Economía y sociedad en la Antigüedad" / "(64 hs.)"): the
+    names, in order, when there are at least four."""
+    lineas = _lineas(html)
+    materias: list[str] = []
+    for i, linea in enumerate(lineas):
+        nombre = ""
+        if (m := _NOMBRE_CON_HORAS.match(linea)):
+            nombre = m.group("nombre")
+        elif _SOLO_HORAS.match(linea) and i:
+            nombre = lineas[i - 1]
+            if _NOMBRE_CON_HORAS.match(nombre) or _SOLO_HORAS.match(nombre):
+                continue
+        nombre = nombre.strip(" -–:;.")
+        if nombre and not _NO_ES_UNA_MATERIA_CON_HORAS.search(nombre) and not nombre.isupper() and len(nombre.split()) >= 2 \
+                and nombre not in materias:
+            materias.append(nombre)
+    return materias if len(materias) >= 4 else []
