@@ -7569,6 +7569,92 @@ def plan_undec_columnas(ruta: str) -> list[tuple[str, int]]:
     return materias
 
 
+def _plan_iusm_paginas(paginas: list[list[dict]]) -> list[tuple[str, int]]:
+    """The rows of an IUSM program's plan table from each page's words: under a heading per
+    year ("PRIMER AÑO"), a table headed "Cód / Asignaturas / Régimen" whose names, in lines of
+    their own, stand centred on their row's code. The codes run 01, 02, 03... with none missing,
+    or the plan is not read."""
+    ordinales = {"primer": 1, "segundo": 2, "tercer": 3, "cuarto": 4, "quinto": 5}
+    materias: dict[int, tuple[str, int]] = {}
+    anio = None
+    for palabras in paginas:
+        regimenes = [w for w in palabras if w["text"] == "Régimen"]
+        cabezas = [w["top"] for w in palabras if w["text"] == "Asignaturas"]
+        codigo_x = min((w["x0"] for w in palabras if w["text"] in ("Cód", "Cód.")), default=None)
+        if codigo_x is None or not regimenes or not cabezas:
+            continue
+        desde, hasta = codigo_x + 18, min(w["x0"] for w in regimenes) - 4
+        titulos = sorted((w["top"], ordinales[w["text"].lower()]) for i, w in enumerate(palabras[:-1])
+                         if w["text"].isupper() and w["text"].lower() in ordinales and palabras[i + 1]["text"].startswith("AÑO"))
+        codigos = sorted((w for w in palabras if re.fullmatch(r"\d{2}", w["text"]) and abs(w["x0"] - codigo_x) < 22),
+                         key=lambda w: w["top"])
+        fin = min((w["top"] for w in palabras if w["text"] == "CARGA" and w["top"] > min(cabezas)
+                   and any(q["text"] == "TOTAL" and abs(q["top"] - w["top"]) < 3 for q in palabras)), default=float("inf"))
+        nombres = [w for w in palabras
+                   if desde <= w["x0"] < hasta and w["top"] < fin and w["text"] != "Asignaturas"
+                   and not re.fullmatch(r"(?i)cuatrimestral|anual", w["text"])
+                   and not any(abs(w["top"] - t) < 4 for t, _ in titulos)
+                   and not any(abs(w["top"] - t) < 14 for t in cabezas)
+                   and codigos and codigos[0]["top"] - 30 < w["top"] < codigos[-1]["top"] + 30]
+        lineas: list[tuple[float, list[dict]]] = []
+        for w in sorted(nombres, key=lambda w: (w["top"], w["x0"])):
+            if lineas and w["top"] - lineas[-1][0] < 3:
+                lineas[-1][1].append(w)
+            else:
+                lineas.append((w["top"], [w]))
+        # (The tables' own captions: a cycle's total and degree, its title, the requirements'.)
+        lineas = [(t, li) for t, li in lineas if not re.match(r"CARGA HORARIA|T[ÍI]TULO:|(?:PRIMER|SEGUNDO) CICLO|OTROS REQUISITOS",
+                                                              " ".join(w["text"] for w in sorted(li, key=lambda w: w["x0"])))]
+        # A cell's text stands centred on its code: from its first line, its last is as far
+        # below the code as the first is above. Checked on every row.
+        del_codigo: dict[int, str] = {}
+        k = 0
+        for c in codigos:
+            if k >= len(lineas) or lineas[k][0] > c["top"] + 3:
+                return []
+            primera = lineas[k][0]
+            fin_de_celda = 2 * c["top"] - primera
+            propias = []
+            while k < len(lineas) and lineas[k][0] <= fin_de_celda + 3:
+                propias.append(lineas[k])
+                k += 1
+            if abs(propias[-1][0] - fin_de_celda) > 4:
+                return []
+            del_codigo[int(c["text"])] = clean_text(" ".join(w["text"] for _, li in propias for w in sorted(li, key=lambda w: w["x0"])))
+        for c in codigos:
+            previos = [n for t, n in titulos if t < c["top"]]
+            if previos:
+                anio = previos[-1]
+            numero = int(c["text"])
+            if anio is None:
+                continue
+            nombre = del_codigo.get(numero, "")
+            if nombre.isupper():
+                nombre = nombre.title()
+            if len(re.findall(r"[^\W\d_]", nombre)) < 3 or numero in materias:
+                return []
+            materias[numero] = (nombre, anio)
+    if not materias or sorted(materias) != list(range(1, len(materias) + 1)):
+        return []
+    return [materias[n] for n in sorted(materias)]
+
+
+def plan_iusm_programa(ruta: str) -> list[tuple[str, int]]:
+    """An IUSM program (PDF): the plan table in its first pages that have one."""
+    import pdfplumber
+
+    paginas: list[list[dict]] = []
+    with pdfplumber.open(ruta) as pdf:
+        for pagina in pdf.pages:
+            palabras = pagina.extract_words(x_tolerance=1.5, y_tolerance=2)
+            textos = {w["text"] for w in palabras}
+            if "Contenidos" in textos and "Mínimos" in textos and paginas:
+                break
+            if "Asignaturas" in textos and "Régimen" in textos:
+                paginas.append(palabras)
+    return _plan_iusm_paginas(paginas)
+
+
 def plan_letras_bajo_anios(texto: str) -> list[tuple[str, int]]:
     """A plan table like ``plan_numerados_bajo_anios``'s whose rows are lettered
     in order instead of numbered ("A  Biología", "B  Salud Pública", ...,

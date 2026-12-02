@@ -1447,3 +1447,25 @@ class PlanUndecColumnasTests(unittest.TestCase):
 
         with mock.patch("pdfplumber.open", return_value=Pdf()):
             self.assertEqual(p.plan_undec_columnas("x.pdf"), [("Introducción a la Biología", 1), ("Microbiología Agrícola", 2)])
+
+
+class PlanIusmProgramaTests(unittest.TestCase):
+    def _pagina(self):
+        def w(texto, x0, top):
+            return {"text": texto, "x0": x0, "top": top, "bottom": top + 8}
+        return [w("PRIMER", 280, 40), w("AÑO", 330, 40), w("Cód", 62, 60), w("Asignaturas", 100, 60), w("Régimen", 230, 60),
+                w("01", 65, 100), w("Derecho", 100, 95), w("Naval", 100, 105),
+                w("02", 65, 125), w("Matemática", 100, 125), w("Anual", 228, 125),
+                w("CARGA", 100, 150), w("HORARIA", 140, 150), w("SEGUNDO", 280, 160), w("AÑO", 330, 160),
+                w("03", 65, 200), w("TRABAJO", 100, 200), w("FINAL", 150, 200)]
+
+    def test_nombres_centrados_en_su_codigo(self):
+        from rumbo_scraper.parsers.planes_sitios import _plan_iusm_paginas
+
+        self.assertEqual(_plan_iusm_paginas([self._pagina()]), [("Derecho Naval", 1), ("Matemática", 1), ("Trabajo Final", 2)])
+
+    def test_una_celda_que_no_queda_centrada_no_se_lee(self):
+        from rumbo_scraper.parsers.planes_sitios import _plan_iusm_paginas
+
+        pagina = [p for p in self._pagina() if p["text"] != "Naval"]
+        self.assertEqual(_plan_iusm_paginas([pagina]), [])
