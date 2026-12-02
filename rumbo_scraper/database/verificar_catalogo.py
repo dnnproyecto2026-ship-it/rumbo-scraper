@@ -326,6 +326,15 @@ def _leer_pdf(contenido: bytes) -> tuple[str, bool]:
                         partes.append(v.CORTE)
     except Exception:
         pass
+    # A Calibri whose "ti" and "fí" have no Unicode ("Matemá\ufffdco", IUGNA's plans): the text
+    # with them told apart by the glyphs' widths.
+    if any("\ufffd" in parte for parte in partes):
+        from rumbo_scraper.parsers.ligaduras import texto_reparado
+
+        try:
+            partes.append(texto_reparado(contenido) or "")
+        except Exception:
+            pass
     # And the text as laid out: a name pdfplumber glues to the next column
     # comes apart there.
     import html

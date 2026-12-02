@@ -8672,111 +8672,31 @@
   "universidad": "IUGNA",
   "carrera": "Calígrafo Público Nacional",
   "carrera_id": null,
-  "motivo": "El PDF del plan pierde la ligadura \"ti\" en el texto (\"Prác�cas\", \"É�ca\"): los nombres no se pueden copiar fieles a lo que dice el documento.",
+  "motivo": "El PDF del plan (3 páginas) no trae la tabla con filas numeradas por año que se lee en los demás: falta un lector.",
   "documentos": [
    "https://www.iugna.edu.ar/assets/pdfs/escusuper/PlanEstudiosCaligrafoPublico.pdf"
   ],
-  "revisado": "2026-11-30"
- },
- {
-  "universidad": "IUGNA",
-  "carrera": "Licenciatura en Administración Pública",
-  "carrera_id": null,
-  "motivo": "El PDF del plan pierde la ligadura \"ti\" en el texto (\"Prác�cas\", \"É�ca\"): los nombres no se pueden copiar fieles a lo que dice el documento.",
-  "documentos": [
-   "https://www.iugna.edu.ar/assets/pdfs/escugen/ESCUGEN_administracion_publica_2020-566.pdf"
-  ],
-  "revisado": "2026-11-30"
- },
- {
-  "universidad": "IUGNA",
-  "carrera": "Licenciatura en Criminalística",
-  "carrera_id": null,
-  "motivo": "El PDF del plan pierde la ligadura \"ti\" en el texto (\"Prác�cas\", \"É�ca\"): los nombres no se pueden copiar fieles a lo que dice el documento.",
-  "documentos": [
-   "https://www.iugna.edu.ar/assets/pdfs/escugen/ESCUGEN_criminalistica_2019-4025.pdf"
-  ],
-  "revisado": "2026-11-30"
- },
- {
-  "universidad": "IUGNA",
-  "carrera": "Licenciatura en Gestión y Seguridad de las Tecnologías de la Información",
-  "carrera_id": null,
-  "motivo": "El PDF del plan pierde la ligadura \"ti\" en el texto (\"Prác�cas\", \"É�ca\"): los nombres no se pueden copiar fieles a lo que dice el documento.",
-  "documentos": [
-   "https://www.iugna.edu.ar/assets/pdfs/escugen/ESCUGEN_gestion_y_seguridad_2017-164.pdf"
-  ],
-  "revisado": "2026-11-30"
- },
- {
-  "universidad": "IUGNA",
-  "carrera": "Licenciatura en Seguridad Pública",
-  "carrera_id": null,
-  "motivo": "El PDF del plan pierde la ligadura \"ti\" en el texto (\"Prác�cas\", \"É�ca\"): los nombres no se pueden copiar fieles a lo que dice el documento.",
-  "documentos": [
-   "https://www.iugna.edu.ar/assets/pdfs/escugen/ESCUGEN_seguridad_publica_2018.pdf"
-  ],
-  "revisado": "2026-11-30"
- },
- {
-  "universidad": "IUGNA",
-  "carrera": "Tecnicatura Universitaria en Seguridad Pública y Ciudadana con orientación en Administración Pública",
-  "carrera_id": null,
-  "motivo": "El PDF del plan pierde la ligadura \"ti\" en el texto (\"Prác�cas\", \"É�ca\"): los nombres no se pueden copiar fieles a lo que dice el documento.",
-  "documentos": [
-   "https://www.iugna.edu.ar/assets/pdfs/escusub/TECNICATURAS_escusub_ADM_PUB2.pdf"
-  ],
-  "revisado": "2026-11-30"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "IUGNA",
   "carrera": "Tecnicatura Universitaria en Seguridad Pública y Ciudadana con orientación en Investigación Criminal",
   "carrera_id": null,
-  "motivo": "El PDF del plan pierde la ligadura \"ti\" en el texto (\"Prác�cas\", \"É�ca\"): los nombres no se pueden copiar fieles a lo que dice el documento.",
+  "motivo": "El plan (33 asignaturas, horas que suman el total) se lee entero, pero el verificador no encuentra de corrido «Introducción a la Metodología de la Investigación en Ciencias Sociales», partido en dos renglones: no se carga.",
   "documentos": [
    "https://www.iugna.edu.ar/assets/pdfs/escusub/TECNICATURAS_escusub_INVESTIG_CRIM.pdf"
   ],
-  "revisado": "2026-11-30"
- },
- {
-  "universidad": "IUGNA",
-  "carrera": "Tecnicatura Universitaria en Seguridad Pública y Ciudadana con orientación en Gestión de las Comunicaciones",
-  "carrera_id": null,
-  "motivo": "El PDF del plan pierde la ligadura \"ti\" en el texto (\"Prác�cas\", \"É�ca\"): los nombres no se pueden copiar fieles a lo que dice el documento.",
-  "documentos": [
-   "https://www.iugna.edu.ar/assets/pdfs/escusub/TECNICATURAS_escusub_GESTION_COM.pdf"
-  ],
-  "revisado": "2026-11-30"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "IUGNA",
   "carrera": "Tecnicatura Universitaria en Seguridad Pública y Ciudadana con orientación en Seguridad Vial",
   "carrera_id": null,
-  "motivo": "El PDF del plan pierde la ligadura \"ti\" en el texto (\"Prác�cas\", \"É�ca\"): los nombres no se pueden copiar fieles a lo que dice el documento.",
+  "motivo": "Las horas de las 32 filas leídas suman 2.656 y el plan declara 2.704: falta una fila de 48 horas que no se identifica. No se carga.",
   "documentos": [
    "https://www.iugna.edu.ar/assets/pdfs/escusub/TECNICATURAS_escusub_SEG_VIAL.pdf"
   ],
-  "revisado": "2026-11-30"
- },
- {
-  "universidad": "IUGNA",
-  "carrera": "Tecnicatura Universitaria en Seguridad Pública y Ciudadana",
-  "carrera_id": null,
-  "motivo": "El PDF del plan pierde la ligadura \"ti\" en el texto (\"Prác�cas\", \"É�ca\"): los nombres no se pueden copiar fieles a lo que dice el documento.",
-  "documentos": [
-   "https://www.iugna.edu.ar/assets/pdfs/escusub/TECNICATURAS_escusub_SEG_PUB_Y_CIU.pdf"
-  ],
-  "revisado": "2026-11-30"
- },
- {
-  "universidad": "IUGNA",
-  "carrera": "Tecnicatura Universitaria en Seguridad Pública y Ciudadana con orientación en Criminalística",
-  "carrera_id": null,
-  "motivo": "El PDF del plan pierde la ligadura \"ti\" en el texto (\"Prác�cas\", \"É�ca\"): los nombres no se pueden copiar fieles a lo que dice el documento.",
-  "documentos": [
-   "https://www.iugna.edu.ar/assets/pdfs/escusub/TECNICATURAS_escusub_CRIMINALISTICA.pdf"
-  ],
-  "revisado": "2026-11-30"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UCCuyo",

@@ -7738,6 +7738,59 @@ def plan_ucami_columnas(ruta: str) -> list[tuple[str, int]]:
     return _plan_ucami_palabras(palabras, titulos)
 
 
+def plan_iugna(texto: str) -> list[tuple[str, int]]:
+    """IUGNA's plans (the text with its ligatures read, `parsers.ligaduras`): after "Plan de
+    estudio", a heading per year ("Primer año") and a row per subject: its number, its name,
+    its term ("Anual", "1º C", "Cuatrimestral"), its weekly and total hours. The plan is read
+    only when the rows' total hours add up to the sheet's own "Carga horaria total" (the last
+    one: a licenciatura gives its technician's first): a row lost would show. A long name goes
+    on in the line after its row. (The numbers do
+    not tell: the technicians' orientations share subjects, whose numbers jump.)"""
+    fila = re.compile(r"^\s*\d{2,3}\s+(\S.*?)\s+(?:Anual|[12]\s*[º°]\s*C(?:uatrimestre)?|Cuatrimestral)\s+\d+\s+([\d.]+)")
+    filas: list[list] = []
+    horas = 0
+    declarado = None
+    anio = None
+    dentro = False
+    abierta = False  # the line before was a row: a long name may go on in this one
+    for linea in (texto or "").splitlines():
+        total = re.search(r"(?i)carga horaria total:?\s*([\d.]+)\s*horas", linea)
+        if total and dentro:
+            declarado = int(total.group(1).replace(".", ""))
+        if re.match(r"(?i)^\s*plan de estudios?\s*$", linea):
+            dentro = True
+            continue
+        if not dentro:
+            continue
+        m = re.fullmatch(r"(?i)\s*(primer|segundo|tercer|cuarto|quinto)\s+a[ñn]o\s*", linea)
+        if m:
+            anio, abierta = _NUMERO_DE_ANIO[m.group(1).lower()], False
+            continue
+        m = fila.match(linea)
+        if m and anio is not None:
+            filas.append([m.group(1), anio])
+            horas += int(m.group(2).replace(".", ""))
+            abierta = True
+            continue
+        # "Comunicación Oral y Escrita en las Intervenciones" / "de Gendarmería Nacional".
+        sigue = linea.strip()
+        if abierta and sigue and len(sigue) < 60 and not re.search(r"\d|:", sigue) \
+                and not re.match(r"(?i)t[íi]tulo\b|n[úu]mero\b|carga\b|plan\b|total\b|asignatura", sigue):
+            filas[-1][0] = f"{filas[-1][0]} {sigue}"
+            continue
+        if sigue:
+            abierta = False
+    materias: list[tuple[str, int]] = []
+    for nombre, a in filas:
+        if "\ufffd" in nombre or _CONECTOR_FINAL.search(nombre):
+            return []
+        _agregar(materias, nombre, a)
+    anios = sorted({a for _, a in materias})
+    if not materias or declarado != horas or len(materias) != len(filas) or anios != list(range(1, len(anios) + 1)):
+        return []
+    return materias
+
+
 def plan_letras_bajo_anios(texto: str) -> list[tuple[str, int]]:
     """A plan table like ``plan_numerados_bajo_anios``'s whose rows are lettered
     in order instead of numbered ("A  Biología", "B  Salud Pública", ...,

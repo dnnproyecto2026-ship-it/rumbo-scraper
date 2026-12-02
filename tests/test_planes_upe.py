@@ -1485,3 +1485,40 @@ class PlanUcamiPalabrasTests(unittest.TestCase):
         self.assertEqual(_plan_ucami_palabras(palabras, [(1, 280.0, 10.0), (2, 280.0, 110.0)]), [
             ("Anatomía Funcional e Imagenológica", 1), ("Bioquímica", 1), ("Inglés I", 1),
             ("Fisiología", 2), ("Biofísica", 2), ("Genética", 2)])
+
+
+class PlanIugnaTests(unittest.TestCase):
+    TEXTO = """Perfil del egresado
+Plan de estudio
+Primer año
+NÚMERO ASIGNATURA RÉGIMEN CARGA SEMANAL CARGA TOTAL CORRELATIVIDADES
+01 Ética y Derechos Humanos Cuatrimestral 2 32 -
+59 Contabilidad Pública Anual 3 96 -
+Segundo año
+14 Química Analítica 1º C 3 48 203
+Carga horaria total: 176 horas reloj
+"""
+
+    def test_lee_las_filas_cuando_las_horas_suman_el_total(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_iugna
+
+        self.assertEqual(plan_iugna(self.TEXTO), [("Ética y Derechos Humanos", 1), ("Contabilidad Pública", 1), ("Química Analítica", 2)])
+
+    def test_un_nombre_que_sigue_en_el_renglon_siguiente(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_iugna
+
+        texto = self.TEXTO.replace("59 Contabilidad Pública Anual 3 96 -\n", "59 Comunicación en las Intervenciones de Anual 3 96 -\n        Gendarmería Nacional\n")
+        self.assertIn(("Comunicación en las Intervenciones de Gendarmería Nacional", 1), plan_iugna(texto))
+
+    def test_si_falta_una_fila_las_horas_no_suman(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_iugna
+
+        self.assertEqual(plan_iugna(self.TEXTO.replace("59 Contabilidad Pública Anual 3 96 -\n", "")), [])
+
+    def test_las_ligaduras_sin_unicode_por_el_ancho_del_glifo(self):
+        from rumbo_scraper.parsers.ligaduras import ROTA, _letras
+
+        self.assertEqual(_letras("ABC+Calibri", 0.557, "co"), "ti")
+        self.assertEqual(_letras("ABC+Calibri", 0.529, "sica"), "fí")
+        self.assertEqual(_letras("ABC+Calibri-Bold", 0.585, "tulo"), "tí")
+        self.assertEqual(_letras("ABC+Arial", 0.557, "co"), ROTA)
