@@ -659,3 +659,51 @@ def plan_ucasal(html: str) -> list[str]:
         if lineas[i + 1] == "+" and lineas[i] != "+" and len(lineas[i]) <= 120:
             nombres.append(lineas[i])
     return _nombres_de_plan([n for n in nombres if not re.match(r"(?i)(seminarios$|actividades extracurriculares|curso de nivelaci)", n)])
+
+
+_COLUMNA_DE_PDF = re.compile(r"(?i)^(asignaturas?|materias?|cursos?( y seminarios)?|seminarios?|actividades curriculares|"
+                             r"denominaci[óo]n( de (la )?(asignatura|actividad( curricular)?))?|(nombre de la )?(actividad|espacio) curricular|"
+                             r"m[óo]dulos? / asignaturas?)$")
+
+
+def nombres_de_tablas(tablas: list[list[list[str | None]]]) -> list[str]:
+    """The subjects of a plan document's tables: the column headed "Asignatura" (or the like), carried into the tables
+    of the same width that follow without a heading (the table broken over a page)."""
+    nombres: list[str] = []
+    columna: int | None = None
+    ancho = 0
+    for tabla in tablas:
+        filas = [[" ".join((celda or "").split()) for celda in fila] for fila in tabla]
+        if not filas:
+            continue
+        desde = None
+        for i, fila in enumerate(filas[:3]):
+            j = next((j for j, c in enumerate(fila) if _COLUMNA_DE_PDF.match(c)), None)
+            if j is not None:
+                columna, ancho, desde = j, len(fila), i + 1
+                break
+        if desde is None:
+            if columna is None or len(filas[0]) != ancho:
+                columna = None
+                continue
+            desde = 0
+        nombres += [f[columna] for f in filas[desde:] if columna < len(f) and sum(map(bool, f)) > 1
+                    and not _NO_ES_CURSO_UNQ.search(f[columna]) and not _COLUMNA_DE_PDF.match(f[columna])]
+    nombres = _nombres_de_plan(nombres)
+    # A PDF that loses its spaces ("TallerDeLenguajes") gives no names to keep.
+    pegados = sum(len(n) > 14 and " " not in n.strip() for n in nombres)
+    return nombres if pegados * 4 <= len(nombres) and len(nombres) <= 60 else []
+
+
+def plan_en_tablas_pdf(contenido: bytes, paginas_max: int = 20) -> list[str]:
+    """`nombres_de_tablas` over a PDF's first pages; nothing from a file that cannot be read."""
+    from io import BytesIO
+
+    import pdfplumber
+
+    try:
+        with pdfplumber.open(BytesIO(contenido)) as documento:
+            tablas = [t for pagina in documento.pages[:paginas_max] for t in pagina.extract_tables()]
+    except Exception:
+        return []
+    return nombres_de_tablas(tablas)

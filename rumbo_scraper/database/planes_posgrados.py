@@ -28,16 +28,17 @@ from typing import Any
 from urllib.parse import urlparse
 
 from rumbo_scraper.database.completar_posgrados import _NO_ES_SU_PAGINA, _documentos
-from rumbo_scraper.spiders.generico import _enlace_al_plan
+from rumbo_scraper.spiders.generico import _documento_del_plan, _enlace_al_plan
 from rumbo_scraper.parsers.datos_posgrado import (nombra_el_programa, plan_con_horas_entre_parentesis, plan_con_materias_rotuladas,
                                                   plan_de_posgrado, plan_economicas_uba, plan_en_lineas, plan_fiuba,
                                                   plan_unlu, plan_untref, plan_usal, plan_fcjs,
-                                                  plan_unq, plan_ucasal)
+                                                  plan_unq, plan_ucasal, plan_en_tablas_pdf)
 from rumbo_scraper.parsers.unidad import es_la_pagina_de
 from rumbo_scraper.spiders.visitante import Visitante
 
 PAUSA = 0.8
 SITIOS_A_LA_VEZ = 8
+MAX_PDF = 5_000_000
 HALLADOS = Path("data/planes_posgrados_hallados.json")
 # A programme page's asides read with its plan: a download, its director, the
 # fees, a requirement, its accreditation (ITBA, UDE, UNC, UNaM, UBA).
@@ -85,6 +86,16 @@ def _plan_enlazado(html: str, url: str) -> list[str]:
     if "fi.uba.ar" in url:
         return plan_fiuba(html)
     return plan_de_posgrado(html) or plan_con_horas_entre_parentesis(html) or plan_con_materias_rotuladas(html)
+
+
+def _plan_del_documento(visitante: Visitante, url: str) -> list[str]:
+    try:
+        contenido = visitante.client.get(url).content
+    except Exception:
+        return []
+    if not contenido.startswith(b"%PDF") or len(contenido) > MAX_PDF:
+        return []
+    return plan_en_tablas_pdf(contenido)
 
 
 def sin_paginas_repetidas(hallados: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -147,6 +158,12 @@ def leer(client: Any, solo: set[str] = frozenset(), documentos: bool = False, gu
                         otra = visitante.get(enlace)
                         time.sleep(PAUSA)
                         materias, fuente = (_plan_enlazado(otra, enlace) if otra else []), enlace
+                # The plan's own document, read by the cells of its tables (the one the verifier opens too).
+                if not materias and (documento := _documento_del_plan(html, p["url_oficial"], _dominios_de(p["url_oficial"]))):
+                    materias = _plan_del_documento(visitante, documento)
+                    if materias:
+                        fuente = documento
+                    time.sleep(PAUSA)
                 # A plan's PDF flattens its table: names run into their
                 # columns and teachers' names in (tried 2026-09-28, 17 plans,
                 # most unusable). Only on request.

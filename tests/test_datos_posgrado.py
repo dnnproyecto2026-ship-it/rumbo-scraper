@@ -3,7 +3,7 @@
 import unittest
 
 from rumbo_scraper.spiders.generico import _enlace_al_plan
-from rumbo_scraper.parsers.datos_posgrado import datos_de_posgrado, limpio, nombra_el_programa, titulo_mencionado, duracion_mencionada, plan_de_posgrado, plan_fiuba, plan_unlu, plan_untref, plan_usal, plan_fcjs, plan_unq, plan_ucasal
+from rumbo_scraper.parsers.datos_posgrado import datos_de_posgrado, limpio, nombra_el_programa, titulo_mencionado, duracion_mencionada, plan_de_posgrado, plan_fiuba, plan_unlu, plan_untref, plan_usal, plan_fcjs, plan_unq, plan_ucasal, nombres_de_tablas
 
 LISTA_DE_DATOS = """
 <html><head><title>Universidad Nacional de X</title></head><body>
@@ -259,6 +259,15 @@ class PlanesPorSitio(unittest.TestCase):
     def test_ucasal_el_nombre_de_cada_bloque_desplegable(self):
         html = "<p>PLAN DE ESTUDIO</p>" + "".join(f"<h4>{n}</h4><span>+</span><p>Tema de la unidad.</p>" for n in self.NOMBRES)
         self.assertEqual(plan_ucasal(html + "<h3>CUERPO DOCENTE</h3><p>Otra cosa</p><p>+</p>"), self.NOMBRES)
+
+    def test_tablas_de_pdf_por_la_columna_de_asignatura_y_la_que_sigue_sin_encabezado(self):
+        primera = [["Código", "Asignatura", "Horas"], ["1", self.NOMBRES[0], "40"], ["2", self.NOMBRES[1], "40"]]
+        sigue = [["3", "Economía\nPolítica", "40"], ["4", self.NOMBRES[3], "40"], ["", "Total de horas", "160"]]
+        self.assertEqual(nombres_de_tablas([primera, sigue, [["Docente", "Cargo"], ["Ana", "Titular"]]]), self.NOMBRES)
+
+    def test_un_pdf_que_pierde_los_espacios_no_se_lee(self):
+        tabla = [["Asignatura", "h"]] + [[n, "4"] for n in ("TallerDeLenguajesI", "TallerDeLenguajesII", "PolíticasDeComunicación", "Gestión")]
+        self.assertEqual(nombres_de_tablas([tabla]), [])
 
     def test_el_menu_de_electivas_no_es_el_plan(self):
         html = ('<a href="/academica/asignaturas-electivas/">Asignaturas electivas</a>'
