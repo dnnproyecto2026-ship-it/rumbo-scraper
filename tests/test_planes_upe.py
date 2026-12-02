@@ -1335,3 +1335,20 @@ class PlanTablasUnajTests(unittest.TestCase):
             self.assertEqual(p.plan_tablas_unaj("x.pdf"), [("Matemática", 1), ("Taller trabajo integrador", 1), ("Biología General", 2)])
             tablas[0][4][0] = "5"  # a number missing: not read whole
             self.assertEqual(p.plan_tablas_unaj("x.pdf"), [])
+
+
+class PlanIngenieriaUnlamTests(unittest.TestCase):
+    PAGINA = ("<p>Primer año</p><table><tr><td>2619</td><td>Programación Básica I</td><td>1C</td></tr>"
+              "<tr><td>2620</td><td>Informática General</td><td>1C</td></tr></table>"
+              "<p>Segundo año</p><table><tr><td>2625</td><td>Programación Web II</td><td>3C</td></tr></table>")
+
+    def test_lee_las_tablas_bajo_cada_anio(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_ingenieria_unlam
+
+        self.assertEqual(plan_ingenieria_unlam(self.PAGINA),
+                         [("Programación Básica I", 1), ("Informática General", 1), ("Programación Web II", 2)])
+
+    def test_un_anio_salteado_no_se_lee(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_ingenieria_unlam
+
+        self.assertEqual(plan_ingenieria_unlam(self.PAGINA.replace("Segundo año", "Tercer año")), [])

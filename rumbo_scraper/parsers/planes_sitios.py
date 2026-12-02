@@ -7402,6 +7402,28 @@ def plan_tablas_unaj(ruta: str) -> list[tuple[str, int]]:
     return materias
 
 
+def plan_ingenieria_unlam(html: str) -> list[tuple[str, int]]:
+    """The UNLaM's engineering department pages (ingenieria.unlam.edu.ar, "Plan de estudio"): a
+    heading per year ("Primer año"), a table per term under it whose rows are the subject's
+    code (four figures), its name, its term, its weekly hours and its previous subjects. A
+    plan with a year left out is not read."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    materias: list[tuple[str, int]] = []
+    anio = None
+    for nodo in soup.descendants:
+        if isinstance(nodo, str):
+            m = re.fullmatch(r"(?i)\s*(primer|segundo|tercer|cuarto|quinto)\s+a[ñn]o\s*", nodo)
+            if m:
+                anio = _NUMERO_DE_ANIO[m.group(1).lower()]
+        elif nodo.name == "tr" and anio is not None:
+            celdas = [clean_text(c.get_text(" ")) for c in nodo.find_all(["td", "th"])]
+            if len(celdas) >= 2 and re.fullmatch(r"\d{4}", celdas[0]) and celdas[1]:
+                _agregar(materias, celdas[1], anio)
+    if sorted({a for _, a in materias}) != list(range(1, max((a for _, a in materias), default=0) + 1)):
+        return []
+    return materias
+
+
 def plan_letras_bajo_anios(texto: str) -> list[tuple[str, int]]:
     """A plan table like ``plan_numerados_bajo_anios``'s whose rows are lettered
     in order instead of numbered ("A  Biología", "B  Salud Pública", ...,
