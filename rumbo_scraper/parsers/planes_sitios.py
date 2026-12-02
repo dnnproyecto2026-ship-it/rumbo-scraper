@@ -7279,6 +7279,9 @@ def plan_exactas_unlp(texto: str) -> list[tuple[str, int]]:
     anio = None
     ultima = None
     nucleos = False
+    nucleo = 0
+    codigos: list[str] = []
+    apariciones: dict[str, set[int]] = {}
     vistos: set[str] = set()
     for linea in texto.splitlines():
         e = encabezado.match(linea)
@@ -7289,19 +7292,25 @@ def plan_exactas_unlp(texto: str) -> list[tuple[str, int]]:
             continue
         if re.match(r"(?i)\s*(?:asignaturas optativas|optativas|electivas)\b", linea):
             break
-        # Química's orientations ("NÚCLEO A" to "D") after the common years:
-        # their subjects all, each once (a subject is in the same year in each).
+        # Química's orientations ("NÚCLEO A" to "D") after the common years: a student
+        # takes one, so only what every student takes is the plan (the common years and
+        # what is in all the orientations); the subjects of one orientation are not.
         if re.fullmatch(r"\s*N[ÚU]CLEO\s+[A-Z]\s*", linea):
             nucleos, ultima = True, None
+            nucleo += 1
             continue
         m = fila.match(linea)
         if m:
             if m.group(1) in vistos:
                 if not nucleos:
                     break
+                apariciones.setdefault(m.group(1), set()).add(nucleo)
                 ultima = None
                 continue
             vistos.add(m.group(1))
+            if nucleos:
+                apariciones[m.group(1)] = {nucleo}
+            codigos.append(m.group(1))
             ultima = [m.group(2).strip(), anio]
             materias.append(ultima)
             inicio_del_nombre = m.start(2)
@@ -7322,12 +7331,14 @@ def plan_exactas_unlp(texto: str) -> list[tuple[str, int]]:
         elif cuerpo:
             ultima = None
     resultado: list[tuple[str, int]] = []
-    for nombre, a in materias:
+    for (nombre, a), codigo in zip(materias, codigos):
         # ("Materia Optativa: 1 a elección", "Materias Optativas (*): 2 a elección totales": a choice.)
         if re.match(r"(?i)materias?\s+optativas?", nombre):
             continue
         if _CONECTOR_FINAL.search(nombre):
             return []
+        if codigo in apariciones and len(apariciones[codigo]) < nucleo:
+            continue
         _agregar(resultado, nombre, a)
     return desde_el_primero(resultado)
 

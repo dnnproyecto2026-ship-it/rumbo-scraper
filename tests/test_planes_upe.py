@@ -1250,7 +1250,9 @@ class PlanExactasUnlpNucleosTests(unittest.TestCase):
    A0207                              Física II                   A0204-A0205              8h
                                                   TERCER AÑO
    Q0201                      Química Orgánica II                   A0212                  8h
+                                               NÚCLEO A
                                                CUARTO AÑO
+   Q0232                        Análisis Orgánico                   Q0208                   10 h
    Q0304                       Química Ambiental                  A0208-A0213              4h
                                                QUINTO AÑO
    Q0309                          Trabajo Final                        -                    13 h
@@ -1259,14 +1261,18 @@ class PlanExactasUnlpNucleosTests(unittest.TestCase):
                                                CUARTO AÑO
    Q0211                        Electroanalítica I                  Q0207                    6h
    Q0304                       Química Ambiental                  A0208-A0213                4h
+                                               QUINTO AÑO
+   Q0309                          Trabajo Final                        -                    13 h
 """
 
-    def test_nombre_partido_horas_y_nucleos(self):
+    def test_nombre_partido_horas_y_solo_lo_que_cursan_todos(self):
         from rumbo_scraper.parsers.planes_sitios import plan_exactas_unlp
 
+        # (A student takes one orientation: what is in only one is not the plan.)
         self.assertEqual(plan_exactas_unlp(self.TEXTO), [
             ("Álgebra, Cálculo Numérico y Geometría Analítica", 1), ("Análisis Matemático I", 1),
-            ("Física II", 2), ("Química Orgánica II", 3), ("Química Ambiental", 4), ("Trabajo Final", 5), ("Electroanalítica I", 4)])
+            ("Física II", 2), ("Química Orgánica II", 3), ("Química Ambiental", 4), ("Trabajo Final", 5)])
+
 
 
 class PlanUnlCuatrimestresTests(unittest.TestCase):
