@@ -66,6 +66,33 @@ def _especial(orientacion: str) -> Any:
 # school map gives it.
 DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
     "Buenos Aires": {
+        "Tecnicatura Superior en Higiene, Seguridad y Ambiente Laboral": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Higiene%20Segur%20y%20Ambiente%20Laboral%20-%20Res.%206183_25%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tabla_numerada),
+        "Tecnicatura Superior en Mecatrónica": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Mecatr%C3%B3nica%20-%20Res.%202728-22%20Res.%206334-25%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tabla_numerada),
+        "Tecnicatura Superior en Diseño y Producción de Indumentaria": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Dise%C3%B1o%20y%20Produccion%20Indumentaria%20-%20Res.%206191_25%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tabla_numerada),
+        "Tecnicatura Superior en Alimentos": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Alimentos%20-%20Res.%205563-23%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tabla_numerada),
+        "Tecnicatura Superior en Marketing": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Marketing%20-%20Res.%206184_25%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tabla_numerada),
+        "Tecnicatura Superior en Industria Textil e Indumentaria": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Industria%20Textil%20e%20Indumentaria%20-%20Res.%206190_25%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tabla_numerada),
+        "Tecnicatura Superior en Régimen Aduanero y Negocios Internacionales": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Regimen%20Aduanero%20y%20Neg.%20Internac.%20-%20Res.%205309-24%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tabla_numerada),
+        "Tecnicatura Superior en Diseño y Desarrollo de Productos Mecánicos": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Dise%C3%B1o%20y%20Desarrollo%20de%20Prod.%20Mecanicos%20-%20Res.%202727-22%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tabla_numerada),
+        "Tecnicatura Superior en Redes Informáticas": (
+            "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Redes%20Informaticas%20-%20Res.%204223_23%20y%20Anexos.pdf",
+            planes_sitios.plan_pba_tabla_numerada),
         "Tecnicatura Superior en Acompañamiento Terapéutico": (
             "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Acompa%C3%B1amiento%20Terap%C3%A9utico%20-%20Res.%201221_15%20y%20Anexos.pdf",
             planes_sitios.plan_modulos_ocr),
@@ -178,9 +205,6 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
         _SECUNDARIA + "Historia": (_PBA + "2024-03/Historia_0.pdf", planes_sitios.plan_diseno_pba),
         "Tecnicatura Superior en Enfermería": (
             "https://isfdyt89-bue.infd.edu.ar/sitio/carreras-2018/upload/546-16_Enfermeria.pdf",
-            planes_sitios.plan_carga_horaria),
-        "Tecnicatura Superior en Higiene, Seguridad y Ambiente Laboral": (
-            "https://iseta.edu.ar/iseta/wp-content/uploads/2025/12/Tec.-Sup-en-Higiene-Seguridad-y-ambiente-Laboral.pdf",
             planes_sitios.plan_carga_horaria),
         "Tecnicatura Superior en Higiene y Seguridad en el Trabajo": (
             _PBA + "2021-06/TS%20en%20Higiene%20y%20Seguridad%20en%20el%20trabajo%20-%20Res.%20320_13.pdf",

@@ -11082,3 +11082,45 @@ def plan_modulos_ocr(ruta: str) -> list[tuple[str, int]]:
 
 
 plan_modulos_ocr.ruta = True  # type: ignore[attr-defined]
+
+
+_ANIO_DE_FILA = re.compile(r"(?i)^([1-4])\s?(?:°|º|ro|do|er|to)\.?(?:\s*año)?$")
+_UNIDAD_CON_NUMERO = re.compile(r"^(\d{1,2})\s?[.\-–]\s?(?=\D)(.{3,})$")
+
+
+def unidades_de_tablas_numeradas(filas: list[list[str | None]]) -> list[tuple[str, int]]:
+    """Buenos Aires' structure tables that number their units: the year in the first column ("1° AÑO", "2do") and every
+    unit as "7. Name", left to right and top to bottom. Only the run 1, 2, 3... is taken; anything out of turn (a
+    certificate, a repeated cell) is not a unit of the plan. A name that ends in "y" or "de" goes on in the cell below;
+    with nothing there, the table is not read."""
+    limpias = [[" ".join((c or "").split()) for c in fila] for fila in filas]
+    materias: list[tuple[str, int]] = []
+    anio = 0
+    for i, celdas in enumerate(limpias):
+        marca = next((m for c in celdas[:2] if (m := _ANIO_DE_FILA.match(c))), None)
+        if marca:
+            anio = int(marca.group(1))
+        for j, celda in enumerate(celdas):
+            unidad = _UNIDAD_CON_NUMERO.match(celda)
+            if not (unidad and anio and int(unidad.group(1)) == len(materias) + 1):
+                continue
+            nombre = unidad.group(2)
+            if re.search(r"(?i)\b(y|e|de|del|la|las|los|en|para|al|con)$", nombre):
+                abajo = limpias[i + 1][j] if i + 1 < len(limpias) and j < len(limpias[i + 1]) else ""
+                if not abajo or _UNIDAD_CON_NUMERO.match(abajo):
+                    return []
+                nombre = f"{nombre} {abajo}"
+            materias.append((nombre.strip(" .*"), anio))
+    return materias if materias and materias[0][1] == 1 else []
+
+
+def plan_pba_tabla_numerada(ruta: str) -> list[tuple[str, int]]:
+    """`unidades_de_tablas_numeradas` over the ruled tables of a design's PDF."""
+    import pdfplumber
+
+    with pdfplumber.open(ruta) as documento:
+        filas = [fila for pagina in documento.pages for tabla in pagina.extract_tables() for fila in tabla]
+    return unidades_de_tablas_numeradas(filas)
+
+
+plan_pba_tabla_numerada.ruta = True
