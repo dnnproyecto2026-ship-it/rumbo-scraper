@@ -178,3 +178,17 @@ class PlanConHorasEntreParentesis(unittest.TestCase):
         from rumbo_scraper.parsers.datos_posgrado import plan_con_horas_entre_parentesis
 
         self.assertEqual(plan_con_horas_entre_parentesis("<p>Seminario de método (32 hs.)</p><p>Taller de tesis (64 hs.)</p>"), [])
+
+
+class PlanConMateriasRotuladas(unittest.TestCase):
+    def test_bloques_materia_regimen_horas(self):
+        from rumbo_scraper.parsers.datos_posgrado import plan_con_materias_rotuladas
+
+        bloque = "<p>Materia: {}</p><p>Régimen: cuatrimestre</p><p>Horas totales: 32</p><p>Programa: PDF Ver programa</p>"
+        html = "<h2>Plan de estudios</h2>" + bloque.format("Actividades complementarias") + "".join(
+            bloque.format(n) for n in ("Aprendizaje en Política Pública", "Competitividad y cadena de valor",
+                                       "Estado y territorio", "Metodología de la investigación"))
+        self.assertEqual(plan_con_materias_rotuladas(html), [
+            "Aprendizaje en Política Pública", "Competitividad y cadena de valor", "Estado y territorio",
+            "Metodología de la investigación"])
+        self.assertEqual(plan_con_materias_rotuladas(bloque.format("Una sola")), [])

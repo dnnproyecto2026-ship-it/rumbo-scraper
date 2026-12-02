@@ -426,3 +426,22 @@ def plan_con_horas_entre_parentesis(html: str) -> list[str]:
                 and nombre not in materias:
             materias.append(nombre)
     return materias if len(materias) >= 4 else []
+
+
+_MATERIA_ROTULADA = re.compile(r"(?i)^(?:materia|asignatura|seminario|curso|m[óo]dulo|taller|unidad\s+curricular)\s*:\s*(?P<nombre>\S.{3,120})$")
+
+
+def plan_con_materias_rotuladas(html: str) -> list[str]:
+    """A plan whose page gives each subject as a labelled block ("Materia: Aprendizaje en Política Pública", then its
+    "Régimen", "Horas totales", "Programa"; the UNTDF's): the names, when there are at least four. An activity that is
+    not a subject ("Actividades complementarias", the thesis) is left out."""
+    materias: list[str] = []
+    for linea in _lineas(html):
+        m = _MATERIA_ROTULADA.match(linea)
+        if not m:
+            continue
+        nombre = m.group("nombre").strip(" -–:;.")
+        if re.search(r"(?i)complementari|^tesis\b|trabajo\s+final|^\W*$|^(?:ninguna|sin)\b", nombre) or nombre in materias:
+            continue
+        materias.append(nombre)
+    return materias if len(materias) >= 4 else []

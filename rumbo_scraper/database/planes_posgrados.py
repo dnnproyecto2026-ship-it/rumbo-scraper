@@ -28,8 +28,8 @@ from urllib.parse import urlparse
 
 from rumbo_scraper.database.completar_posgrados import _NO_ES_SU_PAGINA, _documentos
 from rumbo_scraper.spiders.generico import _enlace_al_plan
-from rumbo_scraper.parsers.datos_posgrado import (nombra_el_programa, plan_con_horas_entre_parentesis, plan_de_posgrado,
-                                                  plan_economicas_uba, plan_en_lineas)
+from rumbo_scraper.parsers.datos_posgrado import (nombra_el_programa, plan_con_horas_entre_parentesis, plan_con_materias_rotuladas,
+                                                  plan_de_posgrado, plan_economicas_uba, plan_en_lineas)
 from rumbo_scraper.parsers.unidad import es_la_pagina_de
 from rumbo_scraper.spiders.visitante import Visitante
 
@@ -101,7 +101,8 @@ def leer(client: Any, solo: set[str] = frozenset(), documentos: bool = False, gu
                     continue
                 # A site whose plan has a layout of its own, read by its reader.
                 propio = plan_economicas_uba(html) if "economicas.uba.ar" in p["url_oficial"] else []
-                materias, fuente = propio or plan_de_posgrado(html) or plan_con_horas_entre_parentesis(html), p["url_oficial"]
+                materias, fuente = propio or plan_de_posgrado(html) or plan_con_horas_entre_parentesis(html) \
+                    or plan_con_materias_rotuladas(html), p["url_oficial"]
                 # The plan the page leaves to a page of its own ("Plan de estudios", linked): the verifier follows the same
                 # link, so the subjects are found there.
                 if not materias:
@@ -109,7 +110,7 @@ def leer(client: Any, solo: set[str] = frozenset(), documentos: bool = False, gu
                     if enlace:
                         otra = visitante.get(enlace)
                         time.sleep(PAUSA)
-                        materias, fuente = (plan_de_posgrado(otra) or plan_con_horas_entre_parentesis(otra) if otra else []), enlace
+                        materias, fuente = (plan_de_posgrado(otra) or plan_con_horas_entre_parentesis(otra) or plan_con_materias_rotuladas(otra) if otra else []), enlace
                 # A plan's PDF flattens its table: names run into their
                 # columns and teachers' names in (tried 2026-09-28, 17 plans,
                 # most unusable). Only on request.
