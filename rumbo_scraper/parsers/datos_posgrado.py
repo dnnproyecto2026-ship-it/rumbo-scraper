@@ -666,6 +666,20 @@ _COLUMNA_DE_PDF = re.compile(r"(?i)^(asignaturas?|materias?|cursos?( y seminario
                              r"m[óo]dulos? / asignaturas?)$")
 
 
+# A heading inside the table ("Objetivos", "Contenidos mínimos"), or a cell cut short.
+_NO_ES_CELDA_DE_MATERIA = re.compile(r"(?i)^(objetivos?|contenidos( m[íi]nimos.{0,3})?|t[ée]cnicas|fundamentaci[óo]n)$|\b(y|e|de|del|la|en|para|con)$")
+
+
+def documento_del_programa(texto: str, programa: str) -> bool:
+    """Whether a plan document is this programme's: it has to say its subject. A faculty's list of courses, linked from
+    every programme's page, does not."""
+    asunto = re.sub(r"^.*?\b(?:doctorado|maestria|especializacion|especialista|magister)\b(?:\s+(?:en|de)\b)?", "",
+                    comparison_key(programa))
+    palabras = [w for w in re.findall(r"[a-z]{4,}", asunto) if w not in ("para", "orientacion", "mencion", "carrera")]
+    dicho = comparison_key(texto)
+    return bool(palabras) and sum(w in dicho for w in palabras) >= max(1, round(len(palabras) * 0.8))
+
+
 def nombres_de_tablas(tablas: list[list[list[str | None]]]) -> list[str]:
     """The subjects of a plan document's tables: the column headed "Asignatura" (or the like), carried into the tables
     of the same width that follow without a heading (the table broken over a page)."""
@@ -689,13 +703,13 @@ def nombres_de_tablas(tablas: list[list[list[str | None]]]) -> list[str]:
             desde = 0
         nombres += [f[columna] for f in filas[desde:] if columna < len(f) and sum(map(bool, f)) > 1
                     and not _NO_ES_CURSO_UNQ.search(f[columna]) and not _COLUMNA_DE_PDF.match(f[columna])]
-    nombres = _nombres_de_plan(nombres)
+    nombres = _nombres_de_plan([n for n in nombres if not _NO_ES_CELDA_DE_MATERIA.search(n)])
     # A PDF that loses its spaces ("TallerDeLenguajes") gives no names to keep.
     pegados = sum(len(n) > 14 and " " not in n.strip() for n in nombres)
     return nombres if pegados * 4 <= len(nombres) and len(nombres) <= 60 else []
 
 
-def plan_en_tablas_pdf(contenido: bytes, paginas_max: int = 20) -> list[str]:
+def plan_en_tablas_pdf(contenido: bytes, programa: str, paginas_max: int = 20) -> list[str]:
     """`nombres_de_tablas` over a PDF's first pages; nothing from a file that cannot be read."""
     from io import BytesIO
 
@@ -703,7 +717,10 @@ def plan_en_tablas_pdf(contenido: bytes, paginas_max: int = 20) -> list[str]:
 
     try:
         with pdfplumber.open(BytesIO(contenido)) as documento:
-            tablas = [t for pagina in documento.pages[:paginas_max] for t in pagina.extract_tables()]
+            paginas = documento.pages[:paginas_max]
+            if not documento_del_programa("\n".join(p.extract_text() or "" for p in paginas[:4]), programa):
+                return []
+            tablas = [t for pagina in paginas for t in pagina.extract_tables()]
     except Exception:
         return []
     return nombres_de_tablas(tablas)

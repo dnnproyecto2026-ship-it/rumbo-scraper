@@ -88,14 +88,14 @@ def _plan_enlazado(html: str, url: str) -> list[str]:
     return plan_de_posgrado(html) or plan_con_horas_entre_parentesis(html) or plan_con_materias_rotuladas(html)
 
 
-def _plan_del_documento(visitante: Visitante, url: str) -> list[str]:
+def _plan_del_documento(visitante: Visitante, url: str, programa: str) -> list[str]:
     try:
         contenido = visitante.client.get(url).content
     except Exception:
         return []
     if not contenido.startswith(b"%PDF") or len(contenido) > MAX_PDF:
         return []
-    return plan_en_tablas_pdf(contenido)
+    return plan_en_tablas_pdf(contenido, programa)
 
 
 def sin_paginas_repetidas(hallados: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -160,7 +160,7 @@ def leer(client: Any, solo: set[str] = frozenset(), documentos: bool = False, gu
                         materias, fuente = (_plan_enlazado(otra, enlace) if otra else []), enlace
                 # The plan's own document, read by the cells of its tables (the one the verifier opens too).
                 if not materias and (documento := _documento_del_plan(html, p["url_oficial"], _dominios_de(p["url_oficial"]))):
-                    materias = _plan_del_documento(visitante, documento)
+                    materias = _plan_del_documento(visitante, documento, p["nombre_programa"])
                     if materias:
                         fuente = documento
                     time.sleep(PAUSA)

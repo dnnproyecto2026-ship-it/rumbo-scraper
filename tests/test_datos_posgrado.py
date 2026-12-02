@@ -3,7 +3,7 @@
 import unittest
 
 from rumbo_scraper.spiders.generico import _enlace_al_plan
-from rumbo_scraper.parsers.datos_posgrado import datos_de_posgrado, limpio, nombra_el_programa, titulo_mencionado, duracion_mencionada, plan_de_posgrado, plan_fiuba, plan_unlu, plan_untref, plan_usal, plan_fcjs, plan_unq, plan_ucasal, nombres_de_tablas
+from rumbo_scraper.parsers.datos_posgrado import datos_de_posgrado, limpio, nombra_el_programa, titulo_mencionado, duracion_mencionada, plan_de_posgrado, plan_fiuba, plan_unlu, plan_untref, plan_usal, plan_fcjs, plan_unq, plan_ucasal, nombres_de_tablas, documento_del_programa
 
 LISTA_DE_DATOS = """
 <html><head><title>Universidad Nacional de X</title></head><body>
@@ -268,6 +268,15 @@ class PlanesPorSitio(unittest.TestCase):
     def test_un_pdf_que_pierde_los_espacios_no_se_lee(self):
         tabla = [["Asignatura", "h"]] + [[n, "4"] for n in ("TallerDeLenguajesI", "TallerDeLenguajesII", "PolíticasDeComunicación", "Gestión")]
         self.assertEqual(nombres_de_tablas([tabla]), [])
+
+    def test_el_documento_tiene_que_nombrar_al_programa(self):
+        self.assertTrue(documento_del_programa("PLAN DE ESTUDIOS Maestría en Manejo Forestal y Desarrollo Local",
+                                               "Maestría en Manejo Forestal y Desarrollo Local"))
+        self.assertFalse(documento_del_programa("Cursos de posgrado: Anatomía, Bacteriología", "Doctorado en Energías Renovables"))
+
+    def test_una_celda_de_encabezado_o_cortada_no_es_materia(self):
+        tabla = [["Asignatura", "h"]] + [[n, "4"] for n in self.NOMBRES + ["Objetivos", "Contenidos Mínimos s", "Análisis y"]]
+        self.assertEqual(nombres_de_tablas([tabla]), self.NOMBRES)
 
     def test_el_menu_de_electivas_no_es_el_plan(self):
         html = ('<a href="/academica/asignaturas-electivas/">Asignaturas electivas</a>'
