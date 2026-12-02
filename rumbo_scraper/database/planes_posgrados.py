@@ -19,6 +19,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import threading
 import time
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -113,6 +114,16 @@ def leer(client: Any, solo: set[str] = frozenset(), documentos: bool = False, gu
     for p in pendientes:
         por_sitio[urlparse(p["url_oficial"]).hostname or ""].append(p)
 
+    # Kept programme by programme: one site with many programmes can outlast the engine's window on its own.
+    parciales: list[dict[str, Any]] = []
+    candado = threading.Lock()
+
+    def anotar(hallado: dict[str, Any]) -> None:
+        with candado:
+            parciales.append(hallado)
+            if guardar:
+                guardar(sin_paginas_repetidas(parciales))
+
     def un_sitio(programas: list[dict[str, Any]]) -> list[dict[str, Any]]:
         hallados = []
         with Visitante(timeout=25) as visitante:
@@ -160,15 +171,13 @@ def leer(client: Any, solo: set[str] = frozenset(), documentos: bool = False, gu
                     hallados.append({"posgrado_id": p["id"], "universidad_id": p["universidad_id"],
                                      "universidad": u, "programa": p["nombre_programa"],
                                      "url": p["url_oficial"], "fuente": fuente, "materias": materias})
+                    anotar(hallados[-1])
         return hallados
 
-    # Each site's findings are kept as soon as the site is done: a run the engine's window cuts short keeps what it read.
     todos: list[dict[str, Any]] = []
     with ThreadPoolExecutor(max_workers=SITIOS_A_LA_VEZ) as pool:
         for futuro in as_completed([pool.submit(un_sitio, programas) for programas in por_sitio.values()]):
             todos += futuro.result()
-            if guardar:
-                guardar(sin_paginas_repetidas(todos))
     return sin_paginas_repetidas(todos)
 
 
