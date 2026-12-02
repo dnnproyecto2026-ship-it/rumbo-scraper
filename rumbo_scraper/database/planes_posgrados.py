@@ -29,7 +29,7 @@ from urllib.parse import urlparse
 from rumbo_scraper.database.completar_posgrados import _NO_ES_SU_PAGINA, _documentos
 from rumbo_scraper.spiders.generico import _enlace_al_plan
 from rumbo_scraper.parsers.datos_posgrado import (nombra_el_programa, plan_con_horas_entre_parentesis, plan_con_materias_rotuladas,
-                                                  plan_de_posgrado, plan_economicas_uba, plan_en_lineas)
+                                                  plan_de_posgrado, plan_economicas_uba, plan_en_lineas, plan_fiuba)
 from rumbo_scraper.parsers.unidad import es_la_pagina_de
 from rumbo_scraper.spiders.visitante import Visitante
 
@@ -59,6 +59,13 @@ def parece_un_menu(materias: list[str]) -> bool:
 def _dominios_de(url: str) -> tuple[str, ...]:
     host = (urlparse(url).hostname or "").removeprefix("www.")
     return (host, host.split(".", 1)[-1]) if host.count(".") > 2 else (host,)
+
+
+def _plan_enlazado(html: str, url: str) -> list[str]:
+    """The plan a programme's linked page lists; FIUBA's has a layout of its own."""
+    if "fi.uba.ar" in url:
+        return plan_fiuba(html)
+    return plan_de_posgrado(html) or plan_con_horas_entre_parentesis(html) or plan_con_materias_rotuladas(html)
 
 
 def sin_paginas_repetidas(hallados: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -110,7 +117,7 @@ def leer(client: Any, solo: set[str] = frozenset(), documentos: bool = False, gu
                     if enlace:
                         otra = visitante.get(enlace)
                         time.sleep(PAUSA)
-                        materias, fuente = (plan_de_posgrado(otra) or plan_con_horas_entre_parentesis(otra) or plan_con_materias_rotuladas(otra) if otra else []), enlace
+                        materias, fuente = (_plan_enlazado(otra, enlace) if otra else []), enlace
                 # A plan's PDF flattens its table: names run into their
                 # columns and teachers' names in (tried 2026-09-28, 17 plans,
                 # most unusable). Only on request.

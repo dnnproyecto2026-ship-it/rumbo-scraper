@@ -14,6 +14,7 @@ Duration and modality are read from the page's labelled facts
 from __future__ import annotations
 
 import re
+from html import unescape
 
 from bs4 import BeautifulSoup
 
@@ -445,3 +446,46 @@ def plan_con_materias_rotuladas(html: str) -> list[str]:
             continue
         materias.append(nombre)
     return materias if len(materias) >= 4 else []
+
+
+_PAGINA_DE_PLAN_FIUBA = re.compile(r"<h1[^>]*>[^<]*(?:Plan de estudios|Asignaturas)</h1>")
+_OPCIONALES = re.compile(r"(?i)optativ|electiv|opcional")
+_DETALLE_DE_CURSO = re.compile(r"(?i)^[.•·\-–\s]*(docentes?|resumen de contenidos|contenidos|temas)\b")
+_NO_ES_CURSO = re.compile(r"(?i)^(inicio|cursada|se cursa|la |el |los |las |es |en |aprobar|abarca|materias |asignaturas|primer|segundo|"
+                          r"tercer|cuarto|\d|formato|cantidad|programa de contenidos|ver m[áa]s|elaborar|defender|cursos? (b[áa]sicos|avanzados)$|seminarios$|bloque|m[óo]dulo|ciclo|curso de nivelaci[óo]n$)|requisito|\bhoras\b|cr[ée]ditos")
+
+
+def plan_fiuba(html: str) -> list[str]:
+    """The subjects of a FIUBA plan page: either each name over its "Temario:", or one name per line under the heading
+    "<programme> - Plan de estudios", up to the optional ones. A page that describes each course (teachers, contents)
+    is not read."""
+    titulo = _PAGINA_DE_PLAN_FIUBA.search(html or "")
+    if not titulo:
+        return []
+    cuerpo = html[titulo.end():].split("<footer")[0]
+    cuerpo = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", cuerpo)
+    cuerpo = re.sub(r"(?i)</p>|<br\s*/?>|</li>|</tr>|</h\d>|</div>", "\n", cuerpo)
+    texto = unescape(re.sub(r"<[^>]+>", " ", cuerpo))
+    lineas = [" ".join(l.split()) for l in texto.split("\n")]
+    lineas = [l for l in lineas if l]
+    con_temario = [lineas[i - 1] for i, l in enumerate(lineas) if i and l.startswith("Temario:")]
+    if con_temario:
+        nombres = [n.rstrip(" :.") for n in con_temario]
+    else:
+        if any(_DETALLE_DE_CURSO.search(l) for l in lineas):
+            return []
+        nombres = []
+        for linea in lineas:
+            linea = re.sub(r"\s*\(\d+\s*horas?\)|^[.•·\-–]\s*|[.;]$", "", linea).strip()
+            if _OPCIONALES.search(linea):
+                # The heading of the optional ones ends the plan; a slot for one ("Electiva I") is only left out.
+                if len(nombres) >= 4 and re.search(r"(?i)asignaturas|materias|cursos|^(optativas|electivas|opcionales)$", linea):
+                    break
+                continue
+            if linea.endswith(":") or _NO_ES_CURSO.search(linea):
+                continue
+            if not (4 < len(linea) <= 100 and linea[0].isupper() and ". " not in linea and not linea.isupper()):
+                continue
+            nombres.append(linea)
+    nombres = list(dict.fromkeys(nombres))
+    return nombres if len(nombres) >= 4 else []

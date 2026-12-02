@@ -2,7 +2,7 @@
 
 import unittest
 
-from rumbo_scraper.parsers.datos_posgrado import datos_de_posgrado, limpio, nombra_el_programa, titulo_mencionado, duracion_mencionada, plan_de_posgrado
+from rumbo_scraper.parsers.datos_posgrado import datos_de_posgrado, limpio, nombra_el_programa, titulo_mencionado, duracion_mencionada, plan_de_posgrado, plan_fiuba
 
 LISTA_DE_DATOS = """
 <html><head><title>Universidad Nacional de X</title></head><body>
@@ -126,8 +126,6 @@ class DatosDePosgrado(unittest.TestCase):
                                              "Especialización en Enseñanza en Ciencias Exactas"), 18)
 
 
-if __name__ == "__main__":
-    unittest.main()
 
 
 class DuracionSinLaPalabra(unittest.TestCase):
@@ -192,3 +190,27 @@ class PlanConMateriasRotuladas(unittest.TestCase):
             "Aprendizaje en Política Pública", "Competitividad y cadena de valor", "Estado y territorio",
             "Metodología de la investigación"])
         self.assertEqual(plan_con_materias_rotuladas(bloque.format("Una sola")), [])
+
+
+class PlanFiuba(unittest.TestCase):
+    def test_un_nombre_por_linea_hasta_las_opcionales(self):
+        html = ("<h1 class='x'>Maestría en X - Plan de estudios</h1><div><p>Microbiología Sanitaria<br/>Modelos Matemáticos<br/>"
+                "Sedimentación y Filtración<br/>Estadística Aplicada<br/>Asignaturas de cursado opcional<br/>Química Sanitaria</p></div>")
+        self.assertEqual(plan_fiuba(html), ["Microbiología Sanitaria", "Modelos Matemáticos",
+                                            "Sedimentación y Filtración", "Estadística Aplicada"])
+
+    def test_el_nombre_sobre_su_temario(self):
+        html = "<h1>X - Asignaturas</h1>" + "".join(
+            f"<p><strong>{n}</strong><br/>Temario: cosas.</p>" for n in ("Física", "Lógica", "Redes", "Datos:"))
+        self.assertEqual(plan_fiuba(html), ["Física", "Lógica", "Redes", "Datos"])
+
+    def test_una_pagina_que_describe_cada_curso_no_se_lee(self):
+        html = ("<h1>X - Plan de estudios</h1><p>Geotecnia I<br/>Docentes: A y B<br/>Geotecnia II<br/>Fundaciones<br/>Túneles</p>")
+        self.assertEqual(plan_fiuba(html), [])
+
+    def test_otra_pagina_no_se_lee(self):
+        self.assertEqual(plan_fiuba("<h1>Contacto</h1><p>Aaaaa<br/>Bbbbb<br/>Ccccc<br/>Ddddd</p>"), [])
+
+
+if __name__ == "__main__":
+    unittest.main()
