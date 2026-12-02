@@ -2123,14 +2123,6 @@
  },
  {
   "universidad": "UADER",
-  "carrera": "Profesorado en Educación Física",
-  "carrera_id": "1e64312a-f111-426c-8262-459b602ffa1d",
-  "motivo": "El plan se publica como enlace a Google Drive; planes_manuales ya lo acepta si la ficha oficial lo enlaza, pero esta ficha todavía no se procesó.",
-  "documentos": [],
-  "revisado": "2026-12-02"
- },
- {
-  "universidad": "UADER",
   "carrera": "Profesorado en Instrumento",
   "carrera_id": "2b2c98c4-643a-4f20-ad8f-43162e05a680",
   "motivo": "El plan que enlaza la ficha oficial (Google Drive) es un PDF escaneado, sin texto: no se carga.",
@@ -2600,28 +2592,12 @@
  },
  {
   "universidad": "UADER",
-  "carrera": "Profesorado en Educación Especial",
-  "carrera_id": "d453cfc3-e80a-4ae6-9ba8-94d5317fcb20",
-  "motivo": "El plan se publica como enlace a Google Drive; planes_manuales ya lo acepta si la ficha oficial lo enlaza, pero esta ficha todavía no se procesó.",
-  "documentos": [],
-  "revisado": "2026-12-02"
- },
- {
-  "universidad": "UADER",
   "carrera": "Licenciatura en Automatización y Control de Procesos Industriales",
   "carrera_id": "d99d2111-1288-4d5d-879c-cc1564bfe183",
   "motivo": "La ficha oficial no enlaza ningún archivo de plan.",
   "documentos": [
    "https://ingresantes.uader.edu.ar/node/43"
   ],
-  "revisado": "2026-12-02"
- },
- {
-  "universidad": "UADER",
-  "carrera": "Profesorado en Música",
-  "carrera_id": "dbff70fb-bbaa-4aeb-8530-2629bef58f76",
-  "motivo": "El plan se publica como enlace a Google Drive; planes_manuales ya lo acepta si la ficha oficial lo enlaza, pero esta ficha todavía no se procesó.",
-  "documentos": [],
   "revisado": "2026-12-02"
  },
  {
