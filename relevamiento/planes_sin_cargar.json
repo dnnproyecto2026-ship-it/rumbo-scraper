@@ -7766,21 +7766,11 @@
   "universidad": "UCAMI",
   "carrera": "Odontología",
   "carrera_id": null,
-  "motivo": "El folleto del plan tiene la lista de materias como imagen, o con los años dibujados como gráficos: no se puede saber el año de cada materia sin adivinar.",
+  "motivo": "El PDF del plan (pdf/ODT.pdf, RM 975/2024, 50 asignaturas por año) dice «Duración: 5 años» y la base 6: no se carga hasta saber cuál es la vigente (el lector plan_ucami_columnas lo lee entero).",
   "documentos": [
    "http://www.ucami.edu.ar/pdf/ODT.pdf"
   ],
-  "revisado": "2026-11-30"
- },
- {
-  "universidad": "UCAMI",
-  "carrera": "Licenciatura en Kinesiología y Fisiatría",
-  "carrera_id": null,
-  "motivo": "El folleto del plan tiene la lista de materias como imagen, o con los años dibujados como gráficos: no se puede saber el año de cada materia sin adivinar.",
-  "documentos": [
-   "http://www.ucami.edu.ar/pdf/KINESIO.pdf"
-  ],
-  "revisado": "2026-11-30"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UCAMI",
@@ -7806,11 +7796,11 @@
   "universidad": "UCAMI",
   "carrera": "Medicina",
   "carrera_id": null,
-  "motivo": "El folleto del plan tiene la lista de materias como imagen, o con los años dibujados como gráficos: no se puede saber el año de cada materia sin adivinar.",
+  "motivo": "El PDF del plan (pdf/MED.pdf) pone viñeta propia a dos renglones de continuación («- Auxilios y Reanimación», «- Médica»): dos nombres saldrían cortados. No se carga.",
   "documentos": [
    "http://www.ucami.edu.ar/pdf/MED.pdf"
   ],
-  "revisado": "2026-11-30"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "IUNIR",
@@ -9105,16 +9095,6 @@
   "motivo": "El certificado del sitio no verifica (falla la conexión segura): no se intenta saltarlo.",
   "documentos": [
    "https://iusm.edu.ar/carreras/16"
-  ],
-  "revisado": "2026-11-30"
- },
- {
-  "universidad": "IUSM",
-  "carrera": "Licenciatura en Seguridad Marítima",
-  "carrera_id": null,
-  "motivo": "El certificado del sitio no verifica (falla la conexión segura): no se intenta saltarlo.",
-  "documentos": [
-   "https://iusm.edu.ar/carreras/23"
   ],
   "revisado": "2026-11-30"
  },

@@ -1469,3 +1469,19 @@ class PlanIusmProgramaTests(unittest.TestCase):
 
         pagina = [p for p in self._pagina() if p["text"] != "Naval"]
         self.assertEqual(_plan_iusm_paginas([pagina]), [])
+
+
+class PlanUcamiPalabrasTests(unittest.TestCase):
+    def test_columnas_bajo_cada_anio_sin_optativas(self):
+        from rumbo_scraper.parsers.planes_sitios import _plan_ucami_palabras
+
+        def w(texto, x0, top):
+            return {"text": texto, "x0": x0, "top": top}
+        palabras = [w("-", 280, 20), w("Anatomía", 285, 20), w("Funcional", 330, 20), w("e", 370, 20),
+                    w("Imagenológica", 287, 28), w("-", 280, 38), w("Bioquímica", 285, 38), w("-", 280, 48), w("Inglés", 285, 48), w("I", 310, 48),
+                    w("-", 280, 120), w("Fisiología", 285, 120), w("-", 280, 130), w("Optativa", 285, 130), w("I", 320, 130),
+                    w("-", 280, 140), w("Biofísica", 285, 140), w("-", 280, 150), w("Genética", 285, 150),
+                    w("Campus", 280, 220)]
+        self.assertEqual(_plan_ucami_palabras(palabras, [(1, 280.0, 10.0), (2, 280.0, 110.0)]), [
+            ("Anatomía Funcional e Imagenológica", 1), ("Bioquímica", 1), ("Inglés I", 1),
+            ("Fisiología", 2), ("Biofísica", 2), ("Genética", 2)])

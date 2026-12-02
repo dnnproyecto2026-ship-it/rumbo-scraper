@@ -7655,6 +7655,89 @@ def plan_iusm_programa(ruta: str) -> list[tuple[str, int]]:
     return _plan_iusm_paginas(paginas)
 
 
+def _plan_ucami_palabras(palabras: list[dict], titulos: list[tuple[int, float, float]]) -> list[tuple[str, int]]:
+    """A UCAMI plan sheet: a column under each year's heading (``titulos``: year, left, top) of
+    subjects marked "-", a long name going on in the next line indented under it. A column ends
+    at the next heading under it or at a wide space. A place to choose (an optativa, an
+    electiva) is not a subject; "(8 semanas)", how long a rotation lasts, is not its name.
+    A year without subjects, or a year left out, and the plan is not read."""
+    materias: list[tuple[str, int]] = []
+    for anio, x, y in sorted(titulos):
+        abajo = min((t for _, u, t in titulos if abs(u - x) < 30 and t > y + 10), default=float("inf"))
+        lineas: list[list[dict]] = []
+        for w in sorted((w for w in palabras if x - 8 <= w["x0"] < x + 112 and y + 6 < w["top"] < abajo - 4),
+                        key=lambda w: (w["top"], w["x0"])):
+            if lineas and w["top"] - lineas[-1][0]["top"] < 3:
+                lineas[-1].append(w)
+            else:
+                lineas.append([w])
+        nombres: list[str] = []
+        previa = y
+        abierta = False
+        for linea in lineas:
+            linea = sorted(linea, key=lambda w: w["x0"])
+            if linea[0]["top"] - previa > 26:
+                break
+            previa = linea[0]["top"]
+            texto = " ".join(w["text"] for w in linea)
+            if texto.startswith("-"):
+                nombres.append(texto.lstrip("- "))
+                abierta = True
+            elif texto.endswith(":"):
+                abierta = False  # a caption inside the column ("Internado Rotatorio:")
+            elif abierta and linea[0]["x0"] > x + 1:
+                nombres[-1] = f"{nombres[-1]} {texto}"
+            else:
+                abierta = False
+        de_este = []
+        for nombre in nombres:
+            nombre = clean_text(re.sub(r"\s*\(\s*\d+\s*semanas?\s*\)", "", nombre, flags=re.I)).strip(" -.")
+            if not nombre or re.match(r"(?i)(?:optativa|electiva)\b", nombre):
+                continue
+            de_este.append((nombre, anio))
+        if len(de_este) < 3:
+            return []
+        materias += de_este
+    anios = sorted({a for _, a in materias})
+    if not materias or anios != list(range(1, len(anios) + 1)):
+        return []
+    return materias
+
+
+def plan_ucami_columnas(ruta: str) -> list[tuple[str, int]]:
+    """A UCAMI plan sheet (PDF): the subjects from its text; the year headings, which most
+    sheets draw as graphics, from where tesseract reads them on the page."""
+    import csv as _csv
+    import subprocess
+    import tempfile
+    from pathlib import Path
+
+    import pdfplumber
+
+    ordinales = {"PRIMER": 1, "SEGUNDO": 2, "TERCER": 3, "CUARTO": 4, "QUINTO": 5, "SEXTO": 6}
+    puntos = 72 / 200
+    with tempfile.TemporaryDirectory() as carpeta:
+        subprocess.run(["pdftoppm", "-r", "200", "-gray", "-png", "-f", "1", "-l", "1", ruta, f"{carpeta}/p"], check=True)
+        imagen = next(Path(carpeta).glob("p*.png"))
+        salida = subprocess.run(["tesseract", str(imagen), "-", "-l", "spa", "--psm", "11", "tsv"],
+                                capture_output=True, text=True, check=True).stdout
+    leidas = [f for f in _csv.DictReader(salida.splitlines(), delimiter="\t", quoting=_csv.QUOTE_NONE) if (f.get("text") or "").strip()]
+    titulos = []
+    for f in leidas:
+        if f["text"] in ordinales and any(g["text"] == "AÑO" and abs(int(g["top"]) - int(f["top"])) < 15
+                                          and 0 < int(g["left"]) - int(f["left"]) < 250 for g in leidas):
+            titulos.append((ordinales[f["text"]], int(f["left"]) * puntos, int(f["top"]) * puntos))
+    with pdfplumber.open(ruta) as pdf:
+        palabras = pdf.pages[0].extract_words(x_tolerance=1.5, y_tolerance=2)
+    # A heading written as text (Odontología's) is where the text says it is.
+    escritos = [(ordinales[w["text"]], w["x0"], w["top"]) for i, w in enumerate(palabras[:-1])
+                if w["text"] in ordinales and palabras[i + 1]["text"] == "AÑO" and abs(palabras[i + 1]["top"] - w["top"]) < 3]
+    titulos = escritos + [t for t in titulos if t[0] not in {a for a, _, _ in escritos}]
+    if not titulos or len({a for a, _, _ in titulos}) != len(titulos):
+        return []
+    return _plan_ucami_palabras(palabras, titulos)
+
+
 def plan_letras_bajo_anios(texto: str) -> list[tuple[str, int]]:
     """A plan table like ``plan_numerados_bajo_anios``'s whose rows are lettered
     in order instead of numbered ("A  Biología", "B  Salud Pública", ...,
