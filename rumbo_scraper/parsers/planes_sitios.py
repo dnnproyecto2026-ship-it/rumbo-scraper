@@ -7343,6 +7343,65 @@ def plan_exactas_unlp(texto: str) -> list[tuple[str, int]]:
     return desde_el_primero(resultado)
 
 
+def plan_unlam_pdf(texto: str) -> list[tuple[str, int]]:
+    """UNLaM's plan sheets (``pdftotext -layout``): a header ("Cantidad de Materias 48") and a
+    row per subject: its code, its name, its year, its previous subjects and its hours
+    ("01023 ANALISIS MATEMATICO I   1   ---   8.00   128.00"), the header repeated on each page.
+    The plan is read only when the rows are as many as the sheet says: a sheet that lists
+    fewer (Diseño Gráfico: 31 declared, 21 listed) is missing subjects."""
+    declaradas = re.search(r"Cantidad de Materias\s+(\d+)", texto or "")
+    fila = re.compile(r"^\s*(\d{5})\s+(\S.*?\S)\s+([1-6])\s{2,}\S.*?\s\d+\.\d{2}\s+\d+\.\d{2}\s*$")
+    materias: list[tuple[str, int]] = []
+    codigos: set[str] = set()
+    for linea in (texto or "").splitlines():
+        m = fila.match(linea)
+        if not m:
+            continue
+        if m.group(1) in codigos:
+            return []
+        codigos.add(m.group(1))
+        _agregar(materias, m.group(2), int(m.group(3)))
+    if not declaradas or len(codigos) != int(declaradas.group(1)) or len(materias) != len(codigos):
+        return []
+    return materias
+
+
+def plan_tablas_unaj(ruta: str) -> list[tuple[str, int]]:
+    """UNAJ's "Listado de asignaturas y correlatividades" (PDF with ruled tables): a row per
+    subject with its number, (a code,) its name whole in its cell, its hours and its term,
+    under a row per year ("Primer Año", "PRIMER AÑO DE ESTUDIO") and per term. The numbers
+    must run 1, 2, 3... with none missing: a plan that skips one is not read whole."""
+    import pdfplumber
+
+    anio_de_fila = re.compile(r"(?i)^(primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o\b")
+    codigo = re.compile(r"[A-Z]{1,3}\d{3,5}")
+    materias: list[tuple[str, int]] = []
+    numeros: list[int] = []
+    anio = None
+    with pdfplumber.open(ruta) as pdf:
+        for pagina in pdf.pages:
+            for tabla in pagina.extract_tables():
+                for fila in tabla:
+                    celdas = [clean_text((c or "").replace("\n", " ")) for c in fila]
+                    if not any(celdas):
+                        continue
+                    encabezado = anio_de_fila.match(celdas[0])
+                    if encabezado:
+                        anio = _NUMERO_DE_ANIO[encabezado.group(1).lower()]
+                        continue
+                    if not re.fullmatch(r"\d{1,3}", celdas[0]) or anio is None:
+                        continue
+                    nombre = next((c for c in celdas[1:] if re.search(r"[^\W\d_]{3}", c) and not codigo.fullmatch(c)), "")
+                    if not nombre:
+                        return []
+                    numeros.append(int(celdas[0]))
+                    # "Taller trabajo integrador (2)": the call of a note under the table.
+                    _agregar(materias, re.sub(r"\s*\(\d\)$", "", nombre), anio)
+    if not materias or numeros != list(range(1, len(numeros) + 1)) or len(materias) != len(numeros):
+        return []
+    return materias
+
+
 def plan_letras_bajo_anios(texto: str) -> list[tuple[str, int]]:
     """A plan table like ``plan_numerados_bajo_anios``'s whose rows are lettered
     in order instead of numbered ("A  Biología", "B  Salud Pública", ...,

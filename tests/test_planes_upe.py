@@ -1287,3 +1287,51 @@ class PlanUnlCuatrimestresTests(unittest.TestCase):
         self.assertEqual(plan_unl(html), [
             ("Piano I", 1), ("Percepción musical y entrenamiento auditivo I", 1), ("Epidemiología general y nutricional", 2),
             ("Ética", 2), ("Estatuto del Martillero Público y Corredor de Comercio", 2), ("Tesina", 2)])
+
+
+class PlanUnlamPdfTests(unittest.TestCase):
+    CABECERA = """Plan de Estudios
+Carrera          (211) - INGENIERÍA MECÁNICA
+Duración         5 AÑOS                        Plan/Versión            (1) - 2015-1
+Modalidad:       Presencial                    Cantidad de Materias    {n}
+ Código                          Materia          Año       Materias Correlativas       H.Sem H.Tot
+"""
+    FILAS = """  01023 ANALISIS MATEMATICO I                       1                  ---               8.00   128.00
+  01031 FISICA I                                    2                 01023              8.00   128.00
+Fecha de Impresión: 21-08-2025                                                            Página 1 de 1
+"""
+
+    def test_lee_las_filas_si_son_las_que_declara(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_unlam_pdf
+
+        self.assertEqual(plan_unlam_pdf(self.CABECERA.format(n=2) + self.FILAS),
+                         [("Análisis Matemático I", 1), ("Física I", 2)])
+
+    def test_si_lista_menos_de_las_que_declara_no_se_lee(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_unlam_pdf
+
+        self.assertEqual(plan_unlam_pdf(self.CABECERA.format(n=31) + self.FILAS), [])
+
+
+class PlanTablasUnajTests(unittest.TestCase):
+    def test_nota_al_pie_numeracion_y_anios(self):
+        import tempfile, os
+        from unittest import mock
+        from rumbo_scraper.parsers import planes_sitios as p
+
+        tablas = [[["Primer Año", "", "", ""], ["1", "Matemática", "4", "NO"], ["2", "Taller trabajo integrador (2)", "2", "NO"],
+                   ["Segundo Año", "", "", ""], ["3", "Biología General", "6", "1"]]]
+
+        class Pagina:
+            def extract_tables(self):
+                return tablas
+
+        class Pdf:
+            pages = [Pagina()]
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+
+        with mock.patch("pdfplumber.open", return_value=Pdf()):
+            self.assertEqual(p.plan_tablas_unaj("x.pdf"), [("Matemática", 1), ("Taller trabajo integrador", 1), ("Biología General", 2)])
+            tablas[0][4][0] = "5"  # a number missing: not read whole
+            self.assertEqual(p.plan_tablas_unaj("x.pdf"), [])
