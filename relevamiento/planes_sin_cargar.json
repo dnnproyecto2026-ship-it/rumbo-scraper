@@ -1472,19 +1472,9 @@
  },
  {
   "universidad": "UNR",
-  "carrera": "Licenciatura en Ciencia de Datos",
-  "carrera_id": "9552989a-b5f5-4489-a7f9-6d802fa8ea91",
-  "motivo": "La tabla de la página («en construcción») está vacía y el plan 2024 está solo en Google Drive; la página muestra 5 años y el catálogo dice 4 (bitácora 43).",
-  "documentos": [
-   "https://www.fcecon.unr.edu.ar/carreras/grado/licenciatura-en-ciencia-de-datos-pagina-en-construccion"
-  ],
-  "revisado": "2026-10-24"
- },
- {
-  "universidad": "UNR",
   "carrera": "Tecnicatura Universitaria en Química",
   "carrera_id": "51bc077a-6995-477b-8036-070cfc0b1483",
-  "motivo": "La página del Politécnico enlaza un PDF y un «Plan vigente» en Google Drive; falta autorización para bajar el archivo de Drive y comprobar cuál rige.",
+  "motivo": "El «Plan vigente» que enlaza la página del Politécnico (Google Drive, revisado con autorización del usuario) es un escaneo sin texto: requiere copia y revisión de dos personas.",
   "documentos": [
    "https://www.ips.edu.ar/tuq"
   ],
@@ -1494,7 +1484,7 @@
   "universidad": "UNR",
   "carrera": "Tecnicatura Universitaria en Plásticos y Elastómeros",
   "carrera_id": "d68638a3-87d7-4427-ae40-4339f4c7c2dd",
-  "motivo": "La página del Politécnico enlaza un PDF y un «Plan vigente» en Google Drive; falta autorización para bajar el archivo de Drive y comprobar cuál rige.",
+  "motivo": "El «Plan vigente» que enlaza la página del Politécnico (Google Drive, revisado con autorización del usuario) es un escaneo sin texto: requiere copia y revisión de dos personas.",
   "documentos": [
    "https://www.ips.edu.ar/tupe"
   ],
@@ -1504,7 +1494,7 @@
   "universidad": "UNR",
   "carrera": "Tecnicatura Universitaria en Sistemas Electrónicos",
   "carrera_id": "3aff0414-b90f-4635-96ec-232be574c42f",
-  "motivo": "La página del Politécnico enlaza un PDF y un «Plan vigente» en Google Drive; falta autorización para bajar el archivo de Drive y comprobar cuál rige.",
+  "motivo": "El «Plan vigente» que enlaza la página del Politécnico (Google Drive, revisado con autorización del usuario) es un escaneo sin texto: requiere copia y revisión de dos personas.",
   "documentos": [
    "https://www.ips.edu.ar/tecnico-universitario-en-sistemas-electronicos"
   ],
@@ -1514,7 +1504,7 @@
   "universidad": "UNR",
   "carrera": "Tecnicatura Universitaria en Construcciones",
   "carrera_id": "50d1c786-3571-4401-8ac0-e18898a5eb6a",
-  "motivo": "La página del Politécnico enlaza un PDF y un «Plan vigente» en Google Drive; falta autorización para bajar el archivo de Drive y comprobar cuál rige.",
+  "motivo": "El «Plan vigente» que enlaza la página del Politécnico (Google Drive, revisado con autorización del usuario) es un escaneo sin texto: requiere copia y revisión de dos personas.",
   "documentos": [
    "https://www.ips.edu.ar/construcciones"
   ],
@@ -1524,7 +1514,7 @@
   "universidad": "UNR",
   "carrera": "Tecnicatura Universitaria en Mecatrónica",
   "carrera_id": "e4906dee-4f29-4f1d-b07c-4908812f98d7",
-  "motivo": "La página del Politécnico enlaza un PDF y un «Plan vigente» en Google Drive; falta autorización para bajar el archivo de Drive y comprobar cuál rige.",
+  "motivo": "El «Plan vigente» que enlaza la página del Politécnico (Google Drive, revisado con autorización del usuario) es un escaneo sin texto: requiere copia y revisión de dos personas.",
   "documentos": [
    "https://www.ips.edu.ar/tecnico-universitario-en-mecatronica"
   ],
@@ -1534,7 +1524,7 @@
   "universidad": "UNR",
   "carrera": "Tecnicatura Universitaria en Óptica",
   "carrera_id": "f7e115d5-4069-4683-9876-ebf3b44dcd56",
-  "motivo": "La página del Politécnico enlaza un PDF y un «Plan vigente» en Google Drive; falta autorización para bajar el archivo de Drive y comprobar cuál rige.",
+  "motivo": "El «Plan vigente» que enlaza la página del Politécnico (Google Drive, revisado con autorización del usuario) es un escaneo sin texto: requiere copia y revisión de dos personas.",
   "documentos": [
    "https://www.ips.edu.ar/tecnico-universitario-en-optica"
   ],
@@ -1544,7 +1534,7 @@
   "universidad": "UNR",
   "carrera": "Tecnicatura Universitaria en Óptica y Contactología",
   "carrera_id": "08d0f808-b307-4232-8069-bb7e3a21b392",
-  "motivo": "La página del Politécnico enlaza un PDF y un «Plan vigente» en Google Drive; falta autorización para bajar el archivo de Drive y comprobar cuál rige.",
+  "motivo": "El «Plan vigente» que enlaza la página del Politécnico (Google Drive, revisado con autorización del usuario) es un escaneo sin texto: requiere copia y revisión de dos personas.",
   "documentos": [
    "https://www.ips.edu.ar/tecnico-universitario-en-optica"
   ],
@@ -1554,7 +1544,7 @@
   "universidad": "UNR",
   "carrera": "Analista Universitario en Sistemas",
   "carrera_id": "8d7af041-7b2d-4453-a427-44aff906b64c",
-  "motivo": "La página del Politécnico enlaza un PDF y un «Plan vigente» en Google Drive; falta autorización para bajar el archivo de Drive y comprobar cuál rige.",
+  "motivo": "El «Plan vigente» que enlaza la página del Politécnico (Google Drive, revisado con autorización del usuario) es un escaneo sin texto: requiere copia y revisión de dos personas.",
   "documentos": [
    "https://www.ips.edu.ar/analista-universitario-en-sistemas"
   ],
@@ -1644,11 +1634,11 @@
   "universidad": "UNR",
   "carrera": "Fonoaudiología",
   "carrera_id": "a93b6270-2782-46d1-899c-034eaf5afda1",
-  "motivo": "El plan 2024 de fcm.unr.edu.ar se publica solo como descarga de Google Drive, fuera del dominio de la UNR; el cargador lo rechaza (bitácora 36).",
+  "motivo": "El plan 2024 (Res. CS 607/2024, en Google Drive, enlazado por la FCM) trae texto solo en la primera página; el resto es escaneo: requiere copia y revisión de dos personas.",
   "documentos": [
    "https://fcm.unr.edu.ar/fonoaudiologia-plan-2024/"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNR",
@@ -3159,113 +3149,33 @@
  },
  {
   "universidad": "UNSJ",
-  "carrera": "Bioingeniería",
-  "carrera_id": "163fceca-8cfd-4b13-ad88-2f88bfbade72",
-  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
-  "documentos": [
-   "https://www.fi.unsj.edu.ar/carreras/carrera/26",
-   "Plan de Estudios 2025 - Bioingeniería.pdf (51 págs.)"
-  ],
-  "revisado": "2026-11-01"
- },
- {
-  "universidad": "UNSJ",
   "carrera": "Ingeniería Agronómica",
   "carrera_id": "2f37651a-739d-432c-9f7e-da828ba22527",
-  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "motivo": "El plan 2007 y sus correlativas son escaneos sin texto: requieren copia y revisión de dos personas.",
   "documentos": [
-   "https://www.fi.unsj.edu.ar/carreras/carrera/25",
-   "Plan de Estudios 2007 - Ingeniería Agronómica.pdf (31 págs.)"
+   "https://www.fi.unsj.edu.ar/carreras/carrera/25"
   ],
-  "revisado": "2026-11-01"
- },
- {
-  "universidad": "UNSJ",
-  "carrera": "Ingeniería Civil",
-  "carrera_id": "29a86972-7e65-467e-a7fb-b7880837295e",
-  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
-  "documentos": [
-   "https://www.fi.unsj.edu.ar/carreras/carrera/29",
-   "Plan de Estudios 2025 - Ingeniería Civil.pdf (42 págs.)"
-  ],
-  "revisado": "2026-11-01"
- },
- {
-  "universidad": "UNSJ",
-  "carrera": "Ingeniería Electromecánica",
-  "carrera_id": "4e61c1c9-56ff-4956-95a3-b9c94240a27a",
-  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
-  "documentos": [
-   "https://www.fi.unsj.edu.ar/carreras/carrera/31",
-   "Plan de Estudios 2025 - Ingeniería Electromecánica.pdf (26 págs.)"
-  ],
-  "revisado": "2026-11-01"
- },
- {
-  "universidad": "UNSJ",
-  "carrera": "Ingeniería Electrónica",
-  "carrera_id": "ae8bae67-1055-479a-a863-022752e03c4e",
-  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
-  "documentos": [
-   "https://www.fi.unsj.edu.ar/carreras/carrera/30",
-   "Plan de Estudios 2023 - Ingeniería Electrónica.pdf (57 págs.)"
-  ],
-  "revisado": "2026-11-01"
- },
- {
-  "universidad": "UNSJ",
-  "carrera": "Ingeniería Industrial",
-  "carrera_id": "6ce28b61-fd0b-4de5-8920-a121ec17f671",
-  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
-  "documentos": [
-   "https://www.fi.unsj.edu.ar/carreras/carrera/32",
-   "Plan de Estudios 2025 - Ingeniería Industrial.pdf (26 págs.)"
-  ],
-  "revisado": "2026-11-01"
- },
- {
-  "universidad": "UNSJ",
-  "carrera": "Ingeniería de Minas",
-  "carrera_id": "2c5a4318-936f-4784-ae40-5e9dd9c3d690",
-  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
-  "documentos": [
-   "https://www.fi.unsj.edu.ar/carreras/carrera/35",
-   "Plan de Estudios 2024 - Ingeniería de Minas.pdf (18 págs.)"
-  ],
-  "revisado": "2026-11-01"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNSJ",
   "carrera": "Ingeniería en Agrimensura",
   "carrera_id": "d1a0a44a-ebb4-4fdf-b33b-107ec2708987",
-  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "motivo": "El cuadro de correlativas (Plan 2004) trae nombres mal escritos («Matemática A ficada», «Geodedia II») y el plan es un escaneo: no se carga.",
   "documentos": [
-   "https://www.fi.unsj.edu.ar/carreras/carrera/24",
-   "Plan de Estudios 2004 - Ingeniería en Agrimensura.pdf (19 págs.)"
+   "https://www.fi.unsj.edu.ar/carreras/carrera/24"
   ],
-  "revisado": "2026-11-01"
- },
- {
-  "universidad": "UNSJ",
-  "carrera": "Ingeniería en Alimentos",
-  "carrera_id": "19d1e71d-e698-41f9-96c4-9a1a429f564c",
-  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
-  "documentos": [
-   "https://www.fi.unsj.edu.ar/carreras/carrera/27",
-   "Plan de Estudios 2024 - Ingeniería en Alimentos.pdf (26 págs.)"
-  ],
-  "revisado": "2026-11-01"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNSJ",
   "carrera": "Ingeniería en Energía Eléctrica",
   "carrera_id": "62a2a5e2-a5e0-4e4b-8a52-eebe7048a28d",
-  "motivo": "Plan publicado como PDF escaneado, sin capa de texto (HP Scan): ningún lector lo toma. Pendiente: copia a mano con dos personas y chequeo literal (planes_manuales). Facultad de Ingeniería, bitácora 479.",
+  "motivo": "El cuadro de correlativas (Plan 2024) tiene un nombre cortado (materia 17, «Métodos de Optimización y Métodos») y el plan es un escaneo: no se carga.",
   "documentos": [
-   "https://www.fi.unsj.edu.ar/carreras/carrera/28",
-   "Plan de Estudio 2024 - Ingeniería en Energía Eléctrica.pdf (29 págs.)"
+   "https://www.fi.unsj.edu.ar/carreras/carrera/28"
   ],
-  "revisado": "2026-11-01"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNC",
@@ -3559,12 +3469,11 @@
   "universidad": "UNR",
   "carrera": "Licenciatura en Fonoaudiología",
   "carrera_id": "b0565251-dcf9-44d6-92b7-a56394c6780c",
-  "motivo": "La página de la FCM (fcm.unr.edu.ar/fonoaudiologia-informacion/) es una ficha por materia, no el plan: trae solo 1.º año completo, parte del 2.º y 3.º año (26 encabezados «N.N - Nombre», sin orden de cursada ni año en el 2.º y 3.º) y mezcla docentes y horarios. Los planes 2017 y 2024 son PDF en Google Drive (enlaces «Descargar») que el visitante no lee; el plan 2024 (5 años, 2882 h) tampoco está en la página, solo su descripción. Sin el listado completo y comprobable no se carga. Bitácora 495.",
+  "motivo": "El plan 2024 (Res. CS 607/2024, en Google Drive, enlazado por la FCM) trae texto solo en la primera página; el resto es escaneo: requiere copia y revisión de dos personas.",
   "documentos": [
-   "https://fcm.unr.edu.ar/fonoaudiologia-informacion/",
    "https://fcm.unr.edu.ar/fonoaudiologia-plan-2024/"
   ],
-  "revisado": "2026-11-02"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNAJ",
@@ -5784,11 +5693,11 @@
   "universidad": "UNSJ",
   "carrera": "Licenciatura en Geografía",
   "carrera_id": null,
-  "motivo": "El sitio de la facultad no responde (sin conexión, no es un bloqueo a bots): FFHA site unreachable from this network: www.ffha.unsj.edu.ar (190.124.224.110) TCP connect timeout, ffha.unsj.edu.ar does not resolve; browser pane navigation failed too. Not checked (no block page/captcha, just unreach",
+  "motivo": "La página de la facultad (ya accesible) no publica la lista de materias ni enlaza el plan.",
   "documentos": [
    "https://www.ffha.unsj.edu.ar/"
   ],
-  "revisado": "2026-11-29"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNSJ",
@@ -5797,16 +5706,6 @@
   "motivo": "No se encontró el plan publicado en el sitio de la facultad: Official page has a \"Plan de estudios\" link but it points to Google Drive (https://drive.google.com/file/d/1gnvbudWFt65y5yo9pz9LYbVEXwXiCz_D/view), not an unsj.edu.ar domain; not fetched. Career for nodocentes, 5 years,",
   "documentos": [
    "https://www.facso.unsj.edu.ar/no_docentes"
-  ],
-  "revisado": "2026-11-29"
- },
- {
-  "universidad": "UNSJ",
-  "carrera": "Licenciatura en Inglés",
-  "carrera_id": null,
-  "motivo": "El sitio de la facultad no responde (sin conexión, no es un bloqueo a bots): FFHA site unreachable from this network: www.ffha.unsj.edu.ar (190.124.224.110) TCP connect timeout, ffha.unsj.edu.ar does not resolve; browser pane navigation failed too. Not checked (no block page/captcha, just unreach",
-  "documentos": [
-   "https://www.ffha.unsj.edu.ar/"
   ],
   "revisado": "2026-11-29"
  },
@@ -5824,31 +5723,21 @@
   "universidad": "UNSJ",
   "carrera": "Profesorado Universitario de Música",
   "carrera_id": null,
-  "motivo": "El sitio de la facultad no responde (sin conexión, no es un bloqueo a bots): FFHA site unreachable from this network: www.ffha.unsj.edu.ar (190.124.224.110) TCP connect timeout, ffha.unsj.edu.ar does not resolve; browser pane navigation failed too. Not checked (no block page/captcha, just unreach",
+  "motivo": "El PDF que enlaza la página es el horario de clases (2016), no el plan de estudios.",
   "documentos": [
    "https://www.ffha.unsj.edu.ar/"
   ],
-  "revisado": "2026-11-29"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNSJ",
   "carrera": "Profesorado Universitario en Educación Musical",
   "carrera_id": null,
-  "motivo": "El sitio de la facultad no responde (sin conexión, no es un bloqueo a bots): FFHA site unreachable from this network: www.ffha.unsj.edu.ar (190.124.224.110) TCP connect timeout, ffha.unsj.edu.ar does not resolve; browser pane navigation failed too. Not checked (no block page/captcha, just unreach",
+  "motivo": "El PDF que enlaza la página es el horario de clases (2016), no el plan de estudios.",
   "documentos": [
    "https://www.ffha.unsj.edu.ar/"
   ],
-  "revisado": "2026-11-29"
- },
- {
-  "universidad": "UNSJ",
-  "carrera": "Profesorado Universitario en Inglés",
-  "carrera_id": null,
-  "motivo": "El sitio de la facultad no responde (sin conexión, no es un bloqueo a bots): FFHA site unreachable from this network: www.ffha.unsj.edu.ar (190.124.224.110) TCP connect timeout, ffha.unsj.edu.ar does not resolve; browser pane navigation failed too. Not checked (no block page/captcha, just unreach",
-  "documentos": [
-   "https://www.ffha.unsj.edu.ar/"
-  ],
-  "revisado": "2026-11-29"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNSJ",
@@ -5864,11 +5753,11 @@
   "universidad": "UNSJ",
   "carrera": "Profesorado de Geografía",
   "carrera_id": null,
-  "motivo": "El sitio de la facultad no responde (sin conexión, no es un bloqueo a bots): FFHA site unreachable from this network: www.ffha.unsj.edu.ar (190.124.224.110) TCP connect timeout, ffha.unsj.edu.ar does not resolve; browser pane navigation failed too. Not checked (no block page/captcha, just unreach",
+  "motivo": "La página de la facultad (ya accesible) no publica la lista de materias ni enlaza el plan.",
   "documentos": [
    "https://www.ffha.unsj.edu.ar/"
   ],
-  "revisado": "2026-11-29"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNSJ",
@@ -5884,11 +5773,11 @@
   "universidad": "UNSJ",
   "carrera": "Tecnicatura Superior en Interpretación Musical",
   "carrera_id": null,
-  "motivo": "El sitio de la facultad no responde (sin conexión, no es un bloqueo a bots): FFHA site unreachable from this network: www.ffha.unsj.edu.ar (190.124.224.110) TCP connect timeout, ffha.unsj.edu.ar does not resolve; browser pane navigation failed too. Not checked (no block page/captcha, just unreach",
+  "motivo": "La facultad publica un plan por instrumento (19 orientaciones) y en Rumbo es una sola carrera: no se carga una que mezcle orientaciones.",
   "documentos": [
-   "https://www.ffha.unsj.edu.ar/"
+   "https://www.ffha.unsj.edu.ar/?page_id=378"
   ],
-  "revisado": "2026-11-29"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNSJ",
@@ -5924,11 +5813,11 @@
   "universidad": "UNSJ",
   "carrera": "Tecnicatura Universitaria en Sistemas de Información Geográfica",
   "carrera_id": null,
-  "motivo": "El sitio de la facultad no responde (sin conexión, no es un bloqueo a bots): FFHA site unreachable from this network: www.ffha.unsj.edu.ar (190.124.224.110) TCP connect timeout, ffha.unsj.edu.ar does not resolve; browser pane navigation failed too. Not checked (no block page/captcha, just unreach",
+  "motivo": "La página de la facultad (ya accesible) no publica la lista de materias ni enlaza el plan.",
   "documentos": [
    "https://www.ffha.unsj.edu.ar/"
   ],
-  "revisado": "2026-11-29"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNSJ",
@@ -10355,11 +10244,11 @@
   "universidad": "UNSJ",
   "carrera": "Licenciatura en Enfermería",
   "carrera_id": null,
-  "motivo": "El plan publicado no sale entero con los lectores (sin años claros, por áreas o ciclos, o una tabla que se mezcla con el resto de la página).",
+  "motivo": "La Ordenanza del plan 2018 es un escaneo con OCR defectuoso: requiere copia y revisión de dos personas.",
   "documentos": [
    "https://www.eucs.unsj.edu.ar/panel_eucs/archivos/secciones/fbba998f-fcf1-11ee-bacc-467e7f6ad264.pdf"
   ],
-  "revisado": "2026-11-30"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNSAM",
