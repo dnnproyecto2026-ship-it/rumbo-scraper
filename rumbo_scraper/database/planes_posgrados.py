@@ -101,6 +101,12 @@ def _plan_del_documento(visitante: Visitante, url: str, programa: str) -> list[s
 
 def _contenido(visitante: Visitante, url: str) -> str | bytes:
     """A page's HTML, or a PDF's bytes."""
+    if "/api/" in url:
+        # A record as data (UCA's): the browser would wrap it in a page.
+        try:
+            return visitante.client.get(url).text
+        except Exception:
+            return ""
     if ".pdf" not in url.lower():
         return visitante.get(url) or ""
     try:

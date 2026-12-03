@@ -7,6 +7,7 @@ from html import unescape
 from urllib.parse import urljoin, urlparse
 from bs4 import BeautifulSoup
 from rumbo_scraper.normalizers.text import comparison_key
+from rumbo_scraper.parsers import planes_posgrado_privadas as privadas
 from rumbo_scraper.parsers.datos_posgrado import _grilla, documento_del_programa
 
 _NO_FILA = re.compile(r"(?i)^((primer|segundo|tercer|cuarto) cuatrimestre|tesis, obra|elaboraci[óo]n del? trabajo|(sub)?total|carga horaria|asignaturas?\b|materias?$|horas|te[óo]ric|pr[áa]ctic|electivas?\b|optativ|"
@@ -603,6 +604,8 @@ def fuentes_del_plan(html: str, url: str, abrir) -> list[str]:
     """The pages or documents a programme's page leads to for its plan, on the hosts with a reader here. ``abrir`` gives
     the HTML of a page (for the second hop)."""
     host = urlparse(url).hostname or ""
+    if dominio := _dominio_privado(host):
+        return _fuentes_privadas(dominio, html, url)
     buscar = URL_DEL_PLAN.get(host)
     primera = buscar(html, url) if buscar else None
     if not primera:
@@ -616,6 +619,8 @@ def plan_del_sitio(html: str, url: str, programa: str, abrir) -> tuple[list[str]
     """(subjects, their source) for a programme of a host with a reader here; nothing for any other. ``abrir`` gives a
     URL's content: text for a page, bytes for a PDF."""
     host = urlparse(url).hostname or ""
+    if dominio := _dominio_privado(host):
+        return _plan_privado(dominio, html, url, abrir)
     if host not in LECTORES:
         return [], url
     if host not in URL_DEL_PLAN:
@@ -633,3 +638,36 @@ def plan_del_sitio(html: str, url: str, programa: str, abrir) -> tuple[list[str]
 
 _DE_DOCUMENTO = {h for h in LECTORES if h.endswith("uncuyo.edu.ar")} | {"www.psi.uba.ar", "www.unpaz.edu.ar"}
 _DE_AMBOS = {"www.unl.edu.ar", "fcefyn.unc.edu.ar"}
+
+
+def _dominio_privado(host: str) -> str | None:
+    todos = {*privadas.LECTORES, *privadas.LECTORES_PDF, *privadas.PLAN_URL}
+    return next((d for d in todos if host == d or host.endswith("." + d)), None)
+
+
+def _fuentes_privadas(dominio: str, html: str, url: str) -> list[str]:
+    try:
+        if dominio == "utn.edu.ar":
+            # The page's own record lists its ordinances (a request of its own).
+            return list(privadas.documentos_utn(html, url))
+        buscar = privadas.PLAN_URL.get(dominio)
+        otra = buscar(html, url) if buscar else None
+    except Exception:
+        return []
+    return [otra] if otra else []
+
+
+def _plan_privado(dominio: str, html: str, url: str, abrir) -> tuple[list[str], str]:
+    pagina, documento = privadas.LECTORES.get(dominio), privadas.LECTORES_PDF.get(dominio)
+    try:
+        if pagina and (materias := pagina(html)):
+            return materias, url
+        for otra in _fuentes_privadas(dominio, html, url):
+            contenido = abrir(otra)
+            lector = documento if isinstance(contenido, bytes) else pagina
+            if lector and contenido and (materias := lector(contenido)):
+                return materias, otra
+    except Exception:
+        # A page or a document laid out another way gives nothing.
+        pass
+    return [], url
