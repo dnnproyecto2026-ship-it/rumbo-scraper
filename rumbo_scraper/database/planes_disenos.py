@@ -35,7 +35,7 @@ from typing import Any
 from rumbo_scraper.database.planes_documentos import (CACHE, _FUERA_DEL_PLAN, _parece_el_plan_entero,
                                                       guardar_las_fuentes)
 from rumbo_scraper.database.terciarios import REGISTRO
-from rumbo_scraper.parsers import disenos_caba_cba, planes_sitios
+from rumbo_scraper.parsers import disenos_caba_cba, disenos_litoral, disenos_pba, planes_sitios
 from rumbo_scraper.verificacion import es_oficial
 
 _PBA = "https://abc.gob.ar/secretarias/sites/default/files/"
@@ -625,6 +625,183 @@ DE_ALGUNOS_INSTITUTOS: list[tuple[str, str, str, Any, str]] = [
 ]
 
 
+# Designs found by province, 2026-12-02.
+def _registrar_los_hallados() -> None:
+    DISENOS.setdefault("Buenos Aires", {})["Analista de Sistemas"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Analisis%20de%20Sistemas%20-%20Res.%206790-19%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_modulos_rotulados_ocr)
+    DISENOS.setdefault("Buenos Aires", {})["Tecnicatura Superior en Instrumentación Quirúrgica"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Instrumentaci%C3%B3n%20Quir%C3%BArgica%20-%20Res.%205620-2019%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_celdas_sobre_horas)
+    DISENOS.setdefault("Buenos Aires", {})["Tecnicatura Superior en Ciencia de Datos e Inteligencia Artificial"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Ciencia%20de%20Datos%20e%20IA%20-%20Res%202730-22%20Res.%205748-23%20y%20Res.%206189-25%20y%20Anexos.pdf",
+        planes_sitios.plan_pba_tabla_numerada)
+    DISENOS.setdefault("Buenos Aires", {})["Tecnicatura Superior en Prácticas Deportivas"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Practicas%20Deportivas%20-%20Res.%202786_20%20Res.%206340_25%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_celdas_sobre_horas)
+    DISENOS.setdefault("Buenos Aires", {})["Bibliotecaria/O de Instituciones Educativas"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Bibliotecolog%C3%ADa%20de%20Instituciones%20Educativas%20-%20Res.%205498-23%20y%20Res.%204021-24%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_celdas_sobre_horas)
+    DISENOS.setdefault("Buenos Aires", {})["Tecnicatura Superior en Automatización y Control"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Automatizaci%C3%B3n%20y%20Control%20-%20Res.%203108-15%20y%20Res.%20247-16%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_cuadros_ocr)
+    DISENOS.setdefault("Buenos Aires", {})["Tecnicatura Superior en Administración Financiera"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Administracion%20Financiera%20-%20Res.%20456-23%20y%20Res%206339-25%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_celdas_sobre_horas)
+    DISENOS.setdefault("Buenos Aires", {})["Tecnicatura Superior en Protésico Dental de Laboratorio"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Protesico%20-%20Reso%204219_23%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_celdas_sobre_horas)
+    DISENOS.setdefault("Buenos Aires", {})["Tecnicatura Superior en Internet de las Cosas y Sistemas Embebidos"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Internet%20de%20las%20cosas%20y%20sist%20-%20Res.%203780-22%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_modulos_numerados)
+    DISENOS.setdefault("Buenos Aires", {})["Analista Programador en Desarrollo de Aplicaciones"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20An%C3%A1lisis%2C%20Desarrollo%20y%20Programaci%C3%B3n%20de%20Aplicaciones%20-%20Res.%206175-03%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_celdas_sobre_horas)
+    DISENOS.setdefault("Buenos Aires", {})["Tecnicatura Superior en Interpretación y Traducción de Lengua de Señas Argentina-Español"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Lengua%20Se%C3%B1as%20-%20Res.%204218_23%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_celdas_sobre_horas)
+    DISENOS.setdefault("Buenos Aires", {})["Tecnicatura Superior en Agroecología"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Agroecolog%C3%ADa%20-%20Res.%203796-22%20y%20Res.%206177-25%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_celdas_sobre_horas)
+    DISENOS.setdefault("Buenos Aires", {})["Tecnicatura Superior en Análisis de Sistemas"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Analisis%20de%20Sistemas%20-%20Res.%206790-19%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_modulos_rotulados_ocr)
+    DISENOS.setdefault("Buenos Aires", {})["Tecnicatura Superior en Tecnología en Salud con Especialidad en Hemoterapia"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Hemoterapia%20-%20Res.%201789_09%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_celdas_sobre_horas)
+    DISENOS.setdefault("Buenos Aires", {})["Tecnicatura Superior en Salud con Especialidad en Hemoterapia"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Hemoterapia%20-%20Res.%201789_09%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_celdas_sobre_horas)
+    DISENOS.setdefault("Buenos Aires", {})["Tecnicatura Superior en Tecnología en Salud con Especialidad en Esterilización"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Esterilizaci%C3%B3n%20-%20Res.%20530_09%20y%20Anexos.pdf",
+        planes_sitios.plan_pba_tecnicatura)
+    DISENOS.setdefault("Buenos Aires", {})["Tecnicatura Superior en Ceremonial y Protocolo"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Ceremonial%20y%20Protocolo%20-%20Res.%201623_04%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_celdas_sobre_horas)
+    DISENOS.setdefault("Buenos Aires", {})["Tecnicatura Superior en Diseño, Imagen y Sonido"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Dise%C3%B1o%2C%20Imagen%20y%20Sonido%20-%20Res.%20845_05%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_celdas_sobre_horas)
+    DISENOS.setdefault("Buenos Aires", {})["Tecnicatura Superior en Diseño Industrial"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Dise%C3%B1o%20Industrial%20-%20Res.%203803_06%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_celdas_sobre_horas)
+    DISENOS.setdefault("Buenos Aires", {})["Tecnicatura Superior en Construcción Sustentable"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Construccion%20Sustentable%20-%20Res.%203782-22%20y%20Res.%206187-25%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_modulos_numerados)
+    DISENOS.setdefault("Buenos Aires", {})["Tecnicatura Superior en Mantemiento de Automotores Híbridos y Eléctricos"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Mantenimiento%20de%20Automotores%20Hibridos%20y%20Elect%20-%203785-22%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_modulos_numerados)
+    DISENOS.setdefault("Buenos Aires", {})["Tecnicatura Superior en Gestión Industrial"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Gesti%C3%B3n%20Industrial%20-%20Res.%203745-22%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_modulos_numerados)
+    DISENOS.setdefault("Buenos Aires", {})["Bibliotecario de Instituciones Educativas"] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Bibliotecolog%C3%ADa%20de%20Instituciones%20Educativas%20-%20Res.%205498-23%20y%20Res.%204021-24%20y%20Anexos.pdf",
+        disenos_pba.plan_pba_celdas_sobre_horas)
+    DISENOS.setdefault("Santa Fe", {})["Profesorado de Educación Física"] = (
+        "https://isp4-sfe.infd.edu.ar/sitio/wp-content/uploads/2022/02/Diseno-Ed_Fisica.pdf",
+        planes_sitios.plan_tablas_pdf_con_titulo)
+    DISENOS.setdefault("Santa Fe", {})["Tecnicatura Superior en Desarrollo de Software"] = (
+        "https://isp6-sfe.infd.edu.ar/sitio/wp-content/uploads/sitio/Anexo_I-Res_2120-16_TS_en_Desarrollo_de_Software.pdf",
+        disenos_litoral.plan_software_santa_fe)
+    DISENOS.setdefault("Santa Fe", {})["Tecnicatura Superior en Enfermería"] = (
+        "https://isp2-sfe.infd.edu.ar/sitio/wp-content/uploads/2023/03/Diseno-curricular-TS-Enfermeria-20170093MSAL-2487ME.pdf",
+        disenos_litoral.plan_enfermeria_santa_fe)
+    DISENOS.setdefault("Santa Fe", {})["Tecnicatura Superior en Logística"] = (
+        "https://isp22-sfe.infd.edu.ar/sitio/wp-content/uploads/2020/03/Dise\u00f1o-Logistica-2016_Res_377-16_-_Logistica.pdf",
+        disenos_litoral.plan_logistica_santa_fe)
+    DISENOS.setdefault("Entre Ríos", {})["Tecnicatura Superior en Enfermería"] = (
+        "https://des-ers.infd.edu.ar/sitio/wp-content/uploads/2021/09/0620-15-CGE-Aprueba-Diseno-Curricular-Tecnicatura-Sup.-en-Enfermeria.pdf",
+        disenos_litoral.plan_enfermeria_entre_rios)
+    DISENOS.setdefault("Entre Ríos", {})["Profesorado de Educación Física"] = (
+        "https://des-ers.infd.edu.ar/sitio/wp-content/uploads/sitio/0979-17_CGE_Aprueba_Disen_o_Curricular_Profesorado_de_Educacion_Fisica.pdf",
+        disenos_litoral.plan_educacion_fisica_entre_rios)
+    DISENOS.setdefault("Entre Ríos", {})["Profesorado de Música"] = (
+        "https://des-ers.infd.edu.ar/sitio/wp-content/uploads/sitio/5786-17_CGE_Modifica_Disen_o_Curricular_de_la_Carrera_-Profesorado_de_Musica_con_Orientacion_Musical-.pdf",
+        disenos_litoral.plan_musica_entre_rios)
+    DISENOS.setdefault("Entre Ríos", {})["Profesorado de Artes Visuales"] = (
+        "https://des-ers.infd.edu.ar/sitio/wp-content/uploads/sitio/5732-17_CGE_Modifica_Disen_o_Curricular_de_la_Carrera_-Profesorado_de_Artes_Visuales-.pdf",
+        disenos_litoral.plan_artes_visuales_entre_rios)
+    DISENOS.setdefault("Entre Ríos", {})["Tecnicatura Superior en Administración de Empresas"] = (
+        "https://des-ers.infd.edu.ar/sitio/wp-content/uploads/2021/09/0834-15-CGE-Aprueba-Diseno-Curricular-de-Tecnicatura-Sup.-en-Administracion-de-Empresas.pdf",
+        disenos_litoral.plan_administracion_entre_rios)
+    DISENOS.setdefault("Mendoza", {})["Profesorado de Lengua y Literatura"] = (
+        "https://ies9023-infd.mendoza.edu.ar/sitio/wp-content/uploads/2025/12/RESOL-2023-6869-DGE-Profesorado-de-de-Educacion-Secundaria-en-Lengua-y-Literatura-.pdf",
+        disenos_litoral.plan_fichas_mendoza)
+    DISENOS.setdefault("Mendoza", {})["Profesorado de Educación Especial con Orientación en Discapacidad Intelectual"] = (
+        "https://ens9002-infd.mendoza.edu.ar/sitio/wp-content/uploads/2024/02/ANEXO-Profesorado-de-Educacion-Especial-con-Orientacion-en-Discapacidad-Intelectual.pdf",
+        disenos_litoral.plan_fichas_mendoza)
+    DISENOS.setdefault("Mendoza", {})["Profesorado de Química"] = (
+        "https://ens9002-infd.mendoza.edu.ar/sitio/wp-content/uploads/2025/03/ANEXO-DCP-Profesorado-de-Educacion-Secundaria-en-Quimica.pdf",
+        disenos_litoral.plan_fichas_mendoza)
+    DISENOS.setdefault("Mendoza", {})["Profesorado de Biología"] = (
+        "https://ens9002-infd.mendoza.edu.ar/sitio/wp-content/uploads/2025/03/ANEXO-DCP-Profesorado-de-Educacion-Secundaria-en-Biologia.pdf",
+        disenos_litoral.plan_fichas_mendoza)
+    DISENOS.setdefault("Mendoza", {})["Profesorado de Física"] = (
+        "https://ens9002-infd.mendoza.edu.ar/sitio/wp-content/uploads/2025/03/ANEXO-DCP-Prof.-de-Educacion-Secundaria-en-Fisica.pdf",
+        disenos_litoral.plan_fichas_mendoza)
+    DISENOS.setdefault("Mendoza", {})["Profesorado de Artes Visuales"] = (
+        "https://ens9002-infd.mendoza.edu.ar/sitio/wp-content/uploads/2025/04/ANEXO-Profesorado-de-Artes-visuales.pdf",
+        disenos_litoral.plan_fichas_mendoza)
+    DISENOS.setdefault("Mendoza", {})["Profesorado de Filosofía"] = (
+        "https://delrosario-infd.mendoza.edu.ar/sitio/wp-content/uploads/2026/09/Profesorado-de-Educacion-Secundaria-en-Filosofia-67-DGE-2025.pdf",
+        disenos_litoral.plan_fichas_mendoza)
+    DISENOS.setdefault("Mendoza", {})["Tecnicatura Superior en Enfermería"] = (
+        "https://ies9023-infd.mendoza.edu.ar/sitio/wp-content/uploads/2026/04/ANEXO-RESOL-2024-6679-E-GDEMZA-DGE-Plan-de-estudio-para-la-carrera-de-Enfermero-a-Profesional.pdf",
+        disenos_litoral.plan_enfermeria_mendoza)
+    DISENOS.setdefault("Mendoza", {})["Profesorado de Matemática"] = (
+        "https://ens9002-infd.mendoza.edu.ar/sitio/wp-content/uploads/2024/02/ANEXO-Profesorado-de-Educacion-Secundaria-en-Matematica.pdf",
+        disenos_litoral.plan_fichas_mendoza)
+    DISENOS.setdefault("Chaco", {})["Profesorado de Biología"] = (
+        "https://insquitilipi-cha.infd.edu.ar/sitio/wp-content/uploads/2025/03/RESOLUCION-06570-14-DISENO-CURRICULAR-BIOLOGIA.pdf",
+        disenos_litoral.plan_fichas_chaco)
+    DISENOS.setdefault("Chaco", {})["Profesorado de Física"] = (
+        "https://isfdsarmiento-cha.infd.edu.ar/sitio/wp-content/uploads/2022/03/Disenio_Profesorado_de_FISICA.pdf",
+        disenos_litoral.plan_fichas_chaco)
+    DISENOS.setdefault("Chaco", {})["Profesorado de Inglés"] = (
+        "https://ispmantovani-cha.infd.edu.ar/sitio/wp-content/uploads/sitio/DISEN_O_CHACO.Profesorado_de_Ingles._4_an_os.Version__final-final.pdf",
+        disenos_litoral.plan_ingles_chaco)
+    DISENOS.setdefault("Corrientes", {})["Tecnicatura Superior en Desarrollo de Software"] = (
+        "https://ifdferreyra-crr.infd.edu.ar/sitio/wp-content/uploads/2023/05/DISENO-T.S.-DESARROLLO-DE-SOFTWARE.pdf",
+        disenos_litoral.plan_cuatrimestres_corrientes)
+    DISENOS.setdefault("Corrientes", {})["Profesorado de Inglés"] = (
+        "https://iscontte-crr.infd.edu.ar/sitio/wp-content/uploads/sitio/ProfesoradoIngles.pdf",
+        disenos_litoral.plan_numeradas_corrientes)
+    DISENOS.setdefault("Corrientes", {})["Profesorado de Educación Especial con Orientación en Discapacidad Intelectual"] = (
+        "https://isfdsabato-crr.infd.edu.ar/sitio/wp-content/uploads/2020/03/ProfesoradoEspecialIntelectual.pdf",
+        disenos_litoral.plan_tabla_especial_corrientes)
+    DISENOS.setdefault("Corrientes", {})["Profesorado de Lengua y Literatura"] = (
+        "https://ifdpujol-crr.infd.edu.ar/sitio/wp-content/uploads/sitio/DisCurricular-LenguaLiteratura-Res-4659-2015.pdf",
+        disenos_litoral.plan_lengua_corrientes)
+    DISENOS.setdefault("Corrientes", {})["Profesorado de Matemática"] = (
+        "https://ifdpujol-crr.infd.edu.ar/sitio/wp-content/uploads/sitio/DisCurricular-Matematica-Res-4658-2015.pdf",
+        disenos_litoral.plan_matematica_corrientes)
+    DISENOS.setdefault("Corrientes", {})["Profesorado de Informática"] = (
+        "https://ifdpujol-crr.infd.edu.ar/sitio/wp-content/uploads/sitio/DisCurricular-Informatica-Res-4711-2015.pdf",
+        disenos_litoral.plan_informatica_corrientes)
+    DISENOS.setdefault("Misiones", {})["Profesorado de Educación Primaria"] = (
+        "https://ens13-mis.infd.edu.ar/sitio/wp-content/uploads/2020/03/DCJ-Primaria_2014_08_14.pdf",
+        disenos_litoral.plan_fichas_misiones)
+    DISENOS.setdefault("Formosa", {})["Profesorado de Biología"] = (
+        "https://des-for.infd.edu.ar/sitio/wp-content/uploads/sitio/DCJ_BIOLOGIA.pdf",
+        disenos_litoral.plan_formosa)
+    DISENOS.setdefault("Jujuy", {})["Profesorado de Inglés"] = (
+        "https://ifdc10-juj.infd.edu.ar/sitio/wp-content/uploads/2018/07/DC-INGLES-uvf-2015.pdf",
+        disenos_litoral.plan_anio_academico_jujuy)
+    DISENOS.setdefault("Jujuy", {})["Profesorado de Educación Inicial"] = (
+        "https://des-juj.infd.edu.ar/sitio/wp-content/uploads/sitio/ANEXO_DC_EDUC_INICIAL.pdf",
+        planes_sitios.plan_estructura_jujuy)
+
+
+_registrar_los_hallados()
+
+# A career the institutes name their own way is checked as the title its design carries (a tecnicatura's years).
+_TITULO_DEL_DISENO: dict[str, str] = {
+    "Analista de Sistemas": "Tecnicatura Superior en Análisis de Sistemas",
+    "Bibliotecaria/O de Instituciones Educativas": "Tecnicatura Superior en Bibliotecología de Instituciones Educativas",
+    "Analista Programador en Desarrollo de Aplicaciones": "Tecnicatura Superior en Análisis, Desarrollo y Programación de Aplicaciones",
+    "Bibliotecario de Instituciones Educativas": "Tecnicatura Superior en Bibliotecología de Instituciones Educativas"
+}
+
+
 def _mismo_nombre(a: str, b: str) -> bool:
     """The same career, whether its name says "Profesorado de" or
     "Profesorado en" ("Profesorado en Educación Primaria")."""
@@ -644,19 +821,31 @@ def leer_diseno(visitante: Any, url: str, lector: Any, carrera: str) -> list[tup
         respuesta = visitante.client.get(url)
         archivo.write_bytes(respuesta.content if respuesta.status_code == 200 else b"")
         time.sleep(PAUSA)
-    if getattr(lector, "ruta", False):
+    guardada = None
+    if getattr(lector, "lento", False):
+        # A scanned design takes minutes: its reading is kept for the same file and reader.
+        huella = hashlib.md5(archivo.read_bytes()).hexdigest()
+        guardada = CACHE / f"{huella}.{lector.__name__}.json"
+    if guardada and guardada.exists():
+        leidas = [(nombre, anio) for nombre, anio in json.loads(guardada.read_text())]
+    elif getattr(lector, "ruta", False):
         # A reader of the PDF's own tables takes the file.
         leidas = lector(str(archivo))
     else:
         modo = "-bbox-layout" if getattr(lector, "cajas", False) else "-layout"
         leidas = lector(subprocess.run(["pdftotext", modo, str(archivo), "-"], capture_output=True, text=True,
                                        timeout=300).stdout)
+    if guardada and leidas and not guardada.exists():
+        guardada.write_text(json.dumps(leidas, ensure_ascii=False))
     materias, vistas = [], set()
     for nombre, anio in leidas:
         if not _FUERA_DEL_PLAN.search(nombre) and nombre.lower() not in vistas:
             vistas.add(nombre.lower())
             materias.append((nombre, anio))
-    return materias if _parece_el_plan_entero(carrera, materias, None, _ANIOS_DE_TECNICATURA.get(carrera, 3)) else []
+    titulo = _TITULO_DEL_DISENO.get(carrera, carrera)
+    # (The librarian of a school's design is a two-year one.)
+    anios = 2 if "Bibliotecología" in titulo and max((a for _, a in materias), default=0) == 2 else _ANIOS_DE_TECNICATURA.get(carrera, 3)
+    return materias if _parece_el_plan_entero(titulo, materias, None, anios) else []
 
 
 def main() -> None:
