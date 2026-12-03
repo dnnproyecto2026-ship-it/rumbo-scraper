@@ -423,6 +423,12 @@ def _planes_enlazados(html: str, pagina: str) -> list[str]:
     return halladas
 
 
+def _enlaza_en_drive(html: str | None, documento: str) -> bool:
+    """Whether the page links the Drive file ``documento`` downloads."""
+    archivo = re.search(r"[?&]id=([\w-]+)|/file/d/([\w-]+)", documento)
+    return bool(archivo) and (archivo.group(1) or archivo.group(2)) in (html or "")
+
+
 def _planes_del_registro(leida: dict[str, Any], carrera: str, lugar: str | None = None) -> list[str]:
     """The documents the records of an official JSON source link as the
     career's plan: the records that name the career (and, given ``lugar``,
@@ -546,6 +552,10 @@ _FUENTES_PROPIAS = {"UAI": _plan_uai, "UTN": _fuentes_utn, "UBA": _fuentes_uba,
 REVISADOS_A_MANO = Path("data/planes_revisados_a_mano.json")
 
 
+# {university's short name: {programme's comparison key: page or document}}, for plans read once by hand-run readers.
+FUENTES_LEIDAS = Path("data/planes_fuentes_leidas.json")
+
+
 def _planes_publicados() -> dict[tuple[str, str], str]:
     """The page each plan was read from, by (university, career), from the
     readers that kept it."""
@@ -555,6 +565,9 @@ def _planes_publicados() -> dict[tuple[str, str], str]:
         for plan in json.loads(archivo.read_text()).get("planes") or []:
             if plan.get("url"):
                 urls[(corto, comparison_key(plan.get("nombre")))] = plan["url"]
+    if FUENTES_LEIDAS.exists():
+        for corto, programas in json.loads(FUENTES_LEIDAS.read_text()).items():
+            urls.update({(corto, clave): url for clave, url in programas.items()})
     return urls
 
 
@@ -632,6 +645,13 @@ def verificar_universidad(datos: dict[str, Any], planes: dict[tuple[str, str], s
                 if marco and v.es_oficial(urljoin(url, marco["src"]), sitio_web):
                     candidatas.append(urljoin(url, marco["src"]))
             textos = {}
+            # A document kept on Drive is the university's when its own page of the programme links it.
+            if publicada and "drive.google.com" in publicada and any(
+                    v.es_oficial(url, sitio_web) and _enlaza_en_drive(fuentes.leer(url)["html"], publicada)
+                    for url in paginas_de.get(carrera, [])):
+                leida = fuentes.leer(publicada, avalada=True)
+                if leida["ok"]:
+                    textos[publicada] = leida["texto"]
             for url in candidatas:
                 leida = fuentes.leer(url)
                 if leida["ok"]:
