@@ -33,6 +33,7 @@ from rumbo_scraper.parsers.datos_posgrado import (nombra_el_programa, plan_con_h
                                                   plan_de_posgrado, plan_economicas_uba, plan_en_lineas, plan_fiuba,
                                                   plan_unlu, plan_untref, plan_usal, plan_fcjs,
                                                   plan_unq, plan_ucasal, plan_en_tablas_pdf)
+from rumbo_scraper.parsers.planes_posgrado_sitios import plan_del_sitio
 from rumbo_scraper.parsers.unidad import es_la_pagina_de
 from rumbo_scraper.spiders.visitante import Visitante
 
@@ -98,6 +99,18 @@ def _plan_del_documento(visitante: Visitante, url: str, programa: str) -> list[s
     return plan_en_tablas_pdf(contenido, programa)
 
 
+def _contenido(visitante: Visitante, url: str) -> str | bytes:
+    """A page's HTML, or a PDF's bytes."""
+    if ".pdf" not in url.lower():
+        return visitante.get(url) or ""
+    try:
+        contenido = visitante.client.get(url).content
+    except Exception:
+        return b""
+    time.sleep(PAUSA)
+    return contenido if contenido.startswith(b"%PDF") and len(contenido) <= MAX_PDF else b""
+
+
 def sin_paginas_repetidas(hallados: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """A plan page that came out for two programmes is a list or a common cycle, the plan of neither (the page of a
     programme itself, read once, is always its own)."""
@@ -148,8 +161,11 @@ def leer(client: Any, solo: set[str] = frozenset(), documentos: bool = False, gu
                     continue
                 # A site whose plan has a layout of its own, read by its reader.
                 propio = _plan_propio(html, p["url_oficial"])
-                materias, fuente = propio or plan_de_posgrado(html) or plan_con_horas_entre_parentesis(html) \
-                    or plan_con_materias_rotuladas(html), p["url_oficial"]
+                materias, fuente = plan_del_sitio(html, p["url_oficial"], p["nombre_programa"],
+                                                  lambda u: _contenido(visitante, u))
+                if not materias:
+                    materias, fuente = propio or plan_de_posgrado(html) or plan_con_horas_entre_parentesis(html) \
+                        or plan_con_materias_rotuladas(html), p["url_oficial"]
                 # The plan the page leaves to a page of its own ("Plan de estudios", linked): the verifier follows the same
                 # link, so the subjects are found there.
                 if not materias:

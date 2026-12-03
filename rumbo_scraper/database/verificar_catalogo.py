@@ -562,6 +562,7 @@ def verificar_universidad(datos: dict[str, Any], planes: dict[tuple[str, str], s
     from rumbo_scraper.spiders.generico import _documento_del_plan, _enlace_al_plan
     from rumbo_scraper.database.planes_documentos import _documento_con_su_nombre
     from rumbo_scraper.parsers.unc import plan_mas_nuevo
+    from rumbo_scraper.parsers.planes_posgrado_sitios import fuentes_del_plan
 
     ficha = datos["universidades"][0]
     sitio_web = ficha.get("sitio_web")
@@ -668,6 +669,12 @@ def verificar_universidad(datos: dict[str, Any], planes: dict[tuple[str, str], s
                         leida = fuentes.leer(propia, avalada=True)
                         if leida["ok"] and propia not in textos:
                             textos[propia] = leida["texto"]
+                    # The postgraduate hosts with readers of their own: the same links the plan was read through.
+                    for otra in fuentes_del_plan(html, url, lambda u: fuentes.leer(u)["html"]):
+                        if otra not in textos and v.es_oficial(otra, sitio_web):
+                            leida = fuentes.leer(otra)
+                            if leida["ok"]:
+                                textos[otra] = leida["texto"]
                     if v.es_oficial(url, sitio_web):
                         for documento in _planes_enlazados(html, url):
                             if documento not in textos:
