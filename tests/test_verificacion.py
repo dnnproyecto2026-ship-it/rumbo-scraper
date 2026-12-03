@@ -236,6 +236,9 @@ class FuenteDeUnInstitutoSinSitio(unittest.TestCase):
         self.assertTrue(es_oficial("https://abc.gob.ar/secretarias/sites/default/files/x.pdf", None))
         self.assertTrue(es_oficial("https://isfdyt89-bue.infd.edu.ar/sitio/x.pdf", ""))
         self.assertFalse(es_oficial("https://iseta.edu.ar/x.pdf", None))
+        # The City's Boletín Oficial, and nothing else of the City's government.
+        self.assertTrue(es_oficial("https://documentosboletinoficial.buenosaires.gob.ar/publico/x.pdf", None))
+        self.assertFalse(es_oficial("https://buenosaires.gob.ar/x.pdf", None))
         self.assertFalse(es_oficial(None, None))
         # With a site of its own too: its province's design is its plan (the plan of 29/10).
         self.assertTrue(es_oficial("https://abc.gob.ar/x.pdf", "https://iseta.edu.ar"))

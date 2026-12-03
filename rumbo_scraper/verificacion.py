@@ -75,10 +75,16 @@ OTROS_SITIOS = {"dges-cba.edu.ar": {"dges-cba.infd.edu.ar"},
 DOMINIOS_DE_LA_EDUCACION = frozenset({"infd.edu.ar", "abc.gob.ar", "mendoza.edu.ar"})
 
 
+# One host of a government, not its whole domain: the City of Buenos Aires' Boletín Oficial, where the resolutions with
+# its tertiary institutes' plans are published (accepted as a source by the team on 2026-12-02).
+HOSTS_DE_LA_EDUCACION = frozenset({"documentosboletinoficial.buenosaires.gob.ar"})
+
+
 def es_oficial(url: str | None, sitio_web: str | None) -> bool:
     # (An institute follows its province's design whether it has a site or not. That the design is of its province is
     # ``planes_disenos``'s check.)
-    if url and dominio(url) in DOMINIOS_DE_LA_EDUCACION:
+    if url and (dominio(url) in DOMINIOS_DE_LA_EDUCACION
+                or urlparse(url).netloc.lower() in HOSTS_DE_LA_EDUCACION):
         return True
     if not (url and sitio_web):
         return False

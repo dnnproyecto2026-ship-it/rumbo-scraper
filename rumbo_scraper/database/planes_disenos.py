@@ -583,6 +583,21 @@ PAUSA = 2.0
 
 # A design or a plan that only some institutes follow: (province, career, source, reader, the institutes' names).
 DE_ALGUNOS_INSTITUTOS: list[tuple[str, str, str, Any, str]] = [
+    ("Ciudad Autónoma de Buenos Aires", "Tecnicatura Superior en Enfermería",
+     "https://documentosboletinoficial.buenosaires.gob.ar/publico/PE-RES-MEDGC-MEDGC-872-25-ANX.pdf",
+     disenos_caba_cba.plan_caba_secuencia_cuatrimestres, r"\bA-(691|732|752|809|825|839|895|896|914|1047|1243|1385|1392|1428|1450|1462|1486|1493|1519|1537|1538)\b"),
+    ("Ciudad Autónoma de Buenos Aires", "Tecnicatura Superior en Enfermería",
+     "https://documentosboletinoficial.buenosaires.gob.ar/publico/PE-RES-MEDGC-MEDGC-88-26-ANX.pdf",
+     disenos_caba_cba.plan_caba_enfermeria_grierson, r"Cecilia Grierson"),
+    ("Ciudad Autónoma de Buenos Aires", "Tecnicatura Superior en Instrumentación Quirúrgica",
+     "https://documentosboletinoficial.buenosaires.gob.ar/publico/PE-RES-MEDGC-MEDGC-869-25-ANX.pdf",
+     disenos_caba_cba.plan_caba_secuencia_cuatrimestres, r"\bA-(691|702|732|809|825|914|1239|1243|1392|1462)\b"),
+    ("Ciudad Autónoma de Buenos Aires", "Tecnicatura Superior en Radiología",
+     "https://documentosboletinoficial.buenosaires.gob.ar/publico/PE-RES-MEDGC-MEDGC-876-25-ANX.pdf",
+     disenos_caba_cba.plan_caba_secuencia_cuatrimestres, r"\bA-(732|809|825|1047|1239|1243|1392|1428|1462|1493|1540)\b"),
+    ("Ciudad Autónoma de Buenos Aires", "Tecnicatura Superior en Laboratorio de Análisis Clínicos",
+     "https://documentosboletinoficial.buenosaires.gob.ar/publico/PE-RES-MEDGC-MEDGC-884-25-ANX.pdf",
+     disenos_caba_cba.plan_caba_secuencia_cuatrimestres, r"\bA-(691|825|1239|1243|1462|1493)\b"),
     ("Ciudad Autónoma de Buenos Aires", "Profesorado de Educación Inicial",
      "https://ens5-caba.infd.edu.ar/sitio/wp-content/uploads/2025/10/Plan-de-Estudios-Aprobado-PEI-%E2%80%93-RES-N%C2%B0893-25-%E2%80%93-MEDGC-2026.pdf",
      disenos_caba_cba.plan_caba_secuencia, r"\bA-(29|58|74|238|338|399|492|587|672|730|792|817|1282|1283|1486|1532)\b|Escuela Normal Superior N° ?0?(1|3|4|5|6|7|8|9|10|11)\b|Juan B\.\s?Justo|Eccleston"),
