@@ -427,6 +427,8 @@ _NUNCA_ES_MATERIA = re.compile(
     r"registrarse|ver agenda completa|m[aá]s info|pr[oó]ximos eventos|testimonios(?: de graduados)?|reuni[oó]n informativa\b.*|"
     r"caf[eé] virtual\b.*|elegir centro regional\b.*|progreso: *\d+% completado|\d+% online|"
     r"[1-6](?:er|do|ro|to|vo)\.? *(?:a[nñ]o|cuatrimestre|semestre)|materias?|asignaturas?|"
+    # A table's own column or total row, and a fee read from the price list under a programme.
+    r"anual|total|observaciones|(?:u\$s|\$) *[\d.,]+|sub ?total(?: nivel)?|total de horas\b.*|carga horaria total\b.*|total general|"
     r"(?:n\.?o\s*)?res(?:\.|oluci[oó]n)?\s*coneau\b.*|acreditaci[oó]n coneau por\b.*|acreditado por resoluci[oó]n de coneau\b.*|resfc-.*)$")
 
 
