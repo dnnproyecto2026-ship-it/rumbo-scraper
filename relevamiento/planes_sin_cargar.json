@@ -1464,21 +1464,11 @@
   "universidad": "UNR",
   "carrera": "Licenciatura en Psicología",
   "carrera_id": "22f59f91-3cf7-4273-82e9-62d32a227710",
-  "motivo": "El plan 2014 (Res. CS 437) es un PDF escaneado sin texto; la página de la carrera solo trae las asignaturas por área y sus contenidos mínimos, sin año por materia (bitácora 31, releído en el ciclo 92).",
+  "motivo": "Los documentos del plan que enlaza la Facultad de Psicología son escaneos sin texto: requieren copia y revisión de dos personas.",
   "documentos": [
    "https://fpsico.unr.edu.ar/carreras/psicologia/"
   ],
-  "revisado": "2026-10-24"
- },
- {
-  "universidad": "UNR",
-  "carrera": "Arquitectura",
-  "carrera_id": "10fc5802-df2e-418d-bfa6-c318b5048c26",
-  "motivo": "La facultad está cambiando el plan (grilla «preliminar» aprobada por el Consejo Directivo); un plan en transición no se carga hasta que haya uno vigente (bitácora 30).",
-  "documentos": [
-   "https://fapyd.unr.edu.ar/arquitectura/plan-de-estudios/"
-  ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNR",
@@ -1492,193 +1482,153 @@
  },
  {
   "universidad": "UNR",
-  "carrera": "Licenciatura en Letras",
-  "carrera_id": "fc254c94-9e5e-48bc-947b-dd2e15f66b2c",
-  "motivo": "4.º y 5.º año por orientación (ciclos y orientaciones mezclados) y el PDF del plan está solo en Google Drive (bitácora 37).",
-  "documentos": [
-   "https://fhumyar.unr.edu.ar/licenciatura-en-letras/"
-  ],
-  "revisado": "2026-10-24"
- },
- {
-  "universidad": "UNR",
-  "carrera": "Licenciatura en Bellas Artes",
-  "carrera_id": "750416d4-d45c-46cd-a6db-0059a7080a44",
-  "motivo": "4.º y 5.º año por orientación (ciclos y orientaciones mezclados) y el PDF del plan está solo en Google Drive (bitácora 37).",
-  "documentos": [
-   "https://fhumyar.unr.edu.ar/licenciatura-en-bellas-artes/"
-  ],
-  "revisado": "2026-10-24"
- },
- {
-  "universidad": "UNR",
-  "carrera": "Profesorado en Bellas Artes",
-  "carrera_id": "c175f731-37b7-4657-88da-b4b41878649f",
-  "motivo": "4.º y 5.º año por orientación (ciclos y orientaciones mezclados) y el PDF del plan está solo en Google Drive (bitácora 37).",
-  "documentos": [
-   "https://fhumyar.unr.edu.ar/profesorado-en-bellas-artes/"
-  ],
-  "revisado": "2026-10-24"
- },
- {
-  "universidad": "UNR",
   "carrera": "Tecnicatura Universitaria en Química",
   "carrera_id": "51bc077a-6995-477b-8036-070cfc0b1483",
-  "motivo": "Cada página del Politécnico (ips.edu.ar) enlaza un PDF y además un «Plan vigente» solo en Google Drive que no respondió; sin poder confirmar que el PDF del sitio es el vigente (bitácora 43), no se carga.",
+  "motivo": "La página del Politécnico enlaza un PDF y un «Plan vigente» en Google Drive; falta autorización para bajar el archivo de Drive y comprobar cuál rige.",
   "documentos": [
-   "https://unr.edu.ar/tecnicaturas/"
+   "https://www.ips.edu.ar/tuq"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNR",
   "carrera": "Tecnicatura Universitaria en Plásticos y Elastómeros",
   "carrera_id": "d68638a3-87d7-4427-ae40-4339f4c7c2dd",
-  "motivo": "Cada página del Politécnico (ips.edu.ar) enlaza un PDF y además un «Plan vigente» solo en Google Drive que no respondió; sin poder confirmar que el PDF del sitio es el vigente (bitácora 43), no se carga.",
+  "motivo": "La página del Politécnico enlaza un PDF y un «Plan vigente» en Google Drive; falta autorización para bajar el archivo de Drive y comprobar cuál rige.",
   "documentos": [
-   "https://unr.edu.ar/tecnicaturas/"
+   "https://www.ips.edu.ar/tupe"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNR",
   "carrera": "Tecnicatura Universitaria en Sistemas Electrónicos",
   "carrera_id": "3aff0414-b90f-4635-96ec-232be574c42f",
-  "motivo": "Cada página del Politécnico (ips.edu.ar) enlaza un PDF y además un «Plan vigente» solo en Google Drive que no respondió; sin poder confirmar que el PDF del sitio es el vigente (bitácora 43), no se carga.",
+  "motivo": "La página del Politécnico enlaza un PDF y un «Plan vigente» en Google Drive; falta autorización para bajar el archivo de Drive y comprobar cuál rige.",
   "documentos": [
-   "https://unr.edu.ar/tecnicaturas/"
+   "https://www.ips.edu.ar/tecnico-universitario-en-sistemas-electronicos"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNR",
   "carrera": "Tecnicatura Universitaria en Construcciones",
   "carrera_id": "50d1c786-3571-4401-8ac0-e18898a5eb6a",
-  "motivo": "Cada página del Politécnico (ips.edu.ar) enlaza un PDF y además un «Plan vigente» solo en Google Drive que no respondió; sin poder confirmar que el PDF del sitio es el vigente (bitácora 43), no se carga.",
+  "motivo": "La página del Politécnico enlaza un PDF y un «Plan vigente» en Google Drive; falta autorización para bajar el archivo de Drive y comprobar cuál rige.",
   "documentos": [
-   "https://unr.edu.ar/tecnicaturas/"
+   "https://www.ips.edu.ar/construcciones"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNR",
   "carrera": "Tecnicatura Universitaria en Mecatrónica",
   "carrera_id": "e4906dee-4f29-4f1d-b07c-4908812f98d7",
-  "motivo": "Cada página del Politécnico (ips.edu.ar) enlaza un PDF y además un «Plan vigente» solo en Google Drive que no respondió; sin poder confirmar que el PDF del sitio es el vigente (bitácora 43), no se carga.",
+  "motivo": "La página del Politécnico enlaza un PDF y un «Plan vigente» en Google Drive; falta autorización para bajar el archivo de Drive y comprobar cuál rige.",
   "documentos": [
-   "https://unr.edu.ar/tecnicaturas/"
+   "https://www.ips.edu.ar/tecnico-universitario-en-mecatronica"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNR",
   "carrera": "Tecnicatura Universitaria en Óptica",
   "carrera_id": "f7e115d5-4069-4683-9876-ebf3b44dcd56",
-  "motivo": "Cada página del Politécnico (ips.edu.ar) enlaza un PDF y además un «Plan vigente» solo en Google Drive que no respondió; sin poder confirmar que el PDF del sitio es el vigente (bitácora 43), no se carga.",
+  "motivo": "La página del Politécnico enlaza un PDF y un «Plan vigente» en Google Drive; falta autorización para bajar el archivo de Drive y comprobar cuál rige.",
   "documentos": [
-   "https://unr.edu.ar/tecnicaturas/"
+   "https://www.ips.edu.ar/tecnico-universitario-en-optica"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNR",
   "carrera": "Tecnicatura Universitaria en Óptica y Contactología",
   "carrera_id": "08d0f808-b307-4232-8069-bb7e3a21b392",
-  "motivo": "Cada página del Politécnico (ips.edu.ar) enlaza un PDF y además un «Plan vigente» solo en Google Drive que no respondió; sin poder confirmar que el PDF del sitio es el vigente (bitácora 43), no se carga.",
+  "motivo": "La página del Politécnico enlaza un PDF y un «Plan vigente» en Google Drive; falta autorización para bajar el archivo de Drive y comprobar cuál rige.",
   "documentos": [
-   "https://unr.edu.ar/tecnicaturas/"
+   "https://www.ips.edu.ar/tecnico-universitario-en-optica"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNR",
   "carrera": "Analista Universitario en Sistemas",
   "carrera_id": "8d7af041-7b2d-4453-a427-44aff906b64c",
-  "motivo": "Cada página del Politécnico (ips.edu.ar) enlaza un PDF y además un «Plan vigente» solo en Google Drive que no respondió; sin poder confirmar que el PDF del sitio es el vigente (bitácora 43), no se carga.",
+  "motivo": "La página del Politécnico enlaza un PDF y un «Plan vigente» en Google Drive; falta autorización para bajar el archivo de Drive y comprobar cuál rige.",
   "documentos": [
-   "https://unr.edu.ar/tecnicaturas/"
+   "https://www.ips.edu.ar/analista-universitario-en-sistemas"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNR",
   "carrera": "Ingeniería Civil",
   "carrera_id": "1110c273-7c5e-4613-9a82-98223215d48a",
-  "motivo": "El PDF oficial del plan 2014 en fceia.unr.edu.ar es un escaneo sin texto (pdftotext ~25 bytes); un plan por OCR sin comprobar no se carga (bitácora 23).",
+  "motivo": "Los planes vigentes que enlaza la FCEIA (resoluciones y anexos) son escaneos sin texto: requieren copia y revisión de dos personas.",
   "documentos": [
    "https://web.fceia.unr.edu.ar/"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNR",
   "carrera": "Ingeniería Mecánica",
   "carrera_id": "3b897121-cf70-4794-b4b4-9a25c89bf25d",
-  "motivo": "El PDF oficial del plan 2014 en fceia.unr.edu.ar es un escaneo sin texto (pdftotext ~25 bytes); un plan por OCR sin comprobar no se carga (bitácora 26).",
+  "motivo": "Los planes vigentes que enlaza la FCEIA (resoluciones y anexos) son escaneos sin texto: requieren copia y revisión de dos personas.",
   "documentos": [
    "https://fceia.unr.edu.ar/images/PDF/planes_de_estudio/Res_375_2014_CS_Plan_2014__Ingenieria_Mecanica_1.pdf"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNR",
   "carrera": "Ingeniería Eléctrica",
   "carrera_id": "81a760f9-17e2-486a-857d-f84c9c5ce49e",
-  "motivo": "El PDF oficial del plan 2014 en fceia.unr.edu.ar es un escaneo sin texto (pdftotext ~25 bytes); un plan por OCR sin comprobar no se carga (bitácora 23).",
+  "motivo": "Los planes vigentes que enlaza la FCEIA (resoluciones y anexos) son escaneos sin texto: requieren copia y revisión de dos personas.",
   "documentos": [
    "https://web.fceia.unr.edu.ar/"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNR",
   "carrera": "Ingeniería Industrial",
   "carrera_id": "90b685b7-8989-4508-9457-36ddb3c24356",
-  "motivo": "El PDF oficial del plan 2014 en fceia.unr.edu.ar es un escaneo sin texto (pdftotext ~25 bytes); un plan por OCR sin comprobar no se carga (bitácora 23).",
+  "motivo": "Los planes vigentes que enlaza la FCEIA (resoluciones y anexos) son escaneos sin texto: requieren copia y revisión de dos personas.",
   "documentos": [
    "https://web.fceia.unr.edu.ar/"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNR",
   "carrera": "Agrimensura",
   "carrera_id": "91a93579-9c23-43cd-9aa1-ffb8dbf28408",
-  "motivo": "El PDF oficial del plan 2014 en fceia.unr.edu.ar es un escaneo sin texto (pdftotext ~25 bytes); un plan por OCR sin comprobar no se carga (bitácora 26).",
+  "motivo": "Los planes vigentes que enlaza la FCEIA (resoluciones y anexos) son escaneos sin texto: requieren copia y revisión de dos personas.",
   "documentos": [
    "https://fceia.unr.edu.ar/images/PDF/planes_de_estudio/Res_374_2014_CS_Plan_2014__Agrimensura.pdf"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNR",
   "carrera": "Licenciatura en Matemática",
   "carrera_id": "3cb03b6a-32ec-4b15-b5e0-26a0172f1bb9",
-  "motivo": "El PDF oficial del plan 2014 en fceia.unr.edu.ar es un escaneo sin texto (pdftotext ~25 bytes); un plan por OCR sin comprobar no se carga (bitácora 23).",
+  "motivo": "Los planes vigentes que enlaza la FCEIA (resoluciones y anexos) son escaneos sin texto: requieren copia y revisión de dos personas.",
   "documentos": [
    "https://web.fceia.unr.edu.ar/"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNR",
   "carrera": "Licenciatura en Física",
   "carrera_id": "bbcabf08-05a1-43b2-ab19-2631c6d5c38f",
-  "motivo": "El PDF oficial del plan 2014 en fceia.unr.edu.ar es un escaneo sin texto (pdftotext ~25 bytes); un plan por OCR sin comprobar no se carga (bitácora 23).",
+  "motivo": "Los planes vigentes que enlaza la FCEIA (resoluciones y anexos) son escaneos sin texto: requieren copia y revisión de dos personas.",
   "documentos": [
    "https://web.fceia.unr.edu.ar/"
   ],
-  "revisado": "2026-10-24"
- },
- {
-  "universidad": "UNR",
-  "carrera": "Licenciatura en Ciencias de la Computación",
-  "carrera_id": "b7d3736c-0b9c-4ef2-b37e-80621746e334",
-  "motivo": "El PDF legible es del plan 2010 y la página vigente dice plan 2024 (PDF escaneado): un plan viejo no se carga (bitácora 23).",
-  "documentos": [
-   "https://web.fceia.unr.edu.ar/"
-  ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNR",
@@ -1732,16 +1682,6 @@
  },
  {
   "universidad": "UNR",
-  "carrera": "Corretaje Inmobiliario",
-  "carrera_id": "d8992e37-738c-4372-bf64-728e3f91b72b",
-  "motivo": "El plan sí está publicado: Anexo de la Res. CS 151/2023 (fder.unr.edu.ar, página de carreras de grado), texto legible, 4 años, 42 asignaturas. No se carga porque 4 de ellas son espacios sin nombre en el documento (Asignatura Optativa 1, 2 y 3, \"debe elegir 1\", y Asignatura Electiva de otra carrera): el documento no enumera sus opciones. Cargar 38 nombres daría un plan que no coincide con sus 42. Decisión pendiente: cómo registrar esos espacios (bitácora 462).",
-  "documentos": [
-   "https://www.fder.unr.edu.ar/wp-content/uploads/2023/11/Res.-CS-151-23-Creacion-y-Plan-de-Estudios.pdf"
-  ],
-  "revisado": "2026-11-01"
- },
- {
-  "universidad": "UNR",
   "carrera": "Profesorado en Derecho",
   "carrera_id": "8a7a1ebb-dd7d-4563-8c2f-30f5303d8c6a",
   "motivo": "La página de Carreras de Grado de la facultad no publica un plan para este profesorado; solo está listado en el índice de profesorados de la UNR.",
@@ -1754,21 +1694,21 @@
   "universidad": "UNR",
   "carrera": "Profesorado de Matemática",
   "carrera_id": "25020378-f829-4aa2-a806-d6041a2c10f1",
-  "motivo": "El plan vigente (Plan 2018, Res. CD 933/17) está en un PDF escaneado sin texto; el texto legible de la resolución no trae las materias: no se carga.",
+  "motivo": "Los planes vigentes que enlaza la FCEIA (resoluciones y anexos) son escaneos sin texto: requieren copia y revisión de dos personas.",
   "documentos": [
    "https://web.fceia.unr.edu.ar/es/profesorado-de-matem%C3%A1tica.html"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNR",
   "carrera": "Profesorado de Física",
   "carrera_id": "beed7494-9071-499f-ae0d-eab76ba27376",
-  "motivo": "El plan (Res. CS 306/2015) es un PDF escaneado sin texto: no se carga.",
+  "motivo": "Los planes vigentes que enlaza la FCEIA (resoluciones y anexos) son escaneos sin texto: requieren copia y revisión de dos personas.",
   "documentos": [
    "https://web.fceia.unr.edu.ar/es/profesorado-en-f%C3%ADsica.html"
   ],
-  "revisado": "2026-10-24"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNR",
@@ -3623,17 +3563,6 @@
   "documentos": [
    "https://fcm.unr.edu.ar/fonoaudiologia-informacion/",
    "https://fcm.unr.edu.ar/fonoaudiologia-plan-2024/"
-  ],
-  "revisado": "2026-11-02"
- },
- {
-  "universidad": "UNR",
-  "carrera": "Licenciatura en Gestión Universitaria",
-  "carrera_id": "1d441a85-bd28-4548-ae07-241a6161c43b",
-  "motivo": "Plan vigente: RES CS 398/2026 (30/07/2026), Anexo Único en el PDF de la Facultad (fcpolit.unr.edu.ar/wp-content/uploads/2026/08/LGU-Plan-de-estudio-RES.CS-398-2026.pdf): 32 asignaturas en 4 años (2100 h). La página de la carrera (fcpolit.unr.edu.ar/escuelacienciapolitica/lgu/) las trae en tablas por año: se leen 30 nombres; las 2 electivas («Electiva I» y «Electiva II») son slots sin nombre, como en UNM Ingeniería Electrónica. El lector `plan_tablas_por_anio` da 0 en esa página (`_plan_tablas_por_anio` da 30). La base tiene la carrera con 5 años y el plan dice 4: revisar duración antes de cargar. Bitácora 496.",
-  "documentos": [
-   "https://fcpolit.unr.edu.ar/escuelacienciapolitica/lgu/",
-   "https://fcpolit.unr.edu.ar/wp-content/uploads/2026/08/LGU-Plan-de-estudio-RES.CS-398-2026.pdf"
   ],
   "revisado": "2026-11-02"
  },
