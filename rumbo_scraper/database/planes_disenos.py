@@ -35,7 +35,7 @@ from typing import Any
 from rumbo_scraper.database.planes_documentos import (CACHE, _FUERA_DEL_PLAN, _parece_el_plan_entero,
                                                       guardar_las_fuentes)
 from rumbo_scraper.database.terciarios import REGISTRO
-from rumbo_scraper.parsers import planes_sitios
+from rumbo_scraper.parsers import disenos_caba_cba, planes_sitios
 from rumbo_scraper.verificacion import es_oficial
 
 _PBA = "https://abc.gob.ar/secretarias/sites/default/files/"
@@ -469,6 +469,27 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
     # Córdoba's (the ones in force), as its Dirección General de Educación
     # Superior publishes them on its INFoD site, linked from its own.
     "Córdoba": {
+        "Profesorado de Educación Especial con Orientación en Discapacidad Intelectual": (
+            "https://dges-cba.infd.edu.ar/sitio/curriculares/upload/Profesorado_de_Educacion_Especial._2018.pdf",
+            disenos_caba_cba.plan_cba_especial_intelectual),
+        "Profesorado de Música": (
+            "https://dges-cba.infd.edu.ar/sitio/wp-content/uploads/2026/06/Plan_Prof_Musica_134-14.pdf",
+            disenos_caba_cba.plan_cba_musica),
+        "Profesorado de Artes Visuales": (
+            "https://dges-cba.infd.edu.ar/sitio/wp-content/uploads/2026/06/Plan_Prof_de_ArtesVisuales_134-14.pdf",
+            disenos_caba_cba.plan_cba_visuales),
+        "Tecnicatura Superior en Artes Visuales": (
+            "https://dges-cba.infd.edu.ar/sitio/wp-content/uploads/2023/11/RM_645-2023_TecSupArtesVisuales.pdf",
+            disenos_caba_cba.plan_cba_artes_visuales_tec),
+        "Profesorado de Educación Secundaria en Economía": (
+            "https://dges-cba.infd.edu.ar/sitio/wp-content/uploads/2019/03/15-de-diciembre-ECONOM%C3%8DA-1.pdf",
+            disenos_caba_cba.plan_cba_economia),
+        "Profesorado de Ciencias Sagradas": (
+            "https://dges-cba.infd.edu.ar/sitio/wp-content/uploads/2019/03/15-de-diciembre-CIENCIAS-SAGRADAS-1.pdf",
+            disenos_caba_cba.plan_cba_sagradas),
+        "Profesorado de Educación Especial con Orientación en Sordos e Hipoacúsicos": (
+            "https://dges-cba.infd.edu.ar/sitio/wp-content/uploads/2026/06/Plan_Prof_Ed_Especial_orientacion_Sordos_e_Hipoacusicos_274-19.pdf",
+            disenos_caba_cba.plan_cba_especial_sordos),
         "Profesorado de Educación Inicial": (_CBA + "Disenio_Curr_Primaria_Inicial_2015.pdf",
                                              functools.partial(planes_sitios.plan_cordoba, "EDUCACIÓN INICIAL")),
         "Profesorado de Educación Primaria": (_CBA + "Disenio_Curr_Primaria_Inicial_2015.pdf",
@@ -560,6 +581,50 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
 PAUSA = 2.0
 
 
+# A design or a plan that only some institutes follow: (province, career, source, reader, the institutes' names).
+DE_ALGUNOS_INSTITUTOS: list[tuple[str, str, str, Any, str]] = [
+    ("Ciudad Autónoma de Buenos Aires", "Profesorado de Educación Inicial",
+     "https://ens5-caba.infd.edu.ar/sitio/wp-content/uploads/2025/10/Plan-de-Estudios-Aprobado-PEI-%E2%80%93-RES-N%C2%B0893-25-%E2%80%93-MEDGC-2026.pdf",
+     disenos_caba_cba.plan_caba_secuencia, r"\bA-(29|58|74|238|338|399|492|587|672|730|792|817|1282|1283|1486|1532)\b|Escuela Normal Superior N° ?0?(1|3|4|5|6|7|8|9|10|11)\b|Juan B\.\s?Justo|Eccleston"),
+    ("Ciudad Autónoma de Buenos Aires", "Profesorado de Educación Primaria",
+     "https://ens5-caba.infd.edu.ar/sitio/wp-content/uploads/2025/10/Plan-de-Estudios-Aprobado-PEP-%E2%80%93-RES-N%C2%B0-890-25-%E2%80%93-MEDGC-2026.pdf",
+     disenos_caba_cba.plan_caba_secuencia, r"\bA-(29|58|74|86|238|338|492|587|672|730|792|817|1282|1283|1390|1486|1496|1522|1532)\b|Escuela Normal Superior N° ?0?(1|2|3|4|5|7|8|9|10|11)\b|Juan B\.\s?Justo"),
+    ("Ciudad Autónoma de Buenos Aires", "Profesorado de Danza con Orientación en Danza Clásica",
+     "https://ramicone-caba.infd.edu.ar/sitio/wp-content/uploads/2021/03/PLAN-DE-ESTUDIO-PROF.-DANZA-CLASICA.pdf",
+     disenos_caba_cba.plan_caba_danza_ramicone, r"^Instituto Superior de Formación Artística Nelly Ramicone$"),
+    ("Ciudad Autónoma de Buenos Aires", "Profesorado de Danza con Orientación en Danza Contemporánea",
+     "https://ramicone-caba.infd.edu.ar/sitio/wp-content/uploads/2021/03/PLAN-DE-ESTUDIO-PROF.-DANZA-CONTEMPOR%C3%81NEA.pdf",
+     disenos_caba_cba.plan_caba_danza_ramicone, r"^Instituto Superior de Formación Artística Nelly Ramicone$"),
+    ("Córdoba", "Tecnicatura Superior en Enfermería",
+     "https://ensvslasvarillas-cba.infd.edu.ar/sitio/carreras-que-dicta/tecnicatura-superior-en-enfermeria/",
+     disenos_caba_cba.plan_cba_pagina_enfermeria, r"^Escuela Dr\. Dalmacio Vélez Sársfield$"),
+    ("Córdoba", "Tecnicatura Superior en Enfermería",
+     "https://ijmesuperior-cba.infd.edu.ar/sitio/catalogo/plan-de-estudio/",
+     disenos_caba_cba.plan_cba_pagina_enfermeria, r"^Instituto José Manuel Estrada$"),
+    ("Córdoba", "Tecnicatura Superior en Administración",
+     "https://enscdbustos-cba.infd.edu.ar/sitio/plan-de-estudios/",
+     disenos_caba_cba.plan_cba_pagina_administracion, r"^Escuela Normal Superior Maestros Argentinos$"),
+    ("Córdoba", "Tecnicatura Superior en Administración",
+     "https://ensvslasvarillas-cba.infd.edu.ar/sitio/tecnico-superior-en-gestion-y-administracion-de-las-organizaciones/",
+     disenos_caba_cba.plan_cba_pagina_administracion, r"^Escuela Dr\. Dalmacio Vélez Sársfield$"),
+    ("Córdoba", "Tecnicatura Superior en Desarrollo de Software",
+     "https://ensvslasvarillas-cba.infd.edu.ar/sitio/tecnicatura-superior-en-desarrollo-de-software/",
+     disenos_caba_cba.plan_cba_pagina_software, r"^Escuela Dr\. Dalmacio Vélez Sársfield$"),
+    ("Córdoba", "Tecnicatura Superior en Marketing Digital",
+     "https://ensvslasvarillas-cba.infd.edu.ar/sitio/tecnico-superior-en-marketing-digital/",
+     disenos_caba_cba.plan_cba_pagina_marketing_digital, r"^Escuela Dr\. Dalmacio Vélez Sársfield$"),
+    ("Córdoba", "Tecnicatura Superior en Maquinarias y Equipos Agropecuarios",
+     "https://ensvslasvarillas-cba.infd.edu.ar/sitio/tecnicatura-superior-en-maquinarias-y-equipos-agropecuarios/",
+     disenos_caba_cba.plan_cba_pagina_maquinarias, r"^Escuela Dr\. Dalmacio Vélez Sársfield$"),
+    ("Córdoba", "Tecnicatura Superior en Diseño de Espacios",
+     "https://esbavillafane-cba.infd.edu.ar/sitio/tecnicatura-superior-en-diseno-de-espacios/",
+     disenos_caba_cba.plan_cba_pagina_diseno_espacios, r"^Escuela Superior de Bellas Artes Dr\. Raul Guillermo Villafañe$"),
+    ("Córdoba", "Tecnicatura Superior en Diseño Gráfico",
+     "https://esbagomezclara-cba.infd.edu.ar/sitio/plan-de-estudios-3/",
+     disenos_caba_cba.plan_cba_pagina_diseno_grafico, r"^Escuela Superior de Bellas Artes Emiliano Gómez Clara$"),
+]
+
+
 def _mismo_nombre(a: str, b: str) -> bool:
     """The same career, whether its name says "Profesorado de" or
     "Profesorado en" ("Profesorado en Educación Primaria")."""
@@ -616,33 +681,37 @@ def main() -> None:
     carreras = select_all(client.table("carreras").select("id,universidad_id,nombre_carrera"))
     planes, filas = [], []
     with Visitante(timeout=180) as visitante:
-        for provincia, disenos in DISENOS.items():
+        todos = [(provincia, carrera, url, lector, "") for provincia, disenos in DISENOS.items()
+                 for carrera, (url, lector) in disenos.items()] + DE_ALGUNOS_INSTITUTOS
+        for provincia, carrera_nombre, url, lector, solo in todos:
             institutos = {i for i, u in universidades.items()
-                          if (registro.get(u["nombre_oficial"]) or {}).get("jurisdiccion") == provincia}
-            for carrera_nombre, (url, lector) in disenos.items():
-                materias = leer_diseno(visitante, url, lector, carrera_nombre)
-                # Only where the design is on the institute's own domain: that is
-                # where the verifier reads its source.
-                destino = [c for c in carreras if c["universidad_id"] in institutos
-                           and _mismo_nombre(c["nombre_carrera"], carrera_nombre)
-                           and (args.fuentes or c["id"] not in con_materias)
-                           and es_oficial(url, universidades[c["universidad_id"]]["sitio_web"])]
-                print(f"{provincia:14} {carrera_nombre[:55]:55} {len(materias):3} materias "
-                      f"{dict(Counter(a for _, a in materias))} -> {len(destino)} institutos", flush=True)
-                if not materias:
+                          if (registro.get(u["nombre_oficial"]) or {}).get("jurisdiccion") == provincia
+                          and re.search(solo, u["nombre_oficial"])}
+            materias = leer_diseno(visitante, url, lector, carrera_nombre)
+            # Only where the design is on the institute's own domain: that is
+            # where the verifier reads its source.
+            destino = [c for c in carreras if c["universidad_id"] in institutos
+                       and _mismo_nombre(c["nombre_carrera"], carrera_nombre)
+                       and (args.fuentes or c["id"] not in con_materias)
+                       and es_oficial(url, universidades[c["universidad_id"]]["sitio_web"])]
+            print(f"{provincia:14} {carrera_nombre[:55]:55} {len(materias):3} materias "
+                  f"{dict(Counter(a for _, a in materias))} -> {len(destino)} institutos", flush=True)
+            if not materias:
+                continue
+            for carrera in destino:
+                # With --fuentes, only a career whose plan is this design's.
+                if args.fuentes and materias_de.get(carrera["id"]) != {n for n, _ in materias}:
                     continue
-                for carrera in destino:
-                    # With --fuentes, only a career whose plan is this design's.
-                    if args.fuentes and materias_de.get(carrera["id"]) != {n for n, _ in materias}:
-                        continue
-                    universidad = universidades[carrera["universidad_id"]]
-                    # The source goes under the institute's own name for the
-                    # career ("Profesorado de Educación Nivel Inicial"): that is
-                    # the name the verifier looks it up by.
-                    planes.append({"universidad": universidad["nombre_corto"], "documento": url,
-                                   "carrera": {"nombre_carrera": carrera["nombre_carrera"]}})
-                    filas += [{"universidad_id": carrera["universidad_id"], "carrera_id": carrera["id"],
-                               "nombre_materia": nombre, "anio_cursada": anio} for nombre, anio in materias]
+                universidad = universidades[carrera["universidad_id"]]
+                # The source goes under the institute's own name for the
+                # career ("Profesorado de Educación Nivel Inicial"): that is
+                # the name the verifier looks it up by.
+                if not args.fuentes:
+                    con_materias.add(carrera["id"])
+                planes.append({"universidad": universidad["nombre_corto"], "documento": url,
+                               "carrera": {"nombre_carrera": carrera["nombre_carrera"]}})
+                filas += [{"universidad_id": carrera["universidad_id"], "carrera_id": carrera["id"],
+                           "nombre_materia": nombre, "anio_cursada": anio} for nombre, anio in materias]
     if args.fuentes:
         # Only the careers whose plan is this design's: a career loaded from
         # elsewhere keeps its own source.
