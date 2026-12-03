@@ -424,8 +424,8 @@ def _planes_enlazados(html: str, pagina: str) -> list[str]:
 
 
 def _enlaza_en_drive(html: str | None, documento: str) -> bool:
-    """Whether the page links the Drive file ``documento`` downloads."""
-    archivo = re.search(r"[?&]id=([\w-]+)|/file/d/([\w-]+)", documento)
+    """Whether the page links the Drive file or Google document ``documento`` downloads."""
+    archivo = re.search(r"[?&]id=([\w-]+)|/d/([\w-]+)", documento)
     return bool(archivo) and (archivo.group(1) or archivo.group(2)) in (html or "")
 
 
@@ -646,7 +646,7 @@ def verificar_universidad(datos: dict[str, Any], planes: dict[tuple[str, str], s
                     candidatas.append(urljoin(url, marco["src"]))
             textos = {}
             # A document kept on Drive is the university's when its own page of the programme links it.
-            if publicada and "drive.google.com" in publicada and any(
+            if publicada and urlparse(publicada).netloc in ("drive.google.com", "docs.google.com") and any(
                     v.es_oficial(url, sitio_web) and _enlaza_en_drive(fuentes.leer(url)["html"], publicada)
                     for url in paginas_de.get(carrera, [])):
                 leida = fuentes.leer(publicada, avalada=True)
