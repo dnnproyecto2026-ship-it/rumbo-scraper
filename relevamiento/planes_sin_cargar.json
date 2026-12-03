@@ -2928,27 +2928,6 @@
  },
  {
   "universidad": "UNC",
-  "carrera": "Licenciatura en Fonoaudiología",
-  "carrera_id": "d1f46bec-2e0b-4d26-9caf-470b3de03b02",
-  "motivo": "El plan 2021 está en la 'Malla Académica' de la carrera, con las materias por año (36 nombradas: 8, 9, 9, 8 y 2 en 5.º año). Pero dos espacios de 5.º año se llaman solo 'Optativa' y la página no enumera sus opciones (las ofrece la Facultad de Ciencias Médicas). Un plan sin esos dos espacios no es el plan: no se carga. Lector plan_malla_por_anio (devuelve vacío por esa regla) con su prueba. Bitácora 464.",
-  "documentos": [
-   "https://fono.fcm.unc.edu.ar/malla-academica/",
-   "https://fono.fcm.unc.edu.ar/plan-de-estudio-2/"
-  ],
-  "revisado": "2026-11-01"
- },
- {
-  "universidad": "UNC",
-  "carrera": "Tecnicatura en Laboratorio Clínico e Histopatológico",
-  "carrera_id": "6060c581-99b4-4dd8-849a-86109bf411d5",
-  "motivo": "La página del plan (tecnologia.fcm.unc.edu.ar, 'plan de estudio laboratorio nuevo') lista 3 años con 22 materias nombradas (más la nivelación) y un PDF de programa por cada una (RHCD-2024-94). Pero 'Ciclo de Nivelación' figura como primer ítem de 1.º año y el lector de UNC (unc.py) trata la nivelación como curso de ingreso, no como materia de año. Sin decidir eso no se carga. Bitácora 464.",
-  "documentos": [
-   "https://tecnologia.fcm.unc.edu.ar/laboratorio-clinico-e-histopatologia/plan-de-estudio-laboratorio-nuevo/"
-  ],
-  "revisado": "2026-11-01"
- },
- {
-  "universidad": "UNC",
   "carrera": "Tecnicatura en Radiología",
   "carrera_id": "f14991e1-5c1c-413b-8975-d19ff54849ea",
   "motivo": "La página de la carrera (tecnologia.fcm.unc.edu.ar/radiologia/) no tiene la lista del plan: su único enlace de plan es el de Laboratorio Clínico e Histopatológico, que es otra carrera. No hay plan propio de Radiología en esa página. No se carga. Bitácora 464.",
@@ -2970,33 +2949,13 @@
  },
  {
   "universidad": "UNC",
-  "carrera": "Licenciatura en Producción de Bioimágenes",
-  "carrera_id": "9cb6589a-3b5a-43e0-ba4c-ce1ca5ddc3f6",
-  "motivo": "El plan (produccion-de-bio-imagenes/plan-de-estudio-lic-en-bio-imagenes/) está por año, con 24 ítems. Dos no son materias del mismo tipo que las demás: 'Ciclo Introductorio' (1.º año, igual que la nivelación de Laboratorio) y 'Presentación Oficial de Trabajo Final' (4.º). Además 'Radiología I (Ósea)' viene partida en dos líneas. Sin decidir el ciclo no se carga. Bitácora 464.",
-  "documentos": [
-   "https://tecnologia.fcm.unc.edu.ar/produccion-de-bio-imagenes/plan-de-estudio-lic-en-bio-imagenes/"
-  ],
-  "revisado": "2026-11-01"
- },
- {
-  "universidad": "UNC",
-  "carrera": "Licenciatura en Trabajo Social",
-  "carrera_id": "c11823aa-fcc3-475e-9401-056a01eabe2d",
-  "motivo": "El plan (sociales.unc.edu.ar/content/plan-de-estudio) está por año: 36 materias nombradas con su cuatrimestre, y se leen con el lector nuevo plan_parrafo_por_anio. Pero el párrafo siguiente, 'Materias que pueden cursarse durante toda la carrera', son casillas sin nombre (Computación, Idioma, Cursos Libres I y II, Seminarios Optativos I y II): no son materias, y el plan no queda entero sin ellas (mismo criterio que Fonoaudiología, bitácora 464). Sin decidir cómo cargarlas no se carga. Bitácora 465.",
-  "documentos": [
-   "https://sociales.unc.edu.ar/content/plan-de-estudio"
-  ],
-  "revisado": "2026-11-01"
- },
- {
-  "universidad": "UNC",
   "carrera": "Licenciatura en Gestión Universitaria",
   "carrera_id": "dd433c55-8915-445a-8e8e-79094578c79d",
-  "motivo": "El plan está en el PDF OHCD 00555/2018 (anexo de la Ordenanza HCD 555, complementa RD 20-2021), enlazado desde la página de la carrera; el enlace \"Nuevos planes de estudio\" de la página lleva al proceso de diseño de nuevos planes, no a un plan. El PDF tiene dos orientaciones (Administración de Instituciones Universitarias y Administración de Instituciones Universitarias de Salud) con ciclo básico común, ciclos de orientación y correlatividades separadas por orientación: no se carga un plan que mezcla orientaciones. Además, \"Ciclo de Nivelación\" es el primer ítem del plan. Bitácora 466.",
+  "motivo": "Plan 2018 con dos orientaciones: 1.º a 3.º año son comunes (18 materias), pero en 4.º año solo son comunes Portugués y Seminario de Trabajo Final. Cargar el tronco común dejaría 4.º año casi vacío: no se carga.",
   "documentos": [
    "https://www.eco.unc.edu.ar/files/comunicacion/PDFs/2018OC00555-creacionLGU.pdf"
   ],
-  "revisado": "2026-11-01"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNC",
@@ -3005,16 +2964,6 @@
   "motivo": "El plan está en la página de la carrera (eco.unc.edu.ar/carreras-de-grado-estudios/profesorado-en-cs-economicas): 12 materias en 2 años (7 y 5) leídas con plan_por_semestres. La página dice \"La carrera tiene una duración de dos años\" y tiene cuatro cuatrimestres, así que el plan está completo, pero la base no tiene duración (duracion_anios nulo) y parsers.duracion no reconoce esa frase; sin duración, _parece_el_plan_entero rechaza un profesorado que llega solo a 2.º año. No se carga hasta que la duración quede registrada desde la fuente (decidir si el parser debe leer \"duración de dos años\" o si se completa a mano con la cita). Bitácora 468.",
   "documentos": [
    "https://www.eco.unc.edu.ar/carreras-de-grado-estudios/profesorado-en-cs-economicas"
-  ],
-  "revisado": "2026-11-01"
- },
- {
-  "universidad": "UNC",
-  "carrera": "Odontología",
-  "carrera_id": "c1050d4a-ec7d-4dc7-8431-3cba18a487e9",
-  "motivo": "El plan está en la página https://www.odo.unc.edu.ar/carrera/nuevo-plan-de-estudio (Plan de Estudios 2025, \"se implementará gradualmente a partir del año 2025\"). La página mezcla un Ciclo de Nivelación (CiNFO, 4 materias) con cinco años de cursada, deja las optativas sin nombre (\"deberán acreditar al menos dos asignaturas optativas\") y convive con el plan 2011 en transición (\"Cambio de Plan 2011 → 2025\"). No se carga: ciclos y planes distintos juntos, y la base no dice cuál plan representa. Pendiente: decidir si el registro es el plan 2025 completo (con el nivelación aparte) o el de transición, y nombrar las optativas desde la fuente. Bitácora 469.",
-  "documentos": [
-   "https://www.odo.unc.edu.ar/carrera/nuevo-plan-de-estudio"
   ],
   "revisado": "2026-11-01"
  },
@@ -3558,101 +3507,71 @@
   "universidad": "UNC",
   "carrera": "Medicina",
   "carrera_id": "0a1947e7-7c71-4dfd-9236-99759a47d647",
-  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "motivo": "La página de la carrera responde con el desafío de bot de Anubis (\"Making sure you're not a bot\"): no se intenta saltarlo.",
   "documentos": [
    "https://fcm.unc.edu.ar/carrera-de-medicina/"
   ],
-  "revisado": "2026-11-01"
- },
- {
-  "universidad": "UNC",
-  "carrera": "Tecnicatura Universitaria en Matemática Aplicada",
-  "carrera_id": "17fc8da1-d9b5-439f-921c-d3dbaaff3c30",
-  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
-  "documentos": [
-   "https://famaf.unc.edu.ar/academica/grado/tecnicatura-universitaria-en-matem%C3%A1tica-aplicada"
-  ],
-  "revisado": "2026-11-01"
- },
- {
-  "universidad": "UNC",
-  "carrera": "Tecnicatura Universitaria en Astronomía",
-  "carrera_id": "41761f2f-397c-4bbc-9500-9d0d53028ef5",
-  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
-  "documentos": [
-   "https://famaf.unc.edu.ar/academica/grado/tecnicatura-universitaria-en-astronom%C3%ADa"
-  ],
-  "revisado": "2026-11-01"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNC",
   "carrera": "Licenciatura en Diseño Industrial",
   "carrera_id": "494cebfd-bbc7-473f-ab36-3f0432c8e858",
-  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "motivo": "El plan que publica la FAUD es un escaneo sin texto: requiere copia y revisión de dos personas.",
   "documentos": [
-   "https://faud.unc.edu.ar/carrera-de-diseno-industrial/"
+   "https://faud.unc.edu.ar/wp-content/blogs.dir/3/files/sites/3/PE_DISENO_INDUSTRIAL_Corr_21_09_2026.pdf"
   ],
-  "revisado": "2026-11-01"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNC",
   "carrera": "Licenciatura en Comunicación Social",
   "carrera_id": "7fd3010b-04cf-4f8f-b6a4-fd7c6df7edd4",
-  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "motivo": "La página de la carrera responde con el desafío de bot de Anubis (\"Making sure you're not a bot\"): no se intenta saltarlo.",
   "documentos": [
    "https://fcc.unc.edu.ar/oferta-academica/carreras/licenciatura-en-comunicacion-social/"
   ],
-  "revisado": "2026-11-01"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNC",
   "carrera": "Licenciatura en Kinesiología y Fisioterapia",
   "carrera_id": "8010aca4-c590-4106-ab90-3cb496e4c4d3",
-  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "motivo": "El sitio de la escuela (ekyf.fcm.unc.edu.ar) no enlaza el plan de estudios; los documentos que enlaza son de concursos docentes.",
   "documentos": [
    "https://ekyf.fcm.unc.edu.ar/"
   ],
-  "revisado": "2026-11-01"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNC",
   "carrera": "Profesorado de Psicología",
   "carrera_id": "95828e36-3b13-4067-8c9c-f2fd59743271",
-  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "motivo": "La página de la carrera responde con el desafío de bot de Anubis (\"Making sure you're not a bot\"): no se intenta saltarlo.",
   "documentos": [
    "https://psicologia.unc.edu.ar/carreras/profesorado-en-psicologia/"
   ],
-  "revisado": "2026-11-01"
- },
- {
-  "universidad": "UNC",
-  "carrera": "Arquitectura",
-  "carrera_id": "9c1e247b-0aa2-4126-bdb1-44b1d4ad1d2e",
-  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
-  "documentos": [
-   "https://faud.unc.edu.ar/carrera-de-arquitectura/"
-  ],
-  "revisado": "2026-11-01"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNC",
   "carrera": "Licenciatura en Psicología",
   "carrera_id": "e0d0a0f7-7494-4491-ad9b-bac8c0c40f4b",
-  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "motivo": "La página de la carrera responde con el desafío de bot de Anubis (\"Making sure you're not a bot\"): no se intenta saltarlo.",
   "documentos": [
    "https://psicologia.unc.edu.ar/carreras/licenciatura-en-psicologia/"
   ],
-  "revisado": "2026-11-01"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNC",
   "carrera": "Profesorado en Comunicación Social",
   "carrera_id": "f43f948d-c788-4d9d-a7db-36985baa94ae",
-  "motivo": "El sondeo de universidades visitó la página de la carrera y no encontró plan de estudios publicado (sin_plan_publicado): ninguna página enlaza un plan. Cerrado en el sondeo; registrado aquí. Bitácora 488.",
+  "motivo": "La página de la carrera responde con el desafío de bot de Anubis (\"Making sure you're not a bot\"): no se intenta saltarlo.",
   "documentos": [
    "https://fcc.unc.edu.ar/oferta-academica/carreras/profesorado-en-comunicacion-social/"
   ],
-  "revisado": "2026-11-01"
+  "revisado": "2026-12-02"
  },
  {
   "universidad": "UNQ",
