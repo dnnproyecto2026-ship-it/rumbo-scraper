@@ -35,7 +35,7 @@ from typing import Any
 from rumbo_scraper.database.planes_documentos import (CACHE, _FUERA_DEL_PLAN, _parece_el_plan_entero,
                                                       guardar_las_fuentes)
 from rumbo_scraper.database.terciarios import REGISTRO
-from rumbo_scraper.parsers import disenos_caba_cba, disenos_litoral, disenos_pba, planes_sitios
+from rumbo_scraper.parsers import disenos_caba_cba, disenos_litoral, disenos_noa, disenos_pba, planes_sitios
 from rumbo_scraper.verificacion import es_oficial
 
 _PBA = "https://abc.gob.ar/secretarias/sites/default/files/"
@@ -641,6 +641,110 @@ DE_ALGUNOS_INSTITUTOS: list[tuple[str, str, str, Any, str]] = [
 
 
 # Designs found by province, 2026-12-02.
+# Provincial designs of the north-west and Santa Fe.
+_DEL_NORTE = [
+    ('Catamarca', 'Profesorado de Lengua y Literatura',
+     'https://des-cat.infd.edu.ar/sitio/wp-content/uploads/sitio/DCJ-2015_Profesorado_de_Educ_Secundaria_en_Lengua_y_Literatura.pdf',
+     disenos_noa.plan_catamarca_por_campo),
+    ('Catamarca', 'Profesorado de Historia',
+     'https://des-cat.infd.edu.ar/sitio/wp-content/uploads/sitio/Disen_o_Curricular_Profesorado_de_Historia_2014_Final.pdf',
+     disenos_noa.plan_catamarca_por_campo),
+    ('Catamarca', 'Profesorado de Matemática',
+     'https://des-cat.infd.edu.ar/sitio/wp-content/uploads/sitio/DCJ-2015_Profesorado_de_Educ_Secundaria_en_Matematica.pdf',
+     disenos_noa.plan_catamarca_por_campo),
+    ('Catamarca', 'Profesorado de Geografía',
+     'https://des-cat.infd.edu.ar/sitio/wp-content/uploads/sitio/Disen_o_Curricular_Profesorado_Geografia_2014_Final.pdf',
+     disenos_noa.plan_catamarca_por_campo),
+    ('Catamarca', 'Profesorado de Biología',
+     'https://des-cat.infd.edu.ar/sitio/wp-content/uploads/sitio/Disen_o_Curricular_Profesorado_en_Biologia_2014_Final.pdf',
+     disenos_noa.plan_catamarca_por_campo),
+    ('Catamarca', 'Profesorado de Física',
+     'https://des-cat.infd.edu.ar/sitio/wp-content/uploads/sitio/DCJ-2015_Profesorado_de_Educ_Secundaria_en_Fisica.pdf',
+     disenos_noa.plan_catamarca_por_campo),
+    ('Catamarca', 'Profesorado de Química',
+     'https://des-cat.infd.edu.ar/sitio/wp-content/uploads/sitio/Disen_o_Curricular_Profesorado_en_Quimica_2014_Final.pdf',
+     disenos_noa.plan_catamarca_por_campo),
+    ('Catamarca', 'Profesorado de Artes Visuales',
+     'https://des-cat.infd.edu.ar/sitio/wp-content/uploads/sitio/Disen_o_Curricular_Profesorado_Artes_Visuales_2014_Final.pdf',
+     disenos_noa.plan_catamarca_por_curso),
+    ('Catamarca', 'Profesorado de Ciencia Política',
+     'https://des-cat.infd.edu.ar/sitio/wp-content/uploads/sitio/Disen_o_Curricular_Profesorado_Ciencia_Politica_2014_Final.pdf',
+     disenos_noa.plan_catamarca_por_campo),
+    ('Catamarca', 'Profesorado de Educación Tecnológica',
+     'https://des-cat.infd.edu.ar/sitio/wp-content/uploads/sitio/Disen_o_Curricular_Profesorado_Educacion_Tecnologica_2014_Final.pdf',
+     disenos_noa.plan_catamarca_por_curso),
+    ('Catamarca', 'Profesorado de Teatro',
+     'https://des-cat.infd.edu.ar/sitio/wp-content/uploads/sitio/Disen_o_Curricular_Profesorado_Teatro_-_2014_Final.pdf',
+     disenos_noa.plan_catamarca_por_campo),
+    ('Catamarca', 'Profesorado de Danza',
+     'https://des-cat.infd.edu.ar/sitio/wp-content/uploads/sitio/Disen_o_Curricular_Profesorado_Danza_2014_Final.pdf',
+     disenos_noa.plan_catamarca_por_campo),
+    ('Catamarca', 'Profesorado de Expresión Corporal',
+     'https://des-cat.infd.edu.ar/sitio/wp-content/uploads/sitio/Disen_o_Curricular_Profesorado_Expresion_Corporal_2014_Final.pdf',
+     disenos_noa.plan_catamarca_por_campo),
+    ('Catamarca', 'Profesorado de Educación Física',
+     'https://des-cat.infd.edu.ar/sitio/wp-content/uploads/sitio/Disen_o_Curricular_Profesorado_Educacion_Fisica_2014_Final.pdf',
+     disenos_noa.plan_catamarca_por_campo),
+    ('Tucumán', 'Profesorado de Matemática',
+     'https://des-tuc.infd.edu.ar/sitio/wp-content/uploads/sitio/Res._1422-_Profesorado_de_Educacion_Secundaria_en_Matematica.pdf',
+     disenos_noa.plan_tablas_por_anio_y_formato),
+    ('Tucumán', 'Profesorado de Lengua y Literatura',
+     'https://des-tuc.infd.edu.ar/sitio/wp-content/uploads/sitio/Res._1421_-_Profesorado_de_Educacion_Secundaria_en_Lengua__y.pdf',
+     disenos_noa.plan_tablas_por_anio_y_formato),
+    ('Tucumán', 'Profesorado de Historia',
+     'https://des-tuc.infd.edu.ar/sitio/wp-content/uploads/sitio/Res._1418_-_Profesorado_de_Educacion_Secundaria_en_Historia.pdf',
+     disenos_noa.plan_tablas_por_anio_y_formato),
+    ('Tucumán', 'Profesorado de Biología',
+     'https://des-tuc.infd.edu.ar/sitio/wp-content/uploads/sitio/Res._1423-_Profesorado_de_Educacion_Secundaria_en_Biologia.pdf',
+     disenos_noa.plan_tablas_por_anio_y_formato),
+    ('Tucumán', 'Profesorado de Economía',
+     'https://des-tuc.infd.edu.ar/sitio/wp-content/uploads/sitio/Res._1420_-_Profesorado_de_Educacion_Secundario_en_Economia.pdf',
+     disenos_noa.plan_tablas_por_anio_y_formato),
+    ('Tucumán', 'Profesorado de Geografía',
+     'https://des-tuc.infd.edu.ar/sitio/wp-content/uploads/sitio/Res._1419_-_Profesorado_de_Educacion_Secundaria_en_Geografia.pdf',
+     disenos_noa.plan_tablas_por_anio_y_formato),
+    ('Tucumán', 'Profesorado de Informática',
+     'https://des-tuc.infd.edu.ar/sitio/wp-content/uploads/sitio/Res._1432_-_Profesorado_de_Educacion_Secundaria_en_Informati.pdf',
+     disenos_noa.plan_tablas_por_anio_y_formato),
+    ('Tucumán', 'Profesorado de Química',
+     'https://des-tuc.infd.edu.ar/sitio/wp-content/uploads/sitio/Res._1430_-_Profesorado_de_Educacion_Secundaria_en_Quimica.pdf',
+     disenos_noa.plan_tablas_por_anio_y_formato),
+    ('Tucumán', 'Profesorado de Filosofía',
+     'https://des-tuc.infd.edu.ar/sitio/wp-content/uploads/sitio/Res._1431_-_Profesorado_de_Educacion_Secundaria_en_Filosofia.pdf',
+     disenos_noa.plan_tablas_por_anio_y_formato),
+    ('Tucumán', 'Profesorado de Educación Tecnológica',
+     'https://des-tuc.infd.edu.ar/sitio/wp-content/uploads/sitio/Res._1429_-_Profesorado_de_Educacion_Tecnologica.pdf',
+     disenos_noa.plan_tablas_por_anio_y_formato),
+    ('Tucumán', 'Profesorado de Psicología',
+     'https://des-tuc.infd.edu.ar/sitio/wp-content/uploads/sitio/Res._1427_-_Profesorado_de_Educacion_Secundaria_en_Psicologi.pdf',
+     disenos_noa.plan_tablas_por_anio_y_formato),
+    ('Tucumán', 'Profesorado de Ciencias Sagradas',
+     'https://des-tuc.infd.edu.ar/sitio/wp-content/uploads/sitio/Res._1428_-_Profesorado_de_Ciencias_Sagradas.pdf',
+     disenos_noa.plan_tablas_por_anio_y_formato),
+    ('Tucumán', 'Profesorado de Ciencia Política',
+     'https://des-tuc.infd.edu.ar/sitio/wp-content/uploads/sitio/Res._1426-_Profesorado_de_Educacion_Secundaria_en_Ciencia_Po.pdf',
+     disenos_noa.plan_tablas_por_anio_y_formato),
+    ('Salta', 'Profesorado de Educación Secundaria en Historia',
+     'https://isfd6015-sal.infd.edu.ar/sitio/wp-content/uploads/sitio/estCURRpHistoria.pdf',
+     disenos_noa.plan_salta_estructura),
+    ('Salta', 'Profesorado de Educación Primaria con Orientación en Educación Intercultural Bilingüe',
+     'https://dges-sal.infd.edu.ar/sitio/wp-content/uploads/2018/07/Profesorado_Intercultural__Bil_de_Educ_Primaria.pdf',
+     disenos_noa.plan_salta_tablas),
+    ('Salta', 'Profesorado de Teatro',
+     'https://dges-sal.infd.edu.ar/sitio/wp-content/uploads/2018/07/Profesorado_de_Teatro.pdf',
+     disenos_noa.plan_salta_tablas),
+    ('Tucumán', 'Profesorado de Inglés',
+     'https://des-tuc.infd.edu.ar/sitio/wp-content/uploads/sitio/Res._1424-_Profesorado_de_Ingles.pdf',
+     disenos_noa.plan_tucuman_numerado),
+    ('Santa Fe', 'Profesorado de Educación Especial con Orientación en Discapacidad Intelectual',
+     'https://isp2-sfe.infd.edu.ar/sitio/wp-content/uploads/sitio/PLAN_DE_ESTUDIOSDISCAPACITADOS_INTELECTUALES.pdf',
+     disenos_noa.plan_santa_fe_horas),
+    ('Santiago del Estero', 'Profesorado de Filosofía',
+     'https://elmayor-sgo.infd.edu.ar/sitio/wp-content/uploads/sitio/Profesorado_de_Educacion_Secundaria_en_Filosofia_Res_2272-14.pdf',
+     disenos_noa.plan_tablas_por_anio_y_formato),
+]
+
+
 def _registrar_los_hallados() -> None:
     DISENOS.setdefault("Buenos Aires", {})["Analista de Sistemas"] = (
         "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Analisis%20de%20Sistemas%20-%20Res.%206790-19%20y%20Anexos.pdf",
@@ -807,6 +911,8 @@ def _registrar_los_hallados() -> None:
 
 
 _registrar_los_hallados()
+for _provincia, _carrera, _url, _lector in _DEL_NORTE:
+    DISENOS.setdefault(_provincia, {}).setdefault(_carrera, (_url, _lector))
 
 # A career the institutes name their own way is checked as the title its design carries (a tecnicatura's years).
 _TITULO_DEL_DISENO: dict[str, str] = {
