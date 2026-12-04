@@ -201,6 +201,8 @@ _FUERA_DEL_PLAN = re.compile(r"(?i)^cbc$|\s(?-i:CN)$|\(optativa\)|^t[íi]tulo\s*
                              # ("Avda. Benjamín Aráoz 800 | CP 4000", "Paseo del Bosque s/n",
                              # "Computación se podrá acreditar en cualquier momento ...").
                              r"|\bavda\.|\bcp\s*\d{4}\b|\bs/n\b|se podr[áa]n?\s+acreditar|^extracurricular\b"
+                             # The running header of a design's page, read as a unit (Buenos Aires' secondary teaching designs).
+                             r"|^dise[ñn]o curricular$"
                              r"|^electivas:\s"
                              # A term's heading taken for a subject ("Cuatrimestre 1-1", "1er. Cuatrimestre"),
                              # an elective's slot ("Electiva 3 (a elección de la institución)"), the form.
