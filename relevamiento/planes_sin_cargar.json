@@ -10771,7 +10771,7 @@
   "universidad": "UNLaR",
   "carrera": "Ingeniería en Sistemas de Información",
   "carrera_id": null,
-  "motivo": "El plan 2024 (Ord. 231) numera las materias con su cuatrimestre pero no dice el año: asignarlo sería inferirlo.",
+  "motivo": "El plan 2024 (Ord. 231) es un escaneo: la lectura automática no confirma todas sus materias y no se publica un plan a medias. Además no dice el año de cada una (decidido: cargarlo sin año). Falta la revisión de una persona.",
   "documentos": [
    "https://drive.google.com/uc?export=download&id=1SpNefSv3jMR3ORg-QxXr3WA9wgEO23je"
   ],
@@ -10779,9 +10779,19 @@
  },
  {
   "universidad": "UNLaR",
+  "carrera": "Ingeniería Mecatrónica",
+  "carrera_id": null,
+  "motivo": "El plan 2024 (Ord. 233) es un escaneo: la lectura automática no confirma todas sus materias y no se publica un plan a medias. Además no dice el año de cada una (decidido: cargarlo sin año). Falta la revisión de una persona.",
+  "documentos": [
+   "https://drive.google.com/uc?export=download&id=1g662WVnLriWZRs6T0htWhSUeClN3lPTz"
+  ],
+  "revisado": "2026-12-04"
+ },
+ {
+  "universidad": "UNLaR",
   "carrera": "Licenciatura en Sistemas",
   "carrera_id": null,
-  "motivo": "El plan 2024 (Ord. 235) numera las materias con su cuatrimestre pero no dice el año: asignarlo sería inferirlo.",
+  "motivo": "El plan 2024 (Ord. 235) es un escaneo: la lectura automática no confirma todas sus materias y no se publica un plan a medias. Además no dice el año de cada una (decidido: cargarlo sin año). Falta la revisión de una persona.",
   "documentos": [
    "https://drive.google.com/uc?export=download&id=16jnPriNKrwPYWqs5qSRtc81fmZGsuvP8"
   ],
@@ -10789,11 +10799,41 @@
  },
  {
   "universidad": "UNLaR",
-  "carrera": "Ingeniería Mecatrónica",
+  "carrera": "Abogacía",
   "carrera_id": null,
-  "motivo": "El plan 2024 (Ord. 233) da las materias con su cuatrimestre pero no dice el año: asignarlo sería inferirlo.",
+  "motivo": "El plan se publica como imagen: la lectura automática no confirma 1 de 42 materias y no se publica un plan a medias. Se vieron en el documento; falta la revisión de una persona.",
   "documentos": [
-   "https://drive.google.com/uc?export=download&id=1g662WVnLriWZRs6T0htWhSUeClN3lPTz"
+   "https://drive.google.com/uc?export=download&id=15x6WLttZy7re3_gcmdLZI_JIIoy4M1-1"
+  ],
+  "revisado": "2026-12-04"
+ },
+ {
+  "universidad": "UNLaR",
+  "carrera": "Licenciatura en Criminalística",
+  "carrera_id": null,
+  "motivo": "El plan se publica como imagen: la lectura automática no confirma 4 de 40 materias y no se publica un plan a medias. Se vieron en el documento; falta la revisión de una persona.",
+  "documentos": [
+   "https://drive.google.com/uc?export=download&id=1Sg1pZ7-tLlTP-fQbhsZErzxw9-FpzUsE"
+  ],
+  "revisado": "2026-12-04"
+ },
+ {
+  "universidad": "UNLaR",
+  "carrera": "Licenciatura en Ciencia Política",
+  "carrera_id": null,
+  "motivo": "El plan se publica como imagen: la lectura automática no confirma 1 de 32 materias y no se publica un plan a medias. Se vieron en el documento; falta la revisión de una persona.",
+  "documentos": [
+   "https://drive.google.com/uc?export=download&id=1NFSl7Twf67dsp3puv-AWrce_mt1mVV_-"
+  ],
+  "revisado": "2026-12-04"
+ },
+ {
+  "universidad": "UNLaR",
+  "carrera": "Tecnicatura Universitaria en Guía de Turismo",
+  "carrera_id": null,
+  "motivo": "El plan se publica como imagen: la lectura automática no confirma 1 de 25 materias y no se publica un plan a medias. Se vieron en el documento; falta la revisión de una persona.",
+  "documentos": [
+   "https://drive.google.com/uc?export=download&id=1pQW60JxBcryjcs8MXj-PQVs9tDZQEKqu"
   ],
   "revisado": "2026-12-04"
  }
