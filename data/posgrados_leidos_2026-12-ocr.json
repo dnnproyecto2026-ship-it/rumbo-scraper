@@ -1,0 +1,702 @@
+[
+ {
+  "posgrado_id": "4692c18a-5fdc-4a58-a59d-e647d67a17f0",
+  "programa": "Maestría en Economía y Negocios",
+  "url": "https://carreras.unsl.edu.ar/carreras/maestria-en-economia-y-negocios/",
+  "fuente": "https://iyp.fcejs.unsl.edu.ar/docs/Maestria/MEyN/Ord.%20CD%2016-19%20Plan%20de%20Estudios%20Maestria%20en%20Economia%20y%20Negocios.pdf",
+  "materias": [
+   "Análisis Cuantitativo",
+   "Recursos Humanos",
+   "Microeconomía",
+   "Administración Estratégica",
+   "Macroeconomía",
+   "Marketing",
+   "Administración de la Producción",
+   "Econometría",
+   "Análisis Estratégico",
+   "Administración Financiera",
+   "Métodos de Indagación",
+   "Introducción a la Redacción y Presentación del Trabajo Final de la Maestría"
+  ]
+ },
+ {
+  "posgrado_id": "f2ceb2e2-ee9a-45b1-b65d-6c77f5ddf8d3",
+  "programa": "Maestría en Control de Convertidores de Potencia",
+  "url": "https://carreras.unsl.edu.ar/carreras/maestria-en-control-de-convertidores-de-potencia/",
+  "fuente": "https://iyp.fica.unsl.edu.ar/docs/Maestria/MCCP/OCD_002%20(Plan%20de%20estudios).pdf",
+  "materias": [
+   "Sistemas dinámicos",
+   "Electrónica de potencia",
+   "Modelado y control de convertidores de potencia",
+   "Accionamientos eléctricos"
+  ]
+ },
+ {
+  "posgrado_id": "7cbde28e-c6dc-4dd7-ad28-44090dcb23f3",
+  "programa": "Especialización en Estudios Socioeconómicos Latinoamericanos",
+  "url": "https://carreras.unsl.edu.ar/carreras/especializacion-en-estudios-socioeconomicos-latinoamericanos/",
+  "fuente": "https://iyp.fcejs.unsl.edu.ar/docs/especializacion/ESL/Ord.%20CD%2001-17%20-%20Creaci%c3%b3n%20y%20Plan%20de%20Estudios%20de%20Esp.%20en%20Estudios%20Socioeconomicos%20Latinoamericanos.pdf",
+  "materias": [
+   "Debates contemporáneos en la Economía Política",
+   "Territorio, Tecnología y reproducción social",
+   "Economía Política en la Transición",
+   "La Economía Mundial. Una visión desde América Latina y el Caribe",
+   "Taller I: Construcción teórica-metodológica del Trabajo Final Integrador I",
+   "Colonialidad y subjetividades",
+   "Cultura, Educación e Innovación. Re/producción de conocimiento",
+   "Crisis y Emancipación",
+   "Taller II: Construcción teórica-metodológica del Trabajo Final Integrador"
+  ]
+ },
+ {
+  "posgrado_id": "0cdacdef-3cbe-468d-acf0-f8bd69789a42",
+  "programa": "Especialización en Intervenciones Sociales con Niños/as, Adolescentes y Jóvenes",
+  "url": "https://carreras.unsl.edu.ar/carreras/especializacion-en-intervenciones-sociales-con-ninos-as-adolescentes-y-jovenes/",
+  "fuente": "https://iyp.fcejs.unsl.edu.ar/docs/especializacion/IS/Ord.%20CD%2012-19%20-%20Plan%20de%20Estudios%20%20Especializacion%20en%20Intervenciones%20Sociales%20con%20Ni%c3%b1os-as,%20Adolescentes%20y%20Jovenes.pdf",
+  "materias": [
+   "Cuestión social, control y políticas públicas dirigidas hacia Niños/as, adolescentes y jóvenes",
+   "Campo de saberes, campo de intervención: la infancia desde las ciencias sociales",
+   "La cuestión juvenil desde las ciencias sociales",
+   "Teoría Social, territorialidad e intervención: aportes conceptuales e implicancias prácticas",
+   "Juventud (es), conflictividad (es), violencia (s), y políticas públicas",
+   "Análisis y perspectiva de las políticas sociales del Estado y la sociedad civil con niños y jóvenes",
+   "Transformaciones familiares, políticas públicas e intervención social",
+   "Avatares de la infancia, adolescencia y juventud actual",
+   "Instituciones educativas, experiencias juveniles y procesos de desigualdad",
+   "Estrategias de Intervención",
+   "Taller de construcción teórico-metodológica del TFI"
+  ]
+ },
+ {
+  "posgrado_id": "1f86b6a5-5827-4288-911e-2a0ccd2cdd6b",
+  "programa": "Especialización en Abordajes de Problemáticas Sociales Desde la Perpectiva de Género y Diversidad",
+  "url": "https://carreras.unsl.edu.ar/carreras/especializacion-en-abordajes-de-problematicas-sociales-desde-la-perpectiva-de-genero-y-diversidad/",
+  "fuente": "https://iyp.fcejs.unsl.edu.ar/docs/especializacion/APS/Ord.%20CD%2004-19%20-%20Creacion%20Especializacion%20en%20Abordajes%20de%20problematicas%20sociales%20desde%20la%20perspectiva%20de%20genero%20y%20diversidad.pdf",
+  "materias": [
+   "Teorías de género, movimientos feministas",
+   "Sexualidades y movimientos de la disidencia sexual",
+   "Derechos Humanos de las mujeres y disidencias sexuales",
+   "Estado, políticas públicas y género",
+   "Género y Salud: un abordaje antropológico",
+   "Género y Educación: hacia una pedagogía feminista",
+   "Sexualidad de las mujeres y derechos (no) reproductivos",
+   "Taller de Escritura con perspectiva de género I",
+   "Taller de Escritura con perspectiva de género II",
+   "Taller de Trabajo final integrador"
+  ]
+ },
+ {
+  "posgrado_id": "26269c87-ac98-4113-9d3e-3cf5e08f3048",
+  "programa": "Especialización en Calidad de Procesos Industriales",
+  "url": "https://carreras.unsl.edu.ar/carreras/especializacion-en-calidad-de-procesos-industriales/",
+  "fuente": "https://iyp.fica.unsl.edu.ar/docs/carreras/ECPI/Resoluciones/ORD-CD-20-17-Plan_de_Estudio.pdf",
+  "materias": [
+   "Introducción a la Calidad",
+   "Gestión por Procesos",
+   "Liderazgo y Motivación",
+   "Taller integrador I",
+   "Probabilidad y Estadística aplicada",
+   "Diseño de Experimentos",
+   "Control Estadístico de la calidad",
+   "Taller Integrador II",
+   "Sistemas de Gestión de Calidad según serie de normas ISO 9000",
+   "Sustentabilidad y Gestión de medio ambiente",
+   "Sistemas de Gestión de calidad en laboratorios según ISO 17025",
+   "Sistemas de gestión integrados",
+   "Taller integrador III",
+   "Teoría de las restricciones aplicada a Calidad de procesos industriales",
+   "Costos de calidad",
+   "Auditorías",
+   "Taller Integrador IV"
+  ]
+ },
+ {
+  "posgrado_id": "dc154261-1d88-4272-896f-54a7c3198f30",
+  "programa": "Especialización en Gestión para el Desarrollo Sostenible",
+  "url": "https://carreras.unsl.edu.ar/carreras/especializacion-en-gestion-para-el-desarrollo-sostenible/",
+  "fuente": "https://iyp.fcejs.unsl.edu.ar/wp-content/uploads/2023/07/ORCD03-21.pdf",
+  "materias": [
+   "ODS y Ecología Integral",
+   "Estrategias para el Asociativismo- Teorías y Abordaje Histórico",
+   "Administración estratégica",
+   "Economía Social y Solidaria- Herramientas para Pensar Economías Alternativas",
+   "Economía Política",
+   "Administración Financiera",
+   "Instrumentos y Herramientas Jurídicas",
+   "Gestión de proyectos",
+   "Innovación y Transferencia Tecnológica",
+   "Tecnología Sostenible",
+   "Sostenibilidad de las Cadenas de Valor"
+  ]
+ },
+ {
+  "posgrado_id": "8caa56b3-6cac-45d0-88a5-8f7707140df7",
+  "programa": "Especialización en Comunicación Política",
+  "url": "https://carreras.unsl.edu.ar/carreras/especializacion-en-comunicacion-politica/",
+  "fuente": "https://humanas.unsl.edu.ar/wp-content/uploads/2025/09/OCD_20_2024.pdf",
+  "materias": [
+   "Introducción a las problemáticas de la comunicación política contemporánea",
+   "Escenarios y actores de la política y la comunicación",
+   "Taller de Trabajo Final 1: Fundamentos epistemo-metodológicos para la problematización situada en comunicación política",
+   "Tradiciones y perspectivas en la formación de la Opinión Pública",
+   "Tecnologías y formas de participación política",
+   "Diseño y Planificación de la comunicación política",
+   "Taller de Trabajo Final 2: fundamentos epistemo-metodológicos para la construcción de proyectos situados en comunicación política"
+  ]
+ },
+ {
+  "posgrado_id": "dd1fda72-c290-4817-8bab-edb0a4e79750",
+  "programa": "Maestría en Comunicación Institucional",
+  "url": "https://carreras.unsl.edu.ar/carreras/maestria-en-comunicacion-institucional/",
+  "fuente": "https://humanas.unsl.edu.ar/wp-content/uploads/2024/07/OCD-003-2013.pdf",
+  "materias": [
+   "Teorías y concepciones de la comunicación",
+   "Análisis institucional",
+   "Seminario: Instituciones, discursos y poder",
+   "Comunicación institucional",
+   "Seminario: Comunicación política",
+   "Derecho a la comunicación y la información",
+   "Metodología de la investigación en comunicación",
+   "Comunicación, procesos económicos y políticos",
+   "Comunicación y políticas públicas",
+   "Seminario: Entornos digitales y comunicación de las organizaciones",
+   "Seminario: Comunicación estratégica",
+   "Planificación y gestión de la comunicación institucional",
+   "Taller: Diagnóstico y planificación de proyectos de comunicación",
+   "Taller: Ejecución y evaluación de proyectos de comunicación",
+   "Taller de trabajo final"
+  ]
+ },
+ {
+  "posgrado_id": "6bae63b4-15a9-4f47-b8a9-e7ce59538ec6",
+  "programa": "Especialización en Planificación y Gestión de la Enseñanza del Español Como Lengua Segunda y Extranjera",
+  "url": "https://carreras.unsl.edu.ar/carreras/especializacion-en-planificacion-y-gestion-de-la-ensenanza-del-espanol-como-lengua-segunda-y-extranjera/",
+  "fuente": "https://humanas.unsl.edu.ar/wp-content/uploads/2025/02/OCD-9-24.pdf",
+  "materias": [
+   "Gramática de ELSE",
+   "Teorías del lenguaje",
+   "Adquisición de la lengua segunda (L2) y extranjera (LE)",
+   "Variedades y aspectos socioculturales del español",
+   "Literatura y ELSE",
+   "Didáctica del ELSE",
+   "Herramientas digitales y producción de materiales en ELSE",
+   "Marcos metodológicos de la planificación y gestión del ELSE",
+   "Planificación y gestión de la enseñanza en contextos de ELSE"
+  ]
+ },
+ {
+  "posgrado_id": "ba676c1d-6a11-4c3a-935b-318cf7abe260",
+  "programa": "Especialización en Investigación en Ciencias Sociales y Humanas",
+  "url": "https://carreras.unsl.edu.ar/carreras/especializacion-en-investigacion-en-ciencias-sociales-y-humanas/",
+  "fuente": "https://humanas.unsl.edu.ar/wp-content/uploads/2024/06/ocd_10_21_plan_estudios_eicsyh.pdf",
+  "materias": [
+   "Las Epistemologías de las ciencias sociales y humanas",
+   "Territorios y contextos de las praxis investigativas",
+   "Políticas, organizaciones y sostenimiento de la investigación",
+   "Praxis I: La dimensión político-epistemológica en la investigación en Ciencias Sociales y Humanas",
+   "Metodologías de la investigación clásica en Ciencias Sociales y Humanas",
+   "Metodologías de la investigación hermenéutico-interpretativo",
+   "Metodologías de la investigación crítica-participativa y horizontal",
+   "Praxis II: La dimensión estratégica y técnica en la investigación en Ciencias Sociales y Humanas",
+   "Mediaciones tecnológicas en investigación",
+   "Praxis III: La comunicación de la investigación en Ciencias Sociales y Humanas"
+  ]
+ },
+ {
+  "posgrado_id": "ea839efe-0337-40c1-b20b-36452fc21085",
+  "programa": "Especialización en Análisis de Alimentos",
+  "url": "https://www.unne.edu.ar/estudiar/posgrado/especializaciones/",
+  "fuente": "https://www.unne.edu.ar/wp-content/uploads/Res-3683-17-ME-1.pdf",
+  "materias": [
+   "Química y Análisis de Alimentos",
+   "Fisicoquímica de Alimentos",
+   "Métodos Instrumentales en el Análisis de Alimentos",
+   "Métodos Biológicos en el Análisis de Alimentos",
+   "Microbiología de Alimentos",
+   "Análisis Sensorial",
+   "Toxicología de Alimentos",
+   "Estadística",
+   "Gestión, Control y Garantía de Calidad en Alimentos",
+   "Legislación Alimentaria"
+  ]
+ },
+ {
+  "posgrado_id": "32ff98de-e27a-4b2a-834c-3d62a93256e3",
+  "programa": "Maestría en Contabilidad Superior y Auditoría",
+  "url": "https://www.unne.edu.ar/estudiar/posgrado/maestrias/",
+  "fuente": "https://www.unne.edu.ar/wp-content/uploads/Res-561-17-ME.pdf",
+  "materias": [
+   "Metodología de la Investigación",
+   "Cuestiones especiales de valuación y determinación de resultados. Aspectos nacionales e internacionales con especial énfasis en el Mercosur",
+   "Cuestiones especiales. Exposición. Aspectos nacionales e internacionales. Análisis y proyección de la información contable",
+   "Cuestiones contables particulares de los sectores: agropecuario, forestal, financiero, construcción, turismo, salud, cooperativas y mutuales",
+   "Sistemas de Información",
+   "Auditoría de Estados Contables",
+   "Auditoría y Control Fiscal",
+   "Auditoría en un Contexto Computadorizado",
+   "Auditorías Especiales",
+   "Deontología y Ética Profesional",
+   "Costos para la Toma de Decisiones",
+   "Control de Gestión",
+   "Auditoría de Gestión",
+   "Prácticas Internacionales de Contabilidad y Auditoría"
+  ]
+ },
+ {
+  "posgrado_id": "1273c344-d50e-43f5-9279-67f3974dbbdd",
+  "programa": "Especialización en Psiquiatría",
+  "url": "https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion",
+  "fuente": "https://www.fmed.uba.ar/sites/default/files/2023-08/PSIQUIATRÍA.pdf",
+  "materias": [
+   "Clínica psiquiátrica",
+   "Neurociencias",
+   "Psicoterapias y técnicas diagnósticas",
+   "Terapéutica en psiquiatría",
+   "Psiquiatría social y comunitaria",
+   "Investigación y disciplinas afines"
+  ]
+ },
+ {
+  "posgrado_id": "2bd40106-bc7e-42a7-85d0-ea86f619dab4",
+  "programa": "Especialización en Valoración del Daño Corporal",
+  "url": "https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion",
+  "fuente": "https://www.fmed.uba.ar/sites/default/files/2023-08/VALORACIÓN DEL DAÑO CORPORAL.pdf",
+  "materias": [
+   "Legislación de riesgos del trabajo",
+   "Higiene y seguridad en el trabajo",
+   "Legislación previsional",
+   "Metodología de la investigación I",
+   "Introducción a la valoración del daño corporal",
+   "Traumatología ocupacional y previsional",
+   "Valoración del daño corporal I",
+   "Diagnóstico por imágenes I",
+   "Metodología de la investigación II",
+   "Valoración del daño corporal II",
+   "Cardiología previsional y laboral",
+   "Diagnóstico por imágenes II",
+   "Valoración del daño corporal III",
+   "Diagnóstico por imágenes III",
+   "Enfermedades psiquiátricas laborales y previsionales",
+   "Taller de metodología para la elaboración del trabajo final individual de carácter integrador"
+  ]
+ },
+ {
+  "posgrado_id": "56e2e8fc-9abf-4107-843c-437a0938d718",
+  "programa": "Especialización en Medicina del Deporte",
+  "url": "https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion",
+  "fuente": "https://www.fmed.uba.ar/sites/default/files/2023-08/MEDICINA DEL DEPORTE.pdf",
+  "materias": [
+   "Introducción a la medicina del deporte",
+   "Rendimiento humano",
+   "Actividad física en la salud y el deporte",
+   "Actividad física para la salud y deporte en situaciones especiales"
+  ]
+ },
+ {
+  "posgrado_id": "5ef7d8df-fbc6-45c4-8c42-c5f697a1f434",
+  "programa": "Especialización en Hepatología Pediátrica",
+  "url": "https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion",
+  "fuente": "https://www.fmed.uba.ar/sites/default/files/2023-08/HEPATOLOGÍA PEDIÁTRICA.pdf",
+  "materias": [
+   "Formación básica en hepatología",
+   "Hepatitis agudas y crónicas",
+   "Ictericias del primer trimestre de la vida",
+   "Cirrosis – ascitis – hipertensión portal",
+   "Enfermedades metabólicas",
+   "Otras hepatopatías y trasplante hepático"
+  ]
+ },
+ {
+  "posgrado_id": "78056ee6-3d51-4583-86a0-6642a73928db",
+  "programa": "Especialización en Endocrinología",
+  "url": "https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion",
+  "fuente": "https://www.fmed.uba.ar/sites/default/files/2023-08/ENDOCRINOLOGÍA.pdf",
+  "materias": [
+   "Principios generales de endocrinología",
+   "Fisiopatología endocrina",
+   "Diagnóstico y tratamiento de las enfermedades endocrinas",
+   "Enfermedades metabólicas",
+   "Hormonas y cáncer",
+   "Integración endocrinológica"
+  ]
+ },
+ {
+  "posgrado_id": "dd0cfabb-ff56-496a-9ac7-1b1b9a9d940a",
+  "programa": "Especialización en Otorrinolaringología",
+  "url": "https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion",
+  "fuente": "https://www.fmed.uba.ar/sites/default/files/2023-08/OTORRINOLARINGOLOGIA.pdf",
+  "materias": [
+   "Faringología",
+   "Rinosinusología",
+   "Otología 1",
+   "Otología 2",
+   "Aparato vestibular y sistema del equilibrio",
+   "Laringología y foniatría"
+  ]
+ },
+ {
+  "posgrado_id": "4ce8e882-3275-4e65-907b-036f06eb1170",
+  "programa": "Especialización en Salud Pública",
+  "url": "https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion",
+  "fuente": "https://www.fmed.uba.ar/sites/default/files/2023-08/SALUD PÚBLICA.pdf",
+  "materias": [
+   "Salud de la población",
+   "Epidemiología para la política y la planificación",
+   "Teoría general de la administración y de los sistemas de información",
+   "Teoría general de la organización",
+   "Economía de la salud",
+   "Sistemas y Servicios de Salud"
+  ]
+ },
+ {
+  "posgrado_id": "2f3fa5f4-e036-4548-8161-e5fcfea07263",
+  "programa": "Especialización en Gastroenterología Pediátrica",
+  "url": "https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion",
+  "fuente": "https://www.fmed.uba.ar/sites/default/files/2023-08/GASTROENTEROLOGIA PEDIATRICA.pdf",
+  "materias": [
+   "Introducción a la gastroenterología pediátrica",
+   "Introducción a la patología gastroenterológica",
+   "Patología digestiva I",
+   "Patología digestiva II",
+   "Patología digestiva III",
+   "Procedimientos gastroenterológicos"
+  ]
+ },
+ {
+  "posgrado_id": "530054a1-a7e1-470d-8105-0f90252bd15a",
+  "programa": "Especialización en Endoscopia Digestiva Diagnóstica y Terapéutica",
+  "url": "https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion",
+  "fuente": "https://www.fmed.uba.ar/sites/default/files/2023-08/ENDOSCOPIA DIGESTIVA, DIAGNÓSTICA Y TERAPÉUTICA.pdf",
+  "materias": [
+   "Interpretación de textos científicos",
+   "Generalidades",
+   "Video endoscopía digestiva alta",
+   "Video endoscopía digestiva baja",
+   "Video endoscopía alta terapeútica",
+   "Video endoscopía baja terapeútica",
+   "Sub especialidades"
+  ]
+ },
+ {
+  "posgrado_id": "5387cc02-0323-4a5d-b3a3-ca0350c5f627",
+  "programa": "Especialización en Nutrición Pediátrica",
+  "url": "https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion",
+  "fuente": "https://www.fmed.uba.ar/sites/default/files/2023-08/NUTRICION PEDIATRICA.pdf",
+  "materias": [
+   "Nutrición normal durante la gestación, infancia y adolescencia",
+   "Bioquímica básica",
+   "Valoración del estado nutricional I",
+   "Fisiopatología y clínica de la nutrición I",
+   "Alimentos",
+   "Fisiopatología y clínica de la nutrición II",
+   "Valoración del estado nutricional II",
+   "Metodología de la investigación y epidemiología nutricional",
+   "Técnicas de apoyo nutricional",
+   "Dietoterapia I",
+   "Fisiopatología y clínica de la nutrición III",
+   "Dietoterapia II",
+   "Nutrición y Salud Pública",
+   "Política y economía alimentaria",
+   "Ciencias Sociales y nutrición",
+   "Técnicas de educación nutricional"
+  ]
+ },
+ {
+  "posgrado_id": "92a44d8b-4978-4fd9-9bc3-7b6ac619f7ac",
+  "programa": "Especialización en Dermatología Pediátrica",
+  "url": "https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion",
+  "fuente": "https://www.fmed.uba.ar/sites/default/files/2023-08/DERMATOLOGIA PEDIÁTRICA.pdf",
+  "materias": [
+   "Introducción a la Dermatología Pediátrica",
+   "Patología inflamatoria y reaccional. Patología de las faneras y mucosas",
+   "Patología infecciosa",
+   "Patología fetal y neonatal. Genodermatosis",
+   "Patología névica, vascular y de la pigmentación. Enfermedades ampollares",
+   "Neoplasias y desórdenes infiltrativos. Manifestaciones cutáneas de enfermedades sistémicas y vinculadas a otras disciplinas"
+  ]
+ },
+ {
+  "posgrado_id": "3e587b8f-586b-4d7e-9953-d7b6285a10b5",
+  "programa": "Especialización en Diagnostico por Imágenes Pediátrico",
+  "url": "https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion",
+  "fuente": "https://www.fmed.uba.ar/sites/default/files/2023-08/DIAGNÓSTICO POR IMÁGENES PEDIÁTRICO.pdf",
+  "materias": [
+   "Cabeza, columna, cuello",
+   "Aparato respiratorio y cardiovascular",
+   "Abdomen",
+   "Medicina nuclear",
+   "Diagnóstico por imágenes en neonatología y en el lactante",
+   "Ecografía I",
+   "Ecografía II",
+   "Tomografía axial computada y resonancia magnética",
+   "Prescripción del diagnóstico por imágenes"
+  ]
+ },
+ {
+  "posgrado_id": "a74af052-15f7-4a8c-b4dc-cacf3e68f319",
+  "programa": "Especialización en Emergentología",
+  "url": "https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion",
+  "fuente": "https://www.fmed.uba.ar/sites/default/files/2023-08/EMERGENTOLOGÍA.pdf",
+  "materias": [
+   "Urgencias clínicas I",
+   "Urgencias quirúrgicas y trauma I",
+   "Urgencias clínicas II",
+   "Urgencias quirúrgicas y trauma II"
+  ]
+ },
+ {
+  "posgrado_id": "605c8096-89b5-435c-9d60-c3d57c2fc826",
+  "programa": "Especialización en Tributación",
+  "url": "https://www.unne.edu.ar/estudiar/posgrado/especializaciones/",
+  "fuente": "https://www.unne.edu.ar/wp-content/uploads/Res-3662-17-ME.pdf",
+  "materias": [
+   "Metodología de la Investigación",
+   "Economía del Sector Público",
+   "Sistemas Contables. Análisis de Estados. Relación con la Tributación",
+   "Principios de la Tributación y del Derecho Tributario",
+   "Imposición a la Renta y a la Riqueza",
+   "Imposición sobre los Consumos",
+   "Administración Tributación",
+   "Procedimientos Fiscales Nacionales. Tributario y Previsional",
+   "Derecho y Procedimiento Penal Tributario y Previsional",
+   "Sistemas Fiscales Comparados. Procesos de Integración",
+   "Impuestos Provinciales. Procedimiento. Convenio Multilateral y Federalismo Fiscal"
+  ]
+ },
+ {
+  "posgrado_id": "28bd37d3-7ca5-47ce-8e47-8a3c0d2f37ed",
+  "programa": "Especialización en Radioterapia",
+  "url": "https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion",
+  "fuente": "https://www.fmed.uba.ar/sites/default/files/2023-08/RADIOTERAPIA_0.pdf",
+  "materias": [
+   "Física de las Radiaciones",
+   "Computación aplicada a la Radioterapia",
+   "Radiobiología",
+   "Imagenología en Radioterapia",
+   "Clínica Oncológica",
+   "Equipamiento y Planificación en Radioterapia",
+   "Braquiterapia",
+   "Radioprotección",
+   "Técnicas de Irradiación",
+   "Indicaciones de la Radioterapia",
+   "Dosimetría",
+   "Metodología de la Investigación",
+   "Ética",
+   "Diseño de Técnicas",
+   "Radioterapia en Pediatría",
+   "Asociaciones con Cirugía quimioterapia, (QT) y Braquiterapia (BT)"
+  ]
+ },
+ {
+  "posgrado_id": "114ec53c-5ef4-4200-b8e6-80957110deee",
+  "programa": "Especialización en Evaluación de Tecnologías Sanitarias",
+  "url": "https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion",
+  "fuente": "https://www.fmed.uba.ar/sites/default/files/2023-08/EVALUACION DE TECNOLOGIAS SANITARIAS.pdf",
+  "materias": [
+   "Sistemas de salud",
+   "Medicina basada en pruebas",
+   "Epidemiología y estadística",
+   "Mercado de medicamentos",
+   "Políticas de regulación de medicamentos",
+   "Enfermedades catastróficas",
+   "Evaluación de tecnologías sanitarias"
+  ]
+ },
+ {
+  "posgrado_id": "39f233e8-59d7-4492-8d0f-53a352744bd4",
+  "programa": "Especialización en Mastología",
+  "url": "https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion",
+  "fuente": "https://www.fmed.uba.ar/sites/default/files/2023-08/MASTOLOGÍA.pdf",
+  "materias": [
+   "Introducción a la mastología",
+   "Patología mamaria benigna",
+   "Imageneología I",
+   "Patología mamaria maligna I",
+   "Imageneología II",
+   "Patología mamaria maligna II",
+   "Generalidades"
+  ]
+ },
+ {
+  "posgrado_id": "dcd6d400-c441-486f-acdf-7d008de3462b",
+  "programa": "Especialización en Auditoría Kinesfisiátrica",
+  "url": "https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion",
+  "fuente": "https://www.fmed.uba.ar/sites/default/files/2023-08/AUDITORÍA KINEFISIÁTRICA_0.pdf",
+  "materias": [
+   "Introducción a la Auditoría",
+   "Organización y administración de la salud",
+   "Sistema de salud argentino",
+   "Modelo prestador",
+   "Evaluación de la estructura e infraestructura",
+   "Proceso asistencial. Su auditoría",
+   "Auditoría del resultado terapéutico",
+   "Especialidades y subespecialidades kinefisiátricas",
+   "Auditoría y Facturación",
+   "Auditoría. Aspectos jurídicos y legales",
+   "Seminario para la realización del trabajo final integrador"
+  ]
+ },
+ {
+  "posgrado_id": "e7e8f7ab-d9ae-424b-affb-5a6c9eb3d81a",
+  "programa": "Especialización en Ginecología Oncológica",
+  "url": "https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion",
+  "fuente": "https://www.fmed.uba.ar/sites/default/files/2023-08/GINECOLOGÍA ONCOLÓGICA.pdf",
+  "materias": [
+   "Patología y citología oncológica ginecológica",
+   "Oncología clínica y quimioterapia",
+   "Radioterapia",
+   "Cirugía general",
+   "Metodología de la investigación",
+   "Ginecología oncológica I",
+   "Cirugía urológica",
+   "Seminario sobre epidemiología",
+   "Ginecología oncológica II",
+   "Ginecología oncológica III"
+  ]
+ },
+ {
+  "posgrado_id": "7b805cfe-ef77-46b7-8a6c-493c876c4839",
+  "programa": "Especialización en Neumonología Pediátrica",
+  "url": "https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion",
+  "fuente": "https://www.fmed.uba.ar/sites/default/files/2024-02/NEUMONOLOGÍA PEDIÁTRICA.pdf",
+  "materias": [
+   "Sistema respiratorio normal. Diagnóstico de enfermedad respiratoria",
+   "Métodos auxiliares de diagnóstico. Enfermedades infecciosas pulmonares",
+   "Asma. Síndrome de obstrucción bronquial del lactante (BOR)",
+   "Patología de las vías aéreas superiores. Manifestaciones pulmonares secundarias a reflujo gastroesofágico",
+   "Transtornos respiratorios del recién nacido. Malformaciones pulmonares y malformaciones asociadas a defectos pulmonares",
+   "Insuficiencia respiratoria. Enfermedad pulmonar crónica del lactante (EPOC). Bronquiectasias",
+   "Fibrosis Quística. Enfermedades pulmonares con alteración inmunitaria. Enfermedades pulmonares intersticiales",
+   "Manifestaciones pulmonares secundarias a procesos cardiovasculares y neuromusculares. Desórdenes del control respiratorio. Síndrome de distress respiratorio o daño alveolar difuso. Lesiones proliferativas y neoplásicas toracopulmonares"
+  ]
+ },
+ {
+  "posgrado_id": "d7a65f5a-d6c4-4955-9251-66920dfda0fb",
+  "programa": "Especialización en Cirugía y Traumatología Buco maxilofacial",
+  "url": "https://www.unne.edu.ar/estudiar/posgrado/especializaciones/",
+  "fuente": "https://www.unne.edu.ar/wp-content/uploads/Res-1624-16-ME.pdf",
+  "materias": [
+   "Introducción a la Cirugía y Traumatología Buco-Maxilofacial. Anatomía topográfica y descriptiva de la región cervico-cráneo-facial",
+   "Semiología",
+   "Fisiopatología Quirúrgica",
+   "Terapéutica Farmacológica en Cirugía y Traumatología Buco-maxilofacial",
+   "Crecimiento y Desarrollo Cráneo Facial",
+   "Ética profesional y Bioética",
+   "Patología Quirúrgica Dento Maxilofacial",
+   "Infección Quirúrgica I",
+   "Traumatología I",
+   "Tratamiento quirúrgico de las lesiones de la región buco-maxilofacial",
+   "Cirugía de neoplasias",
+   "Infección Quirúrgica II",
+   "Traumatología II",
+   "Patología Quirúrgica buco-maxilofacial",
+   "Cirugía Correctora I",
+   "Traumatología III",
+   "Cirugía reconstructiva I",
+   "Cirugía Correctora II",
+   "Cirugía reconstructiva II",
+   "Cirugía ortopédica",
+   "Taller complementario de formación para la elaboración del trabajo final integrador"
+  ]
+ },
+ {
+  "posgrado_id": "04262999-e871-423f-b7b2-6cec9c8780ec",
+  "programa": "Maestría en Enseñanza en Escenarios Digitales",
+  "url": "https://posgrado.uncoma.edu.ar/posgrados/maestria-en-ensenanza-en-escenarios-digitales-interinstitucional-ausa/",
+  "fuente": "https://drive.google.com/uc?export=download&id=1FieffnfzZzO5mY3lIqEaUSI1Run-ooWI",
+  "materias": [
+   "Educación en la Sociedad del Conocimiento",
+   "Aprendizaje Abierto",
+   "La Comunicación en Escenarios Digitales",
+   "Desarrollo Curricular y Didáctico",
+   "Recursos Digitales I",
+   "Tutorías en Entornos Virtuales",
+   "Recursos Digitales II",
+   "Práctica I",
+   "Gestión de Recursos Digitales",
+   "Práctica II"
+  ]
+ },
+ {
+  "posgrado_id": "592efe9e-4c8e-4384-98ba-1a246933ed67",
+  "programa": "Maestría en Gestión de la Salud Pública con orientación en Prácticas Preventivas",
+  "url": "https://www.unne.edu.ar/estudiar/posgrado/maestrias/",
+  "fuente": "https://www.unne.edu.ar/wp-content/uploads/Res-031-15ME.pdf",
+  "materias": [
+   "Epistemología",
+   "Búsqueda de información científica",
+   "Metodología de la Investigación",
+   "Bioestadística",
+   "Investigación Cualitativa",
+   "Bioética en Investigación",
+   "Redacción científica",
+   "Epidemiología",
+   "Salud de las poblaciones",
+   "Gestión en Salud Pública",
+   "Planificación en Salud",
+   "Atención Primaria",
+   "Educación para la Salud",
+   "Prácticas Profesionales: Preventivas, Sociales y Comunitarias",
+   "Taller de Tesis I",
+   "Taller de Tesis II"
+  ]
+ },
+ {
+  "posgrado_id": "049a26cf-39d0-4838-9a09-3cb3910c0f2c",
+  "programa": "Maestría en Diabetes",
+  "url": "https://www.unne.edu.ar/estudiar/posgrado/maestrias/",
+  "fuente": "https://www.unne.edu.ar/wp-content/uploads/RM-645-23_MAGISTERenDiabetes.pdf",
+  "materias": [
+   "Fisiología Normal y fisiopatología",
+   "Bioquímica",
+   "Epidemiología",
+   "Biología Molecular Genética e inmunología",
+   "Clínica y Terapéutica 1",
+   "Tecnología aplicada a la DM",
+   "Actividad Física y Diabetes",
+   "Taller Metodológico de elaboración del Trabajo Final",
+   "Bioética",
+   "Metodología de la Investigación",
+   "Clínica y Terapéutica 2",
+   "Educación y Cognición",
+   "Situación Sanitaria y Gestión de Sistemas de Salud"
+  ]
+ },
+ {
+  "posgrado_id": "9b81b183-b122-45f7-b65a-0e43a71bbac6",
+  "programa": "Especialización en Linguística Aplicada, orientación Enseñanza de Lenguas Extranjeras",
+  "url": "https://posgrado.uncoma.edu.ar/posgrados/especializacion-en-linguistica-aplicada-orientacion-ensenanza-de-las-lenguas-extrajeras/",
+  "fuente": "https://fadelweb.uncoma.edu.ar/wp-content/uploads/2020/09/EApli_Ord._7872012_aprobacion.pdf",
+  "materias": [
+   "Introducción a la Teoría y Métodos Lingüísticos",
+   "Teoría Gramatical",
+   "Análisis del Discurso Oral y Escrito",
+   "Metodología de la Investigación",
+   "Psicolingüística",
+   "Teorías de Adquisición de las Lenguas Segundas y Extranjeras",
+   "Diferencias Individuales en la Enseñanza/Adquisición de Lenguas Extranjeras",
+   "Modelos de Enseñanza de las Lenguas Segundas y Extranjeras",
+   "Taller de Discusión de Trabajo Final"
+  ]
+ },
+ {
+  "posgrado_id": "0318ba58-9be4-4b52-8cfe-af40e0fe93bc",
+  "programa": "Maestría en Ciencias de la Enfermería Comunitaria",
+  "url": "https://www.unne.edu.ar/estudiar/posgrado/maestrias/",
+  "fuente": "https://www.unne.edu.ar/wp-content/uploads/Res-714-15-CS.pdf",
+  "materias": [
+   "Teorías y Modelos de Enfermería",
+   "Filosofía, Ética y Equidad de la Salud",
+   "Salud Pública y Políticas de la Salud",
+   "Gestión del Cuidado de Enfermería",
+   "Tecnologías Educativas Innovadoras",
+   "Metodología de la Investigación",
+   "Administración de Servicios de Salud Pública",
+   "Seminario de Bioética",
+   "Seminario de Tesis I",
+   "Diseño y Evaluación de Proyectos en Salud",
+   "Educación para la Salud y el Autocuidado",
+   "Seminario de Tesis II"
+  ]
+ }
+]
