@@ -429,6 +429,21 @@ def _enlaza_en_drive(html: str | None, documento: str) -> bool:
     return bool(archivo) and (archivo.group(1) or archivo.group(2)) in (html or "")
 
 
+# {university: {"pagina", "carpeta", "archivos"}}: the files listed in a Drive folder of plans that the university's own
+# page links (UNLaR's home links the folder, not each file).
+CARPETAS_OFICIALES = Path("data/carpetas_oficiales.json")
+
+
+def _en_carpeta_enlazada(fuentes: "Fuentes", corto: str, documento: str, ruta: Path | None = None) -> bool:
+    """Whether ``documento`` is a listed file of a folder the university's page still links."""
+    ruta = ruta or CARPETAS_OFICIALES
+    dato = (json.loads(ruta.read_text()) if ruta.exists() else {}).get(corto)
+    archivo = re.search(r"[?&]id=([\w-]+)|/d/([\w-]+)", documento)
+    if not dato or not archivo or (archivo.group(1) or archivo.group(2)) not in dato["archivos"]:
+        return False
+    return v.es_oficial(dato["pagina"], fuentes.sitio_web) and dato["carpeta"] in (fuentes.leer(dato["pagina"])["html"] or "")
+
+
 def _planes_del_registro(leida: dict[str, Any], carrera: str, lugar: str | None = None) -> list[str]:
     """The documents the records of an official JSON source link as the
     career's plan: the records that name the career (and, given ``lugar``,
@@ -646,9 +661,9 @@ def verificar_universidad(datos: dict[str, Any], planes: dict[tuple[str, str], s
                     candidatas.append(urljoin(url, marco["src"]))
             textos = {}
             # A document kept on Drive is the university's when its own page of the programme links it.
-            if publicada and urlparse(publicada).netloc in ("drive.google.com", "docs.google.com") and any(
+            if publicada and urlparse(publicada).netloc in ("drive.google.com", "docs.google.com") and (any(
                     v.es_oficial(url, sitio_web) and _enlaza_en_drive(fuentes.leer(url)["html"], publicada)
-                    for url in paginas_de.get(carrera, [])):
+                    for url in paginas_de.get(carrera, [])) or _en_carpeta_enlazada(fuentes, corto, publicada)):
                 leida = fuentes.leer(publicada, avalada=True)
                 if leida["ok"]:
                     textos[publicada] = leida["texto"]

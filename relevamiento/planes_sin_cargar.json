@@ -10705,5 +10705,66 @@
   "motivo": "El sitio de la UNSAM (www.unsam.edu.ar y los de sus escuelas e institutos) responde con un desafío anti-bots de Cloudflare (HTTP 403, \"Just a moment\") a cualquier cliente automatizado: no se pudo leer el plan de la carrera. La guía del SIU no publica el plan. Se carga cuando la universidad habilite el acceso o se consiga el plan por otra vía oficial.",
   "documentos": [],
   "revisado": "2026-12-01"
+ },
+ {
+  "universidad": "UNLaR",
+  "carrera": "Licenciatura en Psicopedagogía",
+  "carrera_id": null,
+  "motivo": "El folleto oficial (carpeta de Drive que enlaza la portada de la UNLaR) trae cinco años y la oferta publica 4 de duración: falta confirmar la duración antes de cargar.",
+  "documentos": [
+   "https://drive.google.com/uc?export=download&id=16WhTvSoiM8NPeLDgKHDHJ4WyX6gMy9go"
+  ],
+  "revisado": "2026-12-04"
+ },
+ {
+  "universidad": "UNLaR",
+  "carrera": "Tecnicatura Universitaria en Bibliotecología",
+  "carrera_id": null,
+  "motivo": "El folleto oficial trae tres años y la oferta publica 2 de duración: falta confirmar la duración antes de cargar.",
+  "documentos": [
+   "https://drive.google.com/uc?export=download&id=1f0B52LjC9D8LflirUd3yPEvQljrwt3yg"
+  ],
+  "revisado": "2026-12-04"
+ },
+ {
+  "universidad": "UNLaR",
+  "carrera": "Tecnicatura Universitaria en Museología",
+  "carrera_id": null,
+  "motivo": "El folleto oficial trae tres años y la oferta publica 2 de duración: falta confirmar la duración antes de cargar.",
+  "documentos": [
+   "https://drive.google.com/uc?export=download&id=1Qu1ID1-MOfzjhShN081ZxzI1_2-nO2Qj"
+  ],
+  "revisado": "2026-12-04"
+ },
+ {
+  "universidad": "UNLaR",
+  "carrera": "Licenciatura en Música con Mención Alternativa en Canto",
+  "carrera_id": null,
+  "motivo": "El folleto oficial tiene líneas mal armadas (\"Inglés Morfología Contrapunto II\" en un renglón, \"Canto I\" repetido): no se puede saber cuáles son las materias.",
+  "documentos": [
+   "https://drive.google.com/uc?export=download&id=1jbGPlFUOyP04MAsLKVGw4C_x5NTR8Sfl"
+  ],
+  "revisado": "2026-12-04"
+ },
+ {
+  "universidad": "UNLaR",
+  "carrera": "Licenciatura en Música con Mención Alternativa en Instrumentos de Orquesta",
+  "carrera_id": null,
+  "motivo": "El folleto oficial tiene líneas mal armadas (\"Inglés Contrapunto II\", \"Morfología |\"): no se puede saber cuáles son las materias.",
+  "documentos": [
+   "https://drive.google.com/uc?export=download&id=1mar3eM14WLwcoiH7JchPlkQ7GszLG3bA"
+  ],
+  "revisado": "2026-12-04"
+ },
+ {
+  "universidad": "UNLaR",
+  "carrera": "Licenciatura en Historia",
+  "carrera_id": null,
+  "motivo": "La UNLaR publica un folleto por orientación (arqueológica y regionales) con planes distintos y la oferta es una sola: falta decidir cuál mostrar.",
+  "documentos": [
+   "https://drive.google.com/uc?export=download&id=1fPwDHSr1y4RDjncBGz3_iH8cEB9SD9gq",
+   "https://drive.google.com/uc?export=download&id=1RAwMm8onCyXH1XGMI6PmzvpFUaq7snrP"
+  ],
+  "revisado": "2026-12-04"
  }
 ]
