@@ -10739,11 +10739,61 @@
  },
  {
   "universidad": "UNLaR",
-  "carrera": "Licenciatura en Enfermería",
+  "carrera": "Licenciatura en Diseño y Producción Multimedial",
   "carrera_id": null,
-  "motivo": "El plan oficial (ORD. HCS N° 143/18, carpeta de Drive que enlaza la portada de la UNLaR) tiene cinco años y la oferta publica 4 de duración: falta confirmar la duración antes de cargar.",
+  "motivo": "La ordenanza 501/2013 es un escaneo: la capa de texto lee mal 6 de las 43 materias y el verificador no las confirma. Se vieron en la página; falta la revisión de una persona.",
   "documentos": [
-   "https://drive.google.com/uc?export=download&id=1kG6l_0CRuJwvWti-UimW3fwLiYk4XLD3"
+   "https://drive.google.com/uc?export=download&id=15SifonSwhCTVKRYuZK1nQbM1NbaXCv2m"
+  ],
+  "revisado": "2026-12-04"
+ },
+ {
+  "universidad": "UNLaR",
+  "carrera": "Licenciatura en Ciencias Biológicas",
+  "carrera_id": null,
+  "motivo": "La ordenanza 446/2011 es un escaneo: la capa de texto lee mal \"Bioestadística\" y el verificador no la confirma. Se vio en la página; falta la revisión de una persona.",
+  "documentos": [
+   "https://drive.google.com/uc?export=download&id=1m4CZcUJOIGHITOMORQGf1bFQUcuSKjmS"
+  ],
+  "revisado": "2026-12-04"
+ },
+ {
+  "universidad": "UNLaR",
+  "carrera": "Tecnicatura Universitaria en Biogenética",
+  "carrera_id": null,
+  "motivo": "El documento publicado dice 3 años pero trae una grilla de 37 materias en cinco años, con las de Bioquímica en 4.º y 5.º: no se sabe cuál es el plan de la tecnicatura.",
+  "documentos": [
+   "https://drive.google.com/uc?export=download&id=1iy_JqrXOq-1HTzNN_SCG6IJhf59MwOlN"
+  ],
+  "revisado": "2026-12-04"
+ },
+ {
+  "universidad": "UNLaR",
+  "carrera": "Ingeniería en Sistemas de Información",
+  "carrera_id": null,
+  "motivo": "El plan 2024 (Ord. 231) numera las materias con su cuatrimestre pero no dice el año: asignarlo sería inferirlo.",
+  "documentos": [
+   "https://drive.google.com/uc?export=download&id=1SpNefSv3jMR3ORg-QxXr3WA9wgEO23je"
+  ],
+  "revisado": "2026-12-04"
+ },
+ {
+  "universidad": "UNLaR",
+  "carrera": "Licenciatura en Sistemas",
+  "carrera_id": null,
+  "motivo": "El plan 2024 (Ord. 235) numera las materias con su cuatrimestre pero no dice el año: asignarlo sería inferirlo.",
+  "documentos": [
+   "https://drive.google.com/uc?export=download&id=16jnPriNKrwPYWqs5qSRtc81fmZGsuvP8"
+  ],
+  "revisado": "2026-12-04"
+ },
+ {
+  "universidad": "UNLaR",
+  "carrera": "Ingeniería Mecatrónica",
+  "carrera_id": null,
+  "motivo": "El plan 2024 (Ord. 233) da las materias con su cuatrimestre pero no dice el año: asignarlo sería inferirlo.",
+  "documentos": [
+   "https://drive.google.com/uc?export=download&id=1g662WVnLriWZRs6T0htWhSUeClN3lPTz"
   ],
   "revisado": "2026-12-04"
  }
