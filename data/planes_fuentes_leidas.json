@@ -203,10 +203,26 @@
  },
  "unam": {
   "especializacion en abordaje familiar integral": "https://www.fhycs.unam.edu.ar/portada/wp-content/uploads/2026/09/21-ME-Res-580-Validez-Especializacion-AFI.pdf",
+  "especializacion en biologia de la conservacion": "https://fcf.unam.edu.ar/carreras/especializacion-en-biologia-de-la-conservacion/",
+  "especializacion en desarrollo territorial rural": "https://fcf.unam.edu.ar/carreras/especializacion-en-desarrollo-territorial-rural/",
   "especializacion en gestion curricular en el sistema educativo": "https://www.fhycs.unam.edu.ar/portada/wp-content/uploads/2026/09/RESOL-2022-3285-APN-ME.pdf",
   "especializacion en gestion del desarrollo socio territorial": "https://www.fhycs.unam.edu.ar/portada/wp-content/uploads/2026/09/21-ME-Res-1632-APN-ME-Validez-Esp-Gestion-Desarrollo-Socio-Territorial-4.pdf",
+  "especializacion en higiene y seguridad en el trabajo": "https://www.fio.unam.edu.ar/index.php?option=com_content&amp;view=article&amp;id=109:carrera-especializacion-higiene-seguridad-trabajo&amp;Itemid=575&amp;catid=87",
   "especializacion en politicas sociales": "https://www.fhycs.unam.edu.ar/portada/wp-content/uploads/2026/09/21-ME-Res-533-APN-ME-Validez-Esp-Politicas-Sociales.pdf",
-  "especializacion en semiotica de la lengua y la literatura": "https://www.fhycs.unam.edu.ar/portada/wp-content/uploads/2026/09/ME-Res.-202_2023-Reconocimiento-Oficial-Esp.-Semiotica.pdf"
+  "especializacion en semiotica de la lengua y la literatura": "https://www.fhycs.unam.edu.ar/portada/wp-content/uploads/2026/09/ME-Res.-202_2023-Reconocimiento-Oficial-Esp.-Semiotica.pdf",
+  "maestria en ciencias de los materiales fibrosos": "https://www.fcf.unam.edu.ar/carreras/maestriamamfi/"
+ },
+ "unc": {
+  "especializacion en comunicacion publica de la ciencia y periodismo cientifico": "https://www.famaf.unc.edu.ar/academica/post-grado/espes/especializaci%C3%B3n-en-comunicaci%C3%B3n-p%C3%BAblica-de-la-ciencia-y-periodismo-cient%C3%ADfico/",
+  "especializacion en esterilizacion": "https://w3w.fcq.unc.edu.ar/especializacion-en-esterilizacion/",
+  "especializacion en estudios de performance": "https://artes.unc.edu.ar/wp-content/blogs.dir/2/files/sites/2/FA_Posgrado_EEP-Cohorte2024_-1.pdf",
+  "especializacion en farmacia comunitaria": "https://w3w.fcq.unc.edu.ar/especializacion-en-farmacia-comunitaria/",
+  "especializacion en produccion artistica contemporanea": "https://drive.google.com/uc?export=download&id=1OSKUj7FY4PKFuzwubAtIuyNFBs6LpmGs",
+  "especializacion en quimica ambiental": "https://w3w.fcq.unc.edu.ar/especializacion-en-quimica-ambiental/",
+  "maestria en aplicaciones de informacion espacial": "https://www.famaf.unc.edu.ar/academica/post-grado/espes/maestr%C3%ADa-en-aplicaciones-de-informaci%C3%B3n-espacial/",
+  "maestria en ciencias de la ingenieria- mencion estructuras y geotecnia": "https://fcefyn.unc.edu.ar/facultad/secretarias/posgrado/maestrias/maestria-en-ciencias-de-la-ingenieria-mencion-estructuras-y-geotecnia",
+  "maestria en conservacion de bienes culturales": "https://drive.google.com/uc?export=download&id=1dJdr3MOl6VAq2n2Ffri1IdKo1NDRpskX",
+  "maestria en tecnologia, politicas y culturas": "https://drive.google.com/uc?export=download&id=1cVWJJN1jd8mBB3ajOw6WwEnxmvAOerFy"
  },
  "uncoma": {
   "especializacion en asesoramiento educacional": "https://drive.google.com/uc?export=download&id=15UWr2lKzDO5N1k0Gyc_FEA9hYSsEv87U",
@@ -222,10 +238,65 @@
   "maestria en gestion empresaria": "https://drive.google.com/uc?export=download&id=1DLkjAoNTe1RUiC1GOl2-KptmIJ7ItXG7",
   "maestria en linguistica aplicada, orientacion ensenanza de lenguas extranjeras": "https://fadelweb.uncoma.edu.ar/wp-content/uploads/2023/08/RSPU-350-23-MAGISTER-EN-LINGUISTICA-APLICADA-ORIENTACION-ENSENANZA-DE-LENGUAS-EXTRANJERAS.pdf"
  },
+ "uncuyo": {
+  "especializacion en docencia universitaria": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/102",
+  "especializacion en gestion de obras civiles": "https://ingenieria.uncuyo.edu.ar/estudios/posgrado/198",
+  "especializacion en gestion y vinculacion tecnologica": "https://fce.uncuyo.edu.ar/estudios/posgrado/176",
+  "especializacion en gobierno y gestion publica": "https://fcp.uncuyo.edu.ar/estudios/posgrado/23",
+  "especializacion en imagenes y educacion en la contemporaneidad": "https://educacion.uncuyo.edu.ar/estudios/posgrado/222",
+  "especializacion en ingenieria ambiental": "https://ingenieria.uncuyo.edu.ar/estudios/posgrado/136",
+  "especializacion en ingenieria vial": "https://ingenieria.uncuyo.edu.ar/estudios/posgrado/196",
+  "especializacion en magistratura y gestion judicial": "https://derecho.uncuyo.edu.ar/estudios/posgrado/1",
+  "especializacion en medicina de familia": "https://fcm.uncuyo.edu.ar/estudios/posgrado/241",
+  "especializacion en medicina legal": "https://fcm.uncuyo.edu.ar/estudios/posgrado/185",
+  "especializacion en odontologia restauradora (operatoria dental y biomateriales)": "https://www.fodonto.uncuyo.edu.ar/estudios/posgrado/219",
+  "especializacion en salud publica": "https://fcm.uncuyo.edu.ar/estudios/posgrado/126",
+  "maestria en administracion de negocios": "https://fce.uncuyo.edu.ar/estudios/posgrado/147",
+  "maestria en cultivo e industrias del olivo": "https://fca.uncuyo.edu.ar/estudios/posgrado/201",
+  "maestria en derecho del trabajo": "https://derecho.uncuyo.edu.ar/estudios/posgrado/4",
+  "maestria en derecho penal": "https://derecho.uncuyo.edu.ar/estudios/posgrado/24",
+  "maestria en energia": "https://ingenieria.uncuyo.edu.ar/estudios/posgrado/157",
+  "maestria en estudios feministas": "https://fcp.uncuyo.edu.ar/estudios/posgrado/22",
+  "maestria en extension y desarrollo rural": "https://fca.uncuyo.edu.ar/estudios/posgrado/210",
+  "maestria en filosofia y ciencias humanas": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/346",
+  "maestria en gestion integrada de los recursos hidricos": "https://fce.uncuyo.edu.ar/estudios/posgrado/175",
+  "maestria en gestion integrada de recursos hidricos": "https://fce.uncuyo.edu.ar/estudios/posgrado/175",
+  "maestria en ingenieria ambiental": "https://ingenieria.uncuyo.edu.ar/estudios/posgrado/134",
+  "maestria en ingenieria de los alimentos": "https://fcai.uncuyo.edu.ar/estudios/posgrado/201",
+  "maestria en investigacion educativa": "https://educacion.uncuyo.edu.ar/estudios/posgrado/223",
+  "maestria en lengua y literatura": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/347",
+  "maestria en linguistica aplicada a la ensenanza de ingles como lengua extranjera": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/348",
+  "maestria en literatura contemporanea en lengua inglesa": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/351",
+  "maestria en magistratura y gestion judicial": "https://derecho.uncuyo.edu.ar/estudios/posgrado/2",
+  "maestria en perspectivas contemporaneas en historia y geografia": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/349"
+ },
  "undav": {
   "especializacion en desarrollo de industrias 4.0": "http://undav.edu.ar/general/recursos/adjuntos/33902.pdf",
   "especializacion en envejecimiento activo y saludable de las personas mayores": "http://undav.edu.ar/general/recursos/adjuntos/33887.pdf",
   "maestria en enfermeria": "http://undav.edu.ar/general/recursos/adjuntos/35388.pdf"
+ },
+ "uner": {
+  "especializacion en alta direccion de agronegocios y alimentos": "https://fca.uner.edu.ar/wp-content/uploads/2022/04/RES_CS_037_17_con_AnexosIyII.pdf",
+  "especializacion en ciencia y tecnologia de alimentos": "https://archivo.fcal.uner.edu.ar/files/comunicacion/Plan_de_Carrera_Especializaci%c3%b3n_en_Ciencia_y_Tecnolog%c3%ada_de_Alimentos_Final.docx.pdf",
+  "especializacion en docencia universitaria": "http://www.fcedu.uner.edu.ar/carreras/especializacion-y-maestria-en-docencia-universitaria/",
+  "especializacion en docencia universitaria en ciencias economicas": "https://www.fcedu.uner.edu.ar/especializacion-en-docencia-universitaria-en-ciencias-economicas/",
+  "especializacion en gestion de pequenas y medianas empresas": "https://www.fcad.uner.edu.ar/academica/especializacion-en-la-gestion-de-las-pequenas-y-medianas-empresas-pymes/",
+  "especializacion en gestion del diseno y desarrollo de productos medicos": "https://posgrado.ingenieria.uner.edu.ar/productos-medicos/",
+  "especializacion en ingenieria clinica": "https://posgrado.ingenieria.uner.edu.ar/ingenieria-clinica/",
+  "especializacion en la gestion de las pequenas y medianas empresas": "https://www.fcad.uner.edu.ar/academica/especializacion-en-la-gestion-de-las-pequenas-y-medianas-empresas-pymes/",
+  "especializacion en politicas publicas de ninez, adolescencia y familia": "https://www.fts.uner.edu.ar/especializacion-en-politicas-publicas-de-ninez-adolescencia-y-familia-modalidad-distancia/",
+  "especializacion en sistemas embebidos": "https://posgrado.ingenieria.uner.edu.ar/sistemas-embebidos/",
+  "especializacion en supervision en trabajo social": "https://www.fts.uner.edu.ar/especializacion-en-supervision-en-trabajo-social/",
+  "especializacion en tributacion y procedimiento tributario": "https://www.fceco.uner.edu.ar/especializacion-en-tributacion-y-procedimiento-tributario/",
+  "maestria en docencia universitaria": "http://www.fcedu.uner.edu.ar/carreras/especializacion-y-maestria-en-docencia-universitaria/",
+  "maestria en educacion y desarrollo rural": "https://fca.uner.edu.ar/wp-content/uploads/2022/02/plan_de_estudios_maestria_Educacion_Desarrollo_Rural.pdf",
+  "maestria en ensenanza de la ingenieria": "https://posgrado.ingenieria.uner.edu.ar/ensenanza-en-ingenieria/",
+  "maestria en evaluacion de politicas publicas": "https://www.fts.uner.edu.ar/maestria-en-evaluacion-de-politicas-publicas/",
+  "maestria en metodologias de la investigacion": "https://www.fceco.uner.edu.ar/posgrado/maestria-metodologias-investigacion/",
+  "maestria en politica y gestion universitaria": "https://www.fceco.uner.edu.ar/politica-y-gestion-univesitaria/",
+  "maestria en salud mental": "https://www.fts.uner.edu.ar/maestria-en-salud-mental/",
+  "maestria en sistemas de informacion": "https://www.fcad.uner.edu.ar/academica/maestria-en-sistemas-de-informacion/",
+  "maestria en trabajo social": "https://www.fts.uner.edu.ar/maestria-en-trabajo-social/"
  },
  "unju": {
   "doctorado en ciencias economicas": "https://www.fce.unju.edu.ar/doctoradoeconomia",
@@ -239,10 +310,41 @@
   "maestria en estadistica aplicada a la investigacion y a la gestion": "https://www.fce.unju.edu.ar/index.php/node/966",
   "maestria en politicas publicas y desarrollo en contextos regionales": "https://www.fce.unju.edu.ar/node/937"
  },
+ "unl": {
+  "especializacion en auditoria medica": "https://www.unl.edu.ar/carreras/especializacion-en-auditoria-medica/?ua_id=",
+  "especializacion en buiatria": "https://www.unl.edu.ar/carreras/especializacion-en-buiatria/?ua_id=",
+  "especializacion en direccion y gestion de organizaciones publicas": "https://www.unl.edu.ar/carreras/especializacion-en-direccion-y-gestion-de-organizaciones-publicas/?ua_id=",
+  "especializacion en medicina del trabajo": "https://www.unl.edu.ar/carreras/especializacion-en-medicina-del-trabajo/?ua_id=",
+  "especializacion en medicina legal": "https://www.unl.edu.ar/carreras/especializacion-en-medicina-legal/?ua_id=",
+  "especializacion en sindicatura concursal": "https://www.unl.edu.ar/carreras/especializacion-en-sindicatura-concursal/?ua_id=",
+  "especializacion en vinculacion y gestion tecnologica": "https://www.unl.edu.ar/carreras/especializacion-en-vinculacion-y-gestion-tecnologica/?ua_id=",
+  "maestria en ciencias veterinarias": "https://www.unl.edu.ar/carreras/maestria-en-ciencias-veterinarias/?ua_id=",
+  "maestria en contabilidad y auditoria": "https://www.unl.edu.ar/carreras/maestria-en-contabilidad-y-auditoria/?ua_id=",
+  "maestria en didactica de las ciencias experimentales": "https://www.unl.edu.ar/carreras/maestria-en-didactica-de-las-ciencias-experimentales/?ua_id=",
+  "maestria en extension rural para el desarrollo": "https://www.unl.edu.ar/carreras/maestria-en-extension-agropecuaria/?ua_id=",
+  "maestria en politicas publicas de la educacion": "https://www.unl.edu.ar/carreras/maestria-en-politicas-publicas-para-la-educacion/",
+  "maestria en politicas publicas en educacion": "https://www.unl.edu.ar/carreras/maestria-en-politicas-publicas-para-la-educacion/?ua_id=",
+  "maestria en responsabilidad social organizacional": "https://www.unl.edu.ar/carreras/maestria-en-responsabilidad-social-organizacional/?ua_id=",
+  "maestria en teoria constitucional y derechos humanos": "https://www.fcjs.unl.edu.ar/mtc/plan-de-estudios/"
+ },
  "unlam": {
   "doctorado en ciencias juridicas": "https://www.unlam.edu.ar/wp-content/uploads/2024/08/Plan-de-estudio-Doctorado-en-Ciencias-Juridicas.pdf",
   "especializacion en docencia en educacion superior": "https://www.unlam.edu.ar/wp-content/uploads/2024/08/Plan-de-estudios-Especializacion-en-Docencia-de-la-Educacion-Superior.pdf",
   "maestria en desarrollos informaticos de aplicacion espacial": "https://www.unlam.edu.ar/wp-content/uploads/2026/10/Plan-de-Estudios-2025-Maestria-en-Desarrollos-Informaticos-de-Aplicacion-Espacial.pdf"
+ },
+ "unlp": {
+  "especializacion en derecho constitucional": "https://www.jursoc.unlp.edu.ar/index.php/posgrado/item/4430-especializacion-derecho-constitucional.html",
+  "especializacion en derecho empresario": "https://www.jursoc.unlp.edu.ar/index.php/posgrado/item/4429-especializacion-derecho-empresario.html",
+  "especializacion en documentacion y registracion inmobiliaria": "https://www.jursoc.unlp.edu.ar/index.php/posgrado/item/4426-especializacion-documentacion-y-registracion-inmobiliaria.html",
+  "especializacion en extension universitaria": "https://unlp.edu.ar/extension/especializacion-en-extension-universitaria-118948",
+  "especializacion en geociencias de exploracion y desarrollo de hidrocarburos": "https://www.fcnym.unlp.edu.ar/especializacion",
+  "especializacion en gestion de informacion cientifica y tecnologica": "https://www.fahce.unlp.edu.ar/facultad/secretarias-y-prosecretarias/posgrado/especializacion/especializacion-en-gestion-de-informacion-cientifica-y-tecnologica/plan-de-estudios",
+  "especializacion en higiene y seguridad laboral en la industria de la construccion": "https://www.fau.unlp.edu.ar/contenidos/graduados-as/carreras-de-posgrado/especializacion-en-higiene-y-seguridad-laboral-en-la-industria-de-la-construccion-hyslic",
+  "maestria en conservacion, restauracion e intervencion del patrimonio arquitectonico y urbano": "https://www.fau.unlp.edu.ar/contenidos/graduados-as/carreras-de-posgrado/maestria-en-conservacion-y-restauracion-del-patrimonio-arquitectonico-y-urbano-crip",
+  "maestria en conservacion, restauracion, intervencion del patrimonio": "https://www.fau.unlp.edu.ar/contenidos/graduados-as/carreras-de-posgrado/maestria-en-conservacion-y-restauracion-del-patrimonio-arquitectonico-y-urbano-crip",
+  "maestria en educacion en ciencias exactas y naturales": "https://www.fahce.unlp.edu.ar/facultad/secretarias-y-prosecretarias/posgrado/maestria/maestria-en-educacion-en-ciencias-exactas-y-naturales-a-distancia/plan-de-estudios",
+  "maestria en proyecto arquitectonico y urbano": "https://www.fau.unlp.edu.ar/contenidos/graduados-as/carreras-de-posgrado/maestria-en-proyecto-arquitectonico-y-urbano-pau",
+  "maestria en sociologia juridica": "https://www.jursoc.unlp.edu.ar/index.php/posgrado/item/4434-maestria-sociologia-juridica-a-distancia.html"
  },
  "unlpam": {
   "especializacion en contabilidad y auditoria": "http://WWW.eco.unlpam.edu.ar/wp-content/uploads/2023/06/Resolucion-ECyA.pdf",
@@ -254,6 +356,14 @@
   "especializacion en educacion y politicas publicas para la primera infancia": "http://www.planesdeestudio.unlu.edu.ar/sites/www.planesdeestudio.unlu.edu.ar/files/site/70-SCAN/RES%201641-21%20ESP%20EN%20EDUCACI%C3%93N%20Y%20POL%C3%8DTICAS%20P%C3%9ABLICAS%20PARA%20LA%20PRIMERA%20INFANCIA.pdf",
   "especializacion en gestion de la tecnologia y la innovacion": "https://www.planesdeestudio.unlu.edu.ar/sites/www.planesdeestudio.unlu.edu.ar/files/site/02-SCAN/RM%201920-23%20ESPECIALISTA%20EN%20GESTI%C3%93N%20DE%20LA%20TECNOLOG%C3%8DA%20Y%20LA%20INNOVACI%C3%93N.pdf",
   "maestria en estudios sobre construccion de ciudadania": "http://www.planesdeestudio.unlu.edu.ar/sites/www.planesdeestudio.unlu.edu.ar/files/site/74-SCAN/RM%20N°3413-22%20-%20MAGÍSTER%20EN%20ESTUDIOS%20SOBRE%20CONSTRUCCIÓN%20DE%20CIUDADANÍA.pdf"
+ },
+ "unmdp": {
+  "especializacion en gestion de la tecnologia y la innovacion": "http://www.dii.fi.mdp.edu.ar/index.php/quienes-somos/posgrados/10-especializacion-en-gestion-de-la-tecnologia-y-la-innovacion",
+  "especializacion en psicologia educacional": "https://psicologia.mdp.edu.ar/wp-content/uploads/2023/07/POS-OCS-533-18-especializacion-psicologia-educacional-20230704.pdf",
+  "especializacion en psicoterapia cognitiva": "https://psicologia.mdp.edu.ar/wp-content/uploads/2021/09/OCS-1076-14-especializacion-psicoterapia-cognitiva.pdf",
+  "especializacion en terapia familiar y de pareja": "https://psicologia.mdp.edu.ar/wp-content/uploads/2021/09/OCS-1145-19-especializacion-teapia-familiar-pareja.pdf",
+  "maestria en agroeconomia": "https://fca.mdp.edu.ar/carreras/maestria-en-agroeconomia/",
+  "maestria en gestion de la empresa agropecuaria y agroindustrial": "https://fca.mdp.edu.ar/carreras/maestria-en-gestion-de-la-empresa-agropecuaria-y-agroindustrial-abierta-la-incripcion"
  },
  "unne": {
   "doctorado en ciencias economicas": "https://www.unne.edu.ar/wp-content/uploads/Res-1971-19-ME.pdf",
@@ -290,15 +400,58 @@
  "unpaz": {
   "maestria en estudios y tecnologias de gobierno en salud": "https://unpaz.edu.ar/sites/default/files/Reso%20CS%2057-2025.pdf"
  },
+ "unr": {
+  "especializacion en gestion de la innovacion y la vinculacion tecnologica": "https://drive.google.com/uc?export=download&id=1hkSapOm2ccj9mdYfKYUF7QHV2cg-dCfb",
+  "especializacion en politica y gestion de las infraestructuras": "https://drive.google.com/uc?export=download&id=1QYKxTwaeUtCzsblnLMJ56wx79cOArEUu",
+  "maestria en educacion, imagen y lenguajes contemporaneos": "https://drive.google.com/uc?export=download&id=1zgdwxNKcGrv37pxlXjau8TzEOQrr9fzL",
+  "maestria en humanidades aumentadas": "https://drive.google.com/uc?export=download&id=16bW83t9AkeBnLMD_WbdQAxT6NRrC51WO",
+  "maestria en sistemas ambientales humanos": "https://unr.edu.ar/maestria-en-sistemas-ambientales-humanos-2/"
+ },
  "unrc": {
-  "especializacion en didactica de la matematica": "http://www.exa.unrc.edu.ar/wp-content/uploads/2025/06/RESOL-2025-521-APN-SEMCH.pdf"
+  "doctorado en desarrollo territorial": "https://www.eco.unrc.edu.ar/doctorado-en-desarrollo-territorial/",
+  "especializacion docencia en inclusion educativa y discapacidad": "https://www.hum.unrc.edu.ar/posgrado/carreras/especializacion-docente-en-inclusion-educativa-y-discapacidad/",
+  "especializacion en didactica de la matematica": "http://www.exa.unrc.edu.ar/wp-content/uploads/2025/06/RESOL-2025-521-APN-SEMCH.pdf",
+  "especializacion en direccion estrategica de recursos humanos": "https://www.eco.unrc.edu.ar/especializacion-en-direccion-estrategica-de-recursos-humanos/",
+  "especializacion en direccion estrategica en recursos humanos": "https://www.eco.unrc.edu.ar/especializacion-en-direccion-estrategica-de-recursos-humanos/",
+  "especializacion en docencia de la educacion superior": "https://www.hum.unrc.edu.ar/posgrado/carreras/especializacion-en-doc-en-educacion-superior/",
+  "especializacion en docencia en educacion superior": "https://www.hum.unrc.edu.ar/posgrado/carreras/especializacion-en-doc-en-educacion-superior/",
+  "especializacion en gestion de pequenas y medianas empresas": "https://www.eco.unrc.edu.ar/especializacion-en-gestion-de-pequenas-y-medianas-empresas/",
+  "especializacion en la gestion de las pequenas y medianas empresas": "https://www.eco.unrc.edu.ar/especializacion-en-gestion-de-pequenas-y-medianas-empresas/",
+  "especializacion en salud y produccion porcina": "https://www.ayv.unrc.edu.ar/wp-content/uploads/2023/06/Plan-de-estudio-Especializacion-en-Salud-y-Produccion-Porcina.pdf",
+  "especializacion en tributacion": "https://www.eco.unrc.edu.ar/especializacion-en-tributacion/",
+  "maestria en anatomia y fisiologia animal": "https://drive.google.com/uc?export=download&id=1AuUrWzc3nUCJVxuOtLDXs9SbyhanHWJT",
+  "maestria en biotecnologia": "https://www.exa.unrc.edu.ar/wp-content/uploads/2025/10/Informacion-Maestria-Biotecnologia.pdf",
+  "maestria en desarrollo y gestion territorial": "https://www.eco.unrc.edu.ar/maestria-en-desarrollo-y-gestion-territorial/",
+  "maestria en salud y produccion porcina": "https://www.ayv.unrc.edu.ar/wp-content/uploads/2023/04/Plan-de-estudio-Maestria-en-Salud-y-Produccion-Porcina.pdf"
+ },
+ "unrn": {
+  "doctorado en estudios contemporaneos en educacion": "https://www.unrn.edu.ar/carreras/Doctorado-en-Estudios-Contemporaneos-en-Educacion-95",
+  "especializacion en management tecnologico": "https://www.unrn.edu.ar/carreras/Especializacion-en-Management-Tecnologico-68"
+ },
+ "uns": {
+  "doctorado en ciencias de la salud": "https://cienciasdelasalud.uns.edu.ar/doctorado-de-ciencias-de-la-salud/",
+  "especializacion en ciencia de datos": "https://cs.uns.edu.ar/ecd/",
+  "especializacion en economia y gestion de los servicios de salud": "http://www.economia.uns.edu.ar/download/csu-920-2022-plan-de-estudios-2023/?wpdmdl=7290",
+  "especializacion en tecnologias de informacion para gobierno digital": "https://cs.uns.edu.ar/egd/",
+  "maestria en contabilidad y auditoria": "https://www.cienciasdelaadministracion.uns.edu.ar/wp-content/uploads/2023/06/MCyA-informaci%C3%B3n-de-la-carrera.pdf",
+  "maestria en economia": "http://www.economia.uns.edu.ar/download/plan-maestria-en-economia-2019/?wpdmdl=6139",
+  "maestria en gestion y tecnologia de ciudades inteligentes": "https://cs.uns.edu.ar/~devcs/carreras-de-posgrado/maestria-ciudades-inteligentes",
+  "maestria en politicas y estrategias": "http://www.economia.uns.edu.ar/download/csu-971-2022-maestria-en-politicas-y-estrategias-to/?wpdmdl=7534",
+  "maestria en sociologia": "http://www.economia.uns.edu.ar/download/plan-maestria-en-sociologia/?wpdmdl=5079"
  },
  "unse": {
+  "doctorado en ciencias agronomicas": "http://faya.unse.edu.ar/index.php/posgrado/doctorado-en-ciencias-agronomicas/",
+  "especializacion en docencia universitaria": "https://www.eie.unse.edu.ar/cmseie/index.php/especializacion-en-docencia-universitaria/",
   "especializacion en ensenanza en ciencias exactas": "http://fce.unse.edu.ar/sites/default/files/RSPU%20742-23%20ESP%20EN%20ENSE%C3%91ANZA%20EN%20CIENCIAS%20EXACTAS_0.pdf",
-  "especializacion en higiene y seguridad en el trabajo": "http://fce.unse.edu.ar/sites/default/files/DI%2072-25%20ESPECIALISTA%20EN%20HIGIENE%20Y%20SEGURIDAD%20EN%20EL%20TRABAJO.pdf"
+  "especializacion en higiene y seguridad en el trabajo": "http://fce.unse.edu.ar/sites/default/files/DI%2072-25%20ESPECIALISTA%20EN%20HIGIENE%20Y%20SEGURIDAD%20EN%20EL%20TRABAJO.pdf",
+  "maestria en riego y uso agropecuario del agua": "http://faya.unse.edu.ar/index.php/posgrado/maestria-en-riego-y-uso-agropecuario-del-agua/"
  },
  "unsj": {
-  "especializacion en tuneles y obras civiles subterraneas": "https://eicam.unsj.edu.ar/wp-content/uploads/2021/03/RES-389-20.pdf"
+  "especializacion en comunicacion politica": "https://www.facso.unsj.edu.ar/panel_facso/archivos/noticias/4b3e1dbe-b8cb-11f0-a7fa-7211781cd3d1.pdf",
+  "especializacion en gestion y vinculacion tecnologica": "https://www.fi.unsj.edu.ar/posgrado/carrera/36",
+  "especializacion en ingenieria de caminos de montana": "https://www.fi.unsj.edu.ar/posgrado/carrera/14",
+  "especializacion en tuneles y obras civiles subterraneas": "https://eicam.unsj.edu.ar/wp-content/uploads/2021/03/RES-389-20.pdf",
+  "maestria en ingenieria de estructuras sismorresistentes": "https://www.fi.unsj.edu.ar/posgrado/carrera/19"
  },
  "unsl": {
   "especializacion en abordajes de problematicas sociales desde la perpectiva de genero y diversidad": "https://iyp.fcejs.unsl.edu.ar/docs/especializacion/APS/Ord.%20CD%2004-19%20-%20Creacion%20Especializacion%20en%20Abordajes%20de%20problematicas%20sociales%20desde%20la%20perspectiva%20de%20genero%20y%20diversidad.pdf",
@@ -322,13 +475,16 @@
   "especializacion en administracion y politicas publicas": "https://face.unt.edu.ar/web/posgrados/wp-content/uploads/sites/3/2021/11/RES-1821-21-ESPECIALISTA-EN-ADMINISTRACION-Y-POLITICAS-PUBLICAS.pdf",
   "especializacion en auditoria y contabilidad": "https://face.unt.edu.ar/web/posgrados/wp-content/uploads/sites/3/2020/08/RES-4243-19-ME-ESP.-EN-AUDITORIA-Y-CONTABILIDAD.pdf",
   "especializacion en comercio internacional": "https://face.unt.edu.ar/web/posgrados/wp-content/uploads/sites/3/2020/08/RES-3976-19-ESPECIALISTA-EN-COMERCIO-INTERNACIONAL_compressed.pdf",
+  "especializacion en costos y gestion empresarial": "https://face.unt.edu.ar/web/posgrados/posgrados/especializacion-en-costos-y-gestion-empresarial/",
   "especializacion en culturas del noroeste argentino": "https://filo.unt.edu.ar/wp-content/uploads/2023/06/especializacion-culturas_resolucion-validez.pdf",
   "especializacion en direccion de recursos humanos": "https://face.unt.edu.ar/web/posgrados/wp-content/uploads/sites/3/2021/11/RES-351-21-ESPECIALISTA-EN-DIRECCION-DE-RECURSOS-HUMANOS.pdf",
   "especializacion en estudios de mujeres y de generos": "https://filo.unt.edu.ar/wp-content/uploads/2023/06/especializacion-mujeres_resol_validez.pdf",
+  "especializacion en finanzas": "https://face.unt.edu.ar/web/posgrados/especializacion-en-finanzas/",
   "especializacion en integracion de tecnologias informaticas": "https://www.facet.unt.edu.ar/posgrado/wp-content/uploads/sites/54/2023/12/Resolucion-Ministerial-SPU-265-23-ESPECIALISTA-EN-INTEGRACION-DE-TECNOLOGIAS-INFORMATICAS.pdf",
   "maestria en administracion": "https://face.unt.edu.ar/web/posgrados/wp-content/uploads/sites/3/2021/11/RES-378-21-ME-MAGISTER-EN-ADMINISTRACION.pdf",
   "maestria en economia. area: politicas economicas y sociales": "https://face.unt.edu.ar/web/posgrados/wp-content/uploads/sites/3/2021/11/RES-3177-21-ME-MAGISTER-EN-ECONOMIA.-AREA_-POLITICAS-ECONOMICAS-Y-SOCIALES.pdf",
   "maestria en gestion de la tecnologia y la innovacion": "https://www.facet.unt.edu.ar/posgrado/wp-content/uploads/sites/54/2023/04/RES-2186-21-MAG-EN-GESTION-DE-LA-TECNOLOGIA-Y-LA-INNOVACION.pdf",
-  "maestria en matematica": "https://www.facet.unt.edu.ar/posgrado/wp-content/uploads/sites/54/2023/12/Resolucion-Ministerial-63-23-MAG-EN-MATEMATICA.pdf"
+  "maestria en matematica": "https://www.facet.unt.edu.ar/posgrado/wp-content/uploads/sites/54/2023/12/Resolucion-Ministerial-63-23-MAG-EN-MATEMATICA.pdf",
+  "maestria en produccion animal": "https://faz.unt.edu.ar/_carrera/maestria-en-produccion-animal/"
  }
 }

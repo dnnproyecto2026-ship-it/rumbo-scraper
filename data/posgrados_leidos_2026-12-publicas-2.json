@@ -1,0 +1,2737 @@
+[
+ {
+  "posgrado_id": "4ebe1e4f-c44c-4b4e-b979-3b9c5f5ed769",
+  "programa": "Maestría en Agroeconomía",
+  "url": "https://fca.mdp.edu.ar/carreras/maestria-en-agroeconomia",
+  "fuente": "https://fca.mdp.edu.ar/carreras/maestria-en-agroeconomia/",
+  "materias": [
+   "Macroeconomía",
+   "Teoría de la Firma",
+   "Sociología Rural",
+   "Estadística aplicada al sector agropecuario",
+   "Metodología de la Investigación en Ciencias Sociales",
+   "Taller de tesis"
+  ]
+ },
+ {
+  "posgrado_id": "4c938ada-a570-4777-844e-372d25a33e98",
+  "programa": "Especialización en Gestión de la Tecnología y la Innovación",
+  "url": "http://www.dii.fi.mdp.edu.ar/index.php/quienes-somos/posgrados/10-especializacion-en-gestion-de-la-tecnologia-y-la-innovacion",
+  "fuente": "http://www.dii.fi.mdp.edu.ar/index.php/quienes-somos/posgrados/10-especializacion-en-gestion-de-la-tecnologia-y-la-innovacion",
+  "materias": [
+   "Introducción: dinámica de la innovación",
+   "Economía de la Innovación y del conocimiento",
+   "Estrategias y entorno de la innovación",
+   "Gestion de la innovacion y la tecnologia",
+   "Marketing de las organizaciones industriales y tecnológicas",
+   "Política científica, tecnológica e industrial",
+   "Desarrollo local y regional. Teoría, políticas y estrategias",
+   "Competitividad industrial",
+   "Desarrollo emprendedor y la creacion de empresas de base tecnologica",
+   "Organizaciones innovadoras orientadas al conocimiento",
+   "Gestion estrategica del conocimiento. Diseño e implantación de sistemas",
+   "Taller de Trabajo Final Integrador"
+  ]
+ },
+ {
+  "posgrado_id": "6be2af5b-06db-41c1-89d4-af3268e1a8e5",
+  "programa": "Especialización en Psicología Educacional",
+  "url": "https://psicologia.mdp.edu.ar/especializacion-en-psicologia-educacional",
+  "fuente": "https://psicologia.mdp.edu.ar/wp-content/uploads/2023/07/POS-OCS-533-18-especializacion-psicologia-educacional-20230704.pdf",
+  "materias": [
+   "Análisis de las normativas, contexto y aplicación",
+   "Comunidad Educativa",
+   "Actualizaciones en Psicología del Desarrollo",
+   "Metodología de la Investigación Educativa I",
+   "Estrategias de Intervención Psicoeducativa",
+   "Deontología de la Intervención Psicoeducativa",
+   "Actualizaciones en Procesos de enseñanza aprendizaje",
+   "Metodología de la Investigación Educativa II",
+   "Enfoques educativos para la diversidad, la inclusión y la cohesión social",
+   "Instituciones Educativas en crisis. Intervenciones",
+   "Evaluación de procesos y de resultados en las Instituciones Educativas",
+   "Taller sobre problemáticas específicas de los Equipos de Orientación Escolar",
+   "Taller de Elaboración del Trabajo Final"
+  ]
+ },
+ {
+  "posgrado_id": "bed4d17b-922d-4a27-8018-16f8d1d37a4e",
+  "programa": "Maestría en Gestión de la Empresa Agropecuaria y Agroindustrial",
+  "url": "https://fca.mdp.edu.ar/carreras/maestria-en-gestion-de-la-empresa-agropecuaria-y-agroindustrial-abierta-la-incripcion",
+  "fuente": "https://fca.mdp.edu.ar/carreras/maestria-en-gestion-de-la-empresa-agropecuaria-y-agroindustrial-abierta-la-incripcion",
+  "materias": [
+   "Entorno económico de la empresa agroalimentaria",
+   "Economía de la Empresa",
+   "Sistemas de producción agropecuaria y agroindustrial",
+   "Introducción a la Gestión de la empresa agropecuaria, agroalimentaria y agroindustrial",
+   "Taller de trabajo final: problemática y metodología",
+   "Seminarios – Taller 1: Experiencias de gestión empresarial",
+   "Seminarios – Taller 2: Experiencias de gestión empresarial"
+  ]
+ },
+ {
+  "posgrado_id": "34d1260c-90e6-447f-b316-138a1657ef70",
+  "programa": "Especialización en Psicoterapia Cognitiva",
+  "url": "https://psicologia.mdp.edu.ar/investigacion-posgrado-rrii/posgrado/carreras-de-posgrado/especializacion-en-psicoterapia-cognitiva",
+  "fuente": "https://psicologia.mdp.edu.ar/wp-content/uploads/2021/09/OCS-1076-14-especializacion-psicoterapia-cognitiva.pdf",
+  "materias": [
+   "El campo de la Psicoterapia Cognitiva",
+   "Habilidades terapéuticas I: La entrevista en el ámbito clínico",
+   "Psicopatología cognitiva: Modalidades disfuncionales de la organización personal y familiar",
+   "Habilidades terapéuticas II: Diseño de Tratamiento",
+   "Programas de tratamiento para individuos y grupos",
+   "Programas de tratamientos vinculares y familiares",
+   "Programas de tratamiento: Aplicaciones en contextos clínicos institucionales",
+   "Habilidades terapéuticas III: Evaluación de Procesos y Resultados",
+   "Seminario de metodología de la Investigación"
+  ]
+ },
+ {
+  "posgrado_id": "3d050c30-338a-4587-a245-275152821ffc",
+  "programa": "Especialización en Terapia Familiar y de Pareja",
+  "url": "https://psicologia.mdp.edu.ar/investigacion-posgrado-rrii/posgrado/carreras-de-posgrado/especializacion-en-terapia-familiar-y-de-pareja",
+  "fuente": "https://psicologia.mdp.edu.ar/wp-content/uploads/2021/09/OCS-1145-19-especializacion-teapia-familiar-pareja.pdf",
+  "materias": [
+   "Aspectos Sociológicos de la pareja y la Familia",
+   "Conceptos y metodologías de la Terapia de Familias y Parejas",
+   "Modelos y Métodos de Evaluación Diagnóstica",
+   "Habilidades Terapéuticas Básicas",
+   "Las Etapas del Proceso Terapéutico",
+   "Terapia Multisistémica",
+   "Terapia Familiar de las Adicciones",
+   "Terapia de la crisis conyugal, divorcio y post divorcio",
+   "Terapia y Orientación de Familias en Tercera Edad",
+   "Entrenamiento Clínico Intensivo en Terapia de Familia y de Pareja",
+   "Taller de diseño y confección de Informe Final"
+  ]
+ },
+ {
+  "posgrado_id": "39ee84ee-a0bc-4a5e-953d-230677da43fd",
+  "programa": "Especialización en Biología de la Conservación",
+  "url": "https://fcf.unam.edu.ar/carreras/especializacion-en-biologia-de-la-conservacion/",
+  "fuente": "https://fcf.unam.edu.ar/carreras/especializacion-en-biologia-de-la-conservacion/",
+  "materias": [
+   "Introducción a la Biología de la Conservación",
+   "Medicina de la Conservación",
+   "Manejo y Conservación de Especies Amenazadas",
+   "Etnoecología",
+   "Métodos de estudio en ecología y comportamiento animal",
+   "Conservación de Procesos y Servicios Ecosistémicos",
+   "Genética de la Conservación",
+   "Ecología Urbana",
+   "Ecología de Paisajes",
+   "Seminario Taller de Trabajo Final"
+  ]
+ },
+ {
+  "posgrado_id": "63953a39-e4ff-48f3-b910-46d6ca210bf5",
+  "programa": "Especialización en Desarrollo Territorial Rural",
+  "url": "https://fcf.unam.edu.ar/carreras/especializacion-en-desarrollo-territorial-rural/",
+  "fuente": "https://fcf.unam.edu.ar/carreras/especializacion-en-desarrollo-territorial-rural/",
+  "materias": [
+   "Economía Política",
+   "Organización y Cooperación Agrícola",
+   "Sociología Rural",
+   "Comunicación para el Desarrollo",
+   "Modelos Históricos del Desarrollo Agrario Misionero",
+   "Agricultura, Ambiente y Sociedad",
+   "Tecnología y Desarrollo",
+   "Formulación de Proyectos de Desarrollo",
+   "Taller de Trabajo Integrador de Especialización"
+  ]
+ },
+ {
+  "posgrado_id": "69411fa5-645d-4851-8061-4d4224bbe3b3",
+  "programa": "Maestría en Ciencias de los Materiales Fibrosos",
+  "url": "https://www.fcf.unam.edu.ar/carreras/maestriamamfi/",
+  "fuente": "https://www.fcf.unam.edu.ar/carreras/maestriamamfi/",
+  "materias": [
+   "Materiales fibrosos: estructura y propiedades físicas",
+   "Taller de redacción de Tesis y artículos científicos y técnicos",
+   "Metodología de la investigación",
+   "Química de los materiales fibrosos"
+  ]
+ },
+ {
+  "posgrado_id": "da6f3352-da0b-4957-9de7-6a4029b82cf5",
+  "programa": "Especialización en Higiene y Seguridad en el Trabajo",
+  "url": "https://www.fio.unam.edu.ar/index.php?option=com_content&amp;view=article&amp;id=109:carrera-especializacion-higiene-seguridad-trabajo&amp;Itemid=575&amp;catid=87",
+  "fuente": "https://www.fio.unam.edu.ar/index.php?option=com_content&amp;view=article&amp;id=109:carrera-especializacion-higiene-seguridad-trabajo&amp;Itemid=575&amp;catid=87",
+  "materias": [
+   "Introducción a la Higiene y Seguridad en el Trabajo",
+   "Medicina del Trabajo",
+   "Higiene y Seguridad Integradas a la Gestión Ambiental",
+   "Legislación Vigente",
+   "Agresores Químicos",
+   "Agresor Físico, Carga Térmica",
+   "Agresor Físico, Ruido",
+   "Agresores Físicos, Electricidad e Iluminación",
+   "Agresores Físicos, Incendio y Explosión",
+   "Agresor Físico, Radiaciones",
+   "Agresor Físico – Químico, Soldadura",
+   "Seguridad en la Construcción",
+   "Seguridad en los Trabajos Rurales"
+  ]
+ },
+ {
+  "posgrado_id": "79cac94a-d65c-4932-a1b9-12b58eaaed66",
+  "programa": "Maestría en Riego y Uso Agropecuario del Agua",
+  "url": "http://faya.unse.edu.ar/index.php/posgrado/maestria-en-riego-y-uso-agropecuario-del-agua/",
+  "fuente": "http://faya.unse.edu.ar/index.php/posgrado/maestria-en-riego-y-uso-agropecuario-del-agua/",
+  "materias": [
+   "Metodología de las Ciencias",
+   "Bioestadística y Diseño Experimental",
+   "Relación Agua-Suelo-Planta-Atmósfera",
+   "Hidráulica Aplicada al Uso Agropecuario del Agua",
+   "Diseño, Operación y Evaluación de Riegos Presurizados",
+   "Diseño, Operación y Evaluación de Riego por Superficie",
+   "Disponibilidad y Manejo del Recurso Hídrico para Uso Agropecuario",
+   "Desarrollo Rural y Planeamiento Hídrico"
+  ]
+ },
+ {
+  "posgrado_id": "b6b3e069-9b7b-4427-973a-c32969dd78e8",
+  "programa": "Especialización en Docencia Universitaria",
+  "url": "https://www.eie.unse.edu.ar/cmseie/index.php/especializacion-en-docencia-universitaria/",
+  "fuente": "https://www.eie.unse.edu.ar/cmseie/index.php/especializacion-en-docencia-universitaria/",
+  "materias": [
+   "Introducción a la Docencia Universitaria",
+   "Origen y desarrollo de la universidad",
+   "Políticas y gestión universitarias",
+   "Problemática del conocimiento en la universidad",
+   "El curriculum: escenarios y discursos en la formación universitaria",
+   "Enseñanza, aprendizaje y evaluación en la universidad",
+   "Programación didáctica en el aula universitaria",
+   "Formación universitaria mediada por las tecnologías",
+   "La dimensión grupal en la formación universitaria",
+   "Problemática actual de los campos y prácticas profesionales"
+  ]
+ },
+ {
+  "posgrado_id": "7ad335be-acb7-478b-a56c-e91d900815d4",
+  "programa": "Doctorado en Ciencias Agronómicas",
+  "url": "http://faya.unse.edu.ar/index.php/posgrado/doctorado-en-ciencias-agronomicas/",
+  "fuente": "http://faya.unse.edu.ar/index.php/posgrado/doctorado-en-ciencias-agronomicas/",
+  "materias": [
+   "Perfil del hombre del siglo XXI. Lenguaje, tecnología y poder",
+   "La investigación científica y las estrategias para la producción de la tesis doctoral",
+   "Las agrobiotecnologías: sus implicancias económicas, éticas y sociales",
+   "Historia argentina, siglo XIX y XX. Lectura y análisis de textos políticos"
+  ]
+ },
+ {
+  "posgrado_id": "4ab301ce-6f4c-4db1-893e-4f73f826d1ab",
+  "programa": "Doctorado en Estudios Contemporáneos en Educación",
+  "url": "https://www.unrn.edu.ar/carreras/Doctorado-en-Estudios-Contemporaneos-en-Educacion-95",
+  "fuente": "https://www.unrn.edu.ar/carreras/Doctorado-en-Estudios-Contemporaneos-en-Educacion-95",
+  "materias": [
+   "Políticas y Sistemas educativos en América Latina",
+   "Teorías de la Educación",
+   "Perspectivas Contemporáneas en Curriculum y Didáctica",
+   "Perspectivas Contemporáneas en Estudios sobre los Aprendizajes",
+   "Metodología de la Investigación Educativa",
+   "Producción Científica y Tecnológica en Argentina y América Latina",
+   "Taller de Tesis I",
+   "Taller de Tesis II",
+   "Taller de Tesis III"
+  ]
+ },
+ {
+  "posgrado_id": "e6c093f4-0e7d-4b70-8cc8-dd6f23f536d0",
+  "programa": "Especialización en Management Tecnológico",
+  "url": "https://www.unrn.edu.ar/carreras/Especializacion-en-Management-Tecnologico-68",
+  "fuente": "https://www.unrn.edu.ar/carreras/Especializacion-en-Management-Tecnologico-68",
+  "materias": [
+   "Management estratégico",
+   "Dirección y gestión de las organizaciones",
+   "Economía de la innovación y el cambio tecnológico",
+   "Formulación y evaluación de proyectos tecnológicos",
+   "Seminario de metodología para el trabajo final integrador",
+   "Gestión de las tecnologías de la información",
+   "Gestión de I&D y la transferencia de tecnología",
+   "Taller de apoyo a la escritura del trabajo final integrador"
+  ]
+ },
+ {
+  "posgrado_id": "00889e7a-7d07-40ae-957f-e4b2dd1ced85",
+  "programa": "Maestría en Producción Animal",
+  "url": "https://www.faz.unt.edu.ar/_carrera/maestria-en-produccion-animal/",
+  "fuente": "https://faz.unt.edu.ar/_carrera/maestria-en-produccion-animal/",
+  "materias": [
+   "Bioestadística y Diseño Experimental",
+   "Planeamiento y Análisis de Experimentos en Producción Animal",
+   "Epistemología y Metodología de la Investigación",
+   "Crecimiento y Desarrollo Animal",
+   "Comportamiento y Bienestar Animal",
+   "Bases para el Diseño y Evaluación de Sistemas Productivos"
+  ]
+ },
+ {
+  "posgrado_id": "dc1ddf2c-a9af-47c6-9b96-0a569216d421",
+  "programa": "Especialización en Costos y Gestión Empresarial",
+  "url": "https://face.unt.edu.ar/web/posgrados/posgrados/especializacion-en-costos-y-gestion-empresarial/",
+  "fuente": "https://face.unt.edu.ar/web/posgrados/posgrados/especializacion-en-costos-y-gestion-empresarial/",
+  "materias": [
+   "La teoría general del costo",
+   "Análisis marginal",
+   "Visión crítica de las tendencias actuales",
+   "Métodos cuantitativos de gestión",
+   "Gestión presupuestaria",
+   "Costos de la función comercial",
+   "Gestión de empresas del sector primario",
+   "Gestión de empresas industriales",
+   "Gestión de empresas de servicios",
+   "Gestión de administraciones gubernamentales"
+  ]
+ },
+ {
+  "posgrado_id": "dc4a50c1-4a97-4523-8053-cd1b9d7bc20f",
+  "programa": "Especialización en Finanzas",
+  "url": "https://face.unt.edu.ar/web/posgrados/especializacion-en-finanzas/",
+  "fuente": "https://face.unt.edu.ar/web/posgrados/especializacion-en-finanzas/",
+  "materias": [
+   "Finanzas Corporativas",
+   "Econometría Financiera",
+   "Mercados Financieros",
+   "Diagnóstico Financiero",
+   "Seminario de Banca y Seguros",
+   "Títulos Renta Variable y Fija",
+   "Planificación Financiera",
+   "Taller de Modelos Financieros con Excel",
+   "Mercado de Derivados",
+   "Administración Financiera de Corto Plazo",
+   "Administración de Carteras",
+   "Aspectos Legales en Finanzas"
+  ]
+ },
+ {
+  "posgrado_id": "004a7a25-50f3-4bc5-a334-f127eee40fcb",
+  "programa": "Especialización en Química Ambiental",
+  "url": "https://w3w.fcq.unc.edu.ar/especializacion-en-quimica-ambiental",
+  "fuente": "https://w3w.fcq.unc.edu.ar/especializacion-en-quimica-ambiental/",
+  "materias": [
+   "Sistemas ambientales naturales",
+   "Contaminación y mitigación",
+   "Desarrollo sostenible",
+   "Legislación y evaluación del impacto ambiental",
+   "Actividades Prácticas Generales"
+  ]
+ },
+ {
+  "posgrado_id": "06b115b2-2a45-4ac8-b9bf-219931d66a6a",
+  "programa": "Especialización en Esterilización",
+  "url": "https://w3w.fcq.unc.edu.ar/especializacion-en-esterilizacion",
+  "fuente": "https://w3w.fcq.unc.edu.ar/especializacion-en-esterilizacion/",
+  "materias": [
+   "Metodología de la Investigación",
+   "Microbiología General y Farmacéutica",
+   "Tecnología de la Esterilización",
+   "Fisicoquímica de la Esterilización",
+   "Organización, Administración y Recursos Humanos de Servicios y Centrales de Esterilización",
+   "Esterilización I",
+   "Seguridad Operativa, Bioseguridad y Control Institucional de las Infecciones",
+   "Materiales y Dispositivos Biomédicos",
+   "Esterilización II",
+   "Esterilización Industrial",
+   "Prácticas en Servicios y Centrales de Esterilización"
+  ]
+ },
+ {
+  "posgrado_id": "ff75c37d-8a79-4c84-8f31-d03a6b1d2872",
+  "programa": "Especialización en Farmacia Comunitaria",
+  "url": "https://w3w.fcq.unc.edu.ar/especializacion-en-farmacia-comunitaria",
+  "fuente": "https://w3w.fcq.unc.edu.ar/especializacion-en-farmacia-comunitaria/",
+  "materias": [
+   "Rol del Farmacéutico en el Sistema Sanitario Argentino",
+   "Productos y Servicios en la Farmacia Comunitaria I",
+   "Productos y Servicios en la Farmacia Comunitaria II",
+   "Introducción a la Gestión de la Farmacia Comunitaria y Economía de la Salud",
+   "Aspectos organizacionales de la Farmacia Comunitaria",
+   "Farmacología y Farmacoterapia I",
+   "Farmacología y Farmacoterapia II",
+   "Trayecto sobre atención farmacéutica: el paciente como centro de la gestión de la farmacoterapia – (parte I)",
+   "Tendencias Tecnológicas en el diseño de Medicamentos",
+   "Biodisponibilidad y Bioequivalencia entre Medicamentos",
+   "Productos y Servicios en la Farmacia Comunitaria III",
+   "Farmacovigilancia",
+   "Investigación Aplicada a la farmacia asistencial",
+   "Deontología y Bioética",
+   "Farmacología y Farmacoterapia III",
+   "Trayecto en Gestión de la Farmacia Comunitaria",
+   "Trayecto sobre Atención farmacéutica: el paciente como centro de la gestión de la farmacoterapia",
+   "Trayecto de Elaboración Magistral y Oficinal de Medicamentos"
+  ]
+ },
+ {
+  "posgrado_id": "322ed152-9986-43c1-8f4e-b5c5f9ac79bc",
+  "programa": "Especialización en Comunicación Pública de la Ciencia y Periodismo Científico",
+  "url": "http://www.famaf.unc.edu.ar/academica/post-grado/espes/especializaci%C3%B3n-en-comunicaci%C3%B3n-p%C3%BAblica-de-la-ciencia-y-periodismo-cient%C3%ADfico",
+  "fuente": "https://www.famaf.unc.edu.ar/academica/post-grado/espes/especializaci%C3%B3n-en-comunicaci%C3%B3n-p%C3%BAblica-de-la-ciencia-y-periodismo-cient%C3%ADfico/",
+  "materias": [
+   "Introducción a la CPC",
+   "Ciencia, Tecnología y Sociedad",
+   "Filosofía e Historia de las Ciencias",
+   "Historia y Estructura de las Instituciones de CyT en Argentina",
+   "Elementos de Sociología de las Ciencias",
+   "Técnicas Avanzadas del Periodismo",
+   "Técnicas del Periodismo Científico",
+   "Taller de Producción Audiovisual en Ciencias",
+   "Planificación de la Comunicación en Instituciones Científicas",
+   "La Comunicación de la Ciencia desde Museos y Centros de Divulgación",
+   "Comunicación de la Ciencia en Organismos de Promoción e Institutos de Investigación"
+  ]
+ },
+ {
+  "posgrado_id": "8469db99-0d5a-4a13-b224-4b19a4bad635",
+  "programa": "Maestría en Aplicaciones de Información Espacial",
+  "url": "http://www.famaf.unc.edu.ar/academica/post-grado/espes/maestr%C3%ADa-en-aplicaciones-de-informaci%C3%B3n-espacial",
+  "fuente": "https://www.famaf.unc.edu.ar/academica/post-grado/espes/maestr%C3%ADa-en-aplicaciones-de-informaci%C3%B3n-espacial/",
+  "materias": [
+   "Matemática",
+   "Introducción a la Teledetección",
+   "Introducción a las técnicas inteligentes de resolución de problemas de planificación, secuenciación y ejecución",
+   "Estadística",
+   "Programación y métodos numéricos orientados al tratamiento de información satelital",
+   "Procesamiento digital de imágenes satelitales y Sistemas de Información Geográfica",
+   "Aplicaciones de imágenes de radar de apertura sintética",
+   "Modelos numéricos de alerta temprana, mapas de riesgo y simulación",
+   "Análisis espacial y situaciones de riesgo",
+   "Metodologías de la investigación y herramientas para la elaboración de la tesis"
+  ]
+ },
+ {
+  "posgrado_id": "1d5f3eda-a4e7-4bca-821e-1f42232703de",
+  "programa": "Especialización en Estudios de Performance",
+  "url": "https://artes.unc.edu.ar/posgrado/especializaciones/carrera-de-especializacion-en-estudios-de-performance",
+  "fuente": "https://artes.unc.edu.ar/wp-content/blogs.dir/2/files/sites/2/FA_Posgrado_EEP-Cohorte2024_-1.pdf",
+  "materias": [
+   "Estudios de Performance",
+   "Teorías Sociales Contemporáneas",
+   "Metodología de la Investigación. Módulo 1",
+   "Taller de Producción Artística I",
+   "Metodología de la Investigación. Módulo 2",
+   "Performance y Ciencias del Lenguaje",
+   "Teorías de la Cultura",
+   "Taller de Producción Artística II",
+   "Seminario de Investigación"
+  ]
+ },
+ {
+  "posgrado_id": "4b3e2be3-dc8f-4fa0-a608-ba33c1392da0",
+  "programa": "Especialización en Producción Artística Contemporánea",
+  "url": "https://artes.unc.edu.ar/posgrado/especializaciones/carrera-de-especializacion-en-produccion-artistica-contemporanea",
+  "fuente": "https://drive.google.com/uc?export=download&id=1OSKUj7FY4PKFuzwubAtIuyNFBs6LpmGs",
+  "materias": [
+   "Taller de Escritura",
+   "Taller de Metodología de Investigación en Artes",
+   "Estrategias Artísticas Contemporáneas",
+   "Lenguaje del Arte",
+   "Taller Integral de Proyectos Artísticos",
+   "Taller de Proyectos Curatoriales"
+  ]
+ },
+ {
+  "posgrado_id": "c53bae15-04f8-49c3-adb5-0218c8c365eb",
+  "programa": "Maestría en Conservación de Bienes Culturales",
+  "url": "https://artes.unc.edu.ar/maestria-en-conservacion-de-bienes-culturales",
+  "fuente": "https://drive.google.com/uc?export=download&id=1dJdr3MOl6VAq2n2Ffri1IdKo1NDRpskX",
+  "materias": [
+   "Teorías e historia de la Conservación y la Restauración",
+   "Patrimonio y Bienes Culturales en Latinoamérica",
+   "Legislación y ética",
+   "Química, física y biología aplicadas a la conservación",
+   "Tecnología de los materiales aplicada a la conservación",
+   "Conservación preventiva",
+   "Taller de práctica de la conservación",
+   "Taller de proyecto I",
+   "Gestión y recursos de la conservación",
+   "Patrimonio y memoria",
+   "Problemáticas de la museología",
+   "Taller de sistema de registros de bienes culturales",
+   "Fotografía aplicada a la conservación de bienes culturales",
+   "Taller de proyecto II"
+  ]
+ },
+ {
+  "posgrado_id": "6807f7ad-c734-4bb3-a435-602f29507d67",
+  "programa": "Maestría en Tecnología, Políticas y Culturas",
+  "url": "https://artes.unc.edu.ar/maestria-en-tecnologia-politicas-y-culturas",
+  "fuente": "https://drive.google.com/uc?export=download&id=1cVWJJN1jd8mBB3ajOw6WwEnxmvAOerFy",
+  "materias": [
+   "Epistemología de la tecnología",
+   "Taller de metodologías de investigación e intervención",
+   "Historia de la técnica y concepciones del cambio tecnológico",
+   "Tecnología, política y cultura",
+   "Filosofía de la técnica y la tecnología",
+   "Feminismos, vida y tecnologías",
+   "Sociología de la técnica",
+   "Computación, información y cultura digital",
+   "Ciudadanía y tecnología",
+   "Política y gestión de ciencia y tecnología",
+   "Taller de trabajo final de maestría (TFM)"
+  ]
+ },
+ {
+  "posgrado_id": "95408f4d-e157-4dda-ae3f-130fb6f4386d",
+  "programa": "Maestría en Ciencias de la Ingeniería- Mención Estructuras y Geotecnia",
+  "url": "https://fcefyn.unc.edu.ar/facultad/secretarias/posgrado/maestrias/maestria-en-ciencias-de-la-ingenieria-mencion-estructuras-y-geotecnia",
+  "fuente": "https://fcefyn.unc.edu.ar/facultad/secretarias/posgrado/maestrias/maestria-en-ciencias-de-la-ingenieria-mencion-estructuras-y-geotecnia",
+  "materias": [
+   "Mecánica Avanzada de Materiales",
+   "Método de Elementos Finitos",
+   "Mecánica de Suelos Avanzada",
+   "Geotecnia Aplicada",
+   "Introducción a la Dinámica de Sistemas Continuos",
+   "Plasticidad y Viscoelasticidad de Suelos y Estructuras"
+  ]
+ },
+ {
+  "posgrado_id": "14ac9265-499a-49b2-84d7-e47b3a8b2b61",
+  "programa": "Maestría en Lingüística Aplicada a la enseñanza de Inglés como Lengua Extranjera",
+  "url": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/348",
+  "fuente": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/348",
+  "materias": [
+   "Humanidades Digitales",
+   "Debates y Aplicaciones Actuales de Teorías Lingüísticas Contemporáneas",
+   "Adquisición de Segundas Lenguas",
+   "Lengua y Discurso",
+   "Pedagogías Emergentes",
+   "Prácticas Contemporáneas de Enseñanza-Aprendizaje de Lenguas Extranjeras",
+   "Ateneo 1: Nociones Teóricas y Prácticas Actuales en el Aula de ILE",
+   "Comprensión y Producción de Textos Orales y Escritos Multimodales",
+   "Planificación Curricular y Selección y Desarrollo de Materiales",
+   "Narrativas Pedagógicas",
+   "Análisis Contextual y Funcional de los textos",
+   "Ateneo 2: Propuestas Pedagógicas en Base a la Lingüística Aplicada a la Enseñanza de ILE",
+   "Clínica: Producción Pedagógica en Lingüística Aplicada a ILE"
+  ]
+ },
+ {
+  "posgrado_id": "1fbaa1e7-eeb9-4dfb-97cb-c7e60027557d",
+  "programa": "Maestría en Lengua y Literatura",
+  "url": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/347",
+  "fuente": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/347",
+  "materias": [
+   "Humanidades Digitales",
+   "Irrupciones Literarias de la Argentina Federal",
+   "Comprensión y Producción de Textos con Orientación Didáctica",
+   "Imágenes y Literatura en el Corpus Escolar",
+   "Pedagogías Emergentes",
+   "Escritura Creativa y Prácticas de Enseñanza",
+   "Ateneo 1: Debates Actuales en Enseñanza de la Lengua: el Lugar de la Gramática en el Aula",
+   "Lectura, Socio-cognición y Educación Literaria",
+   "Aportes de los Estudios del Discurso a la Enseñanza",
+   "Narrativas Pedagógicas",
+   "Literatura con Jóvenes y Expresión Corporal",
+   "Ateneo 2: Debates Actuales en Enseñanza de la Literatura: Funciones de la Literatura en la Escuela",
+   "Clínica: Revisión Crítica y Producción Pedagógica en Lengua y Literatura"
+  ]
+ },
+ {
+  "posgrado_id": "2c35371d-5226-404e-a800-95ae243abd27",
+  "programa": "Especialización en Gestión de Obras Civiles",
+  "url": "https://ingenieria.uncuyo.edu.ar/estudios/posgrado/198",
+  "fuente": "https://ingenieria.uncuyo.edu.ar/estudios/posgrado/198",
+  "materias": [
+   "Planificación",
+   "Dirección",
+   "Organización y Coordinación",
+   "Control"
+  ]
+ },
+ {
+  "posgrado_id": "36f6e8bf-4e46-4f11-bf1a-858810710f7d",
+  "programa": "Especialización en Salud Pública",
+  "url": "https://fcm.uncuyo.edu.ar/estudios/posgrado/126",
+  "fuente": "https://fcm.uncuyo.edu.ar/estudios/posgrado/126",
+  "materias": [
+   "Escenarios políticos y Sociales",
+   "Demografía y Epidemiología",
+   "Administración en Gestión de Salud",
+   "Enfoque estratégico de planificación",
+   "Administración y Gestión, Metodología e instrumentos",
+   "Ética",
+   "Recursos humanos en salud",
+   "Metodología de la Investigación en Salud Pública",
+   "Atención Primaria de la Salud",
+   "Gestión de Calidad",
+   "Marketing Sanitario y Comunicación",
+   "Gestión de Servicios Asistenciales",
+   "Medio Ambiente y Salud",
+   "Seguros de Salud"
+  ]
+ },
+ {
+  "posgrado_id": "483ebf16-0fda-4c71-9316-d49a0a05bd30",
+  "programa": "Maestría en Ingeniería de los Alimentos",
+  "url": "https://fcai.uncuyo.edu.ar/estudios/posgrado/201",
+  "fuente": "https://fcai.uncuyo.edu.ar/estudios/posgrado/201",
+  "materias": [
+   "Matemática Aplicada",
+   "Fenómenos de transporte en Ingeniría de los Alimentos",
+   "Química de los Alimentos",
+   "Procesos de Conservación de los Alimentos",
+   "Metodología de la Investigación",
+   "Gestión de la calidad e inocuidad alimentaria",
+   "Control de calidad de procesos y productos alimentarios",
+   "Síntesis, Simulación y Diseño de Procesos y Productos",
+   "Evaluación Técnico Económica de Poryectos y Planes de Negocio",
+   "Formulación de nuevos productos: alimentos funcionales",
+   "Tecnología de Enzimas",
+   "Congelación de Alimentos. Aspectos fisicoquímicos y tecnológicos",
+   "Métodos instrumentales modernos de análisis de alimentos",
+   "Seguridad e Higiene en el Trabajo",
+   "Uso eficiente de la Energía",
+   "Reología y análisis de la textura de Alimentos"
+  ]
+ },
+ {
+  "posgrado_id": "4c21a2c9-8949-4877-8123-bd3853470970",
+  "programa": "Maestría en Energía",
+  "url": "https://ingenieria.uncuyo.edu.ar/estudios/posgrado/157",
+  "fuente": "https://ingenieria.uncuyo.edu.ar/estudios/posgrado/157",
+  "materias": [
+   "Sistemas Energéticos Convencionales",
+   "Economía de la Energía I",
+   "Legislación y Política Energética",
+   "Energía Nuclear",
+   "Energías Renovables",
+   "Eficiencia Energética I",
+   "Planificación Estratégica",
+   "Economía de la Energía II",
+   "Análisis y Gestión de Riesgos Tecnológicos",
+   "Generación de Energía",
+   "Aprovechamiento del Uso de la Energía",
+   "Escritura Integradora",
+   "Sistemas Energéticos Convencionales II",
+   "Logística en las Empresas de Energía",
+   "Proyectos Energéticos",
+   "La Empresa y la Energía",
+   "Gestión de las Personas y Gerenciamiento del Sector",
+   "Entes de Control",
+   "Neoprevención",
+   "Impactos Ambientales del Sector",
+   "Eficiencia Energética II"
+  ]
+ },
+ {
+  "posgrado_id": "4d489c37-4220-4f98-82fb-4dcb41487172",
+  "programa": "Maestría en Cultivo e Industrias del Olivo",
+  "url": "https://fca.uncuyo.edu.ar/estudios/posgrado/201",
+  "fuente": "https://fca.uncuyo.edu.ar/estudios/posgrado/201",
+  "materias": [
+   "Fisiología general",
+   "Fisiología del olivo",
+   "Variedades de olivo",
+   "Modelos de cultivo",
+   "Riego y fertilización del olivar",
+   "Sanidad del olivar",
+   "Cosecha del olivo",
+   "Agrometeorología",
+   "Obtención de aceites de oliva",
+   "Elaboración de aceitunas de mesa",
+   "Calidad de aceite de oliva, aceituna y pasta de aceituna",
+   "Gestión y tratamiento de los residuos y subproductos de las industrias olivícolas",
+   "Comercialización, normativas internacionales y mercados",
+   "Formulación y Evaluación de Proyectos de Inversiones Agropecuarias",
+   "Estadística general",
+   "Práctica profesional integradora"
+  ]
+ },
+ {
+  "posgrado_id": "4fc2a89a-6866-4878-ba96-474ef140eafc",
+  "programa": "Maestría en Extensión y Desarrollo Rural",
+  "url": "https://fca.uncuyo.edu.ar/estudios/posgrado/210",
+  "fuente": "https://fca.uncuyo.edu.ar/estudios/posgrado/210",
+  "materias": [
+   "Modelos de desarrollo y desarrollo rural",
+   "Territorio",
+   "Extensión Rural",
+   "Sistematización de experiencias",
+   "Bases teóricas para la elaboración del trabajo final",
+   "Introducción al diagnóstico participativo y prospectiva",
+   "Metodologías de diagnóstico participativo",
+   "Actores sociales del territorio rural",
+   "Dimensión físico-ambiental. Diagnóstico",
+   "Dimensión económica del territorio. Diagnóstico",
+   "Dimensión tecnológico- productiva. Diagnóstico",
+   "Dimensión socio- histórico-cultural del territorio. Diagnóstico",
+   "Dimensión político- institucional. Diagnóstico",
+   "Seminario Aplicado de Integración de Módulo",
+   "Taller de Trabajo Final I",
+   "Introducción a la gestión territorial rural",
+   "Dinámicas de funcionamiento de los actores sociales",
+   "Tecnologías para la gestión territorial: Comunicación y aprendizaje",
+   "El rol de la tecnología como herramienta articuladora para el logro de los objetivos planificados",
+   "Planificación y gestión participativa del desarrollo rural",
+   "Seguimiento y evaluación de procesos de desarrollo rural",
+   "Taller de Trabajo Final II"
+  ]
+ },
+ {
+  "posgrado_id": "566b3efe-a15a-434b-81aa-0029e01042c2",
+  "programa": "Maestría en Derecho del Trabajo",
+  "url": "https://derecho.uncuyo.edu.ar/estudios/posgrado/4",
+  "fuente": "https://derecho.uncuyo.edu.ar/estudios/posgrado/4",
+  "materias": [
+   "Teoría General del Derecho del Trabajo",
+   "Relaciones Individuales del Trabajo",
+   "Regulaciones y Estatutos Especiales",
+   "Derecho Colectivo",
+   "Relaciones Laborales Internacionales",
+   "Derecho Procesal del Trabajo",
+   "Negociación y resolución de conflictos dentro de la empresa",
+   "Infortunios laborales del trabajador",
+   "Métodos de Investigación",
+   "Derecho Administrativo del Trabajo",
+   "Relaciones entre el Derecho Civil y el Derecho del Trabajo",
+   "Estrategias para la producción conceptual y escrita del Trabajo Final",
+   "Estudio y resolución de casos"
+  ]
+ },
+ {
+  "posgrado_id": "40557ed7-74e7-43fa-a7ec-d7ff24498a65",
+  "programa": "Maestría en Magistratura y Gestión Judicial",
+  "url": "https://derecho.uncuyo.edu.ar/estudios/posgrado/2",
+  "fuente": "https://derecho.uncuyo.edu.ar/estudios/posgrado/2",
+  "materias": [
+   "Sociedad, Derecho y Justicia",
+   "Interpretación del Derecho",
+   "Ética Judicial Aplicada",
+   "Principios Constitucionales, provinciales, nacionales e internacionales",
+   "La magistratura y la función judicial",
+   "Discurso Jurídico",
+   "Administración y gestión en la función judicial",
+   "Derecho Procesal Profundizado",
+   "Regímenes constitucionales provinciales, nacionales e internacionales",
+   "Procedimientos de búsqueda de Doctrina y Jurisprudencia",
+   "Prensa y Justicia",
+   "Tecnología aplicada a la Justicia",
+   "Análisis Jurisprudencial y Resolución de Casos. Área de Derecho Privado (Civil, Comercial y Concursal)",
+   "Análisis Jurisprudencial y Resolución de Casos. Área de Derecho Penal",
+   "Análisis Jurisprudencial y Resolución de Casos. Área de Derecho Público",
+   "El impacto de las nuevas instituciones en las diversas áreas del Derecho",
+   "Aportes Prácticos para la mejora del Sistema Judicial",
+   "Epistemología y metodología de la investigación en Ciencias Jurídicas",
+   "Naturaleza de la función judicial",
+   "Nuevas tendencias del Derecho Procesal y problemáticas actuales",
+   "Análisis Jurisprudencial y resolución de Casos. Área de Derecho Económico",
+   "Análisis Jurisprudencial y resolución de Casos. Área de Derecho Ambiental",
+   "El Derecho y la interdisciplinariedad",
+   "Formulación de Proyectos de Tesis"
+  ]
+ },
+ {
+  "posgrado_id": "697895f0-c73b-49b4-87f5-888966c30b66",
+  "programa": "Especialización en Imágenes y Educación en la Contemporaneidad",
+  "url": "https://educacion.uncuyo.edu.ar/estudios/posgrado/222",
+  "fuente": "https://educacion.uncuyo.edu.ar/estudios/posgrado/222",
+  "materias": [
+   "Pedagogías de la mirada",
+   "Discursos visuales sobre política, género y memoria",
+   "Las imágenes para la accesibilidad en la educación",
+   "Proyectos colectivos y participación en entornos educativos",
+   "Posdigitalidad y aprendizajes visuales",
+   "Las imágenes, la educación en el museo y los cambios en los modos de ver a lo largo del tiempo",
+   "Experiencias inmersivas transdisciplinarias. Transposiciones en torno a las imágenes",
+   "Taller de estrategias para la redacción de proyectos",
+   "Laboratorio de proyecto final"
+  ]
+ },
+ {
+  "posgrado_id": "75055e15-2b20-41c0-9076-e7580e4b7cbd",
+  "programa": "Especialización en Gestión y Vinculación Tecnológica",
+  "url": "https://fce.uncuyo.edu.ar/estudios/posgrado/176",
+  "fuente": "https://fce.uncuyo.edu.ar/estudios/posgrado/176",
+  "materias": [
+   "Innovación y Sistemas de Innovación",
+   "Colaboración efectiva para favorecer la innovación en los ecosistemas",
+   "La Protección de la Propiedad Intelectual y la Vigilancia Tecnológica",
+   "Las TIC como herramienta para la innovación y el desarrollo",
+   "Modelos de Sostenibilidad y Tecnologías de Impacto",
+   "Finanzas aplicadas al desarrollo de proyectos",
+   "Planificación, gestión y evaluación de proyectos",
+   "Estrategias de generación y desarrollo de Empresas de Base Tecnológica",
+   "Economía del Conocimiento",
+   "Taller de Elaboración del Trabajo Final Integrador"
+  ]
+ },
+ {
+  "posgrado_id": "75aa6d0e-ede1-4932-affb-92eb3767f794",
+  "programa": "Especialización en Medicina Legal",
+  "url": "https://fcm.uncuyo.edu.ar/estudios/posgrado/185",
+  "fuente": "https://fcm.uncuyo.edu.ar/estudios/posgrado/185",
+  "materias": [
+   "Medicina Legal y Legal del Trabajo",
+   "Psicología Médica",
+   "Psiquiatría Clínica",
+   "Psicopatología Forense",
+   "Toxicología",
+   "Criminalística",
+   "Derecho Penal y Procesal Penal",
+   "Derecho Civil",
+   "Sociología",
+   "Bioética y Deontología Médica",
+   "Metodología de la Investigación",
+   "Criminología"
+  ]
+ },
+ {
+  "posgrado_id": "79622550-c2ad-4c57-898d-b5e7f26acbe7",
+  "programa": "Maestría en Administración de Negocios",
+  "url": "https://fce.uncuyo.edu.ar/estudios/posgrado/147",
+  "fuente": "https://fce.uncuyo.edu.ar/estudios/posgrado/147",
+  "materias": [
+   "Management Estratégico",
+   "Análisis de Entorno Económico para la Toma de Decisiones Empresariales",
+   "Comunicación y Trabajo en Equipo",
+   "Innovación en los Negocios",
+   "Ética, Responsabilidad Social y Sostenibilidad",
+   "Finanzas y Nuevos Proyectos",
+   "Dirección de Marketing",
+   "Entrepreneurship",
+   "Taller de Project Management",
+   "Liderazgo, Negociación y Coaching",
+   "Gestión del Talento",
+   "Operación del Negocio",
+   "Taller de Project Work",
+   "Seminario de Trabajo Final de Maestría",
+   "Taller de Trabajo Final de Maestría",
+   "Taller de Simulador de Negocios"
+  ]
+ },
+ {
+  "posgrado_id": "80a47bae-f1c1-4ae2-bc2c-61fc1b86d315",
+  "programa": "Maestría en Literatura Contemporánea en Lengua Inglesa",
+  "url": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/351",
+  "fuente": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/351",
+  "materias": [
+   "Teoría y crítica literaria",
+   "Literatura comparada",
+   "Metodología de la investigación y taller de tesis",
+   "Narrativas contemporáneas",
+   "Espacialidades literarias",
+   "Miradas poéticas",
+   "Teatro: de la escritura a la representación",
+   "Enfoques metodológicos para la enseñanza de la literatura"
+  ]
+ },
+ {
+  "posgrado_id": "8259b191-f7e8-46ab-ab42-75abe5831bd6",
+  "programa": "Especialización en Ingeniería Vial",
+  "url": "https://ingenieria.uncuyo.edu.ar/estudios/posgrado/196",
+  "fuente": "https://ingenieria.uncuyo.edu.ar/estudios/posgrado/196",
+  "materias": [
+   "Ingeniería de la Circulación Vial",
+   "Diseño Geométrico de Carreteras I",
+   "Diseño Geométrico de Carreteras II",
+   "Análisis operacional en Carreteras",
+   "Construcción y Mantenimiento de Puentes",
+   "Tecnología de Suelos y Estabilizados",
+   "Hidrología e Hidráulica vial",
+   "Obras de Desagües en Carreteras",
+   "Características Avanzadas de los Materiales Viales",
+   "Diseño Estructural de Pavimentos Flexibles y Técnicas Constructivas",
+   "Tecnología de Pavimentos Rígidos",
+   "Gestión de Proyectos Viales",
+   "Vialidad Invernal",
+   "Estudios Ambientales para Carreteras",
+   "Geomática aplicada a la Ingeniería de Carreteras"
+  ]
+ },
+ {
+  "posgrado_id": "8adad7fe-394e-4466-9426-537a046b5f55",
+  "programa": "Maestría en Gestión Integrada de Recursos Hídricos",
+  "url": "https://fce.uncuyo.edu.ar/estudios/posgrado/175",
+  "fuente": "https://fce.uncuyo.edu.ar/estudios/posgrado/175",
+  "materias": [
+   "El agua como recurso",
+   "Gestión integrada de los Recursos Hídricos",
+   "Agua y sociedad",
+   "Agua y salud",
+   "Metodología de la investigación",
+   "Legislación y marco institucional",
+   "Economía de los recursos hídricos",
+   "Gestión de cuencas",
+   "Taller de tesis",
+   "Seminario de Tesis"
+  ]
+ },
+ {
+  "posgrado_id": "e31520d5-fbf0-4017-b76e-c1eb19a71baf",
+  "programa": "Maestría en Gestión Integrada de los Recursos Hídricos",
+  "url": "https://fce.uncuyo.edu.ar/estudios/posgrado/175",
+  "fuente": "https://fce.uncuyo.edu.ar/estudios/posgrado/175",
+  "materias": [
+   "El agua como recurso",
+   "Gestión integrada de los Recursos Hídricos",
+   "Agua y sociedad",
+   "Agua y salud",
+   "Metodología de la investigación",
+   "Legislación y marco institucional",
+   "Economía de los recursos hídricos",
+   "Gestión de cuencas",
+   "Taller de tesis",
+   "Seminario de Tesis"
+  ]
+ },
+ {
+  "posgrado_id": "8dc43962-5265-4859-8f9a-670c581f2204",
+  "programa": "Especialización en Odontología Restauradora (Operatoria Dental y Biomateriales)",
+  "url": "https://www.fodonto.uncuyo.edu.ar/estudios/posgrado/219",
+  "fuente": "https://www.fodonto.uncuyo.edu.ar/estudios/posgrado/219",
+  "materias": [
+   "Operatoria Dental de Mínima Invasión",
+   "Nuevos Diseños de Instrumental para Operatoria",
+   "Restauraciones de Incersión Plástica (Resinas, Cementos y amalganas)",
+   "Restauraciones de Incersión Rígida Estéticas (Inscrustaciones, Carillas y Coronas)",
+   "Restauraciones de Inserción Rígida Metálicas (Inscrutaciones y Pernos)",
+   "Restauraciones del Diente Endodónticamente Tratado",
+   "Blanqueamiento Dentario",
+   "Técnica de Laboratorio Dental",
+   "Ciencia de Materiales. Materiales Dentales Restauradores",
+   "Ensayo y Normalización de Materiales Dentarios",
+   "Periodoncia",
+   "Cariología",
+   "Estomatología",
+   "Oclusión",
+   "Metodología de la Investigación",
+   "Introducción a la Estadística",
+   "Redacción del Trabajo Científico",
+   "Búsqueda Bibliográfica",
+   "Lectura Crítica de Trabajos de Investigación",
+   "Bioética",
+   "Curso de Apoyo en Inglés"
+  ]
+ },
+ {
+  "posgrado_id": "92e4e7ea-67ae-4ccc-a329-85c44d3bc112",
+  "programa": "Maestría en Filosofía y Ciencias Humanas",
+  "url": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/346",
+  "fuente": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/346",
+  "materias": [
+   "Humanidades Digitales",
+   "Historiografía y Canon Filosófico",
+   "Democracia y Nuevos Derechos",
+   "Humanidades, Artes y Educación",
+   "Pedagogías Emergentes",
+   "Ética Social y Profesional",
+   "Ateneo 1: Humanidades y Nueva Esfera Pública: Aspectos Éticos, Epistemológicos y Políticos de los Discursos en Redes Sociales",
+   "Filosofía Social y Teoría Crítica de la Cultura",
+   "Debates Actuales sobre la Construcción y Validación del Conocimiento",
+   "Narrativas Pedagógicas",
+   "Estrategias Didácticas para el Diálogo, el Debate y la Argumentación",
+   "Ateneo 2: Escrituras Pedagógicas de Proyectos de Intervención",
+   "Clínica: Revisión Crítica y Producción de Intervención Pedagógica en Filosofía y Ciencias Humanas"
+  ]
+ },
+ {
+  "posgrado_id": "de2b18ab-6c67-44a2-8f71-aefcd13ea07c",
+  "programa": "Maestría en Perspectivas contemporáneas en Historia y Geografía",
+  "url": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/349",
+  "fuente": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/349",
+  "materias": [
+   "Humanidades Digitales",
+   "Tendencias Epistemológicas y Metodológicas Actuales en Historia y Geografía",
+   "Sociedades, Territorios y Economías",
+   "Pedagogías Emergentes",
+   "Investigación Interdisciplinaria en Contextos Educativos",
+   "Ateneo 1: Problemáticas Bibliográficas y otros Materiales Didácticos en la Enseñanza de la Historia y la Geografía",
+   "Narrativas Pedagógicas",
+   "Investigación en Temas y Problemas de las Ciencias Sociales",
+   "Ateneo 2: Escrituras Pedagógicas de Proyectos de Intervención",
+   "Clínica: Revisión Crítica y Producción de Intervención Pedagógica en Historia y Geografía"
+  ]
+ },
+ {
+  "posgrado_id": "964a8f56-dea9-483b-ad83-b89352dace6c",
+  "programa": "Especialización en Docencia Universitaria",
+  "url": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/102",
+  "fuente": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/102",
+  "materias": [
+   "La enseñanza en la universidad",
+   "El aprendizaje en la universidad",
+   "La educación superior",
+   "La Pedagogía Universitaria"
+  ]
+ },
+ {
+  "posgrado_id": "a15f06c0-293d-42b3-83d6-7ff8d81b3988",
+  "programa": "Maestría en Derecho Penal",
+  "url": "https://derecho.uncuyo.edu.ar/estudios/posgrado/24",
+  "fuente": "https://derecho.uncuyo.edu.ar/estudios/posgrado/24",
+  "materias": [
+   "Aproximación a los principios legitimadores del Derecho Penal",
+   "Teoría del Delito I",
+   "Teoría del Delito II",
+   "Derecho Penal Económico",
+   "Teoría del delito III",
+   "Teoría del Delito IV",
+   "Derecho Penal Parte Especial",
+   "Cuestiones fundamentales del Proceso Penal",
+   "Derechos Humanos y Proceso Penal",
+   "Seminario I",
+   "Los Recursos en el Proceso Penal",
+   "Derechos Humanos y Derecho Penal",
+   "Política Criminal y Teoría de la Legislación penal",
+   "Seminario II"
+  ]
+ },
+ {
+  "posgrado_id": "a244ecaa-b481-48ce-a7b1-7be077eb304a",
+  "programa": "Maestría en Investigación Educativa",
+  "url": "https://educacion.uncuyo.edu.ar/estudios/posgrado/223",
+  "fuente": "https://educacion.uncuyo.edu.ar/estudios/posgrado/223",
+  "materias": [
+   "Introducción a las prácticas de investigación académica",
+   "Procesos de escritura científica",
+   "Problemáticas de investigación educativa: campos y abordajes posibles",
+   "La producción del objeto científico: Problemáticas epistemológicas y de estudios CTS",
+   "El problema heurístico: Fuentes teóricas y antecedentes",
+   "Diseño del objeto científico: Modelo teórico empírico y operacionalización",
+   "Estrategias, diseños y técnicas cuantitativas",
+   "Estrategias, diseños y técnicas cualitativas"
+  ]
+ },
+ {
+  "posgrado_id": "ad57bc3f-0e5a-4d4c-922b-12708296d5dc",
+  "programa": "Maestría en Estudios Feministas",
+  "url": "https://fcp.uncuyo.edu.ar/estudios/posgrado/22",
+  "fuente": "https://fcp.uncuyo.edu.ar/estudios/posgrado/22",
+  "materias": [
+   "La emergencia del feminismo: genealogías y debates feministas",
+   "La denominada Segunda Ola del feminismo",
+   "Pensamientos feministas del sur",
+   "Género y parentesco desde la antropología feminista",
+   "Ciudadanía sexual. La lucha por los derechos del cuerpo",
+   "Estado y políticas públicas desde una perspectiva feminista",
+   "Economía feminista",
+   "Aproximaciones a las teorías y movimientos queer/cuir y las disidencias sexuales",
+   "Comunicación, Estudios de Género y Feminismos",
+   "Debates feministas en arte y cultura en Latinoamérica. Siglo XX y XIX",
+   "Violencias patriarcales",
+   "Pedagogías Feministas. Conceptos clave y herramientas teórico-prácticas",
+   "Epistemología y metodología feministas",
+   "Introducción a la metodología y técnicas de investigación social",
+   "Bases para el análisis del discurso. Discurso social y feminista",
+   "Taller de tesis I: elaboración del proyecto de investigación y plan de trabajo",
+   "Taller de tesis II: orientación y acompañamiento en la elaboración de tesis"
+  ]
+ },
+ {
+  "posgrado_id": "b0870d1f-e562-4860-8c19-879e930f7008",
+  "programa": "Especialización en Ingeniería Ambiental",
+  "url": "https://ingenieria.uncuyo.edu.ar/estudios/posgrado/136",
+  "fuente": "https://ingenieria.uncuyo.edu.ar/estudios/posgrado/136",
+  "materias": [
+   "Ecología, regulación y manejo del ambiente",
+   "Microbiología y biología ambiental",
+   "Química ambiental",
+   "Fundamentos éticos- sociales del ambiente",
+   "Mecánica de los fluídos e hidráulica avanzada",
+   "Estadística aplicada del ambiente",
+   "Calidad del agua y efluentes líquidos",
+   "Contaminación del aire",
+   "Caracterización y transporte de desechos peligrosos",
+   "Economía ambiental",
+   "Metereología y climatología",
+   "Contaminación de suelos",
+   "Procesos y obras para el tratamiento de efluentes líquidos",
+   "Procesos y obras para el tratamiento de efluentes gaseosos",
+   "Procesos y obras para el tratamiento de residuos sólidos",
+   "Procesos y obras para el tratamiento de efluentes petroleros",
+   "Obras para el tratamiento de ruidos y vibraciones",
+   "Procesos y obras para la descontaminación de suelos",
+   "Análisis y modelación de sistemas",
+   "Planificación de la localización industrial",
+   "Evaluación del impacto ambiental. Auditorías y normas",
+   "Salud humana y ambiente",
+   "Derecho ambiental",
+   "Proyecto de Ingeniería Ambiental"
+  ]
+ },
+ {
+  "posgrado_id": "d247e58d-5791-4349-85d6-6bd505cb15d2",
+  "programa": "Maestría en Ingeniería Ambiental",
+  "url": "https://ingenieria.uncuyo.edu.ar/estudios/posgrado/134",
+  "fuente": "https://ingenieria.uncuyo.edu.ar/estudios/posgrado/134",
+  "materias": [
+   "Ecología, regulación y manejo del ambiente",
+   "Microbiología y biología ambiental",
+   "Química ambiental",
+   "Fundamentos éticos- sociales del ambiente",
+   "Mecánica de los fluidos e hidráulica avanzada",
+   "Estadística aplicada al ambiente",
+   "Calidad del agua y efluentes líquidos",
+   "Contaminación del aire",
+   "Caracterización y transporte de desechos peligrosos",
+   "Economía ambiental",
+   "Meteorología y climatología",
+   "Contaminación de suelos",
+   "Procesos y obras para el tratamiento de efluentes líquidos",
+   "Procesos y obras para el tratamiento de efluentes gaseosos",
+   "Procesos y obras para el tratamiento de residuos sólidos",
+   "Procesos y obras para el tratamiento de efluentes petroleros",
+   "Obras para el tratamiento de ruidos y vibraciones",
+   "Procesos y obras para la descontaminación de suelos",
+   "Análisis y modelación de sistemas",
+   "Planificación de la localización industrial",
+   "Evaluación de impacto ambiental, auditorías y normas",
+   "Salud humana y ambiente",
+   "Derecho ambiental",
+   "Proyecto de ingeniería ambiental",
+   "Metodología de la investigación",
+   "Regulación ambiental del espacio físico",
+   "Planificación ambiental del recurso hídrico",
+   "Planificación de los recursos no renovables",
+   "Taller de Tesis"
+  ]
+ },
+ {
+  "posgrado_id": "d4b37632-3839-4c65-babe-cb111ec9d35a",
+  "programa": "Especialización en Medicina de Familia",
+  "url": "https://fcm.uncuyo.edu.ar/estudios/posgrado/241",
+  "fuente": "https://fcm.uncuyo.edu.ar/estudios/posgrado/241",
+  "materias": [
+   "Aprendizaje teórico práctico en atencion integral a la familia I",
+   "Aprendizaje teórico práctico en atención integral a la infancia y adolescencia I, II",
+   "Aprendizaje teórico práctico en atención integral a la salud del adulto I, II",
+   "Aprendizaje teórico práctico en salud comunitaria I, II",
+   "Ateneos l, II, III",
+   "Taller de educación para profesionales de la salud",
+   "Aprendizaje teórico práctico en atención integral a la salud mental",
+   "Aprendizaje teórico práctico en salud rural",
+   "Tecnologías de la información y la comunicación",
+   "Herramientas de gestión",
+   "Bioética",
+   "Aprendizaje teórico práctico en atencion integral en cuidados paliativos",
+   "Aprendizaje de campo en atención integral a la familia I, II, III",
+   "Aprendizaje de campo en atención integral a la infancia y adolescencia I, II",
+   "Aprendizaje de campo en atención integral a la salud del adulto I, II",
+   "Aprendizaje de campo en atención integral a la salud mental",
+   "Aprendizaje de campo en salud rural",
+   "Aprendizaje de campo en atención integral en cuidados paliativos",
+   "Aprendizaje de campo en urgencies, emergencies y catástrofes I, II, III",
+   "Aprendizaje de campo en salud comunitaria I, II, III",
+   "Metodología de la investigación",
+   "Taller de trabajo final integrador"
+  ]
+ },
+ {
+  "posgrado_id": "cb69bc7f-1a7b-45cd-a820-e8ada86c8ba0",
+  "programa": "Especialización en Gobierno y Gestión Pública",
+  "url": "https://fcp.uncuyo.edu.ar/estudios/posgrado/23",
+  "fuente": "https://fcp.uncuyo.edu.ar/estudios/posgrado/23",
+  "materias": [
+   "Estado, Gobierno y Gestión Pública",
+   "Gestión y Políticas Públicas",
+   "Género y derechos humanos en la gestión pública",
+   "Sistemas de información y diseño de políticas y programas",
+   "Gestión operacional",
+   "Gestión financiera y presupuestaria",
+   "Evaluación de políticas y programas",
+   "Comunicación gubernamental",
+   "Tecnologías e innovación en la gestión pública",
+   "Transparencia y rendición de cuentas",
+   "Seminario de especialización",
+   "Métodos y técnicas cualitativas y cuantitativas de investigación social",
+   "Taller para la elaboración del trabajo final integrador"
+  ]
+ },
+ {
+  "posgrado_id": "d5bf3146-5fbd-4b19-844c-661d618b820b",
+  "programa": "Especialización en Magistratura y Gestión Judicial",
+  "url": "https://derecho.uncuyo.edu.ar/estudios/posgrado/1",
+  "fuente": "https://derecho.uncuyo.edu.ar/estudios/posgrado/1",
+  "materias": [
+   "Sociedad, Derecho y Justicia",
+   "Interpretación del Derecho",
+   "Ética Judicial Aplicada",
+   "Principios Constitucionales, provinciales, nacionales e internacionales",
+   "La magistratura y la función judicial",
+   "Discurso Jurídico",
+   "Administración y gestión en la función judicial",
+   "Derecho Procesal Profundizado",
+   "Regímenes constitucionales provinciales, nacionales e internacionales",
+   "Procedimientos de búsqueda de Doctrina y Jurisprudencia",
+   "Prensa y Justicia",
+   "Tecnología aplicada a la Justicia",
+   "Análisis Jurisprudencial y Resolución de Casos. Área de Derecho Privado (Civil, Comercial y Concursal)",
+   "Análisis Jurisprudencial y Resolución de Casos. Área de Derecho Penal",
+   "Análisis Jurisprudencial y Resolución de Casos. Área de Derecho Público",
+   "El impacto de las nuevas instituciones en las diversas áreas del Derecho",
+   "Aportes Prácticos para la mejora del Sistema Judicial",
+   "Taller Integrador"
+  ]
+ },
+ {
+  "posgrado_id": "094d772c-67a4-436f-8eb8-eb16316428f9",
+  "programa": "Maestría en Enseñanza de la Ingeniería",
+  "url": "https://posgrado.ingenieria.uner.edu.ar/ensenanza-en-ingenieria/",
+  "fuente": "https://posgrado.ingenieria.uner.edu.ar/ensenanza-en-ingenieria/",
+  "materias": [
+   "Teorías del Aprendizaje",
+   "Desafíos de la Docencia en la Enseñanza de la Ingeniería",
+   "Didáctica de la Ingeniería",
+   "Evaluación Educativa",
+   "Metodología de la Investigación Educativa",
+   "Enfoque de Formación por Competencias en Carreras Científico Tecnológicas"
+  ]
+ },
+ {
+  "posgrado_id": "11c0a729-01d5-48c2-bbc9-b0f2fc9bd2b5",
+  "programa": "Especialización en Ingeniería Clínica",
+  "url": "https://posgrado.ingenieria.uner.edu.ar/ingenieria-clinica/",
+  "fuente": "https://posgrado.ingenieria.uner.edu.ar/ingenieria-clinica/",
+  "materias": [
+   "Equipamiento Médico",
+   "Infraestructura Hospitalaria",
+   "Ingeniería Clínica",
+   "Gestión de Tecnología Médica",
+   "Gestión de Mantenimiento",
+   "Seguridad en el Ámbito Hospitalario",
+   "Informática Médica",
+   "Herramientas Económicas y de Gestión"
+  ]
+ },
+ {
+  "posgrado_id": "c68be533-0c78-424a-ab4e-62223fc0f8a4",
+  "programa": "Especialización en Sistemas Embebidos",
+  "url": "https://posgrado.ingenieria.uner.edu.ar/sistemas-embebidos/",
+  "fuente": "https://posgrado.ingenieria.uner.edu.ar/sistemas-embebidos/",
+  "materias": [
+   "Fundamentos de Programación de Sistemas Embebidos",
+   "Arquitectura y Programación de Sistemas Embebidos",
+   "Elementos de Lógica Configurable y Descripción de hardware",
+   "Sistemas Operativos de Tiempo Real",
+   "Ingeniería de Softuare en Sistemas Embebidos",
+   "Diseño y Manufactura de Sistemas Embebidos",
+   "Gestión de Proyectos de Sistemas Embebidos",
+   "Procesamiento Digital de Señales en Sistemas Embebidos",
+   "Sistemas Operativos de Propósito General"
+  ]
+ },
+ {
+  "posgrado_id": "e5b4a16c-0373-45e1-b305-28a3b55bdb7e",
+  "programa": "Especialización en Gestión del Diseño y Desarrollo de Productos Médicos",
+  "url": "https://posgrado.ingenieria.uner.edu.ar/productos-medicos/",
+  "fuente": "https://posgrado.ingenieria.uner.edu.ar/productos-medicos/",
+  "materias": [
+   "Principios para el Diseño de Productos Electromédicos",
+   "Biomateriales en el Diseño de Productos Médicos",
+   "Gestión de Proyectos en el Diseño de Productos Médicos",
+   "Gestión de Calidad",
+   "Normativa, Regulaciones, Propiedad Intelectual en la Industria de Productos Médico",
+   "Evaluación e Investigación Clínica con Productos Médicos",
+   "Gestión de Riesgos",
+   "Procesos Industriales",
+   "Ingeniería de Software"
+  ]
+ },
+ {
+  "posgrado_id": "4c2d95d4-e789-4d54-a81a-618f23e9a469",
+  "programa": "Especialización en Tributación y Procedimiento Tributario",
+  "url": "https://www.fceco.uner.edu.ar/?page_id=6087",
+  "fuente": "https://www.fceco.uner.edu.ar/especializacion-en-tributacion-y-procedimiento-tributario/",
+  "materias": [
+   "Economía del Sector Público",
+   "Derecho Tributario y Constitucional",
+   "Procedimiento Tributario",
+   "Impuestos sobre la Renta",
+   "Impuestos al Consumo",
+   "Otros Tributos",
+   "Metodología de la Investigación",
+   "Taller de elaboración de Tesina"
+  ]
+ },
+ {
+  "posgrado_id": "0b14dbab-c691-4f8e-ac1c-1bbbb3312241",
+  "programa": "Especialización en Supervisión en Trabajo Social",
+  "url": "https://www.fts.uner.edu.ar/especializacion-en-supervision-en-trabajo-social/",
+  "fuente": "https://www.fts.uner.edu.ar/especializacion-en-supervision-en-trabajo-social/",
+  "materias": [
+   "Supervisión",
+   "Tendencias actuales en Trabajo Social",
+   "Intervenciones Profesionales en Trabajo Social",
+   "Lo Grupal",
+   "Análisis Organizacional e Institucional",
+   "Política Social",
+   "Proceso de Supervisión I",
+   "Proceso de Supervisión II",
+   "Cuestiones Éticas",
+   "Prácticas en Supervisión",
+   "Seminario Integrador de Contenidos"
+  ]
+ },
+ {
+  "posgrado_id": "2cdf4379-5efd-425e-8d9e-5a2550c87abf",
+  "programa": "Maestría en Salud Mental",
+  "url": "https://www.fts.uner.edu.ar/maestria-en-salud-mental/",
+  "fuente": "https://www.fts.uner.edu.ar/maestria-en-salud-mental/",
+  "materias": [
+   "Introducción al campo de la Salud Mental",
+   "Epistemología de la salud/Salud Mental",
+   "Modelos de abordaje en Salud Mental",
+   "Políticas en Salud Mental",
+   "Atención Primaria de la salud/ Salud Mental",
+   "Seminario de integración I",
+   "Planificación y control de gestión en Salud Mental",
+   "Problemáticas de las violencias",
+   "La construcción social de la discapacidad",
+   "Seminario de integración II",
+   "La intervención en situaciones de emergencias, desastres y catástrofes",
+   "La salud de los trabajadores de la salud. Salud mental y cuidados",
+   "Problemáticas de las infancias, adolescencias y Salud Mental",
+   "Consumos problemáticos y Salud Mental",
+   "Seminario de Integración III",
+   "Metodología de la Investigación",
+   "Taller de tesis"
+  ]
+ },
+ {
+  "posgrado_id": "3e721ba7-f3f7-419f-9beb-b1dc1e5a1efd",
+  "programa": "Especialización en Políticas Públicas de Niñez, Adolescencia y Familia",
+  "url": "https://www.fts.uner.edu.ar/especializacion-en-politicas-publicas-de-ninez-adolescencia-y-familia-modalidad-distancia/",
+  "fuente": "https://www.fts.uner.edu.ar/especializacion-en-politicas-publicas-de-ninez-adolescencia-y-familia-modalidad-distancia/",
+  "materias": [
+   "Estado, Políticas Públicas y Políticas Sociales",
+   "La construcción histórico-social de la infancia y la adolescencia",
+   "El enfoque de derechos y la protección integral de niñas, niños y adolescentes",
+   "Sistemas de Protección Integral de Derechos",
+   "Derecho a la convivencia familiar y medidas de protección integral y excepcional",
+   "Violencias de género. Abuso sexual infantil",
+   "La problemática de las adicciones",
+   "El adolescente en conflicto con la ley penal",
+   "Conformación de equipos de trabajo, lo grupal e institucional",
+   "Herramientas para la planificación estratégica de políticas públicas de niñez, adolescencia y familia",
+   "Adolescencia: participación y protagonismo",
+   "Herramientas de articulación y coordinación de políticas de niñez, adolescencia y familia a nivel nacional, provincial y municipal",
+   "Fortalecimiento familiar y comunitario",
+   "Trabajo Final de Integración. Herramientas metodológicas"
+  ]
+ },
+ {
+  "posgrado_id": "9c4d7fc3-b7c4-41d5-b215-447d1408d346",
+  "programa": "Maestría en Evaluación de Políticas Públicas",
+  "url": "https://www.fts.uner.edu.ar/maestria-en-evaluacion-de-politicas-publicas/",
+  "fuente": "https://www.fts.uner.edu.ar/maestria-en-evaluacion-de-politicas-publicas/",
+  "materias": [
+   "Fundamentos para el análisis sociopolítico",
+   "Política, Estado y Sociedad: teorías y desafíos del Siglo XXI",
+   "Metodología de investigación en Ciencias Sociales: Técnicas Cualitativas/Cuantitativas",
+   "Seminario Tesis",
+   "Métodos de análisis de Políticas Públicas",
+   "Cuestiones y Problemas de Políticas Públicas",
+   "Diseño y Gestión de Políticas Públicas",
+   "Análisis sectorial de Políticas Públicas",
+   "Gobierno, Administración y Gestión Pública. Problemáticas actuales",
+   "Las organizaciones ante la evaluación de políticas",
+   "Fundamentos de Evaluación de Políticas Públicas",
+   "Modelos y Metodologías de Evaluación Pública",
+   "Evaluación en Políticas Públicas aplicada",
+   "Desafíos y perspectivas de la evaluación de Políticas Públicas en América Latina"
+  ]
+ },
+ {
+  "posgrado_id": "b871e77b-f02f-43ec-a6f9-838dfc966d8b",
+  "programa": "Maestría en Trabajo Social",
+  "url": "https://www.fts.uner.edu.ar/maestria-en-trabajo-social/",
+  "fuente": "https://www.fts.uner.edu.ar/maestria-en-trabajo-social/",
+  "materias": [
+   "Intervención social como campo de las intervenciones profesionales",
+   "Escenarios y problemáticas de la intervención profesional de Trabajo Social",
+   "Seminario Internacional Debates contemporáneos en Trabajo Social",
+   "Fundamentos Epistemológicos de Trabajo Social",
+   "Aportes de la teoría social al campo profesional-disciplinar de Trabajo Social",
+   "Estado, Políticas Públicas y Ciudadanía",
+   "Políticas sociales contemporáneas",
+   "Metodologías de la Investigación Social",
+   "Taller de Tesis I",
+   "Taller de Tesis II",
+   "Taller de Tutoría I",
+   "Taller de Tutoría II"
+  ]
+ },
+ {
+  "posgrado_id": "6fe1b0f0-c672-45fb-ab6b-fa47aa488ea6",
+  "programa": "Especialización en Docencia Universitaria",
+  "url": "http://www.fcedu.uner.edu.ar/carreras/especializacion-y-maestria-en-docencia-universitaria/",
+  "fuente": "http://www.fcedu.uner.edu.ar/carreras/especializacion-y-maestria-en-docencia-universitaria/",
+  "materias": [
+   "La Universidad como Objeto de Conocimiento por la Acción",
+   "Pedagogía Universitaria",
+   "Epistemología de las Ciencias",
+   "Taller de Reflexión y Escritura Académica I",
+   "Psicología y Educación",
+   "Problemáticas del Currículum, la Enseñanza y la Evaluación en el Nivel Superior",
+   "Problemática Institucional Universitaria",
+   "Prácticas Académicas Universitarias I",
+   "Investigación y Extensión Universitaria",
+   "Taller de Tecnologías Educativas y Comunicacionales en la Enseñanza Superior",
+   "Investigación e Intervención en la Práctica Universitaria",
+   "Taller de Reflexión y Escritura Académica II"
+  ]
+ },
+ {
+  "posgrado_id": "e73d516f-1068-401d-be15-1f234760dbd2",
+  "programa": "Maestría en Docencia Universitaria",
+  "url": "http://www.fcedu.uner.edu.ar/carreras/especializacion-y-maestria-en-docencia-universitaria/",
+  "fuente": "http://www.fcedu.uner.edu.ar/carreras/especializacion-y-maestria-en-docencia-universitaria/",
+  "materias": [
+   "La Universidad como Objeto de Conocimiento por la Acción",
+   "Pedagogía Universitaria",
+   "Epistemología de las Ciencias",
+   "Taller de Reflexión y Escritura Académica I",
+   "Psicología y Educación",
+   "Problemáticas del Currículum, la Enseñanza y la Evaluación en el Nivel Superior",
+   "Problemática Institucional Universitaria",
+   "Prácticas Académicas Universitarias I",
+   "Investigación y Extensión Universitaria",
+   "Taller de Tecnologías Educativas y Comunicacionales en la Enseñanza Superior",
+   "Investigación e Intervención en la Práctica Universitaria",
+   "Taller de Reflexión y Escritura Académica II",
+   "Seminario de Investigación Social",
+   "Política, Gobierno y Gestión Universitaria",
+   "Didácticas Específicas",
+   "Taller de Tesis"
+  ]
+ },
+ {
+  "posgrado_id": "fa35e53b-8e43-498b-877a-7d5fdda2ef19",
+  "programa": "Maestría en Política y Gestión Universitaria",
+  "url": "https://www.fceco.uner.edu.ar/politica-y-gestion-univesitaria/",
+  "fuente": "https://www.fceco.uner.edu.ar/politica-y-gestion-univesitaria/",
+  "materias": [
+   "Historia de la Universidad Argentina",
+   "Gobierno y marco jurídico del sistema universitario",
+   "Gestión de la Extensión Universitaria",
+   "Gestión administrativa en la Universidad: sistemas de información y gestión de RRHH",
+   "Taller de Casos I",
+   "Políticas Públicas para la Educación Superior Universitaria",
+   "Gestión Académica en la Universidad",
+   "Planeamiento Institucional Universitario",
+   "Gestión presupuestaria en la Universidad",
+   "Taller de casos II",
+   "Gestión de las relaciones internacionales",
+   "Gestión de la 1+D+i y de la transferencia tecnológica",
+   "Diseño, formulación y evaluación de programas y proyectos",
+   "Taller de Trabajo final I",
+   "Taller de casos III",
+   "Evaluación institucional universitaria y de carreras",
+   "Taller de Trabajo final II",
+   "Educación Superior Comparada"
+  ]
+ },
+ {
+  "posgrado_id": "edb56612-c6cb-4868-b118-1493dfd17093",
+  "programa": "Especialización en Docencia Universitaria en Ciencias Económicas",
+  "url": "https://www.fcedu.uner.edu.ar/especializacion-en-docencia-universitaria-en-ciencias-economicas/",
+  "fuente": "https://www.fcedu.uner.edu.ar/especializacion-en-docencia-universitaria-en-ciencias-economicas/",
+  "materias": [
+   "Política y gestión universitaria",
+   "Problemáticas pedagógicas universitarias",
+   "La configuración de las trayectorias estudiantiles",
+   "La Gestión pedagógica del currículum universitario",
+   "Problemáticas de la enseñanza en las ciencias económicas",
+   "Estrategias de enseñanza y modalidades de evaluación",
+   "Políticas de articulación Universitaria",
+   "Taller de Tecnologías Educativas",
+   "Intervención de la práctica docente situada / Prácticas docentes universitarias"
+  ]
+ },
+ {
+  "posgrado_id": "5e953870-b521-404c-8eba-e2117b50c5c8",
+  "programa": "Maestría en Metodologías de la Investigación",
+  "url": "https://www.fceco.uner.edu.ar/posgrado/maestria-metodologias-investigacion/",
+  "fuente": "https://www.fceco.uner.edu.ar/posgrado/maestria-metodologias-investigacion/",
+  "materias": [
+   "Epistemología y Sociología de las Ciencias",
+   "Metodologías de la investigación",
+   "Administración y Gestión de la Investigación",
+   "Diseño de Instrumentos",
+   "Métodos cuantitativos y análisis Estadístico",
+   "Métodos cualitativos",
+   "Seminario Permanente de Tesis"
+  ]
+ },
+ {
+  "posgrado_id": "6ca975e9-8ddc-40e0-a4be-84dc8cbf2f25",
+  "programa": "Especialización en la Gestión de las Pequeñas y Medianas Empresas",
+  "url": "https://www.fcad.uner.edu.ar/academica/especializacion-en-la-gestion-de-las-pequenas-y-medianas-empresas-pymes/",
+  "fuente": "https://www.fcad.uner.edu.ar/academica/especializacion-en-la-gestion-de-las-pequenas-y-medianas-empresas-pymes/",
+  "materias": [
+   "Planeamiento, gestión y control en la PyME",
+   "Economía y contexto",
+   "Aspectos jurídicos en la PyME",
+   "Comercialización, globalización e integración",
+   "Las empresas familiares",
+   "La administración de recursos humanos en las PyMES",
+   "Administración Financiera",
+   "Innovación tecnológica y administración de la calidad",
+   "Tributación",
+   "Emprendedurismo o Creación de empresas",
+   "Temas de actualidad en Pymes",
+   "Integración y monografía"
+  ]
+ },
+ {
+  "posgrado_id": "cb76b2b8-a20f-4699-9fe0-079d9ea12c93",
+  "programa": "Especialización en Gestión de Pequeñas y Medianas Empresas",
+  "url": "https://www.fcad.uner.edu.ar/academica/especializacion-en-la-gestion-de-las-pequenas-y-medianas-empresas-pymes/",
+  "fuente": "https://www.fcad.uner.edu.ar/academica/especializacion-en-la-gestion-de-las-pequenas-y-medianas-empresas-pymes/",
+  "materias": [
+   "Planeamiento, gestión y control en la PyME",
+   "Economía y contexto",
+   "Aspectos jurídicos en la PyME",
+   "Comercialización, globalización e integración",
+   "Las empresas familiares",
+   "La administración de recursos humanos en las PyMES",
+   "Administración Financiera",
+   "Innovación tecnológica y administración de la calidad",
+   "Tributación",
+   "Emprendedurismo o Creación de empresas",
+   "Temas de actualidad en Pymes",
+   "Integración y monografía"
+  ]
+ },
+ {
+  "posgrado_id": "803f5464-fe1a-4249-ae7e-27828783072d",
+  "programa": "Maestría en Sistemas de Información",
+  "url": "https://www.fcad.uner.edu.ar/academica/maestria-en-sistemas-de-informacion/",
+  "fuente": "https://www.fcad.uner.edu.ar/academica/maestria-en-sistemas-de-informacion/",
+  "materias": [
+   "Ingeniería de Software",
+   "Organización y Sistemas de Información",
+   "Ciencia, Tecnología y Sociedad",
+   "Técnicas de Orientación a Objetos",
+   "Sistemas Distribuidos",
+   "Seguridad, Auditoría y Control de Sistemas de Información",
+   "Técnicas Avanzadas en Diseño de Software",
+   "Tópicos Avanzados de Bases de Datos",
+   "Reingeniería en los Negocios",
+   "Calidad en el Desarrollo de Software",
+   "Seminario de Tesis",
+   "Planificación Proyectos de Software"
+  ]
+ },
+ {
+  "posgrado_id": "7a5f82d6-eba9-41b7-a17d-d5a64e2b7e69",
+  "programa": "Maestría en Educación y Desarrollo Rural",
+  "url": "https://fca.uner.edu.ar/maestria-en-educacion-y-desarrollo-rural/",
+  "fuente": "https://fca.uner.edu.ar/wp-content/uploads/2022/02/plan_de_estudios_maestria_Educacion_Desarrollo_Rural.pdf",
+  "materias": [
+   "Procesos Culturales Latinoamericanos",
+   "Desarrollo Territorial",
+   "Políticas y Prácticas de la Educación Rural",
+   "Epistemología y Metodología de la Investigación",
+   "Sociología Rural",
+   "COLOQUIO: Políticas Regionales de Desarrollo y Educación",
+   "TALLER: Reflexión sobre las Prácticas Profesionales I",
+   "Educación Popular",
+   "Formulación y Gestión de Proyectos Sociales",
+   "Políticas de Sustentabilidad de los Territorios",
+   "Psicología Comunitaria",
+   "Innovación, Desarrollo Territorial y Educación",
+   "COLOQUIO: Sustentabilidad y Soberanía Alimentaria",
+   "TALLER: Reflexión sobre las Prácticas Profesionales II"
+  ]
+ },
+ {
+  "posgrado_id": "8f16a1c4-ebf6-45f8-a2b9-84350aabb375",
+  "programa": "Especialización en Alta Dirección de Agronegocios y Alimentos",
+  "url": "https://fca.uner.edu.ar/especializacion-en-alta-direccion-de-agronegocios-y-alimentos/",
+  "fuente": "https://fca.uner.edu.ar/wp-content/uploads/2022/04/RES_CS_037_17_con_AnexosIyII.pdf",
+  "materias": [
+   "Análisis y Gestión de Competitividad en las Cadenas Agroalimentarias",
+   "Dirección Estratégica y Planeamiento Empresario",
+   "Escenarios Agroalimentarios Internacionales",
+   "Negocios de Commodities",
+   "Negocios de Especialidades",
+   "Logística y Distribución de Alimentos",
+   "Formulación y Evaluación de Proyectos de Inversión y Riesgos"
+  ]
+ },
+ {
+  "posgrado_id": "cf69292f-9f6b-4fdb-9ddb-5d1be5925ec3",
+  "programa": "Especialización en Ciencia y Tecnología de Alimentos",
+  "url": "https://www.fcal.uner.edu.ar/academica/carreras/posgrado/especializacion-en-ciencia-y-tecnologia-de-alimentos/",
+  "fuente": "https://archivo.fcal.uner.edu.ar/files/comunicacion/Plan_de_Carrera_Especializaci%c3%b3n_en_Ciencia_y_Tecnolog%c3%ada_de_Alimentos_Final.docx.pdf",
+  "materias": [
+   "Química de los alimentos avanzada",
+   "Microbiología de los alimentos",
+   "Preservación de los alimentos",
+   "Introducción a los procesos industriales",
+   "Legislación alimentaria y rotulado nutricional",
+   "Higiene y Seguridad Industrial",
+   "Taller de Trabajo Final Integrador"
+  ]
+ },
+ {
+  "posgrado_id": "1ecbf46a-17af-4007-bf7a-b550fb399eaf",
+  "programa": "Especialización en Medicina del Trabajo",
+  "url": "https://www.unl.edu.ar/carreras/especializacion-en-medicina-del-trabajo/?ua_id=",
+  "fuente": "https://www.unl.edu.ar/carreras/especializacion-en-medicina-del-trabajo/?ua_id=",
+  "materias": [
+   "CONDICIONES Y MEDIO AMBIENTE EN EL TRABAJO",
+   "ÉTICA Y MEDICINA LEGAL",
+   "DERECHO DEL TRABAJO Y SEGURIDAD SOCIAL",
+   "SALUD LABORAL",
+   "ESTADÍSTICA MÉDICA",
+   "PATOLOGIA LABORAL",
+   "EPIDEMIOLOGÍA CLÍNICA",
+   "BIOINFORMATICA",
+   "SALUD MENTAL, TRABAJO Y RIESGO PSICOSOCIAL",
+   "TOXICOLOGÍA LABORAL",
+   "METODOLOGÍA DE LA INVESTIGACIÓN",
+   "GESTIÓN DE LOS SERVICIOS DE MEDICINA DEL TRABAJO",
+   "INVESTIGACIÓN CLÍNICA Y PRODUCCIÓN CIENTÍFICA",
+   "INCAPACIDADES LABORALES",
+   "TALLER INTEGRADOR"
+  ]
+ },
+ {
+  "posgrado_id": "4106a116-d8da-4814-92fc-ba217d79f902",
+  "programa": "Maestría en Políticas Públicas en Educación",
+  "url": "https://www.unl.edu.ar/carreras/maestria-en-politicas-publicas-para-la-educacion/?ua_id=",
+  "fuente": "https://www.unl.edu.ar/carreras/maestria-en-politicas-publicas-para-la-educacion/?ua_id=",
+  "materias": [
+   "Kairos (Módulo de inicio de la Maestría)",
+   "Hacer surgir lo nuevo de lo viejo",
+   "El Estado, lo político, la política",
+   "Identidad, sujetos y políticas",
+   "Problematizaciones sobre las instituciones educativas",
+   "Problematizaciones acerca de praxis y prácticas políticas/institucionales/ de oficios y profesionales en materia de educación",
+   "Comparar para decidir",
+   "Análisis y diseño de políticas, instituciones y proyectos",
+   "La enseñanza como problema político",
+   "Metodología",
+   "Deconstrucciones (La falsa neutralidad de las palabras y los números)",
+   "La evolución de las preguntas: ensayos de respuestas"
+  ]
+ },
+ {
+  "posgrado_id": "c182a8e0-f3f3-4953-8d7d-2cfd2df069ab",
+  "programa": "Maestría en Políticas Públicas de la Educación",
+  "url": "https://www.unl.edu.ar/carreras/maestria-en-politicas-publicas-para-la-educacion/",
+  "fuente": "https://www.unl.edu.ar/carreras/maestria-en-politicas-publicas-para-la-educacion/",
+  "materias": [
+   "Kairos (Módulo de inicio de la Maestría)",
+   "Hacer surgir lo nuevo de lo viejo",
+   "El Estado, lo político, la política",
+   "Identidad, sujetos y políticas",
+   "Problematizaciones sobre las instituciones educativas",
+   "Problematizaciones acerca de praxis y prácticas políticas/institucionales/ de oficios y profesionales en materia de educación",
+   "Comparar para decidir",
+   "Análisis y diseño de políticas, instituciones y proyectos",
+   "La enseñanza como problema político",
+   "Metodología",
+   "Deconstrucciones (La falsa neutralidad de las palabras y los números)",
+   "La evolución de las preguntas: ensayos de respuestas"
+  ]
+ },
+ {
+  "posgrado_id": "55ac19ea-3b76-4b53-a5e3-7f10c2f5c930",
+  "programa": "Maestría en Ciencias Veterinarias",
+  "url": "https://www.unl.edu.ar/carreras/maestria-en-ciencias-veterinarias/?ua_id=",
+  "fuente": "https://www.unl.edu.ar/carreras/maestria-en-ciencias-veterinarias/?ua_id=",
+  "materias": [
+   "Metodología de la Investigación Científica",
+   "Epistemología",
+   "Biblioteca y Redacción Científica",
+   "Estadística. Métodos no Paramétricos",
+   "Epidemiología – Análisis Multivariantes",
+   "Diseño Experimental",
+   "Biología Celular y Molecular Aplicada",
+   "Aseguramiento de la Inocuidad y Gestión de la Calidad de los Alimentos",
+   "Administración y Gerenciamiento de la Empresa Agropecuaria",
+   "Nutrición Aplicada",
+   "Mecanismos de la Interacción Patógeno-Hospedador",
+   "Tecnologías Aplicadas a la Reproducción Animal",
+   "Ecología Veterinarias",
+   "Toxicología Aplicada"
+  ]
+ },
+ {
+  "posgrado_id": "5d01c373-110e-44f8-a08f-78fa931ab339",
+  "programa": "Especialización en Vinculación y Gestión Tecnológica",
+  "url": "https://www.unl.edu.ar/carreras/especializacion-en-vinculacion-y-gestion-tecnologica/?ua_id=",
+  "fuente": "https://www.unl.edu.ar/carreras/especializacion-en-vinculacion-y-gestion-tecnologica/?ua_id=",
+  "materias": [
+   "Introducción a la Gestión de la Vinculación Tecnológica",
+   "Responsabilidad Social Organizacional y Desarrollo Sostenible",
+   "Administración estratégica en gestión de la innovación",
+   "Economía de la Innovación",
+   "Instrumentos Jurídicos para la Vinculación Tecnológica",
+   "Innovación y conocimiento para el desarrollo territorial",
+   "Negocios Tecnológicos",
+   "Paradigma tecnológico y socioproductivo",
+   "Gestión del Cambio",
+   "Formulación de proyectos",
+   "Información tecnológica como herramienta de desarrollo",
+   "Innovación Ágil",
+   "Taller de Comunicación",
+   "Taller de Proyecto Final"
+  ]
+ },
+ {
+  "posgrado_id": "5ebfb07e-3c89-4af3-8d39-c57672910ac7",
+  "programa": "Especialización en Sindicatura Concursal",
+  "url": "https://www.unl.edu.ar/carreras/especializacion-en-sindicatura-concursal/?ua_id=",
+  "fuente": "https://www.unl.edu.ar/carreras/especializacion-en-sindicatura-concursal/?ua_id=",
+  "materias": [
+   "Derecho Procesal",
+   "Gestión y Auditoría de Empresas en Crisis",
+   "Derecho Concursal I",
+   "Práctica Concursal I",
+   "Derecho Concursal II",
+   "Práctica Concursal II",
+   "Seminario de Práctica Profesional, con elaboración de Trabajo Final Integrador"
+  ]
+ },
+ {
+  "posgrado_id": "649acf9a-2310-4014-ae83-4def795b5121",
+  "programa": "Maestría en Contabilidad y Auditoría",
+  "url": "https://www.unl.edu.ar/carreras/maestria-en-contabilidad-y-auditoria/?ua_id=",
+  "fuente": "https://www.unl.edu.ar/carreras/maestria-en-contabilidad-y-auditoria/?ua_id=",
+  "materias": [
+   "La Contabilidad Patrimonial",
+   "Confección y Análisis de Estados Contables",
+   "Auditoría Externa de Estados Contables",
+   "Sistemas Contables y Auditoría en Entes Especiales",
+   "La Contabilidad de Gestión",
+   "Auditoría Interna",
+   "Sistemas de Información para la planificación y el control de gestión",
+   "Finanzas de Empresas",
+   "Gobierno Corporativo y Responsabilidad Social Organizacional",
+   "Metodología de la Investigación",
+   "Taller de Trabajo Final"
+  ]
+ },
+ {
+  "posgrado_id": "669364f8-426f-4adb-88a5-725042e3cfab",
+  "programa": "Especialización en Medicina Legal",
+  "url": "https://www.unl.edu.ar/carreras/especializacion-en-medicina-legal/?ua_id=",
+  "fuente": "https://www.unl.edu.ar/carreras/especializacion-en-medicina-legal/?ua_id=",
+  "materias": [
+   "Deontología médica y bioética",
+   "Introducción al derecho",
+   "Metodología de la investigación",
+   "Derecho del trabajo y seguridad social",
+   "Medicina del trabajo, del deporte y del seguro",
+   "Toxicología",
+   "Derecho civil – Parte general",
+   "Derecho de familia",
+   "Psicopatología",
+   "Criminología",
+   "Derecho penal",
+   "Lesionología",
+   "Derecho procesal penal",
+   "Tanatología",
+   "Criminalística",
+   "Asfixiología",
+   "Derecho procesal civil",
+   "Pericias médicas"
+  ]
+ },
+ {
+  "posgrado_id": "66d28e0b-c411-4a11-9696-2d7be4a40498",
+  "programa": "Maestría en Responsabilidad Social Organizacional",
+  "url": "https://www.unl.edu.ar/carreras/maestria-en-responsabilidad-social-organizacional/?ua_id=",
+  "fuente": "https://www.unl.edu.ar/carreras/maestria-en-responsabilidad-social-organizacional/?ua_id=",
+  "materias": [
+   "Introducción al campo de la Responsabilidad Social",
+   "Teorías y Enfoques de la Responsabilidad Social",
+   "Gestión de los Grupos de Interés",
+   "Gobierno de las Organizaciones y Responsabilidad Social",
+   "Administración Estratégica de la Responsabilidad Social",
+   "Gestión de la Responsabilidad Social de las Organizaciones",
+   "Marketing de Sostenibilidad",
+   "Transparencia y Rendición de Cuentas – Accountability",
+   "Informes de Rendición de Cuentas en Responsabilidad Social",
+   "Finanzas e Inversión Sostenible",
+   "Economía Sostenible"
+  ]
+ },
+ {
+  "posgrado_id": "a5babafb-c8d4-45ec-a304-ff465c67930b",
+  "programa": "Maestría en Extensión Rural para el Desarrollo",
+  "url": "https://www.unl.edu.ar/carreras/maestria-en-extension-agropecuaria/?ua_id=",
+  "fuente": "https://www.unl.edu.ar/carreras/maestria-en-extension-agropecuaria/?ua_id=",
+  "materias": [
+   "INTRODUCCIÓN A LA GESTIÓN ESTRATÉGICA DE EMPRESAS RURALES",
+   "EL QUEHACER FILOSÓFICO Y LA EVOLUCIÓN DEL PENSAMIENTO CIENTÍFICO",
+   "CONCEPTOS, ESTRATEGIAS Y PRÁCTICAS EDUCATIVOPEDAGÓGICAS PARA LA INTERVENCIÓN EN EL MEDIO RURAL",
+   "NÚCLEO DE EXTENSIÓNRURAL I: “EXTENSIÓN RURAL, COMPLEJIDAD Y TIPOS SOCIALES AGRARIOS”",
+   "METODOLOGÍA DE INVESTIGACIÓN SOCIAL I: “BASES PARA LA PRODUCCIÓN CIENTÍFICA EN LAS CIENCIAS SOCIALES APLICADAS”",
+   "EL SISTEMA AGROALIMENTARIO Y LOS AGRONEGOCIOS",
+   "EL LUGAR DE LA PSICOLOGÍA EN LA PROBLEMÁTICA RURAL",
+   "LOS FUNDAMENTOS TEÓRICOS EN EL DEBATE DEL DESARROLLO",
+   "INSTITUCIONES Y ORGANIZACIONES COMO ACTORES RELEVANTES DEL DESARROLLO TERRITORIAL SUSTENTABLE",
+   "CONCEPTOS Y ESTRATEGIAS COMUNICACIONALES EN ESPACIOS RURBANOS",
+   "DESARROLLO Y TERRITORIO. PROBLEMÁTICAS LATINOAMERICANAS",
+   "EL CONOCIMIENTO ANTROPOLÓGICO EN EL PENSAMIENTO SOBRE EL TERRITORIO: APORTES A LA PRÁCTICA DEL EXTENSIONISTA",
+   "NÚCLEO DE EXTENSIÓN RURAL II: “LA PRÁCTICA EXTENSIONISTA EN COMUNIDADES RURALES COMO ESPACIOS SOCIOPRODUCTIVOS COMPLEJOS”",
+   "METODOLOGÍA DE INVESTIGACIÓN SOCIAL II: “EL ANÁLISIS MULTIVARIADO Y LAS METODOLOGÍAS CUALITATIVAS EN LA INVESTIGACIÓN SOCIAL”",
+   "EL DEBATE ÉTICO Y EPISTEMOLÓGICO DE LA RELACIÓN SOCIEDAD NATURALEZA EN EL DESARROLLO RURAL",
+   "LA PLANEACIÓN EN LA CONSTRUCCIÓN DE TERRITORIOS COMPLEJOS",
+   "NÚCLEO DE EXTENSIÓN RURAL III: “LA EXTENSIÓN RURAL EN EL TERRITORIO: POLÍTICAS PÚBLICAS Y PROYECTOS DE DESARROLLO”",
+   "METODOLOGÍA DE INVESTIGACIÓN SOCIAL III: “LA TRIANGULACIÓN DE MÉTODOS Y EL DISEÑO DE LOS INSTRUMENTOS DE RECOLECCIÓN DE DATOS”"
+  ]
+ },
+ {
+  "posgrado_id": "a5c76c65-6072-4a24-b38d-7ebf26cfcfc6",
+  "programa": "Especialización en Auditoría Médica",
+  "url": "https://www.unl.edu.ar/carreras/especializacion-en-auditoria-medica/?ua_id=",
+  "fuente": "https://www.unl.edu.ar/carreras/especializacion-en-auditoria-medica/?ua_id=",
+  "materias": [
+   "MODELOS Y SISTEMAS SANITARIOS EN EL MUNDO. SISTEMA DE SALUD ARGENTINO. MODALIDADES DE ATENCIÓN MÉDICA. APS",
+   "ORGANIZACIÓN. PARADIGMAS DE LAS ORGANIZACIONES DE SALUD. MODALIDADES, MODELOS Y SISTEMAS DE ATENCIÓN MÉDICA. GESTIÓN Y EFECTIVIDAD CLÍNICA Y SANITARIA",
+   "CALIDAD DE LA ATENCIÓN MÉDICA Y DE LOS SISTEMAS DE SALUD. CULTURA DEL ERROR Y SEGURIDAD DEL PACIENTE",
+   "AUDITORIA MÉDICA: CRITERIOS DE LA AUDITORÍA Y CONTROL DE CALIDAD DE LA ATENCIÓN MÉDICA Y EL SISTEMA DE SALUD",
+   "METODOLOGÍA DE LA INVESTIGACIÓN. INFORMACIÓN, REGISTRO Y DOCUMENTACIÓN MÉDICA. MEDICINA BASADA EN LA EVIDENCIA",
+   "EPIDEMIOLOGÍA EN LA PRÁCTICA DE LA AUDITORÍA MÉDICA",
+   "TALLER INTEGRADOR I",
+   "RESPONSABILIDAD LEGAL Y BIOÉTICA. LA SALUD COMO DERECHO",
+   "INNOVACIONES SANITARIAS Y EVALUACIÓN DE LA TECNOLOGÍA MÉDICA. INFORMÁTICA APLICADA A LA CALIDAD EN AUDITORÍA MÉDICA",
+   "ECONOMÍA DE LA SALUD. COSTOS DE GASTOS Y FORMAS DE PAGO. FARMACOECONOMÍA",
+   "AUDITORÍA DE GESTIÓN DE OBRAS SOCIALES Y MEDICINA PREPAGA",
+   "AUDITORIA INTERNA Y GESTIÓN EN LOS HOSPITALES Y CLÍNICAS",
+   "AUDITORÍA DE LAS PRESTACIONES MÉDICAS",
+   "TALLER INTEGRADOR II"
+  ]
+ },
+ {
+  "posgrado_id": "b49737b3-b8c3-4946-a206-bd7e4c219c1c",
+  "programa": "Especialización en Buiatría",
+  "url": "https://www.unl.edu.ar/carreras/especializacion-en-buiatria/?ua_id=",
+  "fuente": "https://www.unl.edu.ar/carreras/especializacion-en-buiatria/?ua_id=",
+  "materias": [
+   "Bioestadística Aplicada",
+   "Farmacología Aplicada",
+   "Anestesias y Cirugías del Bovino",
+   "Actualización en Patogenia y Diagnóstico de enfermedades metabólicas, infecciosas, parasitarias y tóxicas",
+   "Planificación de Programas de Salud",
+   "Utilización de Recursos Forrajeros",
+   "Nutrición Animal",
+   "Alimentación Práctica del Ganado Bovino",
+   "Manejo Reproductivo de Rodeos Bovinos",
+   "Manejo del Rodeo Lechero",
+   "Calidad de Leche y Tecnología de Ordeño",
+   "Manejo del Rodeo de Carne",
+   "Mejoramiento Animal",
+   "Dirección de Recursos Humanos",
+   "Administración Rural",
+   "Cadena Agroalimentaria Láctea",
+   "Cadena Agroalimentaria Cárnica",
+   "Taller para la Elaboración del Informe Final Integrador"
+  ]
+ },
+ {
+  "posgrado_id": "bda2878b-1b49-4e43-b3c9-39d6e8f0edec",
+  "programa": "Especialización en Dirección y Gestión de Organizaciones Públicas",
+  "url": "https://www.unl.edu.ar/carreras/especializacion-en-direccion-y-gestion-de-organizaciones-publicas/?ua_id=",
+  "fuente": "https://www.unl.edu.ar/carreras/especializacion-en-direccion-y-gestion-de-organizaciones-publicas/?ua_id=",
+  "materias": [
+   "Modelos Organizativos Públicos",
+   "Gestión Estratégica de Recursos Humanos en Organizaciones Públicas",
+   "Administración Financiera Pública",
+   "Economía Gubernamental",
+   "Análisis Institucional de Organizaciones Públicas",
+   "Planificación y Rendición de Cuentas por Resultados",
+   "Evaluación de Resultados e Impactos de Organizaciones y Programa Públicos",
+   "Conducción y Gerencia en Instituciones Públicas"
+  ]
+ },
+ {
+  "posgrado_id": "d72b1938-a4cb-4fb1-b8ad-e302be24fe20",
+  "programa": "Maestría en Didáctica de las Ciencias Experimentales",
+  "url": "https://www.unl.edu.ar/carreras/maestria-en-didactica-de-las-ciencias-experimentales/?ua_id=",
+  "fuente": "https://www.unl.edu.ar/carreras/maestria-en-didactica-de-las-ciencias-experimentales/?ua_id=",
+  "materias": [
+   "Epistemología",
+   "Estadística Aplicada – Ciencias Sociales y Experimentales",
+   "Fundamentos psicológicos del aprendizaje",
+   "El diseño curricular en las Cs Experimentales",
+   "Introducción a la comunicación científica",
+   "Estrategias de trabajo en el aula",
+   "Taller de Tesis I",
+   "Metodología de la Investigación Didáctica",
+   "Taller de Tesis II"
+  ]
+ },
+ {
+  "posgrado_id": "4382bf77-3182-4220-b875-d4ba99c6cf60",
+  "programa": "Maestría en Teoría Constitucional y Derechos Humanos",
+  "url": "https://www.unl.edu.ar/carreras/maestria-en-teoria-constitucional-y-derechos-humanos/?ua_id=",
+  "fuente": "https://www.fcjs.unl.edu.ar/mtc/plan-de-estudios/",
+  "materias": [
+   "Teoría General del Estado",
+   "Estado Democrático de Derecho",
+   "Derechos Humanos",
+   "Teoría Constitucional",
+   "Sistemas Políticos Comparados",
+   "Constitucionalización del Derecho Internacional Público e Internacionalización del Derecho Constitucional – Derechos Humanos, Derecho Humanitario e Integración",
+   "Metodología de la Investigación Social",
+   "Taller de Tesis"
+  ]
+ },
+ {
+  "posgrado_id": "081b249d-af50-4b78-9bd7-437297d4a04d",
+  "programa": "Maestría en Sociología Jurídica",
+  "url": "https://www.jursoc.unlp.edu.ar/index.php/posgrado/item/4434-maestria-sociologia-juridica-a-distancia.html",
+  "fuente": "https://www.jursoc.unlp.edu.ar/index.php/posgrado/item/4434-maestria-sociologia-juridica-a-distancia.html",
+  "materias": [
+   "Sociología Jurídica",
+   "Teoría Social",
+   "Sociología de las Organizaciones",
+   "Sociología de la Familia",
+   "Sociología del Acceso al Sistema Legal",
+   "Metodología y Técnicas de la Investigación Social",
+   "Taller de Tesis"
+  ]
+ },
+ {
+  "posgrado_id": "d966b19f-9d79-46ae-b869-1f4e8b09a084",
+  "programa": "Especialización en Derecho Constitucional",
+  "url": "https://www.jursoc.unlp.edu.ar/index.php/posgrado/item/4430-especializacion-derecho-constitucional.html",
+  "fuente": "https://www.jursoc.unlp.edu.ar/index.php/posgrado/item/4430-especializacion-derecho-constitucional.html",
+  "materias": [
+   "El Constitucionalismo",
+   "Supremacía y Control Constitucional",
+   "Derecho Constitucional del Poder",
+   "Derecho Constitucional Internacional",
+   "Derechos y Libertades I",
+   "Seguridad Jurídica y Garantías Constitucionales",
+   "Derechos y Libertades II",
+   "Derecho Constitucional Procesal I",
+   "Derechos y Libertades III",
+   "Límites a los Derechos y Libertades"
+  ]
+ },
+ {
+  "posgrado_id": "6bc2b197-82fa-430a-bb41-c516f3eed904",
+  "programa": "Especialización en Derecho Empresario",
+  "url": "https://www.jursoc.unlp.edu.ar/index.php/posgrado/item/4429-especializacion-derecho-empresario.html",
+  "fuente": "https://www.jursoc.unlp.edu.ar/index.php/posgrado/item/4429-especializacion-derecho-empresario.html",
+  "materias": [
+   "Negociación y Solución de Controversias",
+   "Contabilidad",
+   "Financiación de la Actividad Empresaria",
+   "Comercialización",
+   "Contratación con el Estado",
+   "Recursos Humanos",
+   "Derecho Penal Económico",
+   "Derecho Societario",
+   "Derecho Concursal",
+   "Economía, Moneda, Derecho Bancario",
+   "Proceso Productivo",
+   "Derecho Informático",
+   "Responsabilidad Civil por Daños",
+   "Derecho Tributario"
+  ]
+ },
+ {
+  "posgrado_id": "ee3c423c-d710-4565-ae27-fe7c15374755",
+  "programa": "Especialización en Documentación y Registración Inmobiliaria",
+  "url": "https://www.jursoc.unlp.edu.ar/index.php/posgrado/item/4426-especializacion-documentacion-y-registracion-inmobiliaria.html",
+  "fuente": "https://www.jursoc.unlp.edu.ar/index.php/posgrado/item/4426-especializacion-documentacion-y-registracion-inmobiliaria.html",
+  "materias": [
+   "Derecho Documental",
+   "Derecho Inmobiliario I",
+   "Ordenamiento Territorial y Planimetría",
+   "Derecho Notarial",
+   "Derecho Registral Inmobiliario",
+   "Derecho Internacional Privado",
+   "Derecho Inmobiliario II",
+   "Técnica Documental",
+   "Metodología de la Investigación",
+   "Derecho Inmobiliario III",
+   "Técnica Registral",
+   "Derecho Tributario I",
+   "Contratos Agrarios",
+   "Derecho Tributario II"
+  ]
+ },
+ {
+  "posgrado_id": "578a7ca6-a9fe-40d5-8ff8-00ef437cfcf4",
+  "programa": "Especialización en Extensión Universitaria",
+  "url": "https://unlp.edu.ar/extension/especializacion-en-extension-universitaria-118948",
+  "fuente": "https://unlp.edu.ar/extension/especializacion-en-extension-universitaria-118948",
+  "materias": [
+   "Fundamentos teóricos-epistemológicos y trayectoria histórica de la extensión en Argentina y América Latina",
+   "La extensión y la producción de conocimiento: perspectivas contemporáneas en comunicación y educación",
+   "Estrategias metodológicas del hacer extensionista: debates contemporáneos y perspectivas en diálogo",
+   "La perspectiva de promoción de derechos, géneros y cuidados en la extensión universitaria",
+   "Territorios y actores de la extensión",
+   "Herramientas para el proceso de elaboración de Trabajos Finales Integradores (TFI)"
+  ]
+ },
+ {
+  "posgrado_id": "34e5a514-147a-41a9-bafd-15f963579f25",
+  "programa": "Especialización en Geociencias de Exploración y Desarrollo de Hidrocarburos",
+  "url": "https://www.fcnym.unlp.edu.ar/especializacion",
+  "fuente": "https://www.fcnym.unlp.edu.ar/especializacion",
+  "materias": [
+   "Geología aplicada a los hidrocarburos",
+   "Evaluación de proyectos",
+   "Métodos potenciales y electromagnéticos de prospección",
+   "Adquisición y procesamiento sísmico",
+   "Medioambiente y seguridad",
+   "Interpretación sísmica",
+   "Play análisis",
+   "Operaciones geológicas de pozos",
+   "Desarrollo de yacimientos",
+   "Atributos sísmicos",
+   "Sísmica de pozo y microsísmica",
+   "Yacimientos no convencionales"
+  ]
+ },
+ {
+  "posgrado_id": "68ded201-f0bc-4d0d-958c-4a0bbaf9dfe7",
+  "programa": "Maestría en Conservación, Restauración e Intervención del Patrimonio Arquitectónico y Urbano",
+  "url": "https://www.fau.unlp.edu.ar/contenidos/graduados-as/carreras-de-posgrado/maestria-en-conservacion-y-restauracion-del-patrimonio-arquitectonico-y-urbano-crip",
+  "fuente": "https://www.fau.unlp.edu.ar/contenidos/graduados-as/carreras-de-posgrado/maestria-en-conservacion-y-restauracion-del-patrimonio-arquitectonico-y-urbano-crip",
+  "materias": [
+   "Teorías e historia de la conservación y restauración del patrimonio urbano y arquitectónico",
+   "Metodologías de análisis histórico",
+   "Historia de la Arquitectura argentina y latinoamericana",
+   "Historia del Arte argentino y latinoamericano",
+   "Metodologías de relevamiento, catálogo e inventario y técnicas de registro y documentación",
+   "Problemas de Ciudad y Patrimonio",
+   "Morfología urbano arquitectónica e historia",
+   "Análisis lingüístico y tipológico",
+   "Aspectos técnicos y estructurales del proyecto de intervención",
+   "Proyecto de intervención arquitectónica I",
+   "Proyecto de intervención urbana",
+   "Aspectos normativos y gestión de obras patrimoniales",
+   "Patologías constructivas de edificios históricos",
+   "Innovación tecnológica en obras históricas",
+   "Patrimonios arqueológicos y proyecto museográfico",
+   "Monumentos históricos nacionales y Sitios de Memoria",
+   "Proyecto de intervención arquitectónica II",
+   "Taller de Seguimiento de obra y talleres de restauro"
+  ]
+ },
+ {
+  "posgrado_id": "7ed1e77e-746f-49e2-b755-89db4b5e5134",
+  "programa": "Especialización en Higiene y Seguridad Laboral en la Industria de la Construcción",
+  "url": "https://www.fau.unlp.edu.ar/contenidos/graduados-as/carreras-de-posgrado/especializacion-en-higiene-y-seguridad-laboral-en-la-industria-de-la-construccion-hyslic",
+  "fuente": "https://www.fau.unlp.edu.ar/contenidos/graduados-as/carreras-de-posgrado/especializacion-en-higiene-y-seguridad-laboral-en-la-industria-de-la-construccion-hyslic",
+  "materias": [
+   "Medio Ambiente de Trabajo",
+   "Procesos de Producción",
+   "Gestión de la Prevención",
+   "Diagnóstico Situacional",
+   "Integración I – Taller e investigación",
+   "Higiene en Obras",
+   "Métodos y Técnicas de Investigación",
+   "Seguridad en Obras",
+   "Fisiología del Trabajo",
+   "Integración II – Taller e Investigación",
+   "Inserción Laboral. Taller e investigación",
+   "Ergonomía",
+   "Toxicología y Enfermedades Profesionales",
+   "Integración III – Taller e investigación"
+  ]
+ },
+ {
+  "posgrado_id": "cfc9b2cb-20f6-45ac-b540-b345a986fe14",
+  "programa": "Maestría en Proyecto Arquitectónico y Urbano",
+  "url": "https://www.fau.unlp.edu.ar/contenidos/graduados-as/carreras-de-posgrado/maestria-en-proyecto-arquitectonico-y-urbano-pau",
+  "fuente": "https://www.fau.unlp.edu.ar/contenidos/graduados-as/carreras-de-posgrado/maestria-en-proyecto-arquitectonico-y-urbano-pau",
+  "materias": [
+   "Taller de I.P.: El proyecto moderno",
+   "Teoría del proyecto",
+   "Arquitectura y campos del pensamiento",
+   "Taller de I.P.: El proyecto contemporáneo",
+   "Procesos digitales",
+   "Disciplinas proyectuales",
+   "Taller de I.P.: El proyecto urbano",
+   "Crítica y enseñanza del proyecto",
+   "Análisis y registro contextual",
+   "Seminario metodología de la I.P",
+   "Seminario de escritura",
+   "Taller de tesis"
+  ]
+ },
+ {
+  "posgrado_id": "00943223-78f5-4f58-b4bf-f5b2ede37b86",
+  "programa": "Maestría en Educación en Ciencias Exactas y Naturales",
+  "url": "https://www.fahce.unlp.edu.ar/facultad/secretarias-y-prosecretarias/posgrado/maestria/maestria-en-educacion-en-ciencias-exactas-y-naturales-a-distancia",
+  "fuente": "https://www.fahce.unlp.edu.ar/facultad/secretarias-y-prosecretarias/posgrado/maestria/maestria-en-educacion-en-ciencias-exactas-y-naturales-a-distancia/plan-de-estudios",
+  "materias": [
+   "Fundamentos para el aprendizaje de las Ciencias Exactas y Naturales",
+   "Historia de la ciencia, tensiones epistemológicas y alternativas didácticas en la Educación en Ciencias",
+   "Génesis, construcción y perspectivas de la Didáctica de las Ciencias Naturales y Exactas",
+   "Didáctica Específica de las Ciencias Exactas y Naturales",
+   "La evaluación y sus nuevos significados en la enseñanza de las Ciencias Exactas y Naturales",
+   "Teoría y desarrollo curricular en Educación en Ciencias Exactas y Naturales",
+   "La interacción discursiva y la construcción de conocimiento en el aula",
+   "Metodología de la investigación educativa. Los procesos de investigación en los campos de la educación específicos de las disciplinas"
+  ]
+ },
+ {
+  "posgrado_id": "8332db54-9ea7-4f91-9756-6c2ed114e4c3",
+  "programa": "Especialización en Gestión de Información Científica y Tecnológica",
+  "url": "https://www.fahce.unlp.edu.ar/facultad/secretarias-y-prosecretarias/posgrado/especializacion/especializacion-en-gestion-de-informacion-cientifica-y-tecnologica?_gl=1*1ost3js*_ga*MTcxODI1NzI1OS4xNzMyMTk2NjY2*_ga_JSX0RPJKK5*czE3NzAyMDgwNTUkbzI0JGcxJHQxNzcwMjA5ODkzJGo5JGwwJGgw",
+  "fuente": "https://www.fahce.unlp.edu.ar/facultad/secretarias-y-prosecretarias/posgrado/especializacion/especializacion-en-gestion-de-informacion-cientifica-y-tecnologica/plan-de-estudios",
+  "materias": [
+   "La institucionalización y profesionalización de la ciencia en Argentina y Latinoamérica",
+   "Aspectos legales de la información científica y tecnológica",
+   "Diseño y gestión de Sistemas de Información de Ciencia y Tecnología",
+   "Representación y organización del conocimiento de dominios científicos",
+   "Estadística aplicada",
+   "Métricas de información CyT",
+   "Taller de Práctica",
+   "Taller de Trabajo Final Integrador"
+  ]
+ },
+ {
+  "posgrado_id": "f3dd2ffc-fb92-4f4d-a1c1-2e60434d1a68",
+  "programa": "Maestría en Conservación, Restauración, Intervención del Patrimonio",
+  "url": "https://www.fau.unlp.edu.ar/posgrado/seminarios-abiertos-maestria-crip",
+  "fuente": "https://www.fau.unlp.edu.ar/contenidos/graduados-as/carreras-de-posgrado/maestria-en-conservacion-y-restauracion-del-patrimonio-arquitectonico-y-urbano-crip",
+  "materias": [
+   "Teorías e historia de la conservación y restauración del patrimonio urbano y arquitectónico",
+   "Metodologías de análisis histórico",
+   "Historia de la Arquitectura argentina y latinoamericana",
+   "Historia del Arte argentino y latinoamericano",
+   "Metodologías de relevamiento, catálogo e inventario y técnicas de registro y documentación",
+   "Problemas de Ciudad y Patrimonio",
+   "Morfología urbano arquitectónica e historia",
+   "Análisis lingüístico y tipológico",
+   "Aspectos técnicos y estructurales del proyecto de intervención",
+   "Proyecto de intervención arquitectónica I",
+   "Proyecto de intervención urbana",
+   "Aspectos normativos y gestión de obras patrimoniales",
+   "Patologías constructivas de edificios históricos",
+   "Innovación tecnológica en obras históricas",
+   "Patrimonios arqueológicos y proyecto museográfico",
+   "Monumentos históricos nacionales y Sitios de Memoria",
+   "Proyecto de intervención arquitectónica II",
+   "Taller de Seguimiento de obra y talleres de restauro"
+  ]
+ },
+ {
+  "posgrado_id": "5953de3c-a82e-4bed-baa8-d549d133acbd",
+  "programa": "Maestría en Educación, Imagen y Lenguajes Contemporáneos",
+  "url": "https://unr.edu.ar/maestria-en-educacion-imagen-y-lenguajes-contemporaneos/",
+  "fuente": "https://drive.google.com/uc?export=download&id=1zgdwxNKcGrv37pxlXjau8TzEOQrr9fzL",
+  "materias": [
+   "Epistemología de las ciencias sociales",
+   "Metodología de la investigación en educación y comunicación",
+   "Taller de Tesis I",
+   "Taller de Tesis II",
+   "Culturas contemporáneas, comunicación y educación",
+   "Semióticas de la imagen y los lenguajes contemporáneos",
+   "Las formas de lo escolar entre la Modernidad y la cultura contemporánea",
+   "Políticas y experiencias de pedagogías de la imagen",
+   "Lenguajes, tecnologías y didácticas",
+   "Diseño, implementación y evaluación de proyectos pedagógicos y comunicacionales",
+   "Seminario de autor: Corrientes actuales en los debates sobre cultura, lenguajes y transmisión",
+   "Memoria, transmisión y narrativas visuales",
+   "Pedagogías urbanas, artes y espacio público"
+  ]
+ },
+ {
+  "posgrado_id": "78cf8595-b8f9-48bb-bbae-15a5d547802e",
+  "programa": "Maestría en Humanidades Aumentadas",
+  "url": "https://unr.edu.ar/maestria-en-humanidades-aumentadas/",
+  "fuente": "https://drive.google.com/uc?export=download&id=16bW83t9AkeBnLMD_WbdQAxT6NRrC51WO",
+  "materias": [
+   "Maneras de leer en la era digital",
+   "Teorías Contemporáneas del Arte y la Cultura",
+   "Cartografías I. Museo, Archivos, Laboratorios",
+   "Serendipias y ficciones especulativas",
+   "Laboratorio de Humanidades Aumentadas I",
+   "Proyectuales de Integración I",
+   "Crítica de la Imagen y Cultura Transmedia",
+   "Cartografías II. Mapas, e-topías, cuerpos",
+   "Proyectuales de Integración II",
+   "Taller de Datos",
+   "Laboratorio de Humanidades Aumentadas II",
+   "Proyectuales de Integración III",
+   "Proyectuales de Integración IV"
+  ]
+ },
+ {
+  "posgrado_id": "9c1e85a0-97b5-4413-a985-55f22db69403",
+  "programa": "Especialización en Política y Gestión de las Infraestructuras",
+  "url": "https://unr.edu.ar/especializacion-en-politica-y-gestion-de-las-infraestructuras/",
+  "fuente": "https://drive.google.com/uc?export=download&id=1QYKxTwaeUtCzsblnLMJ56wx79cOArEUu",
+  "materias": [
+   "Estado y Políticas Públicas de las Infraestructuras",
+   "La Infraestructura Pública y el Sector Privado",
+   "Agua y Saneamiento en la Salud Pública",
+   "Planificación Urbano Territorial I",
+   "Hábitat Urbano y Políticas Públicas",
+   "Transporte, Logística e Infraestructura",
+   "Tecnologías de la Información y Comunicaciones en el Desarrollo Económico",
+   "Energía para el Desarrollo Sostenible",
+   "Recursos Hídricos",
+   "Sistemas de Tratamiento y Distribución de Agua Potable",
+   "Tratamiento de Efluentes",
+   "Transporte de cargas y pasajeros",
+   "Transporte Fluvio-Marítimo",
+   "Transporte Aéreo",
+   "Planificación Urbano Territorial II",
+   "Energía Eléctrica: Generación, Transmisión y Distribución",
+   "Explotación de Hidrocarburos Convencionales",
+   "Redes de Telecomunicaciones",
+   "Fuentes de Energía No Convencionales",
+   "Banda Ancha y brecha digital",
+   "Mercado y Políticas de Vivienda",
+   "Planificación Territorial de la Inversión en Infraestructuras",
+   "Organismos Financieros Internacionales",
+   "Financiamiento y Desarrollo de Grandes Infraestructuras",
+   "Taller Preparatorio del Trabajo Final"
+  ]
+ },
+ {
+  "posgrado_id": "d350b34b-b544-4a1e-a815-b95b16632282",
+  "programa": "Especialización en Gestión de la Innovación y la Vinculación Tecnológica",
+  "url": "https://unr.edu.ar/especializacion-en-gestion-de-la-innovacion-y-la-vinculacion-tecnologica/",
+  "fuente": "https://drive.google.com/uc?export=download&id=1hkSapOm2ccj9mdYfKYUF7QHV2cg-dCfb",
+  "materias": [
+   "Innovación y Territorio",
+   "Gestión de la Tecnología y la Innovación",
+   "Gestión de la Vinculación Tecnológica",
+   "Planificación Estratégica en las Organizaciones",
+   "Formulación de Proyectos",
+   "Factibilidad de Proyectos de Innovación Tecnológica",
+   "Propiedad Intelectual",
+   "Taller de Problemáticas Contemporáneas sobre Tecnología",
+   "Taller de Dinámicas Territoriales de Innovación",
+   "Taller de Trabajo Integrador Final"
+  ]
+ },
+ {
+  "posgrado_id": "a5c37429-68f9-4793-a61e-92f1ff5fc84b",
+  "programa": "Maestría en Sistemas Ambientales Humanos",
+  "url": "https://unr.edu.ar/maestria-en-sistemas-ambientales-humanos-2/",
+  "fuente": "https://unr.edu.ar/maestria-en-sistemas-ambientales-humanos-2/",
+  "materias": [
+   "Sistemas Ambientales Humanos: Perspectivas Interdisciplinarias",
+   "Ética y Filosofía Ambiental",
+   "Economía Ecológica",
+   "Taller de Epistemología y Metodología de la Investigación Científica",
+   "Derecho Ambiental",
+   "Perspectivas Sociológica y Antropológica del Ambiente",
+   "Contaminación Ambiental",
+   "Salud y Medicina Ambiental",
+   "Ecología, Patrimonio Natural y Manejo de Recursos",
+   "Perspectiva Energética Mundial",
+   "Cambio climático",
+   "Producción y Desarrollo Sustentables",
+   "Sistemas Alimentarios Agroecológicos",
+   "Análisis ambiental del territorio antropizado",
+   "Percepción Ambiental",
+   "Evaluación de Impacto Ambiental",
+   "Gestión Ambiental. Evaluación y administración de los Paisajes para el Ordenamiento Territorial",
+   "Taller de Diseño de Investigación",
+   "Taller de Técnicas de Obtención y Análisis de Información"
+  ]
+ },
+ {
+  "posgrado_id": "7dcfc4b7-5dd5-4ac4-9c93-d6a54c512c49",
+  "programa": "Maestría en Desarrollo y Gestión Territorial",
+  "url": "https://www.eco.unrc.edu.ar/maestria-en-desarrollo-y-gestion-territorial/",
+  "fuente": "https://www.eco.unrc.edu.ar/maestria-en-desarrollo-y-gestion-territorial/",
+  "materias": [
+   "Estructura y dinámica territorial",
+   "Estructura e instituciones sociales",
+   "Identidades locales y cambio social",
+   "Globalización, descentralización y organización del territorio",
+   "Teoría del desarrollo",
+   "Métodos cuantitativos",
+   "Análisis de datos espaciales",
+   "Identificación, formulación y evaluación de proyectos de inversión",
+   "Políticas de fomento al desarrollo territorial",
+   "Taller: Planeamiento estratégico y promoción del desarrollo territorial",
+   "Planificación y Gestión del medio ambiente",
+   "Seminario de Metodología",
+   "Seminario de Proyectos de Tesis"
+  ]
+ },
+ {
+  "posgrado_id": "4d147317-12b1-486e-8e7e-885ec706d11b",
+  "programa": "Especialización en Dirección Estratégica en Recursos Humanos",
+  "url": "https://www.eco.unrc.edu.ar/especializacion-en-direccion-estrategica-de-recursos-humanos/",
+  "fuente": "https://www.eco.unrc.edu.ar/especializacion-en-direccion-estrategica-de-recursos-humanos/",
+  "materias": [
+   "Gestión Estratégica de Recursos Humanos",
+   "Dirección Estratégica",
+   "Comportamiento Organizacional",
+   "Empleo y Procesos de Selección",
+   "Aprendizaje en las Organizaciones",
+   "Liderazgo y Equipos de Trabajo",
+   "Derecho Individual del Trabajo",
+   "Desarrollo de Recursos Humanos",
+   "Gestión de los Procesos de Cambio en las Organizaciones",
+   "Gestión de las Compensaciones",
+   "Metodología para la elaboración y escritura del Trabajo Final",
+   "Derecho Colectivo del Trabajo",
+   "Responsabilidad social y ética en los negocios",
+   "Prevención, seguridad y salud ocupacional",
+   "Tecnología y gestión de recursos humanos responsables",
+   "Economía laboral"
+  ]
+ },
+ {
+  "posgrado_id": "77780f67-4312-4b3c-b1c4-8c2456a6c740",
+  "programa": "Especialización en Dirección Estratégica de Recursos Humanos",
+  "url": "https://www.eco.unrc.edu.ar/especializacion-en-direccion-estrategica-de-recursos-humanos/",
+  "fuente": "https://www.eco.unrc.edu.ar/especializacion-en-direccion-estrategica-de-recursos-humanos/",
+  "materias": [
+   "Gestión Estratégica de Recursos Humanos",
+   "Dirección Estratégica",
+   "Comportamiento Organizacional",
+   "Empleo y Procesos de Selección",
+   "Aprendizaje en las Organizaciones",
+   "Liderazgo y Equipos de Trabajo",
+   "Derecho Individual del Trabajo",
+   "Desarrollo de Recursos Humanos",
+   "Gestión de los Procesos de Cambio en las Organizaciones",
+   "Gestión de las Compensaciones",
+   "Metodología para la elaboración y escritura del Trabajo Final",
+   "Derecho Colectivo del Trabajo",
+   "Responsabilidad social y ética en los negocios",
+   "Prevención, seguridad y salud ocupacional",
+   "Tecnología y gestión de recursos humanos responsables",
+   "Economía laboral"
+  ]
+ },
+ {
+  "posgrado_id": "0caba00b-948c-4b51-8f25-d33853958262",
+  "programa": "Especialización en la Gestión de las Pequeñas y Medianas Empresas",
+  "url": "https://www.eco.unrc.edu.ar/especializacion-en-gestion-de-pequenas-y-medianas-empresas/",
+  "fuente": "https://www.eco.unrc.edu.ar/especializacion-en-gestion-de-pequenas-y-medianas-empresas/",
+  "materias": [
+   "Sistemas de Información",
+   "Entorno de Negocios",
+   "Aspectos Jurídicos de las Pymes",
+   "Planeamiento, Gestión y Control de Pymes",
+   "Gestión de Pymes Familiares",
+   "La administración de Recursos humanos en las Pymes",
+   "Gestión de Operaciones",
+   "Comercialización",
+   "Tributación",
+   "Administración Financiera",
+   "Gestión de Negocios a Nivel Internacional",
+   "Dirección estratégica",
+   "Responsabilidad Social y desarrollo sustentable en las Pymes",
+   "Taller para realización del Trabajo Final Integrador"
+  ]
+ },
+ {
+  "posgrado_id": "2fe2ded0-0f7a-4a38-aa2b-a56583174fb8",
+  "programa": "Especialización en Gestión de Pequeñas y Medianas Empresas",
+  "url": "https://www.eco.unrc.edu.ar/especializacion-en-gestion-de-pequenas-y-medianas-empresas/",
+  "fuente": "https://www.eco.unrc.edu.ar/especializacion-en-gestion-de-pequenas-y-medianas-empresas/",
+  "materias": [
+   "Sistemas de Información",
+   "Entorno de Negocios",
+   "Aspectos Jurídicos de las Pymes",
+   "Planeamiento, Gestión y Control de Pymes",
+   "Gestión de Pymes Familiares",
+   "La administración de Recursos humanos en las Pymes",
+   "Gestión de Operaciones",
+   "Comercialización",
+   "Tributación",
+   "Administración Financiera",
+   "Gestión de Negocios a Nivel Internacional",
+   "Dirección estratégica",
+   "Responsabilidad Social y desarrollo sustentable en las Pymes",
+   "Taller para realización del Trabajo Final Integrador"
+  ]
+ },
+ {
+  "posgrado_id": "0bc961ef-ee7f-46e8-a8ba-4f9df8edb80e",
+  "programa": "Especialización en Tributación",
+  "url": "https://www.eco.unrc.edu.ar/especializacion-en-tributacion/",
+  "fuente": "https://www.eco.unrc.edu.ar/especializacion-en-tributacion/",
+  "materias": [
+   "Derecho Tributario",
+   "Administración tributaria",
+   "Economía del Sector Público",
+   "Análisis de Impuestos I",
+   "Análisis de Impuestos II",
+   "Tributos Locales. Provinciales y Municipales",
+   "Procedimiento Tributario",
+   "Sistemas Fiscales Comparados",
+   "Metodología de la Investigación",
+   "Taller de Preparación del Trabajo Final"
+  ]
+ },
+ {
+  "posgrado_id": "00f880ac-8ff0-4e7e-a8ef-d189f188faad",
+  "programa": "Especialización en Docencia en Educación Superior",
+  "url": "https://www.hum.unrc.edu.ar/posgrado/carreras/especializacion-en-doc-en-educacion-superior/",
+  "fuente": "https://www.hum.unrc.edu.ar/posgrado/carreras/especializacion-en-doc-en-educacion-superior/",
+  "materias": [
+   "Dimensiones socio-políticas y culutrales en el aula",
+   "La dimensión psicológica de los procesos de enseñanza y de aprendizaje",
+   "Los conocimientos y su enseñanza: aportes epistemológicos",
+   "Problemáticas didácticas en la Educación Superior",
+   "La evaluación de los aprendizajes en la Educación Superior",
+   "Seminario I: Problematización e innovación en la docencia: formulación de proyectos",
+   "Las instituciones de Educación superior: tensiones y desafíos",
+   "Construcción curricular: procesos de decisiones y práctica docente",
+   "Seminario II: investigación de las prácticas docentes",
+   "Políticas y planeamiento en el contexto socio-histórico",
+   "Perspectivas y estrategias de evaluación institucional",
+   "Seminario III: Elaboración del anteproyecto del Trabajo Final: toma de decisiones y escritura"
+  ]
+ },
+ {
+  "posgrado_id": "ac812633-98b6-4111-8761-5c1f97d00fb1",
+  "programa": "Especialización en Docencia de la Educación Superior",
+  "url": "https://www.hum.unrc.edu.ar/posgrado/carreras/especializacion-en-doc-en-educacion-superior/",
+  "fuente": "https://www.hum.unrc.edu.ar/posgrado/carreras/especializacion-en-doc-en-educacion-superior/",
+  "materias": [
+   "Dimensiones socio-políticas y culutrales en el aula",
+   "La dimensión psicológica de los procesos de enseñanza y de aprendizaje",
+   "Los conocimientos y su enseñanza: aportes epistemológicos",
+   "Problemáticas didácticas en la Educación Superior",
+   "La evaluación de los aprendizajes en la Educación Superior",
+   "Seminario I: Problematización e innovación en la docencia: formulación de proyectos",
+   "Las instituciones de Educación superior: tensiones y desafíos",
+   "Construcción curricular: procesos de decisiones y práctica docente",
+   "Seminario II: investigación de las prácticas docentes",
+   "Políticas y planeamiento en el contexto socio-histórico",
+   "Perspectivas y estrategias de evaluación institucional",
+   "Seminario III: Elaboración del anteproyecto del Trabajo Final: toma de decisiones y escritura"
+  ]
+ },
+ {
+  "posgrado_id": "7a58aedf-8863-45db-ac15-94c8d9d37f88",
+  "programa": "Doctorado en Desarrollo Territorial",
+  "url": "https://www.eco.unrc.edu.ar/doctorado-en-desarrollo-territorial/",
+  "fuente": "https://www.eco.unrc.edu.ar/doctorado-en-desarrollo-territorial/",
+  "materias": [
+   "Epistemología de las Ciencias Sociales",
+   "Métodos Cualitativos en las Ciencias Sociales",
+   "Desarrollo y Territorio I",
+   "Desarrollo y Territorio II",
+   "Producción y Tratamiento de Datos de Investigación",
+   "Seminario de Investigación",
+   "Seminario Desarrollo y Territorio I",
+   "Seminario Desarrollo y Territorio II",
+   "Seminario Métodos cuantitativos aplicados al Desarrollo",
+   "Seminario Taller de tesis"
+  ]
+ },
+ {
+  "posgrado_id": "547a7b08-d99e-4550-a752-6cef415f768f",
+  "programa": "Especialización Docencia en Inclusión Educativa y Discapacidad",
+  "url": "https://www.hum.unrc.edu.ar/posgrado/carreras/especializacion-docente-en-inclusion-educativa-y-discapacidad/",
+  "fuente": "https://www.hum.unrc.edu.ar/posgrado/carreras/especializacion-docente-en-inclusion-educativa-y-discapacidad/",
+  "materias": [
+   "Historia y evolución de las conceptualizaciones sobre discapacidad",
+   "Derechos Humanos, legislación e inclusión educativa",
+   "Buenas prácticas",
+   "Aulas heterogéneas",
+   "Configuraciones didácticas",
+   "Evaluación significativa",
+   "Accesibilidad y tecnología educativa",
+   "Gestión y planificación de programas y proyectos institucionales inclusivos vinculados a estudiantes con discapacidad"
+  ]
+ },
+ {
+  "posgrado_id": "bba99b33-3a0d-44f8-a83a-146dd3cdc30a",
+  "programa": "Maestría en Salud y Producción Porcina",
+  "url": "http://www.ayv.unrc.edu.ar/maestria-en-salud-y-produccion-porcina/",
+  "fuente": "https://www.ayv.unrc.edu.ar/wp-content/uploads/2023/04/Plan-de-estudio-Maestria-en-Salud-y-Produccion-Porcina.pdf",
+  "materias": [
+   "Epistemología y Metodología de las ciencias",
+   "Práctica de escritura académica",
+   "Taller de seguimiento de tesis",
+   "Idioma Extranjero: Ingles- Lectura de textos académico-científicos",
+   "Métodos estadísticos, análisis de datos y diseño experimental",
+   "Gestión ambiental en la producción porcina",
+   "Manejo productivo de la granja porcina",
+   "Nutrición y alimentación",
+   "Administración y gestión de la empresa porcina",
+   "Gestión de la salud en la granja porcina",
+   "Manejo y administración de los recursos humanos de la empresa",
+   "Seminario de posgrado I",
+   "Seminario de posgrado II"
+  ]
+ },
+ {
+  "posgrado_id": "8801e7eb-eae3-47c3-b476-762a5c30fb8c",
+  "programa": "Especialización en Salud y Producción Porcina",
+  "url": "http://www.ayv.unrc.edu.ar/especializacion-en-salud-y-produccion-porcina/",
+  "fuente": "https://www.ayv.unrc.edu.ar/wp-content/uploads/2023/06/Plan-de-estudio-Especializacion-en-Salud-y-Produccion-Porcina.pdf",
+  "materias": [
+   "Prácticas de escritura académica",
+   "Bioestadística aplicada e interpretación de trabajos científicos",
+   "Actualización en toma y remisión de muestras con fines diagnósticos",
+   "Manejo productivo de la granja porcina",
+   "Actualización en el manejo de efluentes de granjas porcinas",
+   "Sistemas de monitoreo de enfermedades de los cerdos",
+   "Etología y Bienestar Animal"
+  ]
+ },
+ {
+  "posgrado_id": "5a279a3f-e41a-4b6e-9af1-227201b6db25",
+  "programa": "Maestría en Anatomía y Fisiología Animal",
+  "url": "http://www.ayv.unrc.edu.ar/maestria-en-anatomia-y-fisiologia-veterinaria/",
+  "fuente": "https://drive.google.com/uc?export=download&id=1AuUrWzc3nUCJVxuOtLDXs9SbyhanHWJT",
+  "materias": [
+   "Anatomía Regional Aplicada del Bovino",
+   "Histología Funcional Veterinaria",
+   "Neurofisiología Animal",
+   "Fisiología de los animales domésticos Módulo I",
+   "Fisiología de los animales domésticos. Módulo II",
+   "Metodología de las Ciencias",
+   "Bioestadística Aplicada en Ciencias Clínicas y Afines",
+   "Seminario de tesis"
+  ]
+ },
+ {
+  "posgrado_id": "95e1a05e-687b-4a4c-879c-3412d670ff91",
+  "programa": "Maestría en Biotecnología",
+  "url": "http://www.exa.unrc.edu.ar/maestriaenbiotecnologia/",
+  "fuente": "https://www.exa.unrc.edu.ar/wp-content/uploads/2025/10/Informacion-Maestria-Biotecnologia.pdf",
+  "materias": [
+   "Biología Molecular",
+   "PCR y sus aplicaciones",
+   "Manipulación genética de microorganismos e ingeniería genética básica",
+   "Control de calidad y purificación de productos",
+   "Síntesis, purificación y análisis de biomoléculas: secuenciación y modificación química de péptidos y proteínas",
+   "Biorreactores y cambio de escala",
+   "Tecnologías de secuenciamiento de última generación: Herramientas de Bioinformática Aplicadas al Análisis de Genomas",
+   "Ingeniería genética de eucariontes y Plantas Transgénicas",
+   "Aspectos económicos y legales de la Biotecnología",
+   "Actualización en Biotecnología vegetal y microbiana I",
+   "Actualización en Biotecnología vegetal y microbiana II"
+  ]
+ },
+ {
+  "posgrado_id": "dcd7c867-861f-41eb-8b20-c0127df91570",
+  "programa": "Especialización en Tecnologías de Información para Gobierno Digital",
+  "url": "https://cs.uns.edu.ar/egd/",
+  "fuente": "https://cs.uns.edu.ar/egd/",
+  "materias": [
+   "Fundamentos de Gobierno Digital",
+   "Innovación Digital para Políticas Públicas",
+   "Planeamiento Estratégico",
+   "Arquitectura y Diseño de Soluciones",
+   "Gestión de Información",
+   "Nuevas Tecnologías y Ciberseguridad",
+   "Taller de Proyecto Final"
+  ]
+ },
+ {
+  "posgrado_id": "e7df85fe-7f7a-424d-a39f-f29e07263f17",
+  "programa": "Especialización en Ciencia de Datos",
+  "url": "https://cs.uns.edu.ar/ecd/",
+  "fuente": "https://cs.uns.edu.ar/ecd/",
+  "materias": [
+   "Matemática aplicada e introducción a la ciencia de datos",
+   "Adquisición y limpieza de datos",
+   "Almacenamiento de Datos para Big Data",
+   "Aprendizaje automático",
+   "Análisis de datos no estructurados y no convencionales",
+   "Exploración, Simulación y Recomendación",
+   "Big data y computación de alto rendimiento",
+   "Gestión y presentación de proyectos de ciencia de datos",
+   "Campos de aplicación y taller de proyecto final"
+  ]
+ },
+ {
+  "posgrado_id": "0a5e2ac8-949d-47d9-afe3-27ecb9fa8bfd",
+  "programa": "Maestría en Gestión y Tecnología de Ciudades Inteligentes",
+  "url": "https://cs.uns.edu.ar/~devcs/carreras-de-posgrado/maestria-ciudades-inteligentes",
+  "fuente": "https://cs.uns.edu.ar/~devcs/carreras-de-posgrado/maestria-ciudades-inteligentes",
+  "materias": [
+   "Introducción a la gestión de Ciudades Inteligentes",
+   "Aplicaciones en Ciudades Inteligentes",
+   "Administración y Estrategias para la Transformación Urbana",
+   "Aspectos Legales para Ciudades Inteligentes",
+   "Taller de Metodologías de Investigación",
+   "Gobernanza y Gestión de Tecnologías de la Información",
+   "Gobernanza de Datos y Gestión de la Información",
+   "Diseño y Co-Creación de Servicios"
+  ]
+ },
+ {
+  "posgrado_id": "9f5b8cd1-2607-416a-a519-ec2e81fd3e90",
+  "programa": "Maestría en Políticas y Estrategias",
+  "url": "http://www.economia.uns.edu.ar/carreras/maestria-en-politicas-y-estrategias/",
+  "fuente": "http://www.economia.uns.edu.ar/download/csu-971-2022-maestria-en-politicas-y-estrategias-to/?wpdmdl=7534",
+  "materias": [
+   "Teoría Política",
+   "Derecho Internacional Público",
+   "Historia de las Relaciones Internacionales",
+   "Estrategia",
+   "Teoría y Política de la Integración Económica",
+   "Geografía y Organización Política: Espacio y Territorio",
+   "Metodología de la Investigación",
+   "Análisis y Procesamiento de Datos",
+   "Seminario Integrador de Contenidos",
+   "Taller de Tesis"
+  ]
+ },
+ {
+  "posgrado_id": "ebe49488-7a0c-472b-8cb7-bd1cbd5efcd9",
+  "programa": "Especialización en Economía y Gestión de los Servicios de Salud",
+  "url": "http://www.economia.uns.edu.ar/carreras/especializacion-en-economia-y-gestion-de-los-servicios-de-salud/",
+  "fuente": "http://www.economia.uns.edu.ar/download/csu-920-2022-plan-de-estudios-2023/?wpdmdl=7290",
+  "materias": [
+   "Evaluación macro y microeconómica",
+   "Planificación I",
+   "Diseño y gestión organizacional I",
+   "Gestión de los recursos humanos I",
+   "Análisis del riesgo en las organizaciones de salud: riesgo clínico",
+   "Gestión de la calidad en las organizaciones de salud I",
+   "Gestión de los recursos económico-financieros I",
+   "Investigación en salud aplicada a la toma de decisiones I",
+   "Taller de preparación del Trabajo Final",
+   "Análisis de Proyectos de Inversión",
+   "Análisis del riesgo en las organizaciones de salud: riesgo jurídico",
+   "Gestión de los recursos humanos II",
+   "Gestión de los recursos económico-financieros II",
+   "Planificación II",
+   "Diseño y gestión organizacional II",
+   "Taller de Seguimiento del Trabajo Final",
+   "Análisis de los aspectos éticos, sociales y culturales",
+   "Investigación en salud aplicada a la toma de decisiones II",
+   "Gestión de la calidad en las organizaciones de salud II",
+   "Marketing sanitario"
+  ]
+ },
+ {
+  "posgrado_id": "db7e4abe-14b5-48bb-9ec4-05cfe8b91e50",
+  "programa": "Maestría en Contabilidad y Auditoría",
+  "url": "https://www.cienciasdelaadministracion.uns.edu.ar/maestria-en-contabilidad-y-auditoria/",
+  "fuente": "https://www.cienciasdelaadministracion.uns.edu.ar/wp-content/uploads/2023/06/MCyA-informaci%C3%B3n-de-la-carrera.pdf",
+  "materias": [
+   "Cuestiones especiales de medición contable",
+   "Normas Internacionales de Información Financiera",
+   "Seminario análisis económico y financiero bajo NIIF/IFRS",
+   "Contabilidad de gestión",
+   "Valuación de instrumentos financieros",
+   "Valuación de empresas",
+   "Prácticas de gobierno corporativo y gestión de riesgos",
+   "Seminario sobre ética y responsabilidad profesional",
+   "Auditoría de estados financieros",
+   "Normas Internacionales de Auditoría",
+   "Auditoría interna y operativa",
+   "Auditoría de sistemas",
+   "Auditoría gubernamental",
+   "Auditoría de empresas agropecuarias",
+   "Información contable socio ambiental",
+   "Entes sin fines de lucro",
+   "Auditoría fiscal",
+   "Seminario de metodología I",
+   "Seminario de metodología II"
+  ]
+ },
+ {
+  "posgrado_id": "bd10e20a-9237-48e7-8acc-2a790294d5c9",
+  "programa": "Doctorado en Ciencias de la Salud",
+  "url": "https://cienciasdelasalud.uns.edu.ar/doctorado-de-ciencias-de-la-salud/",
+  "fuente": "https://cienciasdelasalud.uns.edu.ar/doctorado-de-ciencias-de-la-salud/",
+  "materias": [
+   "Cuidado de la salud",
+   "Determinación social de la salud",
+   "Organización del sistema de salud argentino",
+   "Ética de la investigación",
+   "Búsqueda y gestión de la información",
+   "Introducción a la metodología de la investigación",
+   "Taller de tesis I",
+   "Taller de tesis II"
+  ]
+ },
+ {
+  "posgrado_id": "b50c4e53-b14a-4f30-8516-4870720d1eac",
+  "programa": "Maestría en Economía",
+  "url": "http://www.economia.uns.edu.ar/carreras/maestria-en-economia/",
+  "fuente": "http://www.economia.uns.edu.ar/download/plan-maestria-en-economia-2019/?wpdmdl=6139",
+  "materias": [
+   "Metodología de la Investigación Científica",
+   "Microeconomía Avanzada I",
+   "Macroeconomía Avanzada I",
+   "Econometría Avanzada I",
+   "Microeconomía Avanzada II",
+   "Macroeconomía Avanzada II",
+   "Econometría Avanzada II"
+  ]
+ },
+ {
+  "posgrado_id": "d16ad38d-43c6-49af-b859-887a84fba940",
+  "programa": "Maestría en Sociología",
+  "url": "http://www.economia.uns.edu.ar/carreras/maestria-en-sociologia/",
+  "fuente": "http://www.economia.uns.edu.ar/download/plan-maestria-en-sociologia/?wpdmdl=5079",
+  "materias": [
+   "Sociología Sistemática",
+   "Teoría Sociológica Contemporánea",
+   "Antropología Social",
+   "Filosofía y Sociología en el Pensamiento Contemporáneo",
+   "Historia Social de Argentina Contemporánea",
+   "Estructura Social Argentina",
+   "Diseño y Análisis de Proyectos de Investigación",
+   "Taller de tesis"
+  ]
+ },
+ {
+  "posgrado_id": "11574fc0-277e-4ae5-9be1-12629c86c796",
+  "programa": "Especialización en Ingeniería de Caminos de Montaña",
+  "url": "https://www.fi.unsj.edu.ar/posgrado/carrera/14",
+  "fuente": "https://www.fi.unsj.edu.ar/posgrado/carrera/14",
+  "materias": [
+   "Diseño de Vías I",
+   "Diseño de Vías II",
+   "Diseño de Obras Especiales y Drenaje de Carreteras",
+   "Evaluación de Proyectos e Impacto Ambiental",
+   "Proyecto Completo de un Tramo de Camino de Montaña"
+  ]
+ },
+ {
+  "posgrado_id": "15320377-9ba9-49d2-81b9-10c571efb623",
+  "programa": "Especialización en Gestión y Vinculación Tecnológica",
+  "url": "https://www.fi.unsj.edu.ar/posgrado/carrera/36",
+  "fuente": "https://www.fi.unsj.edu.ar/posgrado/carrera/36",
+  "materias": [
+   "Economía de la Innovación y Gestión del Conocimiento. Particularidades y Concepción del Negocio",
+   "Habilidades Gerenciales para Favorecer la Innovación en la Empresa",
+   "Estrategias de Generación y Desarrollo de una Empresa de Base Tecnológica",
+   "Planificación, Gestión y Evaluación de Proyectos de I+D+i",
+   "La Protección de la Propiedad Intelectual y la Vigilancia Tecnológica",
+   "Las TICS en la Empresa como Herramienta para la Innovación y el Desarrollo",
+   "Innovación, Calidad e Inserción Internacional de la Empresa",
+   "Project Management y Herramientas Informáticas para el Diseño, Gestión y Control de Proyectos de I+D+I",
+   "Finanzas Aplicadas al Desarrollo de Proyectos de I+D+i",
+   "Taller de Orientación y Práctica Profesional Supervisada para el Trabajo Final Integrador (TFI)"
+  ]
+ },
+ {
+  "posgrado_id": "b520fa68-cdae-4d64-83dd-8e7824762e6a",
+  "programa": "Maestría en Ingeniería de Estructuras Sismorresistentes",
+  "url": "https://www.fi.unsj.edu.ar/posgrado/carrera/19",
+  "fuente": "https://www.fi.unsj.edu.ar/posgrado/carrera/19",
+  "materias": [
+   "Matemática Aplicada I",
+   "Dinámica de Estructuras I",
+   "Sismología",
+   "Estructuras Sismorresistentes de Edificios I"
+  ]
+ },
+ {
+  "posgrado_id": "acc2be1e-1c0a-45ac-8c8a-9a62f2cd4228",
+  "programa": "Especialización en Comunicación Política",
+  "url": "https://www.unsj.edu.ar/posgrado/carreras",
+  "fuente": "https://www.facso.unsj.edu.ar/panel_facso/archivos/noticias/4b3e1dbe-b8cb-11f0-a7fa-7211781cd3d1.pdf",
+  "materias": [
+   "Introducción a las problemáticas de la comunicación política contemporánea",
+   "Escenarios y actores de la política y la comunicación",
+   "Taller de Trabajo Final 1: Fundamentos epistemo-metodológicos para la problematización situada en comunicación política",
+   "Tradiciones y perspectivas en la formación de la Opinión Pública",
+   "Tecnologías y formas de participación política",
+   "Diseño y Planificación de la comunicación política",
+   "Taller de Trabajo Final 2: fundamentos epistemo-metodológicos para la construcción de proyectos situados en comunicación política"
+  ]
+ }
+]
