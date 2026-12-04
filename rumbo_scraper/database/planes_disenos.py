@@ -35,7 +35,7 @@ from typing import Any
 from rumbo_scraper.database.planes_documentos import (CACHE, _FUERA_DEL_PLAN, _parece_el_plan_entero,
                                                       guardar_las_fuentes)
 from rumbo_scraper.database.terciarios import REGISTRO
-from rumbo_scraper.parsers import disenos_sur, disenos_caba_cba, disenos_centro, disenos_litoral, disenos_noa, disenos_pba, planes_sitios
+from rumbo_scraper.parsers import disenos_santa_fe, disenos_sur, disenos_caba_cba, disenos_centro, disenos_litoral, disenos_noa, disenos_pba, planes_sitios
 from rumbo_scraper.verificacion import es_oficial
 
 _PBA = "https://abc.gob.ar/secretarias/sites/default/files/"
@@ -1068,6 +1068,83 @@ DE_ALGUNOS_INSTITUTOS += [
 ]
 
 
+# Santa Fe, Buenos Aires and the City: designs and institutes' own plans.
+DE_ALGUNOS_INSTITUTOS += [
+    ('Santa Fe', 'Profesorado de Ciencias de la Educación',
+     'https://isp2-sfe.infd.edu.ar/sitio/wp-content/uploads/2023/05/Diseno-curricular-Ciencias-de-la-Educacion-Educacion-Superior.pdf',
+     disenos_santa_fe.plan_ciencias_de_la_educacion_sfe, ''),
+    ('Santa Fe', 'Profesorado de Teatro',
+     'https://isfda-sfe.infd.edu.ar/sitio/profesorado-de-teatro/',
+     disenos_santa_fe.plan_tablas_html_por_anio, '^(?:Instituto\\ Superior\\ de\\ Formación\\ Docente\\ en\\ Artes\\ N°\\ 5074\\ Gral\\.\\ Manuel\\ Belgrano)$'),
+    ('Santa Fe', 'Profesorado de Danza con Orientación en Danza Contemporánea',
+     'https://isfda-sfe.infd.edu.ar/sitio/profesorado-de-danzas-contemporaneas/',
+     disenos_santa_fe.plan_tablas_html_por_anio, '^(?:Instituto\\ Superior\\ de\\ Formación\\ Docente\\ en\\ Artes\\ N°\\ 5074\\ Gral\\.\\ Manuel\\ Belgrano)$'),
+    ('Santa Fe', 'Profesorado de Música',
+     'https://isfda-sfe.infd.edu.ar/sitio/profesorado-de-musica/',
+     disenos_santa_fe.plan_tablas_html_por_anio, '^(?:Instituto\\ Superior\\ de\\ Formación\\ Docente\\ en\\ Artes\\ N°\\ 5074\\ Gral\\.\\ Manuel\\ Belgrano)$'),
+    ('Santa Fe', 'Profesorado de Artes Visuales',
+     'https://isfda-sfe.infd.edu.ar/sitio/profesorado-de-artes-visuales/',
+     disenos_santa_fe.plan_tablas_html_por_anio, '^(?:Instituto\\ Superior\\ de\\ Formación\\ Docente\\ en\\ Artes\\ N°\\ 5074\\ Gral\\.\\ Manuel\\ Belgrano)$'),
+    ('Santa Fe', 'Tecnicatura Superior en Soporte de Infraestructura de Técnología de la Información',
+     'https://www.comercio.edu.ar/wp-content/uploads/2018/08/Tecnico-Superior-Soporte-de-infraestructura-de-tecnología-de-la-informacion-version-8-FINAL-2016-1.pdf',
+     disenos_santa_fe.plan_tabla_anio_regimen_sfe, ''),
+    ('Santa Fe', 'Tecnicatura Superior en Mecatrónica',
+     'http://www.ips.edu.ar/wp-content/uploads/2018/05/TUM.pdf',
+     disenos_santa_fe.plan_ips_codificado, '^(?:Instituto\\ Politécnico\\ Instituto\\ Politécnico\\ Superior\\ General\\ San\\ Martín)$'),
+    ('Santa Fe', 'Tecnicatura Superior en Óptica y Contactología',
+     'http://www.ips.edu.ar/wp-content/uploads/2018/07/TUOC.pdf',
+     disenos_santa_fe.plan_ips_codificado, '^(?:Instituto\\ Politécnico\\ Instituto\\ Politécnico\\ Superior\\ General\\ San\\ Martín)$'),
+    ('Santa Fe', 'Tecnicatura Superior en Comercialización',
+     'https://www.issp.edu.ar/PlanTSC.pdf',
+     disenos_santa_fe.plan_issp, '^(?:Instituto\\ de\\ Educación\\ Superior\\ Particular\\ Incorporada\\ \\(I\\.S\\.P\\.I\\.\\)\\ San\\ Pablo)$'),
+    ('Santa Fe', 'Tecnicatura Superior en Robótica',
+     'https://www.issp.edu.ar/PlanTSR.pdf',
+     disenos_santa_fe.plan_issp, '^(?:Instituto\\ de\\ Educación\\ Superior\\ Particular\\ Incorporada\\ \\(I\\.S\\.P\\.I\\.\\)\\ San\\ Pablo)$'),
+    ('Ciudad Autónoma de Buenos Aires', 'Tecnicatura Superior en Higiene y Seguridad en el Trabajo',
+     'https://www.ias.org.ar/wp-content/uploads/2024/05/TSH-Presencial-724x1024.png',
+     disenos_santa_fe.plan_ias_higiene_y_seguridad, '^(?:Instituto\\ Privado\\ Escuela\\ Superior\\ de\\ Seguridad\\ e\\ Higiene\\ Industrial)$'),
+    ('Ciudad Autónoma de Buenos Aires', 'Tecnicatura Superior en Administración de Recursos Humanos',
+     'https://www.ias.org.ar/wp-content/uploads/2022/08/RRHH-Presencial-724x1024.png',
+     disenos_santa_fe.plan_ias_recursos_humanos, '^(?:Instituto\\ Privado\\ Escuela\\ Superior\\ de\\ Seguridad\\ e\\ Higiene\\ Industrial)$'),
+    ('Ciudad Autónoma de Buenos Aires', 'Tecnicatura Superior en Gestión Ambiental',
+     'https://www.ias.org.ar/wp-content/uploads/2022/09/GA-2021-Presencial-724x1024.png',
+     disenos_santa_fe.plan_ias_gestion_ambiental, '^(?:Instituto\\ Privado\\ Escuela\\ Superior\\ de\\ Seguridad\\ e\\ Higiene\\ Industrial)$'),
+    ('Santa Fe', 'Profesorado de Educación Especial Orientación en Ciegos y Disminuidos Visuales',
+     'https://www.ispbrown.edu.ar/portal/index.php/profesorado-de-educacion-especial-con-orientacion-en-ciegos-y-disminuidos-visuales',
+     disenos_santa_fe.plan_ispbrown_numerado, '^(?:Instituto\\ Superior\\ de\\ Profesorado\\ N°\\ 8\\ Alte\\.\\ Guillermo\\ Brown)$'),
+    ('Santa Fe', 'Tecnicatura Superior en Higiene y Seguridad en el Trabajo',
+     'https://isp19-sfe.infd.edu.ar/sitio/tec-higiene/',
+     disenos_santa_fe.plan_isp19_columnas, '^(?:Instituto\\ Superior\\ de\\ Profesorado\\ N°\\ 19\\ Raquel\\ Cane)$'),
+    ('Ciudad Autónoma de Buenos Aires', 'Tecnicatura Superior en Hotelería',
+     'https://institutoiea.edu.ar/carreras/hoteleria',
+     disenos_santa_fe.plan_iea_ciudad, '^(?:Instituto\\ Privado\\ Educativo\\ Argentino)$'),
+    ('Buenos Aires', 'Tecnicatura Superior en Mecánica Liviana',
+     'https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Mec%C3%A1nica%20Liviana%20-%20Res.%206248_03%20y%20Anexos.pdf',
+     disenos_santa_fe.plan_pba_mecanica_liviana, ''),
+    ('Santa Fe', 'Tecnicatura Superior en Gestión Industrial',
+     'https://itec-elmolino.edu.ar/wp-content/uploads/2017/12/plan_de_estudio-tec_sup_gestion_industrial.pdf',
+     disenos_santa_fe.plan_molino_gestion_industrial, '^(?:Instituto\\ de\\ Educación\\ Superior\\ Particular\\ Incorporada\\ \\(I\\.S\\.P\\.I\\.\\)\\ el\\ Molino)$'),
+    ('Santa Fe', 'Tecnicatura Superior en Mantenimiento Industrial',
+     'https://itec-elmolino.edu.ar/wp-content/uploads/2017/12/plan_de_estudio-tec_sup_mantenimiento_industrial.pdf',
+     disenos_santa_fe.plan_molino_mantenimiento_industrial, '^(?:Instituto\\ de\\ Educación\\ Superior\\ Particular\\ Incorporada\\ \\(I\\.S\\.P\\.I\\.\\)\\ el\\ Molino)$'),
+    ('Santa Fe', 'Tecnicatura Superior en Construcciones',
+     'http://www.ips.edu.ar/wp-content/uploads/2020/07/Plan-de-estudio-Técnico-Universitario-en-Construcciones.pdf',
+     disenos_santa_fe.plan_ips_construcciones, '^(?:Instituto\\ Politécnico\\ Instituto\\ Politécnico\\ Superior\\ General\\ San\\ Martín)$'),
+    ('Santa Fe', 'Profesorado de Francés',
+     'https://www.ispbrown.edu.ar/portal/images/documentos/ProfesoradoFrances/PlandeEstudiosFrancesISP8.pdf',
+     disenos_santa_fe.plan_ispbrown_frances, '^(?:Instituto\\ Superior\\ de\\ Profesorado\\ N°\\ 8\\ Alte\\.\\ Guillermo\\ Brown)$'),
+    ('Buenos Aires', 'Tecnicatura Superior en Material Rodante Ferroviario',
+     'https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Material%20Rodante%20Ferroviario%20-%20Res.%20224_16%20y%20Anexos.pdf',
+     disenos_santa_fe.plan_pba_material_rodante, ''),
+    ('Buenos Aires', 'Tecnicatura Superior en Fonoaudiología',
+     'https://isfd18-bue.infd.edu.ar/sitio/wp-content/uploads/2021/03/3119-15-Fonoaudiolog%C3%ADa.pdf',
+     disenos_santa_fe.plan_pba_fonoaudiologia, ''),
+    ('Buenos Aires', 'Tecnicatura Superior en Gestión Ambiental y Salud',
+     'https://abc.gob.ar/secretarias/sites/default/files/2021-06/TS%20en%20Gesti%C3%B3n%20Ambiental%20y%20Salud%20-%20Res.%20442_08_0.pdf',
+     disenos_santa_fe.plan_pba_gestion_ambiental_y_salud, ''),
+]
+
+
 # Provincial designs of the north-west and Santa Fe.
 _DEL_NORTE = [
     ('Catamarca', 'Profesorado de Lengua y Literatura',
@@ -1360,6 +1437,11 @@ def _mismo_nombre(a: str, b: str) -> bool:
         nombre = re.sub(r"^Tecnicatura (?:Superior |Universitaria )?(?:en|de) ", "", nombre)
         return re.sub(r"\bEducación Nivel Inicial$", "Educación Inicial", nombre).lower()
     return clave(a) == clave(b)
+
+
+# Titles and lengths of the designs of Santa Fe, Buenos Aires and the City read from institutes' careers.
+_TITULO_DEL_DISENO.update({'Profesorado de Danza con Orientación en Danza Contemporánea': 'Profesorado de Danza con orientación en Danza Contemporánea', 'Tecnicatura Superior en Soporte de Infraestructura de Técnología de la Información': 'Tecnicatura Superior en Soporte de Infraestructura de Tecnología de la Información', 'Profesorado de Educación Especial Orientación en Ciegos y Disminuidos Visuales': 'Profesorado de Educación Especial con Orientación en Ciegos y Disminuidos Visuales'})
+_ANIOS_DE_TECNICATURA.update({'Tecnicatura Superior en Óptica y Contactología': 4, 'Tecnicatura Superior en Material Rodante Ferroviario': 2, 'Tecnicatura Superior en Fonoaudiología': 4})
 
 
 def leer_diseno(visitante: Any, url: str, lector: Any, carrera: str) -> list[tuple[str, int]]:
