@@ -10708,36 +10708,6 @@
  },
  {
   "universidad": "UNLaR",
-  "carrera": "Licenciatura en Psicopedagogía",
-  "carrera_id": null,
-  "motivo": "El folleto oficial (carpeta de Drive que enlaza la portada de la UNLaR) trae cinco años y la oferta publica 4 de duración: falta confirmar la duración antes de cargar.",
-  "documentos": [
-   "https://drive.google.com/uc?export=download&id=16WhTvSoiM8NPeLDgKHDHJ4WyX6gMy9go"
-  ],
-  "revisado": "2026-12-04"
- },
- {
-  "universidad": "UNLaR",
-  "carrera": "Tecnicatura Universitaria en Bibliotecología",
-  "carrera_id": null,
-  "motivo": "El folleto oficial trae tres años y la oferta publica 2 de duración: falta confirmar la duración antes de cargar.",
-  "documentos": [
-   "https://drive.google.com/uc?export=download&id=1f0B52LjC9D8LflirUd3yPEvQljrwt3yg"
-  ],
-  "revisado": "2026-12-04"
- },
- {
-  "universidad": "UNLaR",
-  "carrera": "Tecnicatura Universitaria en Museología",
-  "carrera_id": null,
-  "motivo": "El folleto oficial trae tres años y la oferta publica 2 de duración: falta confirmar la duración antes de cargar.",
-  "documentos": [
-   "https://drive.google.com/uc?export=download&id=1Qu1ID1-MOfzjhShN081ZxzI1_2-nO2Qj"
-  ],
-  "revisado": "2026-12-04"
- },
- {
-  "universidad": "UNLaR",
   "carrera": "Licenciatura en Música con Mención Alternativa en Canto",
   "carrera_id": null,
   "motivo": "El folleto oficial tiene líneas mal armadas (\"Inglés Morfología Contrapunto II\" en un renglón, \"Canto I\" repetido): no se puede saber cuáles son las materias.",
@@ -10764,6 +10734,16 @@
   "documentos": [
    "https://drive.google.com/uc?export=download&id=1fPwDHSr1y4RDjncBGz3_iH8cEB9SD9gq",
    "https://drive.google.com/uc?export=download&id=1RAwMm8onCyXH1XGMI6PmzvpFUaq7snrP"
+  ],
+  "revisado": "2026-12-04"
+ },
+ {
+  "universidad": "UNLaR",
+  "carrera": "Licenciatura en Enfermería",
+  "carrera_id": null,
+  "motivo": "El plan oficial (ORD. HCS N° 143/18, carpeta de Drive que enlaza la portada de la UNLaR) tiene cinco años y la oferta publica 4 de duración: falta confirmar la duración antes de cargar.",
+  "documentos": [
+   "https://drive.google.com/uc?export=download&id=1kG6l_0CRuJwvWti-UimW3fwLiYk4XLD3"
   ],
   "revisado": "2026-12-04"
  }
