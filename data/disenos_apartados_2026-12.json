@@ -1,0 +1,58 @@
+[
+ {
+  "provincia": "Santa Fe",
+  "carrera": "profesorado de música",
+  "url": "https://isp2-sfe.infd.edu.ar/sitio/wp-content/uploads/sitio/2016_Res_conj_292-16_PROFESORADO_DE_MUSICA.pdf",
+  "ofertas": 5,
+  "motivo": "Diseño común 292/16 (cuadros claros, 37 unidades), pero la capa de texto escribe V por Y en 3 nombres: 34/37 literales."
+ },
+ {
+  "provincia": "Santa Fe",
+  "carrera": "profesorado de artes visuales (y artes plásticas / visuales)",
+  "url": "https://isp2-sfe.infd.edu.ar/sitio/wp-content/uploads/sitio/2016_Res_conj_293-16_PROFESORADO_DE_ARTES_VISUALES_CON_ORIENTACION_EN_PRODUCCION.pdf",
+  "ofertas": 11,
+  "motivo": "Diseño titulado 'con Orientación en Producción'; 2 nombres no literales y el cuadro de 4.º repite 'Impresión II' (los institutos la dan como III). Sólo se cargó ISFDA 5074, de su propio sitio."
+ },
+ {
+  "provincia": "Santa Fe",
+  "carrera": "profesorado de administración",
+  "url": "https://ens46-sfe.infd.edu.ar/sitio/wp-content/uploads/2018/10/RM_2090-_15_ANEXO_ANEXO_III_Administracion.pdf",
+  "ofertas": 11,
+  "motivo": "El diseño se titula 'en Ciencias de la Administración' (otro nombre): decidir si es la misma carrera."
+ },
+ {
+  "provincia": "Santa Fe",
+  "carrera": "tecnicatura superior en energías renovables",
+  "url": "https://itec-elmolino.edu.ar/wp-content/uploads/2017/12/plan_de_estudio-tec_sup_gestion_energia.pdf",
+  "ofertas": 1,
+  "motivo": "Título: 'en Gestión de Energías Renovables, Uso Racional y Eficiencia Energética'."
+ },
+ {
+  "provincia": "Buenos Aires",
+  "carrera": "tecnicatura superior en periodismo",
+  "url": "https://abc.gob.ar/secretarias/sites/default/files/2021-06/TS%20en%20Periodismo%20-%20Res.%20505_13_compressed.pdf",
+  "ofertas": 9,
+  "motivo": "Escaneo: el OCR del verificador dice 23/24 nombres (falta 'Economía Política'). Transcripto en lectores.plan_pba_periodismo."
+ },
+ {
+  "provincia": "Buenos Aires",
+  "carrera": "tecnicatura superior en mantenimiento industrial",
+  "url": "https://abc.gob.ar/secretarias/sites/default/files/2021-06/TS%20en%20Mantenimiento%20Industrial%20-%20Res.%203650_00_compressed.pdf",
+  "ofertas": 11,
+  "motivo": "Escaneo: 24/26 literales. Transcripto en lectores.plan_pba_mantenimiento_industrial."
+ },
+ {
+  "provincia": "Buenos Aires",
+  "carrera": "tecnicatura superior en comunicación social para el desarrollo",
+  "url": "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Comunicaci%C3%B3n%20Social%20para%20el%20Desarrollo-%20Res.%204998_10%20y%20Anexos.pdf",
+  "ofertas": 10,
+  "motivo": "Escaneo: 22/23 literales ('...Comunicación Social II' sale 'Il'). Transcripto en lectores.plan_pba_comunicacion_social_desarrollo."
+ },
+ {
+  "provincia": "Buenos Aires",
+  "carrera": "tecnicatura superior en economía social y desarrollo local",
+  "url": "https://abc.gob.ar/secretarias/sites/default/files/2021-12/Tecnicatura%20Superior%20en%20Economia%20Social%20para%20el%20Desarrollo%20Local.pdf",
+  "ofertas": 4,
+  "motivo": "Escaneo: 23/25 literales. Transcripto en lectores.plan_pba_economia_social (md5 de la copia 2026-06)."
+ }
+]
