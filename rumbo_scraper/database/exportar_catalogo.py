@@ -465,6 +465,14 @@ def _profesorado_y_licenciatura(a: str, b: str) -> bool:
     return bool(propias_a) and propias_a == propias_b and {*titulo_a, *titulo_b} == {"profesorado", "licenciatura"}
 
 
+# Two names of one career, which an institute lists as two and share its plan rightly (the person's decision, 2026-12-05).
+_DOS_NOMBRES_DE_UNA = ({"profesorado de administracion", "profesorado de ciencias de la administracion"},)
+
+
+def _la_misma_carrera(a: str, b: str) -> bool:
+    return {comparison_key(a), comparison_key(b)} in _DOS_NOMBRES_DE_UNA
+
+
 def sin_planes_repartidos(materias: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """The subjects, without a plan several different careers share whole:
     one faculty's list handed to each of its careers (the UNLP's Psicología,
@@ -484,7 +492,7 @@ def sin_planes_repartidos(materias: list[dict[str, Any]]) -> list[dict[str, Any]
     for programas in grupos.values():
         if len(programas) > 1 and any(
                 SequenceMatcher(None, comparison_key(a), comparison_key(b)).ratio() < 0.8
-                and not _profesorado_y_licenciatura(a, b)
+                and not _profesorado_y_licenciatura(a, b) and not _la_misma_carrera(a, b)
                 for i, a in enumerate(programas) for b in programas[i + 1:]):
             repartidos |= set(programas)
     return [m for m in materias if m["carrera_o_programa"] not in repartidos]
