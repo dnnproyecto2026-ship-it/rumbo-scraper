@@ -651,6 +651,11 @@ def verificar_universidad(datos: dict[str, Any], planes: dict[tuple[str, str], s
             if ifts and CABA_IFTS not in candidatas:
                 candidatas.append(CABA_IFTS)
             publicada = planes.get((corto, comparison_key(carrera)))
+            # A Drive file kept by its viewer address (".../file/d/<id>/view") is read from its download address:
+            # the viewer serves a preview page with part of the text, and the plan's later years went unread.
+            en_drive = re.search(r"drive\.google\.com/file/d/([\w-]+)", publicada or "")
+            if en_drive:
+                publicada = f"https://drive.google.com/uc?export=download&id={en_drive.group(1)}"
             if publicada and publicada not in candidatas:
                 candidatas.append(publicada)
             # A page that shows its plan in a frame (UNJu's Humanidades):

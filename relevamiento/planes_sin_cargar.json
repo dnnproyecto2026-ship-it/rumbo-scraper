@@ -2009,17 +2009,6 @@
  },
  {
   "universidad": "UADER",
-  "carrera": "Tecnicatura en Laboratorio",
-  "carrera_id": "174f1cde-4484-48fe-8357-b3a64916e46c",
-  "motivo": "Plan en Drive (enlazado desde la ficha oficial) con texto, pero el lector no lo saca completo con garantías (filas o celdas que no cuadran): no se carga.",
-  "documentos": [
-   "https://ingresantes.uader.edu.ar/node/33",
-   "https://drive.google.com/file/d/1YupRyOu0G7Hg18xHtO5QwtHicQTRXwcB/view?usp=drive_link"
-  ],
-  "revisado": "2026-12-02"
- },
- {
-  "universidad": "UADER",
   "carrera": "Profesorado en Psicología",
   "carrera_id": "17b7e47a-ad7d-43d0-80e9-dd20d67ebf86",
   "motivo": "El plan que enlaza la ficha oficial (Google Drive) es un PDF escaneado, sin texto: no se carga.",
@@ -2141,56 +2130,12 @@
  },
  {
   "universidad": "UADER",
-  "carrera": "Tecnicatura en Actividad Física y Deporte",
-  "carrera_id": "52f5a2d3-1bd7-465b-b05b-573a45c81d66",
-  "motivo": "Plan en Drive (enlazado desde la ficha oficial) con texto, pero el lector no lo saca completo con garantías (filas o celdas que no cuadran): no se carga.",
-  "documentos": [
-   "https://ingresantes.uader.edu.ar/node/34",
-   "https://drive.google.com/file/d/1J39G7wy7KRz_6Gbdj5Qrs8qfETQhMugr/view?usp=drive_link"
-  ],
-  "revisado": "2026-12-02"
- },
- {
-  "universidad": "UADER",
   "carrera": "Tecnicatura en Pintura",
   "carrera_id": "53525acf-be82-4043-8254-52d605f0ea46",
   "motivo": "Plan en Drive (enlazado desde la ficha oficial) con texto, pero el lector no lo saca completo con garantías (filas o celdas que no cuadran): no se carga.",
   "documentos": [
    "https://ingresantes.uader.edu.ar/node/105",
    "https://drive.google.com/file/d/1uL_Yb8IRq0AcrtOJe7f9qgwIsp9y8R1B/view?usp=drive_link"
-  ],
-  "revisado": "2026-12-02"
- },
- {
-  "universidad": "UADER",
-  "carrera": "Tecnicatura en Producción de Bioimágenes",
-  "carrera_id": "5d2f65ac-48d8-4e46-920d-00fb4b412807",
-  "motivo": "Plan en Drive (enlazado desde la ficha oficial) con texto, pero el lector no lo saca completo con garantías (filas o celdas que no cuadran): no se carga.",
-  "documentos": [
-   "https://ingresantes.uader.edu.ar/node/39",
-   "https://drive.google.com/file/d/11qI5MLZzw-rabUr-XZjkUiPKBJ6PxHMD/view?usp=drive_link"
-  ],
-  "revisado": "2026-12-02"
- },
- {
-  "universidad": "UADER",
-  "carrera": "Tecnicatura en Acompañamiento Terapéutico",
-  "carrera_id": "60885b71-f816-4683-80b5-759804579096",
-  "motivo": "Plan en Drive (enlazado desde la ficha oficial) con texto, pero el lector no lo saca completo con garantías (filas o celdas que no cuadran): no se carga.",
-  "documentos": [
-   "https://ingresantes.uader.edu.ar/node/99",
-   "https://drive.google.com/file/d/18jSCgWeS7AHBOpMjD74rww8ZWMvHlzSM/view?usp=drive_link"
-  ],
-  "revisado": "2026-12-02"
- },
- {
-  "universidad": "UADER",
-  "carrera": "Tecnicatura en Turismo",
-  "carrera_id": "63309835-2761-46f0-9f94-afcd9424d402",
-  "motivo": "Plan en Drive (enlazado desde la ficha oficial) con texto, pero el lector saca menos filas de las que muestra el texto: no se carga incompleto.",
-  "documentos": [
-   "https://ingresantes.uader.edu.ar/node/17",
-   "https://drive.google.com/file/d/1y_ctnMJprTQmXKSL8IVigJasFSnu6am-/view?usp=drive_link"
   ],
   "revisado": "2026-12-02"
  },
@@ -2377,17 +2322,6 @@
   "documentos": [
    "https://ingresantes.uader.edu.ar/node/98",
    "https://drive.google.com/file/d/1iF7GTVrbIbNCrdP9I5f6FX61Zsjfa8Q7/view?usp=drive_link"
-  ],
-  "revisado": "2026-12-02"
- },
- {
-  "universidad": "UADER",
-  "carrera": "Licenciatura en Producción de Bioimágenes",
-  "carrera_id": "a0027de1-f39d-4d6e-bf38-022de65f117d",
-  "motivo": "Plan en Drive (enlazado desde la ficha oficial) con texto, pero el lector no lo saca completo con garantías (filas o celdas que no cuadran): no se carga.",
-  "documentos": [
-   "https://ingresantes.uader.edu.ar/node/31",
-   "https://drive.google.com/file/d/11qI5MLZzw-rabUr-XZjkUiPKBJ6PxHMD/view?usp=drive_link"
   ],
   "revisado": "2026-12-02"
  },
