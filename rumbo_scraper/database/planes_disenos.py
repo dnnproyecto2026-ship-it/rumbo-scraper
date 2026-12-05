@@ -1454,6 +1454,17 @@ DE_ALGUNOS_INSTITUTOS += [
 _TITULO_DEL_DISENO["Profesorado de Administración"] = "Profesorado de Educación Secundaria en Ciencias de la Administración"
 
 
+# Buenos Aires designs transcribed from faint scans, taken only when the verifier's reading says every name.
+DE_ALGUNOS_INSTITUTOS += [
+    ("Buenos Aires", "Tecnicatura Superior en Periodismo",
+     'https://abc.gob.ar/secretarias/sites/default/files/2021-06/TS%20en%20Periodismo%20-%20Res.%20505_13_compressed.pdf',
+     disenos_santa_fe.plan_pba_periodismo, ""),
+    ("Buenos Aires", "Tecnicatura Superior en Comunicación Social para el Desarrollo",
+     'https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Comunicaci%C3%B3n%20Social%20para%20el%20Desarrollo-%20Res.%204998_10%20y%20Anexos.pdf',
+     disenos_santa_fe.plan_pba_comunicacion_social_desarrollo, ""),
+]
+
+
 def leer_diseno(visitante: Any, url: str, lector: Any, carrera: str) -> list[tuple[str, int]]:
     """The design's plan, or none when it does not read as the whole plan."""
     archivo = CACHE / (hashlib.md5(url.encode()).hexdigest() + ".pdf")

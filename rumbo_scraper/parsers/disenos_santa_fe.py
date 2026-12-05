@@ -333,8 +333,8 @@ plan_pba_mantenimiento_industrial = _transcripto("58a97e560621a06c6ef04bb5c91be6
 ])
 plan_pba_mantenimiento_industrial.__name__ = "plan_pba_mantenimiento_industrial"
 plan_pba_comunicacion_social_desarrollo = _transcripto("c56f8113aceda8b071117232a1f8aeea", [
-    'Estado y Sociedad;Producción oral y escrita;Problemas Filosóficos Contemporáneos;Metodología de la investigación social;Tecnologías de la Información y Comunicación;Semiótica;Teoría y procesos de la Comunicación Social I;Práctica Profesional I. Periodismo Gráfico',
-    'Procesos Políticos y Mundo del Trabajo;Medios y ciudadanía;Introducción al Análisis del Discurso;Corrientes Artísticas Modernas y Contemporáneas;Teoría y procesos de la Comunicación Social II;Lenguaje Audiovisual;Práctica Profesional II. Periodismo Radial',
+    'Estado y Sociedad;Producción oral y escrita;Problemas Filosóficos Contemporáneos;Metodología de la investigación social;Tecnologías de la Información y Comunicación;Semiótica;Teorías y procesos de la Comunicación Social I;Práctica Profesional I. Periodismo Gráfico',
+    'Procesos Políticos y Mundo del Trabajo;Medios y ciudadanía;Introducción al Análisis del Discurso;Corrientes Artísticas Modernas y Contemporáneas;Teorías y procesos de la Comunicación Social II;Lenguaje Audiovisual;Práctica Profesional II. Periodismo Radial',
     'Problemáticas Socioculturales Contemporáneas;Derecho a la información;Deontología y Ética Profesional;Investigación Periodística;Gestión de Proyectos de Comunicación;Comunicación Publicitaria;Periodismo Multimedial;Práctica Profesional III. Periodismo Televisivo',
 ])
 plan_pba_comunicacion_social_desarrollo.__name__ = "plan_pba_comunicacion_social_desarrollo"

@@ -305,6 +305,22 @@ def _texto_del_pdf(contenido: bytes) -> str:
         return _LEIDOS[clave]
 
 
+# Scans whose faint tables the usual OCR passes read short of a name or two, and a pass of tesseract's own page layout
+# (psm 3) at 300 dpi reads whole: Buenos Aires' Periodismo design (Res. 505/13).
+_CON_OTRA_PASADA = frozenset({"6120cacb900e2c1bb86ee5db61b2d980"})
+
+
+def _otra_pasada(documento: Path) -> str:
+    import subprocess
+    import tempfile
+
+    with tempfile.TemporaryDirectory() as carpeta:
+        subprocess.run(["pdftoppm", "-r", "300", "-gray", "-png", "-l", "60", str(documento), str(Path(carpeta) / "p")],
+                       capture_output=True, timeout=600)
+        return " ".join(subprocess.run(["tesseract", str(imagen), "-", "-l", "spa", "--psm", "3"], capture_output=True,
+                                       text=True, timeout=300).stdout for imagen in sorted(Path(carpeta).glob("p-*.png")))
+
+
 def _leer_pdf(contenido: bytes) -> tuple[str, bool]:
     """(the document's text, whether it had to be read by OCR)."""
     import io
@@ -385,6 +401,8 @@ def _leer_pdf(contenido: bytes) -> tuple[str, bool]:
                            capture_output=True, timeout=300)
             for imagen in sorted(Path(carpeta).glob("p-*.png")):
                 texto += " " + texto_de_imagen(imagen.read_bytes())
+            if hashlib.md5(contenido).hexdigest() in _CON_OTRA_PASADA:
+                texto += " " + _otra_pasada(documento)
     return texto, escaneado
 
 
