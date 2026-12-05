@@ -1444,6 +1444,16 @@ _TITULO_DEL_DISENO.update({'Profesorado de Danza con Orientación en Danza Conte
 _ANIOS_DE_TECNICATURA.update({'Tecnicatura Superior en Óptica y Contactología': 4, 'Tecnicatura Superior en Material Rodante Ferroviario': 2, 'Tecnicatura Superior en Fonoaudiología': 4})
 
 
+# Santa Fe titles its design "en Ciencias de la Administración"; the offers call it "Profesorado de Administración" (the same
+# career, decided by the person).
+DE_ALGUNOS_INSTITUTOS += [
+    ("Santa Fe", "Profesorado de Administración",
+     "https://ens46-sfe.infd.edu.ar/sitio/wp-content/uploads/2018/10/RM_2090-_15_ANEXO_ANEXO_III_Administracion.pdf",
+     planes_sitios.plan_formato_ubicacion, ""),
+]
+_TITULO_DEL_DISENO["Profesorado de Administración"] = "Profesorado de Educación Secundaria en Ciencias de la Administración"
+
+
 def leer_diseno(visitante: Any, url: str, lector: Any, carrera: str) -> list[tuple[str, int]]:
     """The design's plan, or none when it does not read as the whole plan."""
     archivo = CACHE / (hashlib.md5(url.encode()).hexdigest() + ".pdf")
