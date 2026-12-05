@@ -1,4 +1,376 @@
 {
+ "eavmam": {
+  "tecnicatura superior en comunicacion multimedial": "https://catalogo-inet.educacion.gob.ar/instituciones/1213/6?departamento=0&localidad=0"
+ },
+ "ensvv": {
+  "profesorado de biologia": "https://mapa.infd.edu.ar/?wAccion=vercentro&idCentro=3001858&wPartial=1"
+ },
+ "esfs": {
+  "enfermeria": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/24261"
+ },
+ "esscbq 1": {
+  "profesorado de artes visuales": "https://des-ers.infd.edu.ar/sitio/wp-content/uploads/sitio/5732-17_CGE_Modifica_Disen_o_Curricular_de_la_Carrera_-Profesorado_de_Artes_Visuales-.pdf"
+ },
+ "essrrt 1": {
+  "profesorado de artes visuales": "https://des-ers.infd.edu.ar/sitio/wp-content/uploads/sitio/5732-17_CGE_Modifica_Disen_o_Curricular_de_la_Carrera_-Profesorado_de_Artes_Visuales-.pdf"
+ },
+ "essrs 1": {
+  "profesorado de artes visuales": "https://des-ers.infd.edu.ar/sitio/wp-content/uploads/sitio/5732-17_CGE_Modifica_Disen_o_Curricular_de_la_Carrera_-Profesorado_de_Artes_Visuales-.pdf"
+ },
+ "fic": {
+  "profesorado de educacion secundaria en fisica": "https://bd.dges-cba.edu.ar/bd_dges/modulos/mapas/operaciones/mapa_leaf.php?dges=1"
+ },
+ "iesjjgp": {
+  "profesorado de lengua y literatura": "https://insmachagai-cha.infd.edu.ar/sitio/wp-content/uploads/2020/09/RESOLUCION-06565-14Dis%C3%B1o-Lengua-y-Lit.pdf"
+ },
+ "iespeaf": {
+  "profesorado de lengua y literatura": "https://insmachagai-cha.infd.edu.ar/sitio/wp-content/uploads/2020/09/RESOLUCION-06565-14Dis%C3%B1o-Lengua-y-Lit.pdf"
+ },
+ "iespob": {
+  "profesorado de geografia": "https://des-ers.infd.edu.ar/sitio/formacion-docente/upload/Geografia_Solene_Borja_131015_final.pdf",
+  "profesorado de historia": "https://des-ers.infd.edu.ar/sitio/formacion-docente/upload/Historia_Solene_Borja_131015_final.pdf"
+ },
+ "iesrf": {
+  "profesorado de lengua y literatura": "https://insmachagai-cha.infd.edu.ar/sitio/wp-content/uploads/2020/09/RESOLUCION-06565-14Dis%C3%B1o-Lengua-y-Lit.pdf"
+ },
+ "iessb": {
+  "profesorado de educacion secundaria en fisica": "https://bd.dges-cba.edu.ar/bd_dges/modulos/mapas/operaciones/mapa_leaf.php?dges=1"
+ },
+ "iesse": {
+  "profesorado de biologia": "https://mapa.infd.edu.ar/?wAccion=vercentro&idCentro=3003002&wPartial=1"
+ },
+ "iessfr": {
+  "profesorado de lengua y literatura": "https://insmachagai-cha.infd.edu.ar/sitio/wp-content/uploads/2020/09/RESOLUCION-06565-14Dis%C3%B1o-Lengua-y-Lit.pdf"
+ },
+ "iesva": {
+  "profesorado de lengua y literatura": "https://insmachagai-cha.infd.edu.ar/sitio/wp-content/uploads/2020/09/RESOLUCION-06565-14Dis%C3%B1o-Lengua-y-Lit.pdf"
+ },
+ "ifdcmie": {
+  "profesorado de biologia": "https://mapa.infd.edu.ar/?wAccion=vercentro&idCentro=3001523&wPartial=1",
+  "profesorado de fisica": "https://mapa.infd.edu.ar/?wAccion=vercentro&idCentro=3001523&wPartial=1",
+  "profesorado de quimica": "https://mapa.infd.edu.ar/?wAccion=vercentro&idCentro=3001523&wPartial=1"
+ },
+ "ifdjme": {
+  "profesorado de educacion inicial": "https://mapa.infd.edu.ar/?wAccion=vercentro&idCentro=1801412&wPartial=1"
+ },
+ "ifdm": {
+  "profesorado de educacion inicial": "https://iscuruzucuatia-crr.infd.edu.ar/sitio/wp-content/uploads/2021/07/Profesorado-de-Educacion-Inicial.pdf"
+ },
+ "iftsifts": {
+  "tecnicatura superior en laboratorio de analisis clinicos": "https://catalogo-inet.educacion.gob.ar/instituciones/308/2?departamento=0&localidad=0"
+ },
+ "iftsifts ciudad de buenos aires": {
+  "tecnicatura superior en laboratorio de analisis clinicos": "https://catalogo-inet.educacion.gob.ar/instituciones/308/2?departamento=0&localidad=0"
+ },
+ "igcc": {
+  "enfermeria": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/14939",
+  "tecnicatura superior en radiologia": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/14939"
+ },
+ "ijme": {
+  "profesorado de ingles": "https://bd.dges-cba.edu.ar/bd_dges/modulos/mapas/operaciones/mapa_leaf.php?dges=1"
+ },
+ "ipfdips": {
+  "tecnicatura superior en laboratorio de analisis clinicos": "https://catalogo-inet.educacion.gob.ar/instituciones/308/2?departamento=0&localidad=0"
+ },
+ "isacmhsm": {
+  "profesorado de educacion secundaria en fisica": "https://bd.dges-cba.edu.ar/bd_dges/modulos/mapas/operaciones/mapa_leaf.php?dges=1"
+ },
+ "isdica": {
+  "profesorado de fisica": "https://des-ers.infd.edu.ar/sitio/formacion-docente/upload/fisica_Solene_Borja_131015_final.pdf",
+  "profesorado de matematica": "https://des-ers.infd.edu.ar/sitio/formacion-docente/upload/matematica_Solene_Borja_131015_final.pdf",
+  "profesorado de quimica": "https://des-ers.infd.edu.ar/sitio/formacion-docente/upload/Quimica_solene_borja_131015_final.pdf"
+ },
+ "isead 234": {
+  "profesorado de artes visuales": "https://des-ers.infd.edu.ar/sitio/wp-content/uploads/sitio/5732-17_CGE_Modifica_Disen_o_Curricular_de_la_Carrera_-Profesorado_de_Artes_Visuales-.pdf"
+ },
+ "iseadd 234": {
+  "profesorado de artes visuales": "https://des-ers.infd.edu.ar/sitio/wp-content/uploads/sitio/5732-17_CGE_Modifica_Disen_o_Curricular_de_la_Carrera_-Profesorado_de_Artes_Visuales-.pdf"
+ },
+ "isefb": {
+  "profesorado de educacion secundaria en fisica": "https://bd.dges-cba.edu.ar/bd_dges/modulos/mapas/operaciones/mapa_leaf.php?dges=1"
+ },
+ "isfd 10": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/8547"
+ },
+ "isfd 11": {
+  "profesorado de educacion primaria": "https://ifd6-nqn.infd.edu.ar/sitio/wp-content/uploads/2021/05/Disen_o_Curricular_Profesorado_de_Educacion_Primaria.pdf"
+ },
+ "isfd 133": {
+  "enfermeria": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/3092",
+  "trabajo social": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/3092"
+ },
+ "isfd 140": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/20058"
+ },
+ "isfd 146": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/9933"
+ },
+ "isfd 147": {
+  "tecnicatura superior en radiologia": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/6719"
+ },
+ "isfd 158": {
+  "enfermeria": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/1991",
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/1991"
+ },
+ "isfd 18": {
+  "profesorado de educacion primaria": "https://ifd6-nqn.infd.edu.ar/sitio/wp-content/uploads/2021/05/Disen_o_Curricular_Profesorado_de_Educacion_Primaria.pdf"
+ },
+ "isfd 24": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/7141"
+ },
+ "isfd 27": {
+  "tecnicatura superior en radiologia": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/1337",
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/1337"
+ },
+ "isfd 28": {
+  "tecnicatura superior en radiologia": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/8934",
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/8934",
+  "trabajo social": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/8934"
+ },
+ "isfd 35": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/2475"
+ },
+ "isfd 40": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/8763"
+ },
+ "isfd 59": {
+  "enfermeria": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/3007"
+ },
+ "isfd 6": {
+  "psicopedagogia": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/2298",
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/2298"
+ },
+ "isfd 63": {
+  "psicopedagogia": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/5278",
+  "trabajo social": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/5278"
+ },
+ "isfd 67": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/2131"
+ },
+ "isfd 7": {
+  "tecnicatura superior en administracion de pymes": "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Administracion%20de%20Pymes%20-%20Res.%20458-23%20y%20Res.%204020-24%20y%20Anexos.pdf",
+  "tecnicatura superior en tiempo libre y recreacion": "https://isfd72-bue.infd.edu.ar/sitio/wp-content/uploads/2025/04/Tecnicatura-en-Tiempo-Libre-y-Recreacion.pdf"
+ },
+ "isfd 76": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/2801"
+ },
+ "isfd 78": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/1423"
+ },
+ "isfd 79": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/9364"
+ },
+ "isfd 90": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/5093"
+ },
+ "isfd 92": {
+  "tecnicatura superior en administracion con orientacion en marketing": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/4250"
+ },
+ "isfdi ituzaingo": {
+  "profesorado de educacion inicial": "https://iscuruzucuatia-crr.infd.edu.ar/sitio/wp-content/uploads/2021/07/Profesorado-de-Educacion-Inicial.pdf"
+ },
+ "isfdjc": {
+  "profesorado de educacion inicial": "https://iscuruzucuatia-crr.infd.edu.ar/sitio/wp-content/uploads/2021/07/Profesorado-de-Educacion-Inicial.pdf"
+ },
+ "isfdjgc": {
+  "profesorado de educacion inicial": "https://iscuruzucuatia-crr.infd.edu.ar/sitio/wp-content/uploads/2021/07/Profesorado-de-Educacion-Inicial.pdf"
+ },
+ "isfdrcr 809": {
+  "profesorado de educacion inicial": "https://isfd804-chu.infd.edu.ar/sitio/wp-content/uploads/sitio/Diseno_Curricular_Nivel_Inicial_1.pdf",
+  "profesorado de educacion primaria": "https://mapa.infd.edu.ar/?wAccion=vercentro&idCentro=2600025&wPartial=1"
+ },
+ "isfdsldl": {
+  "profesorado de educacion inicial": "https://iscuruzucuatia-crr.infd.edu.ar/sitio/wp-content/uploads/2021/07/Profesorado-de-Educacion-Inicial.pdf"
+ },
+ "isfdsr 808": {
+  "profesorado de educacion primaria": "https://ies813pabloluppi-chu.infd.edu.ar/sitio/wp-content/uploads/sitio/Disen_o_Curricular_Profesorado_de_Educacion_Primaria.pdf"
+ },
+ "isfdt 44": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/4473"
+ },
+ "isfdta": {
+  "tecnicatura superior en psicopedagogia": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/24899"
+ },
+ "isfdttb 030": {
+  "profesorado de educacion inicial": "https://institutodelbicentenario-infd.mendoza.edu.ar/sitio/wp-content/uploads/2025/07/RESOL-2023-6867-GDEMZA-DGE-Profesorado-de-Educacion-Inicial.pdf"
+ },
+ "isfdyt 124": {
+  "enfermeria": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/1902"
+ },
+ "isfdyt 126": {
+  "enfermeria": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/5194"
+ },
+ "isfdyt 13": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/6718"
+ },
+ "isfdyt 134": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/4557"
+ },
+ "isfdyt 138": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/9956"
+ },
+ "isfdyt 148": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/6720"
+ },
+ "isfdyt 15": {
+  "tecnicatura superior en administracion de recursos humanos": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/1546",
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/1546"
+ },
+ "isfdyt 162": {
+  "enfermeria": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/8708"
+ },
+ "isfdyt 165": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/4645"
+ },
+ "isfdyt 239": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/102946"
+ },
+ "isfdyt 242": {
+  "tecnicatura superior en administracion agropecuaria": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/6221"
+ },
+ "isfdyt 2740": {
+  "tecnicatura superior en administracion publica": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/23661"
+ },
+ "isfdyt 3261": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/103153"
+ },
+ "isfdyt 33": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/8849"
+ },
+ "isfdyt 43": {
+  "tecnicatura superior en laboratorio de analisis clinicos": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/4708",
+  "tecnicatura superior en radiologia": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/4708",
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/4708"
+ },
+ "isfdyt 46": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/5406"
+ },
+ "isfdyt 48": {
+  "enfermeria": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/2050",
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/2050"
+ },
+ "isfdyt 57": {
+  "enfermeria": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/2212"
+ },
+ "isfdyt 58": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/5092"
+ },
+ "isfdyt 66": {
+  "tecnicatura superior en administracion de recursos humanos": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/5999",
+  "tecnicatura superior en biotecnologia": "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Biotecnologia%20-%20Res.%204284-23%20y%20Res.%203538-25%20y%20Anexos.pdf",
+  "tecnicatura superior en guia de turismo": "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Gu%C3%ADa%20de%20Turismo%20-%20Res%202684-20%20y%20Anexos.pdf",
+  "tecnicatura superior en higiene y seguridad en el trabajo": "https://abc.gob.ar/secretarias/sites/default/files/2021-06/TS%20en%20Higiene%20y%20Seguridad%20en%20el%20trabajo%20-%20Res.%20320_13.pdf",
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/5999"
+ },
+ "isfdyt 89": {
+  "tecnicatura superior en laboratorio de analisis clinicos": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/9993"
+ },
+ "isft 145": {
+  "tecnicatura superior en administracion de recursos humanos": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/3940",
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/3940"
+ },
+ "isft 150": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/1742"
+ },
+ "isft 151": {
+  "tecnicatura superior en logistica": "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Log%C3%ADstica%20-%20Res.%205312-24%20y%20Anexos.pdf",
+  "tecnicatura superior en turismo": "https://abc.gob.ar/secretarias/sites/default/files/2023-08/TS%20en%20Turismo%20Res.%202686-20%20y%20Anexo.pdf"
+ },
+ "isft 177": {
+  "tecnicatura superior en biotecnologia": "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Biotecnologia%20-%20Res.%204284-23%20y%20Res.%203538-25%20y%20Anexos.pdf",
+  "tecnicatura superior en laboratorio de analisis clinicos": "https://isfdyt43-bue.infd.edu.ar/sitio/wp-content/uploads/2019/12/Analisis-cl%C3%ADnicos-205-18-Anexo.pdf"
+ },
+ "isft 180": {
+  "enfermeria": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/6068"
+ },
+ "isft 197": {
+  "enfermeria": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/24749"
+ },
+ "isft 200": {
+  "tecnicatura superior en tiempo libre y recreacion": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/18814"
+ },
+ "isft 206": {
+  "tecnicatura superior en higiene y seguridad en el trabajo": "https://abc.gob.ar/secretarias/sites/default/files/2021-06/TS%20en%20Higiene%20y%20Seguridad%20en%20el%20trabajo%20-%20Res.%20320_13.pdf",
+  "tecnicatura superior en logistica": "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Log%C3%ADstica%20-%20Res.%205312-24%20y%20Anexos.pdf"
+ },
+ "isft 213": {
+  "tecnicatura superior en biotecnologia": "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Biotecnologia%20-%20Res.%204284-23%20y%20Res.%203538-25%20y%20Anexos.pdf"
+ },
+ "isft 223": {
+  "tecnicatura superior en higiene y seguridad en el trabajo": "https://abc.gob.ar/secretarias/sites/default/files/2021-06/TS%20en%20Higiene%20y%20Seguridad%20en%20el%20trabajo%20-%20Res.%20320_13.pdf"
+ },
+ "isft 38": {
+  "tecnicatura superior en administracion de recursos humanos": "https://abc.gob.ar/secretarias/sites/default/files/2025-04/TS%20Recursos%20Humanos%205311-24.pdf",
+  "tecnicatura superior en biotecnologia": "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Biotecnologia%20-%20Res.%204284-23%20y%20Res.%203538-25%20y%20Anexos.pdf",
+  "tecnicatura superior en higiene y seguridad en el trabajo": "https://abc.gob.ar/secretarias/sites/default/files/2021-06/TS%20en%20Higiene%20y%20Seguridad%20en%20el%20trabajo%20-%20Res.%20320_13.pdf",
+  "tecnicatura superior en logistica": "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Log%C3%ADstica%20-%20Res.%205312-24%20y%20Anexos.pdf"
+ },
+ "isft 390": {
+  "tecnicatura superior en higiene y seguridad en el trabajo": "https://abc.gob.ar/secretarias/sites/default/files/2021-06/TS%20en%20Higiene%20y%20Seguridad%20en%20el%20trabajo%20-%20Res.%20320_13.pdf"
+ },
+ "isftim": {
+  "tecnicatura superior en comercio internacional": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/24661"
+ },
+ "isg goya": {
+  "profesorado de educacion inicial": "https://iscuruzucuatia-crr.infd.edu.ar/sitio/wp-content/uploads/2021/07/Profesorado-de-Educacion-Inicial.pdf"
+ },
+ "isi mar del plata": {
+  "tecnicatura superior en psicopedagogia": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/17520"
+ },
+ "isipsx": {
+  "psicopedagogia": "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Psicopedagog%C3%ADa%20-%20Res.%202460_11%20y%20Anexos.pdf"
+ },
+ "isjx": {
+  "psicopedagogia": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/10863",
+  "tecnicatura superior en automatizacion y control": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/10863"
+ },
+ "ispagb 8": {
+  "profesorado de educacion inicial": "https://ens35-sfe.infd.edu.ar/sitio/wp-content/uploads/2026/03/Diseno-curricular-Prof.-Ed.-Inicial-529-09.pdf",
+  "profesorado de educacion primaria": "https://ens35-sfe.infd.edu.ar/sitio/wp-content/uploads/2026/03/Diseno-curricular-Prof.-Ed.-Primaria-528-09.pdf"
+ },
+ "ispedd 149": {
+  "profesorado de artes visuales": "https://des-ers.infd.edu.ar/sitio/wp-content/uploads/sitio/5732-17_CGE_Modifica_Disen_o_Curricular_de_la_Carrera_-Profesorado_de_Artes_Visuales-.pdf"
+ },
+ "ispefiac": {
+  "profesorado de educacion secundaria en fisica": "https://bd.dges-cba.edu.ar/bd_dges/modulos/mapas/operaciones/mapa_leaf.php?dges=1"
+ },
+ "ispel 3": {
+  "profesorado de educacion inicial": "https://ens35-sfe.infd.edu.ar/sitio/wp-content/uploads/2026/03/Diseno-curricular-Prof.-Ed.-Inicial-529-09.pdf",
+  "profesorado de educacion primaria": "https://ens35-sfe.infd.edu.ar/sitio/wp-content/uploads/2026/03/Diseno-curricular-Prof.-Ed.-Primaria-528-09.pdf"
+ },
+ "ispjnt": {
+  "psicopedagogia": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/10351"
+ },
+ "isppjac": {
+  "profesorado de educacion secundaria en fisica": "https://bd.dges-cba.edu.ar/bd_dges/modulos/mapas/operaciones/mapa_leaf.php?dges=1"
+ },
+ "isrpgm": {
+  "profesorado de educacion secundaria en fisica": "https://bd.dges-cba.edu.ar/bd_dges/modulos/mapas/operaciones/mapa_leaf.php?dges=1"
+ },
+ "isrpi": {
+  "tecnicatura superior en administracion publica": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/66047"
+ },
+ "iss": {
+  "enfermeria": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/21048"
+ },
+ "iszmt": {
+  "profesorado de educacion secundaria en fisica": "https://bd.dges-cba.edu.ar/bd_dges/modulos/mapas/operaciones/mapa_leaf.php?dges=1"
+ },
+ "iupa": {
+  "profesorado universitario en teatro": "https://iupa.edu.ar/carreras/profesorado-universitario-de-teatro/"
+ },
+ "nisg": {
+  "tecnicatura superior en psicopedagogia": "https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Psicopedagog%C3%ADa%20-%20Res.%202460_11%20y%20Anexos.pdf"
+ },
+ "pefst": {
+  "profesorado de educacion secundaria en fisica": "https://bd.dges-cba.edu.ar/bd_dges/modulos/mapas/operaciones/mapa_leaf.php?dges=1"
+ },
+ "pf": {
+  "tecnicatura superior en psicopedagogia": "https://mapaescolar.abc.gob.ar/escuela/ofertascarreras/23359"
+ },
+ "pictgd 154": {
+  "profesorado de artes visuales": "https://des-ers.infd.edu.ar/sitio/wp-content/uploads/sitio/5732-17_CGE_Modifica_Disen_o_Curricular_de_la_Carrera_-Profesorado_de_Artes_Visuales-.pdf"
+ },
  "uba": {
   "carrera de especializacion en bienestar animal": "https://www.fvet.uba.ar/wp-content/uploads/migrado/archivos/postgrado/2024/fichaBienestar.pdf",
   "carrera de especializacion en bromatologia y tecnologia de alimentos": "https://www.fvet.uba.ar/especializacion-bromatologia/",
@@ -486,5 +858,8 @@
   "maestria en gestion de la tecnologia y la innovacion": "https://www.facet.unt.edu.ar/posgrado/wp-content/uploads/sites/54/2023/04/RES-2186-21-MAG-EN-GESTION-DE-LA-TECNOLOGIA-Y-LA-INNOVACION.pdf",
   "maestria en matematica": "https://www.facet.unt.edu.ar/posgrado/wp-content/uploads/sites/54/2023/12/Resolucion-Ministerial-63-23-MAG-EN-MATEMATICA.pdf",
   "maestria en produccion animal": "https://faz.unt.edu.ar/_carrera/maestria-en-produccion-animal/"
+ },
+ "upgpfme 57": {
+  "profesorado de educacion primaria": "https://ispmantovani-cha.infd.edu.ar/sitio/wp-content/uploads/sitio/DISEN_O_PRIMARIA2.pdf"
  }
 }
