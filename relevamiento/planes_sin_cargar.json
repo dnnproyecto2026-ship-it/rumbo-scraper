@@ -11336,5 +11336,16 @@
   "motivo": "La UNdeC no publica una página ni un plan de estudios para esta carrera (revisada la oferta académica del sitio oficial).",
   "documentos": [],
   "revisado": "2026-12-05"
+ },
+ {
+  "universidad": "UNCuyo",
+  "carrera": "Bromatología",
+  "carrera_id": null,
+  "motivo": "La página oficial lista 26 espacios curriculares sin año, y la Ordenanza 86/09-CS deja la distribución por años a la Facultad, que no la publica. No se carga un plan sin años.",
+  "documentos": [
+   "https://www.uncuyo.edu.ar/estudios/carrera/bromatologia",
+   "https://fca.uncuyo.edu.ar/upload/bromatologia1.pdf"
+  ],
+  "revisado": "2026-12-05"
  }
 ]
