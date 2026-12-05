@@ -77,7 +77,9 @@ DOMINIOS_DE_LA_EDUCACION = frozenset({"infd.edu.ar", "abc.gob.ar", "mendoza.edu.
 
 # One host of a government, not its whole domain: the City of Buenos Aires' Boletín Oficial, where the resolutions with
 # its tertiary institutes' plans are published (accepted as a source by the team on 2026-12-02).
-HOSTS_DE_LA_EDUCACION = frozenset({"documentosboletinoficial.buenosaires.gob.ar"})
+# Corrientes' Dirección General de Educación Superior, where the province publishes its institutes' curricular designs
+# (accepted by the team on 2026-12-05).
+HOSTS_DE_LA_EDUCACION = frozenset({"documentosboletinoficial.buenosaires.gob.ar", "superior.mec.gob.ar"})
 
 
 def es_oficial(url: str | None, sitio_web: str | None) -> bool:
