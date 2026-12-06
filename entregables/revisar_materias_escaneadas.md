@@ -183,3 +183,12 @@
 
 - [ ] Didáctica de la Biología I · Práctica Docente I. Métodos y Técnicas de Recolección / Instituciones Educativas · Práctica Docente II: Programación de la Enseñanza / Curriculum y Organizaciones Escolares · Práctica Docente III: Coordinación de Grupos de Aprendizaje / Evaluación de los Aprendizajes · Residencia Pedagógica: Acercamiento a la Práctica Docente Efectiva · Tecnologías de la Información y la Comunicación de la Enseñanza
 
+
+## Santiago del Estero: Profesorado de Historia (Res. 1263/13, escaneado)
+
+9 institutos: ENSRE, ISPPPRAD 1, ISFDCMDJ 1, IFDMQ, IFD 10, ISF, IFD 9, IFD 11, IFD 7. Plan de 33 materias (sin espacios institucionales); revisar estas 17:
+
+[Documento oficial](https://ifd9-sgo.infd.edu.ar/sitio/wp-content/uploads/sitio/RES_1263_-_Anexo_I_-_Historia.pdf)
+
+- [ ] Historia de la Educación y Política Educacional Argentina · Práctica I La Institución Educativa: Aproximaciones desde un Enfoque Investigativo · Culturas Originarias Americanas y Argentinas · Historia de América I (desde la Conquista a la Crisis del Orden Colonial) · Historia Antigua (Oriente y Clásica) · Problemática Socioantropológica Educativa · Práctica II: Curriculum, Sujetos y Contextos: Aproximaciones desde un Enfoque Investigativo · Historia de América II (desde la Crisis del Orden Colonial hasta 1930) · Historia de la Argentina I (desde la Conquista a los Procesos Independentistas) · Tecnología de la Información y la Comunicación · Práctica III Programación Didáctica y Gestión de Micro-experiencias de Enseñanza para Nivel Primario y Secundario · Historia de América III (desde 1930 a la Actualidad) · Historia de la Argentina II (desde los Procesos Independentistas a 1940) · Historia de Santiago del Estero y del NOA I · Residencia y Sistematización de Experiencias · Historia Argentina Reciente (desde 1940 a la Actualidad) · Historia de Santiago del Estero y del NOA II
+
