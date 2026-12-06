@@ -321,6 +321,42 @@ def _otra_pasada(documento: Path) -> str:
                                        text=True, timeout=300).stdout for imagen in sorted(Path(carpeta).glob("p-*.png")))
 
 
+# A page that is a picture with no text of its own (a plan's table pasted into a PDF that has a text layer on the other pages:
+# the UBA's Psicología postgraduates'): its picture covers a quarter of the page and the page says under 100 letters.
+_PAGINAS_DE_IMAGEN_MAX = 8
+
+
+def _paginas_de_imagen(contenido: bytes) -> str:
+    """The text of the pages that are mostly a picture, read by OCR (the pictures' words, laid out as ``ocr.texto_de_imagen``)."""
+    import io
+    import subprocess
+    import tempfile
+
+    import pdfplumber
+    from rumbo_scraper.parsers.ocr import texto_de_imagen
+
+    paginas = []
+    try:
+        with pdfplumber.open(io.BytesIO(contenido)) as pdf:
+            for numero, pagina in enumerate(pdf.pages[:60], 1):
+                tapada = sum((i["x1"] - i["x0"]) * (i["bottom"] - i["top"]) for i in pagina.images) / max(1, pagina.width * pagina.height)
+                if tapada >= 0.25 and len(re.findall(r"[A-Za-z]", pagina.extract_text() or "")) < 100:
+                    paginas.append(numero)
+    except Exception:
+        return ""
+    texto = []
+    with tempfile.TemporaryDirectory() as carpeta:
+        documento = Path(carpeta) / "plan.pdf"
+        documento.write_bytes(contenido)
+        for numero in paginas[:_PAGINAS_DE_IMAGEN_MAX]:
+            imagen = Path(carpeta) / f"i{numero}"
+            hecho = subprocess.run(["pdftoppm", "-r", "300", "-gray", "-png", "-singlefile", "-f", str(numero), "-l", str(numero),
+                                    str(documento), str(imagen)], capture_output=True, timeout=300)
+            if hecho.returncode == 0 and imagen.with_suffix(".png").exists():
+                texto.append(texto_de_imagen(imagen.with_suffix(".png").read_bytes()))
+    return " ".join(texto)
+
+
 def _leer_pdf(contenido: bytes) -> tuple[str, bool]:
     """(the document's text, whether it had to be read by OCR)."""
     import io
@@ -384,6 +420,12 @@ def _leer_pdf(contenido: bytes) -> tuple[str, bool]:
         pass
     texto = " ".join(partes)
     escaneado = len(re.findall(r"[A-Za-z]", texto)) < 200
+    if not escaneado:
+        imagenes = _paginas_de_imagen(contenido)
+        if imagenes.strip():
+            # (Kept next to the scanned ones: this reading takes a while too.)
+            texto += " " + imagenes
+            escaneado = True
     # A scanned plan (Edición's at the UBA: thirteen page pictures, no
     # text): its pages, read by OCR.
     if escaneado:

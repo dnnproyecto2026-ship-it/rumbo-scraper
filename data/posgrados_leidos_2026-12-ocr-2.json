@@ -1,0 +1,518 @@
+[
+ {
+  "posgrado_id": "ef91762a-26cd-44a1-9a14-174b03f09a5f",
+  "programa": "Doctorado en Medicina",
+  "url": "https://www.unne.edu.ar/estudiar/posgrado/doctorados/",
+  "fuente": "https://www.unne.edu.ar/wp-content/uploads/Res-1871-11-ME.pdf",
+  "materias": [
+   "Farmacología Clínica",
+   "Medicina Basada en la Evidencia",
+   "Enfermedades Emergentes",
+   "Estadística",
+   "Atención Primaria de la Salud y Epidemiología",
+   "Moral, Ética y Bioética para el Equipo de Salud",
+   "Epistemología",
+   "Introducción a la Docencia Universitaria II",
+   "Introducción a la Docencia Universitaria I",
+   "Redacción de Trabajos Científicos",
+   "Metodología de la Investigación"
+  ]
+ },
+ {
+  "posgrado_id": "dcdeabbc-de89-4a49-84ad-bc0637d8dc99",
+  "programa": "Especialización en Informática Educativa",
+  "url": "http://fce.unse.edu.ar/?q=especializacion-en-informatica-educativa",
+  "fuente": "https://fce.unse.edu.ar/sites/default/files/RM%20680-23%20ESPECIALISTA%20EN%20INFORMA%C3%8C__TICA%20EDUCATIVA.pdf",
+  "materias": [
+   "Fundamentos de la Informática Educativa",
+   "Perspectiva pedagógica de la Informática Educativa",
+   "Diseño Instruccional en la Informática Educativa",
+   "Entornos virtuales de aprendizaje",
+   "Ética de la Informática Educativa",
+   "Desarrollo de Software educativos",
+   "Técnicas y Métodos de recuperación de recursos de aprendizaje",
+   "Taller Diseño de Investigación y escritura de Trabajo Final"
+  ]
+ },
+ {
+  "posgrado_id": "f182c97c-b55b-495b-abde-9d84992d30cc",
+  "programa": "Maestría en Informática Educativa",
+  "url": "http://fce.unse.edu.ar/?q=maestria-en-informatica-educativa",
+  "fuente": "https://fce.unse.edu.ar/sites/default/files/RSPU%20624-23%20MAG%20EN%20INFORMA%C3%8C__TICA%20EDUCATIVA.pdf",
+  "materias": [
+   "Fundamentos de la Informática Educativa",
+   "Perspectiva pedagógica de la Informática Educativa",
+   "Diseño Instruccional en la Informática Educativa",
+   "Entornos virtuales de Aprendizaje",
+   "Ética de la Informática Educativa",
+   "Desarrollo de Software educativo",
+   "Técnicas y Métodos de recuperación de recursos de aprendizaje",
+   "Gestión del conocimiento en entornos educativos",
+   "Aprendizaje colaborativo Soportado por Computadora",
+   "Interacción H-C en aplicaciones educativas",
+   "Metodología de la investigación",
+   "Taller Escritura de Tesis"
+  ]
+ },
+ {
+  "posgrado_id": "f51bd4ac-3d90-4c59-b66a-5ab62c78f003",
+  "programa": "Especialización en Enseñanza en Tecnologías",
+  "url": "http://fce.unse.edu.ar/?q=especializacion-en-ensenanza-en-tecnologias",
+  "fuente": "https://fce.unse.edu.ar/sites/default/files/RESOL%20-2024-1005-APN-SE%23MCH.pdf",
+  "materias": [
+   "Problemas Epistemológicos de la Educación en Ciencias",
+   "La Educacion Frente a la Nueva Sociedad Emergente",
+   "Las Instituciones y los Procesos Educativos",
+   "Introducción al Estudio del Curriculum Universitario",
+   "Educación en Ciencias como Campo de Conocimiento e Investigación",
+   "Investigación Educativa",
+   "Comunicación y Nuevas Tecnologías en el Aula",
+   "Enseñanza de la Tecnología",
+   "Taller de Diseño y Escritura del Trabajo Final Integrador"
+  ]
+ },
+ {
+  "posgrado_id": "2a1257f8-77d6-4f86-8dfc-37de1437c44b",
+  "programa": "Especialización en Hidraulica de Ríos",
+  "url": "http://fce.unse.edu.ar/?q=especializacion-en-hidraulica-de-rios",
+  "fuente": "https://fce.unse.edu.ar/sites/default/files/sec_postgrado/docs/RESOLUCION_ME_2088-2016_HIDRAULICA_RIOS.pdf",
+  "materias": [
+   "Métodos Numéricos",
+   "Hidrología de Superficie",
+   "Morfología de Ríos y Procesos Fluviales",
+   "Transporte de Sedimentos",
+   "Erosión en Cuencas y Sedimentación en Cuerpos de Agua",
+   "Modelos Físicos a Fondo Fijo y Móvil",
+   "Hidráulica Fluvial Computacional",
+   "Fundamentos de Hidráulica de Puentes",
+   "Diseño de Canales Aluviales Estables",
+   "Técnicas GIS aplicadas a la Dinámica Fluvial",
+   "Introducción a la Ingeniería Fluvial"
+  ]
+ },
+ {
+  "posgrado_id": "c5227d76-4981-4987-9fae-7dd0122f8136",
+  "programa": "Maestría en Proyectos de Ingeniería",
+  "url": "https://www.facet.unt.edu.ar/posgrado/maestria-en-proyectos-de-ingenieria/",
+  "fuente": "https://www.facet.unt.edu.ar/posgrado/wp-content/uploads/sites/54/2019/04/RES-4517-17-MAGÍSTER-EN-PROYECTO-DE-INGENIERÍA.pdf",
+  "materias": [
+   "Trabajo en Equipos",
+   "Conducción de Proyectos",
+   "Competencias Personales",
+   "Fundamentos en FIDIC",
+   "Dirección y Gestión de Contratos",
+   "Gestión de Reclamos",
+   "Matemática Financiera",
+   "Fundamentos de Balances/ Informes Anuales",
+   "Plan de Negocios",
+   "Rentabilidad de Proyectos",
+   "Financiación de Proyectos - Modelos Financieros",
+   "Estructuración de Proyecto -WBS",
+   "Gestión de Calidad",
+   "Higiene y Seguridad",
+   "Gerenciamiento de Procesos de Diseño",
+   "Derecho",
+   "Introducción a la Ejecución de Proyectos",
+   "Competencias Interculturales",
+   "Técnicas de Negociación",
+   "Solución de Problemas y Procesos de Decisión",
+   "Gestión de Riesgos",
+   "Proyectos PPP/DBFO",
+   "Financiación y Contabilidad",
+   "Estrategias de Negocios",
+   "Comercio Internacional",
+   "Planificación de Proyectos de Ingeniería",
+   "Estimación de Costos de Proyectos de Ingeniería",
+   "Administración de costos",
+   "Control Técnico",
+   "Proyectos Internacionales"
+  ]
+ },
+ {
+  "posgrado_id": "8d23bf48-9f9a-480d-b3c0-c4e001c8dd0b",
+  "programa": "Maestría en Gestión de Sistemas y Servicios de Salud",
+  "url": "https://unr.edu.ar/maestria-en-gestion-de-sistemas-y-servicios-de-salud/",
+  "fuente": "https://drive.google.com/uc?export=download&id=1GDxpjwYfKa4LL7afa4c0UiNp6X5Ife5Q",
+  "materias": [
+   "Conformación y desarrollo de los sistemas de salud",
+   "Estructura y organización de los servicios de salud",
+   "Políticas de salud",
+   "Gestión de sistemas de salud",
+   "Gestión de servicios de salud",
+   "Economía y gestión en salud",
+   "Epidemiología",
+   "Información para fortalecer la gestión en salud",
+   "Métodos para la formulación del trabajo final",
+   "Prácticas de gestión en salud"
+  ]
+ },
+ {
+  "posgrado_id": "c0d9b890-69e3-45b5-8f6c-21ab2de0cd4b",
+  "programa": "Especialización en Gestión Cultural",
+  "url": "https://unr.edu.ar/especializacion-en-gestion-cultural/",
+  "fuente": "https://drive.google.com/uc?export=download&id=1odK3wIerSugRiWwr6cAKVKp-J4CliHJ7",
+  "materias": [
+   "Cultura, política y sociedad",
+   "Industrias y mercados culturales",
+   "Prácticas culturales contemporáneas en Argentina y Latinoamérica",
+   "Gestión cultural nacional e internacional",
+   "Legislación y Derechos culturales",
+   "Comunicación, marketing y nuevas tecnologías en la gestión cultural",
+   "Gestión patrimonial, museos y patrocinio cultural",
+   "Metodologías de la investigación en gestión cultural e indicadores de evaluación cultural",
+   "Taller de trabajo final integrador"
+  ]
+ },
+ {
+  "posgrado_id": "dd94d954-68d9-4132-b5b3-f8257162047f",
+  "programa": "Especialización en Gestión Ambiental",
+  "url": "https://www.unl.edu.ar/carreras/especializacion-en-gestion-ambiental/?ua_id=",
+  "fuente": "https://www.unl.edu.ar/wp-content/uploads/2018/05/EGA_Plan-de-Estudios-y-Reglamentos.pdf",
+  "materias": [
+   "Economía Ambiental",
+   "Cultura, Sociedad y Ecopolítica",
+   "Derecho Ambiental",
+   "Ecología Aplicada a la Gestión Ambiental",
+   "Ambiente y Salud",
+   "Formulación y Evaluación de Proyectos",
+   "Evaluación de Impactos Ambientales",
+   "Planificación y Gestión Urbano Ambiental",
+   "Introducción a la Gestión Ambiental",
+   "Gestión de Riesgo",
+   "Introducción a la Gestión de los Residuos Sólidos y Efluentes Líquidos",
+   "Técnicas Geoinformáticas como Apoyo a la Gestión Ambiental"
+  ]
+ },
+ {
+  "posgrado_id": "e5db5362-6aff-4a08-8580-572baa9dbea5",
+  "programa": "Especialización en Higiene y Seguridad en el Trabajo",
+  "url": "https://www.utn.edu.ar/es/estudiar-utn?tipo_busqueda=carreras&id_tipos_carreras=4&posgrado=especializacion&idSeleccion=155",
+  "fuente": "http://csu.rec.utn.edu.ar/CSU/ORD/1465.pdf",
+  "materias": [
+   "Administración del Sistema de Prevención de riesgos",
+   "Organización y Gestión de un Servicio de Prevención",
+   "Teoría de la Prevención",
+   "Higiene y Seguridad en el Trabajo y Prevención Medio ambiental",
+   "Medicina Laboral",
+   "Riesgos Químicos y Biológicos en las Empresas",
+   "Riesgos Físicos en las Empresas",
+   "Riesgos Específicos I",
+   "Riesgos Específicos II",
+   "Ergonomía y Condiciones de Trabajo",
+   "Seminario Integrador"
+  ]
+ },
+ {
+  "posgrado_id": "b2c4f90e-e2b3-40c9-8f8c-2ab506a874fa",
+  "programa": "Especialización en Estudios Políticos",
+  "url": "https://www.sociales.uba.ar/posgrados/especializaciones/especializacion-en-estudios-politicos/",
+  "fuente": "http://www.sociales.uba.ar/wp-content/blogs.dir/219/files/2018/05/RESOLUCI%C3%93N-Carrera-de-Especializacion-en-Estudios-Politicos-CS.pdf",
+  "materias": [
+   "Instituciones y procesos de gobierno",
+   "Teorías del estado y las políticas públicas",
+   "Democracia, representación y agencia",
+   "Metodología del análisis político",
+   "Teorías del liderazgo y la decisión",
+   "Teorías de la acción colectiva",
+   "Comunicación y política",
+   "Seminario de integración y preparación del trabajo final"
+  ]
+ },
+ {
+  "posgrado_id": "e0ef5f2f-3fa3-4c24-9b6c-73a16d4c4e9f",
+  "programa": "Maestría en Comunicación y Cultura",
+  "url": "https://www.sociales.uba.ar/posgrados/maestriasyespecializaciones/maestria-en-comunicacion-y-cultura/",
+  "fuente": "http://www.sociales.uba.ar/wp-content/blogs.dir/219/files/2022/12/Resolucion-CS-Nro-2966-2011.pdf",
+  "materias": [
+   "Filosofía de la Cultura",
+   "Teorías de la Cultura y la Comunicación",
+   "Tecnología y Economía de la Comunicación",
+   "Sociología de la Cultura",
+   "Perspectivas y problemas de la investigación en Comunicación y Cultura",
+   "Metodología de la Investigación en Comunicación y Cultura",
+   "Problemáticas y transformaciones del campo artístico",
+   "Análisis de los Lenguajes",
+   "Políticas Culturales"
+  ]
+ },
+ {
+  "posgrado_id": "98219f34-ce22-45e6-a724-61e31bea914c",
+  "programa": "Maestría en Políticas Sociales",
+  "url": "https://www.sociales.uba.ar/maestrias-2/maestria-en-politicas-sociales/",
+  "fuente": "http://www.sociales.uba.ar/wp-content/blogs.dir/219/files/2018/04/RESOLUCI%C3%93N-POL%C3%8DTICAS-SOCIALES-RES-CS-589-2010.pdf",
+  "materias": [
+   "Teoría de la política social",
+   "Análisis de las políticas públicas",
+   "Políticas sociales y análisis de las desigualdades sociales en Argentina",
+   "Políticas Sociales comparadas y globalización",
+   "Planificación y programación social",
+   "Evaluación de programas y proyectos sociales",
+   "Metodología de investigación",
+   "Construcción cultural de la política social",
+   "Agenda de la política social",
+   "Economía política de la política social"
+  ]
+ },
+ {
+  "posgrado_id": "31a16665-2914-4883-af35-2ac10a07b429",
+  "programa": "Maestría en Estudios Sociales Latinoamericanos",
+  "url": "https://www.sociales.uba.ar/maestrias/maestria-en-estudios-sociales-latinoamericanos/",
+  "fuente": "http://www.sociales.uba.ar/wp-content/blogs.dir/219/files/2022/12/Maestria-en-Estudios-Sociales-Latinoamericanos.pdf",
+  "materias": [
+   "Las Ciencias Sociales Latinoamericanas",
+   "El Método Comparativo en las Ciencias Sociales",
+   "América Latina en la Formación del Mundo Moderno",
+   "Sociología Histórica de América Latina",
+   "Estructura Social y Movimientos Sociales de América Latina (siglos XX y XXI)",
+   "Economía de los Países Latinoamericanos",
+   "Sistemas y Procesos Políticos Contemporáneos. Revoluciones Sociales Latinoamericanas",
+   "Los Procesos de Integración en América Latina",
+   "Historia de las Ideas y el Pensamiento Latinoamericano",
+   "Arte, Culturas y Sociedades en América Latina",
+   "Taller de Tesis"
+  ]
+ },
+ {
+  "posgrado_id": "175843ad-c2b1-44e9-90ec-492b4bcc493c",
+  "programa": "Especialización en Psicopedagogía Clínica",
+  "url": "https://www.psi.uba.ar/posgrado.php?var=posgrado2026_2/especializacion/psicopedagogia/index.php",
+  "fuente": "https://www.psi.uba.ar/posgrado2026_2/especializacion/psicopedagogia/chobjetivos_plan.pdf",
+  "materias": [
+   "La Clínica Psicopedagógica",
+   "Aspectos Neurofisiológicos del Aprendizaje",
+   "Desarrollo Socio-Cognitivo y Aprendizaje",
+   "Diagnóstico de Niños y Adolescentes con Problemas de Aprendizaje",
+   "Tratamiento de Niños y Adolescentes con Problemas de Aprendizaje",
+   "Institución Escolar y Problema de Aprendizaje",
+   "Formas de intervención en la lectura y la escritura",
+   "Problemas Fonoaudiológicos y Psicomotrices",
+   "Patologías Graves",
+   "Orientación a Padres y Maestros",
+   "Práctica Profesional",
+   "Taller de Elaboración del Trabajo Final Integrador"
+  ]
+ },
+ {
+  "posgrado_id": "2fdb7e0d-1bb4-48d9-b9c5-37f7a4774e10",
+  "programa": "Especialización en Psicología Clínica de Niños y Adolescentes",
+  "url": "https://www.psi.uba.ar/posgrado.php?var=posgrado2026_2/especializacion/ninos/index.php",
+  "fuente": "https://www.psi.uba.ar/posgrado2026_2/especializacion/ninos/ca_objetivos_plan.pdf",
+  "materias": [
+   "Teoría de la Niñez",
+   "Teoría de la Adolescencia",
+   "Observación de Niños en Contextos Clínicos y No Clínicos",
+   "Psicopatología de la Niñez",
+   "Seminario sobre Problemas Específicos de la Clínica de la Niñez",
+   "Observación de Adolescentes en Contextos Clínicos y No Clínicos",
+   "Psicopatología de la Adolescencia",
+   "Seminario de Interdisciplina y Formación Básica en Disciplinas Conexas",
+   "Práctica Clínica Supervisada con Niños en Instituciones",
+   "Seminario sobre Problemas Específicos de la Clínica de la Adolescencia",
+   "Práctica clínica supervisada con Adolescentes en Instituciones",
+   "Taller de Trabajo Final"
+  ]
+ },
+ {
+  "posgrado_id": "159a7bc8-2ed8-4341-9a51-b36e8732f7ea",
+  "programa": "Especialización en Prevención y Asistencia Psicológica en Infancia y Niñez",
+  "url": "https://www.psi.uba.ar/posgrado.php?var=posgrado2026_2/especializacion/prevencion/index.php",
+  "fuente": "https://www.psi.uba.ar/posgrado2026_2/especializacion/prevencion/crobjetivos_plan.pdf",
+  "materias": [
+   "Teoría y clínica de la constitución subjetiva temprana",
+   "Actualización en el pensamiento filosófico contemporáneo",
+   "El niño sano desde la pediatría",
+   "Psicopatología de la Infancia",
+   "Elementos básicos de genética y neuropediatría",
+   "Metodología de la Investigación",
+   "Teoría y clínica de la niñez: el niño preescolar, el niño escolar",
+   "El jugar: estatuto teórico y criterios de lectura",
+   "Psicopatología de la niñez",
+   "Práctica Hospitalaria I",
+   "El trauma y el duelo",
+   "Los procesos cognitivos en el niño desde el punto de vista psicoanalítico",
+   "El dibujar: estatuto teórico y criterios de lectura",
+   "Elementos básicos de psicofarmacología",
+   "Seminario de elaboración de Trabajo Final",
+   "Los trabajos específicos del psicoanalista en la práctica clínica",
+   "Práctica pericial",
+   "Introducción al uso del Rorschach en la niñez",
+   "Práctica Hospitalaria II"
+  ]
+ },
+ {
+  "posgrado_id": "33e2b56c-45cb-4d49-8147-431d3604b141",
+  "programa": "Especialización en Psicología Clínica con Orientación Psicoanalítica",
+  "url": "https://www.psi.uba.ar/posgrado.php?var=posgrado2026_2/especializacion/clinica/index.php",
+  "fuente": "https://www.psi.uba.ar/posgrado2026_2/especializacion/clinica/cpobjetivos_plan.pdf",
+  "materias": [
+   "Consulta, admisión y derivación",
+   "Iniciación del tratamiento",
+   "Psicoanálisis y Salud Pública",
+   "Transferencia, posición del analista e interpretación I",
+   "Diagnóstico diferencial",
+   "Tratamiento de las psicosis y las locuras",
+   "Transferencia, posición del analista e interpretación II",
+   "Urgencias",
+   "Problemas cruciales en la dirección de un tratamiento clínico I",
+   "Finalización del tratamiento",
+   "Problemas cruciales en la dirección de un tratamiento clínico II",
+   "Prácticas clínicas I",
+   "Prácticas clínicas II",
+   "Prácticas clínicas III",
+   "Taller de trabajo final integrador"
+  ]
+ },
+ {
+  "posgrado_id": "72e1a8b6-a78b-4463-9dd0-127767926f83",
+  "programa": "Especialización en Psicología Perinatal",
+  "url": "https://www.psi.uba.ar/posgrado.php?var=posgrado2026_2/especializacion/perinatal/index.php",
+  "fuente": "https://www.psi.uba.ar/posgrado2026_2/especializacion/perinatal/objetivos_plan.pdf",
+  "materias": [
+   "Introducción a la Psicología Perinatal",
+   "Nociones psicológicas de obstetricia: embarazo y parto",
+   "Vínculo temprano: aspectos teóricos y metodológicos",
+   "Nociones psicológicas de la paternidad",
+   "Nociones de la relación médico-paciente en neonatología y pediatría",
+   "Neonatología: rol del psicólogo perinatal",
+   "Desarrollo en la primera infancia: aspectos teóricos y metodológicos",
+   "Seminario: Observación de lactantes",
+   "Práctica: Observación de lactantes",
+   "Práctica Clínica Perinatal",
+   "Taller de Trabajo Final Integrador"
+  ]
+ },
+ {
+  "posgrado_id": "9504f2e8-24f7-4642-9df6-5c8c5c3f14f3",
+  "programa": "Especialización en Psicología Clínica con Orientación Sistémica",
+  "url": "https://www.psi.uba.ar/posgrado.php?var=posgrado2026_2/especializacion/sistemica/index.php",
+  "fuente": "https://www.psi.uba.ar/posgrado2026_2/especializacion/sistemica/csobjetivos_plan.pdf",
+  "materias": [
+   "Fundamentos de la Clínica Sistémica",
+   "Clínica con la pareja, la familia y el ciclo vital",
+   "La primera entrevista: individual, pareja, familia",
+   "Ciclo vital: problemas e intervenciones",
+   "Clínica sistémica estratégica",
+   "Clínica sistémica estructural",
+   "Clínica sistémica construccionista",
+   "Intervenciones en trastornos psiquiátricos",
+   "Clínica sistémica en las instituciones de salud",
+   "Taller de trabajo integrador final",
+   "Prácticas profesionales supervisadas"
+  ]
+ },
+ {
+  "posgrado_id": "abf3137a-9bc6-4352-a245-7bbb5c5414cb",
+  "programa": "Especialización en Psicología Clínica y Terapia Cognitivo - Conductual",
+  "url": "https://www.psi.uba.ar/posgrado.php?var=posgrado2026_2/especializacion/cognitiva/index.php",
+  "fuente": "https://www.psi.uba.ar/posgrado2026_2/especializacion/cognitiva/ckobjetivos_plan.pdf",
+  "materias": [
+   "Fundamentos de la Terapia Cognitivo-Conductual",
+   "Diagnóstico, Nomenclatura y Clasificación",
+   "Psicoterapia Breve en los Sistemas de Cobertura Médica",
+   "Psicofarmacología Clínica para Psicólogos",
+   "Clínica de la Depresión",
+   "Clínica de la Ansiedad",
+   "Clínica de la Esquizofrenia",
+   "Teorías, Tratamientos e Investigación en Trastornos de la Alimentación",
+   "Clínica de los Trastornos de la Personalidad",
+   "Innovaciones en los Modelos Cognitivo-Conductuales",
+   "Terapia Cognitiva para Trastornos de Ansiedad y del Estado del Ánimo en Niños y Adolescentes",
+   "Terapia Cognitiva para Trastornos de Conducta y Manejo de la Impulsividad en Niños y Adolescentes",
+   "Práctica Clínica Supervisada 1",
+   "Práctica Clínica Supervisada 2",
+   "Práctica Clínica Supervisada 3",
+   "Práctica Clínica Supervisada 4",
+   "Taller de TFI"
+  ]
+ },
+ {
+  "posgrado_id": "beb09881-93df-466f-a127-0d79be3d1050",
+  "programa": "Maestría en Psicoanálisis",
+  "url": "https://www.psi.uba.ar/posgrado.php?var=posgrado2026_2/maestrias/psicoanalisis/index.php",
+  "fuente": "https://www.psi.uba.ar/posgrado2026_2/maestrias/psicoanalisis/objetivos_plan.pdf",
+  "materias": [
+   "Teoría psicoanalítica I",
+   "Psicopatología",
+   "Seminario sobre teoría",
+   "Taller de investigación y preparación de la tesis I",
+   "Teoría psicoanalítica II",
+   "Clínica psicoanalítica I",
+   "Seminario sobre clínica",
+   "Taller de investigación y preparación de la tesis II",
+   "Genealogía de los conceptos psicoanalíticos",
+   "Formalizaciones en psicoanálisis",
+   "Abordajes Interdisciplinarios",
+   "Taller de investigación y preparación de la tesis III",
+   "Estudios freudianos",
+   "Clínica psicoanalítica II",
+   "Seminario sobre temas interdisciplinarios",
+   "Taller de investigación y preparación de la tesis IV"
+  ]
+ },
+ {
+  "posgrado_id": "cbd30565-fdc3-4f44-bb73-36556a9436f2",
+  "programa": "Especialización en Psicología Clínica de la Discapacidad",
+  "url": "https://www.psi.uba.ar/posgrado.php?var=posgrado2026_2/especializacion/discapacidad/index.php",
+  "fuente": "https://www.psi.uba.ar/posgrado2026_2/especializacion/discapacidad/cdobjetivos_plan.pdf",
+  "materias": [
+   "Fundamentos Históricos y Antropológicos sobre el estudio de la discapacidad",
+   "Filosofía, Política de la Diferencia y Estudios Culturales",
+   "Educación y Discapacidad",
+   "Discapacidad Sensorial y Subjetividad: Sordera",
+   "Discapacidad Sensorial y Subjetividad: Ceguera y Sordo ceguera",
+   "Discapacidad Intelectual y Subjetividad",
+   "Discapacidades Motrices, Neurológicas, Malformaciones y Subjetividad",
+   "Atención Psicoterapéutica y Equipos Interdisciplinarios en Discapacidad",
+   "Familia y Discapacidad",
+   "Juego y Dibujo en Niños con Discapacidad",
+   "Sexualidad y Discapacidad",
+   "Adultez y Discapacidad",
+   "Taller de Práctica Clínica Supervisada",
+   "Taller de Trabajo Final Integrador"
+  ]
+ },
+ {
+  "posgrado_id": "e327e72e-a926-4587-a927-8cda5d2cb933",
+  "programa": "Maestría en Psicodiagnóstico y Evaluación Psicológica",
+  "url": "https://www.psi.uba.ar/posgrado.php?var=posgrado2026_2/maestrias/psicodiagnostico/index.php",
+  "fuente": "https://www.psi.uba.ar/posgrado2026_2/maestrias/psicodiagnostico/objetivos_plan.pdf",
+  "materias": [
+   "Presupuestos conceptuales y metodológicos del Psicodiagnóstico y la Evaluación Psicológica",
+   "Integración evaluativa en el ámbito clínico",
+   "Integración evaluativa en el ámbito jurídico",
+   "Integración evaluativa en el ámbito laboral y organizacional",
+   "Integración evaluativa en el ámbito educacional",
+   "Psicodiagnóstico de Rorschach I",
+   "Psicodiagnóstico con Técnicas Proyectivas I",
+   "Ética de la Evaluación Psicológica y de la Investigación en Psicología",
+   "Construcción y adaptación de las técnicas de evaluación psicológica",
+   "Integración evaluativa en el ámbito social y comunitario",
+   "Evaluación Neuropsicológica",
+   "Evaluación de la Eficacia de Psicoterapias",
+   "Psicodiagnóstico de Rorschach II",
+   "Psicodiagnóstico con Técnicas Proyectivas II",
+   "Estadística aplicada a la Evaluación Psicológica y a la Investigación en Evaluación Psicológica",
+   "Investigación en Evaluación Psicológica y Psicodiagnóstico"
+  ]
+ },
+ {
+  "posgrado_id": "ef993188-718c-49a0-9ac3-4cc149ac443e",
+  "programa": "Especialización en Intervenciones Transdisciplinarias en Violencia Familiar y de Género",
+  "url": "https://www.psi.uba.ar/posgrado.php?var=posgrado2026_2/especializacion/violencia/index.php",
+  "fuente": "https://www.psi.uba.ar/posgrado2026_2/especializacion/violencia/cvobjetivos_plan.pdf",
+  "materias": [
+   "Conceptos de estudio y fundamentos teóricos de la violencia familiar y de género",
+   "Aspectos legales y jurídicos en violencia familiar y de género",
+   "Modelos de prevención de la violencia familiar y de género",
+   "Violencia conyugal",
+   "Maltrato infantil",
+   "Psicología y abordaje de los sujetos que ejercen violencia",
+   "Psicología y modelos de asistencia a víctimas de maltrato",
+   "Abordaje transdisciplinario del maltrato infanto-juvenil",
+   "La cultura de la violencia en las organizaciones familiares y el abordaje asistencial transdisciplinario de la familia y víctimas de violencia de género",
+   "Trabajo comunitario y transdisciplinario en violencia familiar",
+   "Evaluación forense en casos de violencia familiar y de género",
+   "Taller de preparación de Trabajo Final Integrador"
+  ]
+ }
+]
