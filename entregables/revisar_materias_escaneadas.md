@@ -246,3 +246,12 @@
 
 - [ ] Física y Química Biológica y Laboratorio · Historia de las Políticas Educativas en la Argentina · Epistemología e Investigación en Ciencias Naturales
 
+
+## Jujuy: Profesorado de Economía (Res. 13958-E/19, escaneado)
+
+1 instituto: IESAH 2. Plan de 30 materias; revisar esta 1:
+
+[Documento oficial](https://ifdc6m-juj.infd.edu.ar/sitio/wp-content/uploads/2020/03/13958-ECONOMIA_WI.pdf)
+
+- [ ] Práctica I (1.º año)
+

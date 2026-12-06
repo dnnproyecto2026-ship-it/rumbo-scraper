@@ -12295,5 +12295,15 @@
    "https://ies5tello-juj.infd.edu.ar/sitio/wp-content/uploads/2021/12/13955-QUIMICA-21.pdf"
   ],
   "revisado": "2026-12-06"
+ },
+ {
+  "universidad": "IESAH 2",
+  "carrera": "Profesorado de Economía",
+  "carrera_id": null,
+  "motivo": "El diseño oficial de Jujuy (Res. 13958-E/19) está escaneado: la lectura óptica confirma 29 de sus 30 materias; \"Práctica I\" (1.º año) se ve en el documento pero el OCR lee su \"I\" como \"!\". Falta la revisión de una persona.",
+  "documentos": [
+   "https://ifdc6m-juj.infd.edu.ar/sitio/wp-content/uploads/2020/03/13958-ECONOMIA_WI.pdf"
+  ],
+  "revisado": "2026-12-06"
  }
 ]
