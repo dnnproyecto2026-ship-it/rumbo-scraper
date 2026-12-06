@@ -192,3 +192,12 @@
 
 - [ ] Historia de la Educación y Política Educacional Argentina · Práctica I La Institución Educativa: Aproximaciones desde un Enfoque Investigativo · Culturas Originarias Americanas y Argentinas · Historia de América I (desde la Conquista a la Crisis del Orden Colonial) · Historia Antigua (Oriente y Clásica) · Problemática Socioantropológica Educativa · Práctica II: Curriculum, Sujetos y Contextos: Aproximaciones desde un Enfoque Investigativo · Historia de América II (desde la Crisis del Orden Colonial hasta 1930) · Historia de la Argentina I (desde la Conquista a los Procesos Independentistas) · Tecnología de la Información y la Comunicación · Práctica III Programación Didáctica y Gestión de Micro-experiencias de Enseñanza para Nivel Primario y Secundario · Historia de América III (desde 1930 a la Actualidad) · Historia de la Argentina II (desde los Procesos Independentistas a 1940) · Historia de Santiago del Estero y del NOA I · Residencia y Sistematización de Experiencias · Historia Argentina Reciente (desde 1940 a la Actualidad) · Historia de Santiago del Estero y del NOA II
 
+
+## Jujuy: Profesorado de Educación Física (Res. 13946-E/19, escaneado)
+
+5 institutos: IES Monterrico, IESSM 6, IESQ 1, IRSO 4, IESQAP 1. Plan de 33 materias; revisar esta 1:
+
+[Documento oficial](https://ifdc6m-juj.infd.edu.ar/sitio/wp-content/uploads/2020/03/13946-ED.-FISICA_WI.pdf)
+
+- [ ] Prácticas Deportivas I y su Enseñanza: Voleibol (2.º año)
+
