@@ -35,8 +35,23 @@ from typing import Any
 from rumbo_scraper.database.planes_documentos import (CACHE, _FUERA_DEL_PLAN, _parece_el_plan_entero,
                                                       guardar_las_fuentes)
 from rumbo_scraper.database.terciarios import REGISTRO
-from rumbo_scraper.parsers import disenos_santa_fe, disenos_sur, disenos_caba_cba, disenos_centro, disenos_litoral, disenos_noa, disenos_pba, planes_sitios
+from rumbo_scraper.parsers import disenos_chaco, disenos_ronda5, disenos_santa_fe, disenos_sur, disenos_caba_cba, disenos_centro, disenos_litoral, disenos_noa, disenos_pba, planes_sitios
 from rumbo_scraper.verificacion import es_oficial
+
+
+def con_titulo(lector: Any, titulo: str | None = None, anios: int | None = None) -> Any:
+    """The same reader for one registration whose design is titled otherwise than the career is named in the data (or
+    that runs a different number of years): the title and the years of the design, not a name shared with other careers."""
+    def envuelto(*argumentos: Any) -> Any:
+        return lector(*argumentos)
+
+    for atributo in ("ruta", "lento", "cajas"):
+        if hasattr(lector, atributo):
+            setattr(envuelto, atributo, getattr(lector, atributo))
+    envuelto.__name__ = getattr(lector, "__name__", "lector")
+    envuelto.titulo, envuelto.anios = titulo, anios
+    return envuelto
+
 
 _PBA = "https://abc.gob.ar/secretarias/sites/default/files/"
 _SECUNDARIA = "Profesorado de Educación Secundaria en "
@@ -1145,6 +1160,49 @@ DE_ALGUNOS_INSTITUTOS += [
 ]
 
 
+# Round 5: Buenos Aires technical and art designs, Santa Fe and the City.
+DE_ALGUNOS_INSTITUTOS += [
+    ('Buenos Aires', 'Tecnicatura Superior en Energía Eléctica con Orientación en Transporte y Distribucción de Electricidad',
+     'https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Energia%20Electrica%20con%20Orientacion%20en%20Transporte%20y%20Distr%20de%20Elect%20-%20Res.%204973-19%20y%20Anexos.pdf',
+     con_titulo(disenos_ronda5.plan_pba_tecnicatura_limpia, 'Tecnicatura Superior en Energía Eléctrica con Orientación en Transporte y Distribución de Electricidad', None), ''),
+    ('Buenos Aires', 'Tecnicatura Superior en Energía con Orientación en Digitalización',
+     'https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Energia%20Electrica%20con%20Orientacion%20en%20Digitalizacion%20-%20Res%206759-19%20y%20Anexos.pdf',
+     con_titulo(disenos_ronda5.plan_pba_tecnicatura_limpia, 'Tecnicatura Superior en Energía Eléctrica con Orientación en Digitalización', None), ''),
+    ('Buenos Aires', 'Tecnicatura Superior en Estadística en Salud',
+     'https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Estad%C3%ADsticas%20en%20Salud%20-%20Res.%201559-08%20y%20Anexos.pdf',
+     con_titulo(disenos_ronda5.plan_pba_tecnicatura_limpia, 'Tecnicatura Superior en Estadísticas en Salud', None), ''),
+    ('Buenos Aires', 'Tecnicatura Superior en Instalación y Mantenimiento de Sistemas de Cómputos',
+     'https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Instalac.%20y%20Matenim.%20de%20Sist.%20C%C3%B3mputos%20-%20Res%20780-04%20y%20Anexos.pdf',
+     disenos_ronda5.plan_pba_tecnicatura_limpia, ''),
+    ('Buenos Aires', 'Técnico/a en Salud Comunitaria',
+     'https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Salud%20Comunitaria%20-%20Res.%203784-22%20y%20Anexos.pdf',
+     con_titulo(disenos_ronda5.plan_pba_tecnicatura_limpia, 'Tecnicatura Superior en Salud Comunitaria', None), ''),
+    ('Buenos Aires', 'Tecnicatura Superior en Operación Técnica de Estudios de Radio y Tv (con Orientación Estudio de Radio)',
+     'https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Op.%20T%C3%A9c.%20de%20Estudio%20de%20Radio%20y%20Televisi%C3%B3n%20con%20Orient.%20en%20Estudio%20de%20Radio-%20Res.%202576_07%20y%20Anexos.pdf',
+     con_titulo(disenos_ronda5.plan_pba_tecnicatura_limpia, 'Tecnicatura Superior en Operación Técnica de Estudio de Radio y Televisión con Orientación en Estudio de Radio', None), ''),
+    ('Buenos Aires', 'Profesorado de Teatro',
+     'https://abc.gob.ar/secretarias/sites/default/files/2025-12/Resoluci%C3%B3n%20175_11%20PROFESORADO%20DE%20TEATRO_0.pdf',
+     con_titulo(disenos_ronda5.plan_pba_artistica, 'Profesorado de Teatro', None), ''),
+    ('Buenos Aires', 'Profesorado de Música con Orientación en Educación Musical',
+     'https://abc.gob.ar/secretarias/sites/default/files/2025-12/Resoluci%C3%B3n%20DGCYE%20855_%2011.pdf',
+     con_titulo(disenos_ronda5.plan_pba_musica_educacion_musical, 'Profesorado de Música con Orientación en Educación Musical', None), ''),
+    ('Santa Fe', 'Tecnicatura Superior en Administración de Empresas',
+     'https://isp2-sfe.infd.edu.ar/sitio/wp-content/uploads/2023/03/Tecnico-Sup-en-Adm-de-Empresas.pdf',
+     con_titulo(disenos_ronda5.plan_sfe_administracion_de_empresas, 'Técnico Superior en Administración de Empresas', 4), ''),
+    ('Ciudad Autónoma de Buenos Aires', 'Tecnicatura Superior en Relaciones Públicas',
+     'https://documentosboletinoficial.buenosaires.gob.ar/publico/PE-RES-MEDGC-MEDGC-45-23-ANX.pdf',
+     disenos_ronda5.plan_caba_secuencia_tabla, '^(?:Instituto\\ Privado\\ Fundación\\ Altos\\ Estudios\\ en\\ Ciencias\\ Comerciales)$'),
+]
+
+
+# Chaco: an institute's own plan.
+DE_ALGUNOS_INSTITUTOS += [
+    ('Chaco', 'Tecnicatura Superior en Desarrollo de Software',
+     'https://inscastelli-cha.infd.edu.ar/sitio/wp-content/uploads/2019/07/DC-Tecnicatura-Superior-en-Desarrollo-de-Software.pdf',
+     disenos_chaco.plan_estructura_curricular_numerada, '^(?:Ues\\ de\\ el\\ Sauzalito\\ del\\ Ies\\ René\\ Favaloro)$'),
+]
+
+
 # Provincial designs of the north-west and Santa Fe.
 _DEL_NORTE = [
     ('Catamarca', 'Profesorado de Lengua y Literatura',
@@ -1493,9 +1551,9 @@ def leer_diseno(visitante: Any, url: str, lector: Any, carrera: str) -> list[tup
         if not _FUERA_DEL_PLAN.search(nombre) and nombre.lower() not in vistas:
             vistas.add(nombre.lower())
             materias.append((nombre, anio))
-    titulo = _TITULO_DEL_DISENO.get(carrera, carrera)
+    titulo = getattr(lector, "titulo", None) or _TITULO_DEL_DISENO.get(carrera, carrera)
     # (The librarian of a school's design is a two-year one.)
-    anios = 2 if "Bibliotecología" in titulo and max((a for _, a in materias), default=0) == 2 else _ANIOS_DE_TECNICATURA.get(carrera, 3)
+    anios = 2 if "Bibliotecología" in titulo and max((a for _, a in materias), default=0) == 2 else (getattr(lector, "anios", None) or _ANIOS_DE_TECNICATURA.get(carrera, 3))
     return materias if _parece_el_plan_entero(titulo, materias, None, anios) else []
 
 
