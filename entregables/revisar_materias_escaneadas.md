@@ -201,3 +201,48 @@
 
 - [ ] Prácticas Deportivas I y su Enseñanza: Voleibol (2.º año)
 
+
+## Jujuy: Profesorado de Lengua y Literatura (Res. 2010-E/20, escaneado)
+
+9 institutos: IESAA 1, IESAEDTP 9, IESPPI 7, IESQ 1, IESJET 5, IEST 2, IES 2, IESJASPJ 9, IESQAP 1. Plan de 30 materias; revisar esta 1:
+
+[Documento oficial](https://ies5tello-juj.infd.edu.ar/sitio/wp-content/uploads/2021/12/Lengua-y-Literatura20_R2010E20.pdf)
+
+- [ ] Culturas Literarias Clásicas y Contemporáneas (1.º año)
+
+
+## Jujuy: Profesorado de Historia (Res. 2005-E/20, escaneado)
+
+4 institutos: IESPPI 7, IESATSB 5, IES 2, IEST 2. Plan de 30 materias; revisar esta 1:
+
+[Documento oficial](https://ies5tello-juj.infd.edu.ar/sitio/wp-content/uploads/2021/12/Historia20_R2005E20.pdf)
+
+- [ ] Historia de las Políticas Educativas en la Argentina (2.º año)
+
+
+## Jujuy: Profesorado de Química (Res. 13955-E/19, escaneado)
+
+3 institutos: IESJASPJ 9, IES 10, IESJET 5. Plan de 30 materias; revisar estas 2:
+
+[Documento oficial](https://ies5tello-juj.infd.edu.ar/sitio/wp-content/uploads/2021/12/13955-QUIMICA-21.pdf)
+
+- [ ] Historia de las Políticas Educativas en la Argentina · Epistemología e Historia de la Química
+
+
+## Jujuy: Profesorado de Geografía (Res. 1033-E/20, escaneado)
+
+2 institutos: IESJASPJ 9, IESATSB 5. Plan de 30 materias; revisar estas 6:
+
+[Documento oficial](https://ies5tello-juj.infd.edu.ar/sitio/wp-content/uploads/2021/12/Geografia-Secundaria20_R1033E20.pdf)
+
+- [ ] Procesos Geológicos y Geomorfológicos · Dinámica de la Atmósfera y la Hidrósfera · Técnicas Geográficas: Cartografía y SIG · Historia de las Políticas Educativas en la Argentina · Educación Sexual Integral · Historia y Epistemología de la Geografía
+
+
+## Jujuy: Profesorado de Biología (Res. 1640-E/20, escaneado)
+
+2 institutos: IESJET 5, IESJASPJ 9. Plan de 30 materias; revisar estas 3:
+
+[Documento oficial](https://ies5tello-juj.infd.edu.ar/sitio/wp-content/uploads/2021/12/Biologia20_R1640e20.pdf)
+
+- [ ] Física y Química Biológica y Laboratorio · Historia de las Políticas Educativas en la Argentina · Epistemología e Investigación en Ciencias Naturales
+
