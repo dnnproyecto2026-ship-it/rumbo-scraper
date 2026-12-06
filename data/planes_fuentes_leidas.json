@@ -573,6 +573,9 @@
   "maestria en estudios literarios contemporaneos": "https://unahur.edu.ar/wp-content/uploads/2026/02/RES-2266-23-MAG-EN-ESTUDIOS-LITERARIOS-CONTEMPORANEOS.pdf",
   "maestria en salud comunitaria": "https://unahur.edu.ar/wp-content/uploads/2026/02/RES-849-23-MAG-EN-SALUD-COMUNITARIA.pdf"
  },
+ "unaj": {
+  "especializacion en psiquiatria": "https://www.unaj.edu.ar/especializacion-en-psiquiatria/"
+ },
  "unam": {
   "especializacion en abordaje familiar integral": "https://www.fhycs.unam.edu.ar/portada/wp-content/uploads/2026/09/21-ME-Res-580-Validez-Especializacion-AFI.pdf",
   "especializacion en biologia de la conservacion": "https://fcf.unam.edu.ar/carreras/especializacion-en-biologia-de-la-conservacion/",
@@ -594,6 +597,7 @@
   "maestria en aplicaciones de informacion espacial": "https://www.famaf.unc.edu.ar/academica/post-grado/espes/maestr%C3%ADa-en-aplicaciones-de-informaci%C3%B3n-espacial/",
   "maestria en ciencias de la ingenieria- mencion estructuras y geotecnia": "https://fcefyn.unc.edu.ar/facultad/secretarias/posgrado/maestrias/maestria-en-ciencias-de-la-ingenieria-mencion-estructuras-y-geotecnia",
   "maestria en conservacion de bienes culturales": "https://drive.google.com/uc?export=download&id=1dJdr3MOl6VAq2n2Ffri1IdKo1NDRpskX",
+  "maestria en generacion de energias renovables": "https://fcefyn.unc.edu.ar/facultad/secretarias/posgrado/maestrias/maestrias-en-generacion-de-energias-renovables",
   "maestria en tecnologia, politicas y culturas": "https://drive.google.com/uc?export=download&id=1cVWJJN1jd8mBB3ajOw6WwEnxmvAOerFy"
  },
  "uncoma": {
@@ -611,6 +615,8 @@
   "maestria en linguistica aplicada, orientacion ensenanza de lenguas extranjeras": "https://fadelweb.uncoma.edu.ar/wp-content/uploads/2023/08/RSPU-350-23-MAGISTER-EN-LINGUISTICA-APLICADA-ORIENTACION-ENSENANZA-DE-LENGUAS-EXTRANJERAS.pdf"
  },
  "uncuyo": {
+  "doctorado en medicina": "https://fcm.uncuyo.edu.ar/estudios/posgrado/180",
+  "doctorado en ordenamiento territorial y desarrollo sostenible": "https://fca.uncuyo.edu.ar/estudios/posgrado/199",
   "especializacion en docencia universitaria": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/102",
   "especializacion en gestion de obras civiles": "https://ingenieria.uncuyo.edu.ar/estudios/posgrado/198",
   "especializacion en gestion y vinculacion tecnologica": "https://fce.uncuyo.edu.ar/estudios/posgrado/176",
@@ -620,10 +626,12 @@
   "especializacion en ingenieria vial": "https://ingenieria.uncuyo.edu.ar/estudios/posgrado/196",
   "especializacion en magistratura y gestion judicial": "https://derecho.uncuyo.edu.ar/estudios/posgrado/1",
   "especializacion en medicina de familia": "https://fcm.uncuyo.edu.ar/estudios/posgrado/241",
+  "especializacion en medicina del trabajo": "https://fcm.uncuyo.edu.ar/estudios/posgrado/232",
   "especializacion en medicina legal": "https://fcm.uncuyo.edu.ar/estudios/posgrado/185",
   "especializacion en odontologia restauradora (operatoria dental y biomateriales)": "https://www.fodonto.uncuyo.edu.ar/estudios/posgrado/219",
   "especializacion en salud publica": "https://fcm.uncuyo.edu.ar/estudios/posgrado/126",
   "maestria en administracion de negocios": "https://fce.uncuyo.edu.ar/estudios/posgrado/147",
+  "maestria en arte latinoamericano": "https://fad.uncuyo.edu.ar/estudios/posgrado/191",
   "maestria en cultivo e industrias del olivo": "https://fca.uncuyo.edu.ar/estudios/posgrado/201",
   "maestria en derecho del trabajo": "https://derecho.uncuyo.edu.ar/estudios/posgrado/4",
   "maestria en derecho penal": "https://derecho.uncuyo.edu.ar/estudios/posgrado/24",
@@ -635,12 +643,17 @@
   "maestria en gestion integrada de recursos hidricos": "https://fce.uncuyo.edu.ar/estudios/posgrado/175",
   "maestria en ingenieria ambiental": "https://ingenieria.uncuyo.edu.ar/estudios/posgrado/134",
   "maestria en ingenieria de los alimentos": "https://fcai.uncuyo.edu.ar/estudios/posgrado/201",
+  "maestria en ingenieria geotecnica": "https://ingenieria.uncuyo.edu.ar/estudios/posgrado/211",
+  "maestria en ingenieria quimica": "https://fcai.uncuyo.edu.ar/estudios/posgrado/202",
+  "maestria en interpretacion de musica latinoamericana de los siglos xx y xxi": "https://fad.uncuyo.edu.ar/estudios/posgrado/12",
   "maestria en investigacion educativa": "https://educacion.uncuyo.edu.ar/estudios/posgrado/223",
   "maestria en lengua y literatura": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/347",
   "maestria en linguistica aplicada a la ensenanza de ingles como lengua extranjera": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/348",
   "maestria en literatura contemporanea en lengua inglesa": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/351",
+  "maestria en logistica": "https://ingenieria.uncuyo.edu.ar/estudios/posgrado/135",
   "maestria en magistratura y gestion judicial": "https://derecho.uncuyo.edu.ar/estudios/posgrado/2",
-  "maestria en perspectivas contemporaneas en historia y geografia": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/349"
+  "maestria en perspectivas contemporaneas en historia y geografia": "https://ffyl.uncuyo.edu.ar/estudios/posgrado/349",
+  "maestria en practicas escenicas contemporaneas": "https://fad.uncuyo.edu.ar/estudios/posgrado/199"
  },
  "undav": {
   "especializacion en desarrollo de industrias 4.0": "http://undav.edu.ar/general/recursos/adjuntos/33902.pdf",
@@ -669,6 +682,14 @@
   "maestria en salud mental": "https://www.fts.uner.edu.ar/maestria-en-salud-mental/",
   "maestria en sistemas de informacion": "https://www.fcad.uner.edu.ar/academica/maestria-en-sistemas-de-informacion/",
   "maestria en trabajo social": "https://www.fts.uner.edu.ar/maestria-en-trabajo-social/"
+ },
+ "ungs": {
+  "maestria en economia social": "https://www.ungs.edu.ar/carrera/maestria-en-economia-social/comite-academico-y-cuerpo-docente",
+  "maestria en estudios urbanos": "https://www.ungs.edu.ar/carrera/maestria-en-estudios-urbanos"
+ },
+ "unicen": {
+  "doctorado en arqueologia": "https://www.unicen.edu.ar/carreras-posgrado/doctorado-en-arqueologia/",
+  "doctorado en educacion": "https://www.unicen.edu.ar/carreras-posgrado/doctorado-en-educacion/"
  },
  "unju": {
   "doctorado en ciencias economicas": "https://www.fce.unju.edu.ar/doctoradoeconomia",
@@ -699,12 +720,20 @@
   "maestria en responsabilidad social organizacional": "https://www.unl.edu.ar/carreras/maestria-en-responsabilidad-social-organizacional/?ua_id=",
   "maestria en teoria constitucional y derechos humanos": "https://www.fcjs.unl.edu.ar/mtc/plan-de-estudios/"
  },
+ "unla": {
+  "doctorado en educacion": "https://www.unla.edu.ar/carreras/posgrado/doctorados/educacion",
+  "doctorado en salud colectiva": "https://www.unla.edu.ar/carreras/posgrado/doctorados/salud-colectiva",
+  "doctorado en salud mental comunitaria": "https://www.unla.edu.ar/carreras/posgrado/doctorados/salud-mental-comunitaria",
+  "especializacion en salud mental comunitaria": "http://www.unla.edu.ar/carreras/posgrado/especializaciones/salud-mental-comunitaria"
+ },
  "unlam": {
   "doctorado en ciencias juridicas": "https://www.unlam.edu.ar/wp-content/uploads/2024/08/Plan-de-estudio-Doctorado-en-Ciencias-Juridicas.pdf",
   "especializacion en docencia en educacion superior": "https://www.unlam.edu.ar/wp-content/uploads/2024/08/Plan-de-estudios-Especializacion-en-Docencia-de-la-Educacion-Superior.pdf",
   "maestria en desarrollos informaticos de aplicacion espacial": "https://www.unlam.edu.ar/wp-content/uploads/2026/10/Plan-de-Estudios-2025-Maestria-en-Desarrollos-Informaticos-de-Aplicacion-Espacial.pdf"
  },
  "unlp": {
+  "especializacion en actividad jurisdiccional y administracion de juzgados y tribunales colegiados": "https://www.jursoc.unlp.edu.ar/index.php/posgrado/item/4432-especializacion-actividad-jurisdiccional-y-administracion-de-juzgados-y-tribunales-colegiados.html",
+  "especializacion en arqueometria": "https://www.fcnym.unlp.edu.ar/wp-content/uploads/2025/12/Especializacion-en-Arqueometria-difusion.pdf",
   "especializacion en derecho constitucional": "https://www.jursoc.unlp.edu.ar/index.php/posgrado/item/4430-especializacion-derecho-constitucional.html",
   "especializacion en derecho empresario": "https://www.jursoc.unlp.edu.ar/index.php/posgrado/item/4429-especializacion-derecho-empresario.html",
   "especializacion en documentacion y registracion inmobiliaria": "https://www.jursoc.unlp.edu.ar/index.php/posgrado/item/4426-especializacion-documentacion-y-registracion-inmobiliaria.html",
@@ -729,13 +758,20 @@
   "especializacion en gestion de la tecnologia y la innovacion": "https://www.planesdeestudio.unlu.edu.ar/sites/www.planesdeestudio.unlu.edu.ar/files/site/02-SCAN/RM%201920-23%20ESPECIALISTA%20EN%20GESTI%C3%93N%20DE%20LA%20TECNOLOG%C3%8DA%20Y%20LA%20INNOVACI%C3%93N.pdf",
   "maestria en estudios sobre construccion de ciudadania": "http://www.planesdeestudio.unlu.edu.ar/sites/www.planesdeestudio.unlu.edu.ar/files/site/74-SCAN/RM%20N°3413-22%20-%20MAGÍSTER%20EN%20ESTUDIOS%20SOBRE%20CONSTRUCCIÓN%20DE%20CIUDADANÍA.pdf"
  },
+ "unm": {
+  "especializacion en docencia universitaria": "https://www.unm.edu.ar/files/ESPECIALIZACION_EN_DOCENCIA_UNIVERSITARIA_UNM_2020_version_difusion_Sep_2020.pdf",
+  "especializacion en lectura y escritura": "https://www.unm.edu.ar/files/ESPECIALIZACION-EN-LECTURA-Y-ESCRITURA-UNM-difusion-3122019.pdf"
+ },
  "unmdp": {
+  "doctorado en arquitectura y urbanismo – darqu": "http://faud.mdp.edu.ar/doctorado-en-arquitectura-y-urbanismo",
+  "doctorado en ciencias sociales": "https://humanidades.mdp.edu.ar/secretarias-subsecretarias/secretaria-de-posgrado/carreras-de-posgrado/doctorado-en-ciencias-sociales",
   "especializacion en gestion de la tecnologia y la innovacion": "http://www.dii.fi.mdp.edu.ar/index.php/quienes-somos/posgrados/10-especializacion-en-gestion-de-la-tecnologia-y-la-innovacion",
   "especializacion en psicologia educacional": "https://psicologia.mdp.edu.ar/wp-content/uploads/2023/07/POS-OCS-533-18-especializacion-psicologia-educacional-20230704.pdf",
   "especializacion en psicoterapia cognitiva": "https://psicologia.mdp.edu.ar/wp-content/uploads/2021/09/OCS-1076-14-especializacion-psicoterapia-cognitiva.pdf",
   "especializacion en terapia familiar y de pareja": "https://psicologia.mdp.edu.ar/wp-content/uploads/2021/09/OCS-1145-19-especializacion-teapia-familiar-pareja.pdf",
   "maestria en agroeconomia": "https://fca.mdp.edu.ar/carreras/maestria-en-agroeconomia/",
-  "maestria en gestion de la empresa agropecuaria y agroindustrial": "https://fca.mdp.edu.ar/carreras/maestria-en-gestion-de-la-empresa-agropecuaria-y-agroindustrial-abierta-la-incripcion"
+  "maestria en gestion de la empresa agropecuaria y agroindustrial": "https://fca.mdp.edu.ar/carreras/maestria-en-gestion-de-la-empresa-agropecuaria-y-agroindustrial-abierta-la-incripcion",
+  "maestria en gestion e intervencion del patrimonio arquitectonico y urbano – gipau": "http://faud.mdp.edu.ar/maestria-gipau"
  },
  "unne": {
   "doctorado en ciencias economicas": "https://www.unne.edu.ar/wp-content/uploads/Res-1971-19-ME.pdf",
@@ -771,6 +807,19 @@
  },
  "unpaz": {
   "maestria en estudios y tecnologias de gobierno en salud": "https://unpaz.edu.ar/sites/default/files/Reso%20CS%2057-2025.pdf"
+ },
+ "unq": {
+  "doctorado en desarrollo economico": "https://www.unq.edu.ar/carrera/65-doctorado-en-desarrollo-economico/",
+  "doctorado en estudios territoriales": "https://www.unq.edu.ar/carrera/108-doctorado-en-estudios-territoriales-virtual/",
+  "doctorado en transformacion digital, comunicacion y educacion": "https://www.unq.edu.ar/carrera/doctorado-de-la-universidad-nacional-de-quilmes-en-transformacion-digital/",
+  "especializacion en comunicacion digital audiovisual": "https://www.unq.edu.ar/carrera/9-especializacion-en-comunicacion-digital-audiovisual/",
+  "especializacion en gestion del desarrollo territorial y urbano": "https://www.unq.edu.ar/carrera/76-especializacion-en-gestion-del-desarrollo-territorial-y-urbano/",
+  "especializacion en nanotecnologia aplicada a la salud": "https://www.unq.edu.ar/carrera/88-especializacion-en-nanotecnologia-aplicada-a-la-salud/",
+  "maestria en ambiente y desarrollo sustentable": "https://www.unq.edu.ar/carrera/2-maestria-en-ambiente-y-desarrollo-sustentable/",
+  "maestria en criminologia": "https://www.unq.edu.ar/carrera/112-maestria-en-criminologia/",
+  "maestria en desarrollo y gestion del turismo": "https://www.unq.edu.ar/carrera/5-maestria-en-desarrollo-y-gestion-del-turismo/",
+  "maestria en educacion": "https://www.unq.edu.ar/carrera/68-maestria-en-educacion/",
+  "maestria en historia publica y divulgacion de la historia": "https://www.unq.edu.ar/carrera/110-maestria-en-historia-publica-y-divulgacion-de-la-historia/"
  },
  "unr": {
   "especializacion en gestion de la innovacion y la vinculacion tecnologica": "https://drive.google.com/uc?export=download&id=1hkSapOm2ccj9mdYfKYUF7QHV2cg-dCfb",
@@ -819,11 +868,15 @@
   "maestria en riego y uso agropecuario del agua": "http://faya.unse.edu.ar/index.php/posgrado/maestria-en-riego-y-uso-agropecuario-del-agua/"
  },
  "unsj": {
+  "doctorado en ingenieria quimica. mencion procesos limpios": "https://www.fi.unsj.edu.ar/posgrado/carrera/35",
   "especializacion en comunicacion politica": "https://www.facso.unsj.edu.ar/panel_facso/archivos/noticias/4b3e1dbe-b8cb-11f0-a7fa-7211781cd3d1.pdf",
   "especializacion en gestion y vinculacion tecnologica": "https://www.fi.unsj.edu.ar/posgrado/carrera/36",
   "especializacion en ingenieria de caminos de montana": "https://www.fi.unsj.edu.ar/posgrado/carrera/14",
   "especializacion en tuneles y obras civiles subterraneas": "https://eicam.unsj.edu.ar/wp-content/uploads/2021/03/RES-389-20.pdf",
-  "maestria en ingenieria de estructuras sismorresistentes": "https://www.fi.unsj.edu.ar/posgrado/carrera/19"
+  "maestria en gestion de recursos minerales": "https://www.fi.unsj.edu.ar/posgrado/carrera/17",
+  "maestria en ingenieria de estructuras sismorresistentes": "https://www.fi.unsj.edu.ar/posgrado/carrera/19",
+  "maestria en linguistica": "http://www.ffha.unsj.edu.ar/?page_id=434",
+  "maestria en metalurgia extractiva": "https://www.fi.unsj.edu.ar/posgrado/carrera/18"
  },
  "unsl": {
   "especializacion en abordajes de problematicas sociales desde la perpectiva de genero y diversidad": "https://iyp.fcejs.unsl.edu.ar/docs/especializacion/APS/Ord.%20CD%2004-19%20-%20Creacion%20Especializacion%20en%20Abordajes%20de%20problematicas%20sociales%20desde%20la%20perspectiva%20de%20genero%20y%20diversidad.pdf",
