@@ -1,0 +1,162 @@
+﻿universidad;carrera;carrera_id;donde_buscar;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas
+UBA;Especialización en Medicina Interna Pediátrica;;https://www.fmed.uba.ar/carreras-de-especialistas/planes-de-estudio;https://www.fmed.uba.ar/sites/default/files/2024-02/MEDICINA INTERNA PEDIÁTRICA.pdf;"1 | Introducción
+1 | Adolescencia
+1 | Cardiología
+1 | Crecimiento y desarrollo
+1 | Endocrinología
+1 | Enfermedades infecciosas
+1 | Gastroenterología
+1 | Hematología
+1 | Medio interno
+1 | Metabolismo y nutrición
+1 | Nefrología
+1 | Neumonología
+1 | Neurología neurocirugía
+1 | Urgencias pediátricas
+2 | Cuidados paliativos
+2 | Dermatología
+2 | Enfermedades reumatológicas y autoinmunes
+2 | Inmunodeficiencias primarias
+2 | Intervencionismo
+2 | Oncología
+2 | Salud mental
+2 | Ética
+2 | Epidemiología
+2 | Farmacia
+2 | Gestión y auditoría
+2 | Medicina legal
+2 | Nuevas modalidades de internación. Comunicación a distancia
+2 | Informática médica
+2 | Metodología de la investigación
+2 | Medicina basada en la evidencia
+2 | Salud ambiental";lector tabla fmed (Claude);;
+UBA;Especialización en Desarrollo Infantil;;https://www.fmed.uba.ar/carreras-de-especialistas/planes-de-estudio;https://www.fmed.uba.ar/sites/default/files/2023-08/DESARROLLO INFANTIL.pdf;"Fundamentos orgánicos y fisiológicos del neurodesarrollo
+Conducta y métodos de evaluación del neurodesarrollo
+Vínculo familiar y neurodesarrollo
+Fisiopatología
+Patología I
+Foniatría y Neurosensorial I
+Neurosensorial II
+Patología II. Métodos diagnósticos
+Aprendizaje I
+Aprendizaje II
+Rehabilitación - Interdisciplina";lector tabla fmed (Claude);;
+UBA;Especialización en Auditoría Médica;;https://www.fmed.uba.ar/carreras-de-especialistas/planes-de-estudio;https://www.fmed.uba.ar/sites/default/files/2023-08/AUDITORÍA MÉDICA.pdf;"1 | Introducción a la auditoría médica
+1 | Calidad en servicios de salud
+1 | Calidad de la atención médica
+1 | Información, registros y documentación
+1 | Recursos informáticos en auditoría médica
+1 | Economía y salud
+2 | Auditoría operativa I
+2 | Auditoría operativa II
+2 | Auditoría médica, legal y bioética
+2 | Proyección de la auditoría médica
+2 | Seminarios de Integración - Trabajo Final";lector tabla fmed (Claude);;
+UBA;Especialización en Patología del Tracto Genital Inferior y Colposcopia;;https://www.fmed.uba.ar/carreras-de-especialistas/planes-de-estudio;https://www.fmed.uba.ar/sites/default/files/2023-08/PATOLOGÍA DEL TRACTO GENITAL INFERIOR Y COLPOSCOPÍA.pdf;"Historia de la prevención en el tracto genital inferior
+Embriología - citología - histología - biología molecular
+Bioestadística y metodología de la investigación
+Práctico: Casos clínicos interactivos I
+El tracto genital inferior normal y patologías benignas
+Infecciones en el tracto genital inferior
+Medicina basada en la evidencia y apreciación crítica de la literatura médica
+Práctico: Casos clínicos interactivos II
+Patología del cuello uterino. Parte A
+Patología de la vulva. Parte A
+Patología de la vagina. Parte A
+Patología de la región anal. Parte A
+Prevención y vacunología
+Práctico: Diagnóstico en el TGI
+Aspectos médico legales en patología del tracto genital inferior
+Bioética
+Patología del cuello uterino. Parte B
+Patología de la vulva. Parte B
+Patología de la vagina. Parte B
+Patología de la región anal. Parte B
+Práctico: Terapéutica en el TGI";lector tabla fmed (Claude);;
+UBA;Especialización en Kinesiología y Fisiatría Pediátrica y Neonatal;;https://www.fmed.uba.ar/carreras-de-especialistas/planes-de-estudio;https://www.fmed.uba.ar/sites/default/files/2023-08/KINESIOLOGIA Y FISIATRIA PEDIATRICA Y NEONATAL_0.pdf;"1 | Kinesiología en atención primaria de la salud y niño sano
+1 | Psicología
+1 | Atención kinésica en pacientes con patologías oncológicas, ortopédicas y traumatológicas
+1 | Enfermedades óseas y del colágeno
+1 | Kinesiología en neuroortopedia
+1 | Bioética
+1 | Inglés I
+1 | Metodología de la investigación I
+1 | Kinesiología en las afecciones cardiorrespiratorias en el área ambulatoria
+1 | Seminario de integración y práctica profesional
+2 | El niño en UCI polivalente
+2 | Kinesiología en el niño quemado en toda complejidad
+2 | Inglés II
+2 | Abordaje kinésico y seguimiento del recién nacido de alto riesgo
+2 | Metodología de la investigación II
+2 | Discapacidad en la infancia
+2 | Reanimación cardiopulmonar";lector tabla fmed (Claude);;
+UBA;Especialización en Medicina de la Industria Farmacéutica;;https://www.fmed.uba.ar/carreras-de-especialistas/planes-de-estudio;https://www.fmed.uba.ar/sites/default/files/2023-08/MEDICINA DE LA INDUSTRIA FARMACÉUTICA.pdf;"1 | Bioestadística y metodología de la investigación
+1 | Medicina basada en evidencias
+1 | Marketing en la industria farmacéutica
+1 | Capacitación, información y promoción
+1 | Aspectos legales, regulatorios y éticos
+2 | Farmacología experimental y farmacocinética
+2 | Farmacología clínica
+2 | Farmacovigilancia
+2 | Farmacoeconomía
+2 | Farmacotoxicología
+2 | Farmacología molecular
+2 | Biodisponibilidad/ bioequivalencia
+2 | Estrategia y Planificación estratégica
+2 | La informática en la medicina farmacéutica";lector tabla fmed (Claude);;
+UBA;Especialización en Ortopedia y Traumatología Infantil;;https://www.fmed.uba.ar/carreras-de-especialistas/planes-de-estudio;https://www.fmed.uba.ar/sites/default/files/2023-08/ORTOPEDIA Y TRAUMATOLOGIA INFANTIL_0.pdf;"1 | Embriología en ortopedia pediátrica
+1 | Ejes de los miembros
+1 | Anatomía quirúrgica pediátrica
+1 | Técnica quirúrgica en cirugía ortopédica y traumatológica pediátrica
+1 | Patología de cadera pediátrica
+1 | Patología de la rodilla pediátrica
+1 | Patología de las piernas pediátrica
+1 | Patología del pie pediátrica
+1 | Comunicación en ortopedia pediátrica
+1 | Informática en ortopedia pediátrica
+1 | Psicología en ortopedia y traumatología pediátrica
+1 | Enfermedades metabólicas y endocrinas pediátricas
+1 | Bioética en ortopedia y traumatología pediátrica
+1 | Diagnóstico por imágenes en ortopedia pediátrica
+1 | Anestesiología pediátrica
+1 | Manejo del dolor pediátrico
+2 | Metodología de la Investigación en ortopedia pediátrica
+2 | Patología de columna pediátrica
+2 | Patología del miembro superior pediátrico
+2 | Enfermedades neuromusculares: Enfermedades del cerebro
+2 | Enfermedades neuromusculares Enfermedades del canal espinal
+2 | Enfermedades neuromusculares: poliomielitis
+2 | Enfermedades neuromusculares: distrofias musculares
+2 | Artritis pediátrica
+2 | Infectología quirúrgica pediátrica
+2 | Anatomía patológica quirúrgica pediátrica
+2 | Tumores musculo esqueléticos pediátricos
+2 | Displasias esqueléticas
+2 | Traumatología pediátrica
+2 | Artroscopia pediátrica";lector tabla fmed (Claude);;
+UBA;Especialización en Salud y Ambiente;;https://www.fmed.uba.ar/carreras-de-especialistas/planes-de-estudio;https://www.fmed.uba.ar/sites/default/files/2023-08/SALUD Y AMBIENTE.pdf;"1 | Introducción al estado del mundo
+1 | Cambios globales y salud
+1 | Biodiversidad y manejo de los recursos naturales y ecosistemas
+1 | Indicadores de salud infantil y ambiente
+1 | Sustancias químicas vertidas al ambiente
+1 | Contaminación de los alimentos
+1 | Manejo de residuos y su impacto sobre la salud
+1 | Amenazas ambientales en el ámbito urbano
+2 | El hombre y el ambiente como objeto complejo
+2 | Marco institucional para la protección de la salud y el ambiente
+2 | Abordaje a la Epidemiología Ambiental
+2 | Efectos de los cambios ambientales sobre la salud
+2 | Diferentes circunstancias y tipos de exposición toxica
+2 | Problemas ambientales emergentes y sus efectos sobre la salud. Alternativas sustentables
+2 | Comunicación en Salud y Ambiente. Situación en la Argentina";lector tabla fmed (Claude);;
+UBA;Especialización en Psiquiatría Infanto Juvenil;;https://www.fmed.uba.ar/carreras-de-especialistas/planes-de-estudio;https://www.fmed.uba.ar/sites/default/files/2023-08/PSIQUIATRIA INFANTO JUVENIL.pdf;"1 | Psicología evolutiva
+1 | Psiconeurobiología
+1 | Introducción a la psicopatología - Semiología
+1 | Psicodiagnóstico
+1 | Psicopatología I
+2 | Psicopatología II
+2 | Psicofarmacología
+2 | Psicoterapias
+2 | Familia y sociedad
+2 | Asistencia institucional y prevención en salud mental
+3 | Prácticas en Psiquiatría";lector tabla fmed (Claude);;
