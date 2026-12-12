@@ -947,5 +947,13 @@
  },
  "utn": {
   "especializacion en higiene y seguridad en el trabajo": "http://csu.rec.utn.edu.ar/CSU/ORD/1465.pdf"
+ },
+ "ubp": {
+  "maestria en gestion de la educacion en entornos digitales": "https://landing.ubp.edu.ar/carreras/maestria-gestion-educacion-entornos-digitales",
+  "maestria en derecho penal economico": "https://www.ubp.edu.ar/carreras/maestria-en-derecho-penal-economico",
+  "especializacion en derecho penal economico": "https://www.ubp.edu.ar/carreras/especializacion-en-derecho-penal-economico",
+  "maestria en derecho laboral": "https://www.ubp.edu.ar/carreras/maestria-en-derecho-laboral",
+  "especializacion en derecho laboral": "https://www.ubp.edu.ar/carreras/especializacion-en-derecho-laboral",
+  "maestria en derecho procesal civil": "https://www.ubp.edu.ar/carreras/maestria-en-derecho-procesal-civil"
  }
 }
