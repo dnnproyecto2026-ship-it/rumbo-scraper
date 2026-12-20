@@ -631,6 +631,12 @@ DE_ALGUNOS_INSTITUTOS: list[tuple[str, str, str, Any, str]] = [
     ("Córdoba", "Tecnicatura Superior en Enfermería",
      "https://ijmesuperior-cba.infd.edu.ar/sitio/catalogo/plan-de-estudio/",
      disenos_caba_cba.plan_cba_pagina_enfermeria, r"^Instituto José Manuel Estrada$"),
+    # The province's design (Res. 1076 of its Ministerio de Educación: the same 16 spaces in three years) is the plan of
+    # every Córdoba institute that gives the career; the page of an INFoD site that publishes it is the source the
+    # verifier reads (2026-12-20: found equal to the Boletín Oficial's annex, which refuses the project's reader).
+    ("Córdoba", "Tecnicatura Superior en Enfermería",
+     "https://ensvslasvarillas-cba.infd.edu.ar/sitio/carreras-que-dicta/tecnicatura-superior-en-enfermeria/",
+     disenos_caba_cba.plan_cba_pagina_enfermeria, ""),
     ("Córdoba", "Tecnicatura Superior en Administración",
      "https://enscdbustos-cba.infd.edu.ar/sitio/plan-de-estudios/",
      disenos_caba_cba.plan_cba_pagina_administracion, r"^Escuela Normal Superior Maestros Argentinos$"),
