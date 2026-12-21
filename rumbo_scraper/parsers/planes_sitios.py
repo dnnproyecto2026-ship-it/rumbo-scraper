@@ -9898,6 +9898,9 @@ def plan_ucu(html: str) -> list[tuple[str, int]]:
     return desde_el_primero(materias)
 
 
+_ANIO_UDA = re.compile(r"(?i)(primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o")
+
+
 def plan_uda(html: str) -> list[tuple[str, int]]:
     """The UDA's career pages: a heading per year ("PRIMER AÑO") over its
     terms ("PRIMER SEMESTRE", "ASIGNATURA ANUAL"), each subject a numbered
@@ -9936,8 +9939,13 @@ def plan_uda(html: str) -> list[tuple[str, int]]:
             return []
         return desde_el_primero(materias)
     anio = None
-    for linea in lineas[primeros[-1]:]:
+    # A licenciatura prints its intermediate degree as "Título de pregrado: …" at
+    # the end of the third year: only the line with no year after it ends the plan.
+    anios = [i for i, t in enumerate(lineas) if _ANIO_UDA.fullmatch(t)]
+    for i, linea in enumerate(lineas[primeros[-1]:], primeros[-1]):
         if re.match(r"(?i)t[íi]tulo (?:de grado|de pregrado|universitario|final)\b|t[íi]tulo:", linea):
+            if anios[-1] > i:
+                continue
             break
         cabecera = re.fullmatch(r"(?i)(primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o", linea)
         if cabecera:
@@ -9959,9 +9967,17 @@ def _plan_uda_sin_numerar(lineas: list[str], inicio: int) -> list[tuple[str, int
     declaradas = {int(m.group(1)) for t in lineas if (m := re.fullmatch(r"(\d{1,2}) materias", t))}
     materias: list[tuple[str, int]] = []
     anio = None
-    for linea in lineas[inicio:]:
-        if re.match(r"(?i)(modular|cursado|la carrera|informes|sede|consultas|condici)", linea):
+    ultimo = max((i for i, t in enumerate(lineas) if _ANIO_UDA.fullmatch(t)), default=inicio)
+    for i, linea in enumerate(lineas[inicio:], inicio):
+        if re.match(r"(?i)(modular|cursado|la carrera|informes|sede|consultas|condici|ingreso)", linea):
             break
+        # A licenciatura's: its terms' headings, and its degrees' lines (the intermediate one mid-plan).
+        if re.match(r"(?i)t[íi]tulo (?:de )?(?:pre)?grado\b", linea):
+            if ultimo > i:
+                continue
+            break
+        if re.fullmatch(r"(?i)(?:(?:primer|segundo) (?:cuatrimestre|semestre)|(?:asignatura )?anual(?:es)?)", linea):
+            continue
         cabecera = re.fullmatch(r"(?i)(primer|segundo|tercer|cuarto|quinto|sexto)\s+a[ñn]o", linea)
         if cabecera:
             anio = anio_de(linea)

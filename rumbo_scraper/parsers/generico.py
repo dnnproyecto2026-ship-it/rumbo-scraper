@@ -580,15 +580,26 @@ def descripcion(html: str) -> str | None:
 
 
 _ANIOS = re.compile(r"(\d+(?:[.,]\d+)?)\s*(?:\(\w+\)\s*)?a[ñn]os?", re.I)
+# What follows the whole years: "4 años y medio", "2 años y 6 meses", "4 años y
+# 1 cuatrimestre", "2 1/2 años", "1 ½ año". Dropping it stored them as 4, 2, 4, 2, 1.
+_Y_MEDIO = re.compile(r"\s*(?:\([^)]*\)\s*)?y\s+(?:medio|1/2|½|(?:6|seis)\s*(?:\(\w+\)\s*)?meses"
+                      r"|(?:1|un)\s*(?:\(\w+\)\s*)?(?:cuatrimestre|semestre))\b|\s*(?:1/2|½)", re.I)
+_NUMERO_Y_MEDIO = re.compile(r"(\d+)\s*(?:y\s+)?(?:1/2|½)\s*a[ñn]os?", re.I)
 _CUATRI = re.compile(r"(\d+)\s*cuatrimestres?", re.I)
 _MESES = re.compile(r"(\d+)\s*meses", re.I)
 
 
 def duracion_anios(value: str | None) -> float | None:
     """How many years a programme lasts, when the page states it in years."""
+    match = _NUMERO_Y_MEDIO.search(value or "")
+    if match:
+        years = int(match.group(1)) + 0.5
+        return years if years <= 12 else None
     match = _ANIOS.search(value or "")
     if match:
         years = float(match.group(1).replace(",", "."))
+        if years == int(years) and _Y_MEDIO.match(value or "", match.end()):
+            years += 0.5
         return years if 0 < years <= 12 else None
     match = _CUATRI.search(value or "")
     if match:
@@ -598,6 +609,13 @@ def duracion_anios(value: str | None) -> float | None:
 
 
 def duracion_meses(value: str | None) -> int | None:
+    # "2 años y 6 meses" are 30 months, not 6.
+    match = re.search(r"(\d+)\s*(?:\(\w+\)\s*)?a[ñn]os?\s+y\s+(\d+)\s*(?:\(\w+\)\s*)?meses", value or "", re.I)
+    if match:
+        months = int(match.group(1)) * 12 + int(match.group(2))
+        return months if 0 < months <= 120 else None
+    if (years := duracion_anios(value)) and _ANIOS.search(value or ""):
+        return round(years * 12)
     match = _MESES.search(value or "")
     if match:
         months = int(match.group(1))
