@@ -42,6 +42,44 @@ def _transcripto(huella, por_anio, sin_leer=()):
     return lector
 
 
+def _transcripto_de_pagina(por_anio):
+    """A plan transcribed by year, taken from a web page only while that page names every one of its spaces."""
+    filas = [(n.strip(), a) for a, bloque in enumerate(por_anio, 1) for n in bloque.split(";")]
+
+    def lector(ruta):
+        import html
+
+        from rumbo_scraper import verificacion as v
+
+        texto = re.sub(r"<(script|style)\b.*?</\1>|<[^>]+>", " ", Path(ruta).read_text(errors="ignore"), flags=re.S)
+        texto = v.plano(html.unescape(texto))
+        return [] if [n for n, _ in filas if not v.dice(texto, n)] else filas
+
+    lector.ruta = True
+    lector.filas = filas
+    return lector
+
+
+# Entre Ríos, Profesorado de Educación Especial, Discapacidad Intelectual: the only orientation the province has a design
+# for (Res. 0976/17 CGE, with the table of years Res. 5733/17 replaced). Both resolutions are scans; the page of
+# Chajarí's institute gives the same spaces as text. The "Unidad de Definición Institucional" is each institute's own.
+plan_ers_especial = _transcripto_de_pagina([
+    "Pedagogía;Oralidad, lectura, escritura y TIC;Psicología educacional;Didáctica general;"
+    "Problemáticas contemporáneas de la educación especial;Alfabetización inicial;Lengua y su didáctica;"
+    "Matemática y su didáctica I;Bases neurobiopsicológicas del desarrollo;Prácticas Docentes I",
+    "Filosofía;Historia social y política de Argentina y Latinoamericana;Educación sexual integral;"
+    "Corporeidad, juego y lenguajes artísticos;Educación temprana;Sujetos de la Educación Especial I;"
+    "Ciencias Naturales y su didáctica I;Ciencias Sociales y su didáctica I;Literatura y su didáctica;Prácticas Docentes II",
+    "Historia y política de la educación argentina;Sociología de la educación;Taller de expresión y movimiento;"
+    "Ciencias Naturales y su didáctica II;Ciencias Sociales y su didáctica II;Matemática y su didáctica II;"
+    "Sujetos de la Educación Especial II;Práctica psicomotriz educativa;Prácticas Docentes III",
+    "Derechos humanos: ética y ciudadanía;Análisis y organización de las instituciones educativas;Multidiscapacidad;"
+    "Problemáticas del Lenguaje;Educación integral de adolescentes, jóvenes y adultos con discapacidad;"
+    "Sujetos de la Educación Especial III;Práctica Docente IV",
+])
+plan_ers_especial.__name__ = "plan_ers_especial"
+
+
 # --- Santa Fe: Profesorado de Educación Superior en Ciencias de la Educación (Res. 2462/22) ------------------------
 
 _ANIOS = {"PRIMER": 1, "SEGUNDO": 2, "TERCER": 3, "CUARTO": 4, "QUINTO": 5}

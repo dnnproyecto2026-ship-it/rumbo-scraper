@@ -1549,6 +1549,13 @@ DE_ALGUNOS_INSTITUTOS += [
 ]
 
 
+# Entre Ríos's Special Education design, for every institute of the province that gives the career.
+DE_ALGUNOS_INSTITUTOS += [
+    ("Entre Ríos", "Profesorado de Educación Especial",
+     "https://ischajari-ers.infd.edu.ar/sitio/plan-de-estudios-especial/", disenos_santa_fe.plan_ers_especial, ""),
+]
+
+
 def leer_diseno(visitante: Any, url: str, lector: Any, carrera: str) -> list[tuple[str, int]]:
     """The design's plan, or none when it does not read as the whole plan."""
     archivo = CACHE / (hashlib.md5(url.encode()).hexdigest() + ".pdf")
