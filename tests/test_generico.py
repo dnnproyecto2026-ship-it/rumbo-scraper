@@ -83,6 +83,15 @@ class LeerLosDatos(unittest.TestCase):
         self.assertEqual(generico.duracion_anios("8 cuatrimestres"), 4.0)
         self.assertEqual(generico.duracion_meses("4 cuatrimestres"), 24)
 
+    def test_la_duracion_con_medio_anio(self):
+        for texto, anios in (("4 años y medio", 4.5), ("2 años y 6 meses", 2.5), ("4 años y 1 cuatrimestre", 4.5),
+                             ("2 1/2 años", 2.5), ("2 AÑOS 1/2", 2.5), ("1 ½ año + 1 año", 1.5),
+                             ("1 año y 1/2 + trabajo final", 1.5), ("2 (dos) años y medio", 2.5),
+                             ("4 años (8 cuatrimestres)", 4.0), ("5 años", 5.0), ("4 años y Tesis", 4.0)):
+            self.assertEqual(generico.duracion_anios(texto), anios, texto)
+        self.assertEqual(generico.duracion_meses("2 años y 6 meses"), 30)
+        self.assertEqual(generico.duracion_meses("18 meses"), 18)
+
     def test_la_duracion_imposible_no_se_lee(self):
         self.assertIsNone(generico.duracion_anios("Resolución 2019 años"))
 

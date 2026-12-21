@@ -1,3 +1,4 @@
+import re
 import unittest
 
 from rumbo_scraper.parsers.planes_sitios import plan_upe_de
@@ -579,6 +580,17 @@ class PlanUda(unittest.TestCase):
         self.assertEqual(plan_uda(pagina(3)), [("Ciencias Biomédicas", 1), ("Docencia para la Salud", 1),
                                                ("Organización y Administración", 2)])
         self.assertEqual(plan_uda(pagina(4)), [])
+
+    def test_el_titulo_de_pregrado_a_mitad_del_plan_no_lo_termina(self):
+        from rumbo_scraper.parsers.planes_sitios import plan_uda
+        numerado = ("<main><p>PRIMER AÑO</p><p>PRIMER CUATRIMESTRE</p><p>1. Marketing</p>"
+                    "<p>Título de pregrado: Técnico/a</p><p>SEGUNDO CUATRIMESTRE</p><p>2. Finanzas</p>"
+                    "<p>SEGUNDO AÑO</p><p>3. Derecho</p><p>Título de Grado: Licenciado</p><p>4. Fuera</p></main>")
+        esperado = [("Marketing", 1), ("Finanzas", 1), ("Derecho", 2)]
+        self.assertEqual(plan_uda(numerado), esperado)
+        suelto = re.sub(r"<p>\d\. ", "<p>", numerado).replace("<main>", "<main><p>3 materias</p>")
+        self.assertEqual(plan_uda(suelto), esperado)
+        self.assertEqual(plan_uda(suelto.replace("3 materias", "5 materias")), [])
 
 
 class PlanUcsf(unittest.TestCase):
