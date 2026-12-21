@@ -1,0 +1,70 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+from rumbo_scraper.database.correcciones_catalogo import CARPETA, _filas, corregir
+
+
+def catalogo():
+    carreras = ["Administración", "Letras", "Multimedia", "Ciclo"]
+    return {"universidades": [{"datos": {
+        "universidades": [{"nombre_oficial": "Universidad X", "nombre_corto": "UX"}],
+        "carreras": [{"nombre_carrera": c, "denominacion_canonica": c, "duracion_anios": 4} for c in carreras],
+        "posgrados": [{"nombre_programa": "Maestría", "duracion_meses": 12}],
+        "ofertas": [{"carrera_nombre": "Administración", "url_oficial": "https://x/adm", "modalidad": None},
+                    {"carrera_nombre": "Administración", "url_oficial": "https://x/bachelor/", "modalidad": None},
+                    {"carrera_nombre": "Administración", "url_oficial": "https://x/online", "modalidad": "a distancia"},
+                    {"carrera_nombre": "Letras", "url_oficial": "https://x/letras", "modalidad": None},
+                    {"carrera_nombre": "Multimedia", "url_oficial": "https://x/bachelor", "modalidad": None},
+                    {"carrera_nombre": "Ciclo", "url_oficial": "https://x/ciclo", "modalidad": None}],
+        "materias": [{"carrera_o_programa": "Administración", "nombre_materia": m, "anio_cursada": a, "descripcion_breve": None}
+                     for m, a in (("Marketing SIU", 1), ("Contabilidad", 2))]}}]}
+
+
+class CorreccionesCatalogo(unittest.TestCase):
+    def aplicar(self, veces=1):
+        with tempfile.TemporaryDirectory() as d:
+            c = Path(d)
+            (c / "duraciones_corregidas.tsv").write_text(
+                "# comentario\nUniversidad X\tLetras\t4\t4.5\nUniversidad X\tMaestría\t1\t1.5\nUniversidad X\tCiclo\t3\t9\n")
+            (c / "enlaces_descartados.tsv").write_text("Universidad X\thttps://x/bachelor\n")
+            (c / "ofertas_descartadas.tsv").write_text("Universidad X\tCiclo\tpide título previo\n")
+            (c / "nombres_completos.tsv").write_text("Universidad X\tMultimedia\tMultimedia y de Interacción\n")
+            (c / "planes_corregidos.json").write_text(json.dumps([
+                {"institucion": "Universidad X", "carrera": "Administración", "modalidad": m, "solo_si_trae": "siu",
+                 "materias": [[n, 1]]} for m, n in (("presencial", "Economía"), ("a distancia", "Economía virtual"))]))
+            cat = catalogo()
+            for _ in range(veces):
+                cuenta = corregir(cat, c, set(), {})
+            return cat["universidades"][0]["datos"], cuenta
+
+    def test_cada_correccion(self):
+        datos, cuenta = self.aplicar()
+        duracion = {c["nombre_carrera"]: c["duracion_anios"] for c in datos["carreras"]}
+        self.assertEqual((duracion["Letras"], duracion["Ciclo"]), (4.5, 4))  # a value that no longer comes is left alone
+        self.assertEqual(datos["posgrados"][0]["duracion_meses"], 18)
+        self.assertEqual([(o["carrera_nombre"], o["url_oficial"]) for o in datos["ofertas"]],
+                         [("Administración", "https://x/adm"), ("Administración a distancia", "https://x/online"),
+                          ("Letras", "https://x/letras"), ("Multimedia y de Interacción", "https://x/bachelor")])
+        self.assertEqual([(m["carrera_o_programa"], m["nombre_materia"]) for m in datos["materias"]],
+                         [("Administración", "Economía"), ("Administración a distancia", "Economía virtual")])
+        self.assertEqual(cuenta["duraciones corregidas"], 2)
+
+    def test_dos_veces_da_lo_mismo(self):
+        self.assertEqual(self.aplicar(2)[0], self.aplicar()[0])
+
+
+class ListasDelRepo(unittest.TestCase):
+    def test_estan_bien_escritas(self):
+        for fila in _filas(CARPETA / "duraciones_corregidas.tsv", 4):
+            self.assertTrue(fila[0] and fila[1] and 0 < float(fila[2]) < 10, fila)
+            self.assertTrue(fila[3] == "-" or 0 < float(fila[3]) < 10, fila)
+        for fila in _filas(CARPETA / "ofertas_descartadas.tsv", 5):
+            self.assertTrue(all(fila[:3]), fila)
+        for plan in json.loads((CARPETA / "planes_corregidos.json").read_text(encoding="utf-8")):
+            self.assertTrue(plan["fuente"].startswith("https://") and len(plan["materias"]) > 10, plan["carrera"])
+
+
+if __name__ == "__main__":
+    unittest.main()

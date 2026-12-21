@@ -1,0 +1,123 @@
+# Duraciones que el catálogo trae cortadas, corregidas con la página oficial (sí del usuario, 2026-12-21).
+# institucion	carrera (como viene)	valor viejo	valor correcto; solo se cambia si todavía viene el viejo ("-": la carrera tiene ofertas con duraciones distintas, cada una conserva la suya)
+Universidad Abierta Interamericana	Analista Programador	2.0	2.5
+Universidad Abierta Interamericana	Guía Universitario de Turismo	2.0	2.5
+Universidad Abierta Interamericana	Martillero Público Corredor y Administrador de Consorcio	2.0	2.5
+Universidad Abierta Interamericana	Tecnicatura Universitaria en Acompañamiento Terapéutico	2.0	2.5
+Universidad Abierta Interamericana	Tecnicatura Universitaria en Periodismo Deportivo	2.0	2.5
+Universidad Abierta Interamericana	Tecnicatura Universitaria en Ventas	2.0	2.5
+Universidad Argentina John F. Kennedy	Tecnicatura Universitaria en Administración Hotelera	2.0	2.5
+Universidad Argentina John F. Kennedy	Tecnicatura Universitaria en Administración de Emprendimientos	2.0	2.5
+Universidad Argentina John F. Kennedy	Tecnicatura Universitaria en Comercialización	2.0	2.5
+Universidad Argentina John F. Kennedy	Tecnicatura Universitaria en Gestión Social	2.0	2.5
+Universidad Argentina John F. Kennedy	Tecnicatura Universitaria en Martillero Público y Corredor	2.0	2.5
+Universidad Argentina John F. Kennedy	Tecnicatura Universitaria en Organización de Eventos	2.0	2.5
+Universidad Argentina John F. Kennedy	Tecnicatura Universitaria en Turismo	2.0	2.5
+Universidad Argentina de la Empresa	Licenciatura en Biotecnología	4.0	4.5
+Universidad Argentina de la Empresa	Tecnicatura Universitaria en Periodismo Deportivo	2.0	2.5
+Universidad Argentina de la Empresa	Tecnicatura en Ciencia de Datos	2.0	2.5
+Universidad Austral	Enfermería	4.0	4.5
+Universidad Blas Pascal	Licenciatura en Comunicación Audiovisual	4.0	4.5
+Universidad Blas Pascal	Licenciatura en Comunicación Institucional	4.0	4.5
+Universidad Blas Pascal	Licenciatura en Psicología	4.0	4.5
+Universidad Católica de Córdoba	Kinesiología y Fisiatría	4.0	4.5
+Universidad Gastón Dachary	Abogacía	5.0	4.0
+Universidad Nacional de Cuyo	Licenciatura en Comunicación Social	5.0	4.0
+Universidad Nacional de Hurlingham	Licenciatura en Kinesiología y Fisiatría	5.0	4.0
+Universidad Nacional de Hurlingham	Licenciatura en Obstetricia	5.0	4.0
+Universidad Nacional de La Pampa	Profesorado de Geografía	4.0	5.0
+Universidad Nacional de Mar del Plata	Tecnicatura Universitaria en Producciones Vegetales Intensivas	2.0	2.5
+Universidad Nacional de Misiones	Técnico Universitario en Celulosa y Papel (pto. Rico)	2.0	2.5
+Universidad Nacional de Rosario	Profesorado de Historia	5.0	4.0
+Universidad Nacional de Rosario	Tecnicatura Universitaria en Acompañamiento Terapéutico	1.0	2.0
+Universidad Nacional de San Juan	Diseño Gráfico	4.0	5.0
+Universidad Nacional de San Juan	Diseño Industrial	4.0	5.0
+Universidad Nacional de Tres de Febrero	Licenciatura en Marketing	5.0	4.0
+Universidad Nacional de Tres de Febrero	Tecnicatura en Martillero Público y Corredor Inmobiliario	2.0	2.5
+Universidad Nacional del Centro de la Provincia de Buenos Aires	Profesorado de Geografía	4.0	4.5
+Universidad Nacional del Litoral	Licenciatura en Administración de Salud	4.0	4.5
+Universidad Nacional del Nordeste	Licenciatura en Artes Combinadas	4.0	4.5
+Universidad Nacional del Noroeste de la Provincia de Buenos Aires	Tecnicatura en Mantenimiento Industrial	2.0	2.5
+Universidad Siglo 21	Abogacía	4.0	4.5
+Universidad Siglo 21	Tecnicatura Universitaria en Administración y Gestión de Políticas Públicas	2.0	2.5
+Universidad Siglo 21	Tecnicatura Universitaria en Atención Prehospitalaria de Emergencias	2.0	2.5
+Universidad Siglo 21	Tecnicatura Universitaria en Diseño y Animación Digital	2.0	2.5
+Universidad Siglo 21	Tecnicatura Universitaria en Diseño y Desarrollo de Videojuegos	2.0	2.5
+Universidad Siglo 21	Tecnicatura Universitaria en Enfermería	2.0	2.5
+Universidad Siglo 21	Tecnicatura Universitaria en Gestión de Moda	2.0	2.5
+Universidad Siglo 21	Tecnicatura Universitaria en Gestión y Auditorías Ambientales	2.0	2.5
+Universidad Siglo 21	Tecnicatura en Administración y Gestión Tributaria	2.0	2.5
+Universidad Siglo 21	Tecnicatura en Dirección de Equipos de Ventas	2.0	2.5
+Universidad Siglo 21	Tecnicatura en Gestión de Empresas Familiares	2.0	2.5
+Universidad Siglo 21	Tecnicatura en Investigación de la Escena del Crimen	2.0	2.5
+Universidad Siglo 21	Tecnicatura en Relaciones Laborales	2.0	2.5
+Universidad Siglo 21	Tecnicatura en Responsabilidad y Gestión Social	2.0	2.5
+Universidad del Aconcagua	Tecnicatura Universitaria en Turismo y Hotelería	2.0	2.5
+Universidad del Gran Rosario	Tecnicatura Universitaria en Ciberseguridad	2.0	2.5
+Universidad del Norte Santo Tomás de Aquino	Tecnicatura Universitaria en Desarrollo y Calidad de Software	2.0	2.5
+Universidad Austral	Contador Público	4.0	-
+Universidad Nacional del Nordeste	Profesorado de Educación Inicial	5.0	-
+Universidad Abierta Interamericana	Especialización en Sindicatura Concursal	1.0	1.5
+Universidad Abierta Interamericana	Especialización en Docencia Universitaria	1.0	1.5
+Universidad Abierta Interamericana	Especialización en Docencia Universitaria Rosario	1.0	1.5
+Universidad Abierta Interamericana	Especialización en Inteligencia de Datos	1.0	1.5
+Universidad Abierta Interamericana	Especialización en Ingeniería de Software	1.0	1.5
+Universidad Abierta Interamericana	Especialización en Inteligencia Artificial	1.0	1.5
+Universidad Abierta Interamericana	Especialización en Investigación Clínica Farmacológica	1.0	1.5
+Universidad Abierta Interamericana	Especialización en Dirección de Proyectos de Tecnología Informática	1.0	1.5
+Universidad Argentina John F. Kennedy	Especialización en Farmacia Industrial | Orientación en Productos Médicos	1.0	1.5
+Universidad Abierta Interamericana	Licenciatura en Nutrición	4.0	4.5
+Universidad Abierta Interamericana	Tecnicatura Universitaria en Gestión y Organización de Eventos	2.0	-
+Universidad Argentina John F. Kennedy	Licenciatura en Kinesiología y Fisiatría	4.0	4.5
+Universidad Argentina de la Empresa	Tecnicatura en Desarrollo de Software (Sistemas)	3.0	2.5
+Universidad Austral	Especialización en Gestión en Gas y Petróleo	1.0	1.5
+Universidad Austral	Maestría en Dirección de Instituciones Educativas	2.0	1.5
+Universidad Austral	Especialización en Ingeniería y Gestión del Mantenimiento	1.0	1.5
+Universidad Nacional de Cuyo	Licenciatura en Letras	5.0	4.5
+Universidad Nacional de Cuyo	Profesorado Universitario en Filosofía	5.0	4.5
+Universidad Nacional de Cuyo	Profesorado de Grado Universitario en Portugués	4.0	4.5
+Universidad Nacional de Cuyo	Tecnicatura Universitaria en Producción Audiovisual	3.0	2.5
+Universidad Nacional de Cuyo	Tecnicatura Universitaria en Producción Industrial y Automatización	3.0	2.5
+Universidad Nacional de Cuyo	Maestría en Lengua y Literatura	1.0	2.0
+Universidad Nacional de Cuyo	Maestría en Filosofía y Ciencias Humanas	1.0	2.0
+Universidad Nacional de Cuyo	Especialización en Docencia Universitaria	2.0	1.5
+Universidad Nacional de Cuyo	Especialización en Gobierno y Gestión Pública	1.0	1.5
+Universidad Nacional de Cuyo	Maestría en Perspectivas contemporáneas en Historia y Geografía	1.0	2.0
+Universidad Nacional de Cuyo	Maestría en Lingüística Aplicada a la enseñanza de Inglés como Lengua Extranjera	1.0	2.0
+Universidad Nacional de Hurlingham	Licenciatura en Biotecnología	5.0	4.5
+Universidad Nacional de Hurlingham	Especialización en Bio-Nanotecnología	1.0	1.5
+Universidad Nacional de Hurlingham	Especialización en Problemas Filosóficos Contemporáneos	1.0	1.5
+Universidad Nacional de Hurlingham	Especialización en Estadística Aplicada en Salud y Educación	1.0	1.5
+Universidad Nacional de Hurlingham	Especialización en Inteligencia Artificial aplicada a la Biotecnología	1.0	1.5
+Universidad Nacional de La Pampa	Maestría en Derecho Civil	2.0	2.5
+Universidad Nacional de Mar del Plata	Abogacía	5.0	5.5
+Universidad Nacional de Mar del Plata	Profesorado en Ciencias de la Educación	5.0	4.5
+Universidad Nacional de Mar del Plata	Licenciatura en Ciencias de la Educación	5.0	4.5
+Universidad Nacional de Rosario	Licenciatura en Filosofía	5.0	4.5
+Universidad Nacional de Rosario	Tecnicatura Universitaria en Inteligencia Artificial	3.0	2.5
+Universidad Nacional de Rosario	Especialización en Ciencias Ambientales	1.0	1.5
+Universidad Nacional de Tres de Febrero	Profesorado en Letras	4.0	4.5
+Universidad Nacional de Tres de Febrero	Licenciatura en Gestión y Desarrollo de Personas en las Organizaciones	4.0	4.5
+Universidad Nacional de Tres de Febrero	Diplomatura en Enseñanza de Arte Escénico y Cultura Popular con Orientación en Danzas Folklóricas	1.0	1.5
+Universidad Nacional del Centro de la Provincia de Buenos Aires	Profesorado de Teatro	4.0	5.0
+Universidad Nacional del Centro de la Provincia de Buenos Aires	Profesorado en Antropología	4.0	4.5
+Universidad Nacional del Centro de la Provincia de Buenos Aires	Profesorado en Comunicación Social	4.0	4.5
+Universidad Nacional del Centro de la Provincia de Buenos Aires	Licenciatura en Geografía	4.0	5.0
+Universidad Nacional del Centro de la Provincia de Buenos Aires	Analista Universitario en Monitoreo del Ambiente	3.0	3.5
+Universidad Nacional del Centro de la Provincia de Buenos Aires	Maestría en Trabajo Social	2.0	2.5
+Universidad Nacional del Centro de la Provincia de Buenos Aires	Especialización en Protección de los Derechos de Niños, Niñas y Adolescentes	2.0	2.5
+Universidad Nacional del Litoral	Abogacía	6.0	5.0
+Universidad Nacional del Litoral	Tecnicatura en Administración y Gestión Pública	2.0	2.5
+Universidad Nacional del Litoral	Especialización en Derecho Sucesorio	1.0	1.5
+Universidad Nacional del Litoral	Maestría en Gestión Sostenible del Agua	2.0	2.5
+Universidad Nacional del Nordeste	Tecnicatura Universitaria en Apicultura	3.0	2.5
+Universidad Nacional del Nordeste	Tecnicatura Universitaria en Mecanización Agraria	3.0	2.5
+Universidad del Gran Rosario	Maestría en Kinesiología y Fisioterapia Neurológica	1.0	1.5
+Universidad del Gran Rosario	Maestría en Gestión de las Instituciones Educativas	1.0	1.5
+Universidad del Gran Rosario	Especialización en Kinesiología y Fisioterapia Neurológica	2.0	1.5
+Universidad del Gran Rosario	Maestría en Kinesiología y Fisioterapia Cardiorrespiratoria	1.0	1.5
+Universidad del Gran Rosario	Maestría en Reentrenamiento Deportivo y Prevención de Lesiones	1.0	1.5
+Universidad del Gran Rosario	Especialización en Psicopedagogía y Atención Temprana del Desarrollo Humano	1.0	1.5
+Universidad del Norte Santo Tomás de Aquino	Especialización en Tributación	1.0	1.5
+Universidad del Norte Santo Tomás de Aquino	Especialización en Dirección Estratégica de Recursos Humanos	1.0	1.5
+Universidad del Norte Santo Tomás de Aquino	Especialización en Marketing Estratégico y Negocios Digitales	1.0	1.5

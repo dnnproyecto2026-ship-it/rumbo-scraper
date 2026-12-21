@@ -23,10 +23,11 @@ fi
 
 salida="data/vigilancia/${elegido}_completo.json"
 inicio=$(date '+%F %H:%M')
+# (Written before the spider runs: one cut from outside was never written down, and was chosen again every time.)
+grep -v "^$elegido " "$ROTACION" > "$ROTACION.tmp"; echo "$elegido $(date +%s)" >> "$ROTACION.tmp"; mv "$ROTACION.tmp" "$ROTACION"
 timeout 3600 env PYTHONPATH=. .venv/bin/python -m "rumbo_scraper.spiders.$elegido" --output "$salida" \
   > "data/vigilancia/${elegido}.log" 2>&1
 codigo=$?
-grep -v "^$elegido " "$ROTACION" > "$ROTACION.tmp"; echo "$elegido $(date +%s)" >> "$ROTACION.tmp"; mv "$ROTACION.tmp" "$ROTACION"
 
 informe=$(PYTHONPATH=. .venv/bin/python - "data/${elegido}_completo.json" "$salida" "$codigo" <<'PY'
 import json, sys

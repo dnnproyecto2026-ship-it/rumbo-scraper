@@ -1,0 +1,476 @@
+[
+{
+"institucion": "Universidad Argentina de la Empresa",
+"carrera": "Licenciatura en Administración de Empresas",
+"modalidad": "presencial",
+"solo_si_trae": "siu",
+"fuente": "https://www.uade.edu.ar/facultad-de-ciencias-economicas/licenciatura-en-administracion-de-empresas/plan-de-estudios/",
+"leido": "2026-12-21",
+"materias": [
+[
+"Administración empresarial I",
+1
+],
+[
+"Marketing",
+1
+],
+[
+"Escritura y oralidad",
+1
+],
+[
+"Introducción al derecho",
+1
+],
+[
+"Matemática empresarial I",
+1
+],
+[
+"Administración empresarial II",
+1
+],
+[
+"Estadística empresarial I",
+1
+],
+[
+"Gestión de las personas en las organizaciones",
+1
+],
+[
+"Contabilidad I",
+1
+],
+[
+"Historia económica mundial",
+1
+],
+[
+"Microeconomía",
+2
+],
+[
+"Matemática empresarial II",
+2
+],
+[
+"Plataformas y negocios web",
+2
+],
+[
+"Derecho del trabajo individual",
+2
+],
+[
+"Desarrollo Internacional de Negocios",
+2
+],
+[
+"Obligaciones, contratos y sociedades",
+2
+],
+[
+"Macroeconomía",
+2
+],
+[
+"Estadística empresarial II",
+2
+],
+[
+"Diseño y auditoría de sistemas de información",
+2
+],
+[
+"Contabilidad Gerencial",
+2
+],
+[
+"Cálculo financiero",
+3
+],
+[
+"Sistemas de costos",
+3
+],
+[
+"Programación operativa",
+3
+],
+[
+"Optativa (2 materias)",
+3
+],
+[
+"Impuestos",
+3
+],
+[
+"Gerencia de operaciones",
+3
+],
+[
+"Liderazgo y negociación",
+3
+],
+[
+"Finanzas corporativas I",
+3
+],
+[
+"Optativa (1 materia)",
+3
+],
+[
+"Dirección estratégica",
+4
+],
+[
+"Control de gestión",
+4
+],
+[
+"Nuevas tendencias en administración",
+4
+],
+[
+"Consultoría",
+4
+],
+[
+"Optativa (1 materia)",
+4
+],
+[
+"Análisis estratégico de datos",
+4
+],
+[
+"Desarrollo empresarial",
+4
+],
+[
+"Simulaciones y toma de decisiones en negocios",
+4
+],
+[
+"Trabajo integrador final en administración",
+4
+],
+[
+"Examen de inglés",
+4
+]
+]
+},
+{
+"institucion": "Universidad Argentina de la Empresa",
+"carrera": "Licenciatura en Administración de Empresas",
+"modalidad": "a distancia",
+"solo_si_trae": "siu",
+"fuente": "https://www.uade.edu.ar/facultad-de-ciencias-economicas/licenciatura-en-administracion-de-empresas-online/plan-de-estudios/",
+"leido": "2026-12-21",
+"materias": [
+[
+"Administración empresarial I",
+1
+],
+[
+"Marketing",
+1
+],
+[
+"Introducción al derecho",
+1
+],
+[
+"Matemática empresarial I",
+1
+],
+[
+"Administración empresarial II",
+1
+],
+[
+"Estadística empresarial I",
+1
+],
+[
+"Gestión de las personas en las organizaciones",
+1
+],
+[
+"Contabilidad I",
+1
+],
+[
+"Historia económica mundial",
+1
+],
+[
+"Microeconomía",
+2
+],
+[
+"Matemática empresarial II",
+2
+],
+[
+"Plataformas y negocios web",
+2
+],
+[
+"Derecho del trabajo individual",
+2
+],
+[
+"Desarrollo Internacional de Negocios",
+2
+],
+[
+"Obligaciones, contratos y sociedades",
+2
+],
+[
+"Macroeconomía",
+2
+],
+[
+"Estadística empresarial II",
+2
+],
+[
+"Diseño y auditoría de sistemas de información",
+2
+],
+[
+"Contabilidad Gerencial",
+2
+],
+[
+"Cálculo financiero",
+3
+],
+[
+"Sistemas de costos",
+3
+],
+[
+"Programación operativa",
+3
+],
+[
+"Impuestos",
+3
+],
+[
+"Gerencia de operaciones",
+3
+],
+[
+"Liderazgo y negociación",
+3
+],
+[
+"Finanzas corporativas I",
+3
+],
+[
+"Dirección estratégica",
+4
+],
+[
+"Control de gestión",
+4
+],
+[
+"Nuevas tendencias en administración",
+4
+],
+[
+"Consultoría",
+4
+],
+[
+"Análisis estratégico de datos",
+4
+],
+[
+"Desarrollo empresarial",
+4
+],
+[
+"Simulaciones y toma de decisiones en negocios",
+4
+],
+[
+"Trabajo integrador final en administración",
+4
+],
+[
+"Examen de inglés",
+4
+]
+]
+},
+{
+"institucion": "Universidad Argentina de la Empresa",
+"carrera": "Licenciatura en Turismo y Hotelería",
+"modalidad": null,
+"solo_si_trae": "siu",
+"fuente": "https://www.uade.edu.ar/facultad-de-entretenimiento-hospitalidad-y-medios/licenciatura-en-turismo-y-hoteleria/plan-de-estudios/",
+"leido": "2026-12-21",
+"materias": [
+[
+"Fundamentos del sistema turístico",
+1
+],
+[
+"Historia del arte universal",
+1
+],
+[
+"Introducción a la empresa de la hospitalidad",
+1
+],
+[
+"Taller de viajes I",
+1
+],
+[
+"Departamento de front office y housekeeping",
+1
+],
+[
+"Portugués I",
+1
+],
+[
+"Historia de argentina y américa latina",
+1
+],
+[
+"Redacción y oratoria",
+1
+],
+[
+"Espacios geográficos de américa y argentina",
+1
+],
+[
+"Gestión contable de la empresa de la hospitalidad",
+1
+],
+[
+"Inglés I",
+2
+],
+[
+"Agencia de viajes y turismo receptivo",
+2
+],
+[
+"Portugués II",
+2
+],
+[
+"Departamento de alimentos y bebidas",
+2
+],
+[
+"Taller de viajes II",
+2
+],
+[
+"Introducción a la estadística aplicada a la hospitalidad",
+2
+],
+[
+"Espacios geográficos de europa y áfrica",
+2
+],
+[
+"Costos y fundamentos impositivos turísticos y hoteleros",
+2
+],
+[
+"Marketing de servicios de hospitalidad",
+2
+],
+[
+"Sistemas informáticos aplicados al turismo y la hotelería",
+2
+],
+[
+"Gestión de recursos humanos de la hospitalidad",
+3
+],
+[
+"Política y planificación turística",
+3
+],
+[
+"Técnicas de investigación aplicadas al turismo y la hotelería",
+3
+],
+[
+"Taller de viajes III",
+3
+],
+[
+"Departamento de administración",
+3
+],
+[
+"Inglés II",
+3
+],
+[
+"Tópicos de avanzada en el turismo y la hotelería",
+3
+],
+[
+"Formulación y evaluación de proyectos turísticos y hoteleros",
+3
+],
+[
+"Turismo sostenible",
+3
+],
+[
+"Espacios geográficos de asia y oceanía",
+3
+],
+[
+"Micro y macroeconomía del turismo y la hotelería",
+4
+],
+[
+"Normas de calidad en turismo y hotelería",
+4
+],
+[
+"Liderazgo y negociación",
+4
+],
+[
+"Optativa (2 materias)",
+4
+],
+[
+"Trabajo integrador final",
+4
+],
+[
+"Patrimonio y desarrollo turístico",
+4
+],
+[
+"Derecho turístico y hotelero",
+4
+]
+]
+}
+]
