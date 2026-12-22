@@ -713,7 +713,11 @@
  },
  "unicen": {
   "doctorado en arqueologia": "https://www.unicen.edu.ar/carreras-posgrado/doctorado-en-arqueologia/",
-  "doctorado en educacion": "https://www.unicen.edu.ar/carreras-posgrado/doctorado-en-educacion/"
+  "doctorado en educacion": "https://www.unicen.edu.ar/carreras-posgrado/doctorado-en-educacion/",
+  "licenciatura en geografia": "https://www.unicen.edu.ar/carreras-grado/licenciatura-en-geografia-presencial/",
+  "profesorado de teatro": "https://www.unicen.edu.ar/content/profesorado-de-teatro",
+  "ingenieria en sistemas": "https://unicen.edu.ar/carreras-grado/ingenieria-de-sistemas/",
+  "tecnicatura universitaria en tecnologia de los alimentos": "https://unicen.edu.ar/carreras-grado/tecnicatura-universitaria-en-tecnologia-de-los-alimentos/"
  },
  "unju": {
   "doctorado en ciencias economicas": "https://www.fce.unju.edu.ar/doctoradoeconomia",
@@ -969,6 +973,7 @@
   "maestria en historia": "https://www.utdt.edu/ver_contenido.php?id_contenido=14561&id_item_menu=25326"
  },
  "uade": {
-  "licenciatura en administracion de empresas a distancia": "https://www.uade.edu.ar/facultad-de-ciencias-economicas/licenciatura-en-administracion-de-empresas-online/plan-de-estudios/"
+  "licenciatura en administracion de empresas a distancia": "https://www.uade.edu.ar/facultad-de-ciencias-economicas/licenciatura-en-administracion-de-empresas-online/plan-de-estudios/",
+  "licenciatura en relaciones publicas y comunicacion institucional": "https://www.uade.edu.ar/facultad-de-ciencias-juridicas-y-de-la-comunicacion/licenciatura-en-relaciones-publicas-y-comunicacion-institucional/plan-de-estudios/"
  }
 }

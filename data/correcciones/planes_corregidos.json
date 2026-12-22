@@ -472,5 +472,710 @@
 4
 ]
 ]
+},
+{
+"institucion": "Universidad Argentina de la Empresa",
+"carrera": "Licenciatura en Relaciones Públicas y Comunicación Institucional",
+"modalidad": null,
+"fuente": "https://www.uade.edu.ar/facultad-de-ciencias-juridicas-y-de-la-comunicacion/licenciatura-en-relaciones-publicas-y-comunicacion-institucional/plan-de-estudios/",
+"leido": "2026-12-21",
+"materias": [
+[
+"Gestión de empresas",
+1
+],
+[
+"Elementos de psicología",
+1
+],
+[
+"Lenguaje, lógica y argumentación",
+1
+],
+[
+"Expresión oral y escrita",
+1
+],
+[
+"Introducción a las relaciones públicas",
+1
+],
+[
+"Sociología de la organización",
+1
+],
+[
+"Inglés I",
+1
+],
+[
+"Convergencia multimedial",
+1
+],
+[
+"Herramientas de comunicación institucional",
+1
+],
+[
+"Teoría de las relaciones públicas",
+1
+],
+[
+"Métricas y plataformas digitales",
+2
+],
+[
+"Organización de eventos, protocolo y ceremonial",
+2
+],
+[
+"Teoría de la comunicación",
+2
+],
+[
+"Taller de oratoria",
+2
+],
+[
+"Comunicación institucional I (públicos internos)",
+2
+],
+[
+"Gestión integral de eventos corporativos",
+2
+],
+[
+"Comunicación en redes sociales",
+2
+],
+[
+"Inglés II",
+2
+],
+[
+"Comunicación institucional II (públicos externos)",
+2
+],
+[
+"Optativa (1 materia)",
+2
+],
+[
+"Medios y opinión pública",
+3
+],
+[
+"Comunicaciones integradas",
+3
+],
+[
+"Metodología de la investigación en comunicación",
+3
+],
+[
+"Historia mundial del siglo XX",
+3
+],
+[
+"Marco legal de comunicación",
+3
+],
+[
+"Semiótica",
+3
+],
+[
+"Taller de imagen institucional",
+3
+],
+[
+"Comunicación en crisis",
+3
+],
+[
+"Política contemporánea",
+3
+],
+[
+"Comunicación política y asuntos públicos",
+4
+],
+[
+"Finanzas y presupuesto",
+4
+],
+[
+"Dirección estratégica de las relaciones públicas",
+4
+],
+[
+"Desarrollo de emprendimientos en comunicación",
+4
+],
+[
+"Negociación y liderazgo",
+4
+],
+[
+"Ética de las relaciones públicas",
+4
+],
+[
+"Sostenibilidad, cultura y diversidad en relaciones públicas",
+4
+],
+[
+"Trabajo integrador final",
+4
+]
+]
+},
+{
+"institucion": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+"carrera": "Licenciatura en Geografía",
+"modalidad": null,
+"fuente": "https://www.unicen.edu.ar/carreras-grado/licenciatura-en-geografia-presencial/",
+"leido": "2026-12-21",
+"materias": [
+[
+"Introducción a la Geografía",
+1
+],
+[
+"Introducción a la Sociología",
+1
+],
+[
+"Cartografía y Teledetección",
+1
+],
+[
+"Informática aplicada",
+1
+],
+[
+"Introducción a la Filosofía",
+1
+],
+[
+"Estadística Aplicada",
+1
+],
+[
+"Técnicas en Geografía I",
+1
+],
+[
+"Introducción a la Economía",
+1
+],
+[
+"Geografía Social",
+2
+],
+[
+"Climatología",
+2
+],
+[
+"Geografía física",
+2
+],
+[
+"Técnicas de Representación Cartográficas",
+2
+],
+[
+"Geografía Física Argentina",
+2
+],
+[
+"Biogeografía y Ecología",
+2
+],
+[
+"Sistemas de Información Geográfica",
+2
+],
+[
+"Geografía Económica",
+2
+],
+[
+"Geografía de América Latina",
+3
+],
+[
+"Geografía Urbana",
+3
+],
+[
+"Geografía Mundial",
+3
+],
+[
+"Geografía Rural",
+3
+],
+[
+"Geografía Política",
+3
+],
+[
+"Teoría y Metodología de la Geografía",
+3
+],
+[
+"Geografía Socioeconómica Argentina",
+4
+],
+[
+"Historia Social Argentina (optativa de Historia Social General)",
+4
+],
+[
+"Seminario de Geografía I",
+4
+],
+[
+"Seminario de Geografía II",
+4
+],
+[
+"Geografía Regional Argentina",
+4
+],
+[
+"Estado y ciudadanía",
+4
+],
+[
+"Técnicas en Geografía II",
+4
+],
+[
+"Taller de diseño de Investigación Geográfica",
+5
+],
+[
+"Geografía de la ordenación",
+5
+],
+[
+"Tesis",
+5
+]
+]
+},
+{
+"institucion": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+"carrera": "Profesorado de Teatro",
+"modalidad": null,
+"fuente": "https://www.unicen.edu.ar/content/profesorado-de-teatro",
+"leido": "2026-12-21",
+"materias": [
+[
+"Interpretación I",
+1
+],
+[
+"Expresión Corporal I",
+1
+],
+[
+"Educación de la Voz I",
+1
+],
+[
+"Anatomía Funcional (Cuatr.)",
+1
+],
+[
+"Rítmica",
+1
+],
+[
+"Introducción a la Educación (Cuatr.)",
+1
+],
+[
+"Historia de las Estructuras Teatrales I",
+1
+],
+[
+"Psicología Evolutiva y de la Creatividad",
+1
+],
+[
+"Interpretación II",
+2
+],
+[
+"Expresión Corporal II",
+2
+],
+[
+"Educación de la Voz II",
+2
+],
+[
+"Didáctica General y Especial del Juego Dramático (Estar cursando Psicología del Aprendizaje y Procesos del Juego y la Creación Dramática).",
+2
+],
+[
+"Dinámica de Grupos",
+2
+],
+[
+"Historia de las Estructuras Teatrales II",
+2
+],
+[
+"Psicología del Aprendizaje (Cuatr.)",
+2
+],
+[
+"Procesos del Juego y la Creación Dramática (Cuatr.)",
+2
+],
+[
+"Interpretación III",
+3
+],
+[
+"Expresión Corporal III",
+3
+],
+[
+"Educación de la Voz III",
+3
+],
+[
+"Historia de la Cultura",
+3
+],
+[
+"Iniciación a la Danza",
+3
+],
+[
+"Práctica Integrada de Teatro I",
+3
+],
+[
+"Práctica de la Enseñanza",
+3
+],
+[
+"Dirección Teatral",
+4
+],
+[
+"Escenografía",
+4
+],
+[
+"Música y Coreografía",
+4
+],
+[
+"Semiótica I",
+4
+],
+[
+"Historia del Arte",
+4
+],
+[
+"Práctica Integrada de Teatro II",
+4
+],
+[
+"Metodología de la Investigación (Cuatr.)",
+4
+],
+[
+"Práctica Integrada de Teatro III",
+5
+],
+[
+"Semiótica II",
+5
+],
+[
+"Dramaturgia",
+5
+],
+[
+"Didáctica Esp. Pca. de la Enseñanza de la Actuación",
+5
+],
+[
+"Planeamiento y Org.de la Enseñanza Superior",
+5
+]
+]
+},
+{
+"institucion": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+"carrera": "Ingeniería en Sistemas",
+"modalidad": null,
+"fuente": "https://unicen.edu.ar/carreras-grado/ingenieria-de-sistemas/",
+"leido": "2026-12-21",
+"materias": [
+[
+"Introducción a la Programación I",
+1
+],
+[
+"Análisis Matemático I",
+1
+],
+[
+"Algebra I",
+1
+],
+[
+"Química",
+1
+],
+[
+"Ciencias de la Computación I",
+1
+],
+[
+"Introducción a la Programación II",
+1
+],
+[
+"Algebra Lineal",
+1
+],
+[
+"Física General",
+1
+],
+[
+"Matemática Discreta",
+1
+],
+[
+"Ciencias de la Computación II",
+2
+],
+[
+"Análisis y Diseño de Algoritmos I",
+2
+],
+[
+"Introducción a la Arquitectura de Sistemas",
+2
+],
+[
+"Análisis Matemático II",
+2
+],
+[
+"Electricidad y Magnetismo",
+2
+],
+[
+"Análisis y Diseño de Algoritmos II",
+2
+],
+[
+"Comunicación de Datos I",
+2
+],
+[
+"Probabilidades y Estadística",
+2
+],
+[
+"Electrónica Digital",
+2
+],
+[
+"Inglés",
+2
+],
+[
+"Programación Orientada a Objetos",
+3
+],
+[
+"Estructuras de Almacenamiento de Datos",
+3
+],
+[
+"Metodologías de Desarrollo de Software I",
+3
+],
+[
+"Arquitectura de Computadoras I",
+3
+],
+[
+"Programación Exploratoria",
+3
+],
+[
+"Base de Datos I",
+3
+],
+[
+"Lenguajes de Programación I",
+3
+],
+[
+"Sistemas Operativos I",
+3
+],
+[
+"Investigación Operativa I",
+3
+],
+[
+"Arquitectura de Computadoras y Técnicas Digitales",
+4
+],
+[
+"Teoría de la Información",
+4
+],
+[
+"Comunicación de Datos II",
+4
+],
+[
+"Introducción al Cálculo Diferencial e Integral",
+4
+],
+[
+"Ciclo de Especialización",
+4
+],
+[
+"Diseño de Sistemas de Software",
+4
+],
+[
+"Diseño de Compiladores I",
+4
+],
+[
+"Ingeniería de Software",
+5
+],
+[
+"Prácticas Profesionales supervisadas",
+5
+],
+[
+"Proyecto Final",
+5
+]
+]
+},
+{
+"institucion": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+"carrera": "Tecnicatura Universitaria en Tecnología de los Alimentos",
+"modalidad": null,
+"fuente": "https://unicen.edu.ar/carreras-grado/tecnicatura-universitaria-en-tecnologia-de-los-alimentos/",
+"leido": "2026-12-21",
+"materias": [
+[
+"Matemática Aplicada",
+1
+],
+[
+"Química General e Inorgánica",
+1
+],
+[
+"Introducción a la Biología",
+1
+],
+[
+"Química Orgánica y Biológica",
+1
+],
+[
+"Principios de Estadística",
+1
+],
+[
+"Física",
+1
+],
+[
+"Materia Prima Agroindustrial",
+1
+],
+[
+"Introducción a la Ciencia y Tecnología de los Alimentos",
+1
+],
+[
+"Bioquímica de los Alimentos",
+2
+],
+[
+"Microbiología General",
+2
+],
+[
+"Análisis Instrumental",
+2
+],
+[
+"Operaciones Básicas en la Industria Alimentaria",
+2
+],
+[
+"Microbiología de los Alimentos",
+2
+],
+[
+"Procesamiento de los Alimentos",
+2
+],
+[
+"Nutrición",
+2
+],
+[
+"Organización y Gestión de Empresas",
+2
+],
+[
+"Tecnología de los Productos de Origen Animal",
+3
+],
+[
+"Tecnología de los Productos de Origen Vegetal",
+3
+],
+[
+"Análisis y Control de los Alimentos",
+3
+],
+[
+"Control y Gestión de la Calidad",
+3
+],
+[
+"Metodología de la Investigación",
+3
+],
+[
+"Principios de Economía",
+3
+],
+[
+"Tecnológicas Específicas I",
+3
+]
+]
 }
 ]

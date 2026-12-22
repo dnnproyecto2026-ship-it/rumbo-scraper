@@ -8,7 +8,7 @@ kept in ``data/correcciones/`` (each one read in the career's official page, or 
 - ``duraciones_corregidas.tsv``: institution, career, years as they come, right years ("-": each offer keeps its own).
 - ``enlaces_descartados.tsv``: institution, page. The offer goes only if its career has another page.
 - ``planes_corregidos.json``: the plan a career's own page prints, used while the catalogue still brings the wrong one
-  (told by a word of its subjects, ``solo_si_trae``).
+  (told by a word of its subjects, ``solo_si_trae``), or always, when it has none: a plan read short or not at all.
 - ``nombres_completos.tsv``: institution, name as it comes, right name. Applied last: the verdicts go by the catalogue's.
 
     python -m rumbo_scraper.database.correcciones_catalogo ENTRADA SALIDA
@@ -89,9 +89,13 @@ def reemplazar_planes(datos: dict[str, Any], planes: list[dict[str, Any]]) -> in
             por_carrera.setdefault(plan["carrera"], []).append(plan)
     for carrera, suyos in por_carrera.items():
         viejas = [m for m in datos["materias"] if m["carrera_o_programa"] == carrera]
-        if not any(suyos[0]["solo_si_trae"] in m["nombre_materia"].lower().split() for m in viejas):
+        senal = suyos[0].get("solo_si_trae")
+        if senal and not any(senal in m["nombre_materia"].lower().split() for m in viejas):
             continue
-        ficha = next(c for c in datos["carreras"] if c["nombre_carrera"] == carrera)
+        ficha = next((c for c in datos["carreras"] if c["nombre_carrera"] == carrera), None)
+        if ficha is None:
+            continue
+        molde = viejas[0] if viejas else {"carrera_o_programa": carrera}
         datos["materias"] = [m for m in datos["materias"] if m["carrera_o_programa"] != carrera]
         for plan in suyos:
             nombre, modalidad = carrera, plan["modalidad"]
@@ -103,7 +107,7 @@ def reemplazar_planes(datos: dict[str, Any], planes: list[dict[str, Any]]) -> in
                 for oferta in datos["ofertas"]:
                     if oferta["carrera_nombre"] == carrera and (oferta.get("modalidad") or "") == modalidad:
                         oferta["carrera_nombre"] = nombre
-            datos["materias"] += [dict(viejas[0], nombre_materia=materia, carrera_o_programa=nombre, anio_cursada=anio,
+            datos["materias"] += [dict(molde, nombre_materia=materia, carrera_o_programa=nombre, anio_cursada=anio,
                                        descripcion_breve=None) for materia, anio in plan["materias"]]
         cambios += 1
     return cambios
