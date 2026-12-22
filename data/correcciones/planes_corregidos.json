@@ -1588,5 +1588,122 @@
 3
 ]
 ]
+},
+{
+"institucion": "Universidad Nacional del Comahue",
+"carrera": "Medicina",
+"modalidad": null,
+"fuente": "https://medicina.uncoma.edu.ar/wp-content/uploads/2021/10/Asignaturas-Carrera-de-Medicina.pdf",
+"leido": "2026-12-22",
+"materias": [
+[
+"Introducción a la Química de las Sistemas Biológicos",
+1
+],
+[
+"Introducción a la Biofísica",
+1
+],
+[
+"Introducción a la Biología Humana",
+1
+],
+[
+"Medicina y Sociedad",
+1
+],
+[
+"Introducción a los Estudios de la Medicina",
+1
+],
+[
+"Anatomía e Imágenes Normales",
+2
+],
+[
+"Histología, Embriología, Biología Molecular y Genética",
+2
+],
+[
+"Bioquímica",
+2
+],
+[
+"Atención Primaria para la Salud I",
+2
+],
+[
+"Fisiología Humana",
+2
+],
+[
+"Taller A: Integración de Función y Estructura Normal",
+2
+],
+[
+"Patología",
+3
+],
+[
+"Relación Médico-paciente",
+3
+],
+[
+"Microbiología y Parasitología",
+3
+],
+[
+"Bioética",
+3
+],
+[
+"Atención Primaria para la Salud II",
+3
+],
+[
+"Taller B: Fisiopatología",
+3
+],
+[
+"Inglés",
+3
+],
+[
+"Medicina I",
+4
+],
+[
+"Farmacología",
+4
+],
+[
+"Taller C: Integración de Estructura y Función Patológica",
+4
+],
+[
+"Medicina y Cirugía",
+5
+],
+[
+"Psiquiatría",
+5
+],
+[
+"Medicina Legal",
+5
+],
+[
+"Ginecología y Obstetricia",
+6
+],
+[
+"Medicina Infantil",
+6
+],
+[
+"Práctica Final Obligatoria (rotaciones Obligatorias y Optativas)",
+7
+]
+]
 }
 ]
