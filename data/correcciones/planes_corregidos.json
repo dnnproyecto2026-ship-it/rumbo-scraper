@@ -1177,5 +1177,198 @@
 3
 ]
 ]
+},
+{
+"institucion": "Universidad Nacional de General Sarmiento",
+"carrera": "Ingeniería Electromecánica",
+"modalidad": null,
+"fuente": "https://www.ungs.edu.ar/carrera/ingenieria-electromecanica-orientacion-automatizacion/plan-de-estudios-ingenieria-electromecanica-2019",
+"leido": "2026-12-22",
+"materias": [
+[
+"Taller Inicial Común: Taller de Lectura y Escritura",
+1
+],
+[
+"Taller Inicial obligatorio del área Matemática",
+1
+],
+[
+"Taller Inicial Orientado: Ciencias Exactas",
+1
+],
+[
+"Taller de Tecnología",
+1
+],
+[
+"Taller de Introducción a la Ingeniería",
+1
+],
+[
+"Problemas socioeconómicos contemporáneos",
+1
+],
+[
+"Elementos de cálculo",
+1
+],
+[
+"Taller de lectura y escritura en las disciplinas",
+1
+],
+[
+"Medios de Representación",
+1
+],
+[
+"Fundamentos de programación",
+1
+],
+[
+"Química general",
+2
+],
+[
+"Elementos de álgebra lineal",
+2
+],
+[
+"Física Inicial",
+2
+],
+[
+"Diseño Asistido",
+2
+],
+[
+"Cálculo en varias variables",
+2
+],
+[
+"Física I",
+2
+],
+[
+"Estadística Aplicada",
+2
+],
+[
+"Higiene, Seguridad y Protección Ambiental",
+2
+],
+[
+"Ecuaciones Diferenciales",
+3
+],
+[
+"Estática y Resistencia de Materiales",
+3
+],
+[
+"Física II",
+3
+],
+[
+"Termodinámica Técnica",
+3
+],
+[
+"Electrotecnia Aplicada",
+3
+],
+[
+"Mecánica Racional",
+3
+],
+[
+"Métodos Numéricos",
+3
+],
+[
+"Electrónica I",
+3
+],
+[
+"Mecanismos y Elementos de Máquina",
+3
+],
+[
+"Mecánica de los Fluidos",
+4
+],
+[
+"Ciencia de los Materiales",
+4
+],
+[
+"Sistemas de Control Automático",
+4
+],
+[
+"Automatización Básica",
+4
+],
+[
+"Mediciones Eléctricas y Electrónicas",
+4
+],
+[
+"Elementos de Economía",
+4
+],
+[
+"Organización Industrial",
+4
+],
+[
+"Ética, Derecho y Legislación Profesional",
+4
+],
+[
+"Máquinas Eléctricas",
+4
+],
+[
+"Máquinas Hidráulicas",
+4
+],
+[
+"Máquinas Térmicas",
+4
+],
+[
+"Tecnología Mecánica",
+4
+],
+[
+"Instalaciones Electromecánicas I",
+5
+],
+[
+"Proyecto Final de Ingeniería Electromecánica",
+5
+],
+[
+"Electrónica Industrial",
+5
+],
+[
+"Laboratorio Interdisciplinario de Capacidades Emprendedoras",
+5
+],
+[
+"Automatización Avanzada",
+5
+],
+[
+"Instalaciones Electromecánicas II",
+5
+],
+[
+"Sistemas de Generación, Transmisión y Distribución de la Energía Eléctrica",
+5
+]
+]
 }
 ]
