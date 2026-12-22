@@ -2317,5 +2317,693 @@
 5
 ]
 ]
+},
+{
+"institucion": "Universidad Nacional de Rosario",
+"carrera": "Abogacía",
+"modalidad": null,
+"fuente": "https://www.fder.unr.edu.ar/wp-content/uploads/2019/02/RCS-841-18.pdf",
+"leido": "2026-12-22",
+"materias": [
+[
+"Introducción a la Filosofía y a las Ciencias Sociales",
+1
+],
+[
+"Historia Constitucional Argentina",
+1
+],
+[
+"Introducción al Derecho",
+1
+],
+[
+"Derecho Constitucional",
+1
+],
+[
+"Derecho Privado Parte General",
+1
+],
+[
+"Taller de acceso a la información jurídica",
+1
+],
+[
+"Derecho de las Obligaciones",
+2
+],
+[
+"Historia del Derecho",
+2
+],
+[
+"Economía Política",
+2
+],
+[
+"Derechos Humanos",
+2
+],
+[
+"Derechos Reales",
+2
+],
+[
+"Derecho de Daños",
+2
+],
+[
+"Finanzas y Derecho Financiero",
+2
+],
+[
+"Derecho Penal I",
+3
+],
+[
+"Derecho de los Contratos",
+3
+],
+[
+"Derecho Político",
+3
+],
+[
+"Derecho Tributario",
+3
+],
+[
+"Derecho Procesal I",
+3
+],
+[
+"Derecho de la Empresa y del Mercado",
+3
+],
+[
+"Práctica Profesional I",
+3
+],
+[
+"Derecho Agrario",
+3
+],
+[
+"Derecho de las Personas Jurídicas",
+4
+],
+[
+"Derecho Procesal II",
+4
+],
+[
+"Sociología General y del Derecho",
+4
+],
+[
+"Derecho Penal II",
+4
+],
+[
+"Derecho de las Familias",
+4
+],
+[
+"Derecho del Trabajo y de la Seguridad Social",
+4
+],
+[
+"Derecho Ambiental",
+4
+],
+[
+"Derecho del Consumidor",
+4
+],
+[
+"Administración Pública y Derecho Administrativo I",
+5
+],
+[
+"Derecho Procesal III",
+5
+],
+[
+"Políticas Democráticas de Seguridad Ciudadana",
+5
+],
+[
+"Títulos Valores",
+5
+],
+[
+"Práctica Profesional II",
+5
+],
+[
+"Derecho de la Insolvencia",
+5
+],
+[
+"Derecho Administrativo II",
+5
+],
+[
+"Derecho Internacional Público",
+5
+],
+[
+"Derecho del Transporte y de la Navegación",
+5
+],
+[
+"Derecho Internacional Privado",
+6
+],
+[
+"Filosofía del Derecho",
+6
+],
+[
+"Derecho de la Integración",
+6
+],
+[
+"Derecho de las Sucesiones",
+6
+],
+[
+"Práctica Profesional III",
+6
+],
+[
+"Ciclo de Formación Especial",
+6
+]
+]
+},
+{
+"institucion": "Universidad Nacional del Litoral",
+"carrera": "Abogacía",
+"modalidad": null,
+"fuente": "https://www.fcjs.unl.edu.ar/estudiantes/wp-content/uploads/sites/4/2019/02/FCJS-Plan-de-Estudios-2018.pdf",
+"leido": "2026-12-22",
+"materias": [
+[
+"Teoría del Derecho",
+1
+],
+[
+"Historia Institucional Argentina",
+1
+],
+[
+"Derecho Constitucional I. Teoría e historia de las Constituciones. Sistemas jurídicos constitucionales comparados",
+1
+],
+[
+"Ciencia Política",
+1
+],
+[
+"Problemática del Conocimiento",
+1
+],
+[
+"Economía Política",
+1
+],
+[
+"Fundamentos de Derecho Privado",
+2
+],
+[
+"Sociología y Derecho",
+2
+],
+[
+"Teoría del Derecho Procesal",
+2
+],
+[
+"Derecho Constitucional II. Dogmática del Derecho Constitucional",
+2
+],
+[
+"Derecho Penal. Parte General",
+3
+],
+[
+"Derecho de Obligaciones",
+3
+],
+[
+"Derecho Constitucional III. Derechos Fundamentales y Derechos Humanos",
+3
+],
+[
+"Derecho de los Contratos",
+3
+],
+[
+"Derecho Administrativo",
+3
+],
+[
+"Derecho Agrario y de los Recursos Naturales",
+3
+],
+[
+"Derecho Internacional Público",
+3
+],
+[
+"Derecho de Familia",
+4
+],
+[
+"Derecho Procesal Constitucional, Civil y Comercial",
+4
+],
+[
+"Derecho Penal. Parte Especial",
+4
+],
+[
+"Derecho Comercial y Empresarial",
+4
+],
+[
+"Personas Jurídicas Privadas",
+4
+],
+[
+"Derechos Reales",
+4
+],
+[
+"Finanzas Públicas y Derecho Tributario",
+4
+],
+[
+"Derecho Ambiental",
+4
+],
+[
+"Derecho de la Insolvencia y de los Títulos Valores",
+5
+],
+[
+"Derecho Sucesorio",
+5
+],
+[
+"Derecho del Consumidor",
+5
+],
+[
+"Derecho del Trabajo",
+5
+],
+[
+"Derecho Procesal Penal",
+5
+],
+[
+"Filosofía del Derecho",
+5
+],
+[
+"Derecho de la Seguridad Social",
+5
+],
+[
+"Derecho Internacional Privado",
+5
+],
+[
+"Práctica Profesional",
+5
+]
+]
+},
+{
+"institucion": "Pontificia Universidad Católica Argentina Santa María de los Buenos Aires",
+"carrera": "Licenciatura en Psicopedagogía",
+"modalidad": null,
+"fuente": "https://uca.edu.ar/es/facultades/facultad-de-derecho-y-ciencias-sociales-del-rosario/carrera-de-grado/psicopedagogia",
+"leido": "2026-12-22",
+"materias": [
+[
+"Introducción a la Psicopedagogía",
+1
+],
+[
+"Pedagogía",
+1
+],
+[
+"Introducción a la Psicología General y de la Personalidad",
+1
+],
+[
+"Psicología de la Educación",
+1
+],
+[
+"Neurociencias I",
+1
+],
+[
+"Introducción a la Filosofía",
+1
+],
+[
+"Fundamentos y Principios de la Evaluación Psicopedagógica",
+1
+],
+[
+"Didáctica General",
+1
+],
+[
+"Contextos Socioculturales y Aprendizaje",
+1
+],
+[
+"Psicología del Desarrollo de la Niñez",
+1
+],
+[
+"Procesos Básicos y Superiores",
+1
+],
+[
+"Seminario de Profundización Filosófica",
+1
+],
+[
+"Técnicas de Evaluación Diagnóstica en Niñez",
+2
+],
+[
+"Psicología Profunda",
+2
+],
+[
+"Didáctica y Currículo I",
+2
+],
+[
+"Psicología del Aprendizaje",
+2
+],
+[
+"Psicopedagogía y Diversidad",
+2
+],
+[
+"Introducción a la Teología",
+2
+],
+[
+"Técnicas de Evaluación Diagnóstica en Adolescencia y Juventud",
+2
+],
+[
+"Epistemología y Metodologías de la Investigación",
+2
+],
+[
+"Psicología del Desarrollo de la Adolescencia y Juventud",
+2
+],
+[
+"Psicología del Lenguaje",
+2
+],
+[
+"Intervenciones Psicopedagógicas en Instituciones Educativas y Organizaciones",
+2
+],
+[
+"Seminario de Profundización Teológica",
+2
+],
+[
+"Prácticas Profesionales I",
+2
+],
+[
+"Psicopatología I",
+3
+],
+[
+"Didáctica y Currículo II",
+3
+],
+[
+"Intervenciones Psicopedagógicas Preventivas en Educación, Trabajo y Salud",
+3
+],
+[
+"Clínica Psicopedagógica, Orientación y Tratamiento en Niñez",
+3
+],
+[
+"Psicopedagogía Laboral",
+3
+],
+[
+"Nociones de Ética Filosófica y Deontología Profesional",
+3
+],
+[
+"Psicopatología II",
+3
+],
+[
+"Neuropsicología y Discapacidad",
+3
+],
+[
+"Técnicas de Evaluación Diagnóstica en Adultez y Vejez",
+3
+],
+[
+"Psicopedagogía Socio-Comunitaria",
+3
+],
+[
+"Métodos y Diseños de Investigación en Psicopedagogía",
+3
+],
+[
+"Nociones de Ética Teológica y Pensamiento Social Cristiano",
+3
+],
+[
+"Prácticas Profesionales II",
+3
+],
+[
+"Clínica Psicopedagógica, Orientación y Tratamiento en Adolescencia y Juventud",
+4
+],
+[
+"Ejercicio Profesional de la Psicopedagogía",
+4
+],
+[
+"Psicopedagogía y Nuevas Tecnologías",
+4
+],
+[
+"Taller de Trabajo Final I",
+4
+],
+[
+"Aprendizaje y Evaluación Neurocognitiva",
+4
+],
+[
+"Seminario de Integración del Saber",
+4
+],
+[
+"Prácticas Profesionales III",
+4
+],
+[
+"Clínica Psicopedagógica, Orientación y Tratamiento en Adultez y Vejez",
+4
+],
+[
+"Orientación Vocacional, Profesional y Ocupacional",
+4
+],
+[
+"Intervenciones Psicopedagógicas y Rehabilitación Cognitiva",
+4
+],
+[
+"Taller de Trabajo Final II",
+4
+],
+[
+"Psicopedagogía Forense",
+4
+],
+[
+"Seminario de Compromiso Social",
+4
+],
+[
+"Residencia Psicopedagógica",
+4
+]
+]
+},
+{
+"institucion": "Universidad Nacional de Mar del Plata",
+"carrera": "Medicina",
+"modalidad": null,
+"fuente": "https://medicina.mdp.edu.ar/images/Academica/correlatividades1340.pdf",
+"leido": "2026-12-22",
+"materias": [
+[
+"Concepción y formación del ser humano I",
+1
+],
+[
+"Articulación Básico Clínico Comunitaria I",
+1
+],
+[
+"Hábitat, Ecología y Salud",
+1
+],
+[
+"Psicología Comunitaria, Social e Institucional",
+1
+],
+[
+"Promoción de Salud Crítica y Educación para la salud",
+1
+],
+[
+"Concepción y formación del ser humano II",
+1
+],
+[
+"Articulación Básico Clínico Comunitaria II",
+1
+],
+[
+"Nacimiento, Crecimiento y Desarrollo",
+2
+],
+[
+"Articulación Básico Clínico Comunitaria III",
+2
+],
+[
+"Agentes, Mecanismos de Defensa y Nutrición",
+2
+],
+[
+"Prevención e investigación-acción en Salud",
+2
+],
+[
+"Interculturalidad y Salud",
+2
+],
+[
+"Desgaste y envejecimiento",
+2
+],
+[
+"Articulación Básico - Clínico Comunitaria IV",
+3
+],
+[
+"Epidemiologia Crítica, social y comunitaria",
+3
+],
+[
+"Tamizaje y Ciencias de diagnostico",
+3
+],
+[
+"Redes y sistemas de Salud",
+3
+],
+[
+"Salud integral de la mujer",
+3
+],
+[
+"Medicina Interna y Campos Clínicos I",
+4
+],
+[
+"Salud Colectiva y Comunitaria",
+4
+],
+[
+"Terapéuticas y Farmacología",
+4
+],
+[
+"Salud del Trabajador/a y Medicina del Deporte",
+4
+],
+[
+"Salud del niño, niña y adolescente",
+4
+],
+[
+"Salud Mental",
+4
+],
+[
+"Medicina Interna y Campos Clínicos II",
+5
+],
+[
+"Medicina General I",
+5
+],
+[
+"Programas de Salud",
+5
+],
+[
+"Salud del Adulto Mayor",
+5
+],
+[
+"Clínica Quirúrgica y Emergentología",
+5
+],
+[
+"Bioética y Derechos Humanos",
+5
+],
+[
+"Medicina General II y Rehabilitación",
+5
+],
+[
+"Medicina Legal y Toxicología",
+5
+],
+[
+"Práctica Final",
+6
+]
+]
 }
 ]

@@ -750,7 +750,8 @@
   "maestria en politicas publicas de la educacion": "https://www.unl.edu.ar/carreras/maestria-en-politicas-publicas-para-la-educacion/",
   "maestria en politicas publicas en educacion": "https://www.unl.edu.ar/carreras/maestria-en-politicas-publicas-para-la-educacion/?ua_id=",
   "maestria en responsabilidad social organizacional": "https://www.unl.edu.ar/carreras/maestria-en-responsabilidad-social-organizacional/?ua_id=",
-  "maestria en teoria constitucional y derechos humanos": "https://www.fcjs.unl.edu.ar/mtc/plan-de-estudios/"
+  "maestria en teoria constitucional y derechos humanos": "https://www.fcjs.unl.edu.ar/mtc/plan-de-estudios/",
+  "abogacia": "https://www.fcjs.unl.edu.ar/estudiantes/wp-content/uploads/sites/4/2019/02/FCJS-Plan-de-Estudios-2018.pdf"
  },
  "unla": {
   "doctorado en educacion": "https://www.unla.edu.ar/carreras/posgrado/doctorados/educacion",
@@ -808,7 +809,8 @@
   "maestria en gestion de la empresa agropecuaria y agroindustrial": "https://fca.mdp.edu.ar/carreras/maestria-en-gestion-de-la-empresa-agropecuaria-y-agroindustrial-abierta-la-incripcion",
   "maestria en gestion e intervencion del patrimonio arquitectonico y urbano – gipau": "http://faud.mdp.edu.ar/maestria-gipau",
   "maestria gadu": "http://faud.mdp.edu.ar/maestria-gadu",
-  "psicologia": "https://psicologia.mdp.edu.ar/academica/planes-de-estudio/"
+  "psicologia": "https://psicologia.mdp.edu.ar/academica/planes-de-estudio/",
+  "medicina": "https://medicina.mdp.edu.ar/images/Academica/correlatividades1340.pdf"
  },
  "unne": {
   "doctorado en ciencias economicas": "https://www.unne.edu.ar/wp-content/uploads/Res-1971-19-ME.pdf",
@@ -870,7 +872,8 @@
   "maestria en humanidades aumentadas": "https://drive.google.com/uc?export=download&id=16bW83t9AkeBnLMD_WbdQAxT6NRrC51WO",
   "maestria en sistemas ambientales humanos": "https://unr.edu.ar/maestria-en-sistemas-ambientales-humanos-2/",
   "ingenieria industrial": "https://web.fceia.unr.edu.ar/images/PDF/planes_de_estudio/TO/R1304_26_CD.pdf",
-  "psicologia": "https://fpsico.unr.edu.ar/wp-content/uploads/05_Estudiantes/Plan%20de%20Estudios%20Psicologia.pdf"
+  "psicologia": "https://fpsico.unr.edu.ar/wp-content/uploads/05_Estudiantes/Plan%20de%20Estudios%20Psicologia.pdf",
+  "abogacia": "https://www.fder.unr.edu.ar/wp-content/uploads/2019/02/RCS-841-18.pdf"
  },
  "unrc": {
   "doctorado en desarrollo territorial": "https://www.eco.unrc.edu.ar/doctorado-en-desarrollo-territorial/",
@@ -1027,5 +1030,8 @@
  },
  "up": {
   "diseno grafico": "https://www.palermo.edu/dyc/diseno_grafico/plan.html"
+ },
+ "uca": {
+  "licenciatura en psicopedagogia": "https://uca.edu.ar/es/facultades/facultad-de-derecho-y-ciencias-sociales-del-rosario/carrera-de-grado/psicopedagogia"
  }
 }
