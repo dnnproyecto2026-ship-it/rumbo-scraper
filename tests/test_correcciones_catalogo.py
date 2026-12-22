@@ -55,6 +55,20 @@ class CorreccionesCatalogo(unittest.TestCase):
         self.assertEqual(self.aplicar(2)[0], self.aplicar()[0])
 
 
+class CompletarAnios(unittest.TestCase):
+    def test_solo_si_falta_ese_anio_y_esta_el_anterior(self):
+        from rumbo_scraper.database.correcciones_catalogo import completar_anios
+        m = lambda n, a, c="Plan": {"carrera_o_programa": c, "nombre_materia": n, "anio_cursada": a}
+        datos = {"universidades": [{"nombre_oficial": "U"}],
+                 "materias": [m("A", 1), m("B", 2), m("C", 1, "Otra"), m("D", 3, "Lleno"), m("E", 4, "Lleno")]}
+        faltan = [{"institucion": "U", "carrera": c, "anio": 3 if c != "Lleno" else 4, "materias": ["X", "Y"]}
+                  for c in ("Plan", "Otra", "Lleno", "Nada")]
+        self.assertEqual(completar_anios(datos, faltan), 1)
+        self.assertEqual([(x["carrera_o_programa"], x["nombre_materia"], x["anio_cursada"]) for x in datos["materias"][5:]],
+                         [("Plan", "X", 3), ("Plan", "Y", 3)])
+        self.assertEqual(completar_anios(datos, faltan), 0)
+
+
 class ListasDelRepo(unittest.TestCase):
     def test_estan_bien_escritas(self):
         for fila in _filas(CARPETA / "duraciones_corregidas.tsv", 4):
@@ -64,6 +78,9 @@ class ListasDelRepo(unittest.TestCase):
             self.assertTrue(all(fila[:3]), fila)
         for plan in json.loads((CARPETA / "planes_corregidos.json").read_text(encoding="utf-8")):
             self.assertTrue(plan["fuente"].startswith("https://") and len(plan["materias"]) > 10, plan["carrera"])
+        ruta = CARPETA / "anios_completados.json"
+        for falta in json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else []:
+            self.assertTrue(falta["fuente"].startswith("https://") and falta["materias"] and 1 < falta["anio"] < 8, falta)
 
 
 if __name__ == "__main__":

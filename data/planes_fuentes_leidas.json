@@ -634,7 +634,8 @@
   "maestria en ensenanza en escenarios digitales": "https://drive.google.com/uc?export=download&id=1FieffnfzZzO5mY3lIqEaUSI1Run-ooWI",
   "maestria en estudios de las mujeres y de genero": "https://drive.google.com/uc?export=download&id=1fZlDOUiehZkJ4I6qx07IcRgxoObfDv0A",
   "maestria en gestion empresaria": "https://drive.google.com/uc?export=download&id=1DLkjAoNTe1RUiC1GOl2-KptmIJ7ItXG7",
-  "maestria en linguistica aplicada, orientacion ensenanza de lenguas extranjeras": "https://fadelweb.uncoma.edu.ar/wp-content/uploads/2023/08/RSPU-350-23-MAGISTER-EN-LINGUISTICA-APLICADA-ORIENTACION-ENSENANZA-DE-LENGUAS-EXTRANJERAS.pdf"
+  "maestria en linguistica aplicada, orientacion ensenanza de lenguas extranjeras": "https://fadelweb.uncoma.edu.ar/wp-content/uploads/2023/08/RSPU-350-23-MAGISTER-EN-LINGUISTICA-APLICADA-ORIENTACION-ENSENANZA-DE-LENGUAS-EXTRANJERAS.pdf",
+  "ingenieria electrica": "https://uncoma.edu.ar/carreras/ingenieria-electrica/"
  },
  "uncuyo": {
   "doctorado en medicina": "https://fcm.uncuyo.edu.ar/estudios/posgrado/180",
@@ -975,5 +976,23 @@
  "uade": {
   "licenciatura en administracion de empresas a distancia": "https://www.uade.edu.ar/facultad-de-ciencias-economicas/licenciatura-en-administracion-de-empresas-online/plan-de-estudios/",
   "licenciatura en relaciones publicas y comunicacion institucional": "https://www.uade.edu.ar/facultad-de-ciencias-juridicas-y-de-la-comunicacion/licenciatura-en-relaciones-publicas-y-comunicacion-institucional/plan-de-estudios/"
+ },
+ "itba": {
+  "licenciatura en negocios y tecnologia": "https://www.itba.edu.ar/grado/licenciatura-en-negocios-y-tecnologia/"
+ },
+ "siglo 21": {
+  "medicina": "https://21.edu.ar/carreras-y-programas/medicina?hsLang=es"
+ },
+ "usi": {
+  "licenciatura en economia y finanzas": "https://usi.edu.ar/carreras/licenciatura-en-economia-y-finanzas/",
+  "licenciatura en negocios digitales": "https://usi.edu.ar/carreras/licenciatura-en-negocios-digitales/"
+ },
+ "uda": {
+  "escribania": "https://www.uda.edu.ar/index.php/oferta-educativa-fcej-2025/carreras-de-grado/escribania",
+  "licenciatura en comercio internacional": "https://www.uda.edu.ar/index.php/oferta-educativa-fcsa-2025/carreras-de-grado/licenciatura-en-comercio-internacional",
+  "licenciatura en informatica y desarrollo de software": "https://www.uda.edu.ar/index.php/oferta-educativa-fcsa-2025/carreras-de-grado/lic-en-informatica-y-desarrollo-de-software",
+  "licenciatura en marketing": "https://www.uda.edu.ar/index.php/oferta-educativa-fcsa-2025/carreras-de-grado/licenciatura-en-marketing",
+  "licenciatura en relaciones institucionales, ceremonial y comunicacion corporativa": "https://www.uda.edu.ar/index.php/oferta-educativa-fcsa-2025/carreras-de-grado/lic-en-relaciones-institucionales-ceremonial-y-comunicacion-corporativa",
+  "licenciatura en telecomunicaciones": "https://www.uda.edu.ar/index.php/oferta-educativa-fcsa-2025/carreras-de-grado/licenciatura-en-telecomunicaciones"
  }
 }

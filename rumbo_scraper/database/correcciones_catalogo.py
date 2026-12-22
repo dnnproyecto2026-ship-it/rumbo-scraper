@@ -9,6 +9,8 @@ kept in ``data/correcciones/`` (each one read in the career's official page, or 
 - ``enlaces_descartados.tsv``: institution, page. The offer goes only if its career has another page.
 - ``planes_corregidos.json``: the plan a career's own page prints, used while the catalogue still brings the wrong one
   (told by a word of its subjects, ``solo_si_trae``), or always, when it has none: a plan read short or not at all.
+- ``anios_completados.json``: a year the plan lacks, as the career's page prints it, added while the catalogue still
+  brings that plan without it (with the year before it, so a plan read anew and complete is left alone).
 - ``nombres_completos.tsv``: institution, name as it comes, right name. Applied last: the verdicts go by the catalogue's.
 
     python -m rumbo_scraper.database.correcciones_catalogo ENTRADA SALIDA
@@ -113,6 +115,21 @@ def reemplazar_planes(datos: dict[str, Any], planes: list[dict[str, Any]]) -> in
     return cambios
 
 
+def completar_anios(datos: dict[str, Any], faltantes: list[dict[str, Any]]) -> int:
+    oficial, cambios = _oficial(datos), 0
+    for falta in faltantes:
+        if falta["institucion"] != oficial:
+            continue
+        plan = [m for m in datos["materias"] if m["carrera_o_programa"] == falta["carrera"]]
+        anios = {m.get("anio_cursada") for m in plan}
+        if not plan or falta["anio"] in anios or falta["anio"] - 1 not in anios:
+            continue
+        datos["materias"] += [dict(plan[-1], nombre_materia=materia, anio_cursada=falta["anio"], descripcion_breve=None)
+                              for materia in falta["materias"]]
+        cambios += 1
+    return cambios
+
+
 def completar_nombres(datos: dict[str, Any], filas: list[list[str]]) -> None:
     oficial = _oficial(datos)
     completos = {f[1]: f[2] for f in filas if f[0] == oficial}
@@ -150,9 +167,11 @@ def corregir(catalogo: dict[str, Any], carpeta: Path = CARPETA, contradichas: se
     nombres = _filas(carpeta / "nombres_completos.tsv", 3)
     ruta_planes = carpeta / "planes_corregidos.json"
     planes = json.loads(ruta_planes.read_text(encoding="utf-8")) if ruta_planes.exists() else []
+    ruta_anios = carpeta / "anios_completados.json"
+    faltantes = json.loads(ruta_anios.read_text(encoding="utf-8")) if ruta_anios.exists() else []
     cuenta = dict.fromkeys(("duraciones corregidas", "ofertas con página de otra carrera, fuera",
                             "ofertas descartadas a propósito, fuera", "materias quitadas",
-                            "planes reemplazados por el de su página"), 0)
+                            "planes reemplazados por el de su página", "planes completados con el año que faltaba"), 0)
     for universidad in catalogo["universidades"]:
         datos = universidad["datos"]
         cuenta["duraciones corregidas"] += corregir_duraciones(datos, duraciones)
@@ -160,6 +179,7 @@ def corregir(catalogo: dict[str, Any], carpeta: Path = CARPETA, contradichas: se
         cuenta["ofertas descartadas a propósito, fuera"] += descartar_ofertas(datos, descartadas)
         cuenta["materias quitadas"] += filtrar_materias(datos, contradichas, corregidas)
         cuenta["planes reemplazados por el de su página"] += reemplazar_planes(datos, planes)
+        cuenta["planes completados con el año que faltaba"] += completar_anios(datos, faltantes)
         completar_nombres(datos, nombres)
     return cuenta
 

@@ -1,0 +1,171 @@
+[
+{
+"institucion": "Instituto Tecnológico de Buenos Aires",
+"carrera": "Licenciatura en Negocios y Tecnología",
+"anio": 4,
+"materias": [
+"Arquitectura empresarial",
+"Estrategia Empresarial"
+],
+"fuente": "https://www.itba.edu.ar/grado/licenciatura-en-negocios-y-tecnologia/",
+"leido": "2026-12-22"
+},
+{
+"institucion": "Universidad Siglo 21",
+"carrera": "Medicina",
+"anio": 6,
+"materias": [
+"Práctica Final Obligatoria"
+],
+"fuente": "https://21.edu.ar/carreras-y-programas/medicina?hsLang=es",
+"leido": "2026-12-22"
+},
+{
+"institucion": "Universidad Nacional del Comahue",
+"carrera": "Ingeniería Eléctrica",
+"anio": 5,
+"materias": [
+"Estaciones Transformadoras",
+"Centrales Eléctricas",
+"Optativa II",
+"Electrónica de Potencia",
+"Seguridad Ambiental y del Trabajo y Legislación",
+"Organización y Evaluación de Proyectos",
+"Optativa III"
+],
+"fuente": "https://uncoma.edu.ar/carreras/ingenieria-electrica/",
+"leido": "2026-12-22"
+},
+{
+"institucion": "Universidad de San Isidro \"Dr. Plácido Marín\"",
+"carrera": "Licenciatura en Economía y Finanzas",
+"anio": 4,
+"materias": [
+"Control de gestión",
+"Dirección General y Calidad de Gestión",
+"Comercio Internacional",
+"Historia y Cultura Contemporánea",
+"Práctica Profesional Supervisada",
+"Finanzas de las Organizaciones",
+"Ética Profesional",
+"Electiva I",
+"Electiva II",
+"Proyecto final"
+],
+"fuente": "https://usi.edu.ar/carreras/licenciatura-en-economia-y-finanzas/",
+"leido": "2026-12-22"
+},
+{
+"institucion": "Universidad de San Isidro \"Dr. Plácido Marín\"",
+"carrera": "Licenciatura en Negocios Digitales",
+"anio": 4,
+"materias": [
+"Inteligencia Artificial Aplicada a Negocios",
+"Gestión Económica de las Organizaciones",
+"Práctica II",
+"Comercio Internacional",
+"Electiva I",
+"Diseño y Planificación Comunicacional",
+"Electiva II",
+"Ciberseguridad en negocios digitales",
+"Innovación y Marketing",
+"Proyecto Final"
+],
+"fuente": "https://usi.edu.ar/carreras/licenciatura-en-negocios-digitales/",
+"leido": "2026-12-22"
+},
+{
+"institucion": "Universidad del Aconcagua",
+"carrera": "Escribanía",
+"anio": 4,
+"materias": [
+"Derecho Notarial y Registral I",
+"Práctica Notarial I",
+"Derecho Notarial y Registral II",
+"Práctica Notarial II y Pasantías Tutoriales"
+],
+"fuente": "https://www.uda.edu.ar/index.php/oferta-educativa-fcej-2025/carreras-de-grado/escribania",
+"leido": "2026-12-22"
+},
+{
+"institucion": "Universidad del Aconcagua",
+"carrera": "Licenciatura en Comercio Internacional",
+"anio": 4,
+"materias": [
+"Negociaciones internacionales y alianzas estratégicas",
+"Relaciones económicas internacionales",
+"Administración estratégica del comercio internacional",
+"Finanzas internacionales de la empresa",
+"Derecho internacional económico",
+"Metodología y técnicas de la investigación",
+"Desarrollo y evaluación de proyectos de negocios",
+"Práctica y orientación profesional"
+],
+"fuente": "https://www.uda.edu.ar/index.php/oferta-educativa-fcsa-2025/carreras-de-grado/licenciatura-en-comercio-internacional",
+"leido": "2026-12-22"
+},
+{
+"institucion": "Universidad del Aconcagua",
+"carrera": "Licenciatura en Informática y Desarrollo de Software",
+"anio": 4,
+"materias": [
+"Ingeniería del Software",
+"Simulación",
+"Base de Datos avanzada",
+"Sistemas distribuidos",
+"Comercialización de Servicios",
+"Derecho Informático y Ética Profesional",
+"Evaluación de Proyectos",
+"Práctica Profesional"
+],
+"fuente": "https://www.uda.edu.ar/index.php/oferta-educativa-fcsa-2025/carreras-de-grado/lic-en-informatica-y-desarrollo-de-software",
+"leido": "2026-12-22"
+},
+{
+"institucion": "Universidad del Aconcagua",
+"carrera": "Licenciatura en Marketing",
+"anio": 4,
+"materias": [
+"Derecho comercial",
+"Estrategias de marketing",
+"Emprendimientos",
+"Comercio internacional",
+"Marketing directo y relacional",
+"Marketing sectorial",
+"Marketing vitivinícola",
+"Práctica profesional supervisada"
+],
+"fuente": "https://www.uda.edu.ar/index.php/oferta-educativa-fcsa-2025/carreras-de-grado/licenciatura-en-marketing",
+"leido": "2026-12-22"
+},
+{
+"institucion": "Universidad del Aconcagua",
+"carrera": "Licenciatura en Relaciones Institucionales, Ceremonial y Comunicación Corporativa",
+"anio": 4,
+"materias": [
+"Economía y finanzas",
+"Relaciones económicas, políticas e internacionales",
+"Ética profesional y responsabilidad social",
+"Derecho aplicado a las organizaciones",
+"Gestión de proyectos profesionales",
+"Práctica Profesional Supervisada"
+],
+"fuente": "https://www.uda.edu.ar/index.php/oferta-educativa-fcsa-2025/carreras-de-grado/lic-en-relaciones-institucionales-ceremonial-y-comunicacion-corporativa",
+"leido": "2026-12-22"
+},
+{
+"institucion": "Universidad del Aconcagua",
+"carrera": "Licenciatura en Telecomunicaciones",
+"anio": 4,
+"materias": [
+"Sistemas Distribuidos",
+"Simulación",
+"Seguridad en Redes",
+"Derecho Informático y Ética Profesional",
+"Evaluación de Proyectos",
+"Práctica Profesional"
+],
+"fuente": "https://www.uda.edu.ar/index.php/oferta-educativa-fcsa-2025/carreras-de-grado/licenciatura-en-telecomunicaciones",
+"leido": "2026-12-22"
+}
+]
