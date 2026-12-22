@@ -1495,5 +1495,98 @@
 4
 ]
 ]
+},
+{
+"institucion": "Universidad Nacional de Jujuy",
+"carrera": "Profesorado en Letras",
+"modalidad": null,
+"fuente": "https://www.fhycs.unju.edu.ar/ingreso/carreras/LicLetras.html",
+"leido": "2026-12-22",
+"materias": [
+[
+"Latín I",
+1
+],
+[
+"Filosofía",
+1
+],
+[
+"Teoría y Crítica Literaria",
+2
+],
+[
+"Literatura Argentina I",
+3
+],
+[
+"Introducción a la Historia: Historia Social y del Arte",
+1
+],
+[
+"Historia de la Lengua",
+3
+],
+[
+"Gramática II",
+1
+],
+[
+"Literatura Latinoamericana I",
+2
+],
+[
+"Griego II",
+3
+],
+[
+"Literatura Latinoamericana II",
+3
+],
+[
+"Literatura Española II",
+2
+],
+[
+"Latin II",
+1
+],
+[
+"Gramática I",
+1
+],
+[
+"Literatura Argentina II",
+3
+],
+[
+"Lingüistica",
+2
+],
+[
+"Literaturas Clásicas",
+1
+],
+[
+"Introducción a la Literatura",
+1
+],
+[
+"Literatura Europea I",
+2
+],
+[
+"Griego I",
+3
+],
+[
+"Literatura Española I",
+2
+],
+[
+"Literatura Europea II",
+3
+]
+]
 }
 ]
