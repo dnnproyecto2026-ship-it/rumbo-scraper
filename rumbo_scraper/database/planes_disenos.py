@@ -1553,6 +1553,9 @@ DE_ALGUNOS_INSTITUTOS += [
 DE_ALGUNOS_INSTITUTOS += [
     ("Entre Ríos", "Profesorado de Educación Especial",
      "https://ischajari-ers.infd.edu.ar/sitio/plan-de-estudios-especial/", disenos_santa_fe.plan_ers_especial, ""),
+    # Santiago del Estero's jurisdictional design of the rural orientation, as ISFD 1 publishes it (a picture per year).
+    ("Santiago del Estero", "Profesorado de Educación Primaria con orientación en Educación Rural",
+     "https://isfd1-sgo.infd.edu.ar/sitio/plan-de-est-orient-ruralidad/", disenos_santa_fe.plan_sgo_primaria_rural, ""),
 ]
 
 

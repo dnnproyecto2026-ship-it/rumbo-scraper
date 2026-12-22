@@ -80,6 +80,78 @@ plan_ers_especial = _transcripto_de_pagina([
 plan_ers_especial.__name__ = "plan_ers_especial"
 
 
+def _transcripto_de_imagenes_de_pagina(imagenes, por_anio, minimo=0.6):
+    """A plan whose year tables a page publishes as pictures (one per year), transcribed from those exact files.
+
+    The reader gets the page; it takes from it the pictures named in ``imagenes`` (their file name's ending, each with the md5
+    of the file the transcription was read from), asks for them as the loader does, and gives the plan only if every
+    picture is that exact file (the md5 is the guarantee: the transcription was read by eye from it) and the verifier's own
+    reading of it finds at least ``minimo`` of that year's names (a sanity check: long names and those with punctuation
+    come out of the OCR split, so it cannot ask for all of them).
+    """
+    filas = [(n.strip(), a) for a, bloque in enumerate(por_anio, 1) for n in bloque.split(";")]
+
+    def lector(ruta):
+        import html
+        import time
+        from urllib.parse import urljoin
+
+        import httpx
+
+        from rumbo_scraper.database.planes_documentos import CACHE
+
+        pagina = html.unescape(Path(ruta).read_text(errors="ignore"))
+        for anio, (final, huella) in enumerate(imagenes, 1):
+            enlace = re.search(r'src="([^"]*' + re.escape(final) + r')"', pagina)
+            if not enlace:
+                return []
+            url = urljoin(lector.base, enlace.group(1))
+            archivo = CACHE / (hashlib.md5(url.encode()).hexdigest() + ".img")
+            if not archivo.exists() or archivo.stat().st_size < 1000:
+                respuesta = httpx.get(url, headers={"User-Agent": "RumboScraper/0.4 (+catalogo educativo publico)"},
+                                      timeout=60, follow_redirects=True)
+                archivo.write_bytes(respuesta.content if respuesta.status_code == 200 else b"")
+                time.sleep(2)
+            if hashlib.md5(archivo.read_bytes()).hexdigest() != huella:
+                return []
+            nombres = [n for n, a in filas if a == anio]
+            if len(_dichas(str(archivo), nombres)) > len(nombres) * (1 - minimo):
+                return []
+        return filas
+
+    lector.ruta = True
+    lector.filas = filas
+    lector.base = ""
+    return lector
+
+
+# Santiago del Estero, Profesorado de Educación Primaria con orientación en Educación Rural: the jurisdictional design,
+# as ISFD 1's page of the plan gives it (four pictures, one per year). The two units of the "Definición Institucional:
+# Orientación en Educación Rural" of each of years 2 and 3 are the orientation's own and are part of the plan.
+plan_sgo_primaria_rural = _transcripto_de_imagenes_de_pagina(
+    [("1_de_rural.jpg", "b287f4b579a8d47509676ff885a1792d"), ("2_de_rural.jpg", "9f29971d0c1879d5025c596f24872ebb"),
+     ("3_de_rural.jpg", "75404c0acda284b08d107678e912bdee"), ("4_de_rural.jpg", "0185d2d61b83811836ed7c307d1e2757")],
+    [
+        "Pedagogía;Psicología Educacional;Didáctica General;Alfabetización Académica;Práctica I. La Institución Educativa;"
+        "Problemática Contemporánea del Nivel Primario;Expresión Artística: Expresión corporal o Teatro;"
+        "Lengua y Literatura;Matemática;Ciencias Naturales;Ciencias Sociales",
+        "Historia Argentina y Latinoamericana;Historia de la Educación y Política Educacional Argentina;"
+        "Sociología de la Educación;Filosofía de la Educación;Práctica II. Curriculum, sujetos y contextos;"
+        "Sujeto del Nivel Primario;Didáctica de la Lengua y la Literatura;Didáctica de la Matemática;"
+        "Educación Tecnológica y su Didáctica;Contexto socio histórico de la Educación Rural;"
+        "Las instituciones rurales y el rol docente",
+        "Formación Ética y Ciudadana;Tecnología de la Información y la Comunicación;Educación Sexual Integral;"
+        "Práctica III. Programación Didáctica y Gestión de Micro-experiencias de enseñanza;"
+        "Didáctica de las Ciencias Naturales;Alfabetización Inicial;Didáctica de las Ciencias Sociales;"
+        "Expresión Artística: Plástica;Expresión Artística: Música;Literatura Infantil y Juvenil;"
+        "Sujeto de la Educación Rural;La enseñanza en el medio rural",
+        "Integración e Inclusión Educativa;Residencia y Sistematización de experiencia;Ética y Deontología Profesional;"
+        "Condiciones del Trabajo Docente;Legislación Escolar",
+    ])
+plan_sgo_primaria_rural.__name__ = "plan_sgo_primaria_rural"
+plan_sgo_primaria_rural.base = "https://isfd1-sgo.infd.edu.ar/sitio/plan-de-est-orient-ruralidad/"
+
+
 # --- Santa Fe: Profesorado de Educación Superior en Ciencias de la Educación (Res. 2462/22) ------------------------
 
 _ANIOS = {"PRIMER": 1, "SEGUNDO": 2, "TERCER": 3, "CUARTO": 4, "QUINTO": 5}
