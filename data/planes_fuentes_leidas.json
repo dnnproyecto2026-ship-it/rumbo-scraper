@@ -710,7 +710,8 @@
  },
  "ungs": {
   "maestria en economia social": "https://www.ungs.edu.ar/carrera/maestria-en-economia-social/comite-academico-y-cuerpo-docente",
-  "maestria en estudios urbanos": "https://www.ungs.edu.ar/carrera/maestria-en-estudios-urbanos"
+  "maestria en estudios urbanos": "https://www.ungs.edu.ar/carrera/maestria-en-estudios-urbanos",
+  "ingenieria electromecanica": "https://www.ungs.edu.ar/carrera/ingenieria-electromecanica-orientacion-automatizacion/plan-de-estudios-ingenieria-electromecanica-2019"
  },
  "unicen": {
   "doctorado en arqueologia": "https://www.unicen.edu.ar/carreras-posgrado/doctorado-en-arqueologia/",
@@ -730,7 +731,8 @@
   "especializacion en investigacion educativa": "https://www.fhycs.unju.edu.ar/secretaria_posgrado/posgrado_articulo.php?id=31",
   "maestria en educacion inclusiva": "https://www.fhycs.unju.edu.ar/secretaria_posgrado/posgrado_articulo.php?id=122",
   "maestria en estadistica aplicada a la investigacion y a la gestion": "https://www.fce.unju.edu.ar/index.php/node/966",
-  "maestria en politicas publicas y desarrollo en contextos regionales": "https://www.fce.unju.edu.ar/node/937"
+  "maestria en politicas publicas y desarrollo en contextos regionales": "https://www.fce.unju.edu.ar/node/937",
+  "licenciatura en desarrollo rural": "https://www.fca.unju.edu.ar/media/carrera/Resoluci%C3%B3n_CAFCA_N%C2%BA561-24_ANEXO_%C3%9ANICO_-_LDR_PLAN_DE_ESTUDIOS.pdf"
  },
  "unl": {
   "especializacion en auditoria medica": "https://www.unl.edu.ar/carreras/especializacion-en-auditoria-medica/?ua_id=",
@@ -775,7 +777,10 @@
   "maestria en conservacion, restauracion, intervencion del patrimonio": "https://www.fau.unlp.edu.ar/contenidos/graduados-as/carreras-de-posgrado/maestria-en-conservacion-y-restauracion-del-patrimonio-arquitectonico-y-urbano-crip",
   "maestria en educacion en ciencias exactas y naturales": "https://www.fahce.unlp.edu.ar/facultad/secretarias-y-prosecretarias/posgrado/maestria/maestria-en-educacion-en-ciencias-exactas-y-naturales-a-distancia/plan-de-estudios",
   "maestria en proyecto arquitectonico y urbano": "https://www.fau.unlp.edu.ar/contenidos/graduados-as/carreras-de-posgrado/maestria-en-proyecto-arquitectonico-y-urbano-pau",
-  "maestria en sociologia juridica": "https://www.jursoc.unlp.edu.ar/index.php/posgrado/item/4434-maestria-sociologia-juridica-a-distancia.html"
+  "maestria en sociologia juridica": "https://www.jursoc.unlp.edu.ar/index.php/posgrado/item/4434-maestria-sociologia-juridica-a-distancia.html",
+  "profesorado de geografia": "https://www.fahce.unlp.edu.ar/facultad/secretarias-y-prosecretarias/academica/deptos/geografia/carreras/profesorado-en-geografia",
+  "licenciatura en cs. de la educacion": "https://www.fahce.unlp.edu.ar/facultad/secretarias-y-prosecretarias/academica/deptos/ciencias-de-la-educacion/carreras/licenciatura-en-ciencias-de-la-educacion",
+  "licenciatura en bibliotecologia y ciencia de la informacion": "https://www.fahce.unlp.edu.ar/facultad/secretarias-y-prosecretarias/academica/deptos/bibliotecologia/carreras/licenciatura-en-bibliotecologia-y-ciencia-de-la-informacion"
  },
  "unlpam": {
   "especializacion en contabilidad y auditoria": "http://WWW.eco.unlpam.edu.ar/wp-content/uploads/2023/06/Resolucion-ECyA.pdf",
@@ -951,7 +956,8 @@
   "maestria en gestion de la tecnologia y la innovacion": "https://www.facet.unt.edu.ar/posgrado/wp-content/uploads/sites/54/2023/04/RES-2186-21-MAG-EN-GESTION-DE-LA-TECNOLOGIA-Y-LA-INNOVACION.pdf",
   "maestria en matematica": "https://www.facet.unt.edu.ar/posgrado/wp-content/uploads/sites/54/2023/12/Resolucion-Ministerial-63-23-MAG-EN-MATEMATICA.pdf",
   "maestria en produccion animal": "https://faz.unt.edu.ar/_carrera/maestria-en-produccion-animal/",
-  "maestria en proyectos de ingenieria": "https://www.facet.unt.edu.ar/posgrado/wp-content/uploads/sites/54/2019/04/RES-4517-17-MAGÍSTER-EN-PROYECTO-DE-INGENIERÍA.pdf"
+  "maestria en proyectos de ingenieria": "https://www.facet.unt.edu.ar/posgrado/wp-content/uploads/sites/54/2019/04/RES-4517-17-MAGÍSTER-EN-PROYECTO-DE-INGENIERÍA.pdf",
+  "licenciatura en fisica": "https://www.facet.unt.edu.ar/licfisica/plan-de-estudios/"
  },
  "upgpfme 57": {
   "profesorado de educacion primaria": "https://ispmantovani-cha.infd.edu.ar/sitio/wp-content/uploads/sitio/DISEN_O_PRIMARIA2.pdf"
@@ -968,7 +974,8 @@
   "maestria en derecho procesal civil": "https://www.ubp.edu.ar/carreras/maestria-en-derecho-procesal-civil"
  },
  "ucongreso": {
-  "maestria en ciudad, urbanismo y habitat sostenible": "https://www.ucongreso.edu.ar/carrera/maestria-en-ciudad-urbanismo-y-habitat-sostenible/"
+  "maestria en ciudad, urbanismo y habitat sostenible": "https://www.ucongreso.edu.ar/carrera/maestria-en-ciudad-urbanismo-y-habitat-sostenible/",
+  "relaciones internacionales": "https://www.ucongreso.edu.ar/carrera/relaciones-internacionales/"
  },
  "utdt": {
   "maestria en historia": "https://www.utdt.edu/ver_contenido.php?id_contenido=14561&id_item_menu=25326"
@@ -994,5 +1001,16 @@
   "licenciatura en marketing": "https://www.uda.edu.ar/index.php/oferta-educativa-fcsa-2025/carreras-de-grado/licenciatura-en-marketing",
   "licenciatura en relaciones institucionales, ceremonial y comunicacion corporativa": "https://www.uda.edu.ar/index.php/oferta-educativa-fcsa-2025/carreras-de-grado/lic-en-relaciones-institucionales-ceremonial-y-comunicacion-corporativa",
   "licenciatura en telecomunicaciones": "https://www.uda.edu.ar/index.php/oferta-educativa-fcsa-2025/carreras-de-grado/licenciatura-en-telecomunicaciones"
+ },
+ "unsta": {
+  "abogacia": "https://www.unsta.edu.ar/juridicas/abogacia/"
+ },
+ "maimónides": {
+  "gerontologia": "https://www.maimonides.edu/gerontologia-a-distancia/",
+  "recursos humanos": "https://www.maimonides.edu/gestion-de-recursos-humanos/",
+  "produccion de bioimagenes": "https://www.maimonides.edu/produccion-de-bioimagenes/"
+ },
+ "um": {
+  "licenciatura en nutricion": "https://venialaum.unimoron.edu.ar/Carrera.aspx?uneCod=15&carCod=6&plan=2014&tipo=G"
  }
 }

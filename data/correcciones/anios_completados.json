@@ -167,5 +167,159 @@
 ],
 "fuente": "https://www.uda.edu.ar/index.php/oferta-educativa-fcsa-2025/carreras-de-grado/licenciatura-en-telecomunicaciones",
 "leido": "2026-12-22"
+},
+{
+"institucion": "Universidad Nacional de La Plata",
+"carrera": "Profesorado de Geografía",
+"anio": 5,
+"materias": [
+"Seminario sobre Problemas de Geografía Económica de la República Argentina",
+"Geografía Regional de la República Argentina",
+"Teorías y Metodologías Contemporáneas de la Geografía",
+"Planificación, Didáctica y Prácticas de la Enseñanza en Geografía"
+],
+"fuente": "https://www.fahce.unlp.edu.ar/facultad/secretarias-y-prosecretarias/academica/deptos/geografia/carreras/profesorado-en-geografia",
+"leido": "2026-12-22"
+},
+{
+"institucion": "Universidad Nacional de La Plata",
+"carrera": "Licenciatura en Cs. de la Educación",
+"anio": 5,
+"materias": [
+"Tesina"
+],
+"fuente": "https://www.fahce.unlp.edu.ar/facultad/secretarias-y-prosecretarias/academica/deptos/ciencias-de-la-educacion/carreras/licenciatura-en-ciencias-de-la-educacion",
+"leido": "2026-12-22"
+},
+{
+"institucion": "Universidad Nacional de La Plata",
+"carrera": "Licenciatura en Bibliotecología y Ciencia de la Información",
+"anio": 5,
+"materias": [
+"Trabajo final"
+],
+"fuente": "https://www.fahce.unlp.edu.ar/facultad/secretarias-y-prosecretarias/academica/deptos/bibliotecologia/carreras/licenciatura-en-bibliotecologia-y-ciencia-de-la-informacion",
+"leido": "2026-12-22"
+},
+{
+"institucion": "Universidad del Norte Santo Tomás de Aquino",
+"carrera": "Abogacía",
+"anio": 5,
+"materias": [
+"Seminario Humanístico I",
+"Práctica Profesional I",
+"Derecho Internacional Privado",
+"Concursos y Quiebras",
+"Derecho Consumidor y del Usuario",
+"Finanzas Públicas y Derecho Tributario",
+"Práctica Profesional II",
+"Seminario Humanístico II"
+],
+"fuente": "https://www.unsta.edu.ar/juridicas/abogacia/",
+"leido": "2026-12-22"
+},
+{
+"institucion": "Universidad de Congreso",
+"carrera": "Relaciones Internacionales",
+"anio": 4,
+"materias": [
+"Portugués I",
+"Portugués II",
+"Trabajo Final"
+],
+"fuente": "https://www.ucongreso.edu.ar/carrera/relaciones-internacionales/",
+"leido": "2026-12-22"
+},
+{
+"institucion": "Universidad Maimónides",
+"carrera": "Gerontología",
+"anio": 4,
+"materias": [
+"Institucionalización",
+"Dolencias prevalentes en la edad avanzada",
+"Proyecto de capacitación gerontológica",
+"Coordinación de grupos de personas mayores",
+"Elaboración de proyectos de investigación gerontológica",
+"Emprendimientos gerontológicos",
+"Diseño de talleres preventivos de multiestimulación",
+"Metodología de la intervención comunitaria",
+"Capacitación comunitaria",
+"Intervención gerontológica comunitaria",
+"Trabajo final"
+],
+"fuente": "https://www.maimonides.edu/gerontologia-a-distancia/",
+"leido": "2026-12-22"
+},
+{
+"institucion": "Universidad Maimónides",
+"carrera": "Recursos Humanos",
+"anio": 4,
+"materias": [
+"Gestión de Remuneraciones y Beneficios",
+"Planificación Estratégica",
+"Sociología de las Organizaciones",
+"Planeamiento Estratégico de la Gestión de Recursos Humanos",
+"Gerencia de Recursos Humanos",
+"Liquidación de Haberes",
+"Procesos Operativos de la Administración de Recursos Humanos",
+"Sistema de la Seguridad Social",
+"Coaching Organizacional",
+"Proyecto de Integración Profesional con Enfoque de Consultoría"
+],
+"fuente": "https://www.maimonides.edu/gestion-de-recursos-humanos/",
+"leido": "2026-12-22"
+},
+{
+"institucion": "Universidad Maimónides",
+"carrera": "Producción de Bioimágenes",
+"anio": 4,
+"materias": [
+"Métodos diagnósticos de alta complejidad",
+"Electiva",
+"Investigación en Radiología",
+"Administración y Gestión en Salud",
+"Práctica Integrada II",
+"Trabajo Final"
+],
+"fuente": "https://www.maimonides.edu/produccion-de-bioimagenes/",
+"leido": "2026-12-22"
+},
+{
+"institucion": "Universidad de Morón",
+"carrera": "Licenciatura en Nutrición",
+"anio": 5,
+"materias": [
+"Prácticas en salud pública",
+"Prácticas en dietoterapia",
+"Prácticas en servicios de alimentación",
+"Tesina"
+],
+"fuente": "https://venialaum.unimoron.edu.ar/Carrera.aspx?uneCod=15&carCod=6&plan=2014&tipo=G",
+"leido": "2026-12-22"
+},
+{
+"institucion": "Universidad Nacional de Tucumán",
+"carrera": "Licenciatura en Física",
+"anio": 5,
+"materias": [
+"Optativa General I",
+"Optativa General II",
+"Optativa Específica I",
+"Optativa Específica II",
+"Tesis de Licenciatura"
+],
+"fuente": "https://www.facet.unt.edu.ar/licfisica/plan-de-estudios/",
+"leido": "2026-12-22"
+},
+{
+"institucion": "Universidad Nacional de Jujuy",
+"carrera": "Licenciatura en Desarrollo Rural",
+"anio": 5,
+"materias": [
+"Seminario Tesina",
+"Desarrollo y Defensa de Tesina"
+],
+"fuente": "https://www.fca.unju.edu.ar/media/carrera/Resoluci%C3%B3n_CAFCA_N%C2%BA561-24_ANEXO_%C3%9ANICO_-_LDR_PLAN_DE_ESTUDIOS.pdf",
+"leido": "2026-12-22"
 }
 ]
