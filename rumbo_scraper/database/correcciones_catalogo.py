@@ -5,7 +5,8 @@ unyeared plans, as ``exportar_catalogo`` does after a verification. Before and a
 kept in ``data/correcciones/`` (each one read in the career's official page, or approved by the person):
 
 - ``ofertas_descartadas.tsv``: institution, career, reason[, campus, modality]. With no campus the whole career goes.
-- ``duraciones_corregidas.tsv``: institution, career, years as they come, right years ("-": each offer keeps its own).
+- ``duraciones_corregidas.tsv``: institution, career, years as they come ("-": none comes), right years ("-": each offer
+  keeps its own).
 - ``enlaces_descartados.tsv``: institution, page. The offer goes only if its career has another page.
 - ``planes_corregidos.json``: the plan a career's own page prints, used while the catalogue still brings the wrong one
   (told by a word of its subjects, ``solo_si_trae``), or always, when it has none: a plan read short or not at all.
@@ -42,16 +43,17 @@ def _oficial(datos: dict[str, Any]) -> str:
 
 
 def corregir_duraciones(datos: dict[str, Any], filas: list[list[str]]) -> int:
-    duraciones = {(f[0], f[1]): (float(f[2]), None if f[3] == "-" else float(f[3])) for f in filas}
+    vacia = object()  # "-" as the value that comes: the career brings none and gets the one its page gives
+    duraciones = {(f[0], f[1]): (vacia if f[2] == "-" else float(f[2]), None if f[3] == "-" else float(f[3])) for f in filas}
     oficial, cambios = _oficial(datos), 0
     for carrera in datos["carreras"]:
         viejo, nuevo = duraciones.get((oficial, carrera["nombre_carrera"]), (None, None))
-        if viejo is not None and carrera.get("duracion_anios") == viejo:
+        if viejo is not None and carrera.get("duracion_anios") == (None if viejo is vacia else viejo):
             carrera["duracion_anios"] = nuevo
             cambios += 1
     for posgrado in datos.get("posgrados") or []:  # in months; the file is in years
         viejo, nuevo = duraciones.get((oficial, posgrado.get("nombre_programa")), (None, None))
-        if viejo is not None and posgrado.get("duracion_meses") == viejo * 12:
+        if viejo is not None and posgrado.get("duracion_meses") == (None if viejo is vacia else viejo * 12):
             posgrado["duracion_meses"] = None if nuevo is None else round(nuevo * 12)
             cambios += 1
     return cambios
