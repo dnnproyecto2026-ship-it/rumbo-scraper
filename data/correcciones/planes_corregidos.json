@@ -1370,5 +1370,130 @@
 5
 ]
 ]
+},
+{
+"institucion": "Universidad Nacional de los Comechingones",
+"carrera": "Licenciatura en Ciencias Ambientales",
+"modalidad": null,
+"fuente": "https://unlc.edu.ar/licenciatura-en-ciencias-ambientales/",
+"leido": "2026-12-22",
+"materias": [
+[
+"Química General e Inorgánica",
+1
+],
+[
+"Matemática",
+1
+],
+[
+"Biología General",
+1
+],
+[
+"Física",
+1
+],
+[
+"Geoinformática",
+1
+],
+[
+"Botánica",
+1
+],
+[
+"Química Orgánica y Bioquímica",
+2
+],
+[
+"Zoología",
+2
+],
+[
+"Ecología",
+2
+],
+[
+"Derecho y Desarrollo Sostenible",
+2
+],
+[
+"Microbiología General",
+2
+],
+[
+"Tecnología, Ambiente y Sociedad",
+2
+],
+[
+"Ciencias de la Tierra",
+2
+],
+[
+"Estadística",
+2
+],
+[
+"Bienes y Servicios Ambientales",
+3
+],
+[
+"Química Analítica",
+3
+],
+[
+"Indicadores Biológicos",
+3
+],
+[
+"Gestión y Tratamiento de Residuos",
+3
+],
+[
+"Microbiología Ambiental",
+3
+],
+[
+"Manejo y Conservación de la Biodiversidad",
+3
+],
+[
+"Riesgos Ambientales",
+3
+],
+[
+"Técnicas Instrumentales de Análisis Ambiental",
+4
+],
+[
+"Toxicología Ambiental",
+4
+],
+[
+"Hidrología Ambiental",
+4
+],
+[
+"Economía y Costos",
+4
+],
+[
+"Gestión Ambiental",
+4
+],
+[
+"Planificación del Paisaje y Ordenamiento Territorial",
+4
+],
+[
+"Derecho y Política Ambiental",
+4
+],
+[
+"Metodología de la Investigación Científica",
+4
+]
+]
 }
 ]
