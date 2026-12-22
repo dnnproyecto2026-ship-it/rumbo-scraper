@@ -1705,5 +1705,617 @@
 7
 ]
 ]
+},
+{
+"institucion": "Universidad Nacional de Rosario",
+"carrera": "Ingeniería Industrial",
+"modalidad": null,
+"fuente": "https://web.fceia.unr.edu.ar/images/PDF/planes_de_estudio/TO/R1304_26_CD.pdf",
+"leido": "2026-12-22",
+"materias": [
+[
+"Introducción a la Física",
+1
+],
+[
+"Cálculo I",
+1
+],
+[
+"Álgebra y Geometría Analítica",
+1
+],
+[
+"Representación Gráfica",
+1
+],
+[
+"Introducción a la Ingeniería Industrial",
+1
+],
+[
+"Cálculo II",
+1
+],
+[
+"Física I",
+1
+],
+[
+"Informática",
+1
+],
+[
+"Organizaciones",
+1
+],
+[
+"Industrias",
+1
+],
+[
+"Herramientas de Inteligencia Artificial",
+1
+],
+[
+"Cálculo III",
+2
+],
+[
+"Algebra Lineal",
+2
+],
+[
+"Física II",
+2
+],
+[
+"Informática Aplicada",
+2
+],
+[
+"Cálculo IV",
+2
+],
+[
+"Química Industrial",
+2
+],
+[
+"Física III",
+2
+],
+[
+"Estática y Resistencia de Materiales",
+2
+],
+[
+"Mecánica de los Fluidos",
+2
+],
+[
+"Inglés",
+2
+],
+[
+"Termodinámica y Máquinas Térmicas",
+3
+],
+[
+"Electrotecnia y Máquinas Eléctricas",
+3
+],
+[
+"Tecnología de los Materiales",
+3
+],
+[
+"Instalaciones Industriales",
+3
+],
+[
+"Economía",
+3
+],
+[
+"Probabilidad y Estadística A",
+3
+],
+[
+"Sistemas de Información",
+3
+],
+[
+"Automatización Industrial",
+3
+],
+[
+"Procesos de Producción I",
+3
+],
+[
+"Introducción a la Optimización",
+3
+],
+[
+"Decisiones Estadísticas y Control de la Calidad",
+4
+],
+[
+"Costos y Control de Gestión",
+4
+],
+[
+"Higiene y Seguridad",
+4
+],
+[
+"Procesos de Producción II",
+4
+],
+[
+"Legislación",
+4
+],
+[
+"Comercialización",
+4
+],
+[
+"Investigación Operativa I",
+4
+],
+[
+"Relaciones del Trabajo",
+4
+],
+[
+"Sistemas de Producción",
+4
+],
+[
+"Gestión del Impacto Ambiental",
+4
+],
+[
+"Desarrollo Emprendedor y Proyección de Emprendimientos",
+4
+],
+[
+"Gestión de la Calidad",
+5
+],
+[
+"Práctica Profesional Supervisada",
+5
+],
+[
+"Investigación Operativa II",
+5
+],
+[
+"Simulación de sistemas",
+5
+],
+[
+"Estudio del Trabajo",
+5
+],
+[
+"Planificación y Control de la Producción",
+5
+],
+[
+"Suministros",
+5
+],
+[
+"Finanzas y Evaluación de Proyectos de Inversión",
+5
+],
+[
+"Proyecto de Ingeniería",
+5
+]
+]
+},
+{
+"institucion": "Universidad Nacional de Rosario",
+"carrera": "Psicología",
+"modalidad": null,
+"fuente": "https://fpsico.unr.edu.ar/wp-content/uploads/05_Estudiantes/Plan%20de%20Estudios%20Psicologia.pdf",
+"leido": "2026-12-22",
+"materias": [
+[
+"Desarrollos Psicológicos Contemporáneos",
+1
+],
+[
+"Problemas Epistemológicos de la Psicología",
+1
+],
+[
+"Psicología",
+1
+],
+[
+"Problemática Filosófica",
+1
+],
+[
+"Lingüística y Discursividad Social",
+1
+],
+[
+"Historia de la Psicología",
+2
+],
+[
+"Metodologías y Gestión de la Investigación en Psicología",
+2
+],
+[
+"Psicoanálisis I",
+2
+],
+[
+"Teoría Social",
+2
+],
+[
+"Biología Humana",
+2
+],
+[
+"Epistemología de la Psicología y el Psicoanálisis",
+3
+],
+[
+"Perspectivas en Educación",
+3
+],
+[
+"Psicoanálisis II",
+3
+],
+[
+"Psicología Social y Comunitaria",
+3
+],
+[
+"Neuropsicología y Psicología del Desarrollo",
+3
+],
+[
+"Historia y Epistemología de la Psicología",
+4
+],
+[
+"Evaluación y Psicodiagnóstico",
+4
+],
+[
+"Psicoanálisis y Psicopatología",
+4
+],
+[
+"Organizaciones e Instituciones",
+4
+],
+[
+"Psicología del Lenguaje y del Desarrollo",
+4
+],
+[
+"Psicopatología y Neurofarmacología",
+4
+],
+[
+"Salud Pública y Salud Mental",
+5
+],
+[
+"Psicología en el Ámbito Jurídico Forense",
+5
+],
+[
+"Psicología en Educación",
+5
+],
+[
+"Psicoterapias",
+5
+],
+[
+"Clínica I",
+5
+],
+[
+"Psicología en el Trabajo",
+5
+],
+[
+"Intervenciones en Niñez y Adolescencia",
+6
+],
+[
+"Metodologías de la Investigación en Psicología",
+6
+],
+[
+"Clínica II",
+6
+],
+[
+"Seminarios y Prácticas de Investigación y Extensión",
+6
+],
+[
+"Práctica Profesional Supervisada",
+6
+],
+[
+"Trabajo Integrador Final",
+6
+]
+]
+},
+{
+"institucion": "Universidad de Palermo",
+"carrera": "Diseño Gráfico",
+"modalidad": null,
+"fuente": "https://www.palermo.edu/dyc/diseno_grafico/plan.html",
+"leido": "2026-12-22",
+"materias": [
+[
+"Introducción al Lenguaje Visual",
+1
+],
+[
+"Taller I",
+1
+],
+[
+"Publicidad I",
+1
+],
+[
+"Comunicación Oral y Escrita",
+1
+],
+[
+"Diseño e Imagen de Marcas",
+1
+],
+[
+"Taller II - DG",
+1
+],
+[
+"Producción Gráfica",
+1
+],
+[
+"Introducción a la Investigación",
+1
+],
+[
+"Diseño Tridimensional I",
+2
+],
+[
+"Taller III",
+2
+],
+[
+"Taller de Reflexión Artística I",
+2
+],
+[
+"Introducción al Discurso Audiovisual",
+2
+],
+[
+"Diseño Tridimensional II",
+2
+],
+[
+"Taller IV",
+2
+],
+[
+"Diseño de Packaging I",
+2
+],
+[
+"Taller de Fotografía I",
+2
+],
+[
+"Comunicación y Diseño Multimedial I",
+3
+],
+[
+"Planificación de campañas I",
+3
+],
+[
+"Taller V",
+3
+],
+[
+"Comunicación y Diseño Multimedial II",
+3
+],
+[
+"Planificación de Campañas II",
+3
+]
+]
+},
+{
+"institucion": "Universidad Nacional de Mar del Plata",
+"carrera": "Psicología",
+"modalidad": null,
+"fuente": "https://psicologia.mdp.edu.ar/academica/planes-de-estudio/",
+"leido": "2026-12-22",
+"materias": [
+[
+"Introducción a la Psicología",
+1
+],
+[
+"Filosofía del Hombre",
+1
+],
+[
+"Epistemología General",
+1
+],
+[
+"G.R.A.P. I",
+1
+],
+[
+"Historia Social de la Psicología",
+1
+],
+[
+"Antropología",
+1
+],
+[
+"Biología Humana",
+1
+],
+[
+"Introducción a la Investigación Psicológica",
+1
+],
+[
+"Sistemas Psicológicos Contemporáneos I",
+2
+],
+[
+"Sociología",
+2
+],
+[
+"Introducción a la Teoría Psicoanalítica",
+2
+],
+[
+"Núcleos Problemáticos",
+2
+],
+[
+"Psicología del Desarrollo",
+2
+],
+[
+"G.R.A.P. II",
+2
+],
+[
+"Sistemas Psicológicos Contemporáneos II",
+2
+],
+[
+"Problemas Sociales Latinoamericanos",
+2
+],
+[
+"Neuropsicología",
+2
+],
+[
+"Teorías del Aprendizaje",
+3
+],
+[
+"Estrategias cualitativas y cuantitativas en Investigación Psicológica",
+3
+],
+[
+"Psicología Social",
+3
+],
+[
+"Psicología Cognitiva",
+3
+],
+[
+"G.R.A.P. III",
+3
+],
+[
+"Desarrollos del Psicoanálisis",
+3
+],
+[
+"Instrumentos de Exploración Psicológica I",
+3
+],
+[
+"Psicología de los Grupos",
+3
+],
+[
+"Instrumentos de Exploración Psicológica II",
+3
+],
+[
+"Núcleos Problemáticos 2",
+3
+],
+[
+"Psicopatología",
+4
+],
+[
+"Psicología Institucional y Comunitaria",
+4
+],
+[
+"Epistemología de la Psicología",
+4
+],
+[
+"Psicodiagnóstico",
+4
+],
+[
+"G.R.A.P. IV",
+4
+],
+[
+"Psicología Clínica",
+4
+],
+[
+"Psicología Jurídica",
+4
+],
+[
+"Psicología Educacional",
+4
+],
+[
+"Psicología Laboral",
+4
+],
+[
+"Deontología Psicológica",
+5
+],
+[
+"Seminarios de Orientación",
+5
+],
+[
+"Residencia",
+5
+]
+]
 }
 ]

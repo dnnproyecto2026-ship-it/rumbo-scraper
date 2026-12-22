@@ -807,7 +807,8 @@
   "maestria en agroeconomia": "https://fca.mdp.edu.ar/carreras/maestria-en-agroeconomia/",
   "maestria en gestion de la empresa agropecuaria y agroindustrial": "https://fca.mdp.edu.ar/carreras/maestria-en-gestion-de-la-empresa-agropecuaria-y-agroindustrial-abierta-la-incripcion",
   "maestria en gestion e intervencion del patrimonio arquitectonico y urbano – gipau": "http://faud.mdp.edu.ar/maestria-gipau",
-  "maestria gadu": "http://faud.mdp.edu.ar/maestria-gadu"
+  "maestria gadu": "http://faud.mdp.edu.ar/maestria-gadu",
+  "psicologia": "https://psicologia.mdp.edu.ar/academica/planes-de-estudio/"
  },
  "unne": {
   "doctorado en ciencias economicas": "https://www.unne.edu.ar/wp-content/uploads/Res-1971-19-ME.pdf",
@@ -867,7 +868,9 @@
   "maestria en educacion, imagen y lenguajes contemporaneos": "https://drive.google.com/uc?export=download&id=1zgdwxNKcGrv37pxlXjau8TzEOQrr9fzL",
   "maestria en gestion de sistemas y servicios de salud": "https://drive.google.com/uc?export=download&id=1GDxpjwYfKa4LL7afa4c0UiNp6X5Ife5Q",
   "maestria en humanidades aumentadas": "https://drive.google.com/uc?export=download&id=16bW83t9AkeBnLMD_WbdQAxT6NRrC51WO",
-  "maestria en sistemas ambientales humanos": "https://unr.edu.ar/maestria-en-sistemas-ambientales-humanos-2/"
+  "maestria en sistemas ambientales humanos": "https://unr.edu.ar/maestria-en-sistemas-ambientales-humanos-2/",
+  "ingenieria industrial": "https://web.fceia.unr.edu.ar/images/PDF/planes_de_estudio/TO/R1304_26_CD.pdf",
+  "psicologia": "https://fpsico.unr.edu.ar/wp-content/uploads/05_Estudiantes/Plan%20de%20Estudios%20Psicologia.pdf"
  },
  "unrc": {
   "doctorado en desarrollo territorial": "https://www.eco.unrc.edu.ar/doctorado-en-desarrollo-territorial/",
@@ -1021,5 +1024,8 @@
  },
  "unlc": {
   "licenciatura en ciencias ambientales": "https://unlc.edu.ar/licenciatura-en-ciencias-ambientales/"
+ },
+ "up": {
+  "diseno grafico": "https://www.palermo.edu/dyc/diseno_grafico/plan.html"
  }
 }
