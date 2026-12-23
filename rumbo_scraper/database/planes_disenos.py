@@ -646,6 +646,16 @@ DE_ALGUNOS_INSTITUTOS: list[tuple[str, str, str, Any, str]] = [
     ("Córdoba", "Tecnicatura Superior en Desarrollo de Software",
      "https://ensvslasvarillas-cba.infd.edu.ar/sitio/tecnicatura-superior-en-desarrollo-de-software/",
      disenos_caba_cba.plan_cba_pagina_software, r"^Escuela Dr\. Dalmacio Vélez Sársfield$"),
+    # Both careers are of the province's 2023 designs (Res. 1499/23 Administración, Res. 166/23 Software: two and a
+    # half years, the length the DGES gives every institute of each): 2026-12-23, the same units on the pages of the
+    # ENS Maestros Argentinos and the ENS Dalmacio Vélez Sársfield (Administración) and of six institutes (Software:
+    # ITSC, ISPC, Las Varillas, Leibnitz, IRESM, Cura Brochero). The page that reads whole is every institute's source.
+    ("Córdoba", "Tecnicatura Superior en Administración",
+     "https://enscdbustos-cba.infd.edu.ar/sitio/plan-de-estudios/",
+     disenos_caba_cba.plan_cba_pagina_administracion, ""),
+    ("Córdoba", "Tecnicatura Superior en Desarrollo de Software",
+     "https://ensvslasvarillas-cba.infd.edu.ar/sitio/tecnicatura-superior-en-desarrollo-de-software/",
+     disenos_caba_cba.plan_cba_pagina_software, ""),
     ("Córdoba", "Tecnicatura Superior en Marketing Digital",
      "https://ensvslasvarillas-cba.infd.edu.ar/sitio/tecnico-superior-en-marketing-digital/",
      disenos_caba_cba.plan_cba_pagina_marketing_digital, r"^Escuela Dr\. Dalmacio Vélez Sársfield$"),
@@ -766,9 +776,11 @@ DE_ALGUNOS_INSTITUTOS += [
     ('Jujuy', 'Profesorado de Historia',
      'https://ies7-juj.infd.edu.ar/sitio/profesorado-de-educacion-secundaria-en-historia/',
      disenos_centro.plan_ies7_historia, '^(?:Ies\\ N°\\ 7\\ Populorum\\ Progressio\\ Intela)$'),
+    # Jujuy's jurisdictional design (Res. 13959/19-DES, the "DC 2020"), for every institute of the province: the IES 5
+    # Tello's equivalence table to the DC 2020 names the same units (Literatura del NOA, Literatura Juvenil, ...).
     ('Jujuy', 'Profesorado de Lengua y Literatura',
      'https://ies7-juj.infd.edu.ar/sitio/profesorado-de-educacion-secundaria-en-lengua-y-literatura/',
-     disenos_centro.plan_ies7_lengua, '^(?:Instituto\\ de\\ Educación\\ Superior\\ N°\\ 7\\ Populorum\\ Progressio\\ Perico)$'),
+     disenos_centro.plan_ies7_lengua, ''),
     ('Jujuy', 'Profesorado de Psicología',
      'https://ies7-juj.infd.edu.ar/sitio/profesorado-de-educacion-secundaria-en-psicologia/',
      disenos_centro.plan_ies7_psicologia, '^(?:Ies\\ N°\\ 7\\ Populorum\\ Progressio\\ Intela)$'),
@@ -1526,6 +1538,16 @@ DE_ALGUNOS_INSTITUTOS += [
     ("Buenos Aires", "Tecnicatura Superior en Comunicación Social para el Desarrollo",
      'https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Comunicaci%C3%B3n%20Social%20para%20el%20Desarrollo-%20Res.%204998_10%20y%20Anexos.pdf',
      disenos_santa_fe.plan_pba_comunicacion_social_desarrollo, ""),
+]
+
+
+# Entre Ríos's Special Education design, for every institute of the province that gives the career.
+DE_ALGUNOS_INSTITUTOS += [
+    ("Entre Ríos", "Profesorado de Educación Especial",
+     "https://ischajari-ers.infd.edu.ar/sitio/plan-de-estudios-especial/", disenos_santa_fe.plan_ers_especial, ""),
+    # Santiago del Estero's jurisdictional design of the rural orientation, as ISFD 1 publishes it (a picture per year).
+    ("Santiago del Estero", "Profesorado de Educación Primaria con orientación en Educación Rural",
+     "https://isfd1-sgo.infd.edu.ar/sitio/plan-de-est-orient-ruralidad/", disenos_santa_fe.plan_sgo_primaria_rural, ""),
 ]
 
 
