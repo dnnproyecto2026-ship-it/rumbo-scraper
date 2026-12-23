@@ -794,6 +794,11 @@ DE_ALGUNOS_INSTITUTOS += [
     ('Jujuy', 'Tecnicatura Superior en Desarrollo de Software',
      'https://www.isju.com.ar?id=carrerads',
      disenos_centro.plan_isju_software, '^(?:Instituto\\ de\\ Educación\\ Superior\\ Instituto\\ Superior\\ JUJUY)$'),
+    # Jujuy's design, for every institute of the province: the public IES 7 and the private ISJU publish the same 27
+    # units in three years (2026-12-23), two and a half years in every institute the registry lists.
+    ('Jujuy', 'Tecnicatura Superior en Desarrollo de Software',
+     'https://ies7-juj.infd.edu.ar/sitio/tecnicatura-superior-en-desarrollo-de-software/',
+     disenos_centro.plan_ies7_software, ''),
     ('Jujuy', 'Tecnicatura Superior en Diseño Gráfico',
      'https://www.isju.com.ar?id=carreradg',
      disenos_centro.plan_isju_diseno, '^(?:Instituto\\ de\\ Educación\\ Superior\\ Instituto\\ Superior\\ JUJUY)$'),
@@ -1536,6 +1541,11 @@ DE_ALGUNOS_INSTITUTOS += [
     ("Buenos Aires", "Tecnicatura Superior en Comunicación Social para el Desarrollo",
      'https://abc.gob.ar/secretarias/sites/default/files/2026-06/DC%20Tecnicatura%20Superior%20en%20Comunicaci%C3%B3n%20Social%20para%20el%20Desarrollo-%20Res.%204998_10%20y%20Anexos.pdf',
      disenos_santa_fe.plan_pba_comunicacion_social_desarrollo, ""),
+    # Res. 3650/00: the verifier's OCR says 24 of its 26 names; taken anyway on the user's yes (2026-12-23), the
+    # transcription read against the scan's picture.
+    ("Buenos Aires", "Tecnicatura Superior en Mantenimiento Industrial",
+     'https://abc.gob.ar/secretarias/sites/default/files/2021-06/TS%20en%20Mantenimiento%20Industrial%20-%20Res.%203650_00_compressed.pdf',
+     disenos_santa_fe.plan_pba_mantenimiento_industrial, ""),
 ]
 
 

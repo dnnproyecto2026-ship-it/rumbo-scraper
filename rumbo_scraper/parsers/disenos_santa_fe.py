@@ -27,13 +27,15 @@ def _dichas(ruta, nombres):
     return [n for n in nombres if not v.dice(texto, n)]
 
 
-def _transcripto(huella, por_anio):
+def _transcripto(huella, por_anio, sin_leer=()):
+    """``sin_leer``: the names the user accepted that the verifier's reading does not say; any other one missing, and
+    the plan is not taken."""
     filas = [(n.strip(), a) for a, bloque in enumerate(por_anio, 1) for n in bloque.split(";")]
 
     def lector(ruta):
         if hashlib.md5(Path(ruta).read_bytes()).hexdigest() != huella:
             return []
-        return [] if _dichas(ruta, [n for n, _ in filas]) else filas
+        return [] if set(_dichas(ruta, [n for n, _ in filas])) - set(sin_leer) else filas
 
     lector.ruta = lector.lento = True
     lector.filas, lector.huella = filas, huella
@@ -330,7 +332,7 @@ plan_pba_mantenimiento_industrial = _transcripto("58a97e560621a06c6ef04bb5c91be6
     'Problemática Tecnológica;Elementos de Máquinas;Metrología (Elect/Mec);Conocimiento de Materiales;Aplicaciones Computacionales;Inglés I;Electricidad Básica;Física Aplicada;Matemática y Estadística Aplicadas;Seguridad y Medio Ambiente',
     'Máquinas y Equipos Industriales;Instalaciones y Máquinas Eléctricas;Control Automático;Electrónica;Hidráulica y Neumática;Mecanizado;Inglés II',
     'Soldadura;Entrenamiento en Habilidades Comunicacionales;Filosofía y Gestión de Mantenimiento;Gestión de las Organizaciones;Técnicas de Mantenimiento Preventivo y Predictivo;Organización del Mantenimiento;Garantía de Calidad;Seminario de Temática Optativa;Proyecto para la Industria',
-])
+], sin_leer=("Filosofía y Gestión de Mantenimiento", "Proyecto para la Industria"))  # the user's yes, 2026-12-23
 plan_pba_mantenimiento_industrial.__name__ = "plan_pba_mantenimiento_industrial"
 plan_pba_comunicacion_social_desarrollo = _transcripto("c56f8113aceda8b071117232a1f8aeea", [
     'Estado y Sociedad;Producción oral y escrita;Problemas Filosóficos Contemporáneos;Metodología de la investigación social;Tecnologías de la Información y Comunicación;Semiótica;Teorías y procesos de la Comunicación Social I;Práctica Profesional I. Periodismo Gráfico',
