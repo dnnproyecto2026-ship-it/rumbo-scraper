@@ -719,7 +719,8 @@
   "licenciatura en geografia": "https://www.unicen.edu.ar/carreras-grado/licenciatura-en-geografia-presencial/",
   "profesorado de teatro": "https://www.unicen.edu.ar/content/profesorado-de-teatro",
   "ingenieria en sistemas": "https://unicen.edu.ar/carreras-grado/ingenieria-de-sistemas/",
-  "tecnicatura universitaria en tecnologia de los alimentos": "https://unicen.edu.ar/carreras-grado/tecnicatura-universitaria-en-tecnologia-de-los-alimentos/"
+  "tecnicatura universitaria en tecnologia de los alimentos": "https://unicen.edu.ar/carreras-grado/tecnicatura-universitaria-en-tecnologia-de-los-alimentos/",
+  "contador publico": "https://www.unicen.edu.ar/carreras-grado/contador-publico/"
  },
  "unju": {
   "doctorado en ciencias economicas": "https://www.fce.unju.edu.ar/doctoradoeconomia",
@@ -1040,5 +1041,12 @@
  },
  "uader": {
   "licenciatura en economia": "https://drive.google.com/uc?export=download&id=18jLp8wQhlDPmygEER-fHJ397dG7GjVtX"
+ },
+ "ub": {
+  "ciencias de la comunicacion": "https://ub.edu.ar/sites/default/files/GRADO_Comunicacion_plan.pdf"
+ },
+ "ucse": {
+  "licenciatura en diseno de la comunicacion visual": "https://www.ucse.edu.ar/wp-content/uploads/2026/12/Lic.-En-Diseno-de-la-Comunicacion-Visual-2026.pdf",
+  "licenciatura en psicologia": "https://www.ucse.edu.ar/wp-content/uploads/2021/12/Lic.-Psicologia.pdf"
  }
 }

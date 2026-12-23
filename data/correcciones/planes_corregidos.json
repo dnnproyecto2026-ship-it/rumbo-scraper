@@ -3690,5 +3690,649 @@
 4
 ]
 ]
+},
+{
+"institucion": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+"carrera": "Contador Público",
+"modalidad": null,
+"fuente": "https://www.unicen.edu.ar/carreras-grado/contador-publico/",
+"leido": "2026-12-23",
+"materias": [
+[
+"Contabilidad Básica",
+1
+],
+[
+"Matemática I",
+1
+],
+[
+"Administración",
+1
+],
+[
+"Sistemas Administrativos",
+1
+],
+[
+"Introducción a la Economía",
+1
+],
+[
+"Instituciones de Derecho Público",
+1
+],
+[
+"Estadística",
+1
+],
+[
+"Filosofía y Lógica",
+1
+],
+[
+"Taller de Desarrollo de Habilidades I",
+1
+],
+[
+"Taller de Desarrollo de Habilidades II",
+1
+],
+[
+"Contabilidad Intermedia",
+2
+],
+[
+"Matemática II",
+2
+],
+[
+"Sistemas de Información Gerencial",
+2
+],
+[
+"Historia Económica",
+2
+],
+[
+"Análisis Microeconómico",
+2
+],
+[
+"Derecho Empresario I",
+2
+],
+[
+"Técnicas Cuantitativas",
+2
+],
+[
+"Manejo de Herramientas Informáticas",
+2
+],
+[
+"Idioma I",
+2
+],
+[
+"Matemática Financiera",
+3
+],
+[
+"Análisis Macroeconómico",
+3
+],
+[
+"Estados Contables",
+3
+],
+[
+"Derecho Empresario II",
+3
+],
+[
+"Idioma II",
+3
+],
+[
+"Costos",
+3
+],
+[
+"Administración Pública",
+3
+],
+[
+"Contabilidad Superior",
+3
+],
+[
+"Tecnologías de Información",
+3
+],
+[
+"Finanzas Corporativas",
+4
+],
+[
+"Legislación Laboral",
+4
+],
+[
+"Auditoría I",
+4
+],
+[
+"Impuestos I",
+4
+],
+[
+"Taller de Práctica de Sistemas Contables",
+4
+],
+[
+"Gestión de Costos",
+4
+],
+[
+"Concursos y Quiebras",
+4
+],
+[
+"Finanzas de Activos y Mercados Financieros",
+4
+],
+[
+"Espacio de Práctica Profesional Supervisado",
+4
+],
+[
+"Auditoría II",
+5
+],
+[
+"Impuestos II",
+5
+],
+[
+"Metodología de la Investigación",
+5
+],
+[
+"Práctica Profesional",
+5
+]
+]
+},
+{
+"institucion": "Universidad de Belgrano",
+"carrera": "Ciencias de la Comunicación",
+"modalidad": null,
+"fuente": "https://ub.edu.ar/sites/default/files/GRADO_Comunicacion_plan.pdf",
+"leido": "2026-12-23",
+"materias": [
+[
+"Teoría de la comunicación",
+1
+],
+[
+"Elementos de psicología",
+1
+],
+[
+"Taller de competencias comunicativas",
+1
+],
+[
+"Historia universal contemporánea 1",
+1
+],
+[
+"Historia del arte y la comunicación",
+1
+],
+[
+"Práctica profesional I",
+1
+],
+[
+"Semiología general",
+1
+],
+[
+"Historia universal contemporánea 2",
+1
+],
+[
+"Sociología de la cultura",
+1
+],
+[
+"Taller de fotografía",
+1
+],
+[
+"Redacción periodística",
+1
+],
+[
+"Gestión de proyectos y emprendedorismo",
+2
+],
+[
+"Comunicación institucional",
+2
+],
+[
+"Semiótica de los medios",
+2
+],
+[
+"Producción radial",
+2
+],
+[
+"Metodología de la investigación social",
+2
+],
+[
+"Impacto de las TIC’s en la sociedad actual",
+2
+],
+[
+"Taller de producción audiovisual",
+2
+],
+[
+"Comunicación publicitaria",
+2
+],
+[
+"Teoría y práctica de la comunicación",
+2
+],
+[
+"Práctica profesional 2",
+2
+],
+[
+"Taller de Diseño y Producción Visual",
+3
+],
+[
+"Marco Legal de las Comunicaciones",
+3
+],
+[
+"Elementos de Marketing",
+3
+],
+[
+"Producción Televisiva",
+3
+],
+[
+"Literatura Universal",
+3
+],
+[
+"Economía y finanzas",
+3
+],
+[
+"Análisis de la Opinión Pública",
+3
+],
+[
+"Ética",
+3
+],
+[
+"Habilitación profesional 1",
+3
+],
+[
+"Habilitación profesional 2",
+4
+],
+[
+"Taller de Trabajo Final de Carrera",
+4
+]
+]
+},
+{
+"institucion": "Universidad Católica de Santiago del Estero",
+"carrera": "Licenciatura en Diseño de la Comunicación Visual",
+"modalidad": null,
+"fuente": "https://www.ucse.edu.ar/wp-content/uploads/2026/12/Lic.-En-Diseno-de-la-Comunicacion-Visual-2026.pdf",
+"leido": "2026-12-23",
+"materias": [
+[
+"Historia del arte y la comunicación visual",
+1
+],
+[
+"Diseño I",
+1
+],
+[
+"Tecnología digital",
+1
+],
+[
+"Comunicación oral y escrita",
+1
+],
+[
+"Morfología I",
+1
+],
+[
+"Creatividad e innovación",
+1
+],
+[
+"Semiótica de la comunicación",
+1
+],
+[
+"Tipografía I",
+1
+],
+[
+"Fotografía",
+1
+],
+[
+"Diseño II",
+2
+],
+[
+"Tipografía II",
+2
+],
+[
+"Lenguaje audiovisual",
+2
+],
+[
+"Teología",
+2
+],
+[
+"Publicidad y marketing digital",
+2
+],
+[
+"Diseño transmedia",
+2
+],
+[
+"Tecnologías gráficas",
+2
+],
+[
+"Morfología II",
+2
+],
+[
+"Diseño editorial",
+2
+],
+[
+"Diseño III",
+3
+],
+[
+"Comunicación y diseño multimedial",
+3
+],
+[
+"Sociología",
+3
+],
+[
+"Tipografía III",
+3
+],
+[
+"Gamificación y didáctica en el diseño",
+3
+],
+[
+"Diseño de envases y productos",
+3
+],
+[
+"Doctrina social de la Iglesia",
+3
+],
+[
+"Antropología filosófica y cultural",
+3
+],
+[
+"Práctica Profesional Supervisada",
+3
+],
+[
+"Diseño IV",
+4
+],
+[
+"Planificación y gestión de proyectos de diseño",
+4
+],
+[
+"Diseño sostenible",
+4
+],
+[
+"Metodología de la investigación",
+4
+],
+[
+"Diseño de información",
+4
+],
+[
+"Seminario TFG",
+4
+],
+[
+"Diseño de experiencia de usuario",
+4
+],
+[
+"Principios jurídicos aplicados al diseño",
+4
+]
+]
+},
+{
+"institucion": "Universidad Católica de Santiago del Estero",
+"carrera": "Licenciatura en Psicología",
+"modalidad": null,
+"fuente": "https://www.ucse.edu.ar/wp-content/uploads/2021/12/Lic.-Psicologia.pdf",
+"leido": "2026-12-23",
+"materias": [
+[
+"Introducción a la psicología",
+1
+],
+[
+"Historia de la psicología",
+1
+],
+[
+"Biología humana",
+1
+],
+[
+"Introducción a la filosofía",
+1
+],
+[
+"Introducción a la sociología",
+1
+],
+[
+"Perspectivas antropológicas",
+1
+],
+[
+"Fundamentos del pensamiento científico",
+1
+],
+[
+"Teología",
+1
+],
+[
+"Fundamentos psicométricos",
+2
+],
+[
+"Corrientes actuales en psicología",
+2
+],
+[
+"Psicología del desarrollo I",
+2
+],
+[
+"Teorías y procedimientos de análisis grupal",
+2
+],
+[
+"Metodología de la investigación en psicología I",
+2
+],
+[
+"Filosofía contemporánea",
+2
+],
+[
+"Psicobiología",
+2
+],
+[
+"Taller de integración",
+2
+],
+[
+"Informática",
+2
+],
+[
+"Doctrina social de la Iglesia",
+2
+],
+[
+"Psicología del desarrollo II",
+3
+],
+[
+"Psicopatología",
+3
+],
+[
+"Estadística descriptiva",
+3
+],
+[
+"Estadística inferencial",
+3
+],
+[
+"Neuropatología",
+3
+],
+[
+"Evaluación y diagnóstico psicológico I (Niños)",
+3
+],
+[
+"Psicología social y comunitaria",
+3
+],
+[
+"Psicología organizacional y laboral",
+3
+],
+[
+"Psicología educacional",
+3
+],
+[
+"Psicopatología II",
+4
+],
+[
+"Psicoterapia sistémica",
+4
+],
+[
+"Clínicas psicoanalíticas",
+4
+],
+[
+"Psicoterapia cognitivo conductual",
+4
+],
+[
+"Psicoterapia gestáltica",
+4
+],
+[
+"Evaluación y diagnóstico psicoanalítico II (Adultos)",
+4
+],
+[
+"Psicofarmacología",
+4
+],
+[
+"Psicología jurídica y forense",
+4
+],
+[
+"Metodología de la investigación en psicología II",
+4
+],
+[
+"Deontología y legislación profesional",
+5
+],
+[
+"Práctica profesional supervisada en intervención social y comunitaria",
+5
+],
+[
+"Práctica profesional supervisada en psicología clínica",
+5
+],
+[
+"Práctica profesional supervisada en psicología jurídica",
+5
+],
+[
+"Práctica profesional supervisada en psicología organizacional y laboral",
+5
+],
+[
+"Práctica profesional supervisada en psicología educacional",
+5
+],
+[
+"Inglés",
+5
+],
+[
+"Seminario de trabajo integrador final",
+5
+]
+]
 }
 ]
