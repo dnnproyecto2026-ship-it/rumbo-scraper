@@ -776,9 +776,11 @@ DE_ALGUNOS_INSTITUTOS += [
     ('Jujuy', 'Profesorado de Historia',
      'https://ies7-juj.infd.edu.ar/sitio/profesorado-de-educacion-secundaria-en-historia/',
      disenos_centro.plan_ies7_historia, '^(?:Ies\\ N°\\ 7\\ Populorum\\ Progressio\\ Intela)$'),
+    # Jujuy's jurisdictional design (Res. 13959/19-DES, the "DC 2020"), for every institute of the province: the IES 5
+    # Tello's equivalence table to the DC 2020 names the same units (Literatura del NOA, Literatura Juvenil, ...).
     ('Jujuy', 'Profesorado de Lengua y Literatura',
      'https://ies7-juj.infd.edu.ar/sitio/profesorado-de-educacion-secundaria-en-lengua-y-literatura/',
-     disenos_centro.plan_ies7_lengua, '^(?:Instituto\\ de\\ Educación\\ Superior\\ N°\\ 7\\ Populorum\\ Progressio\\ Perico)$'),
+     disenos_centro.plan_ies7_lengua, ''),
     ('Jujuy', 'Profesorado de Psicología',
      'https://ies7-juj.infd.edu.ar/sitio/profesorado-de-educacion-secundaria-en-psicologia/',
      disenos_centro.plan_ies7_psicologia, '^(?:Ies\\ N°\\ 7\\ Populorum\\ Progressio\\ Intela)$'),
