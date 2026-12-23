@@ -43,6 +43,10 @@ CATALOGO = Path("data/catalogo_depurado.json")
 CACHE = Path("data/verificacion")
 RESULTADO = Path("data/verificaciones.json")
 PAUSA = 0.5
+# A source that failed is asked again once it failed this long ago, and only once each time: a site down one night
+# answers later (UNSJ's Comunicación Política plan failed on 2026-12-22 and its 7 verified subjects were lost),
+# and a gone one costs a single request a week.
+REINTENTO = 7 * 24 * 3600
 HILOS = 6
 
 
@@ -96,23 +100,26 @@ class Fuentes:
                 leida = json.loads(archivo.read_text())
             except ValueError:
                 pass  # half written by another run at the same time: read again
+        vieja = leida is not None and not leida.get("ok") and time.time() - archivo.stat().st_mtime > REINTENTO
+        if vieja:
+            leida = None
         if leida is None and not avalada and not v.es_oficial(url, self.sitio_web):
             leida = {"ok": False, "html": "", "texto": ""}
         elif leida is None:
-            leida = self._traer(url)
+            leida = self._traer(url, esperas=(0,) if vieja else (0, 10, 30))
             archivo.write_text(json.dumps(leida, ensure_ascii=False))
             time.sleep(PAUSA)
         self.leidas[url] = leida
         return leida
 
-    def _traer(self, url: str) -> dict[str, Any]:
+    def _traer(self, url: str, esperas: tuple[int, ...] = (0, 10, 30)) -> dict[str, Any]:
         from rumbo_scraper.spiders.generico import _tiene_contenido
 
         # A site that asks to slow down (429) or stumbles (5xx, a timeout)
         # is asked again after a wait: San Andrés answered none of its 1,284
         # profiles in a row, and every one of them opens.
         respuesta = None
-        for espera in (0, 10, 30):
+        for espera in esperas:
             time.sleep(espera)
             try:
                 respuesta = self.visitante.client.get(url)
