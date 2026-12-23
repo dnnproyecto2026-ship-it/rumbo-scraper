@@ -10,7 +10,7 @@ def catalogo():
     carreras = ["Administración", "Letras", "Multimedia", "Ciclo"]
     return {"universidades": [{"datos": {
         "universidades": [{"nombre_oficial": "Universidad X", "nombre_corto": "UX"}],
-        "carreras": [{"nombre_carrera": c, "denominacion_canonica": c, "duracion_anios": 4} for c in carreras],
+        "carreras": [{"nombre_carrera": c, "denominacion_canonica": c, "duracion_anios": 4, "titulo_otorgado": "Lic." if c == "Letras" else None} for c in carreras],
         "posgrados": [{"nombre_programa": "Maestría", "duracion_meses": 12}, {"nombre_programa": "Doctorado", "duracion_meses": None}],
         "ofertas": [{"carrera_nombre": "Administración", "url_oficial": "https://x/adm", "modalidad": None},
                     {"carrera_nombre": "Administración", "url_oficial": "https://x/bachelor/", "modalidad": None},
@@ -28,6 +28,7 @@ class CorreccionesCatalogo(unittest.TestCase):
             c = Path(d)
             (c / "duraciones_corregidas.tsv").write_text(
                 "# comentario\nUniversidad X\tLetras\t4\t4.5\nUniversidad X\tMaestría\t1\t1.5\nUniversidad X\tCiclo\t3\t9\nUniversidad X\tDoctorado\t-\t4\n")
+            (c / "titulos_completados.tsv").write_text("Universidad X\tLetras\tOtro\thttps://r\nUniversidad X\tMultimedia\tTécnico\thttps://r\n")
             (c / "enlaces_descartados.tsv").write_text("Universidad X\thttps://x/bachelor\n")
             (c / "ofertas_descartadas.tsv").write_text("Universidad X\tCiclo\tpide título previo\n")
             (c / "nombres_completos.tsv").write_text("Universidad X\tMultimedia\tMultimedia y de Interacción\n")
@@ -50,6 +51,8 @@ class CorreccionesCatalogo(unittest.TestCase):
         self.assertEqual([(m["carrera_o_programa"], m["nombre_materia"]) for m in datos["materias"]],
                          [("Administración", "Economía"), ("Administración a distancia", "Economía virtual")])
         self.assertEqual(cuenta["duraciones corregidas"], 3)
+        titulo = {c["nombre_carrera"]: c["titulo_otorgado"] for c in datos["carreras"]}
+        self.assertEqual((titulo["Letras"], titulo["Multimedia y de Interacción"]), ("Lic.", "Técnico"))  # never over one that comes
 
     def test_dos_veces_da_lo_mismo(self):
         self.assertEqual(self.aplicar(2)[0], self.aplicar()[0])
