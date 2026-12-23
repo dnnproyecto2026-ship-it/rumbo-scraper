@@ -4334,5 +4334,351 @@
 5
 ]
 ]
+},
+{
+"institucion": "Instituto Universitario de Ciencias Biomédicas de Córdoba",
+"carrera": "Medicina",
+"modalidad": null,
+"fuente": "https://www.iucbc.edu.ar/frontend/pdf/Medicina_Plan%20de%20Estudio%20_%20Estudiar%20en%20C%C3%B3rdoba%20_%20UCBC_compressed.pdf",
+"leido": "2026-12-23",
+"materias": [
+[
+"Anatomía e Imagenología",
+1
+],
+[
+"Histología",
+1
+],
+[
+"Bioquímica",
+1
+],
+[
+"Salud Psico-Social y Comunitaria I",
+1
+],
+[
+"Informática Médica",
+1
+],
+[
+"Historia del Pensamiento y Antropología",
+1
+],
+[
+"Inglés I",
+1
+],
+[
+"Fisiología Sistémica Humana",
+2
+],
+[
+"Biología Celular y Molecular",
+2
+],
+[
+"Microbiología",
+2
+],
+[
+"Salud Psico-Social y Comunitaria II",
+2
+],
+[
+"Metodología de la Investigación e Introducción a la Bioestadística",
+2
+],
+[
+"Ética Médica",
+2
+],
+[
+"Inglés II",
+2
+],
+[
+"Anatomía Patológica y Fisiopatología",
+3
+],
+[
+"Farmacología Básica",
+3
+],
+[
+"Medicina I",
+3
+],
+[
+"Salud Psico-Social y Comunitaria III",
+3
+],
+[
+"Relación Médico – Paciente",
+3
+],
+[
+"Medicina II",
+4
+],
+[
+"Otorrinolaringología",
+4
+],
+[
+"Oftalmología",
+4
+],
+[
+"Ginecología",
+4
+],
+[
+"Cirugía",
+4
+],
+[
+"Diagnóstico por Imágenes",
+4
+],
+[
+"Farmacología Clínica",
+4
+],
+[
+"Epidemiología",
+4
+],
+[
+"Bioética I",
+4
+],
+[
+"Medicina III",
+5
+],
+[
+"Obstetricia",
+5
+],
+[
+"Pediatría",
+5
+],
+[
+"Traumatología",
+5
+],
+[
+"Medicina Legal",
+5
+],
+[
+"Salud Pública",
+5
+],
+[
+"Psiquiatría",
+5
+],
+[
+"Bioética II",
+5
+],
+[
+"Práctica Final Obligatoria",
+6
+]
+]
+},
+{
+"institucion": "Universidad Austral",
+"carrera": "Contador Público",
+"modalidad": null,
+"fuente": "https://www.austral.edu.ar/wp-content/uploads/2023/01/Plan-de-Estudio-Contador-Publico-2026.pdf",
+"leido": "2026-12-23",
+"materias": [
+[
+"Administración I",
+1
+],
+[
+"Historia económica y social",
+1
+],
+[
+"Introducción contabilidad",
+1
+],
+[
+"Contabilidad básica",
+1
+],
+[
+"Antropología",
+1
+],
+[
+"Filosofía",
+1
+],
+[
+"Management II",
+1
+],
+[
+"Álgebra y geometría",
+1
+],
+[
+"Análisis matemático I",
+1
+],
+[
+"Comercialización",
+2
+],
+[
+"Matemática financiera",
+2
+],
+[
+"Economía general",
+2
+],
+[
+"Microeconomía",
+2
+],
+[
+"Estados contables",
+2
+],
+[
+"Comportamiento humano",
+2
+],
+[
+"Estadística I",
+2
+],
+[
+"Derecho empresario I",
+2
+],
+[
+"Análisis matemático II",
+2
+],
+[
+"Teología I",
+2
+],
+[
+"IT & Business Intelligence",
+3
+],
+[
+"Macroeconomía",
+3
+],
+[
+"Costos",
+3
+],
+[
+"Estados contables II",
+3
+],
+[
+"Fundamentos tributación",
+3
+],
+[
+"Finanzas corporativas",
+3
+],
+[
+"Métodos cuantitativos",
+3
+],
+[
+"Derecho público",
+3
+],
+[
+"Teología II",
+3
+],
+[
+"Derecho empresario II",
+3
+],
+[
+"Análisis de Estados Financieros",
+3
+],
+[
+"Doctrina social",
+3
+],
+[
+"Auditoría I",
+4
+],
+[
+"Impuestos I",
+4
+],
+[
+"Dirección estratégica",
+4
+],
+[
+"Control de gestión",
+4
+],
+[
+"Entrepreneurship",
+4
+],
+[
+"Economía de empresa y estrategia de mercado",
+4
+],
+[
+"Contabilidad superior",
+4
+],
+[
+"Contabilidad aplicada a actividades específicas",
+4
+],
+[
+"Derecho empresario III",
+4
+],
+[
+"Ética general",
+4
+],
+[
+"Concursos y quiebras",
+5
+],
+[
+"Auditoría II",
+5
+],
+[
+"Impuestos II",
+5
+],
+[
+"Contabilidad internacional",
+5
+]
+]
 }
 ]

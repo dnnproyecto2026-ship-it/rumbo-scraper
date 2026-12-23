@@ -1048,5 +1048,11 @@
  "ucse": {
   "licenciatura en diseno de la comunicacion visual": "https://www.ucse.edu.ar/wp-content/uploads/2026/12/Lic.-En-Diseno-de-la-Comunicacion-Visual-2026.pdf",
   "licenciatura en psicologia": "https://www.ucse.edu.ar/wp-content/uploads/2021/12/Lic.-Psicologia.pdf"
+ },
+ "iucbc": {
+  "medicina": "https://www.iucbc.edu.ar/frontend/pdf/Medicina_Plan%20de%20Estudio%20_%20Estudiar%20en%20C%C3%B3rdoba%20_%20UCBC_compressed.pdf"
+ },
+ "austral": {
+  "contador publico": "https://www.austral.edu.ar/wp-content/uploads/2023/01/Plan-de-Estudio-Contador-Publico-2026.pdf"
  }
 }
