@@ -4680,5 +4680,922 @@
 5
 ]
 ]
+},
+{
+"institucion": "Universidad Adventista del Plata",
+"carrera": "Ingeniería en Sistemas",
+"modalidad": null,
+"fuente": "https://uap.edu.ar/carreras/ciencias-economicas/ingenieria-en-sistemas/",
+"leido": "2026-12-23",
+"materias": [
+[
+"Programa de formación integral I",
+1
+],
+[
+"Algebra I",
+1
+],
+[
+"Fundamentos de programación",
+1
+],
+[
+"Introducción a la vida universitaria",
+1
+],
+[
+"Matemática discreta",
+1
+],
+[
+"Sistemas de información",
+1
+],
+[
+"Introducción a la cosmovisión bíblica",
+1
+],
+[
+"Algebra II",
+1
+],
+[
+"Algoritmos y estructura de datos",
+1
+],
+[
+"Gestión de datos",
+1
+],
+[
+"Ingeniería del software I",
+1
+],
+[
+"Antropología bíblica",
+1
+],
+[
+"Programa de formación integral II",
+2
+],
+[
+"Análisis matemático I",
+2
+],
+[
+"Arquitectura y organización de computadoras",
+2
+],
+[
+"Física I",
+2
+],
+[
+"Gestión avanzada de datos",
+2
+],
+[
+"Ingeniería de software II",
+2
+],
+[
+"Programación I",
+2
+],
+[
+"Fundamentos del cristianismo",
+2
+],
+[
+"Análisis matemático II",
+2
+],
+[
+"Física II",
+2
+],
+[
+"Ingeniería de software III",
+2
+],
+[
+"Paradigma de programación",
+2
+],
+[
+"Programación II",
+2
+],
+[
+"Sistemas operativos I",
+2
+],
+[
+"Principios bíblicos para un estilo de vida saludables",
+2
+],
+[
+"Programa de formación integral III",
+3
+],
+[
+"Análisis matemático III",
+3
+],
+[
+"Física III",
+3
+],
+[
+"Informática aplicada I",
+3
+],
+[
+"Programación III",
+3
+],
+[
+"Redes y telecomunicaciones I",
+3
+],
+[
+"Responsabilidad social y servicio comunitario",
+3
+],
+[
+"Cálculo numérico",
+3
+],
+[
+"Ética profesional",
+3
+],
+[
+"Física IV",
+3
+],
+[
+"Informática aplicada II",
+3
+],
+[
+"Programación IV",
+3
+],
+[
+"Redes y telecomunicaciones II",
+3
+],
+[
+"Interpretación bíblica de la historia",
+3
+],
+[
+"Administración de recursos informáticos",
+4
+],
+[
+"Programa de formación integral IV",
+4
+],
+[
+"Estadística aplicada",
+4
+],
+[
+"Comunicación de ingles",
+4
+],
+[
+"Redes y telecomunicaciones III",
+4
+],
+[
+"Tecnología eléctrica y electrónica",
+4
+],
+[
+"Teoría de la computación",
+4
+],
+[
+"Ciencia y fe",
+4
+],
+[
+"Data Science",
+4
+],
+[
+"Inteligencia artificial",
+4
+],
+[
+"Productos digitales",
+4
+],
+[
+"Sistemas industriales",
+4
+],
+[
+"Taller de emprendimiento, innovación y creatividad",
+4
+],
+[
+"Historia del cristianismo",
+4
+],
+[
+"Practica supervisada",
+5
+],
+[
+"Programa de formación integral V",
+5
+],
+[
+"Proyecto",
+5
+],
+[
+"Administración de bases de datos",
+5
+],
+[
+"Derecho informático",
+5
+],
+[
+"Sistema operativo II",
+5
+],
+[
+"Taller de comunicación",
+5
+],
+[
+"Relaciones interpersonales y ejercicio profesional",
+5
+],
+[
+"Auditoria informática",
+5
+],
+[
+"Ciberseguridad",
+5
+],
+[
+"Robótica y domótica",
+5
+],
+[
+"Sistemas de apoyo a la toma de decisiones",
+5
+],
+[
+"Movimientos religiosos contemporáneos",
+5
+]
+]
+},
+{
+"institucion": "Universidad Nacional de Jujuy",
+"carrera": "Ingeniería en Informática",
+"modalidad": null,
+"fuente": "https://www.fi.unju.edu.ar/carreras/perfil-alcance/ing-informatica.html",
+"leido": "2026-12-23",
+"materias": [
+[
+"Introducción a la Programación",
+1
+],
+[
+"Álgebra Lineal",
+1
+],
+[
+"Organización de computadoras",
+1
+],
+[
+"Análisis Matemático I",
+1
+],
+[
+"Metodología de la Programación",
+1
+],
+[
+"Análisis Matemático II",
+1
+],
+[
+"Física Mecánica",
+1
+],
+[
+"Estructura de Datos",
+1
+],
+[
+"Matemática Discreta",
+2
+],
+[
+"Teoría de la Información y la Comunicación",
+2
+],
+[
+"Desarrollo Sistemático de Programas",
+2
+],
+[
+"Probabilidades y Estadística",
+2
+],
+[
+"Electricidad y Magnetismo",
+2
+],
+[
+"Bases de Datos",
+2
+],
+[
+"Programación Concurrente",
+2
+],
+[
+"Cálculo Numérico",
+2
+],
+[
+"Lógica Computacional",
+3
+],
+[
+"Sistemas Operativos I",
+3
+],
+[
+"Organización Empresarial y Modelos de Negocios",
+3
+],
+[
+"Modelado Orientado a Objetos",
+3
+],
+[
+"Teoría de Autómatas, Lenguajes y Computación",
+3
+],
+[
+"Sistemas Operativos II",
+3
+],
+[
+"Métodos de Simulación",
+3
+],
+[
+"Formulación, Evaluación de Proyectos Informáticos y Emprendedorismo Digital",
+4
+],
+[
+"Calidad de Software y Testing",
+4
+],
+[
+"Arquitectura de Redes",
+4
+],
+[
+"Ingeniería del Conocimiento",
+4
+],
+[
+"Arquitectura de Computadoras Paralelas",
+4
+],
+[
+"Sistemas de Información",
+4
+],
+[
+"Seguridad y Auditoría Informática",
+4
+],
+[
+"Ingeniería de Software I",
+5
+],
+[
+"Sistemas Inteligentes",
+5
+],
+[
+"Legislación, Ética y Ejercicio Profesional",
+5
+],
+[
+"Ingeniería de Software II",
+5
+],
+[
+"Práctica Profesional Supervisada",
+5
+],
+[
+"Trabajo Final",
+5
+]
+]
+},
+{
+"institucion": "Universidad Nacional de Lanús",
+"carrera": "Licenciatura en Diseño y Comunicación Visual",
+"modalidad": null,
+"fuente": "https://www.unla.edu.ar/carreras/grado/licenciaturas/diseno-y-comunicacion-visual",
+"leido": "2026-12-23",
+"materias": [
+[
+"Taller de Diseño I",
+1
+],
+[
+"Geometría descriptiva aplicada",
+1
+],
+[
+"Medios Expresivos I",
+1
+],
+[
+"Espacio Tipográfico I",
+1
+],
+[
+"Teoría del Diseño I",
+1
+],
+[
+"Lectura y Escritura Profesional",
+1
+],
+[
+"Tecnología I",
+2
+],
+[
+"Computación I",
+2
+],
+[
+"Medios Expresivos II",
+2
+],
+[
+"Taller de Diseño II",
+2
+],
+[
+"Espacio Tipográfico II",
+2
+],
+[
+"Historia de la Comunicación visual",
+2
+],
+[
+"Metodología de la Investigación",
+2
+],
+[
+"Taller de Diseño III",
+3
+],
+[
+"Tecnología II",
+3
+],
+[
+"Computación II",
+3
+],
+[
+"Fotografía",
+3
+],
+[
+"Medios Expresivos III",
+3
+],
+[
+"Espacio Tipográfico III",
+3
+],
+[
+"Historia Social del Diseño",
+3
+],
+[
+"Taller de Diseño IV",
+4
+],
+[
+"Computación III",
+4
+],
+[
+"Taller de Diseño Orientado",
+4
+],
+[
+"Comunicación",
+4
+],
+[
+"Teoría del Diseño II",
+4
+],
+[
+"Semiótica",
+4
+],
+[
+"Video",
+4
+],
+[
+"Taller de Trabajo Final Integrador",
+4
+],
+[
+"Práctica Pre Profesional",
+5
+],
+[
+"Estética",
+5
+],
+[
+"Ética profesional",
+5
+],
+[
+"Idioma Extranjero I",
+5
+],
+[
+"Idioma Extranjero II",
+5
+],
+[
+"Seminario de Pensamiento Nacional y Latinoamericano",
+5
+],
+[
+"Seminario de Justicia y Derechos Humanos",
+5
+]
+]
+},
+{
+"institucion": "Universidad Patagonia Argentina",
+"carrera": "Licenciatura en Ciencia Política y Gobierno",
+"modalidad": null,
+"fuente": "https://upatagonia.edu.ar/ciencia-politica-y-gobierno/",
+"leido": "2026-12-23",
+"materias": [
+[
+"Introducción a la Ciencia Política",
+1
+],
+[
+"Economía I",
+1
+],
+[
+"Derecho Constitucional",
+1
+],
+[
+"Introducción a la Sociología",
+1
+],
+[
+"Taller de Escritura y Oratoria Universitaria",
+1
+],
+[
+"Teoría Política I",
+1
+],
+[
+"Historia Social General",
+1
+],
+[
+"Pensamiento Científico",
+1
+],
+[
+"Introducción al Estudio de las Administraciones",
+1
+],
+[
+"Nivel de Inglés I",
+1
+],
+[
+"Teoría Política II",
+2
+],
+[
+"Introducción y Teoría de las RRII",
+2
+],
+[
+"Economía II",
+2
+],
+[
+"Metodología de la Investigación I",
+2
+],
+[
+"Nivel de Inglés II",
+2
+],
+[
+"Sistemas Políticos Comparados",
+2
+],
+[
+"Historia Latinoamericana y Argentina I",
+2
+],
+[
+"Filosofía Política",
+2
+],
+[
+"Introducción al análisis de las Políticas Públicas",
+2
+],
+[
+"Herramientas y Técnicas informáticas aplicadas a las Ciencias Sociales",
+2
+],
+[
+"Análisis Político",
+3
+],
+[
+"Historia Latinoamericana y Argentina II",
+3
+],
+[
+"Metodología de la Investigación II",
+3
+],
+[
+"Finanzas y Presupuesto Público",
+3
+],
+[
+"Estado y Políticas Públicas en la Argentina",
+3
+],
+[
+"Derecho Público y Administrativo",
+3
+],
+[
+"Teoría de la Administración Pública",
+3
+],
+[
+"Opinión Pública y Comunicación Política",
+3
+],
+[
+"Política Internacional Contemporánea",
+3
+],
+[
+"Estadística para Ciencias Sociales",
+3
+],
+[
+"Políticas Públicas Comparadas",
+4
+],
+[
+"Seminario de Políticas Públicas I: Políticas Sociales y Estructura Social Argentina",
+4
+],
+[
+"Seminario de Políticas Públicas II: Federalismo y Descentralización",
+4
+],
+[
+"Práctica Profesional",
+4
+],
+[
+"Nivel de Inglés III",
+4
+],
+[
+"Bloques Regionales y Globalización",
+4
+],
+[
+"Sociología Política",
+4
+],
+[
+"Programación y Evaluación de Proyectos",
+4
+],
+[
+"Implementación de Políticas Públicas",
+4
+],
+[
+"Políticas Económicas Argentinas",
+4
+]
+]
+},
+{
+"institucion": "Universidad de Flores",
+"carrera": "Nutrición",
+"modalidad": null,
+"fuente": "https://www.uflouniversidad.edu.ar/carrera/nutricion",
+"leido": "2026-12-23",
+"materias": [
+[
+"Anatomía",
+1
+],
+[
+"Bioquímica de la Nutrición",
+1
+],
+[
+"Nutrición Normal",
+1
+],
+[
+"Fisiología",
+1
+],
+[
+"Socioantropología Alimentaria",
+1
+],
+[
+"Salud Ambiental y Alimentación",
+1
+],
+[
+"Introducción a la Salud Pública y Epidemiología",
+1
+],
+[
+"Psicología de la Nutrición",
+1
+],
+[
+"Bromatología y Tecnología de los Alimentos",
+2
+],
+[
+"Nutrición Infanto Juvenil",
+2
+],
+[
+"Técnica Dietética I",
+2
+],
+[
+"Informática y Tic",
+2
+],
+[
+"Bioestadística",
+2
+],
+[
+"Administración en Salud Pública",
+2
+],
+[
+"Inglés Técnico",
+2
+],
+[
+"Técnica Dietética II",
+2
+],
+[
+"Evaluación Nutricional y Antropometría",
+2
+],
+[
+"Economía y Producción de los Alimentos",
+2
+],
+[
+"Microbiología de los Alimentos",
+2
+],
+[
+"Gestión de Servicios de Alimentación I",
+3
+],
+[
+"Nutrición y Salud Pública",
+3
+],
+[
+"Técnica Dietoterápica",
+3
+],
+[
+"Educación Alimentaria",
+3
+],
+[
+"Fisiopatología del Adulto I",
+3
+],
+[
+"Dietoterapia del Adulto I",
+3
+],
+[
+"Gestión de Servicios de Alimentación II",
+3
+],
+[
+"Fisiopatología y Dietoterapia Infantojuvenil",
+3
+],
+[
+"Fisiopatología del Adulto II",
+3
+],
+[
+"Dietoterapia del Adulto II",
+3
+],
+[
+"Taller de Tesis",
+4
+],
+[
+"Metodología de la Investigación en Nutrición",
+4
+],
+[
+"Entrevista Nutricional",
+4
+],
+[
+"Interacción Fármaco Nutriente",
+4
+],
+[
+"Deontología y Ejercicio Profesional",
+4
+],
+[
+"Taller de Integración",
+4
+],
+[
+"Práctica Profesional de Nutrición Clínica y Gestión de Servicios de Alimentación",
+4
+],
+[
+"Taller de Integración II",
+4
+],
+[
+"Práctica Profesional en Nutrición y Salud Pública",
+4
+],
+[
+"Trabajo Integrador Final",
+4
+]
+]
 }
 ]

@@ -733,7 +733,8 @@
   "maestria en educacion inclusiva": "https://www.fhycs.unju.edu.ar/secretaria_posgrado/posgrado_articulo.php?id=122",
   "maestria en estadistica aplicada a la investigacion y a la gestion": "https://www.fce.unju.edu.ar/index.php/node/966",
   "maestria en politicas publicas y desarrollo en contextos regionales": "https://www.fce.unju.edu.ar/node/937",
-  "licenciatura en desarrollo rural": "https://www.fca.unju.edu.ar/media/carrera/Resoluci%C3%B3n_CAFCA_N%C2%BA561-24_ANEXO_%C3%9ANICO_-_LDR_PLAN_DE_ESTUDIOS.pdf"
+  "licenciatura en desarrollo rural": "https://www.fca.unju.edu.ar/media/carrera/Resoluci%C3%B3n_CAFCA_N%C2%BA561-24_ANEXO_%C3%9ANICO_-_LDR_PLAN_DE_ESTUDIOS.pdf",
+  "ingenieria en informatica": "https://www.fi.unju.edu.ar/carreras/perfil-alcance/ing-informatica.html"
  },
  "unl": {
   "especializacion en auditoria medica": "https://www.unl.edu.ar/carreras/especializacion-en-auditoria-medica/?ua_id=",
@@ -758,7 +759,8 @@
   "doctorado en educacion": "https://www.unla.edu.ar/carreras/posgrado/doctorados/educacion",
   "doctorado en salud colectiva": "https://www.unla.edu.ar/carreras/posgrado/doctorados/salud-colectiva",
   "doctorado en salud mental comunitaria": "https://www.unla.edu.ar/carreras/posgrado/doctorados/salud-mental-comunitaria",
-  "especializacion en salud mental comunitaria": "http://www.unla.edu.ar/carreras/posgrado/especializaciones/salud-mental-comunitaria"
+  "especializacion en salud mental comunitaria": "http://www.unla.edu.ar/carreras/posgrado/especializaciones/salud-mental-comunitaria",
+  "licenciatura en diseno y comunicacion visual": "https://www.unla.edu.ar/carreras/grado/licenciaturas/diseno-y-comunicacion-visual"
  },
  "unlam": {
   "doctorado en ciencias juridicas": "https://www.unlam.edu.ar/wp-content/uploads/2024/08/Plan-de-estudio-Doctorado-en-Ciencias-Juridicas.pdf",
@@ -1054,5 +1056,14 @@
  },
  "austral": {
   "contador publico": "https://www.austral.edu.ar/wp-content/uploads/2023/01/Plan-de-Estudio-Contador-Publico-2026.pdf"
+ },
+ "uap": {
+  "ingenieria en sistemas": "https://uap.edu.ar/carreras/ciencias-economicas/ingenieria-en-sistemas/"
+ },
+ "upatagonia": {
+  "licenciatura en ciencia politica y gobierno": "https://upatagonia.edu.ar/ciencia-politica-y-gobierno/"
+ },
+ "uflo": {
+  "nutricion": "https://www.uflouniversidad.edu.ar/carrera/nutricion"
  }
 }
