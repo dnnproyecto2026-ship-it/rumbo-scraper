@@ -3005,5 +3005,690 @@
 6
 ]
 ]
+},
+{
+"institucion": "Universidad Nacional de Tucumán",
+"carrera": "Psicología",
+"modalidad": null,
+"fuente": "https://www.psicologia.unt.edu.ar/oferta-academica/grado-psicologia/",
+"leido": "2026-12-22",
+"materias": [
+[
+"Integración Universitaria",
+1
+],
+[
+"Introducción a la Psicología",
+1
+],
+[
+"Psicología del Curso Vital I",
+1
+],
+[
+"Psicofisiología",
+1
+],
+[
+"Historia de la Psicología",
+1
+],
+[
+"Temas de Antropología Cultural en Psicología",
+1
+],
+[
+"Problemas Sociológicos en Psicología",
+1
+],
+[
+"Temas de Filosofía y Lógica en Psicología",
+1
+],
+[
+"Seminario-Taller: Producción de Textos Científicos",
+1
+],
+[
+"Psicoanálisis (Freud)",
+2
+],
+[
+"Psicología del Curso Vital II",
+2
+],
+[
+"Psicología Social",
+2
+],
+[
+"Estadística Aplicada a la Psicología",
+2
+],
+[
+"Problemas Epistemológicos en Psicología",
+2
+],
+[
+"Neurobiología",
+2
+],
+[
+"Salud Pública / Salud Mental I",
+2
+],
+[
+"Psicopatología I",
+2
+],
+[
+"Evaluación y Diagnóstico Psicológico Infanto-Juvenil",
+3
+],
+[
+"Evaluación y Diagnóstico Psicológico Adulto",
+3
+],
+[
+"Teorías e Investigaciones en el Campo Grupal y Comunitario",
+3
+],
+[
+"Psicopatología II",
+3
+],
+[
+"Métodos Psicométricos",
+3
+],
+[
+"Metodología de la Investigación",
+3
+],
+[
+"Deontología y Ética Profesional",
+3
+],
+[
+"Semiosis Social",
+4
+],
+[
+"Direcciones Contemporáneas de la Psicología",
+4
+],
+[
+"Estrategias de Prevención Psicológica",
+4
+],
+[
+"Psicología de la Personalidad",
+4
+],
+[
+"Psicología Laboral",
+4
+],
+[
+"Psicología Cognitiva",
+4
+],
+[
+"PPS En Evaluación y Diagnóstico Psicológico Infanto-Juvenil",
+4
+],
+[
+"PPS En Evaluación y Diagnóstico Psicológico Adulto",
+4
+],
+[
+"PPS de Intervención o en Investigación",
+5
+],
+[
+"Orientación Vocacional",
+5
+],
+[
+"Psicología Educacional",
+5
+],
+[
+"Psicología Clínica",
+5
+],
+[
+"Psicología Jurídica",
+5
+],
+[
+"Trastornos Psicopatológicos de la Niñez y la Adolescencia",
+5
+],
+[
+"Psicología Clínica en la Niñez y la Adolescencia",
+5
+]
+]
+},
+{
+"institucion": "Universidad Nacional de Tucumán",
+"carrera": "Licenciatura en Economía",
+"modalidad": null,
+"fuente": "https://face.unt.edu.ar/web/programas/app/licenciatura-en-economia.html",
+"leido": "2026-12-22",
+"materias": [
+[
+"Matemática I",
+1
+],
+[
+"Contabilidad Financiera",
+1
+],
+[
+"Principios de Economía I",
+1
+],
+[
+"Matemática II",
+1
+],
+[
+"Administración",
+1
+],
+[
+"Principios de Economía II",
+1
+],
+[
+"Matemática III",
+2
+],
+[
+"Estadística",
+2
+],
+[
+"Derecho y Economía",
+2
+],
+[
+"Economía Matemática",
+2
+],
+[
+"Microeconomía I",
+2
+],
+[
+"Macroeconomía I",
+2
+],
+[
+"Estadística I",
+3
+],
+[
+"Microeconomía II",
+3
+],
+[
+"Macroeconomía II",
+3
+],
+[
+"Econometría I",
+3
+],
+[
+"Comercio Internacional",
+3
+],
+[
+"Finanzas Públicas",
+3
+],
+[
+"Evaluación económica y financiera de proyectos",
+4
+],
+[
+"Macroeconomía III",
+4
+],
+[
+"Crecimiento y desarrollo económico",
+4
+],
+[
+"Microeconomía III",
+4
+],
+[
+"Historia económica y social",
+5
+],
+[
+"Historia del pensamiento económico",
+5
+]
+]
+},
+{
+"institucion": "Universidad Nacional de Tucumán",
+"carrera": "Licenciatura en Administración",
+"modalidad": null,
+"fuente": "https://face.unt.edu.ar/web/programas/app/licenciatura-en-administracion.html",
+"leido": "2026-12-22",
+"materias": [
+[
+"Matemática I",
+1
+],
+[
+"Contabilidad Financiera",
+1
+],
+[
+"Principios de Economía I",
+1
+],
+[
+"Matemática II",
+1
+],
+[
+"Administración",
+1
+],
+[
+"Derecho Empresario I",
+1
+],
+[
+"Costos I",
+2
+],
+[
+"Taller Matemática Financiera",
+2
+],
+[
+"Sistema de información",
+2
+],
+[
+"Estadística",
+2
+],
+[
+"Derecho Societario",
+2
+],
+[
+"Principios de Economía II",
+2
+],
+[
+"Estadística Inferencial",
+3
+],
+[
+"Comportamiento Organizacional",
+3
+],
+[
+"Taller, legislación y práctica impositiva",
+3
+],
+[
+"Contabilidad gerencial",
+3
+],
+[
+"Comercialización I",
+3
+],
+[
+"Organización contable de empresas I",
+3
+],
+[
+"Taller derecho del trabajo y seguridad social",
+3
+],
+[
+"Administración de operaciones I",
+3
+],
+[
+"Finanzas de empresas",
+4
+],
+[
+"Comercialización II",
+4
+],
+[
+"Taller metodología de investigación en administración",
+4
+],
+[
+"Administración de recursos humanos I",
+4
+],
+[
+"Finanzas de empresas II",
+4
+],
+[
+"Administración de operaciones II",
+4
+],
+[
+"Formulación y evaluación de proyectos",
+5
+],
+[
+"Análisis cuantitativo de negocios I",
+5
+],
+[
+"Dirección estratégica I",
+5
+]
+]
+},
+{
+"institucion": "Universidad Nacional de Tucumán",
+"carrera": "Contador Público",
+"modalidad": null,
+"fuente": "https://face.unt.edu.ar/web/programas/app/contador-publico-2018.html",
+"leido": "2026-12-22",
+"materias": [
+[
+"Principios de Economía I",
+1
+],
+[
+"Matemática I",
+1
+],
+[
+"Introducción al sistema de información contable",
+1
+],
+[
+"Matemática II",
+1
+],
+[
+"Administración",
+1
+],
+[
+"Derecho empresario I",
+1
+],
+[
+"Epistemología y lógica",
+2
+],
+[
+"Conceptos de medición",
+2
+],
+[
+"Historia económica y social",
+2
+],
+[
+"Sistemas de información I",
+2
+],
+[
+"Principios de Economía II",
+2
+],
+[
+"Estadística",
+2
+],
+[
+"Derecho empresario II",
+2
+],
+[
+"Matemática financiera",
+3
+],
+[
+"Costos I",
+3
+],
+[
+"Exposición de la información contable",
+3
+],
+[
+"Teoría económica aplicada",
+3
+],
+[
+"Costos II",
+3
+],
+[
+"Sistema administrativo y de control interno I",
+3
+],
+[
+"Sociedades y seguros",
+3
+],
+[
+"Información financiera consolidada y análisis de la información financiera",
+4
+],
+[
+"Finanzas de empresas I",
+4
+],
+[
+"Derecho constitucional y tributario",
+4
+],
+[
+"Auditoría de gestión",
+4
+],
+[
+"Impuestos directos",
+4
+],
+[
+"Derecho del trabajo y la seguridad social",
+4
+],
+[
+"Auditoría de la información",
+5
+],
+[
+"Administración y contabilidad pública I",
+5
+],
+[
+"Concurso y práctica judicial I",
+5
+],
+[
+"Impuestos indirectos y tributación sobre el salario",
+5
+],
+[
+"Práctica profesional supervisada",
+5
+]
+]
+},
+{
+"institucion": "Universidad Autónoma de Entre Ríos",
+"carrera": "Licenciatura en Economía",
+"modalidad": null,
+"fuente": "https://drive.google.com/uc?export=download&id=18jLp8wQhlDPmygEER-fHJ397dG7GjVtX",
+"leido": "2026-12-22",
+"materias": [
+[
+"Introducción a la Economía",
+1
+],
+[
+"Matemática",
+1
+],
+[
+"Informática",
+1
+],
+[
+"Administración I",
+1
+],
+[
+"Contabilidad I",
+1
+],
+[
+"Historia Social y Política",
+1
+],
+[
+"Inglés I",
+1
+],
+[
+"Introducción al Derecho",
+1
+],
+[
+"Macroeconomía",
+2
+],
+[
+"Administración II",
+2
+],
+[
+"Contabilidad II",
+2
+],
+[
+"Estadística I",
+2
+],
+[
+"Geografía Económica",
+2
+],
+[
+"Metodología de la Investigación",
+2
+],
+[
+"Inglés II",
+2
+],
+[
+"Análisis Matemático",
+2
+],
+[
+"Historia Económica Internacional",
+2
+],
+[
+"Microeconomía",
+3
+],
+[
+"Historia del Pensamiento Económico",
+3
+],
+[
+"Finanzas Públicas",
+3
+],
+[
+"Estadística II",
+3
+],
+[
+"Matemática para Economistas",
+3
+],
+[
+"Inglés para Economistas",
+3
+],
+[
+"Econometría I",
+3
+],
+[
+"Cuentas Nacionales",
+3
+],
+[
+"Desarrollo Económico",
+3
+],
+[
+"Economía Monetaria Internacional",
+3
+],
+[
+"Estructura y Política Económica Argentina",
+4
+],
+[
+"Economía Internacional",
+4
+],
+[
+"Matemática Financiera",
+4
+],
+[
+"Economía Agropecuaria",
+4
+],
+[
+"Economía Industrial",
+4
+],
+[
+"Evaluación de Proyectos de Inversión",
+4
+],
+[
+"Epistemología de la Economía",
+4
+],
+[
+"Econometría II",
+4
+],
+[
+"Comercio Internacional",
+4
+],
+[
+"Seminario de Tesis",
+4
+]
+]
 }
 ]

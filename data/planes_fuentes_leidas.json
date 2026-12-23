@@ -969,7 +969,11 @@
   "maestria en matematica": "https://www.facet.unt.edu.ar/posgrado/wp-content/uploads/sites/54/2023/12/Resolucion-Ministerial-63-23-MAG-EN-MATEMATICA.pdf",
   "maestria en produccion animal": "https://faz.unt.edu.ar/_carrera/maestria-en-produccion-animal/",
   "maestria en proyectos de ingenieria": "https://www.facet.unt.edu.ar/posgrado/wp-content/uploads/sites/54/2019/04/RES-4517-17-MAGÍSTER-EN-PROYECTO-DE-INGENIERÍA.pdf",
-  "licenciatura en fisica": "https://www.facet.unt.edu.ar/licfisica/plan-de-estudios/"
+  "licenciatura en fisica": "https://www.facet.unt.edu.ar/licfisica/plan-de-estudios/",
+  "psicologia": "https://www.psicologia.unt.edu.ar/oferta-academica/grado-psicologia/",
+  "licenciatura en economia": "https://face.unt.edu.ar/web/programas/app/licenciatura-en-economia.html",
+  "licenciatura en administracion": "https://face.unt.edu.ar/web/programas/app/licenciatura-en-administracion.html",
+  "contador publico": "https://face.unt.edu.ar/web/programas/app/contador-publico-2018.html"
  },
  "upgpfme 57": {
   "profesorado de educacion primaria": "https://ispmantovani-cha.infd.edu.ar/sitio/wp-content/uploads/sitio/DISEN_O_PRIMARIA2.pdf"
@@ -1033,5 +1037,8 @@
  },
  "uca": {
   "licenciatura en psicopedagogia": "https://uca.edu.ar/es/facultades/facultad-de-derecho-y-ciencias-sociales-del-rosario/carrera-de-grado/psicopedagogia"
+ },
+ "uader": {
+  "licenciatura en economia": "https://drive.google.com/uc?export=download&id=18jLp8wQhlDPmygEER-fHJ397dG7GjVtX"
  }
 }
