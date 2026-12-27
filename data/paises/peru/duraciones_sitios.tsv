@@ -255,3 +255,19 @@ codigo_universidad	programa	nivel	duracion_anios	lo_que_dice	url
 102	Ingeniería Civil	grado	5	Modalidad Presencial Duración 5 años	https://www.upecen.edu.pe/ingenieria-civil/
 102	Obstetricia	grado	5	Modalidad Presencial Duración 5 años	https://www.upecen.edu.pe/obstetricia/
 102	Educación con mención en Matemáticas e Informática	grado	5	Modalidad Presencial Duración 5 años	https://www.upecen.edu.pe/matematica-e-informatica/
+65	Comunicación Corporativa	grado	5	Duración de la carrera 5 años	https://www.utp.edu.pe/carreras-a-distancia/facultad-de-comunicaciones/comunicacion-corporativa
+65	Educación Inicial y Gestión del Aprendizaje	grado	5	Duración de la carrera 5 años	https://www.utp.edu.pe/carreras-a-distancia/facultad-de-educacion/educacion-inicial
+65	Educación Primaria y Gestión del Aprendizaje	grado	5	Duración de la carrera 5 años	https://www.utp.edu.pe/carreras-a-distancia/facultad-de-educacion/educacion-primaria
+65	Diseño Profesional Gráfico	grado	5	Duración de la carrera 5 años	https://www.utp.edu.pe/pregrado/facultad-de-comunicaciones/diseno-profesional-grafico
+39	Segunda Especialidad en Cuidado Enfermero en Salud del Adulto y/o Adulto Mayor (Geriatría y/o Gerontología)	especializacion	1.5	Duración de los estudios Tres semestres Académicos	https://uandina.edu.pe/segunda-especialidad/especialidad/enfermeria
+39	Segunda Especialidad en Ecografía Obstétrica y Monitoreo Fetal	especializacion	1.5	Duración de los estudios Tres semestres académicos	https://uandina.edu.pe/segunda-especialidad/especialidad/obstetricia
+39	Segunda Especialidad en Emergencias Obstétricas y Alto Riesgo Obstétrico	especializacion	1.5	Duración de los estudios Tres semestres académicos	https://uandina.edu.pe/segunda-especialidad/especialidad/obstetricia
+39	Segunda Especialidad en Enfermería en Centro Quirúrgico	especializacion	1.5	Duración de los estudios Tres semestres Académicos	https://uandina.edu.pe/segunda-especialidad/especialidad/enfermeria
+39	Segunda Especialidad en Enfermería: Cuidado Enfermero en Emergencias y Desastres	especializacion	1.5	Duración de los estudios Tres semestres Académicos	https://uandina.edu.pe/segunda-especialidad/especialidad/enfermeria
+39	Segunda Especialidad en Enfermería: Cuidado Enfermero en Paciente Crítico Adulto (UCI)	especializacion	1.5	Duración de los estudios Tres semestres Académicos	https://uandina.edu.pe/segunda-especialidad/especialidad/enfermeria
+39	Segunda Especialidad en Enfermería: Cuidado Materno Infantil con Mención en Neonatología	especializacion	1.5	Duración de los estudios Tres semestres Académicos	https://uandina.edu.pe/segunda-especialidad/especialidad/enfermeria
+39	Segunda Especialidad en Enfermería: Cuidado Materno Infantil con Mención en Pediatría	especializacion	1.5	Duración de los estudios Tres semestres Académicos	https://uandina.edu.pe/segunda-especialidad/especialidad/enfermeria
+39	Segunda Especialidad en Estimulación Pre Natal y Psicoprofilaxis Obstétrica	especializacion	1.5	Duración de los estudios Tres semestres académicos	https://uandina.edu.pe/segunda-especialidad/especialidad/obstetricia
+39	Segunda Especialidad en Ortodoncia y Ortopedia Funcional de Los Maxilares	especializacion	3	Ortodoncia y Ortopedia Maxilar: 06 semestres académicos	https://uandina.edu.pe/segunda-especialidad/especialidad/estomatologia
+39	Segunda Especialidad en Periodoncia e Implantología	especializacion	2	Periodoncia e Implantologia: 04 semestres académicos	https://uandina.edu.pe/segunda-especialidad/especialidad/estomatologia
+39	Segunda Especialidad en Rehabilitación Oral	especializacion	2.5	Rehabilitación Oral: 05 semestres académicos	https://uandina.edu.pe/segunda-especialidad/especialidad/estomatologia
