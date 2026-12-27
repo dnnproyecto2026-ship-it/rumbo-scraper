@@ -251,3 +251,7 @@ codigo_universidad	programa	nivel	duracion_anios	lo_que_dice	url
 72	Contabilidad y Finanzas	grado	5	¿Cuánto dura? 05 años (10 semestres)	https://www.uss.edu.pe/carrera/contabilidad-finanzas
 18	Doctorado en Comunicación	doctorado	3	Duración 36 meses	https://www.ulima.edu.pe/posgrado/doctorado/dc
 18	Maestría en Arquitectura y Cultura del Proyecto	maestria	2	Duración 24 meses	https://www.ulima.edu.pe/posgrado/maestria/macp
+102	Enfermería	grado	5	Modalidad Presencial Duración 5 años	https://www.upecen.edu.pe/enfermeria/
+102	Ingeniería Civil	grado	5	Modalidad Presencial Duración 5 años	https://www.upecen.edu.pe/ingenieria-civil/
+102	Obstetricia	grado	5	Modalidad Presencial Duración 5 años	https://www.upecen.edu.pe/obstetricia/
+102	Educación con mención en Matemáticas e Informática	grado	5	Modalidad Presencial Duración 5 años	https://www.upecen.edu.pe/matematica-e-informatica/
