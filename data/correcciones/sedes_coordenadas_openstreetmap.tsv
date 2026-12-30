@@ -305,3 +305,116 @@ ca80d8e7-70c4-40ba-a185-96dad79dabed	PE	Universidad Autónoma de Ica S.A.C.	Ica	
 407e95de-d595-416c-9148-ff1653782703	PE	Universidad Antonio Ruiz de Montoya	Lima	-12.0700291	-77.0588500	Universidad Antonio Ruiz de Montoya	way/436267029	amenity/university
 13e65d0e-edee-4fdc-b005-94ec890e4c3f	PE	Universidad Andina del Cusco	Puerto Maldonado	-12.5935365	-69.1805554	Universidad Andina del Cusco	way/1541042290	amenity/university
 f3e84777-0be3-479e-8dfd-e63a6fcd6bc3	PE	Pontificia Universidad Católica del Perú	Lima	-12.0691658	-77.0799348	Pontificia Universidad Católica del Perú	way/387031740	amenity/university
+208a7c88-94b3-4492-8843-6db4589b1222	CL	Universidad Técnica Federico Santa María	San Joaquín	-33.4910791	-70.6190095	Universidad Técnica Federico Santa María Campus San Joaquín	way/157450164	amenity/university
+2b533048-54c5-489e-b8b5-47bf3f56cd74	CL	Universidad Tecnológica Metropolitana	Ñuñoa	-33.4663427	-70.5972806	Universidad Tecnológica Metropolitana (Campus Nuñoa)	way/728815819	amenity/university
+aaf1ce1b-a9ab-4156-a4b3-6b72bd20e073	CL	IP Aiep	Antofagasta	-23.6481133	-70.3997577	Instituto Profesional AIEP	way/241960862	amenity/college
+4208bbe6-4fbe-48d7-b120-f9dde5f7c7ef	CL	IP Aiep	Chillán	-36.6029906	-72.1081449	AIEP	way/1482154022	amenity/college
+861ad647-1510-4f1c-95fd-6e00bb86fccb	CL	IP Aiep	San Fernando	-34.5816262	-70.9885315	AIEP	way/543919995	amenity/college
+1aa93ddb-02b8-496b-990f-810788fe7f1c	CL	IP Aiep	Curicó	-34.9902377	-71.2447755	AIEP	node/5148874434	amenity/college
+9410e351-315a-4783-9e2f-18b23858dfbf	CL	IP Aiep	Valparaíso	-33.0270986	-71.5498854	AIEP	way/987540153	amenity/college
+8e8be43b-cb4b-41f9-91bf-f604c66fd83c	CL	IP Aiep	Temuco	-38.7363815	-72.6018993	Instituto AIEP Temuco	way/107937658	amenity/college
+4df731f7-9442-41cc-8541-56bcf895626b	CL	IP Aiep	Viña del Mar	-33.0270986	-71.5498854	AIEP	way/987540153	amenity/college
+921e5bf5-997b-424e-89bf-73877558a42c	CL	IP Chileno Británico de Cultura	Santiago	-33.4409853	-70.6449969	Instituto Chileno Británico de Cultura	way/447262100	amenity/school
+48940b46-0df1-4eb6-b1b5-6b7340b231af	CL	IP Duoc UC	Las Condes	-33.4001115	-70.5070870	Duoc UC	way/121083286	amenity/college
+87b5a1c9-26d6-456c-9d0c-f04069592c3e	CL	IP Duoc UC	Santiago	-33.4001115	-70.5070870	Duoc UC	way/121083286	amenity/college
+21936b1d-c27c-4ebf-9f79-4f7276a42433	CL	IP Duoc UC	Viña del Mar	-33.0346988	-71.5337080	Duoc UC - Sede Viña del Mar	way/155375476	amenity/college
+8c13ebc1-83c1-4224-92fb-2b36cb93036e	CL	IP Aiep	Calama	-22.4477953	-68.9204052	AIEP	node/5265069640	amenity/college
+af9fc6ad-803e-465c-be79-a0e9ccb59941	CL	IP Aiep	Castro	-42.4768119	-73.7651947	Instituto Profesional AIEP Castro	node/11125525763	amenity/school
+41a21b3a-066e-41ad-b53d-50c77c744e9f	CL	IP Duoc UC	Concepción	-36.7954289	-73.0626081	Duoc UC	way/109901937	amenity/college
+87ba8f6f-7e5c-4e86-b19b-17a07b4aa982	CL	Pontificia Universidad Católica de Chile	Macul	-33.4987744	-70.6106795	Pontificia Universidad Católica de Chile (Campus San Joaquín)	way/41391280	amenity/university
+a58214e2-af9c-46b9-9181-c3136475e37b	CL	IP Duoc UC	Melipilla	-33.6945536	-71.2137016	Duoc UC Sede Melipilla	way/550752690	amenity/college
+3a0e9570-87e9-4899-82aa-0843415490bf	CL	IP Duoc UC	Puente Alto	-33.5985690	-70.5792277	Duoc UC Puente Alto	way/232099205	amenity/college
+dc513efe-4e67-400f-a1ba-7cd1ff6c0fb4	CL	IP Duoc UC	San Bernardo	-33.5988605	-70.7052950	Duoc UC (Sede San Bernardo)	way/302407423	amenity/university
+57c8bd36-d656-454f-8550-b3a684381efa	CL	IP Duoc UC	Valparaíso	-33.0444752	-71.6154926	DUOC UC Sede Valparaíso	way/332224145	amenity/college
+e411cedc-fce6-46d4-9bc5-6be0c08ee12e	CL	IP Duoc UC	San Joaquín	-33.4999615	-70.6166289	DUOC UC San Joaquín	way/138285225	amenity/college
+bb96b620-17bb-471a-8b8e-964328b3f8f0	CL	IP Duoc UC	Arauco	-37.2474612	-73.2946148	Duoc UC	way/197537887	amenity/college
+06010bdd-f736-4dcd-b742-c9617ed42f9c	CL	IP Duoc UC	Villarrica	-39.2774331	-72.2244295	Duoc UC Campus Villarrica	way/978752048	amenity/college
+74242664-6af5-4afa-a501-bd2fc41ae68d	CL	IP Eatri	Providencia	-33.4391773	-70.6277582	Instituto Profesional EATRI	way/712431795	amenity/university
+15833547-3450-485b-a625-06670882f907	CL	IP Aiep	Santiago	-33.4535302	-70.6712786	AIEP	way/1046950131	amenity/university
+d510f3a7-7e8f-4600-9fef-fad622f8418b	CL	IP Escuela de Contadores Auditores de Santiago	Providencia	-33.4181355	-70.6022420	Escuela de Contadores Auditores de Santiago	node/5359487815	amenity/college
+b159351f-95cd-4cb1-9e9d-856e40ddfc7a	CL	IP Inacap	Antofagasta	-23.5600590	-70.4001666	Inacap	way/171582418	amenity/university
+bf429637-d5ef-4060-b85a-da3b9dd87f70	CL	IP Inacap	Calama	-22.4476501	-68.9284732	INACAP	way/144751707	amenity/university
+4f39b6e5-c489-48e0-be9b-5ecdff5f3610	CL	IP Inacap	Chillán	-36.5942404	-72.1037147	Inacap	way/491982284	amenity/university
+e04884da-51cd-41bb-8ee9-e4d48cabf521	CL	IP Inacap	Copiapó	-27.3602183	-70.3348116	INACAP	way/156488411	amenity/university
+fb7945c1-a9dd-4114-ac6e-69bc3029704d	CL	IP Inacap	Coyhaique	-45.5834847	-72.0767373	Inacap	way/680634367	amenity/university
+33717e20-bed9-4487-81a9-38e3476c31aa	CL	IP Inacap	Curicó	-34.9790478	-71.2110555	INACAP	way/407976615	amenity/college
+638c68b5-82b9-40a8-8269-1291c4f7e421	CL	IP Inacap	Iquique	-20.2716032	-70.1258457	Centro de Formación Técnica INACAP Iquique	way/619495877	amenity/school
+827a94af-ca5d-4184-9bfa-feffc9c03ec6	CL	IP Inacap	La Granja	-33.5432624	-70.6278636	Inacap La Granja	way/1099771891	amenity/college
+e3d000c0-0b19-4027-84df-67909647a591	CL	IP Inacap	La Serena	-29.9063735	-71.2669887	Inacap La Serena	way/90926645	amenity/university
+c8f3ac1a-14b2-427c-a820-36d74038c768	CL	IP Inacap	Maipú	-33.4804292	-70.7560107	INACAP Maipú	way/131845162	amenity/university
+625bebdb-7cb1-4fd5-8359-df76f710b0db	CL	IP Inacap	Osorno	-40.5811862	-73.1113848	INACAP	way/320375540	amenity/university
+8f3291a0-5d52-4129-8475-dfce5f403574	CL	IP Inacap	Puente Alto	-33.5854870	-70.5819525	Inacap Puente Alto	way/233473657	amenity/college
+23bf5208-334a-4972-8805-378c7845255a	CL	IP Inacap	Puerto Montt	-41.4649453	-72.9391515	Inacap	way/613510792	amenity/university
+fcadc9f5-27d3-434b-93d8-9a2bb63359ca	CL	IP Inacap	Punta Arenas	-53.1313266	-70.8799329	Inacap	way/173222970	amenity/university
+7848adc4-5aa8-4acb-9c01-b154c335095a	CL	IP Inacap	Rancagua	-34.1356353	-70.7399853	INACAP	way/143585124	amenity/university
+82d4536e-079d-4956-be2e-da41abd9e697	CL	IP Inacap	Renca	-33.4056962	-70.6829124	Inacap (Sede Renca)	way/123986899	amenity/university
+5dfba676-f186-434f-be29-74472a44477d	CL	IP Inacap	Ñuñoa	-33.4527919	-70.5922818	INACAP Ñuñoa	way/568779857	amenity/university
+581e7275-b88d-4d55-9cfa-931b8391bc1d	CL	IP Ipg	Providencia	-33.4332608	-70.6253731	Instituto Profesional IPG	node/10997669346	amenity/university
+e255c0c0-00c2-41fc-96e5-87687c397dee	CL	IP Ipg	Arauco	-37.2454940	-73.3146114	Instituto Profesional IPG - Sede Arauco	way/597015221	building/college
+eb2aa2c2-6859-4dd4-b67e-639826c52fdb	CL	IP Ipg	Concepción	-36.8229983	-73.0385482	Instituto IPG Concepción	node/11175046500	amenity/college
+1d3ea9c1-54de-4435-9ad7-c2b9c89f3901	CL	IP Ipg	La Unión	-40.2978888	-73.0826406	Instituto Profesional IPG la Union	node/11125973260	amenity/school
+69e9c784-d4b5-4df1-905f-4f158c469270	CL	IP Santo Tomás	Iquique	-20.2396291	-70.1450347	Universidad Santo Tomás	way/394797516	amenity/university
+1a78257c-9899-4b8c-9dbf-7a4707fc8053	CL	IP Santo Tomás	San Joaquín	-33.4990860	-70.6168130	IP Santo Tomás San Joaquín	way/619276951	amenity/college
+6ba1e63d-c90c-4eeb-ac3e-7b0b76e1e590	CL	IP Santo Tomás	Temuco	-38.7350471	-72.6021605	Universidad Santo Tomás Temuco	way/251078612	amenity/university
+ccd8cfbb-c5c2-4d02-a738-9e64779a8588	CL	IP Santo Tomás	Copiapó	-27.3434528	-70.3657431	Universidad Santo Tomás	way/589871466	amenity/university
+17112ef3-11f7-4719-8fc6-3dbcd2a60b4e	CL	IP Santo Tomás	Rancagua	-34.1712616	-70.7359598	Santo Tomás	way/225868133	amenity/university
+2647aae6-de07-4dd2-8d61-7ed0952d7222	CL	IP Santo Tomás	Puerto Montt	-41.4727419	-72.9291310	Universidad Santo Tomás	way/116223558	amenity/university
+3b9d490c-1cb1-41fa-9ac8-9d6d66f6ef29	CL	IP Santo Tomás	Los Ángeles	-37.4703800	-72.3492288	Santo Tomás	way/1065499937	amenity/university
+0fea6588-43b6-4760-8b64-2e67eb3535c1	CL	IP Santo Tomás	Ovalle	-30.6047516	-71.2047018	Universidad Santo Tomas	way/319760577	amenity/university
+c303ef69-1bf7-41f5-8c2a-56b1cdd013e1	CL	IP Santo Tomás	Punta Arenas	-53.1578552	-70.9051856	SeDe Santo Tomás Punta Arenas	node/11126044697	amenity/university
+8b6615b9-7166-4b28-a129-d133f43e4f81	CL	IP Santo Tomás	Talca	-35.4285293	-71.6728107	Universidad Santo Tomás Talca	way/1205303543	amenity/college
+7a3418b0-ee88-409b-a992-5d5833776b4f	CL	CFT Ceduc - UCN	Castro	-42.5039759	-73.7865213	CEDUC UCN Sede Chiloé	way/1425629644	amenity/university
+35bf7f81-6b62-41d9-beb3-2581d4d40746	CL	CFT de Enac	Santiago	-33.4478679	-70.6662013	Centro de Formación Técnica ENAC	node/5904048861	amenity/college
+47f36a74-806c-4363-9e94-b03fe013284d	CL	CFT Ceduc - UCN	Lebu	-37.6113392	-73.6593660	CEDUC UCN Lebu	way/161790021	amenity/college
+1c241280-802c-4730-ab49-1d9478c665cd	CL	CFT del Medio Ambiente	Buin	-33.7311238	-70.7385058	Centro de Formación Técnica del Medio Ambiente SeDe Buin	node/8759155311	amenity/university
+fd0947e5-7371-4a45-95df-fc4d0b7abe6e	CL	CFT Escuela Culinaria Francesa	Las Condes	-33.4219175	-70.5794206	Escuela Culinaria Francesa	node/10989562760	amenity/university
+00b0964e-c2f5-4749-bf02-2a2642fe28ae	CL	CFT Laplace	Los Andes	-32.8309141	-70.5989072	Centro de Formación Técnica Laplace	node/11444015465	amenity/college
+6efd99fa-f832-432e-b455-e7ca24af2459	CL	CFT Manpower	Santiago	-33.4377738	-70.6387863	Centro de Formación Técnica Manpower	way/886376373	building/university
+4df828be-01b8-41a8-95ed-2ee9bb7077b3	CL	CFT Pucv	La Calera	-32.7895178	-71.1863108	Centro de Formación Técnica PUCV. La Calera	node/11444035660	amenity/college
+becb51fe-85ed-40e7-b381-53a605a09c3b	CL	CFT Pucv	La Ligua	-32.4508029	-71.2314881	Centro de Formación Técnica PUCV. La Ligua	node/11444076704	amenity/college
+215569ba-3f12-4747-bdd2-d99010dc6e68	CL	CFT Pucv	Quillota	-32.8839653	-71.2420450	Centro de Formación Técnica PUCV	way/169400242	amenity/college
+ed032700-1099-47ab-bf3f-3315a629975d	CL	CFT Pucv	Viña del Mar	-33.0128218	-71.5424594	Centro de Formación Técnica PUCV Sede Viña del Mar	way/605426678	building/university
+fe3e4fc3-ae23-4e90-96ef-bfb5214b897a	CL	CFT Santo Tomás	Arica	-18.4834106	-70.3101844	Universidad Santo Tomás	way/197112442	amenity/university
+8749f9b6-87f4-4934-8e3b-be066f837bbd	CL	CFT Santo Tomás	Talca	-35.4285293	-71.6728107	Universidad Santo Tomás Talca	way/1205303543	amenity/college
+e834a768-d455-44b1-8ffe-a6d8678803ca	CL	CFT Santo Tomás	Temuco	-38.7350471	-72.6021605	Universidad Santo Tomás Temuco	way/251078612	amenity/university
+42c7d1ea-444b-4a99-8ccd-61eb23db28b4	PE	Universidad Nacional de Cajamarca	Cajabamba	-7.6086938	-78.0604316	Universidad Nacional de Cajamarca Sede Cajabamba	node/13082835585	amenity/university
+27445dfc-4f6d-4102-bc3b-d59030618d61	PY	Universidad Nacional del Este	Itakyry	-25.0904827	-54.9616402	Filial Itakyry-Universidad Nacional del Este	way/975722569	amenity/university
+31268aa1-6933-4a0c-9e01-52c476676f78	CL	IP Iacc	Providencia	-33.4451812	-70.6223853	Instituto Profesional IACC	way/1065968371	amenity/college
+888e280f-be34-434c-a1f0-cd4cf5d30476	CL	IP Santo Tomás	Antofagasta	-23.6349210	-70.3942381	Universidad Santo Tomás	way/178898178	amenity/university
+e744d4d2-ab3e-4135-9e74-8549f7d7d995	CL	IP Santo Tomás	Arica	-18.4834106	-70.3101844	Universidad Santo Tomás	way/197112442	amenity/university
+fc5a7c4b-388a-4418-ac1c-6a3229538bfd	CL	IP Inacap	San Pedro de la Paz	-36.8517377	-73.1310777	INACAP San Pedro de la Paz	way/714661764	amenity/university
+cdfbb11b-4b3e-4e1b-a360-9bbf7c30536e	CL	IP Inacap	Santiago	-33.4435200	-70.6623106	INACAP Santiago Centro	way/185601406	amenity/university
+03404f30-6829-41f4-a852-11fd4b8b18c5	CL	IP Inacap	Talca	-35.4374205	-71.6241334	INACAP Talca	way/362869216	amenity/university
+049167f3-d264-42be-bc95-9d07a4453696	CL	IP Aiep	Concepción	-36.8322645	-73.0571247	AIEP	way/472276193	amenity/college
+a6687d6b-62f9-471c-a70e-4b7ce2635677	CL	IP Aiep	La Serena	-29.9151005	-71.2587652	AIEP	way/186334283	building/university
+b0e19212-08ae-409e-8bec-a658d2122118	CL	IP Aiep	Los Ángeles	-37.4686045	-72.3542362	Instituto AIEP	way/385508866	amenity/university
+5e89d025-19d4-448c-a0dc-983c33206b5e	CL	IP Aiep	Maipú	-33.5092235	-70.7579522	AIEP SeDe Maipu	node/10989955449	amenity/university
+4983a9cf-fd40-40ab-a331-f794a098d6d1	CL	IP Aiep	Osorno	-40.5742763	-73.1248913	Instituto Profesional AIEP Osorno	way/1160550978	amenity/university
+9a2c0c3f-2309-4ffc-8d5d-a35235d64edd	CL	IP Aiep	Puerto Montt	-41.4696266	-72.9350419	AIEP Instituto Profesional	relation/9193348	amenity/university
+d44d0999-ce0d-473d-ad2f-59f4b31997f0	CL	IP Aiep	Rancagua	-34.1702495	-70.7359913	Instituto Profesional AIEP	way/604780866	amenity/college
+238489e1-7b9c-4d16-9755-25c1906b19b1	CL	IP Aiep	San Antonio	-33.5954016	-71.6108373	Instituto Profesional AIEP	way/1180369493	building/college
+f4a47864-516f-4801-996b-16deb3a64c8e	CL	IP Aiep	San Bernardo	-33.5956596	-70.7073125	AIEP San Bernardo	node/10653398554	amenity/university
+12a7617e-2d68-446a-bd3c-7dd953147090	CL	IP Aiep	San Felipe	-32.7562017	-70.7209553	AIEP San Felipe	node/1235207404	amenity/college
+e3cfb383-7461-4928-928a-f19f2b0d00a2	CL	IP Aiep	Talca	-35.4243513	-71.6578212	AIEP	way/637058202	building/university
+ea925f2e-2563-4584-8ffe-41a868c7bfa6	PE	Universidad Nacional de Trujillo	Huamachuco	-7.8282010	-78.0540296	Sucursal Universidad Nacional de Trujillo	node/12324113107	amenity/university
+b6a9b9e8-390b-4b20-aea9-9b1bbf569fba	CL	CFT Ceduc - UCN	Hualpen	-36.7840929	-73.0864007	CEDUC UCN Hualpén	way/1205301841	amenity/college
+a0faf12f-18de-41bc-92ee-82e3af36fa22	PE	Universidad Nacional de Frontera	Sullana	-4.9118398	-80.7292117	Universidad Nacional de Frontera Sullana	way/393012528	amenity/university
+7071321c-95b6-431c-a80d-84b9e7e38fc3	CL	CFT Santo Tomás	Antofagasta	-23.6349210	-70.3942381	Universidad Santo Tomás	way/178898178	amenity/university
+0438df51-ec37-4883-8a8d-0ea67dc04235	CL	CFT Santo Tomás	Copiapó	-27.3434528	-70.3657431	Universidad Santo Tomás	way/589871466	amenity/university
+ba0f728a-80c2-4bc4-bbab-5c84a2043773	CL	CFT Santo Tomás	Iquique	-20.2396291	-70.1450347	Universidad Santo Tomás	way/394797516	amenity/university
+76ae8513-3d1f-4f88-8d09-7f019a9f72b9	CL	CFT Santo Tomás	Los Ángeles	-37.4703800	-72.3492288	Santo Tomás	way/1065499937	amenity/university
+5c4f09b5-859c-4805-b15c-93a68ce0a79c	CL	CFT Santo Tomás	Puerto Montt	-41.4727419	-72.9291310	Universidad Santo Tomás	way/116223558	amenity/university
+68a96158-4875-489a-92c8-fbcfdec548bd	CL	CFT Santo Tomás	Punta Arenas	-53.1578552	-70.9051856	SeDe Santo Tomás Punta Arenas	node/11126044697	amenity/university
+5140d981-8d2f-4427-b738-94aeaeea2ff4	CL	CFT Santo Tomás	Ovalle	-30.6047516	-71.2047018	Universidad Santo Tomas	way/319760577	amenity/university
+e52e2de9-7f69-4114-9343-c00c9e9437c9	CL	IP Duoc UC	La Florida	-33.5165615	-70.5999848	DUOC UC	node/4429282741	amenity/college
+3feb58c0-f2f8-4e75-807a-9df056dbf0e8	CL	Universidad Adolfo Ibáñez	Peñalolén	-33.4884163	-70.5094354	Campus Peñalolén Universidad Adolfo Ibáñez	way/229040812	amenity/university
+a81b237c-3265-4e9b-9bad-41356b04f646	CL	Universidad Adolfo Ibáñez	Viña del Mar	-33.0196718	-71.5304035	Universidad Adolfo Ibáñez (Campus Viña del Mar)	way/315020119	amenity/university
+7f9ab325-e4d6-4fa7-9adb-b27803277f2a	CL	Universidad Andrés Bello	Las Condes	-33.3763534	-70.5045653	Universidad Andrés Bello - Campus Casona	way/106536233	amenity/university
+92714cad-9340-419b-b019-9c6495d2a5c3	CL	Universidad Andrés Bello	Viña del Mar	-33.0131574	-71.5412447	Universidad Andrés Bello (Campus Viña del Mar)	way/629267252	amenity/university
+7b36ad30-df8d-4755-a211-93d952cb2915	CL	Universidad de Concepción	Chillán	-36.5980845	-72.0816371	Universidad de Concepción (Campus Chillán)	way/147220987	amenity/university
+101f8f1f-6b81-45a3-9758-16be00b96581	CL	Universidad de la Frontera	Pucon	-39.2740038	-71.9800382	Universidad de La Frontera Campus Pucón	way/181098469	amenity/university
+d1b12853-758a-4ed5-9aec-39a2eb627c52	CL	Universidad de las Americas	Melipilla	-33.6729844	-71.2131347	Universidad de las Américas (Campus Melipilla)	way/193356431	amenity/university
+5dbe528e-0690-42bd-84e7-fb7cacc08b62	CL	Universidad de Valparaíso	Santiago	-33.4921900	-70.6510912	Universidad de Valparaíso Campus Santiago	way/450864460	amenity/university
+437a056b-8a88-4b9e-b567-79baad4747a1	CL	Universidad del Alba	Chillán	-36.5691588	-72.0958819	Universidad del Alba Chillan	way/183501644	amenity/university
+f4381d79-f422-4ac1-bf7b-d8f87a183b57	CL	Universidad del Alba	La Serena	-29.9290131	-71.2729031	Universidad del Alba SeDe La Serena	way/375442761	amenity/school
+00e82399-a824-4aaf-a7ad-8b1ba318436f	PE	Universidad Continental S.A.C.	Ica	-14.0500559	-75.7503999	Universidad Continental Campus Ica	way/306990776	amenity/university
