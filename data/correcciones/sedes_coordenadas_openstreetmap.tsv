@@ -1,0 +1,307 @@
+sede_id	pais	institucion	ciudad	latitud	longitud	nombre_en_openstreetmap	objeto_openstreetmap	tipo
+881ae2ed-79ca-405e-a7da-afe44d80a75d	PY	Universidad Americana	Asunción	-25.2786806	-57.5995474	universidad americana	way/1323742164	amenity/university
+c78588c6-c65b-497a-badf-6343ee8ac3c5	PY	Universidad Americana	Ciudad del Este	-25.5195595	-54.6173740	Universidad Americana	way/458778289	amenity/university
+26f69110-833f-4892-a3a3-6dc056758944	PY	Universidad Americana	Encarnación	-27.3333186	-55.8667241	Universidad Americana	way/859358407	amenity/university
+7c4965fa-67d2-49ff-8702-5bf888926af2	PY	Universidad Autónoma de Asunción	Asunción	-25.2875174	-57.6430834	Universidad Autónoma de Asunción (UAA)	way/274352578	amenity/university
+971a6577-e2f8-4238-b982-370edadb923d	PY	Universidad Autónoma de Encarnación	Encarnación	-27.3374885	-55.8602394	Universidad Autónoma de Encarnación - UNAE	way/727148054	amenity/university
+cc7ea0d5-9635-4e13-8bae-957a599c06f9	PY	Universidad Autónoma de Encarnación	Ciudad del Este	-25.5164629	-54.6285369	Universidad Autónoma de Encarnación	way/588156869	building/university
+a4d21a8b-f99c-4a64-a974-c51f5a7b4f6c	PY	Universidad Autónoma de Encarnación	Hohenau	-27.0707958	-55.6394237	UNAE - Universidad Autonoma de Encarnación	way/655419717	building/university
+5079deec-ac55-480b-99e9-cd67c8c9bca4	PY	Universidad Autónoma del Sur	Asunción	-25.2912509	-57.6213752	Universidad Autonoma del Sur (UNASUR)	way/365357556	building/university
+6b19d895-c264-4a79-8b50-7c0fb03e0120	BO	Universidad Salesiana de Bolivia	La Paz	-16.4776471	-68.1495042	Universidad Salesiana de Bolivia	way/188409710	amenity/university
+604787c0-2397-4ccc-8f9d-bcb9a4509fcb	PY	Universidad Católica “Nuestra Señora de la Asunción”	Asunción	-25.3259386	-57.6380694	"Universidad Católica ""Nuestra Señora de la Asunción"""	way/130888813	amenity/university
+2b47244d-cb48-43d4-a792-6d906d9ecc6d	PY	Universidad Católica “Nuestra Señora de la Asunción”	Carapeguá	-25.7818799	-57.2483431	Universidad Católica Nuestra Señora de la Asunción	way/517716335	amenity/university
+6c0db3a4-6b4d-4c98-98b5-a023a9ada753	BO	Universidad Privada del Valle	Sucre	-19.0274935	-65.2597969	Universidad Privada del Valle	way/710694056	amenity/university
+360c25e6-6b30-49f1-9cbc-dec17861ac27	BO	Universidad Privada del Valle	La Paz	-16.5034252	-68.1199207	Universidad Privada del Valle	way/323913748	amenity/university
+3d6bbc2d-dfff-45f0-b601-3945511285ad	PE	Universidad Católica Sedes Sapientiae	Chulucanas	-5.1313311	-80.1736884	Universidad Catolica Sedes Sapientiae- Filial Chulucanas	node/11697425315	amenity/university
+eea788b7-599c-466a-a2e1-8c860cbe1026	PY	Universidad Católica “Nuestra Señora de la Asunción”	Encarnación	-27.3326063	-55.8707133	"Universidad Católica ""Nuestra Señora de la Asunción"	node/4980588916	amenity/university
+a6ff6778-6a62-420b-b77b-52f6779275d8	PY	Universidad Católica “Nuestra Señora de la Asunción”	Concepción	-23.4092440	-57.4471849	Universidad Católica Nuestra Señora de la Asuncion - Concepcion	way/1348094032	amenity/university
+e94ba6c4-1239-43cd-ad8d-3c7fa8775909	PY	Universidad Central del Paraguay	Pedro Juan Caballero	-22.5501390	-55.7306659	Universidad Central del Paraguay	way/681417325	building/college
+5d723f88-3dd0-4320-b408-f35478acf581	PY	Universidad Central del Paraguay	Ciudad del Este	-25.5194889	-54.6194319	Universidad Central del Paraguay - UCP	way/1055110783	building/yes
+9b572555-74b6-47ae-a2d4-ec2d10588cf1	PY	Instituto Superior Profesional Avanzado (ISPA)	Encarnación	-27.3399684	-55.8679503	Instituto Superior Profesional Avanzado (ISPA)	way/508504464	amenity/college
+bea972f9-0282-4d0c-bf9d-60b407b01556	PE	Universidad César Vallejo S.A.C.	Chimbote	-9.0764739	-78.5937923	Universidad César Vallejo	way/519828072	building/university
+a5410688-66fe-43c0-9bc1-81de0ddbebf5	PE	Universidad César Vallejo S.A.C.	Moyobamba	-6.0570152	-76.9715246	Universidad César Vallejo	way/1020087977	amenity/university
+07658464-bd8b-4a3d-b848-b84c36a31313	BO	Universidad Amazónica de Pando	Cobija	-11.0349256	-68.7592145	Universidad Amazónica de Pando	relation/12849536	amenity/university
+939694a9-ee18-44a6-9c06-21ad9dc5daf0	BO	Universidad Autónoma Juan Misael Saracho	Tarija	-21.5466584	-64.7224178	Universidad Autónoma Juan Misael Saracho	way/94707526	amenity/university
+9aad2149-0142-47ba-8965-7b266db16068	PE	Universidad Científica del Sur S.A.C.	Lima	-12.2226923	-76.9768847	Universidad Científica del Sur	way/371941313	amenity/university
+95d56e1f-21c6-41d8-84ad-3ea06ee3aa57	BO	Universidad Autónoma Gabriel René Moreno	Santa Cruz de la Sierra	-17.7757488	-63.1959019	Universidad Autónoma Gabriel René Moreno	relation/3366971	amenity/university
+e7a59a88-0a0b-4741-a433-b9753a6a00dc	BO	Universidad Técnica de Oruro	Oruro	-17.9900761	-67.1377342	Universidad Técnica de Oruro	way/721056391	amenity/university
+191ffeb3-177d-455c-b244-48a0e26ff445	CL	Universidad San Sebastián	Concepción	-36.8130912	-73.0434022	Universidad San Sebastián	way/114254370	amenity/university
+fc28eb04-d1f7-4411-ba65-b097723d2d20	CL	Universidad San Sebastián	Puerto Montt	-41.4699136	-72.9060919	Universidad San Sebastián	way/260036346	amenity/university
+c8394810-b97d-488a-aa77-926c9a013794	CL	Universidad San Sebastián	Santiago	-33.4460529	-70.6679426	Universidad San Sebastián	way/447779286	amenity/school
+16c88e80-05c3-47d0-8c99-c210eab97f34	CL	Universidad San Sebastián	Valdivia	-39.8217209	-73.2490119	Universidad San Sebastián	way/1312026971	amenity/university
+af1b9dfd-4d61-4ddc-9403-a3a27e4f9ef8	CL	Universidad Santo Tomás	La Serena	-29.9009417	-71.2605205	Universidad Santo Tomás - Sede Libertad	way/181022561	amenity/university
+204d0a37-264d-4ed5-afed-9310708f8419	CL	Universidad Santo Tomás	Talca	-35.4285293	-71.6728107	Universidad Santo Tomás Talca	way/1205303543	amenity/college
+89f0b321-1d4f-4b92-924f-558f5dbbbb95	CL	Universidad Santo Tomás	Valdivia	-39.8171116	-73.2334483	Universidad Santo Tomás	way/831193784	amenity/university
+ae4d7804-762d-44f2-8798-cbaf200eeb88	CL	Universidad Santo Tomás	Viña del Mar	-33.0370396	-71.5219829	Universidad y CFT Santo Tomás	way/689028122	amenity/university
+88100147-36dd-4b30-8b48-37b6b81d2376	CL	Universidad SEK	Providencia	-33.4307226	-70.6262868	Universidad SEK	way/444927009	amenity/university
+e5d870bd-8e4e-4976-94a1-94cb594f1f90	CL	Universidad SEK	Santiago	-33.4307226	-70.6262868	Universidad SEK	way/444927009	amenity/university
+4f4c5dec-24f9-4fa5-831b-c75fdf6587cc	PY	Universidad Columbia del Paraguay	Asunción	-25.2862401	-57.6117656	Universidad Columbia del Paraguay - Sede España	way/405784510	amenity/university
+d2e6fe50-e752-4886-9f74-76be3e2ad7dc	CL	Universidad Técnica Federico Santa María	Viña del Mar	-33.0379452	-71.4864884	Universidad Técnica Federico Santa María Sede Viña del Mar	way/155042564	amenity/university
+c1f30662-b167-47c6-a09d-927f612e43fa	CL	Universidad Técnica Federico Santa María	Hualpen	-36.7854542	-73.0841936	Universidad Técnica Federico Santa María	way/110086159	amenity/university
+1ef508e5-7143-495e-bcaa-b2479f9a27f0	CL	Universidad Santo Tomás	Antofagasta	-23.6349210	-70.3942381	Universidad Santo Tomás	way/178898178	amenity/university
+ae4edb61-64a8-4a2f-ae36-e2f5f03e74e3	CL	Universidad Tecnológica Metropolitana	Santiago	-33.4485514	-70.6589336	Universidad Tecnológica Metropolitana	relation/7314436	building/university
+fae67ea5-5eca-42c7-8b83-075591954a56	CL	Universidad Tecnológica Metropolitana	Providencia	-33.4345980	-70.6254570	Universidad Tecnológica Metropolitana	way/590577416	building/university
+17565f64-c612-4113-9eb4-d535d18f1376	PY	Universidad Comunera	Asunción	-25.2943484	-57.5836052	Universidad Comunera	way/952807659	amenity/university
+c407c8f4-a031-49a5-a70e-fc0f757190fc	PY	Universidad de la Integración de las Américas	Asunción	-25.2748138	-57.5938934	Universidad de la Integración de las Américas	node/5020201962	amenity/school
+2b64fe0a-7900-4175-8237-84b7c0247dc3	PY	Universidad del Chaco	Filadelfia	-22.3873414	-60.0271501	Universidad del Chaco	way/704408872	amenity/university
+87bd2c88-57cf-405c-849b-be1f8fa171e0	PY	Universidad del Cono Sur de las Américas	Asunción	-25.2848112	-57.6213959	Universidad del Cono Sur de las Americas	way/365357620	amenity/university
+1fc10c50-40ac-4bdf-b733-ec4aa9939109	CL	Universidad Santo Tomás	Arica	-18.4834106	-70.3101844	Universidad Santo Tomás	way/197112442	amenity/university
+fee21813-d8b2-4dde-a0fd-a4eea2533fe3	PY	Universidad del Norte	Pedro Juan Caballero	-22.5451625	-55.7358282	Universidad del Norte - Sede 2	node/8638093600	amenity/university
+1573d99c-6c94-4130-aa5e-3c15df98a503	PY	Universidad del Norte	Caacupé	-25.3835768	-57.1429023	universidad del Norte	way/752884750	amenity/university
+49aa03c2-baa1-456f-8031-7a76046cc1cb	CL	Universidad Santo Tomás	Iquique	-20.2396291	-70.1450347	Universidad Santo Tomás	way/394797516	amenity/university
+dcd5ad5f-9ef1-47fd-9b7f-58ddf85c1ed0	CL	IP de Chile	Santiago	-33.4530679	-70.6690095	IP Chile	way/326210067	amenity/university
+796b4b58-3032-44cd-8321-1ab07305b8f4	PY	Universidad del Norte	Itauguá	-25.3902061	-57.3490894	Universidad del Norte	way/361779894	amenity/university
+6ef7c203-322a-48b3-a295-4ba188cb00a1	CL	Universidad Técnica Federico Santa María	Valparaíso	-33.0351828	-71.5952743	Universidad Técnica Federico Santa María	relation/8187017	amenity/university
+9cc559b6-2b1b-440e-b5b3-3f7157c39048	PY	Universidad del Sol	Asunción	-25.2927580	-57.6444706	Universidad del Sol	way/460607192	building/university
+cf9b81c3-b2a2-4048-8ca0-bb5e49aa1192	PY	Instituto Superior de Educación Policial	Luque	-25.2887086	-57.5284047	Instituto Superior de Educación Policial - ISEPOL	way/276560110	amenity/university
+9972af07-b941-4cbd-bbdc-d6034e6cd567	PE	Universidad de Lima	Lima	-12.0855294	-76.9707007	Universidad de Lima	way/158617358	amenity/university
+d55419d6-56ba-4d1e-9609-fac1ca3889d0	PE	Universidad Nacional Intercultural de la Selva Central Juan Santos Atahualpa	La Merced	-11.0616371	-75.3376676	Universidad Nacional Intercultural de la Selva Central Juan Santos Atahualpa	way/1532285855	building/university
+bab3a821-e354-45df-8906-b409ab78cdc1	CL	IP los Leones	Santiago	-33.4484837	-70.6496663	IP Los Leones	node/6786314750	amenity/college
+77c441de-2fc2-4114-b293-4ed733f4e2f9	CL	Escuela de Aviación Capitán Manuel Avalos Prado	El Bosque	-33.5620747	-70.6829066	Escuela de Aviación Capitán Manuel Ávalos Prado	way/1099966578	amenity/college
+24e6611b-df47-4214-8058-27512047d4ad	PY	Universidad Gran Asunción	San Lorenzo	-25.3485221	-57.5138168	UNIVERSIDAD GRAN ASUNCION	way/621360546	building/yes
+6ce0e22b-ed8c-4682-a16a-d1ca6ee9039e	PY	Universidad Hispano-Guaraní	San Juan Bautista	-26.6693061	-57.1455552	Universidad Hispano Guarani	node/11225747134	amenity/university
+4e4bee80-2f34-430d-94c6-27134d7a8b79	PY	Universidad Hispano-Guaraní	Asunción	-25.3136373	-57.5879445	Universidad Hispano-Guarani	way/459908353	amenity/school
+000eee96-6b5a-4b66-aebd-89692658a180	PY	Universidad Iberoamericana	San Lorenzo	-25.3407412	-57.5056542	Universidad Iberoamericana	way/460110308	amenity/university
+3d3887e4-fa95-47ba-aac9-a67aba46058a	CL	CFT Pucv	Limache	-33.0059543	-71.2619128	CFT PUCV Limache 2	way/665343418	amenity/college
+14366e37-ebe5-4772-92ea-123f90babd22	CL	CFT San Agustín	Cauquenes	-35.9810444	-72.3142874	CFT San Agustín	way/465090123	amenity/university
+4e3f8bcc-0228-4a6e-bf93-2e5a4775472c	CL	CFT San Agustín	Linares	-35.8503891	-71.5883132	CFT San Agustín	way/1004826731	amenity/college
+672515f2-95e5-490f-9332-30fd5d6e9f11	CL	CFT San Agustín	Talca	-35.4253305	-71.6726087	CFT San Agustin de Talca	way/392085045	amenity/college
+c2a35d58-d3b3-430a-9011-27346726e554	CL	CFT Santo Tomás	Puente Alto	-33.5767537	-70.5781894	CFT Santo Tomás	way/152460814	amenity/college
+3f1834de-b44f-47fb-beab-ccebf80b4d5d	CL	CFT Lota-Arauco	Cañete	-37.7999498	-73.3978792	CFT Lota Arauco	way/1479479813	amenity/college
+ddcf35db-f28f-4da9-bc07-82eb485b4da6	PE	Universidad de Piura	Piura	-5.1729903	-80.6394912	Universidad de Piura	way/286174463	amenity/university
+d45c3a33-8334-45fb-8d4c-5dffb5d5bd86	PE	Universidad de Piura	Lima	-12.1205088	-77.0312822	Universidad de Piura	way/154964541	amenity/university
+41db0d2a-5c5e-4d68-9e15-c87e4c571542	PY	Instituto Nacional de Educación Superior «Dr. Raúl Peña»	Asunción	-25.3198063	-57.5832599	Instituto Nacional de Educación Superior Doctor Raúl Peña	way/316831439	amenity/university
+b2cba260-544c-4fd3-9bcc-caaa6effd01f	PY	Universidad Leonardo Da Vinci	Salto del Guairá	-24.0566827	-54.3099840	Universidad Leonardo Da Vinci	way/937483116	building/yes
+76bffc74-d62c-4f3c-a953-23819a0fa2fb	PE	Universidad Nacional Daniel Alomía Robles	Huánuco	-9.9292456	-76.2411482	Universidad Nacional Daniel Alomia Robles	way/1065353219	amenity/university
+39cfb377-620b-454c-83db-d90b8a89e083	PE	Universidad Nacional de Barranca	Barranca	-10.7266662	-77.7730967	Universidad Nacional de Barranca	way/1152094877	amenity/university
+f848ccd8-1e7f-4db3-a400-67a086d23f3f	PY	Universidad María Serrana	Ciudad del Este	-25.5218562	-54.6170256	Universidad María Serrana	way/459449333	amenity/university
+6c20ea0b-14ec-48e2-acf3-99a632b2a21e	PY	Universidad Nacional de Asunción	Asunción	-25.2791814	-57.6526403	Universidad Nacional de Asunción	way/460805393	amenity/university
+bde5505d-3e43-4341-a0f4-41c656155307	PY	Universidad Nacional de Asunción	San Lorenzo	-25.3418952	-57.5266726	Universidad Nacional de Asunción	way/1216828232	amenity/university
+26f6b462-d3dd-48d6-b4b7-f05592a00119	PY	Universidad Nacional de Asunción	San Estanislao	-24.6677967	-56.4210759	Universidad Nacional de Asuncion	way/1092306424	amenity/university
+20112ae7-31f2-4f0d-a686-f03243fd707d	PE	Universidad Nacional de Cajamarca	Cajamarca	-7.1682016	-78.4962899	Universidad Nacional de Cajamarca	relation/15644509	amenity/university
+ac00a633-2965-4c17-80cc-86501bbed7df	BO	Universidad Privada Domingo Savio	Trinidad	-14.8365681	-64.9165275	Universidad Privada Domingo Savio	node/5557865549	amenity/university
+bbe484b7-84f5-41cd-a543-53507c684848	BO	Universidad Privada Domingo Savio	Tarija	-21.5371517	-64.7417416	Universidad Privada Domingo Savio	way/402924352	amenity/university
+2d865d63-d9e8-421d-baea-8f0e54e91175	BO	Universidad Privada Domingo Savio	Oruro	-17.9850559	-67.1196417	Universidad Privada Domingo Savio	node/7101479685	amenity/university
+4e264e30-83af-4c0a-b986-bb31f15d4ad6	BO	Universidad Privada Domingo Savio	Santa Cruz de la Sierra	-17.7584218	-63.1749545	Universidad Privada Domingo Savio	way/376701807	amenity/university
+89552965-fb5f-41e9-a666-49b11dfaa192	BO	Universidad Católica Boliviana “San Pablo”	Tarija	-21.5332053	-64.7312968	"Universidad Católica Boliviana ""San Pablo"" - Central"	way/429327588	amenity/university
+de81ab7b-5172-4844-8c63-c7669c4fd1bf	BO	Universidad Católica Boliviana “San Pablo”	Cochabamba	-17.3818846	-66.1481994	Universidad Católica Boliviana San Pablo	way/384353902	amenity/university
+beb3dc25-f40c-4891-8d42-8ab4b72e87a2	PY	Universidad Nacional de Canindeyú	Salto del Guairá	-24.0756327	-54.3061394	Universidad Nacional de Canindeyú	way/1065382231	amenity/university
+d12e9967-ba20-4e81-a735-08347cb1bcf1	PY	Universidad Nacional de Concepción	Concepción	-23.4171023	-57.4418879	Universidad Nacional de Concepcion	way/1361552532	amenity/university
+bcad4cc3-3036-4d09-8677-ce801ce7d8e3	BO	Universidad Andina Simón Bolívar	Sucre	-19.0492812	-65.2590569	Universidad Andina Simón Bolívar	node/1370411636	amenity/university
+fc00e9b5-ae05-4a2d-91d7-f2f0dc2fbb5d	BO	Universidad Andina Simón Bolívar	La Paz	-16.4945171	-68.1226099	Universidad Andina Simón Bolívar	node/3494035093	amenity/university
+8d832852-3ef0-4256-a4d5-8bfeb4f7756a	BO	Universidad Boliviana de Informática	El Alto	-16.5106085	-68.1643717	Universidad Boliviana de Informática	node/4796688822	amenity/university
+4e0b5637-e294-4b4a-84a9-55edaf3e0924	PY	Universidad Nacional de Itapúa	Encarnación	-27.3070076	-55.8878855	Universidad Nacional de Itapúa	way/340484121	amenity/university
+950dc80f-aed8-40e4-94b9-55559ea9030b	PY	Universidad Nacional de Itapúa	Coronel Bogado	-27.1600120	-56.2440659	Universidad Nacional de Itapua	node/1113945789	amenity/university
+eaf09d90-1173-4366-8886-199aa9609b01	CL	Universidad Santo Tomás	Santiago	-33.4488881	-70.6604874	Universidad Santo Tomás	way/448859912	amenity/university
+0977c2b5-8e59-44b3-b001-df7499bce8cb	PE	Universidad Nacional Federico Villarreal	Lima	-12.0424076	-76.9908982	Universidad Nacional Federico Villarreal	way/406615116	amenity/university
+0979f040-837d-4a80-93fb-546904f43daf	CL	Universidad Santo Tomás	Los Ángeles	-37.4703800	-72.3492288	Santo Tomás	way/1065499937	amenity/university
+220a7c84-8683-4437-b546-14602fef1a93	CL	Universidad Santo Tomás	Puerto Montt	-41.4727419	-72.9291310	Universidad Santo Tomás	way/116223558	amenity/university
+e6fef7c2-0431-4add-b3a5-3227bb2edf7c	PY	Universidad Nihon Gakko	Fernando de la Mora	-25.3430150	-57.5793517	Universidad Nihon Gakko	node/3563629256	amenity/university
+446041aa-01ea-4781-ae8f-a9ba748f4492	PE	Universidad Nacional San Luis Gonzaga	Ica	-14.0875888	-75.7334094	Universidad Nacional San Luis Gonzaga	way/363500062	amenity/university
+025c5c29-18b7-4a71-8e3d-2cc309b9ca65	PE	Universidad Peruana los Andes	Huancayo	-12.0426220	-75.1899082	Universidad Peruana Los Andes	way/430254269	amenity/university
+9aa3deeb-7526-4c41-acf5-e447c7856513	PE	Universidad Peruana Unión	Lima	-11.9899316	-76.8405134	Universidad Peruana Unión	way/701396579	amenity/university
+179db071-5598-492c-af41-ce8f43b6b258	PE	Universidad Peruana Unión	Juliaca	-15.5136926	-70.1764666	Universidad Peruana Unión	node/5625543221	amenity/college
+0b07824e-4945-45f7-82be-6d2282b03567	PE	Universidad Privada Antenor Orrego	Trujillo	-8.1279781	-79.0323441	Universidad Privada Antenor Orrego	way/252809018	amenity/university
+8e539713-fc34-48b1-8bb7-81d4c916c83d	PE	Universidad Privada Antenor Orrego	Piura	-5.1682143	-80.6291912	Universidad Privada Antenor Orrego	way/286110415	amenity/university
+2e256a6e-f318-42dd-8100-98bef38a240f	PE	Universidad Nacional Tecnológica de Lima Sur	Lima	-12.2134159	-76.9324212	Universidad Nacional Tecnológica de Lima Sur	way/126861408	amenity/university
+91eeeecf-0d5e-4020-a25c-40dc42b497c2	PE	Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas	Chachapoyas	-6.2326314	-77.8533784	Universidad Nacional Toribio Rodríguez de Mendoza	way/498709530	amenity/university
+6ec7d471-139b-4204-966a-111428d2e653	PE	Universidad Peruana de las Américas S.A.C.	Lima	-12.0630525	-77.0379391	Universidad Peruana de las Américas	way/298459855	amenity/university
+572cfbe1-3642-4d73-9f5f-72a869ac14f6	PE	Universidad Nacional San Luis Gonzaga	Nasca	-14.8259497	-74.9300169	Universidad Nacional San Luis Gonzaga	way/817052241	amenity/university
+15e176d7-ced4-4177-b2f4-050ae7432acd	BO	Universidad de Aquino Bolivia	La Paz	-16.5053731	-68.1265778	Universidad de Aquino Bolivia (UDABOL)	way/472247485	amenity/university
+a71fe8f0-d7f8-4ef0-8f90-69188ee7acf9	PE	Universidad Privada de Tacna	Tacna	-18.0136317	-70.2500850	Universidad Privada de Tacna	way/466212100	building/university
+cefb76cf-5ec4-442d-a333-bc26b5409cc8	PE	Universidad Privada del Norte S.A.C.	Cajamarca	-7.1505421	-78.5057831	Universidad Privada del Norte	way/339750520	amenity/university
+68db6981-a671-4b72-a939-9c25c60a641b	PE	Universidad Ricardo Palma	Lima	-12.1322779	-76.9800955	Universidad Ricardo Palma	way/127709115	amenity/university
+f885d863-aef1-48fa-a0c9-82fd8d4ad380	PY	Universidad Nordeste del Paraguay	Fernando de la Mora	-25.3253065	-57.5518124	Universidad Nordeste del Paraguay	way/467267684	building/yes
+db379f7b-1856-4028-85c3-8b5e3448581e	PY	Universidad Paraguayo Alemana	San Lorenzo	-25.3422679	-57.5422671	Universidad Paraguayo Alemana	way/531995847	building/university
+4a42868a-d474-48bc-b699-a12fe9f1188b	PY	Universidad Politécnica Taiwán Paraguay	Luque	-25.2575376	-57.5338393	Universidad Politecnica Taiwán-Paraguay	way/821102382	amenity/university
+4c93e4e4-253a-4a74-9c3a-9ac89f757a90	PE	Universidad Privada del Norte S.A.C.	Lima	-12.0584195	-77.0588067	Universidad Privada del Norte	way/1022231743	amenity/university
+dbb20bbc-add0-4d50-b9c4-c00224b51cff	PE	Universidad Privada San Juan Bautista S.A.C.	Lima	-12.0878349	-76.9961795	Universidad Privada San Juan Bautista	way/437375014	amenity/university
+bcc1db17-8c2f-487e-98f8-1526510f748f	PE	Universidad San Ignacio de Loyola S.R.L.	Lima	-12.2361326	-76.8669342	Universidad San Ignacio de Loyola	way/445592477	amenity/university
+70a57b8c-92f0-41b8-9f22-43537500b72e	PE	Universidad Señor de Sipán S.A.C.	Trujillo	-8.1069955	-79.0291891	Universidad Señor de Sipan	way/522273860	amenity/university
+20044d2d-61cb-4894-98e4-3a917264c1ec	PE	Universidad Señor de Sipán S.A.C.	Lima	-12.0917652	-77.0348015	Universidad Señor de Sipán	way/1027661927	amenity/university
+b770d834-4649-4301-8f29-bb011d999843	PE	Universidad Señor de Sipán S.A.C.	Piura	-5.1917536	-80.6329350	Universidad Señor de Sipán	node/14414924883	amenity/university
+8b734e65-ec82-4b66-864d-16c5865b970a	PE	Universidad Tecnológica de los Andes	Abancay	-13.6321533	-72.8872770	Universidad Tecnológica de los Andes	way/384889644	amenity/university
+382f8f0f-f3d1-4421-9a17-b64effbe7e17	PE	Universidad Tecnológica del Perú S.A.C.	Arequipa	-16.4089733	-71.5404301	Universidad Tecnológica del Perú	way/435727391	amenity/university
+ddf28d38-ecde-4a77-877e-7da743a5c8d6	PE	Universidad Tecnológica del Perú S.A.C.	Ica	-14.0721157	-75.7359367	Universidad Tecnológica del Perú - Sede Ica	way/881069435	amenity/university
+dac0a92a-4a08-41fa-b38c-db20556d34e1	PY	Universidad Privada del Este	Presidente Franco	-25.5520485	-54.6161559	UNIVERSIDAD PRIVADA DEL ESTE	node/5166446346	amenity/university
+7abda9cf-7004-4b97-8478-46416f061e06	PY	Universidad Privada del Este	Asunción	-25.2799566	-57.6481423	Universidad Privada del Este	way/462217311	building/university
+970ca83e-d4c1-4551-bd4b-526f314704fa	PY	Universidad Privada del Guairá	San Estanislao	-24.6651209	-56.4450942	Universidad Privada del Guaira	node/8957037351	amenity/university
+c63d9e51-91a7-4477-8079-0ffaee2e0262	PY	Universidad San Carlos	Bella Vista	-27.0181793	-55.5811082	Universidad San Carlos	node/5260981063	amenity/university
+cb9c0d82-5cd3-4da2-9ec9-a938b2effa15	PY	Universidad San Carlos	San Estanislao	-24.6657930	-56.4452575	Universidad San Carlos	node/8942107858	amenity/university
+1168a36f-88a3-4fd3-bba1-fc87e66a5b8d	PY	Universidad San Carlos	San Juan Nepomuceno	-26.1112812	-55.9344878	Universidad de San Carlos	way/696939499	building/university
+f6052d3f-dd4f-410d-b755-52893ec5e839	BO	Universidad Nur	Santa Cruz de la Sierra	-17.7689703	-63.1829305	Universidad Nur	way/231064781	amenity/university
+756120e1-928b-4b58-b76f-ac0f6164444f	BO	Universidad Nur	La Paz	-16.5145963	-68.1290590	Universidad NUR	node/4359000090	amenity/university
+2a3634a1-9d2b-4a31-a9f7-000348c76fef	BO	Universidad Nacional del Oriente	Santa Cruz de la Sierra	-17.7766180	-63.1834753	Universidad Nacional del Oriente	way/440402251	amenity/university
+41e97900-ebec-4618-be45-a28bc0c89318	BO	Universidad Loyola	La Paz	-16.5396778	-68.0954623	Universidad Loyola	node/4715262489	amenity/university
+2f127dd9-ffe4-485d-aa3a-f3a902b3d4ef	BO	Universidad Evangélica Boliviana	Santa Cruz de la Sierra	-17.8358046	-63.2045180	Universidad Evangélica Boliviana	way/393898630	amenity/university
+276288f7-48a9-4913-89a8-fd93b0733213	BO	Universidad San Francisco de Asís	La Paz	-16.5099004	-68.1264839	Universidad San Francisco de Asís	node/2920759068	amenity/university
+d0be9c8d-9dcd-4080-8a65-19bd82e5e16b	PE	Universidad Nacional del Santa	Chimbote	-9.1214945	-78.5127111	Universidad Nacional del Santa	way/317534333	amenity/university
+ab171ec8-5c37-4339-a2bf-6af3f3966c8e	PE	Universidad Nacional Mayor de San Marcos	Lima	-11.9546373	-76.9874670	Universidad Nacional Mayor de San Marcos	relation/12894519	amenity/university
+3ccb8b9e-4b1a-474c-94ad-af494b43dc11	PE	Universidad Nacional Pedro Ruiz Gallo	Lambayeque	-6.7074635	-79.9071842	Universidad Nacional Pedro Ruiz Gallo	way/1022180911	amenity/university
+908b6f74-cfde-4245-8f81-955a86b77c7b	PE	Universidad Nacional Micaela Bastidas de Apurímac	Abancay	-13.6169550	-72.8678884	Universidad Nacional Micaela Bastidas de Apurímac	way/1026250257	amenity/university
+9deb60aa-1e00-4d20-9fd8-eece91a8433d	PE	Universidad Nacional Micaela Bastidas de Apurímac	Tambobamba	-13.9434216	-72.1751387	Universidad Nacional Micaela Bastidas de Apurímac	way/1549759838	amenity/university
+15ff099e-84c6-4e9c-9c25-fccf4918056b	BO	Universidad Privada Franz Tamayo	Cochabamba	-17.3749061	-66.1584267	Universidad Privada Franz Tamayo	way/156109536	amenity/university
+d8e97f72-0e0e-4bc1-966f-674146f1c987	BO	Universidad Privada Franz Tamayo	Santa Cruz de la Sierra	-17.7739894	-63.1923574	Universidad Privada Franz Tamayo	way/165844411	amenity/university
+2c39f01b-050f-4980-ab23-aaee7a63046f	BO	Universidad Privada Domingo Savio	La Paz	-16.5035040	-68.1226253	Universidad Privada Domingo Savio	way/1085252731	amenity/university
+9c1d737f-2d48-46b8-b7c2-26b009148090	BO	Universidad Privada Domingo Savio	Cochabamba	-17.3763096	-66.1837811	Universidad Privada Domingo Savio	way/408164499	amenity/university
+adcbd3af-034b-4f10-af8f-07b53e406128	PE	Universidad Nacional de Trujillo	Trujillo	-8.1146349	-79.0385842	Universidad Nacional de Trujillo	way/111289083	amenity/university
+96edfd0d-5e93-4e73-91f0-03d3d32d8d08	PE	Universidad Nacional del Callao	Callao	-12.0613999	-77.1176816	Universidad Nacional del Callao	way/220562243	amenity/university
+18f537ca-62cc-4560-ba42-dc34ee0762e1	PE	Universidad Nacional de Ucayali	Pucallpa	-8.4166703	-74.5714470	Universidad Nacional de Ucayali	relation/21190403	amenity/university
+73e9b5c8-100c-4e77-9ac6-f2b5e0d79b40	PE	Universidad Nacional de Tumbes	Tumbes	-3.5830648	-80.4441403	Universidad Nacional de Tumbes	way/461616507	amenity/university
+e8f84883-eb1b-48ab-b54d-f150d4cb1c0b	PE	Universidad César Vallejo S.A.C.	Chiclayo	-6.7727247	-79.8422940	Universidad Cesar Vallejo	way/520351249	amenity/university
+bed6ad53-248b-47d3-9f0a-9fe97a42e403	PE	Universidad Católica Santo Toribio de Mogrovejo	Chiclayo	-6.7606043	-79.8632655	Universidad Católica Santo Toribio de Mogrovejo	way/560542868	amenity/university
+fac2e031-3dc9-4b98-8561-a5f8cf9636fb	PE	Universidad Católica San Pablo	Arequipa	-16.3895935	-71.5356114	Universidad Católica San Pablo	way/327166509	amenity/university
+92ce8c2f-7ccd-43e0-9dae-e7afd28a1166	PE	Universidad Católica los Ángeles de Chimbote	Chimbote	-9.0841752	-78.5750194	Universidad Católica Los Ángeles de Chimbote	way/518977341	building/university
+1c57dcdb-2c61-4de3-b8b7-72dc5ac09f1c	PY	Universidad San Lorenzo	Pilar	-26.8600701	-58.2988192	Universidad San Lorenzo	node/5747404303	amenity/university
+0648e16e-3d57-41f8-a84d-80ae0beb1758	PY	Universidad Técnica de Comercialización y Desarrollo	Fernando de la Mora	-25.3033330	-57.5375089	Universidad Técnica de Comercialización y Desarrollo	way/236406056	amenity/college
+c91f0f4e-0b44-4ab3-9137-2973ac95f302	PY	Universidad Técnica de Comercialización y Desarrollo	Concepción	-23.4065520	-57.4365913	Universidad Técnica de Comercialización y Desarrollo - UTCD	node/12593961674	amenity/university
+2af9b476-1ebe-446d-923a-201692fe74cb	PE	Universidad Nacional de Moquegua	Moquegua	-17.1897472	-70.9353956	Universidad Nacional de Moquegua	way/550996776	amenity/university
+9dfb787d-c2aa-47a5-bee1-675c2f5589b3	PE	Universidad Nacional de Huancavelica	Huancavelica	-12.7769511	-74.9609746	Universidad Nacional de Huancavelica	way/1035765292	amenity/university
+85a90f8e-c9e7-47e3-82e6-881682742dea	PE	Universidad Nacional de Educación Enrique Guzmán y Valle	Lima	-11.9474134	-76.7014187	Universidad Nacional de Educación Enrique Guzmán y Valle	way/451647230	amenity/university
+1fd5d65f-99bc-4bc1-b4e5-ea6c8b00cc95	PE	Universidad Nacional de la Amazonía Peruana	Caballococha	-3.9084893	-70.5140917	Universidad Nacional de la Amazonía Peruana	way/1549448002	amenity/university
+e53bc3e3-7b2d-4e12-982e-266ff9aea256	PY	Universidad Tecnológica Intercontinental	Ciudad del Este	-25.5017594	-54.6711471	Universidad Tecnológica Intercontinental	node/4541294479	amenity/university
+1fcc46cd-1d3f-4f38-9d86-324079463c0b	PY	Universidad Tecnológica Intercontinental	Hernandarias	-25.4049519	-54.6308269	Universidad Tecnologica Intercontinental	node/4574937630	amenity/university
+17bb7c82-b724-4e9d-aaaa-8607d5c5a12d	PY	Universidad Tecnológica Intercontinental	Capiatá	-25.3518608	-57.4370056	Universidad Tecnologica Intercontinental	way/1413918016	amenity/university
+8dd9e213-4d16-43c5-838c-7dcea2e8edcd	PY	Universidad Tecnológica Intercontinental	Concepción	-23.4102427	-57.4453345	Universidad Tecnologica Intercontinental UTIC	node/12508141214	amenity/university
+f1948512-04b7-4637-a525-cc6df053dea8	PY	Universidad Tecnológica Intercontinental	Fernando de la Mora	-25.3296973	-57.5325522	Universidad Tecnológica Intercontinental	way/328053504	building/yes
+ad1ac936-8830-4fa2-b982-da54684d5a69	PY	Universidad Tecnológica Intercontinental	Caazapá	-26.1897982	-56.3713152	Universidad Tecnológica Intercontinental	way/652325302	amenity/university
+8a241387-2acc-48a1-9431-a0759591485d	PY	Universidad Tecnológica Intercontinental	Caacupé	-25.3887756	-57.1705805	Universidad Tecnológica Intercontinental (UTIC )	way/280238659	amenity/university
+800616a0-9a9a-461f-aedc-1529799ad26e	PE	Universidad Nacional de Ingeniería	Lima	-12.0203794	-77.0481694	Universidad Nacional de Ingeniería	relation/12280616	amenity/university
+1e6d235c-1004-44ae-a6a4-be9942c6a7ac	PE	Universidad Nacional de Jaén	Jaén	-5.6732302	-78.7783831	Universidad Nacional de Jaen	way/1598293018	amenity/university
+0cb3d97c-5926-44bc-8b11-73e95ef0c7c9	PE	Universidad Nacional de Juliaca	Juliaca	-15.4893737	-70.1519079	Universidad Nacional de Juliaca	relation/18925713	amenity/university
+a80fb694-8071-44ef-a107-d771e146162a	CL	CFT Santo Tomás	Viña del Mar	-33.0370396	-71.5219829	Universidad y CFT Santo Tomás	way/689028122	amenity/university
+ee7e2d7c-d38b-4cb7-94f6-3cb294133fdc	CL	CFT Santo Tomás	Rancagua	-34.1717174	-70.7363530	CFT Santo Tomás	way/881308172	amenity/university
+386ddc59-a0bf-4c00-801b-e29131854f88	CL	CFT Santo Tomás	San Joaquín	-33.4989913	-70.6167263	IP-CFT Santo Tomás San Joaquín	way/583381732	building/university
+ce982542-e077-4b6b-9aba-600f4593e234	CL	Pontificia Universidad Católica de Chile	Santiago	-33.4417748	-70.6403258	Pontificia Universidad Católica de Chile	way/157653811	amenity/university
+59f52927-026f-49d8-abeb-d89abebbb0d4	PE	Universidad Nacional Agraria la Molina	Lima	-12.0880691	-76.9466135	Universidad Nacional Agraria La Molina	relation/3901756	amenity/university
+3798af8c-b6cb-49e3-aac8-ecace804d739	PE	Universidad Nacional Autónoma Altoandina de Tarma	Tarma	-11.3591979	-75.6614257	Universidad Nacional Autonoma Altoandina de Tarma	node/12200098628	amenity/university
+a2acf0e5-4fe5-4ee9-8635-bd37b7221b39	CL	Pontificia Universidad Católica de Valparaíso	Valparaíso	-33.0449391	-71.6067573	Pontificia Universidad Católica de Valparaíso	way/332224123	amenity/university
+5415f0eb-d018-4853-a17a-3df3efc9473f	CL	Pontificia Universidad Católica de Valparaíso	Quillota	-32.8958231	-71.2088353	Facultad de Agronomía, Pontificia Universidad Católica de Valparaíso	way/827575285	amenity/university
+2e35e86c-38de-440f-a5a9-0370eea4ac34	CL	Pontificia Universidad Católica de Valparaíso	Viña del Mar	-33.0310003	-71.5299380	Pontificia Universidad Católica de Valparaíso (Facultad de Periodismo)	way/627530473	amenity/university
+2d14a137-c40a-4f3a-b007-a67f7c777575	CL	Universidad Academia de Humanismo Cristiano	Providencia	-33.4381379	-70.6282117	Universidad Academia de Humanismo Cristiano	way/37356420	amenity/university
+caf64c28-4be9-4db0-a30f-1cc9c596eadf	CL	Universidad Academia de Humanismo Cristiano	Santiago	-33.4381379	-70.6282117	Universidad Academia de Humanismo Cristiano	way/37356420	amenity/university
+46577f88-77ee-487a-89d5-c083e56f1985	CL	Universidad Adolfo Ibáñez	Las Condes	-33.4214361	-70.5916782	Universidad Adolfo Ibáñez	way/162157989	amenity/university
+4aea8b34-6e57-4da4-87a8-ea77390589cc	CL	Universidad Adolfo Ibáñez	Vitacura	-33.3803179	-70.5862012	Sede Vitacura Universidad Adolfo Ibáñez	node/9958298103	amenity/university
+a4718d0c-2d4d-4fad-a427-2ec2adfd5a2a	CL	Universidad Adventista de Chile	Chillán	-36.6372982	-71.9973203	Universidad Adventista de Chile	way/203598579	amenity/university
+7ac66ca2-90b3-4be4-8b7a-95d4a1f066d6	CL	Universidad Andrés Bello	Santiago	-33.4514855	-70.6669849	Universidad Andrés Bello	way/625289635	amenity/university
+e83e24fa-4751-4ff7-857f-992086e28d6c	CL	Universidad Arturo Prat	Arica	-18.4599496	-70.2948363	Universidad Arturo Prat	way/826359310	amenity/university
+cf6cdbf9-c21f-4b14-91e6-729fd733533a	CL	Universidad Arturo Prat	Iquique	-20.2439690	-70.1406435	Universidad Arturo Prat	relation/12809993	amenity/university
+89e0eeef-46c1-43e4-a34e-929d7f27b907	CL	Universidad Arturo Prat	Santiago	-33.4353432	-70.6624378	Universidad Arturo Prat Santiago	way/448197582	amenity/university
+d56ef083-d93a-4e43-82aa-093b11060a83	CL	Universidad Arturo Prat	Victoria	-38.2319617	-72.3420906	Universidad Arturo Prat - Sede Victoria	way/196668576	amenity/university
+4fda09d9-cda0-46d9-be6b-70df3dd3c019	CL	Universidad Austral de Chile	Valdivia	-39.8046509	-73.2508121	Universidad Austral de Chile	way/136115984	amenity/university
+fcd21b58-77de-4d49-a999-f6ce6a44aa4c	CL	Universidad Autónoma de Chile	Talca	-35.4197933	-71.6687129	Universidad Autónoma de Chile (sede Talca)	way/156568071	amenity/university
+709b3e89-f528-474c-b4e2-161c3e4c42d4	CL	Universidad Autónoma de Chile	Temuco	-38.7331156	-72.6190541	Universidad Autónoma de Chile	way/333200529	amenity/university
+86a75dd5-76b1-472f-b264-b86cd655bc67	CL	Universidad Autónoma de Chile	San Miguel	-33.4804110	-70.6496983	Universidad Autónoma de Chile	way/826460692	amenity/university
+c5216443-18b9-40d1-9947-03c8993ca2a2	PE	Universidad para el Desarrollo Andino	Lircay	-12.9874237	-74.7214157	Universidad para el Desarrollo Andino	way/1551650441	amenity/university
+4e0a8210-ea6b-46c8-9601-13ef771bd665	CL	Universidad Autónoma de Chile	Providencia	-33.4276200	-70.6118803	Universidad Autónoma de Chile	way/375587553	amenity/university
+936575f5-970a-4f42-b395-4957d63ad36c	CL	Universidad Bernardo O'Higgins	Santiago	-33.4671365	-70.6575597	Universidad Bernardo O'Higgins	way/339635883	amenity/university
+a75d2da2-9901-42f0-ba54-90be8fd2aa73	CL	Universidad Católica de la Santísima Concepción	Chillán	-36.6057316	-72.1016543	Universidad Católica de la Santísima Concepción	way/448896846	amenity/university
+077d2621-09f2-458f-bfad-bca4aca8686d	CL	Universidad Católica de la Santísima Concepción	Los Ángeles	-37.4715057	-72.3490285	Universidad Católica de la Santísima Concepción Los Ángeles	node/5980422486	amenity/college
+36e4d721-7de4-4ffa-a48f-6a5195828516	CL	Universidad Católica de la Santísima Concepción	Cañete	-37.7922681	-73.3909063	Universidad Católica de la Santísima Concepción	way/281133794	building/yes
+916521a5-7a42-42eb-81c7-40c1103f0584	CL	Universidad Católica de la Santísima Concepción	Talcahuano	-36.7365513	-73.1040096	Universidad Católica de la Santísima Concepción Talcahuano	node/3891604965	amenity/university
+d75ecb5c-df98-41b2-986e-dc55e2f14a26	CL	Universidad Católica del Maule	Talca	-35.4354476	-71.6195634	Universidad Católica del Maule	way/110778753	amenity/university
+260fb73c-3cf9-4b17-b5cd-4f1bb96b6452	CL	Universidad Católica del Maule	Curicó	-34.9838275	-71.2382014	Universidad Católica del Maule	way/157099354	amenity/university
+3b276fd3-c0a8-433e-9cb5-4ae6ac698eaa	CL	Universidad Católica del Norte	Antofagasta	-23.6816302	-70.4102017	Universidad de Católica del Norte	relation/11521645	amenity/university
+6440f804-004d-490d-a5a3-31ef75757523	CL	Universidad de Aconcagua	Calama	-22.4543922	-68.9224609	Universidad de Aconcagua	node/11002145623	amenity/university
+561b2af4-c347-4d77-b294-9b27cfb0fd28	CL	Universidad de Aconcagua	Los Andes	-32.8318849	-70.6030660	Universidad de Aconcagua	way/400155846	building/university
+e6260183-e854-48bf-8dba-a074b07a5bc9	CL	Universidad de Aconcagua	Machali	-34.1935084	-70.6989588	Universidad de Aconcagua	way/150724252	amenity/university
+bc4384b1-d57e-4f9a-9449-c34b3fe96dbf	CL	Universidad de Aconcagua	San Felipe	-32.7519722	-70.7077168	Universidad de Aconcagua	way/596643295	amenity/university
+e0ae7996-9665-41a2-85cf-f12a3672d9f3	CL	Universidad de Atacama	Copiapó	-27.3601094	-70.3517458	Universidad de Atacama	way/141212023	amenity/university
+a2f2bdc8-07bf-481d-837d-b7763d322dbf	CL	Universidad de Atacama	Vallenar	-28.5749899	-70.7680934	Universidad de Atacama	way/792743908	amenity/university
+7d045dfb-b471-4263-b79c-1513101b7fd8	CL	Universidad de Aysén	Coyhaique	-45.5748182	-72.0676848	Universidad de Aysén	way/1233882233	amenity/university
+8d2319ce-3443-495b-a8ec-d55ff61c2a88	CL	Universidad de la Frontera	Temuco	-38.7480605	-72.6182905	Universidad de La Frontera	relation/4296616	amenity/university
+9d283478-886b-4197-a878-35391df2e1ed	CL	Universidad de Concepción	Concepción	-36.8310136	-73.0346809	Universidad de Concepción	way/113312181	amenity/university
+9569a2f6-ef6c-401d-b9ac-021eee50b0c7	CL	Universidad de las Americas	Concepción	-36.8307908	-73.0488295	Universidad de las Américas	node/4670392373	amenity/university
+1ef570af-489f-41c0-82ed-098f09f03e8e	CL	Universidad de las Americas	Santiago	-33.4364956	-70.6155675	Universidad de Las Américas	way/406264545	amenity/university
+3688ccfb-bd5a-4ee7-bfe6-c965dd2f469c	CL	Universidad de las Americas	Viña del Mar	-33.0177623	-71.5418693	Universidad de Las Américas	way/33887072	amenity/university
+49953e02-29e3-4538-b6cd-e507d60d5587	CL	Universidad de las Americas	Providencia	-33.4364956	-70.6155675	Universidad de Las Américas	way/406264545	amenity/university
+0f480706-7584-49ff-ba43-bc8b281524f2	PE	Universidad María Auxiliadora S.A.C.	Lima	-11.9784169	-77.0169810	Universidad Maria Auxiliadora	way/645346395	amenity/university
+ab235062-2a17-4b26-8b6f-7065bd50d407	CL	Universidad de las Americas	La Florida	-33.5221832	-70.5833560	Universidad de Las Américas	way/432046336	amenity/university
+b609badb-5582-4717-a1f9-e9fc53790cc0	PE	Universidad Jaime Bausate y Meza	Lima	-12.0850443	-77.0547542	Universidad Jaime Bausate y Meza	way/656396379	building/university
+9659a849-773a-482b-b907-0b0dbaac0960	CL	Universidad de las Americas	Maipú	-33.5100417	-70.7499103	Universidad de Las Américas	way/279027642	amenity/university
+d1b49491-f33c-48a2-ada2-625057d6b70f	PE	Universidad la Salle	Arequipa	-16.4245845	-71.5566022	Universidad La Salle	way/413168654	amenity/university
+7b040f78-6eb4-40f8-b990-46361514a225	PE	Universidad Le Cordon Bleu S.A.C.	Lima	-12.1313969	-77.0255789	Le Cordon Bleu Perú	way/452542285	amenity/college
+79494436-28a4-4338-adee-64608734929d	CL	Universidad de los Lagos	Osorno	-40.5864467	-73.0906667	Universidad de Los Lagos	way/145142615	amenity/university
+923a4b79-0eaa-47a8-89c4-beb7b3e1c217	CL	Universidad de los Lagos	Puerto Montt	-41.4704541	-72.9426494	Universidad de Los Lagos	way/609039154	amenity/university
+7bdfeb31-170a-46f2-a860-93664389124d	CL	Universidad de los Lagos	Santiago	-33.4549622	-70.6676650	Universidad de Los Lagos	way/179645253	amenity/university
+5c083d48-cdb2-4fc0-a6bf-5a9695d66386	CL	Universidad de O'Higgins	Rancagua	-34.1683355	-70.7396854	Universidad de O'Higgins	way/474656343	building/university
+2da093e8-7cf9-449b-86ac-022c2bb3cb9a	CL	Universidad de Talca	Talca	-35.4055941	-71.6347418	Universidad de Talca	way/101562805	amenity/university
+f02cf5e8-4d7e-493d-bbe0-b5a5048531af	CL	Universidad de Talca	Linares	-35.8484388	-71.5782871	Universidad de Talca	way/367109419	amenity/university
+f356f09b-91b4-490a-b0cb-542838f247ca	CL	Universidad de Tarapacá	Arica	-18.4901565	-70.2961678	Universidad de Tarapacá	way/104367037	amenity/university
+4ab0cb7b-61fa-4aac-bb1b-68323e68ac53	CL	Universidad de Tarapacá	Iquique	-20.2333154	-70.1412659	Universidad de Tarapacá	way/114876946	amenity/university
+bdbfd255-207f-4956-a134-7cbd048e2973	CL	Universidad de Valparaíso	San Felipe	-32.7414456	-70.7028336	Universidad de Valparaíso	way/154782977	amenity/university
+c81450fa-6b35-421d-b47f-3f5d58d3fcc4	CL	Universidad de Valparaíso	Valparaíso	-33.0439085	-71.6171133	Universidad de Valparaíso	way/332226726	amenity/university
+7eb7d6fb-9bb1-459f-ab75-05f2c7c0c0e7	CL	Universidad del Alba	Antofagasta	-23.6531360	-70.4005720	Universidad del Alba	way/1123675962	building/university
+24570172-c290-425e-a938-fabdb8191452	CL	Universidad del Desarrollo	Concepción	-36.8212758	-73.0366801	Universidad del Desarrollo	way/621600548	amenity/university
+8b4d5606-e707-43d7-9495-c66a92c1c316	CL	Universidad Diego Portales	Santiago	-33.4512562	-70.6612753	Universidad Diego Portales	relation/12823115	amenity/university
+481f1ed1-323a-4e1a-9b0e-be3b64aec486	CL	Universidad Finis Terrae	Providencia	-33.4370185	-70.6085736	Universidad Finis Terrae	way/425156984	amenity/university
+70c9e17b-da83-4c9b-b05b-042bf168bbd4	CL	Universidad Mayor	Las Condes	-33.4202309	-70.5908240	Universidad Mayor	node/11002001046	amenity/university
+5f0e59f7-c9a1-4905-9c31-a5af688dfb17	CL	Universidad Metropolitana de Ciencias de la Educación	Ñuñoa	-33.4617681	-70.5968020	Universidad Metropolitana de Ciencias de la Educación	way/163158778	amenity/university
+e2074dbc-d668-4afb-b5d2-3c89220df50a	CL	Universidad Miguel de Cervantes	Santiago	-33.4383874	-70.6471060	Universidad Miguel de Cervantes	node/8741017842	amenity/university
+ce764593-3759-419d-9fb8-520eb3333ae4	PE	Universidad Peruana de Ciencias Aplicadas S.A.C.	Lima	-12.1040315	-76.9629746	Universidad Peruana de Ciencias Aplicadas	way/293085744	amenity/university
+46b43bdb-3afa-427f-8670-28c9ad96db28	PE	Universidad Peruana Cayetano Heredia	Lima	-12.0912436	-77.0518665	Universidad Peruana Cayetano Heredia	way/436248578	amenity/university
+04c408b8-db18-46ba-8c03-0126a6d39b3a	PE	Universidad de Ingeniería y Tecnología	Lima	-12.1351351	-77.0221296	Universidad de Ingenieria y Tecnologia	way/437212067	amenity/university
+675fff82-c811-4570-90df-3328292ec2a0	PE	Universidad de San Martín de Porres	Lima	-12.0791506	-76.9983501	Universidad de San Martín de Porres	way/437981876	amenity/university
+f42c213d-8186-4927-81d9-e2ddd0ef4e2a	PE	Universidad Femenina del Sagrado Corazón	Lima	-12.0717302	-76.9659842	Universidad Femenina del Sagrado Corazón	way/331618378	amenity/university
+39ddf574-2c7d-491a-a91b-fb8c1454321c	PE	Universidad ESAN	Lima	-12.1056630	-76.9606508	Universidad ESAN	way/274692575	amenity/university
+6ea16bf7-80a7-4703-a254-27f1e1c59fc0	PE	Universidad del Pacífico	Lima	-12.0838826	-77.0483187	Universidad del Pacífico	way/310523619	amenity/university
+2e70086a-2ad5-4d09-8a0c-4bd8a9bd5168	PE	Universidad de Ciencias y Artes de América Latina S.A.C.	Lima	-12.0855677	-76.9086341	Universidad de Ciencias y Artes de América Latina	way/623543488	amenity/university
+4caf7192-f4f9-4e08-846d-3c462a7d6d53	PE	Universidad Continental S.A.C.	Lima	-11.9740734	-77.0646221	Universidad Continental	way/590276717	amenity/university
+8a33d939-0df3-4f39-9836-171838b2156a	PE	Universidad Nacional de la Amazonía Peruana	Requena	-5.0510780	-73.8430576	Universidad Nacional de la Amazonía Peruana (UNAP)	way/1549501200	amenity/university
+a703f09b-2723-4625-90a8-774bebd6057f	PE	Universidad Nacional de San Agustín de Arequipa	Arequipa	-16.3970913	-71.5371830	Universidad Nacional de San Agustin de Arequipa	way/409187487	amenity/university
+639c6bb3-37d2-4961-ba0e-46912ddd293a	UY	Universidad de Montevideo	Montevideo	-34.9042621	-56.1627343	Universidad de Montevideo	node/11021017429	amenity/university
+cf039049-a343-4089-83da-f3146b763c93	PE	Universidad Continental S.A.C.	Huancayo	-12.0479883	-75.1986795	Universidad Continental	way/430254276	amenity/university
+32be2a0a-0c59-42f3-b76c-edfd2abb988c	PE	Universidad César Vallejo S.A.C.	Callao	-12.0496947	-77.1236209	Universidad César Vallejo	way/436270526	amenity/university
+dc718fe7-ffb5-45b6-8707-90c2270f0b4d	PE	Universidad Católica Sedes Sapientiae	Tarma	-11.4166302	-75.6811715	Universidad Católica Sedes Sapientiae	way/984747015	amenity/university
+b786b013-1d78-452a-bbe6-d859f85a3562	BO	Universidad Autónoma del Beni “José Ballivián”	Trinidad	-14.8357991	-64.9056477	Universidad Autónoma del Beni José Ballivián	way/796282332	amenity/university
+29f9e4c0-06a1-4eb5-8385-fbe43a398f24	BO	Universidad Autónoma Tomás Frías	Potosí	-19.5841432	-65.7566901	Universidad Autonóma Tomás Frías	way/479394813	amenity/university
+5c14203d-2ec7-4007-97ab-4a1b7a8c530b	BO	Universidad Mayor de San Simón	Cochabamba	-17.3937414	-66.1456345	Universidad Mayor de San Simón	way/28436195	amenity/university
+c541420f-253f-45f5-b67d-4a9803802eea	BO	Universidad Mayor de San Andrés	La Paz	-16.5048959	-68.1300381	Universidad Mayor de San Andrès	node/5273668603	amenity/university
+5d14118c-9606-4d87-9b5e-f7963065a182	BO	Universidad Autónoma Tomás Frías	Villazon	-22.0921597	-65.6020695	Universidad Autónoma Tomás Frías	way/1278429807	amenity/university
+36638264-57b1-4204-b6b1-63ce2e7e9611	BO	Universidad Autónoma Tomás Frías	Uyuni	-20.4654178	-66.8179082	Universidad Autónoma Tomás Frías	way/729156285	amenity/university
+4b3cbfb0-8707-4962-bef1-52a7f09b0c70	BO	Universidad Central	La Paz	-16.4978707	-68.1183108	Universidad Central	way/439420474	amenity/university
+6643122b-63a8-4a4f-9ffb-7abc07936de3	PE	Universidad Nacional de la Amazonía Peruana	Iquitos	-3.7458777	-73.2459358	Universidad Nacional de la Amazonía Peruana	way/422532471	amenity/university
+7f365135-3c66-465e-b28f-56d21bf328ef	PE	Universidad Nacional de Cañete	Cañete	-13.0613531	-76.4304507	Universidad Nacional de Cañete	way/1036703704	amenity/university
+8a7e396a-7dd6-49f8-8581-f952090b0cd4	BO	Universidad Pública de El Alto	El Alto	-16.4908505	-68.1934713	Universidad Pública de El Alto	relation/6333896	amenity/university
+29e1a7c6-7ab4-412f-93b9-704a6216c5a7	BO	Universidad Católica Boliviana “San Pablo”	Santa Cruz de la Sierra	-17.6942106	-63.1490448	Universidad Católica Boliviana San Pablo	way/352328542	amenity/university
+9b70903a-8ef4-48b6-9c18-a15d37d1b497	BO	Universidad Católica Boliviana “San Pablo”	La Paz	-16.5228010	-68.1118247	Universidad Católica Boliviana San Pablo	way/105617730	amenity/university
+4f59865e-abb8-4320-b1a6-e401aa51a8ba	BO	Universidad Pública de El Alto	Viacha	-16.6500160	-68.2942712	Universidad Publica de El Alto Sede Viacha	way/655675373	building/university
+f36dc08c-a305-495c-a6c4-113194c015f9	BO	Universidad de Aquino Bolivia	Oruro	-17.9606493	-67.1101244	Universidad de Aquino Bolivia - UDABOL	node/14064229506	amenity/university
+2c6b2832-42b1-4970-bd1c-a2921c6714c2	BO	Universidad de Aquino Bolivia	Santa Cruz de la Sierra	-17.7684156	-63.2016991	Universidad de Aquino Bolivia	way/165915869	amenity/university
+1919292d-cd66-4161-874f-2f84afc4068e	BO	Universidad de Aquino Bolivia	Cochabamba	-17.3948460	-66.1582060	Universidad de Aquino Bolivia	way/504327011	amenity/university
+36acd4cd-d445-4176-84e1-b7f3aeff6344	BO	Universidad Cristiana de Bolivia	Santa Cruz de la Sierra	-17.7306965	-63.1705703	Universidad Cristiana de Bolivia	way/823599205	amenity/university
+5c440855-38a3-4877-a4c8-afad47277a6a	BO	Universidad Central	Cochabamba	-17.3782469	-66.1629236	Universidad Central	way/925789538	amenity/university
+4a929e5d-ccad-4b8f-bfb6-a65e958c88d5	PE	Universidad Nacional Intercultural de Quillabamba	Quillabamba	-12.8563187	-72.6924457	Universidad Nacional Intercultural de Quillabamba	way/1551425835	amenity/university
+f15843d5-6bc8-4c34-8891-4904091ba3ce	PE	Universidad Nacional Jorge Basadre Grohmann	Tacna	-18.0248517	-70.2491263	Universidad Nacional Jorge Basadre Grohmann	relation/14534733	amenity/university
+ae7d7613-8bc9-41c7-bf18-08a97da98587	PE	Universidad Nacional José Faustino Sánchez Carrión	Huacho	-11.1240085	-77.6073138	Universidad Nacional José Faustino Sánchez Carrión	way/223370759	amenity/university
+d4315675-3d52-4a65-94dd-028c14dab27f	PE	Universidad Nacional José María Arguedas	Andahuaylas	-13.6571444	-73.3878554	Universidad Nacional José María Arguedas	way/505186011	building/university
+b8de97de-20b9-4590-81b8-d38f714f7abe	BO	Universidad Privada Abierta Latinoamericana	Oruro	-17.9583461	-67.1134934	UPAL Universidad Privada Abierta Latinoamericana	node/11519071700	amenity/university
+c2e032e1-c31d-49ae-8576-6c2526f802d9	BO	Universidad San Francisco de Asís	Tupiza	-21.4425567	-65.7178929	Universidad Privada San Francisco de Asís	way/932243726	building/university
+8b23df12-b308-4de8-9350-e0ef4dbbf692	BO	Universidad Tecnológica Privada de Santa Cruz	Santa Cruz de la Sierra	-17.7676394	-63.2012156	Universidad Tecnológica Privada de Santa Cruz	way/165915876	amenity/university
+872ae7b7-01cd-4c51-bf5b-152edc5bd80c	BO	Universidad Técnica Privada Cosmos	La Paz	-16.4988382	-68.1195412	Universidad Técnica Privada Cosmos	way/584325583	amenity/university
+d0dca052-c2ff-47d9-9980-51a9dcffbf13	BO	Universidad Técnica Privada Cosmos	Santa Cruz de la Sierra	-17.7791864	-63.1821331	Universidad Técnica Privada Cosmos	way/1083983720	amenity/university
+700e9ef7-3435-4ce7-88e5-3e0ed804e4f8	BO	Universidad Técnica Privada Cosmos	El Alto	-16.5247838	-68.2132209	Universidad Técnica Privada Cosmos	way/479823440	building/university
+11b8a7cd-2d64-4a51-bfc6-de86b140efcb	PE	Universidad Tecnológica del Perú S.A.C.	Trujillo	-8.0980989	-79.0383626	Universidad Tecnológica del Perú	way/1281821773	amenity/university
+9500f615-9c72-4cd5-a7a1-68f8448684e6	PE	Universidad Tecnológica del Perú S.A.C.	Chiclayo	-6.7638604	-79.8631514	Universidad Tecnológica del Perú	way/729206346	amenity/university
+bcf5e86b-f8df-4c51-9fed-e7b0a3e99801	PE	Universidad Tecnológica del Perú S.A.C.	Lima	-12.1939260	-76.9713850	Universidad Tecnológica del Perú	way/582726127	amenity/university
+a791fe11-794b-44ef-9793-1eddf7193a26	PE	Universidad Tecnológica del Perú S.A.C.	Piura	-5.1826406	-80.6407014	Universidad Técnológica del Perú - Piura	way/1090356120	amenity/university
+454b6f4b-34c0-44d8-b958-8bc34701d67d	PE	Universidad Tecnológica del Perú S.A.C.	Tacna	-18.0224001	-70.2421580	Universidad Tecnológica del Perú	way/992271965	amenity/university
+3e07ad2d-791b-42df-a1bb-54e3fe333ae1	PE	Universidad Tecnológica del Perú S.A.C.	Pucallpa	-8.3893491	-74.5635477	Universidad Tecnológica del Perú - UTP	way/1547563246	amenity/university
+8e4718e7-eb2d-4818-82a7-c7176454b6ee	PE	Universidad Tecnológica del Perú S.A.C.	Chimbote	-9.1288252	-78.5340436	Universidad Tecnológica del Perú	way/861305409	amenity/university
+1d7293df-f5a9-4a1d-a48e-893d0881c767	CL	Universidad de los Andes	Las Condes	-33.4042446	-70.5066013	Universidad de Los Andes	way/570065671	amenity/university
+99a3696e-ada8-49b1-8d1b-5699d316f0cb	CL	Universidad de los Lagos	Castro	-42.4783498	-73.7669121	Universidad de Los Lagos	way/273400936	amenity/university
+36e4b160-5c21-403a-9fe7-b8740d7bdcd7	CL	Universidad del Bío-Bío	Concepción	-36.8231422	-73.0125121	Universidad del Bío-Bío	way/83105421	amenity/university
+cd2b0d5a-72c6-4c30-9eef-4628422764ec	CL	Universidad Gabriela Mistral	Providencia	-33.4271920	-70.6215983	Universidad Gabriela Mistral	way/300163305	amenity/university
+eca7ec19-4396-4ea3-9402-56c815e65d25	CL	Universidad Mayor	Providencia	-33.4323795	-70.6192785	Universidad Mayor	way/807192924	amenity/university
+310a428d-0671-41c7-ba95-e882f8c8b87f	CL	Universidad Mayor	Temuco	-38.7352114	-72.6057431	Universidad Mayor	way/251078605	amenity/university
+8ad2e453-1e47-43e9-85b9-842a9601aa7a	CL	Universidad Mayor	Santiago	-33.4482753	-70.6673954	Universidad Mayor	way/906330131	amenity/university
+d374fcb6-731e-4d1c-b33a-2d3ed6a98e54	CL	Universidad Mayor	Huechuraba	-33.3771744	-70.6155166	Universidad Mayor	way/167020668	amenity/university
+ca18254b-6e35-4d2b-9a9f-412ddf5671f3	UY	Universidad Católica del Uruguay	Salto	-31.3894075	-57.9589470	Universidad Católica del Uruguay, Salto	node/7934309450	amenity/university
+c0d001c2-d005-48e3-8558-57ed927d8288	PE	Universidad César Vallejo S.A.C.	Lima	-11.9552465	-77.0685188	Universidad César Vallejo	way/220415161	amenity/university
+957199bc-e884-4fcc-a662-f52532fb3c96	PE	Universidad Católica de Santa María	Arequipa	-16.4058155	-71.5487509	Universidad Católica de Santa María	way/327170134	amenity/university
+5f894f3d-7e9a-4d8f-b1f5-8c63f90b9b91	PE	Universidad Autónoma del Perú S.A.C.	Lima	-12.1955076	-76.9712728	Universidad Autónoma del Perú	way/154973504	amenity/university
+ca80d8e7-70c4-40ba-a185-96dad79dabed	PE	Universidad Autónoma de Ica S.A.C.	Ica	-14.1075021	-75.7303972	Universidad Autonoma de Ica	way/1551731795	amenity/university
+9baa21dc-a5d1-43a9-bb18-f3c181370ec9	PE	Facultad de Teología Pontificia y Civil de Lima	Lima	-12.0836412	-77.0692202	Facultad de Teología Pontificia y Civil de Lima	way/412573932	amenity/university
+407e95de-d595-416c-9148-ff1653782703	PE	Universidad Antonio Ruiz de Montoya	Lima	-12.0700291	-77.0588500	Universidad Antonio Ruiz de Montoya	way/436267029	amenity/university
+13e65d0e-edee-4fdc-b005-94ec890e4c3f	PE	Universidad Andina del Cusco	Puerto Maldonado	-12.5935365	-69.1805554	Universidad Andina del Cusco	way/1541042290	amenity/university
+f3e84777-0be3-479e-8dfd-e63a6fcd6bc3	PE	Pontificia Universidad Católica del Perú	Lima	-12.0691658	-77.0799348	Pontificia Universidad Católica del Perú	way/387031740	amenity/university
