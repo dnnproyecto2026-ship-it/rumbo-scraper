@@ -1,0 +1,20 @@
+# id	institución	carrera	duración anterior	duración nueva (vacía = sin duración)	fuente o motivo; aprobado por el usuario el 29/12/2026
+faf910aa-2773-42a2-91e0-fc335781e0fd	universidad-mayor-de-san-simon	Doctorado en Administración de Empresas	9.4		Guía de Universidades 2016 dice "113 MESES", errata evidente
+10e4abd8-76ce-45b4-b470-2682116d7893	universidad-mayor-de-san-simon	Ciencias Económicas	9.4		Guía de Universidades 2016 dice "113 MESES", errata evidente
+44459708-42ef-462d-a13d-708e3cccb76d	universidad-militar-mariscal-bernardino-bilbao-rioja	Gestión Estratégica de Sistemas Logísticos	0.2		Guía de Universidades 2016 dice "3 MESES" para una maestría, errata evidente
+54ea449b-1b38-4093-bdd7-03531b5f511a	universidad-militar-mariscal-bernardino-bilbao-rioja	Estrategia Aplicada	0.2		Guía de Universidades 2016 dice "3 MESES" para una maestría, errata evidente
+3ed6c67b-4126-4d89-a503-509fb1cc2c67	universidad-militar-mariscal-bernardino-bilbao-rioja	Gestión de Riesgos en Desastres Naturales y Emergentes	0.2		Guía de Universidades 2016 dice "3 MESES" para una maestría, errata evidente
+802f5543-9fb0-4bef-ae92-af11ccb6753e	universidad-militar-mariscal-bernardino-bilbao-rioja	Maestría en Gestión de Recursos Humanos	0.2		Guía de Universidades 2016 dice "3 MESES" para una maestría, errata evidente
+71a0958c-46a5-4848-bbe8-2dc19eb0c800	universidad-militar-mariscal-bernardino-bilbao-rioja	Inteligencia Estratégica y Prospectiva	0.2		Guía de Universidades 2016 dice "3 MESES" para una maestría, errata evidente
+4435ce29-b776-4b8e-9d9c-651692738d89	universidad-de-la-republica	Tecnicatura en Interpretación - Perfil Canto- Guitarra- Piano	5.0		solo en udelar.edu.uy/carrera con "Duración (meses) 60", que la Facultad de Medicina contradice en las demás tecnicaturas
+bd0d0a34-2651-49c9-a049-30edf661ad0b	universidad-de-la-republica	Tecnólogo en Cosmetología Médica	5.0		solo en udelar.edu.uy/carrera con "Duración (meses) 60", que la Facultad de Medicina contradice en las demás tecnicaturas
+c3bcb0e3-8cdd-428c-9ed7-6d255059f02f	universidad-de-la-republica	Tecnicatura en Radioterapia	5.0	3	"Duración 3 años – 3025 horas" https://www.fmed.edu.uy/ensenanza/carreras-de-grado/tecnicatura-en-radioterapia
+0f31b2e5-2815-4de4-8b4a-85581daef78d	universidad-de-la-republica	Tecnicatura en Radioisótopos	5.0	3	"Duración 3 años – 2740 horas" https://www.fmed.edu.uy/ensenanza/carreras-de-grado/tecnicatura-en-radioisotopos
+188b20a8-0bb6-416e-9964-920252e7c315	universidad-de-la-republica	Tecnicatura en Podología	5.0	3	"Duración 3 años – 2450 horas" https://www.fmed.edu.uy/ensenanza/carreras-de-grado/tecnicatura-en-podologia
+8b1704d1-1498-4a1e-86b3-1d07682cf613	universidad-de-la-republica	Tecnicatura en Hemoterapia	5.0	3	"Duración 3 años – 2840 horas" https://www.fmed.edu.uy/ensenanza/carreras-de-grado/tecnicatura-en-hemoterapia
+3bfffadc-8fcb-4d8e-bcdc-8c7719f58186	universidad-de-la-republica	Tecnicatura en Anatomía Patológica	5.0	3	"Duración 3 años – 1196 horas" https://www.fmed.edu.uy/ensenanza/carreras-de-grado/tecnicatura-en-anatomia-patologica
+4a8c2bb8-e5b2-4ccb-ace8-3ae71121c04c	universidad-de-la-republica	Tecnicatura en Dirección de Coros	5.0		solo en udelar.edu.uy/carrera con "Duración (meses) 60", que la Facultad de Medicina contradice en las demás tecnicaturas
+8a59dfa9-86f3-487c-a53e-6d5e9ed0499e	universidad-de-la-republica	Tecnicatura en Salud Ocupacional	5.0	3	"Duración 3 años – 3069 horas" https://www.fmed.edu.uy/ensenanza/carreras-de-grado/tecnicatura-en-salud-ocupacional
+476452a6-94b3-40d9-989b-7809e29a30be	universidad-de-la-republica	Tecnicatura en Podología	5.0	3	"Duración 3 años – 2450 horas" https://www.fmed.edu.uy/ensenanza/carreras-de-grado/tecnicatura-en-podologia
+7aade5b4-f711-43da-8e30-07d9c8a6090c	universidad-de-la-republica	Tecnicatura en Hemoterapia	5.0	3	"Duración 3 años – 2840 horas" https://www.fmed.edu.uy/ensenanza/carreras-de-grado/tecnicatura-en-hemoterapia
+bd13ee06-accb-465b-8fff-f09442b93069	universidad-de-la-republica	Tecnicatura en Anatomía Patológica	5.0	3	"Duración 3 años – 1196 horas" https://www.fmed.edu.uy/ensenanza/carreras-de-grado/tecnicatura-en-anatomia-patologica
