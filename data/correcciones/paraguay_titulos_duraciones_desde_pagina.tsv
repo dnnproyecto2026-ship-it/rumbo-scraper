@@ -1,159 +1,4 @@
-# id oferta	carrera	página oficial	título cargado	duración cargada (años); leídos de la página oficial de la carrera el 31/12/2026, solo donde estaban vacíos
-13ee67ba-f85e-4e0e-975e-4db5cb3a2585	Ingeniería Ambiental	https://upap.edu.py/carreras/ingenieria-ambiental/	Ingeniero/a Ambiental	
-837d241c-895d-437f-8bb7-2c7f26f2f61a	Licenciatura en Farmacia	https://upap.edu.py/carreras/licenciatura-en-farmacia/	Licenciado/a en Farmacia	
-1fb4ade7-a2d7-42d4-96c9-b2c297b50c09	Licenciatura en Educación Física	https://upap.edu.py/carreras/licenciatura-en-educacion-fisica/	Licenciado/a en Educación Física	
-07e61324-ca81-44b9-9a73-8c33c4f972a9	Licenciatura en Matemática	https://upap.edu.py/carreras/licenciatura-en-matematica/	Licenciado/a en Matemática	
-4c98386a-6017-4dcd-a44a-f00d231be262	Licenciatura en Periodismo	https://upap.edu.py/carreras/licenciatura-en-periodismo/	Licenciado/a en Periodismo	
-6e6b5292-4cdf-4e6a-b0ce-114b6bfaa648	Licenciatura en Hotelería y Turismo	https://upap.edu.py/carreras/licenciatura-en-hoteleria-y-turismo/	Licenciado/a en Hotelería y Turismo	
-c8ccd393-58ce-4145-9e6d-9b10a13bae75	Licenciatura en Obstetricia	https://upap.edu.py/carreras/licenciatura-en-obstetricia/	Licenciado/a en Obstetricia	
-e7eabc53-ab97-4617-a8d2-b6e504b620d3	Licenciatura en Farmacia	https://upap.edu.py/carreras/licenciatura-en-farmacia/	Licenciado/a en Farmacia	
-2a3c67a2-8ae1-4709-87c7-64c93263a365	Licenciatura en Kinesiología y Fisioterapia	https://upap.edu.py/carreras/licenciatura-en-kinesiologia-y-fisioterapia/	Licenciado/a en Kinesiología y Fisioterapia	
-50a2e7c2-1e2b-44f1-bd07-589e787bce5e	Licenciatura en Nutrición	https://upap.edu.py/carreras/licenciatura-en-nutricion/	Licenciado/a en Nutrición	
-f41c9623-9102-433f-b9f4-7995a939cda8	Licenciatura en Ciencias Contables	https://upap.edu.py/carreras/licenciatura-en-ciencias-contables/	Licenciado/a en Ciencias Contables	
-fb48f265-6fdb-4cca-89e3-208850a3c7cf	Licenciatura en Marketing	https://upap.edu.py/carreras/licenciatura-en-marketing/	Licenciado/a en Marketing	
-39557ee0-0158-4474-8561-721a170aed4c	Licenciatura en Música	https://upap.edu.py/carreras/licenciatura-en-musica/	Licenciado/a en Música	
-e188db27-17ff-498c-af2d-a0305db2e587	Licenciatura en Administración Empresarial	https://upap.edu.py/carreras/licenciatura-en-administracion-empresarial/	Licenciado/a en Administración Empresarial	
-f5054f38-4cf5-4023-97b2-39b773ba234e	Licenciatura en Ciencias de la Educación	https://upap.edu.py/carreras/licenciatura-en-ciencias-de-la-educacion/	Licenciado/a en Ciencias de la Educación	
-b528152b-5d5f-44ad-a1d0-96d78224479a	Licenciatura en Obstetricia	https://upap.edu.py/carreras/licenciatura-en-obstetricia/	Licenciado/a en Obstetricia	
-de512ec9-0878-4631-8504-a387e0e6b8ca	Licenciatura en Kinesiología y Fisioterapia	https://upap.edu.py/carreras/licenciatura-en-kinesiologia-y-fisioterapia/	Licenciado/a en Kinesiología y Fisioterapia	
-03f9f9ee-88df-4d56-a5a7-a276613d8266	Licenciatura en Nutrición	https://upap.edu.py/carreras/licenciatura-en-nutricion/	Licenciado/a en Nutrición	
-d7489010-b7c7-43e2-b7c2-20a9d0827483	Licenciatura en Criminología y Criminalística	https://upap.edu.py/carreras/licenciatura-en-criminologia-y-criminalistica/	Licenciado/a en Criminología y Criminalística	
-b3ca519e-6ca4-462e-b33c-c7bceb5be62d	Licenciatura en Ciencias Contables	https://upap.edu.py/carreras/licenciatura-en-ciencias-contables/	Licenciado/a en Ciencias Contables	
-4f440c5f-17fc-479c-bf29-56ce53c45f93	Ingeniería Ambiental	https://upap.edu.py/carreras/ingenieria-ambiental/	Ingeniero/a Ambiental	
-99936091-83da-486d-8eb6-e5dd732aae79	Licenciatura en Farmacia	https://upap.edu.py/carreras/licenciatura-en-farmacia/	Licenciado/a en Farmacia	
-0b72e776-b94d-48f5-8441-a79cd3fee801	Licenciatura en Kinesiología y Fisioterapia	https://upap.edu.py/carreras/licenciatura-en-kinesiologia-y-fisioterapia/	Licenciado/a en Kinesiología y Fisioterapia	
-67a30312-72b6-4e22-8921-46121e50f781	Licenciatura en Nutrición	https://upap.edu.py/carreras/licenciatura-en-nutricion/	Licenciado/a en Nutrición	
-1d49b574-2aa0-443e-a388-a2dddcd885c3	Licenciatura en Ciencias de la Educación	https://upap.edu.py/carreras/licenciatura-en-ciencias-de-la-educacion/	Licenciado/a en Ciencias de la Educación	
-73166662-2efd-416e-b70a-703c3dff195c	Licenciatura en Educación Inicial	https://upap.edu.py/carreras/licenciatura-en-educacion-inicial/	Licenciado/a en Educación Inicial	
-b1a08f36-e691-495e-b09c-7b47ba464ba8	Licenciatura en Farmacia	https://upap.edu.py/carreras/licenciatura-en-farmacia/	Licenciado/a en Farmacia	
-2451fb79-fb25-4955-981c-7a7e33edc4f2	Licenciatura en Kinesiología y Fisioterapia	https://upap.edu.py/carreras/licenciatura-en-kinesiologia-y-fisioterapia/	Licenciado/a en Kinesiología y Fisioterapia	
-0031a92c-07f5-44bc-ba07-520ce3fa1fa7	Licenciatura en Nutrición	https://upap.edu.py/carreras/licenciatura-en-nutricion/	Licenciado/a en Nutrición	
-f2a992a0-25d9-4ba1-92ad-d79375924daf	Licenciatura en Ciencias Contables	https://upap.edu.py/carreras/licenciatura-en-ciencias-contables/	Licenciado/a en Ciencias Contables	
-7cf635b8-4f3f-4951-bee3-63afdf50a5cd	Ingeniería Ambiental	https://upap.edu.py/carreras/ingenieria-ambiental/	Ingeniero/a Ambiental	
-dad94690-1b43-40e8-b5c3-ca270942cd9a	Licenciatura en Relaciones Públicas	https://upap.edu.py/carreras/licenciatura-en-relaciones-publicas/	Licenciado/a en Relaciones Públicas	
-a125470e-91b9-4ede-b6f3-f6ae33450ddf	Licenciatura en Trabajo Social	https://upap.edu.py/carreras/licenciatura-en-trabajo-social/	Licenciado/a en Trabajo Social	
-5ba10bd3-353d-4014-ae6e-b6459044e6f3	Licenciatura en Marketing	https://upap.edu.py/carreras/licenciatura-en-marketing/	Licenciado/a en Marketing	
-911f35ee-c07b-4c82-b30a-829e5cf97432	Licenciatura en Obstetricia	https://upap.edu.py/carreras/licenciatura-en-obstetricia/	Licenciado/a en Obstetricia	
-270c5b97-071a-4b6f-89f0-7421d197b853	Licenciatura en Farmacia	https://upap.edu.py/carreras/licenciatura-en-farmacia/	Licenciado/a en Farmacia	
-6c5ef0b9-d19d-497d-878c-1ffb7e451906	Licenciatura en Kinesiología y Fisioterapia	https://upap.edu.py/carreras/licenciatura-en-kinesiologia-y-fisioterapia/	Licenciado/a en Kinesiología y Fisioterapia	
-34258701-5892-4ba4-8a44-8525d5c0cf57	Licenciatura en Nutrición	https://upap.edu.py/carreras/licenciatura-en-nutricion/	Licenciado/a en Nutrición	
-1da14cab-ad87-4614-bcd7-53dcc1821b9e	Doctorado en Ciencias de la Educación	https://upap.edu.py/carreras/doctorado-en-educacion/	Doctor en Ciencias de la Educación	
-dec5a2bf-9a4c-44d0-957e-cc8487dc0910	Ingeniería Civil	https://upap.edu.py/carreras/ingenieria-civil/	Ingeniero/a Civil	
-11679ae8-fa86-4e52-b892-35622c34d261	Doctorado en Economía	https://upap.edu.py/carreras/doctorado-en-economia/	Doctor en Economía	
-f4dbc14c-fd05-4ea3-9297-dcd4c09f718d	Licenciatura en Psicología	https://upap.edu.py/carreras/licenciatura-en-psicologia/	Licenciado/a en Psicología	
-1872ccb6-7424-49a5-9cfd-9ea86a5a14fe	Licenciatura en Ciencias de la Educación	https://upap.edu.py/carreras/licenciatura-en-ciencias-de-la-educacion/	Licenciado/a en Ciencias de la Educación	
-609eba1e-3119-4a94-8d63-f20dd2f04032	Licenciatura en Comercio Exterior	https://upap.edu.py/carreras/licenciatura-en-comercio-exterior/	Licenciado/a en Comercio Exterior	
-e4da20fb-01f4-4d65-a9dd-46f710e744fa	Licenciatura en Obstetricia	https://upap.edu.py/carreras/licenciatura-en-obstetricia/	Licenciado/a en Obstetricia	
-6f4db765-8c80-4b11-9d9a-c637017cbfa0	Licenciatura en Farmacia	https://upap.edu.py/carreras/licenciatura-en-farmacia/	Licenciado/a en Farmacia	
-0647765f-26d7-4147-bb6e-ccf128a74a1f	Licenciatura en Kinesiología y Fisioterapia	https://upap.edu.py/carreras/licenciatura-en-kinesiologia-y-fisioterapia/	Licenciado/a en Kinesiología y Fisioterapia	
-1ba7fad2-b761-4401-9cce-97ce8cbf181f	Licenciatura en Nutrición	https://upap.edu.py/carreras/licenciatura-en-nutricion/	Licenciado/a en Nutrición	
-528db2c0-d537-42ff-93fa-90685176ea35	Licenciatura en Obstetricia	https://upap.edu.py/carreras/licenciatura-en-obstetricia/	Licenciado/a en Obstetricia	
-667b5560-a280-43eb-9ac5-5d2aa804ee3e	Licenciatura en Farmacia	https://upap.edu.py/carreras/licenciatura-en-farmacia/	Licenciado/a en Farmacia	
-886f9c48-b2a3-4814-b408-54bd4a73ae98	Licenciatura en Kinesiología y Fisioterapia	https://upap.edu.py/carreras/licenciatura-en-kinesiologia-y-fisioterapia/	Licenciado/a en Kinesiología y Fisioterapia	
-df776d77-f00c-407f-89e7-4804084ba134	Licenciatura en Nutrición	https://upap.edu.py/carreras/licenciatura-en-nutricion/	Licenciado/a en Nutrición	
-ae155103-11bf-412c-8845-31620e64d750	Licenciatura en Ciencias Contables	https://upap.edu.py/carreras/licenciatura-en-ciencias-contables/	Licenciado/a en Ciencias Contables	
-b8363ec2-463e-4d45-8d0d-47ab9f38b3a4	Licenciatura en Administración Rural y Agropecuaria	https://upap.edu.py/carreras/licenciatura-en-administracion-rural-y-agropecuaria/	Licenciado/a en Administración Rural y Agropecuaria	
-cf48e888-0147-4f91-86f1-e450029db23b	Licenciatura en Diseño y Comunicación Gráfica	https://upap.edu.py/carreras/licenciatura-en-diseno-y-comunicacion-grafica/	Licenciado/a en Diseño y Comunicación Gráfica	
-d7def7b5-7c02-4087-912f-256ecfd5ce62	Ingeniería Ambiental	https://upap.edu.py/carreras/ingenieria-ambiental/	Ingeniero/a Ambiental	
-4b6b2d22-ed00-4cf6-a9d0-ae13ae0190bf	Licenciatura en Educación Física	https://upap.edu.py/carreras/licenciatura-en-educacion-fisica/	Licenciado/a en Educación Física	
-e2cf9b8a-a9fe-40b3-a4e5-17bd5702e2f0	Licenciatura en Relaciones Públicas	https://upap.edu.py/carreras/licenciatura-en-relaciones-publicas/	Licenciado/a en Relaciones Públicas	
-c81cec6a-a788-4fb8-b4cf-5cc9a4c78609	Licenciatura en Trabajo Social	https://upap.edu.py/carreras/licenciatura-en-trabajo-social/	Licenciado/a en Trabajo Social	
-61a821b6-01e8-49a6-aef2-ec5dbaa1865d	Licenciatura en Marketing	https://upap.edu.py/carreras/licenciatura-en-marketing/	Licenciado/a en Marketing	
-55d6f680-a429-4953-aba2-797973c24654	Licenciatura en Obstetricia	https://upap.edu.py/carreras/licenciatura-en-obstetricia/	Licenciado/a en Obstetricia	
-52430e20-ae13-41b2-9d53-d844b6667146	Licenciatura en Farmacia	https://upap.edu.py/carreras/licenciatura-en-farmacia/	Licenciado/a en Farmacia	
-db6cec0e-eb8b-4166-82c5-fc1d6555badd	Licenciatura en Kinesiología y Fisioterapia	https://upap.edu.py/carreras/licenciatura-en-kinesiologia-y-fisioterapia/	Licenciado/a en Kinesiología y Fisioterapia	
-192644b6-f808-4745-b492-3412cdf3a0de	Licenciatura en Nutrición	https://upap.edu.py/carreras/licenciatura-en-nutricion/	Licenciado/a en Nutrición	
-b43b513e-0deb-4cb3-8dd3-bf205b543474	Licenciatura en Matemática	https://upap.edu.py/carreras/licenciatura-en-matematica/	Licenciado/a en Matemática	
-705fa3fb-f6ad-41d6-bd5b-bb5c318789af	Licenciatura en Hotelería y Turismo	https://upap.edu.py/carreras/licenciatura-en-hoteleria-y-turismo/	Licenciado/a en Hotelería y Turismo	
-e4c2c87f-ae1b-431c-89f7-9ca5b58ad5e9	Licenciatura en Educación Inicial	https://upap.edu.py/carreras/licenciatura-en-educacion-inicial/	Licenciado/a en Educación Inicial	
-cb05a1b2-7c9b-4b7c-b279-67d13e2a9c1d	Licenciatura en Comercio Exterior	https://upap.edu.py/carreras/licenciatura-en-comercio-exterior/	Licenciado/a en Comercio Exterior	
-ed93cfd5-4dd4-4981-9194-ef29aaa8ab82	Licenciatura en Obstetricia	https://upap.edu.py/carreras/licenciatura-en-obstetricia/	Licenciado/a en Obstetricia	
-dd8cef27-9cc1-4b65-bee1-ec7b96a26d3d	Licenciatura en Farmacia	https://upap.edu.py/carreras/licenciatura-en-farmacia/	Licenciado/a en Farmacia	
-3b81f021-0f49-4b09-b87a-f0f36802b9c0	Licenciatura en Nutrición	https://upap.edu.py/carreras/licenciatura-en-nutricion/	Licenciado/a en Nutrición	
-6c581150-9f9d-43ee-abba-e3454aad4b2e	Licenciatura en Radiología e Imagen	https://upap.edu.py/carreras/licenciatura-en-radiologia-e-imagen/	Licenciado/a en Radiología e Imagen	
-dbe0584e-dfac-4169-a242-b7d3f9c33b5c	Licenciatura en Farmacia	https://upap.edu.py/carreras/licenciatura-en-farmacia/	Licenciado/a en Farmacia	
-7109a4ee-b765-4975-9591-2e46bdf0b0a1	Licenciatura en Kinesiología y Fisioterapia	https://upap.edu.py/carreras/licenciatura-en-kinesiologia-y-fisioterapia/	Licenciado/a en Kinesiología y Fisioterapia	
-9b613d75-2edd-4b9a-9f67-5bb5c179dd7c	Licenciatura en Nutrición	https://upap.edu.py/carreras/licenciatura-en-nutricion/	Licenciado/a en Nutrición	
-ec649470-a965-42d3-9457-76e51ac86a78	Licenciatura en Criminología y Criminalística	https://upap.edu.py/carreras/licenciatura-en-criminologia-y-criminalistica/	Licenciado/a en Criminología y Criminalística	
-abc83918-1f7f-482e-b325-f65c751395ad	Licenciatura en Comunicación Bilingüe Castellano – Inglés	https://upap.edu.py/carreras/licenciatura-en-comunicacion-bilingue-castellano-ingles/	Licenciado/a en Comunicación Bilingüe Castellano - Inglés	
-2b7682a0-d0c8-4360-9535-6d12da89a629	Licenciatura en Matemática	https://upap.edu.py/carreras/licenciatura-en-matematica/	Licenciado/a en Matemática	
-9e8d5df7-b392-4898-8e12-4d5863ab12ab	Licenciatura en Periodismo	https://upap.edu.py/carreras/licenciatura-en-periodismo/	Licenciado/a en Periodismo	
-26605c9b-26c0-4148-8e7d-60b2f73f7942	Licenciatura en Hotelería y Turismo	https://upap.edu.py/carreras/licenciatura-en-hoteleria-y-turismo/	Licenciado/a en Hotelería y Turismo	
-213c81b7-aef8-4c9a-aa5d-97a1c4434e23	Licenciatura en Educación Inicial	https://upap.edu.py/carreras/licenciatura-en-educacion-inicial/	Licenciado/a en Educación Inicial	
-ed868469-dae9-404b-8a63-2106004685c3	Ingeniería Comercial	https://upap.edu.py/carreras/ingenieria-comercial/	Ingeniero/a Comercial	
-6e452562-dbbd-4b20-99aa-5e96e8fd2374	Licenciatura en Comercio Exterior	https://upap.edu.py/carreras/licenciatura-en-comercio-exterior/	Licenciado/a en Comercio Exterior	
-2792b30c-a810-4498-99d1-c8e403b93d61	Licenciatura en Obstetricia	https://upap.edu.py/carreras/licenciatura-en-obstetricia/	Licenciado/a en Obstetricia	
-2b604906-c907-40f0-9abb-e49714632564	Licenciatura en Farmacia	https://upap.edu.py/carreras/licenciatura-en-farmacia/	Licenciado/a en Farmacia	
-17633636-9a8d-41ea-a826-829a16b3179e	Licenciatura en Kinesiología y Fisioterapia	https://upap.edu.py/carreras/licenciatura-en-kinesiologia-y-fisioterapia/	Licenciado/a en Kinesiología y Fisioterapia	
-d7812cdf-2108-4b6c-a7d1-db6f9c799224	Licenciatura en Nutrición	https://upap.edu.py/carreras/licenciatura-en-nutricion/	Licenciado/a en Nutrición	
-8af61016-4d51-4593-b0a2-dd2458e34549	Licenciatura en Comercio Exterior	https://upap.edu.py/carreras/licenciatura-en-comercio-exterior/	Licenciado/a en Comercio Exterior	
-768360f3-08e4-4b5c-91b9-7dc3505e1a1f	Licenciatura en Ciencias Contables	https://upap.edu.py/carreras/licenciatura-en-ciencias-contables/	Licenciado/a en Ciencias Contables	
-747920e1-bc68-4bcc-b49f-7e84121b911f	Licenciatura en Administración Rural y Agropecuaria	https://upap.edu.py/carreras/licenciatura-en-administracion-rural-y-agropecuaria/	Licenciado/a en Administración Rural y Agropecuaria	
-9b959ca7-e860-438a-8de4-436360ea5261	Licenciatura en Comunicación Audiovisual	https://upap.edu.py/carreras/licenciatura-en-comunicacion-audiovisual/	Licenciado/a en Comunicación Audiovisual	
-bcc7bcf6-a1fd-41f3-9536-012ab7ac64c1	Licenciatura en Diseño de Interiores	https://upap.edu.py/carreras/licenciatura-en-diseno-de-interiores/	Licenciado/a en Diseño de Interiores	
-87b92cea-f0a2-4906-9337-cb1dc1c417c4	Licenciatura en Diseño y Comunicación Gráfica	https://upap.edu.py/carreras/licenciatura-en-diseno-y-comunicacion-grafica/	Licenciado/a en Diseño y Comunicación Gráfica	
-d9e83a01-3987-406f-89ee-2287069ee6dd	Licenciatura en Diseño Textil e Indumentaria	https://upap.edu.py/carreras/licenciatura-en-diseno-textil-e-indumentaria/	Licenciado en Diseño Textil e Indumentaria	
-fff9eddd-c694-43a4-87d2-ebde404e7b49	Licenciatura en Ciencias Políticas	https://upap.edu.py/carreras/licenciatura-en-ciencias-politicas/	Licenciado/a en Ciencias Políticas	
-2b9c18b2-ecf5-409e-a370-9824e079332b	Licenciatura en Comunicación Bilingüe Castellano – Inglés	https://upap.edu.py/carreras/licenciatura-en-comunicacion-bilingue-castellano-ingles/	Licenciado/a en Comunicación Bilingüe Castellano - Inglés	
-b515f197-278f-4c78-92f6-395276841ae2	Licenciatura en Relaciones Públicas	https://upap.edu.py/carreras/licenciatura-en-relaciones-publicas/	Licenciado/a en Relaciones Públicas	
-8e9c2269-5b0b-4e1c-a8d8-e4cd4f831ccd	Licenciatura en Trabajo Social	https://upap.edu.py/carreras/licenciatura-en-trabajo-social/	Licenciado/a en Trabajo Social	
-27fb851b-4836-4eef-99af-54f90650aa89	Licenciatura en Marketing	https://upap.edu.py/carreras/licenciatura-en-marketing/	Licenciado/a en Marketing	
-3b39217a-fcbe-4540-aa11-e2ad0da4938a	Licenciatura en Radiología e Imagen	https://upap.edu.py/carreras/licenciatura-en-radiologia-e-imagen/	Licenciado/a en Radiología e Imagen	
-621d68a2-73c2-48e2-81fa-c84f47d3c462	Licenciatura en Obstetricia	https://upap.edu.py/carreras/licenciatura-en-obstetricia/	Licenciado/a en Obstetricia	
-fd004d1a-6648-44e6-be8c-2e204e465f05	Licenciatura en Farmacia	https://upap.edu.py/carreras/licenciatura-en-farmacia/	Licenciado/a en Farmacia	
-4ad4e5e2-10f8-43d5-a78c-37f571a8254c	Licenciatura en Kinesiología y Fisioterapia	https://upap.edu.py/carreras/licenciatura-en-kinesiologia-y-fisioterapia/	Licenciado/a en Kinesiología y Fisioterapia	
-3c478269-6820-4222-942b-64bbb8a1381b	Licenciatura en Nutrición	https://upap.edu.py/carreras/licenciatura-en-nutricion/	Licenciado/a en Nutrición	
-2525a79a-9d9f-4ef5-9ac8-d8377709534d	Licenciatura en Comunicación Bilingüe Castellano - Guaraní	https://upap.edu.py/carreras/licenciatura-en-comunicacion-bilingue-castellano-guarani/	Licenciado/a en Comunicación Bilingüe Castellano - Guaraní	
-a94aef3e-a872-463c-b6d4-a689cb62b817	Licenciatura en Ciencias del Deporte	https://upap.edu.py/carreras/licenciatura-en-ciencias-del-deporte/	Licenciado/a en Ciencias del Deporte	
-fa744123-a48f-45d2-ba80-ccba62f6e471	Licenciatura en Psicopedagogía	https://upap.edu.py/carreras/licenciatura-en-psicopedagogia/	Licenciado/a en Psicopedagogía	
-0ba20d8f-b94e-454a-b910-0e7e7b5ad857	Licenciatura en Criminología y Criminalística	https://upap.edu.py/carreras/licenciatura-en-criminologia-y-criminalistica/	Licenciado/a en Criminología y Criminalística	
-c8d9b457-1e7d-4942-96f9-574c34266450	Licenciatura en Matemática	https://upap.edu.py/carreras/licenciatura-en-matematica/	Licenciado/a en Matemática	
-eebb0ad1-4aea-40ba-b289-08a412e1c849	Licenciatura en Ciencias Sociales	https://upap.edu.py/carreras/licenciatura-en-ciencias-sociales/	Licenciado/a en Ciencias Sociales	
-72b74520-2839-4777-8abd-36640c27ea6c	Licenciatura en Ciencias de la Educación	https://upap.edu.py/carreras/licenciatura-en-ciencias-de-la-educacion/	Licenciado/a en Ciencias de la Educación	
-cb855aae-3b06-4fcd-a02e-e50cc1125ac7	Licenciatura en Educación Inicial	https://upap.edu.py/carreras/licenciatura-en-educacion-inicial/	Licenciado/a en Educación Inicial	
-864e3da9-2dab-444a-81dc-0e9c4db70fb6	Ingeniería Comercial	https://upap.edu.py/carreras/ingenieria-comercial/	Ingeniero/a Comercial	
-7250e454-d012-4a21-aaa1-36d0cd8e5331	Licenciatura en Ciencias Contables	https://upap.edu.py/carreras/licenciatura-en-ciencias-contables/	Licenciado/a en Ciencias Contables	
-c1d69fde-2122-46b4-b33d-dc2a944db065	Licenciatura en Comunicación Bilingüe Castellano – Inglés	https://upap.edu.py/carreras/licenciatura-en-comunicacion-bilingue-castellano-ingles/	Licenciado/a en Comunicación Bilingüe Castellano - Inglés	
-a6e82779-8373-4c4f-b705-9c0a240549d8	Licenciatura en Marketing	https://upap.edu.py/carreras/licenciatura-en-marketing/	Licenciado/a en Marketing	
-a44fd6d4-5530-44b6-a6bf-539f1ae2f422	Licenciatura en Criminología y Criminalística	https://upap.edu.py/carreras/licenciatura-en-criminologia-y-criminalistica/	Licenciado/a en Criminología y Criminalística	
-ca57f50f-b72e-425e-932c-31aa167d763e	Licenciatura en Matemática	https://upap.edu.py/carreras/licenciatura-en-matematica/	Licenciado/a en Matemática	
-d83cbf26-5d0c-4673-90b4-913583c5c9c7	Licenciatura en Psicología	https://upap.edu.py/carreras/licenciatura-en-psicologia/	Licenciado/a en Psicología	
-e00b4132-d05d-45f5-a9bc-cbffb927a2f0	Licenciatura en Administración Empresarial	https://upap.edu.py/carreras/licenciatura-en-administracion-empresarial/	Licenciado/a en Administración Empresarial	
-e3ab368f-3cb6-41e4-b642-7642c43d2fd9	Licenciatura en Periodismo	https://upap.edu.py/carreras/licenciatura-en-periodismo/	Licenciado/a en Periodismo	
-cf56f258-51db-4fc6-be46-f8661cca8bef	Licenciatura en Ciencias de la Educación	https://upap.edu.py/carreras/licenciatura-en-ciencias-de-la-educacion/	Licenciado/a en Ciencias de la Educación	
-3467beba-3561-486e-aef9-90a34921c530	Licenciatura en Educación Inicial	https://upap.edu.py/carreras/licenciatura-en-educacion-inicial/	Licenciado/a en Educación Inicial	
-91f1ed2b-e6a1-46f1-9fc7-93c3d8f41402	Ingeniería Comercial	https://upap.edu.py/carreras/ingenieria-comercial/	Ingeniero/a Comercial	
-343747ae-ea32-49f0-8251-6647b4db282c	Licenciatura en Comercio Exterior	https://upap.edu.py/carreras/licenciatura-en-comercio-exterior/	Licenciado/a en Comercio Exterior	
-a13566eb-9179-401d-a241-adc299cbadd8	Licenciatura en Marketing	https://upap.edu.py/carreras/licenciatura-en-marketing/	Licenciado/a en Marketing	
-6203a6ee-5a0d-4cd6-8f07-fed7d256d0a6	Licenciatura en Administración Empresarial	https://upap.edu.py/carreras/licenciatura-en-administracion-empresarial/	Licenciado/a en Administración Empresarial	
-61f65e1a-4380-4310-8632-3a85b240d28f	Licenciatura en Comercio Exterior	https://upap.edu.py/carreras/licenciatura-en-comercio-exterior/	Licenciado/a en Comercio Exterior	
-1fcc30d6-9067-475b-a4ba-a816b2d9d407	Licenciatura en Ciencias Contables	https://upap.edu.py/carreras/licenciatura-en-ciencias-contables/	Licenciado/a en Ciencias Contables	
-ca62add6-d79d-41db-aebd-8427fd97f86f	Licenciatura en Marketing	https://upap.edu.py/carreras/licenciatura-en-marketing/	Licenciado/a en Marketing	
-7f0e0fc2-c3b0-4d1d-ba0b-1728c3212cc1	Licenciatura en Criminología y Criminalística	https://upap.edu.py/carreras/licenciatura-en-criminologia-y-criminalistica/	Licenciado/a en Criminología y Criminalística	
-75b42bb4-56db-434f-b060-07e3737feb9f	Licenciatura en Ciencias de la Educación	https://upap.edu.py/carreras/licenciatura-en-ciencias-de-la-educacion/	Licenciado/a en Ciencias de la Educación	
-df95247d-3079-4628-afcb-7b452ee53e06	Licenciatura en Comercio Exterior	https://upap.edu.py/carreras/licenciatura-en-comercio-exterior/	Licenciado/a en Comercio Exterior	
-8d53ddb1-4f73-410c-b9b1-a73afcc0810d	Licenciatura en Ciencias Contables	https://upap.edu.py/carreras/licenciatura-en-ciencias-contables/	Licenciado/a en Ciencias Contables	
-024bccd7-f2a3-4fbb-84f1-5e109cf68641	Licenciatura en Educación Artística	https://upap.edu.py/carreras/licenciatura-en-educacion-artistica/	Licenciado/a en Educación Artística	
-6fb0e8a2-677f-4b4a-91bf-53439846109e	Licenciatura en Educación Inicial	https://upap.edu.py/carreras/licenciatura-en-educacion-inicial/	Licenciado/a en Educación Inicial	
-a9bab086-ad27-4b52-96c6-b99357781f29	Licenciatura en Ciencias Contables	https://upap.edu.py/carreras/licenciatura-en-ciencias-contables/	Licenciado/a en Ciencias Contables	
-8f243b1f-c25c-40b2-a71a-304d8d6168cf	Licenciatura en Administración Empresarial	https://upap.edu.py/carreras/licenciatura-en-administracion-empresarial/	Licenciado/a en Administración Empresarial	
-a63e1fdb-efec-4c94-bfa8-96416eedfe23	Licenciatura en Ciencias de la Educación	https://upap.edu.py/carreras/licenciatura-en-ciencias-de-la-educacion/	Licenciado/a en Ciencias de la Educación	
-82fb185e-527e-4cfe-b0de-a7ce2361e414	Licenciatura en Educación Inicial	https://upap.edu.py/carreras/licenciatura-en-educacion-inicial/	Licenciado/a en Educación Inicial	
-a8708b86-68cf-4ce4-9653-893d00527a34	Licenciatura en Ciencias Contables	https://upap.edu.py/carreras/licenciatura-en-ciencias-contables/	Licenciado/a en Ciencias Contables	
-3e40348b-684f-4b2e-b7b4-52bd96674ea9	Licenciatura en Criminología y Criminalística	https://upap.edu.py/carreras/licenciatura-en-criminologia-y-criminalistica/	Licenciado/a en Criminología y Criminalística	
-c201f90e-b581-4d5d-9d25-5c9e25b7f992	Licenciatura en Administración Empresarial	https://upap.edu.py/carreras/licenciatura-en-administracion-empresarial/	Licenciado/a en Administración Empresarial	
-e72bb9ef-e8ff-471f-95ea-aeacd2ff27d6	Licenciatura en Hotelería y Turismo	https://upap.edu.py/carreras/licenciatura-en-hoteleria-y-turismo/	Licenciado/a en Hotelería y Turismo	
-a3ed9db2-c086-49be-b24c-af96a7fcfed5	Licenciatura en Ciencias de la Educación	https://upap.edu.py/carreras/licenciatura-en-ciencias-de-la-educacion/	Licenciado/a en Ciencias de la Educación	
-9bdbf1a8-8b51-4a42-ace0-5f1686e3d283	Licenciatura en Educación Inicial	https://upap.edu.py/carreras/licenciatura-en-educacion-inicial/	Licenciado/a en Educación Inicial	
-6f415d5f-b4a8-4807-86e4-042daf9b1235	Ingeniería Comercial	https://upap.edu.py/carreras/ingenieria-comercial/	Ingeniero/a Comercial	
-ab066dd6-db9f-484d-ab48-3d16cd7d0e34	Licenciatura en Administración Empresarial	https://upap.edu.py/carreras/licenciatura-en-administracion-empresarial/	Licenciado/a en Administración Empresarial	
-acfb2625-0576-44e6-807c-f48da72e2f20	Ingeniería Ambiental	https://upap.edu.py/carreras/ingenieria-ambiental/	Ingeniero/a Ambiental	
-51d81e00-7120-4e11-a1f4-c3f4a274a128	Ingeniería Ambiental	https://upap.edu.py/carreras/ingenieria-ambiental/	Ingeniero/a Ambiental	
-6f3fdb84-4332-41ae-b020-2f0212b63fe2	Licenciatura en Ciencias Contables	https://upap.edu.py/carreras/licenciatura-en-ciencias-contables/	Licenciado/a en Ciencias Contables	
-d0a8d42b-1ee1-4668-8b2b-682992393c6b	Licenciatura en Administración Empresarial	https://upap.edu.py/carreras/licenciatura-en-administracion-empresarial/	Licenciado/a en Administración Empresarial	
-46e05b19-81f0-4b3a-8c42-4b3ba6965404	Licenciatura en Matemática	https://upap.edu.py/carreras/licenciatura-en-matematica/	Licenciado/a en Matemática	
-060cc617-a78d-40bf-844e-e6e598a716b9	Licenciatura en Ciencias de la Educación	https://www.unades.edu.py/ciencias-de-la-educacion/	Licenciado/a en Ciencias de la Educación	
-d4f2eb1b-a5cf-4b9e-bf19-8b769d4bdb79	Licenciatura en Criminalística	https://www.unades.edu.py/criminalistica/	Licenciado en Criminalística	
+# id oferta	carrera	página oficial	título	duración (años); leídos de la página oficial de la carrera el 31/12/2026. Solo se completaron campos vacíos: en las filas con los dos valores, uno puede haber estado ya cargado con el mismo valor
 ed34a924-6689-4609-81bb-455e5b93de03	Especialización en Didáctica Universitaria	https://uniupg.edu.py/programas-de-posgrado/especializacion-en-didactica-universitaria/	Especialista en Didáctica Universitaria	
 7c00defb-9109-4e66-8e36-499df8e8c02e	Doctorado en Derecho	https://uniupg.edu.py/programas-de-posgrado/doctorado-en-derecho/	Doctor/a en Derecho	2
 1038d40d-dbd2-42ab-b7c7-edcbabad4a41	Maestría en Derecho Civil	https://uniupg.edu.py/programas-de-posgrado/maestria-en-derecho-civil/	Magister en Derecho Civil	2
@@ -168,79 +13,20 @@ ec1e6a65-e202-4d2e-a94f-38135d9cbb9b	Especialización en Didáctica Universitari
 bcf6e2c2-e427-41dc-b094-4887c25c47c6	Especialización en Habilitación Pedagógica	https://uniupg.edu.py/programas-de-posgrado/especializacion-en-habilitacion-pedagogica/	Especialista en Habilitación Pedagógica	1
 5305a7d1-4059-4d28-bada-3a90e2c23fad	Especialización en Notariado	https://uniupg.edu.py/programas-de-posgrado/especializacion-en-notariado/	Especialista en Notariado	1
 42d93758-66c1-4ca8-9d43-d98ebb1d5967	Especialización en Psicología Jurídica y Forense	https://uniupg.edu.py/programas-de-posgrado/especializacion-en-psicologia-juridica-y-forense/	Especialista en Psicología Jurídica y Forense	1
-6561c51a-9500-4d15-812d-a043675afd65	Ingeniería Comercial	https://www.americana.edu.py/carreras/ingenieria-comercial/	Ingeniero/a Comercial	
-b973bbe7-9a53-4ea2-a22b-abedd55ed852	Licenciatura en Educación	https://www.americana.edu.py/carreras/licenciatura-en-educacion/	Licenciado/a en Educación	
-dec44cdf-cc5b-4c3a-80a8-06bbbeb796ad	Ingeniería en Marketing y Publicidad	https://www.americana.edu.py/carreras/marketing-y-publicidad/	Ingeniero en Marketing y Publicidad	
-95109de5-0114-4da0-9b39-c5073ef1a3ff	Ingeniería Comercial	https://www.americana.edu.py/carreras/ingenieria-comercial/	Ingeniero/a Comercial	
-6e9f1376-7869-441c-ad7c-399ce8218d8d	Ingeniería en Marketing y Publicidad	https://www.americana.edu.py/carreras/marketing-y-publicidad/	Ingeniero en Marketing y Publicidad	
-930ac172-6aba-468b-847d-f28539b8b732	Ingeniería Comercial	https://www.americana.edu.py/carreras/ingenieria-comercial/	Ingeniero/a Comercial	
-0c542c1f-a656-45ee-b1b2-66c77572eed5	Ingeniería en Marketing y Publicidad	https://www.americana.edu.py/carreras/marketing-y-publicidad/	Ingeniero en Marketing y Publicidad	
 7bde4e08-b5dc-4d36-85d1-66f35de2afc5	Especialización en Atención Primaria de la Salud	https://ucmb.edu.py/posgrado/especializacion-en-atencion-primaria-de-la-salud/	Especialista en Atención Primaria de la Salud	3
 abe67d53-9d45-4b7e-a0cc-d30f2a6cb589	Doctorado en Educación	https://ucmb.edu.py/posgrado/doctorado-en-educacion/	Doctor en Educación	2
 452f0b2a-d55e-4cd2-a2a8-5c4076e37f15	Especialización en Salud Pública	https://uninorte.edu.py/programas-de-postgrado/especializacion-en-salud-publica/	Especialista en Salud Pública	
 2b589ab0-24f5-42aa-97eb-c5077725f7dc	Especialización en neumología	https://uninorte.edu.py/programas-de-postgrado/especializcion-en-neumologia/	Especialista en Neumología	
 a85c9568-5cbb-47da-ac2e-3b77c83249a9	Especialización en Salud Pública	https://uninorte.edu.py/programas-de-postgrado/especializacion-en-salud-publica/	Especialista en Salud Pública	
-dc7c8d23-fd6d-4f85-a202-ae645008389d	Maestría en Derecho	https://uninorte.edu.py/programas-de-postgrado/maestrias/maestria-en-derecho/	Magíster en Derecho	
-2a9b116c-c545-4d41-9abf-03f47ca040d8	Maestría en Ciencias de la Educación	https://uninorte.edu.py/programas-de-postgrado/maestrias/maestria-en-ciencias-de-la-educacion/	Magíster en Ciencias de la Educación	
-3282581c-f777-4054-b947-c834c042fc14	Maestría en Fisioterapia	https://uninorte.edu.py/programas-de-postgrado/maestrias/maestria-en-fisioterapia/	Magíster en Fisioterapia	
-bd1a5d9c-7c14-42fe-bab7-85bf8e425366	Maestría en Enfermería	https://uninorte.edu.py/programas-de-postgrado/maestrias/maestria-en-enfermeria/	Magíster en Enfermería	
 e1ad0d3e-1655-41d2-aa5a-e592e4398e47	Especialización en Derecho y Práctica Laboral	https://www.fotriem.edu.py/especializacion-enderecho-ypractica-laboral/	Especialista en Derecho y Práctica Laboral	
-bfdca4ba-42cd-4b8e-9e2a-f962217efe30	Especialización en Didáctica Superior Universitaria	https://uhg.edu.py/posgrado/especializacion-en-didactica-superior-universitaria/	Especialista en Didáctica Superior Universitaria	
-5d475a40-125a-408e-bfd2-1fdaa8c031cf	Especialización en Didáctica Superior Universitaria	https://uhg.edu.py/posgrado/especializacion-en-didactica-superior-universitaria/	Especialista en Didáctica Superior Universitaria	
-aa6d3a1c-d9b3-42e8-a7af-a313a90d3bb9	Maestría en Metodología de la Investigación Científica	https://www.unibe.edu.py/carrera/maestria-en-metodologia-de-la-investigacion-cientifica/	Magíster en Metodología de la Investigación Científica	
-da997ca9-dab8-4b93-ac2a-b66795a64216	Maestría en Mediación y Resolución de Conflictos	https://www.unibe.edu.py/carrera/maestria-en-mediacion-y-resolucion-de-conflictos/	Máster en Mediación y Resolución de Conflictos	
 2a5ce310-26b6-4c9e-8b06-4625121e4243	Maestría en Derecho de Familia, Niñez y Adolescencia	https://www.unibe.edu.py/carrera/maestria-en-derecho-de-familia-ninez-y-adolescencia/	Magíster en Derecho de Familia, Niñez y Adolescencia	
 0863560a-e0f8-4ed2-b13f-06394c204947	Maestría en Ciencias Jurídicas	https://www.unibe.edu.py/carrera/maestria-en-ciencias-juridicas/	Magíster en Ciencias Jurídicas	
 bab1f157-9afa-4eef-95e9-61f0459ac6f1	Maestría en Ciencias Jurídicas	https://www.unibe.edu.py/carrera/maestria-en-ciencias-juridicas/	Magíster en Ciencias Jurídicas	
 71c36bf0-0971-459f-9f9b-53a80ef4367b	Especialización en Derecho de Familia, Niñez y Adolescencia	https://www.unibe.edu.py/carrera/especializacion-en-derecho-de-familia-ninez-y-adolescencia/	Especialista en Derecho de Familia, Niñez y Adolescencia	
-47458756-1136-4bb0-8648-e392abe796ba	Maestría en Administración y Gestión Pública	https://www.unibe.edu.py/carrera/maestria-en-administracion-y-gestion-publica/	Magíster en Administración y Gestión Pública	
-fd34ff64-2eb3-4a18-8e19-715c9b0d6e37	Doctorado en Educación	https://www.unibe.edu.py/carrera/postgrado-doctorado-en-educacion/	Doctor en Educación	
-c77f07b1-c701-45b2-a761-07819cbb1cb4	Doctorado en Educación	https://www.unibe.edu.py/carrera/postgrado-doctorado-en-educacion/	Doctor en Educación	
-93bce995-0b45-42e7-8174-ef8ff6ff9c51	Especialización en Kinesiología y Fisioterapia Neurológica	https://www.unibe.edu.py/carrera/especializacion-en-kinesiologia-y-fisioterapia-neurologica/	Especialista en Kinesiologia y Fisioterapia Neurológica	
-08a914b2-5205-4ed6-909a-b8f7c01fa4d1	Maestría en Dirección Administrativa con énfasis en Finanzas	https://www.unibe.edu.py/carrera/maestria-en-direccion-administrativa-con-enfasis-en-finanzas/	Magíster en Dirección Administrativa con Énfasis en Finanzas	
-255c226c-665d-4cbf-ab86-3855a4dad845	Maestría en Educación Inclusiva	https://www.unibe.edu.py/carrera/maestria-en-educacion-inclusiva-2/	Magíster en Educación Inclusiva	
-27cc3db4-54af-4368-a61b-a42ddd4a3163	Especialización en Didáctica Universitaria	https://www.unibe.edu.py/carrera/especializacion-en-didactica-universitaria/	Especialista en Didáctica Universitaria	
-95037fab-a357-4fe1-8b21-2541d778f61a	Especialización en Metodología de la Investigación Científica	https://www.unibe.edu.py/carrera/especializacion-en-metodologia-de-la-investigacion-cientifica/	Especialista en Metodología de la Investigación Científica	
 1bef7856-8257-462e-93a8-dacf3db02496	Doctorado en Ciencias Jurídicas	https://www.unibe.edu.py/carrera/postgrado-doctorado-en-ciencias-juridicas/	Doctor en Ciencias Jurídicas	
-48567a09-f5f8-4be6-9f35-2f3feaa28dab	Maestría en Salud Pública	https://www.unibe.edu.py/carrera/maestria-en-salud-publica/	Magíster en Salud Pública	
-6d08a204-6591-4acc-94cc-b25bd76988fc	Maestría en Neuropsicología Infantil y Neuroeducación	https://www.unibe.edu.py/carrera/maestria-en-neuropsicologia-infantil-y-neuroeducacion/	Magíster en Neuropsicología Infantil y Neuroeducación	
 99274ed1-c0c1-430b-a1b5-cc5b404d2df4	Especialización en Ciencias Jurídicas	https://www.unibe.edu.py/carrera/especializacion-en-ciencias-juridicas/	Especialista en Ciencias Jurídicas	
 a15332d5-027a-409b-a65b-bef74bafac0c	Especialización en Ciencias Jurídicas	https://www.unibe.edu.py/carrera/especializacion-en-ciencias-juridicas/	Especialista en Ciencias Jurídicas	
-f4f114f5-f896-4e81-97eb-996f8db89f53	Maestría en Metodología de la Investigación Científica	https://www.unibe.edu.py/carrera/maestria-en-metodologia-de-la-investigacion-cientifica/	Magíster en Metodología de la Investigación Científica	
-91316319-4779-4995-81ef-1ae662ab5fb2	Diseño Gráfico	https://upacifico.edu.py/carrera/diseno-grafico/		4
-b6f0e7da-bb31-4bd2-8855-e174b48bc183	Odontología	https://upacifico.edu.py/carrera/odontologia/		5
-beeaafbf-43f7-43f5-87f8-37c7e37cb918	Diseño Gráfico	https://upacifico.edu.py/carrera/diseno-grafico/		4
-663fc932-8eb1-459b-b7b0-4807c06a1edf	Nutrición	https://upacifico.edu.py/carrera/nutricion/		4.5
-d2be8f9f-cf1a-4d48-b116-9f82fbd82616	Administración de Empresas	https://upacifico.edu.py/carrera/administracion-empresas/		5
-657db84e-8b50-4056-8511-6de66f649910	Ciencias Contables y Auditoría	https://upacifico.edu.py/carrera/ciencias-contables-y-auditoria/		5
-d25619dd-af1f-4590-9f85-ad8c242d6c09	Medicina	https://upacifico.edu.py/carrera/medicina/		6
-5919e1be-f692-449e-b5a9-51a8974e8d7a	Medicina	https://upacifico.edu.py/carrera/medicina/		6
 250ec81e-7311-40df-b510-0a1622481f52	Doctorado en Educación	https://uniupg.edu.py/programas-de-posgrado/doctorado-en-educacion/		2
-2735eb8c-dce0-4dfe-9b03-d84ca8d10e9f	Doctorado en Ciencias de la Educación	https://uap.edu.py/doctorado-en-ciencias-de-la-educacion/		2
-92708631-25fc-451e-b149-792261db744f	Maestría en Ciencias de la Educación	https://uap.edu.py/maestria-en-ciencias-de-la-educacion/		2
-443545ee-43e6-4a24-a46d-ea3cefc837d7	Derecho	https://uap.edu.py/derecho/		4
-b37a087c-0b54-4255-8c61-07c545bea47d	Ingeniería en Informática	https://uap.edu.py/ingenieria-en-informatica/		5
-72fd9835-fca0-46ac-9369-248cb94fa339	Ingeniería en Comercio Internacional	https://uap.edu.py/ingenieria-en-comercio-internacional/		5
-e7c8f750-8127-4164-b387-619bdef82331	Ingeniería en Marketing	https://uap.edu.py/ingenieria-en-marketing/		5
-575f9494-2543-4449-a4f9-770b1259dbfd	Ingeniería Comercial	https://uap.edu.py/ingenieria-comercial/		5
-9fc6f428-715e-469c-b0b2-148b2d0feebc	Doctorado en Ciencias Odontológicas con énfasis en Operatoria Dental	https://uap.edu.py/doctorado-en-ciencias-odontologicas-con-enfasis-en-operatoria-dental/		2.5
-0a0b441a-ff22-4f39-95f3-88445b34c3bc	Doctorado en Ciencias Odontológicas con énfasis en Rehabilitación Oral	https://uap.edu.py/doctorado-en-ciencias-odontologicas-con-enfasis-en-rehabilitacion-oral/		2.5
-e429428a-a275-4791-878c-6f1146eab2ef	Especialización en Endodoncia	https://uap.edu.py/especializacion-en-endodoncia/		1.5
-8026a787-2177-46ee-b3e4-10bdad63b525	Especialización en Ortopedia Maxilar	https://uap.edu.py/especializacion-en-ortopedia-maxilar/		2
-0f8b40df-30cf-4bf5-8341-a3b08e2adfb8	Especialización en Rehabilitación Oral y Estética	https://uap.edu.py/especializacion-en-rehabilitacion-oral-y-estetica/		1.5
-7177b605-84f8-4bd2-828b-68ef7fce4901	Especialización en Psicología Clínica y de la Salud	https://uap.edu.py/especializacion-en-psicologia-clinica-y-de-la-salud/		1.5
-4706071e-ec64-42be-ad3c-9b827402f55f	Maestría en Ciencias Odontológicas con énfasis en Odontopediatría y Salud Comunitaria	https://uap.edu.py/maestria-en-ciencias-odontologicas-con-enfasis-en-odontopediatria-y-salud-comunitaria/		1.5
-1d84c6e6-b2b3-4bb8-8eba-f2f6ac799969	Especialización en Psicología Jurídica y Forense	https://uap.edu.py/especializacion-en-psicologia-juridica-y-forense/		1.5
-36cebf03-82c4-4686-9efa-76fbe38bfa62	Especialización en Cirugía Dentoalveolar	https://uap.edu.py/especializacion-en-cirugia-dentoalveolar/		1.5
-8c7df801-ddbb-4a4a-8a8f-50930ff43540	Doctorado en Ciencias Odontológicas con énfasis en Endodoncia	https://uap.edu.py/doctorado-enciencias-odontologicas-conenfasis-en-endodoncia/		2.5
-ecf1121c-c2d3-49e3-ab99-ffa932309c4e	Doctorado en Ciencias Odontológicas con énfasis en Odontopediatría y Salud Comunitaria	https://uap.edu.py/doctorado-en-ciencias-odontologicas-con-enfasis-en-odontopediatria-y-salud-comunitaria/		2.5
-c7290cf5-d2a5-41e6-8ccd-729b395f7123	Maestría en Ciencias Odontológicas con énfasis en Operatoria Dental	https://uap.edu.py/maestria-en-ciencias-odontologicas-con-enfasis-en-operatoria-dental/		1.5
-53b05df2-b22a-42a3-92f7-c5cf3aa6d885	Especialización en Implantología Oral	https://uap.edu.py/especializacion-en-implantologia-oral/		1.5
-44b2c7e6-2868-48d0-a02c-1b9f01a83af5	Especialización en Ortodoncia	https://uap.edu.py/especializacion-en-ortodoncia/		3
-dde36d5d-4e97-4233-ae01-7b03a76bda5b	Podología	https://uap.edu.py/podologia/		4
-ac055895-f8aa-458b-a724-d4fe63797de8	Fonoaudiología	https://uap.edu.py/fonoaudiologia/		4
-7d336b77-98ca-475d-86ef-1d0cb04c9b96	Marketing y Publicidad	https://uap.edu.py/marketing-y-publicidad/		4
-778ca8ae-8fa0-408b-b393-72702ef9a392	Ciencias Contables	https://uap.edu.py/ciencias-contables/		4
 e98b2556-ee6f-4802-bd14-154510d75240	Licenciatura en Enfermería	https://ucmb.edu.py/carreras-de-grado/licenciatura-en-enfermeria/		4
 4f64cc5c-44df-445d-98e2-078d180efa4b	Licenciatura en Emergentología	https://ucmb.edu.py/carreras-de-grado/emergentologia/		4
 e06531d8-4451-4252-9e4b-81b5ac2ec1f6	Maestría en Educación para la Primera Infancia	https://inaes.edu.py/maestria-en-educacion-para-la-primera-infancia-objetivos/		1.5
