@@ -1,0 +1,17 @@
+# id sede	institución	sede	ciudad	edificio en OpenStreetMap	tipo	latitud	longitud	ciudad según OpenStreetMap; solo edificios educativos con el nombre de la institución en la ciudad de la sede; 31/12/2026
+fd38ceeb-53fe-4fc7-ae79-8f1960016880	Universidad de la República	Sede Maldonado	Maldonado	Universidad de la República - CENUR Este	building/university	-34.9150791	-54.9422462	Maldonado
+3dfce8dc-5ffa-449d-aa18-5bd17e08c5b2	Universidad Autónoma Tomás Frías	Sede Tupiza	Tupiza	Universidad Autónoma Tomás Frías Carrera de Auditoría Contaduría Pública	amenity/university	-21.4434014	-65.7212299	Tupiza
+5a629693-bfcd-4f9b-bcee-6fd5f86900c6	Universidad Central	Sede Santa Cruz de la Sierra	Santa Cruz de la Sierra	UNICEN - Universidad Central	building/university	-17.7718521	-63.1729897	Municipio Santa Cruz de la Sierra
+fd3767ad-cb07-4d1d-a065-fea84a7d8941	Universidad Austral de Chile	Sede Puerto Montt	Puerto Montt	Vicerectoria Universidad Austral de Chile	office/educational_institution	-41.4931790	-72.8951143	Puerto Montt
+ae09f628-e717-4a3c-8689-e045bdda5035	Universidad Católica de Temuco	Sede Temuco	Temuco	Universidad Católica de Temuco (Campus San Francisco)	amenity/university	-38.7378420	-72.6017836	Temuco
+04e156b5-2848-41bc-8aa0-4bf083b8331c	Universidad de Magallanes	Sede Natales	Natales	Universidad de Magallanes (Centro Universitario de Puerto Natales)	amenity/university	-51.7096391	-72.5078550	Puerto Natales
+ed9a8eb2-8478-4c59-a287-322a5787c9cd	Universidad de O'Higgins	Sede San Fernando	San Fernando	Universidad de O'Higgins (Campus Colchagua)	amenity/university	-34.6114013	-70.9901261	San Fernando
+b9dc5ca5-59b5-4c10-b4d7-61f61731c313	Universidad de Talca	Sede San Joaquín	San Joaquín	Universidad de Talca Campus Santiago	amenity/university	-33.4726355	-70.6259698	San Joaquín
+c037604c-7b4e-4947-9dbc-5ad1ab4c950a	Universidad de Talca	Sede Santa Cruz	Santa Cruz	Universidad de Talca Sede Colchagua	amenity/university	-34.6495209	-71.3554588	Santa Cruz
+7e7a0c2d-9f83-49ce-9839-b5fcc3d45c28	Universidad del Bío-Bío	Sede Chillán	Chillán	Universidad del Bío-Bío (Campus Fernando May)	amenity/university	-36.6003112	-72.0747385	Chillán
+7e1d1e4b-e518-4451-84c5-c94b7cdf9ad7	Universidad Nacional de Huancavelica	Sede Lircay	Lircay	Universidad Nacional de Huancavelica (UNH) - Facultad de Ingeniería de Minas Civil Ambiental (FIMCA)	amenity/university	-12.9960009	-74.7218577	Lircay
+97ad1a9b-6e98-4ab4-8ca3-84c69245c7d0	Universidad Nacional Intercultural de la Selva Central Juan Santos Atahualpa	Sede Chanchamayo	Chanchamayo	Universidad Nacional Intercultural de la Selva Central Juan Santos Atahualpa	building/university	-11.0616371	-75.3376676	Chanchamayo
+6d4c834d-a937-4a4e-85de-02e3625665f8	Universidad Nacional de la Amazonía Peruana	Sede Mariscal Ramón Castilla	Mariscal Ramón Castilla	Universidad Nacional de la Amazonía Peruana	amenity/university	-3.9084893	-70.5140917	Ramón Castilla
+583a59ef-1180-4c6a-a141-ba7895d2f4c7	Universidad de Huánuco	Sede Huánuco	Huánuco	Universidad de Huánuco	amenity/university	-9.8895556	-76.2209585	Huánuco
+489405e8-2966-4e0a-83c3-c3b7b115ecaa	Universidad Nacional de Música	Sede Lima	Lima	Conservatorio Nacional De Musica	amenity/college	-12.0481828	-77.0310077	Lima
+a78e70bd-b1c9-46f7-ac06-dc96144a7357	Universidad Nacional del Centro del Perú	Sede Huancayo	Huancayo	Universidad Nacional del Centro del Perú	office/educational_institution	-12.0756803	-75.2095476	Huancayo
