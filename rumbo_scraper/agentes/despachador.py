@@ -24,13 +24,13 @@ from typing import Any, Callable
 from urllib.parse import urlsplit
 
 from rumbo_scraper.agentes import cola as c
-from rumbo_scraper.agentes import ia, planes, publicador
+from rumbo_scraper.agentes import argentina, ia, planes, publicador
 from rumbo_scraper.agentes.auditoria import auditar
 from rumbo_scraper.agentes.descarga import Bloqueado, Lector, NoEsta, Pasajero
-from rumbo_scraper.agentes.huecos import RAIZ, huecos, reservados
+from rumbo_scraper.agentes.huecos import RAIZ, es_suyo, huecos, reservados, traer_correcciones
 from rumbo_scraper.agentes.lectura import _lineas, direcciones, leer_oferta, ubicar
 from rumbo_scraper.agentes.staging import Staging
-from rumbo_scraper.verificacion import es_oficial, plano
+from rumbo_scraper.verificacion import plano
 
 CONFIG = RAIZ / "agentes" / "config.json"
 # Argentina's readers are the lines the fixed machine already runs, under the same locks: two of the same never run together.
@@ -66,6 +66,11 @@ class Despachador:
         self.fin = False
         self._turno = 0
         self._huecos: dict[str, tuple] = {}
+        self._sin_trabajo: dict[str, float] = {}      # country -> when to look for a plan again
+        self._servido: dict[tuple[str, str], int] = {}   # (place, country) -> its last turn
+        self._seguidos: dict[str, int] = {}
+        self._reserva: dict[str, float] = {}
+        self._frescura = 0.0
 
     # ------------------------------------------------------------------ one task (each in its thread, with its own connection)
     def _hacer(self, tarea: dict[str, Any]) -> None:
@@ -174,7 +179,7 @@ class Despachador:
         puestas = 0
         for p in tope:
             # It points at a page; the datum is still read and audited by code.
-            if isinstance(dicho.get(p["clave"]), str) and dicho[p["clave"]].startswith(("https://", "http://")) and es_oficial(dicho[p["clave"]], "https://" + d["sitio"]):
+            if isinstance(dicho.get(p["clave"]), str) and dicho[p["clave"]].startswith(("https://", "http://")) and es_suyo(dicho[p["clave"]], d["sitio"]):
                 puestas += planes.encolar_lectura(cola, t["pais"], p["agente"], {**p, "codigo": d["codigo"], "universidad": d["universidad"], "sitio": d["sitio"],
                                                                                 "url": dicho[p["clave"]]}, self.cfg, t["plan_id"]) is not None \
                     or planes.releer_en(cola, p["clave"], dicho[p["clave"]])
@@ -237,41 +242,74 @@ class Despachador:
     def _detenido(self) -> bool:
         return self.fin or (self.carpeta / "PARAR").exists() or (self.carpeta == c.CARPETA and (self.raiz / "maquina_fija" / "PARAR").exists())
 
-    def _tomar(self, clase: str) -> dict[str, Any] | None:
+    def _turnos(self, clase: str, ocupan: list[str]) -> list[str]:
+        """Which country the next free place is for, in order. The first country takes it unless the others have less than their share;
+        the others go in turn, the one that has waited longest first. A place nobody of the preferred can use goes to the next."""
+        r, cupo = self.cfg["reparto"], self.cfg["concurrencia"][clase]
+        primero, suyos = r["primero"], [x for x in ocupan if x == r["primero"]]
+        demas = sorted((p for p in self.cfg["paises"] if p != primero), key=lambda p: self._servido.get((clase, p), 0))
+        if primero not in self.cfg["paises"]:
+            return demas
+        ajenos = r["lugares_para_los_demas"].get(clase, cupo)
+        if cupo > ajenos:
+            le_toca = len(suyos) < cupo - ajenos
+        else:   # one place for all: two turns of every three
+            le_toca = self._seguidos.get(clase, 0) < 2
+        return [primero, *demas] if le_toca else [*demas, primero]
+
+    def _tomar(self, clase: str, ocupan: list[str] = ()) -> dict[str, Any] | None:
         lease, nombre = self.cfg["cola"]["lease_seg"], f"{clase}-{self._turno}"
-        self._turno += 1
-        if clase == "auditores":
-            return self.cola.tomar(nombre, c.PARA_AUDITAR, lease=lease)
-        if clase == "ia":
-            fila = self.cola.db.execute("select tipo from tareas where estado = 'espera_ia' order by prioridad, creada, rowid limit 1").fetchone()
-            try:
-                if fila is None:
-                    return None
-                ia.disponible(self.cola, self.cfg, ia.motor_de(fila["tipo"]))
-            except ia.SinIA:
-                return None
-            return self.cola.tomar(nombre, c.ESPERA_IA, lease=3600, tipos=(fila["tipo"],))
-        return self.cola.tomar(nombre, c.PENDIENTE, lease=lease)
+        for pais in self._turnos(clase, list(ocupan)):
+            if clase == "ia":
+                fila = self.cola.db.execute("select tipo from tareas where estado = 'espera_ia' and pais = ? order by prioridad, creada, rowid limit 1", (pais,)).fetchone()
+                try:
+                    if fila is None:
+                        continue
+                    ia.disponible(self.cola, self.cfg, ia.motor_de(fila["tipo"]))
+                except ia.SinIA:
+                    continue
+                tarea = self.cola.tomar(nombre, c.ESPERA_IA, lease=3600, tipos=(fila["tipo"],), paises=(pais,))
+            else:
+                tarea = self.cola.tomar(nombre, c.PARA_AUDITAR if clase == "auditores" else c.PENDIENTE, lease=lease, paises=(pais,))
+            if tarea:
+                self._turno += 1
+                self._servido[(clase, pais)] = self._turno
+                self._seguidos[clase] = self._seguidos.get(clase, 0) + 1 if pais == self.cfg["reparto"]["primero"] else 0
+                return tarea
+        return None
+
+    def _refrescar(self) -> None:
+        """What others did since: main's lists, and Argentina's register. In a place of its own, because it may take minutes."""
+        cola = c.Cola(self.carpeta / "cola.sqlite")
+        try:
+            if not traer_correcciones(self.carpeta, self.raiz):
+                cola.evento("GES", "no se pudo leer main de GitHub", detalle="se sigue con las listas de esta copia")
+            if "AR" in self.cfg["paises"] and argentina.vencido(self.cfg, self.carpeta):
+                try:
+                    cola.evento("AR", "padrón copiado", detalle=argentina.actualizar(Path(self.cfg["argentina"]["operador"]).expanduser(), self.carpeta))
+                except Exception as error:
+                    cola.evento("AR", "el padrón no se pudo copiar", detalle=str(error)[:300])
+        finally:
+            cola.cerrar()
 
     def reponer(self) -> int:
-        """Close what is done and put more work in the queue, always by code."""
+        """Close what is done and open the plans that are missing: every country has its own, so none waits for another's to end."""
         planes.evaluar(self.cola, self.cfg)
         self.staging.recibir(self.cola)
-        abiertos = self.cola.db.execute("select count(*) from planes where estado = 'abierto'").fetchone()[0]
-        nuevos, paises = 0, [p for p in self.cfg["paises"] if p != "AR"]
-        desde = self.cola.ajuste("proximo_pais") or 0
-        reserva = reservados(self.raiz, self.cfg["reserva"]["dias"]) if abiertos < self.cfg["plan"]["planes_abiertos"] else {}
-        for i in range(len(paises)):
-            if abiertos + nuevos >= self.cfg["plan"]["planes_abiertos"]:
-                break
-            pais = paises[(desde + i) % len(paises)]
+        r, ahora, nuevos = self.cfg["reparto"], time.monotonic(), 0
+        abiertos = {f["pais"]: f["n"] for f in self.cola.db.execute("select pais, count(*) n from planes where estado = 'abierto' group by pais")}
+        for pais in sorted(self.cfg["paises"], key=lambda p: p != r["primero"]):
+            tope = r["planes_del_primero"] if pais == r["primero"] else r["planes_de_cada_otro"]
+            if abiertos.get(pais, 0) >= tope or self._sin_trabajo.get(pais, 0) > ahora:
+                continue
             # (The register changes when a person brings another: reading it once an hour is enough.)
             guardado = self._huecos.get(pais)
-            if guardado is None or time.time() - guardado[0] > 3600:
-                guardado = self._huecos[pais] = (time.time(), *huecos(pais, self.raiz))
-            if planes.planificar(self.cola, pais, guardado[1], guardado[2], self.cfg, reserva):
+            if guardado is None or ahora - guardado[0] > 3600:
+                guardado = self._huecos[pais] = (ahora, *huecos(pais, self.raiz, self.carpeta, argentina.linea_activa(self.cfg, "pos_datos")))
+            if planes.planificar(self.cola, pais, guardado[1], guardado[2], self.cfg, self._reserva):
                 nuevos += 1
-                self.cola.ajuste("proximo_pais", (desde + i + 1) % len(paises))
+            else:
+                self._sin_trabajo[pais] = ahora + 600
         if self.cfg["lineas_existentes"]["activas"] and "AR" in self.cfg["paises"]:
             nuevos += self._lineas_de_argentina()
         if not nuevos and not abiertos:
@@ -308,29 +346,41 @@ class Despachador:
         self.cola.recuperar(todas=True)
         self.cola.evento("GES", "despachador en marcha")
         lugares = {k: self.cfg["concurrencia"][k] for k in ("auditores", "lectores", "ia")}
-        en_curso: dict[Future, str] = {}
-        with ThreadPoolExecutor(max_workers=sum(lugares.values()) + 1) as pool:
+        en_curso: dict[Future, tuple[str, str]] = {}   # what each place is doing: (kind, country)
+        with ThreadPoolExecutor(max_workers=sum(lugares.values()) + 2) as pool:
             while not self._detenido():
                 pausa = (self.carpeta / "PAUSA").exists()
                 self.cola.ajuste("latido", self.cola.reloj())
                 self.cola.recuperar()
                 tomadas = 0
+                clases = [k for k, _ in en_curso.values()]
                 if not pausa:
-                    if self.cola.db.execute("select count(*) from tareas where estado in ('pendiente', 'para_auditar')").fetchone()[0] < 2 * lugares["lectores"]:
-                        self.reponer()
+                    horas = self.cfg["reserva"]["traer_main_horas"]
+                    if "refresco" not in clases and time.monotonic() - self._frescura > horas * 3600 or not self._frescura:
+                        # (The first time it waits: planning on old lists is doing someone's work again.)
+                        primera, self._frescura = not self._frescura, time.monotonic()
+                        refresco = pool.submit(self._refrescar)
+                        if primera:
+                            refresco.result()
+                            self._al_dia()
+                        else:
+                            en_curso[refresco] = ("refresco", "")
+                    self.reponer()
                     for clase, cupo in lugares.items():
-                        while sum(v == clase for v in en_curso.values()) < cupo and (tarea := self._tomar(clase)):
-                            en_curso[pool.submit(self._hacer, tarea)] = clase
+                        while len(ocupan := [p for k, p in en_curso.values() if k == clase]) < cupo and (tarea := self._tomar(clase, ocupan)):
+                            en_curso[pool.submit(self._hacer, tarea)] = (clase, tarea["pais"])
                             tomadas += 1
-                    if self.url_staging and "publicador" not in en_curso.values() and self.staging.recibir(self.cola) + self.staging.db.execute(
-                            "select count(*) from observaciones where lote is null").fetchone()[0] and not self._por_leer():
-                        en_curso[pool.submit(self._lotes)] = "publicador"
+                    if self.url_staging and "publicador" not in clases and self.staging.db.execute(
+                            "select count(*) from observaciones where lote is null and pais <> 'AR'").fetchone()[0] and not self._por_leer():
+                        en_curso[pool.submit(self._lotes)] = ("publicador", "")
                 if al_girar:
                     al_girar(self)
                 if en_curso:
                     for f in wait(en_curso, timeout=5, return_when=FIRST_COMPLETED).done:
-                        en_curso.pop(f)
+                        clase, _ = en_curso.pop(f)
                         f.result()
+                        if clase == "refresco":
+                            self._al_dia()
                     continue
                 if tomadas:
                     continue
@@ -346,9 +396,14 @@ class Despachador:
         self.cola.evento("GES", "despachador detenido")
         candado.close()
 
+    def _al_dia(self) -> None:
+        self._huecos.clear()
+        self._sin_trabajo.clear()
+        self._reserva = reservados(self.raiz, self.cfg["reserva"]["dias"])
+
     def _por_leer(self) -> int:
         """Tasks of the open plans still on their way: a batch waits for its plan, so it is one and not twenty."""
-        return self.cola.db.execute("select count(*) from tareas where estado in ('pendiente', 'en_curso', 'para_auditar', 'en_auditoria') and disponible_en <= ?",
+        return self.cola.db.execute("select count(*) from tareas where pais <> 'AR' and estado in ('pendiente', 'en_curso', 'para_auditar', 'en_auditoria') and disponible_en <= ?",
                                     (self.cola.reloj(),)).fetchone()[0]
 
     def _descanso(self) -> float:

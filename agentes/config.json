@@ -1,13 +1,15 @@
 {
   "_LEEME": "Límites y permisos de los agentes. Producción y la IA vienen apagadas: las prende una persona. Ver agentes/README.md.",
   "paises": ["AR", "CL", "UY", "PY", "PE", "BO"],
-  "concurrencia": {"lectores": 3, "auditores": 2, "ia": 1, "por_dominio": 1},
+  "concurrencia": {"lectores": 6, "auditores": 3, "ia": 1, "por_dominio": 1},
+  "reparto": {"primero": "AR", "lugares_para_los_demas": {"lectores": 2, "auditores": 1}, "planes_del_primero": 2, "planes_de_cada_otro": 1},
+  "argentina": {"operador": "", "padron_horas": 24, "linea_quieta_horas": 48},
   "cortesia": {"pausa_por_dominio_seg": 2.0, "bloqueo_dias": 30, "timeout_seg": 30},
   "cola": {"lease_seg": 300, "max_intentos": 3, "espera_base_seg": 60, "sin_dato_dias": 90},
-  "plan": {"tareas_por_plan": 40, "planes_abiertos": 2, "paginas_por_institucion": 40},
+  "plan": {"tareas_por_plan": 40, "paginas_por_institucion": 40},
   "expectativas": {"leidas_con_dato_pct": 50, "aprobadas_pct": 85, "errores_pct_max": 15, "tokens_max": 0},
   "vigilancia": {"cada_dias": 14, "descanso_seg": 300},
-  "reserva": {"dias": 2},
+  "reserva": {"dias": 2, "traer_main_horas": 1},
   "ia": {
     "activa": false,
     "modelos": {"capaz": "opus", "barato": "haiku"},

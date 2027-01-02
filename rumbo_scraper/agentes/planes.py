@@ -17,16 +17,21 @@ from typing import Any
 from rumbo_scraper.agentes import cola as c
 from rumbo_scraper.agentes.huecos import Fuentes, Programa
 from rumbo_scraper.agentes.organigrama import AGENTES, PAISES, POR_CODIGO
+from rumbo_scraper.verificacion import dominio
 
 DECISIONES = ("seguir", "mejorar_lector", "ubicar_con_ia", "bajar_prioridad", "pedir_persona")
 TERMINADOS = (c.APROBADA, c.EN_STAGING, c.PUBLICADA, c.RECHAZADA, c.SIN_DATO, c.BLOQUEADA, c.FALLIDA, c.HECHA, c.ESPERA_IA)
 
 
 def repartir(programas: list[Programa], cuantos: int) -> list[Programa]:
-    """What the coordinator does: a share for each specialist in turn, those with more fields missing first."""
+    """What the coordinator does: a share for each specialist in turn, those with more fields missing first, and a page of each site before
+    the second of any: a site is read one page at a time, and a plan of a single site would keep a single reader busy."""
     mesas: dict[str, list[Programa]] = {}
+    vueltas: Counter = Counter()
     for p in sorted(programas, key=lambda p: -len(p.faltan)):
-        mesas.setdefault(p.agente, []).append(p)
+        vueltas[sitio := (p.agente, dominio(p.url))] += 1
+        mesas.setdefault(p.agente, []).append((vueltas[sitio], p))
+    mesas = {a: [p for _, p in sorted(suyos, key=lambda x: x[0])] for a, suyos in mesas.items()}
     salida = []
     while len(salida) < cuantos and any(mesas.values()):
         for mesa in mesas.values():
@@ -47,7 +52,7 @@ def planificar(cola: c.Cola, pais: str, programas: list[Programa], fuentes: Fuen
     for p in repartir(con_pagina, cfg["plan"]["tareas_por_plan"]):
         tareas += encolar_lectura(cola, p.pais, p.agente, {"clave": p.clave, "codigo": p.codigo, "universidad": p.universidad, "programa": p.programa,
                                                           "nivel": p.nivel, "campos": p.faltan, "url": p.url, "sitio": fuentes.sitio_de(p.codigo, p.url),
-                                                          "archivo": p.archivo}, cfg, plan_id) is not None
+                                                          "archivo": p.archivo, "borrados": p.borrados}, cfg, plan_id) is not None
     # One task finds the pages of a whole institution: its sitemap is read once.
     sin_pagina: dict[str, list[Programa]] = {}
     for p in nuevos:
@@ -58,8 +63,8 @@ def planificar(cola: c.Cola, pais: str, programas: list[Programa], fuentes: Fuen
             break
         tareas += cola.agregar(f"ubicar:{pais}:{codigo}", "ubicar", pais, pais, {
             "codigo": codigo, "universidad": suyos[0].universidad, "sitio": fuentes.sitio[codigo],
-            "programas": [{"clave": p.clave, "programa": p.programa, "nivel": p.nivel, "agente": p.agente, "campos": p.faltan, "archivo": p.archivo}
-                          for p in suyos]}, dominio=fuentes.sitio[codigo], prioridad=40, plan_id=plan_id,
+            "programas": [{"clave": p.clave, "programa": p.programa, "nivel": p.nivel, "agente": p.agente, "campos": p.faltan, "archivo": p.archivo, "borrados": p.borrados}
+                          for p in suyos]}, dominio=dominio("https://" + fuentes.sitio[codigo]), prioridad=40, plan_id=plan_id,
             max_intentos=cfg["cola"]["max_intentos"]) is not None
     if not tareas:
         return None
@@ -75,7 +80,7 @@ def abrir_plan(cola: c.Cola, plan_id: str, pais: str, objetivo: str, expectativa
 
 
 def encolar_lectura(cola: c.Cola, pais: str, agente: str, datos: dict, cfg: dict, plan_id: str | None, prioridad: int = 50) -> str | None:
-    return cola.agregar(f"leer:{datos['clave']}", "leer", agente, pais, datos, nivel=datos["nivel"], dominio=datos["sitio"],
+    return cola.agregar(f"leer:{datos['clave']}", "leer", agente, pais, datos, nivel=datos["nivel"], dominio=dominio(datos["url"]),
                         prioridad=prioridad, plan_id=plan_id, max_intentos=cfg["cola"]["max_intentos"])
 
 

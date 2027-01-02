@@ -103,18 +103,18 @@ class Cola:
         return fila[0]["id"] if fila else None
 
     def tomar(self, quien: str, desde: str = PENDIENTE, *, lease: float = 300, tipos: Iterable[str] = (),
-              auditor: bool = False) -> dict[str, Any] | None:
+              paises: Iterable[str] = ()) -> dict[str, Any] | None:
         """The next task in that state, leased to ``quien``: by priority, then age, its site free and rested."""
         ahora, token = self.reloj(), uuid.uuid4().hex
-        tipos = tuple(tipos)
-        filtro = f" and t.tipo in ({','.join('?' * len(tipos))})" if tipos else ""
+        tipos, paises = tuple(tipos), tuple(paises)
+        filtro = (f" and t.tipo in ({','.join('?' * len(tipos))})" if tipos else "") + (f" and t.pais in ({','.join('?' * len(paises))})" if paises else "")
         with self.transaccion() as db:
             fila = db.execute(
                 f"""select t.id, t.dominio from tareas t left join dominios d on d.dominio = t.dominio
                 where t.estado = ? and t.disponible_en <= ?{filtro}
                   and (t.dominio = '' or (coalesce(d.proximo, 0) <= ? and coalesce(d.bloqueado_hasta, 0) <= ?
                        and not exists (select 1 from tareas o where o.dominio = t.dominio and o.estado in ('en_curso', 'en_auditoria'))))
-                order by t.prioridad, t.creada, t.rowid limit 1""", (desde, ahora, *tipos, ahora, ahora)).fetchone()
+                order by t.prioridad, t.creada, t.rowid limit 1""", (desde, ahora, *tipos, *paises, ahora, ahora)).fetchone()
             if fila is None:
                 return None
             db.execute("update tareas set estado = ?, tomada_por = ?, token = ?, lease_hasta = ?, intentos = intentos + 1, actualizada = ? "

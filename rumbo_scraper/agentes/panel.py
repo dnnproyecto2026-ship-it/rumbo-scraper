@@ -55,7 +55,7 @@ def datos(cola: c.Cola, staging: Staging, cfg: dict[str, Any], con_cobertura: bo
     filas = []
     for pais in cfg["paises"] if con_cobertura else []:
         if pais not in _COBERTURA or ahora - _COBERTURA[pais][0] > 3600:
-            _COBERTURA[pais] = (ahora, cobertura(pais))
+            _COBERTURA[pais] = (ahora, cobertura(pais, carpeta=staging.carpeta))
         filas += _COBERTURA[pais][1]
     return {
         "momento": ahora, "latido": cola.ajuste("latido"), "estados": Counter({f["estado"]: f["n"] for f in cola.contar("estado")}),
@@ -96,13 +96,13 @@ def escribir(cola: c.Cola, staging: Staging, cfg: dict[str, Any], con_cobertura:
         planes_.append([_e(p["id"]), _e(p["objetivo"]), _e({"abierto": "En curso", "cumplido": "Cumplido", "no_cumplido": "No llegó a lo esperado"}[p["estado"]]),
                         _e("; ".join(ev.get("fallas") or [])), str(ev.get("datos_aprobados", "")), str(d["gasto_por_plan"].get(p["id"], 0))])
     cob = [[_e(POR_CODIGO[f["agente"]].titulo), str(f["programas"]), *(_pct(f[x], f["programas"]) for x in ("duracion_anios", "titulo", "modalidad"))] for f in d["cobertura"]]
-    sin = [PAISES[p][1] for p in cfg["paises"] if p != "AR" and not any(f["agente"].startswith(p) for f in d["cobertura"])]
+    sin = [PAISES[p][1] for p in cfg["paises"] if not any(f["agente"].startswith(p) for f in d["cobertura"])]
     cuerpo = f"""<h1>Agentes de rumbo-scraper</h1><p class="sub">Actualizado {_hora(d['momento'])}. Producción {'habilitada' if cfg['produccion']['habilitada'] else 'apagada'}, IA {'prendida' if cfg['ia']['activa'] else 'apagada'}.</p>
 <div class="fichas">{''.join(f'<div class="ficha"><b>{_e(v)}</b><span>{_e(r)}</span></div>' for v, r in fichas)}</div>
 <h2>Planes</h2>{_tabla(['Plan', 'Objetivo', 'Resultado', 'Qué no llegó', 'Datos aprobados', 'Tokens'], planes_, {4, 5})}
 <h2>Agentes</h2>{_tabla(['Agente', 'Ahora', 'Pendientes', 'Aprobadas', 'Rechazadas', 'Sin dato'], filas_agentes, {2, 3, 4, 5})}
 <h2>Cobertura por país y nivel</h2>{_tabla(['Especialista', 'Programas', 'Duración', 'Título', 'Modalidad'], cob, {1})}
-<p class="nota">{_e('Sin padrón en el repositorio: ' + ', '.join(sin) + '. ') if sin else ''}Argentina se mide con el tablero de siempre (rumbo_scraper.database.tablero).</p>
+<p class="nota">{_e('Sin padrón: ' + ', '.join(sin) + '. ') if sin else ''}Argentina se mide sobre la base del scraper, no sobre lo publicado.</p>
 <h2>Por qué no salió</h2>{_tabla(['Motivo', 'Estado', 'Tareas'], [[_e(m['motivo']), _e(m['estado'].replace('_', ' ')), str(m['n'])] for m in sorted(d['motivos'], key=lambda m: -m['n'])[:15]], {2})}
 <h2>Lotes</h2>{_tabla(['Lote', 'Estado', 'Datos', 'Avisos'], [[_e(x['id']), _e(x['estado']), str(x['datos']), _e('; '.join((json.loads(x['informe']) if x['informe'] else {}).get('avisos', [])))] for x in d['lotes']], {2})}
 <h2>Bitácora</h2>{_tabla(['Cuándo', 'Agente', 'Qué', 'Detalle'], [[_hora(x['momento']), _e(x['agente']), _e(x['que'].replace('_', ' ')), _e(x['detalle'])] for x in d['eventos']])}"""

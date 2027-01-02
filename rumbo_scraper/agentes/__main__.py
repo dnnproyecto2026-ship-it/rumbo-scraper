@@ -30,6 +30,9 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("pausar")
     sub.add_parser("reanudar")
     sub.add_parser("recuperar", help="devuelve a la cola lo que quedó de un proceso cortado")
+    ar = sub.add_parser("argentina", help="copia el padrón de Argentina desde la carpeta del operador (solo lee)")
+    ar.add_argument("operador", type=Path, help="la carpeta donde corre el scraper de siempre, por ejemplo ~/rumbo-scraper")
+    sub.add_parser("entregar", help="lo aprobado de Argentina, en listas para revisar y sumar a data/correcciones")
     l = sub.add_parser("lotear", help="arma un lote con lo aprobado de un país")
     l.add_argument("pais")
     i = sub.add_parser("ia", help="prende o apaga los modelos en esta máquina")
@@ -44,13 +47,24 @@ def main(argv: list[str] | None = None) -> int:
     from rumbo_scraper.agentes.despachador import Despachador, configuracion
 
     cfg = configuracion(local=a.carpeta / "config.local.json")
-    if a.orden in ("ia", "paises"):
+    if a.orden == "argentina":
+        from rumbo_scraper.agentes import argentina
+
+        operador = a.operador.expanduser().resolve()
+        try:
+            print(argentina.actualizar(operador, a.carpeta))
+        except RuntimeError as error:
+            print(f"No se pudo copiar el padrón: {error}", file=sys.stderr)
+            return 1
+    if a.orden in ("ia", "paises", "argentina"):
         local = a.carpeta / "config.local.json"
         a.carpeta.mkdir(parents=True, exist_ok=True)
         actual = json.loads(local.read_text(encoding="utf-8")) if local.exists() else {}
-        nuevo = {"ia": {**actual.get("ia", {}), "activa": a.valor == "prender"}} if a.orden == "ia" else {"paises": a.lista}
+        nuevo = {"ia": {**actual.get("ia", {}), "activa": a.valor == "prender"}} if a.orden == "ia" else {"paises": a.lista} if a.orden == "paises" else \
+            {"argentina": {**actual.get("argentina", {}), "operador": str(operador)}}
         local.write_text(json.dumps({**actual, **nuevo}, indent=2), encoding="utf-8")
-        print((f"IA {'prendida' if a.valor == 'prender' else 'apagada'}" if a.orden == "ia" else f"Países: {', '.join(a.lista)}") + ". Se aplica al reiniciar el despachador.")
+        print((f"IA {'prendida' if a.valor == 'prender' else 'apagada'}" if a.orden == "ia" else f"Países: {', '.join(a.lista)}" if a.orden == "paises"
+               else f"Argentina se copia de {operador} una vez por día") + ". Se aplica al reiniciar el despachador.")
         return 0
     if a.orden == "organigrama":
         for x in AGENTES:
@@ -60,7 +74,7 @@ def main(argv: list[str] | None = None) -> int:
         from rumbo_scraper.agentes.huecos import cobertura
 
         for pais in cfg["paises"]:
-            filas = cobertura(pais)
+            filas = cobertura(pais, carpeta=a.carpeta)
             print(f"{pais}: " + ("sin padrón en data/paises" if not filas else ""))
             for f in filas:
                 print(f"  {f['agente']}  {f['programas']:6} programas   duración {f['duracion_anios']:6}   título {f['titulo']:6}   modalidad {f['modalidad']:6}")
@@ -90,9 +104,10 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(cola.leer(a.tarea), ensure_ascii=False, indent=2))
     elif a.orden == "planificar":
         from rumbo_scraper.agentes import planes
+        from rumbo_scraper.agentes.argentina import linea_activa
         from rumbo_scraper.agentes.huecos import huecos, reservados
 
-        plan = planes.planificar(cola, a.pais.upper(), *huecos(a.pais.upper()), cfg, reservados(dias=cfg["reserva"]["dias"]))
+        plan = planes.planificar(cola, a.pais.upper(), *huecos(a.pais.upper(), carpeta=a.carpeta, linea_de_posgrados=linea_activa(cfg, "pos_datos")), cfg, reservados(dias=cfg["reserva"]["dias"]))
         print(plan or "nada nuevo para hacer en ese país")
     elif a.orden == "evaluar":
         from rumbo_scraper.agentes.planes import evaluar
@@ -113,6 +128,11 @@ def main(argv: list[str] | None = None) -> int:
             from rumbo_scraper.agentes.panel import escribir
 
             print(escribir(cola, staging, cfg))
+            return 0
+        if a.orden == "entregar":
+            staging.recibir(cola)
+            for nombre, n in staging.entregar_argentina().items():
+                print(f"{n:6}  {a.carpeta / 'entrega' / nombre}.tsv")
             return 0
         if a.orden == "lotear":
             staging.recibir(cola)

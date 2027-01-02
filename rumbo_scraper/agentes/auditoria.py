@@ -8,9 +8,9 @@ from __future__ import annotations
 import re
 
 from rumbo_scraper.agentes.descarga import Lector
-from rumbo_scraper.agentes.huecos import CAMPOS
-from rumbo_scraper.agentes.lectura import dice_literal, relee, valores
-from rumbo_scraper.verificacion import es_oficial, nombra_la_carrera
+from rumbo_scraper.agentes.huecos import CAMPOS, es_suyo
+from rumbo_scraper.agentes.lectura import dice_literal, no_es_la_suya, relee, valores
+from rumbo_scraper.normalizers.text import comparison_key
 
 # The country an address says, and the years each level can last there.
 _TLD = {"AR": "ar", "CL": "cl", "UY": "uy", "PY": "py", "PE": "pe", "BO": "bo"}
@@ -27,18 +27,19 @@ def auditar(tarea: dict, lector: Lector, aprobados: dict[tuple[str, str], object
         raise ValueError("nadie audita lo que leyó")
     pagina = lector.leer(datos["url"])
     leidos = valores(pagina.html, datos["programa"], datos["nivel"])
+    ajena = no_es_la_suya(pagina.html, datos)
     si, no = [], []
     for o in tarea["resultado"]["observaciones"]:
         campo, valor, fallas = o["campo"], o["valor"], []
         tld = o["url_oficial"].split("/")[2].split(":")[0].rsplit(".", 1)[-1]
         if campo not in CAMPOS or campo not in datos["campos"]:
             fallas.append("campo que nadie pidió")
-        if not es_oficial(pagina.url, "https://" + datos["sitio"]) or not es_oficial(o["url_oficial"], "https://" + datos["sitio"]):
+        if not es_suyo(pagina.url, datos["sitio"]) or not es_suyo(o["url_oficial"], datos["sitio"]):
             fallas.append("la página no es del sitio de la institución")
         if len(tld) == 2 and tld in _TLD.values() and tld != _TLD[tarea["pais"]]:
             fallas.append("la página es de otro país")
-        if not nombra_la_carrera(pagina.html, datos["programa"]):
-            fallas.append("la página no nombra la carrera")
+        if ajena:
+            fallas.append(ajena)
         if not (o.get("evidencia") or "").strip() or not dice_literal(pagina.html, o["evidencia"]):
             fallas.append("la evidencia no está en la página")
         elif relee(o["evidencia"], datos["programa"], datos["nivel"], campo) != valor:
@@ -52,6 +53,8 @@ def auditar(tarea: dict, lector: Lector, aprobados: dict[tuple[str, str], object
             fallas.append("la página da un rango, un máximo o una duración que no es de años o medios años")
         if campo == "titulo" and _TITULO_ABREVIADO.search(str(valor)):
             fallas.append("título abreviado o cortado")
+        if campo == "titulo" and comparison_key(str(valor)) in (datos.get("borrados") or ()):
+            fallas.append("una persona ya borró ese título de esta carrera")
         previo = aprobados.get((datos["clave"], campo))
         if previo is not None and previo != valor:
             fallas.append(f"contradice lo aprobado antes ({previo})")

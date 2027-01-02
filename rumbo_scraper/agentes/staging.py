@@ -100,6 +100,18 @@ class Staging:
         self.db.execute("commit")
         return id_
 
+    def entregar_argentina(self) -> dict[str, int]:
+        """What is approved of Argentina, as lists with the columns of ``data/correcciones/``: a person looks at them and adds them there,
+        and it goes to rumboi by the way it always went (``correcciones_catalogo`` and ``importar_scraper.py``)."""
+        destino, salida = self.carpeta / "entrega", {}
+        destino.mkdir(exist_ok=True)
+        for campo, nombre in (("titulo", "titulos_completados"), ("duracion_anios", "duraciones_corregidas"), ("modalidad", "modalidades_leidas")):
+            filas = [[f["universidad"], f["programa"], *(["-"] if campo == "duracion_anios" else []), str(json.loads(f["valor"])), f["url_oficial"], " ".join(f["evidencia"].split())]
+                     for f in self.db.execute("select * from observaciones where pais = 'AR' and campo = ? order by universidad, programa", (campo,))]
+            (destino / f"{nombre}.tsv").write_text("".join("\t".join(f) + "\n" for f in filas), encoding="utf-8")
+            salida[nombre] = len(filas)
+        return salida
+
     def lote(self, id_: str) -> dict[str, Any]:
         fila = self.db.execute("select * from lotes where id = ?", (id_,)).fetchone()
         if fila is None:

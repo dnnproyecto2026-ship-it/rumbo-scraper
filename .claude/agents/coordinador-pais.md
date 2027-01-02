@@ -19,7 +19,7 @@ El reparto de todos los días lo hace el código (`planes.repartir`): una parte 
 2. `python -m rumbo_scraper.agentes planificar <PAÍS>` abre el próximo plan. Si dice que no hay nada nuevo, es la respuesta: no inventes tareas.
 3. Contestá en menos de diez líneas: qué falta, qué se encoló y qué traba al país (padrón ausente, instituciones sin sitio, sitios bloqueados).
 
-Argentina no usa estos planes: la leen las líneas de la máquina fija.
+Argentina va primero y su padrón es una copia de la base del scraper. Los planes de estudio no son de esta cola: los cargan las líneas de la máquina fija y dos tareas programadas. Los posgrados argentinos con página propia son de la línea `pos_datos` mientras corra.
 
 Reglas de todos:
 - Nunca inventes un dato ni completes por suposición. Si la página no lo dice, el dato queda sin cargar y con su motivo.

@@ -336,8 +336,9 @@ class LiderTest(Base):
 
     def test_el_lider_manda_a_buscar_la_pagina_y_el_dato_lo_lee_el_codigo(self):
         """The whole loop: the listed page is not the career's, the lead says so, the cheap model points at another, code reads and audits it."""
-        listado, buenas = "https://a.edu.bo/convocatoria", {n: f"https://a.edu.bo/c/{i}" for i, n in enumerate(CARRERAS)}
-        web = {listado: pagina("Convocatoria")} | {u: pagina(n, f"Licenciado en {n}", "", "Presencial") for n, u in buenas.items()}
+        viejas = {n: f"https://a.edu.bo/vieja/{i}" for i, n in enumerate(CARRERAS)}
+        buenas = {n: f"https://a.edu.bo/c/{i}" for i, n in enumerate(CARRERAS)}
+        web = {u: pagina("Convocatoria") for u in viejas.values()} | {u: pagina(n, f"Licenciado en {n}", "", "Presencial") for n, u in buenas.items()}
 
         def correr(orden, **k):
             correr.agentes.append(orden[orden.index("--agent") + 1])
@@ -347,7 +348,7 @@ class LiderTest(Base):
             paginas = {x: buenas[n] for x, n in claves.items()} | {next(iter(claves)): "https://otra.edu.bo/x"}   # one that is not the institution's
             return _claude({"paginas": paginas})(orden, **k)
         correr.agentes = []
-        d = self.circuito(sitio(web), [("A", n, "grado") for n in CARRERAS], [("A", n, listado) for n in CARRERAS], cfg=config(ia={"activa": True}), correr_ia=correr)
+        d = self.circuito(sitio(web), [("A", n, "grado") for n in CARRERAS], [("A", n, viejas[n]) for n in CARRERAS], cfg=config(ia={"activa": True}), correr_ia=correr)
         d.correr(hasta_vaciar=True)
         self.assertEqual(correr.agentes[:2], ["gestor-maestro", "especialista-grado"])
         self.assertEqual(len({f["clave"] for f in d.staging.db.execute("select clave from observaciones")}), 5)

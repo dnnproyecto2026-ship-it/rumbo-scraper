@@ -8,6 +8,15 @@ REPO="$(pwd)"
 [ -x .venv/bin/python ] || { python3 -m venv .venv && .venv/bin/pip install -q -r requirements.txt; }
 if [ $# -gt 0 ]; then PYTHONPATH=. .venv/bin/python -m rumbo_scraper.agentes paises "$@"; fi
 
+# Argentina sale de la base del scraper de siempre: hace falta decir en qué carpeta corre.
+OPERADOR="${RUMBO_OPERADOR:-$HOME/rumbo-scraper}"
+if [ -d "$OPERADOR" ] && [ "$(cd "$OPERADOR" && pwd)" != "$REPO" ]; then
+  echo "== padrón de Argentina (solo lee)"
+  PYTHONPATH=. .venv/bin/python -m rumbo_scraper.agentes argentina "$OPERADOR" || echo "Argentina queda sin padrón: los demás países arrancan igual." >&2
+else
+  echo "No está $OPERADOR: Argentina queda sin padrón. Se suma después con: python -m rumbo_scraper.agentes argentina CARPETA" >&2
+fi
+
 echo "== pruebas de los agentes"
 PYTHONPATH=. .venv/bin/python -m unittest discover -s tests -p 'test_agentes*.py' -q
 
@@ -15,7 +24,8 @@ echo "== servicio"
 mkdir -p "$HOME/.config/systemd/user" maquina_fija/agentes
 sed "s#__REPO__#$REPO#g" entregables/vps/rumbo-agentes.service > "$HOME/.config/systemd/user/rumbo-agentes.service"
 systemctl --user daemon-reload
-systemctl --user enable --now rumbo-agentes
+systemctl --user enable rumbo-agentes
+systemctl --user restart rumbo-agentes   # arranca, o retoma con lo nuevo si ya estaba andando
 [ "$(loginctl show-user "$USER" -p Linger --value 2>/dev/null)" = yes ] || echo "Ojo: sin 'sudo loginctl enable-linger $USER' se corta al cerrar la sesión SSH."
 
 cat <<EOF

@@ -10,12 +10,18 @@ import html as html_
 import re
 from urllib.parse import unquote, urljoin, urlsplit
 
+from bs4 import BeautifulSoup
+
 from rumbo_scraper.agentes.descarga import Lector, NoEsta, Pagina
+from rumbo_scraper.agentes.huecos import es_suyo
+from rumbo_scraper.database.completar_titulos import es_de_la_carrera
+from rumbo_scraper.database.exportar_catalogo import _UN_CICLO
 from rumbo_scraper.normalizers.text import comparison_key
 from rumbo_scraper.parsers import generico
 from rumbo_scraper.parsers.datos_posgrado import _ROTULO_DE_MODALIDAD, _lineas, _primero, datos_de_posgrado
 from rumbo_scraper.parsers.duracion import duracion_de_la_pagina
 from rumbo_scraper.parsers.titulo import titulo_de_la_pagina
+from rumbo_scraper.parsers.unidad import es_la_pagina_de
 from rumbo_scraper.verificacion import _VACIAS, es_oficial, nombra_la_carrera, plano
 
 POSGRADO = {"maestria", "doctorado", "especializacion", "posgrado"}
@@ -30,7 +36,8 @@ def valores(html: str, programa: str, nivel: str) -> dict[str, object]:
         meses = d["duracion_meses"]
         return {"duracion_anios": meses / 12 if meses and meses % 6 == 0 else None, "titulo": d["titulo_otorgado"],
                 "modalidad": _MODALIDAD.get(d["modalidad"] or "")}
-    return {"duracion_anios": duracion_de_la_pagina(html), "titulo": titulo_de_la_pagina(html, programa),
+    titulo = titulo_de_la_pagina(html, programa)
+    return {"duracion_anios": duracion_de_la_pagina(html), "titulo": titulo if titulo and es_de_la_carrera(titulo, programa) else None,
             "modalidad": _MODALIDAD.get(_primero(_lineas(html), _ROTULO_DE_MODALIDAD, generico.modalidad) or "")}
 
 
@@ -58,13 +65,26 @@ def dice_literal(html: str, texto: str) -> bool:
     return plano(texto) in plano("\n".join(_lineas(html)))
 
 
+def no_es_la_suya(html: str, datos: dict) -> str | None:
+    """Why the page is not this career's. In Argentina its title or heading has to name it, as the scraper's own readers ask, and a cycle
+    for who already has a degree is not the career: rumboi does not publish it."""
+    if not nombra_la_carrera(html, datos["programa"]):
+        return "la página no nombra la carrera"
+    if datos["clave"].startswith("AR:"):
+        if not es_la_pagina_de(html, datos["programa"]):
+            return "la página no es la propia de la carrera"
+        if datos["nivel"] not in POSGRADO and _UN_CICLO.search(comparison_key(" ".join(x.get_text(" ") for x in BeautifulSoup(html, "html.parser").select("title, h1")))):
+            return "la página es de un ciclo para quien ya tiene un título"
+    return None
+
+
 def leer_oferta(datos: dict, lector: Lector) -> dict:
     """The task's fields read from its page: ``{"observaciones": [...], "sin_dato": {field: reason}}``."""
     pagina: Pagina = lector.leer(datos["url"])
-    if not es_oficial(pagina.url, "https://" + datos["sitio"]):
+    if not es_suyo(pagina.url, datos["sitio"]):
         raise NoEsta(f"la página lleva a otro sitio: {urlsplit(pagina.url).netloc}")
-    if not nombra_la_carrera(pagina.html, datos["programa"]):
-        raise NoEsta("la página no nombra la carrera")
+    if motivo := no_es_la_suya(pagina.html, datos):
+        raise NoEsta(motivo)
     leidos = valores(pagina.html, datos["programa"], datos["nivel"])
     observaciones, sin_dato = [], {}
     for campo in datos["campos"]:
