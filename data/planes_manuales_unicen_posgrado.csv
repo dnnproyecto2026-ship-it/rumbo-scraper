@@ -1,0 +1,45 @@
+﻿universidad;carrera;posgrado_id;donde_buscar;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas
+UNICEN;Especialización en Nuevas Infancias y Juventudes;62c333d9-b467-4821-baa0-2694323feb42;https://www.fch.unicen.edu.ar/especializacion-en-infancias-y-juventudes/;https://www.fch.unicen.edu.ar/especializacion-en-infancias-y-juventudes/;"La construcción social de la idea de infancia y la condición social de la juventud. Representaciones sociales, discursos y prácticas sociales
+Género y ciudadanía. Ciudadanas del siglo XX y XXI
+Sociabilidad, violencia y conflicto en escuelas. Aproximaciones diacrónicas y sincrónicas
+Significados de familia. Modelos, mestizajes y transiciones
+Cuestión social y niñez: políticas sociales y organizaciones de la sociedad civil
+Producción de subjetividad en los nuevos contextos socioculturales
+Infancias y Juventudes en un contexto globalizado: aportes y perspectivas para su análisis
+Políticas socio-educativas y experiencias juveniles
+Vocación y profesión en el trabajo con jóvenes y niños. Tensiones en torno a su redefinición
+Perspectivas psicológicas y didácticas de la niñez y la juventud escolarizadas
+Taller de elaboración del Trabajo Final Integrador
+Taller de Redacción de Textos Académicos";IA (Claude, texto de la página);;"Pestaña Ejes de la ficha de la FCH: los 10 seminarios de los cuatro ejes y los 2 talleres del eje metodológico; los títulos de eje (en negrita) no son materias"
+UNICEN;Doctorado en Matemática Computacional e Industrial;62a1e79f-3c65-403b-9835-aea0f9682ec2;https://exa.unicen.edu.ar/dmci/;https://exa.unicen.edu.ar/dmci/;"Algoritmos avanzados y estructuras de datos
+Fundamentos de optimización
+Simulación de sistemas continuos
+Algebra Universal
+Control óptimo y ecuaciones de Hamilton-Jacobi-Bellman
+Ecuaciones diferenciales ordinarias
+Fundamentos de navegación autónoma de robots
+Fundamentos de informática médica
+Introducción a GPU Computing
+Métodos Numéricos
+Métodos numéricos en matemática computacional
+Métodos y técnicas orientadas al desarrollo de trabajos de investigación
+Optimización sin restricciones
+Pattern recognition
+Procesamiento de imágenes satelitales
+Procesos estocásticos y teoría de colas
+Programación de sistemas basados en microcontroladores
+Taller de microcontroladores
+Técnicas de lógica difusa en control automático
+Teledetección
+Teoría espectral de Algebras de Banach";IA (Claude, texto de la página);;Plan semiestructurado (ficha de exa.unicen.edu.ar/dmci): 3 materias obligatorias y las 18 optativas del ciclo de formación que nombra el plan
+UNICEN;Maestría en Enseñanza de las Ciencias Experimentales;93d1c511-12a5-446d-a909-4109df369738;https://www.fio.unicen.edu.ar/index.php?option=com_content&view=article&id=1976&Itemid=790;https://www.fio.unicen.edu.ar/index.php?option=com_content&view=article&id=232:plan-de-estudio99&catid=70:esp-y-maestria-en-ensenanza-de-las-cs-exp&Itemid=121&ml=1;"Metodología de la Investigación
+Metodología de la Investigación Didáctica
+Epistemología de las Ciencias
+Teorías y Métodos de la Educación
+Estadística Aplicada a la Investigación
+Diseño Curricular en Ciencias
+Investigación en Enseñanza de la Física
+Investigación en Enseñanza de la Biología
+Investigación en Enseñanza de la Química
+Seminario de Investigación Bibliografica
+Seminario de Proyecto de Tesis";IA (Claude, texto de la página);;Plan de Estudio Analítico de la FIO: los 11 cursos de la maestría (A1 a C2), sin los códigos

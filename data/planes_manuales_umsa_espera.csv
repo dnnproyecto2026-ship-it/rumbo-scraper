@@ -1,0 +1,31 @@
+universidad;carrera;posgrado_id;donde_buscar;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas
+UMSA;Maestría en Bioética;a8e0e4d3-481a-4bab-95bf-5433452f618d;https://www.umsa.edu.ar/carrera/maestria-en-bioetica/;https://www.umsa.edu.ar/wp-content/uploads/2024/07/MAESTRiA-EN-BIOETICA-2024_compressed.pdf;"1 | Nociones de ecología
+1 | Ética filosófica: las grandes vertientes de la filosofía moral
+1 | Autocomprensión del hombre en la reflexión filosófica
+1 | Historia del pensamiento bioético
+1 | Regulaciones bioéticas internacionales
+1 | Bases epistemológicas para el análisis bioético
+1 | Metodología de la investigación
+2 | Aspectos bioéticos de las cuestiones médicas
+2 | Cuestiones bioéticas de la responsabilidad jurídica
+2 | Análisis bioético de las relaciones laborales y sus proyecciones económico-sociales
+2 | Biotecnologías: la complejidad política del discurso
+2 | Problemática bioética en el acceso a los recursos genéticos y culturales
+2 | Aportes de la bioética a las políticas de la protección ambiental
+2 | Tecnologías emergentes";lector plan de la carrera UMSA (Claude);;Descargar Plan de Estudios de la ficha: folleto oficial, página 2 (imagen), 7 asignaturas en el año 1 y 7 en el año 2, sin el punto final.
+UMSA;Maestría en abordaje de consumo de Sustancias Psicoactivas desde una perspectiva sociosanitaria;90cfa7ec-271c-494b-98be-2385a155048c;https://www.umsa.edu.ar/carrera/maestria-en-abordaje-de-consumo-de-sustancias-psicoactivas-desde-una-perspectiva-sociosanitaria/;https://www.umsa.edu.ar/wp-content/uploads/2024/07/MAESTRIA-EN-ABORDAJE-DE-CONSUMO-DE-SUSTANCIAS-PSICOACTIVAS-DESDE-UNA-PERSPECTIVA-SOCIOSANITARIA_compressed.pdf;"1 | Introducción a la prevención de las adicciones
+1 | Introducción al tratamiento integral de las adicciones
+1 | Epidemiología
+1 | Desafíos y perspectivas del sector salud en adicciones
+1 | Diseño y evaluación de políticas públicas
+1 | Políticas de drogas, salud pública y derechos humanos
+1 | Perspectiva del análisis y abordajes de los consumos de drogas
+1 | Diseños. Evaluación y gestión de políticas de salud mental y adicciones
+2 | Herramientas de tamizaje e ingreso al tratamiento
+2 | Consumo problemático de sustancias desde prespectivas de género
+2 | Abordaje territorial de los consumos problemáticos
+2 | Métodos cualitativos y cuántitativos en investigación aplicada
+2 | Diseños, monitoreo y evaluación de programas basados en la evidencia
+2 | Comorbilidad en consumos problemáticos
+2 | Modelo de reducción en riesgos y daños
+2 | Taller de tesis";lector plan de la carrera UMSA (Claude);;"Descargar Plan de Estudios de la ficha: folleto oficial, página 2 (imagen, en mayúsculas), 8 espacios por año incluido el Taller de Tesis; sin la práctica profesional intensiva/supervisada. Se respetan las grafías de la fuente (prespectivas, cuántitativos)."

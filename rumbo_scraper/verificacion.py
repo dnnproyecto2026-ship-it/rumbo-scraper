@@ -80,15 +80,31 @@ DOMINIOS_DE_LA_EDUCACION = frozenset({"infd.edu.ar", "abc.gob.ar", "mendoza.edu.
 # Corrientes' Dirección General de Educación Superior, where the province publishes its institutes' curricular designs
 # (accepted by the team on 2026-12-05), La Pampa's Ministry of Education's resources site (2026-12-06) and Córdoba's
 # Boletín Oficial, where the province publishes its curricular designs (2026-12-20).
+# Corrientes' Ministry of Education's main site and the document repository of Misiones' Ministry of Education, a blog
+# (that one host, not blogspot.com; the Google Drive files it links are not covered): accepted by the user on 2026-12-26.
+# Buenos Aires' Dirección General de Cultura y Educación's catalogue of norms: accepted by the user on 2026-12-26.
 HOSTS_DE_LA_EDUCACION = frozenset({"documentosboletinoficial.buenosaires.gob.ar", "superior.mec.gob.ar",
-                                   "recursos.lapampa.edu.ar", "boletinoficial.cba.gov.ar"})
+                                   "recursos.lapampa.edu.ar", "boletinoficial.cba.gov.ar",
+                                   "www.mec.gob.ar", "repomecyt.blogspot.com", "catalogo.abc.gov.ar"})
+
+# Documents, by their exact address, on a host that is not official: Google Drive files that an official page links,
+# accepted by the user on 2026-12-26. Nothing else on Drive is official.
+DOCUMENTOS_DE_LA_EDUCACION = frozenset("https://drive.google.com/uc?export=download&id=" + d for d in (
+    # Misiones, linked by the ministry's repository (repomecyt.blogspot.com): Educación Inicial (Res. 043/23, corrected
+    # by 183/24), Higiene y Seguridad (448/17), Economía Social (105/15), Bromatología (362/22), Gestión Ambiental
+    # (447/17) and Seguridad Vial (484/16).
+    "1vj-IaRhGkz-kS7OVSrtnTKRQgDO4jFZx", "1KGaxuyNO8frithTHZIY-5mWP4fWEi3UN", "1jyUfj-mu8OcEV_hpRVIhvI62eKyctm_F",
+    "1IQmk00WHnG_usGyHQVfwqpsi2g4OnftC", "17wTZyeVsCOOOFap-g_yt59FEoDUqQ2NA", "13fQbGWcXeqksTUfdC7_PDVuBncdZesEV",
+    # Formosa, linked by its Dirección de Educación Superior (des-for.infd.edu.ar): Desarrollador de Software, Gestión de
+    # la Producción Agropecuaria and Tecnología de los Alimentos.
+    "1iatahPD7u6KpgSq99qHvCjYJwGozAO4m", "10pGtdFLyIo2DRdfXUtdzVYF_jKT92-oO", "1FooKm9IivrnhWU9qCr2ojoTML2suOxC4"))
 
 
 def es_oficial(url: str | None, sitio_web: str | None) -> bool:
     # (An institute follows its province's design whether it has a site or not. That the design is of its province is
     # ``planes_disenos``'s check.)
     if url and (dominio(url) in DOMINIOS_DE_LA_EDUCACION
-                or urlparse(url).netloc.lower() in HOSTS_DE_LA_EDUCACION):
+                or urlparse(url).netloc.lower() in HOSTS_DE_LA_EDUCACION or url in DOCUMENTOS_DE_LA_EDUCACION):
         return True
     if not (url and sitio_web):
         return False

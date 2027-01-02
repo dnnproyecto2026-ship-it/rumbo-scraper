@@ -1,0 +1,13 @@
+#!/bin/bash
+# psql for the server (it has none and no sudo): the client of the postgres:16 image, with the files of $HOME visible.
+# A systemd user service started before the account joined the docker group does not have that group: then docker goes
+# through `sg docker` (same user, no password).
+ARGS=(run --rm -i --network host --user "$(id -u):$(id -g)" -v "$HOME:$HOME" -w "$PWD"
+  -e PGHOST -e PGPORT -e PGUSER -e PGPASSWORD -e PGDATABASE -e PGSSLMODE -e PGOPTIONS -e PGCONNECT_TIMEOUT
+  postgres:16 psql "$@")
+if docker info >/dev/null 2>&1; then exec docker "${ARGS[@]}"; fi
+# `sg -c` hands its string to sh (dash), which does not read bash's quoting of SQL with quotes or line breaks: the command goes
+# to a small bash script instead.
+F=$(mktemp); trap 'rm -f "$F"' EXIT
+{ echo '#!/bin/bash'; printf 'exec docker'; printf ' %q' "${ARGS[@]}"; echo; } > "$F"
+sg docker -c "bash $F"

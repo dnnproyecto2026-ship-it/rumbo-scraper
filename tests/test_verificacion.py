@@ -239,9 +239,21 @@ class FuenteDeUnInstitutoSinSitio(unittest.TestCase):
         # The City's Boletín Oficial, and nothing else of the City's government.
         self.assertTrue(es_oficial("https://documentosboletinoficial.buenosaires.gob.ar/publico/x.pdf", None))
         self.assertFalse(es_oficial("https://buenosaires.gob.ar/x.pdf", None))
-        # Corrientes' Dirección de Educación Superior, and not the rest of its ministry.
+        # Corrientes' Dirección de Educación Superior and its ministry's main site, and no other host of the ministry.
         self.assertTrue(es_oficial("https://superior.mec.gob.ar/documento/02-documentos/x.pdf", None))
-        self.assertFalse(es_oficial("https://www.mec.gob.ar/x.pdf", None))
+        self.assertTrue(es_oficial("https://www.mec.gob.ar/x.pdf", None))
+        self.assertFalse(es_oficial("https://otro.mec.gob.ar/x.pdf", None))
+        # Misiones' document repository, and neither another blog nor the Drive files it links.
+        self.assertTrue(es_oficial("https://repomecyt.blogspot.com/p/superior_8.html", None))
+        self.assertFalse(es_oficial("https://otro.blogspot.com/x", None))
+        self.assertFalse(es_oficial("https://drive.google.com/file/d/x/view", None))
+        self.assertTrue(es_oficial("http://catalogo.abc.gov.ar/cendie/checkFile.php?id=13253-99&doctype=RM", None))
+        self.assertFalse(es_oficial("http://otro.abc.gov.ar/x.pdf", None))
+        # One design it links is accepted by its exact address.
+        drive = "https://drive.google.com/uc?export=download&id="
+        self.assertTrue(es_oficial(drive + "1vj-IaRhGkz-kS7OVSrtnTKRQgDO4jFZx", None))
+        self.assertTrue(es_oficial(drive + "1iatahPD7u6KpgSq99qHvCjYJwGozAO4m", None))
+        self.assertFalse(es_oficial(drive + "otro", None))
         # La Pampa's resources site, and not the rest of lapampa.edu.ar.
         self.assertTrue(es_oficial("https://recursos.lapampa.edu.ar/files/x.pdf", None))
         self.assertFalse(es_oficial("https://otra.lapampa.edu.ar/x.pdf", None))

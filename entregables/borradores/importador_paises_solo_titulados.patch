@@ -1,0 +1,69 @@
+--- a/database/scripts/importar_paises.py
++++ b/database/scripts/importar_paises.py
+@@ -340,6 +340,19 @@
+ def parecido(nombre: str) -> str:
+     """Lo que queda de un nombre sin tildes, signos, espacios ni artículos: "Dentó Máxilo Facial" y "Dento Maxilofacial" son lo mismo."""
+     return "".join(x for x in re.findall(r"[a-z0-9]+", sin_tildes(nombre.lower())) if x not in ("de", "del", "la", "las", "el", "los"))
++
++
++# Chile: planes que el SIES ofrece sólo a quien ya egresó o tiene un título. Lo dice el requisito de ingreso o, cuando el
++# requisito quedó en "Ciclo Básico", "Plan Común" o Educación Media (que no se anota), la descripción del plan.
++PIDE_TITULO = re.compile(r"Requisito de ingreso: (Técnico|Título|Licenciatura)")
++DICE_TITULADOS = re.compile(r"\b(egresad|titulad|licenciad[oa]s|profesionales\b|tecnicos\b|tens\b|especial de titulacion|plan de continuidad)")
++
++
++def solo_para_titulados(observaciones: str) -> bool:
++    m = re.search(r"(?:Plan Regular de Continuidad|Plan Especial)\b(.*)", observaciones)
++    if not m:
++        return False
++    return bool(PIDE_TITULO.search(m[1]) or DICE_TITULADOS.search(sin_tildes(m[1].split("Requisito de ingreso:")[0].lower())))
+ 
+ 
+ def leer(pais: str) -> list[dict]:
+@@ -360,8 +373,7 @@
+             continue
+         p = {"pais": pais, "codigo": f["codigo_universidad"], "universidad": f["universidad"], "programa": f["programa"],
+              "nivel": nivel, "subnivel": f["nivel"], "titulo": titulo_de(f), "grado": f.get("grado_academico") or "",
+-             "para_titulados": nivel != "posgrado" and bool(
+-                 re.search(r"(Continuidad|Plan Especial)\. Requisito de ingreso: (Técnico|Título|Licenciatura)", f.get("observaciones") or "")),
++             "para_titulados": nivel != "posgrado" and solo_para_titulados(f.get("observaciones") or ""),
+              "modalidades": [], "sedes": []}
+         try:
+             d = float(f.get("duracion_anios") or 0)
+@@ -423,9 +435,9 @@
+             p["sedes"] = list(dict.fromkeys((d, c) for _, d, c in p["ofertas"]))
+         p["programa"] = MISMA_CARRERA.get(sin_tildes(p["programa"].lower().strip()), p["programa"])
+         salida.append(p)
+-    # Si la carrera tiene plan regular, el que es sólo para quien ya tiene un título (más corto) no se lee: pisaba la duración de la otra.
+-    regulares = {(p["codigo"], p["nivel"], parecido(p["programa"])) for p in salida if not p["para_titulados"]}
+-    return [p for p in salida if not p["para_titulados"] or (p["codigo"], p["nivel"], parecido(p["programa"])) not in regulares]
++    # Los planes sólo para titulados no se publican: es la misma regla que los ciclos de complementación de Argentina. Una oferta
++    # que ya está en la app no cambia por esto.
++    return [p for p in salida if not p["para_titulados"]]
+ 
+ 
+ # Un posgrado que la fuente nombra pelado ("Psicología", con nivel maestría) choca con la carrera de grado del
+--- a/database/scripts/test_importar_paises.py
++++ b/database/scripts/test_importar_paises.py
+@@ -34,6 +34,21 @@
+         self.assertEqual([4.0], [f["duracion"] for f in filas])
+ 
+ 
++class SoloParaTitulados(unittest.TestCase):
++    def test_lo_dice_el_requisito_o_la_descripcion(self):
++        for obs, sale in (
++                ("Plan Especial. Requisito de ingreso: Técnico de Nivel Superior", True),
++                ("Plan Especial: Para tecnicos de nivel superior del area. Requisito de ingreso: Técnico de Nivel Superior", True),
++                ("Plan Especial: Plan de titulacion para egresados no titulados de geologia. Requisito de ingreso: Ciclo Básico", True),
++                ("Plan Especial: Titulados(as) o con estudios incompletos de educacion superior", True),
++                ("Plan Regular de Continuidad: Plan de continuidad", True),
++                ("Plan Regular de Continuidad. Requisito de ingreso: Plan Común", False),
++                ("Plan Especial: Plan para trabajadores", False),
++                ("Plan Especial: Enseñanza media y/o trabajadores", False),
++                ("Plan Regular de Continuidad", False), ("", False)):
++            self.assertEqual(ip.solo_para_titulados(obs), sale, obs)
++
++
+ class PosgradosDeBolivia(unittest.TestCase):
+     def test_llevan_su_tipo(self):
+         self.assertEqual(ip.con_nivel("Odontopediatría", "especializacion", "BO"), "Especialidad en Odontopediatría")

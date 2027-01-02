@@ -1,0 +1,485 @@
+pais	codigo_institucion	programa	nivel	anio	periodo	nombre_materia	fuente_url
+CHL	9	AGRONOMIA	grado	1	semestre 1	Química General	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	1	semestre 1	Zoología	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	1	semestre 1	Biología	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	1	semestre 1	Introducción y Ética a la Agronomía	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	1	semestre 1	Botánica	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	1	semestre 1	Tecnología e Innovación	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	1	semestre 2	Química Orgánica y Bioquímica	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	1	semestre 2	Ecología	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	1	semestre 2	Álgebra Básica	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	1	semestre 2	Microbiología	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	1	semestre 2	Geografía Agrícola	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	1	semestre 2	Inglés Básico	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	2	semestre 3	Gestión Ambiental y Conservación	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	2	semestre 3	Cálculo Básico	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	2	semestre 3	Anatomía y Fisiología Animal	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	2	semestre 3	Sistemas de Información Geográfica	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	2	semestre 3	Física Básica	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	2	semestre 3	Fisiología Vegetal	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	2	semestre 4	Cálculo II	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	2	semestre 4	Probabilidad y Estadística	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	2	semestre 4	Alimentación Animal	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	2	semestre 4	Edafología	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	2	semestre 4	Genética Vegetal	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	2	semestre 4	Módulo Integrador Ciclo Inicial: Práctica Inicial	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	2	semestre 4	Desarrollo Sostenible	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	3	semestre 5	Bioclimatología e Hidrología	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	3	semestre 5	Mecanización y Automatización	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	3	semestre 5	Fertilidad de Suelos	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	3	semestre 5	Fitopatología	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	3	semestre 5	Metodología de la Investigación I	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	3	semestre 5	Inglés Técnico	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	3	semestre 6	Método Estadístico	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	3	semestre 6	Microeconomía	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	3	semestre 6	Praderas y Forraje	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	3	semestre 6	Riego	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	3	semestre 6	Ingeniería de la Producción Vegetal	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	3	semestre 6	Metodología de la Investigación II	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	3	semestre 6	Responsabilidad Social y Emprendimiento	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	4	semestre 7	Macroeconomía	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	4	semestre 7	Sistemas de Producción Pecuaria	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	4	semestre 7	Entomología	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	4	semestre 7	Cultivo	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	4	semestre 7	Fruticultura y Viverización	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	4	semestre 7	Seminario de Tesis I	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	4	semestre 8	Conservación de Recursos Naturales	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	4	semestre 8	Contabilidad y Finanzas	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	4	semestre 8	Principios Éticos	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	4	semestre 8	Frutales Menores	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	4	semestre 8	Horticultura	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	4	semestre 8	Módulo Integrador Ciclo Intermedio: Práctica Intermedia	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	4	semestre 8	Seminario de Tesis II	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	5	semestre 9	Administración Predial	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	5	semestre 9	Proyecto de Título I	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	5	semestre 9	Práctica Profesional I	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	5	semestre 9	Preparación para la Vida Laboral	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	5	semestre 10	Evaluación de Proyectos	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	5	semestre 10	Proyecto de Título II	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	AGRONOMIA	grado	5	semestre 10	Práctica Profesional II	https://udalba.cl/content/uploads/2026/10/Malla-Agronomia-2026.pdf
+CHL	9	DERECHO	grado	1	semestre 1	Introducción al Derecho	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	1	semestre 1	Derecho Romano	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	1	semestre 1	Introducción al Derecho Constitucional	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	1	semestre 1	Tecnología e Innovación	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	1	semestre 2	Derecho Económico	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	1	semestre 2	Filosofía del Derecho	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	1	semestre 2	Argumentación Jurídica y Destrezas Orales	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	1	semestre 2	Derecho Constitucional I	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	1	semestre 2	Teoría de la Ley y Sujetos de Derecho	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	1	semestre 2	Inglés Básico	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	2	semestre 3	Ética Profesional	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	2	semestre 3	Derecho Constitucional II	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	2	semestre 3	Derecho Civil I (Acto Jurídico)	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	2	semestre 3	Derecho Procesal I	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	2	semestre 3	Legislación Económica	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	2	semestre 4	Derecho Constitucional III	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	2	semestre 4	Derecho Civil II	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	2	semestre 4	Derecho Procesal II	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	2	semestre 4	Módulo Integrador Ciclo Inicial: Teoría del Derecho	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	3	semestre 5	Derecho Administrativo	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	3	semestre 5	Derecho Civil III	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	3	semestre 5	Derecho Procesal III	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	3	semestre 5	Derecho Penal I	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	3	semestre 5	Derecho Laboral I	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	3	semestre 5	Desarrollo Sostenible	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	3	semestre 6	Derecho Civil IV	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	3	semestre 6	Derecho Procesal IV	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	3	semestre 6	Derecho Penal II	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	3	semestre 6	Derecho Laboral II	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	3	semestre 6	Litigación	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	3	semestre 6	Inglés Técnico	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	4	semestre 7	Derecho Comercial I	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	4	semestre 7	Derecho Civil V	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	4	semestre 7	Derecho Procesal V	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	4	semestre 7	Derecho Penal III	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	4	semestre 7	Derecho Internacional Público	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	4	semestre 7	Responsabilidad Social y Emprendimiento	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	4	semestre 8	Derecho Comercial II	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	4	semestre 8	Derecho Civil VI	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	4	semestre 8	Derecho Procesal VI	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	4	semestre 8	Derecho Tributario I	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	4	semestre 8	Seguridad Social	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	4	semestre 8	Módulo Integrador Ciclo Intermedio: Clínica Jurídica I	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	4	semestre 8	Preparación para la Vida Laboral	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	5	semestre 9	Derecho Comercial III	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	5	semestre 9	Preparación de Exámen de Grado I	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	5	semestre 9	Profundizado en Derecho I	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	5	semestre 9	Derecho Tributario II	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	5	semestre 9	Metodología de la Investigación Jurídica	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	5	semestre 9	Clínica Jurídica II	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	5	semestre 10	Preparación de Exámen de Grado II	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	5	semestre 10	Profundizado en Derecho II	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	5	semestre 10	Métodos Alternativos de Solución de Conflictos	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	5	semestre 10	Seminario de Tesis	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	DERECHO	grado	5	semestre 10	Módulo Integrador Ciclo Final: Clínica Jurídica II	https://udalba.cl/content/uploads/2026/10/Malla_Derecho-2026.pdf
+CHL	9	ENFERMERIA	grado	1	semestre 1	Anatomía General	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	1	semestre 1	Biología e Histología	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	1	semestre 1	Química General y Orgánica	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	1	semestre 1	Introducción a la Enfermería	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	1	semestre 1	Bases Socioculturales	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	1	semestre 1	Tecnología e Innovación	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	1	semestre 2	Primeros Auxilios	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	1	semestre 2	Bioquímica	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	1	semestre 2	Psicología General y del Desarrollo	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	1	semestre 2	Integrado en Microbiología y Parasitología	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	1	semestre 2	Enfermería en el Ciclo Vital	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	1	semestre 2	Inglés Básico	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	2	semestre 3	Fisiología General	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	2	semestre 3	Salud Pública y Epidemiología	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	2	semestre 3	Habilidades Comunicacionales	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	2	semestre 3	Enfermería y Comunidad I	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	2	semestre 3	Educación y Promoción de la Salud	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	2	semestre 3	Fundamentos de la Enfermería Básica	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	2	semestre 4	Bioestadística	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	2	semestre 4	Farmacología	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	2	semestre 4	Fisiopatología	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	2	semestre 4	Enfermería y Comunidad II	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	2	semestre 4	Enfermería Básica Aplicada	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	3	semestre 5	Enfermería y Comunidad III	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	3	semestre 5	Enfermería en Salud Mental y Psiquiatría	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	3	semestre 5	Enfermería en Medicoquirúrgico	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	3	semestre 5	Enfermería en Medicinas Complementarias y Prácticas de Bienestar en Salud	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	3	semestre 5	Ética en Enfermería	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	3	semestre 5	Metodología de la Investigación I	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	3	semestre 5	Desarrollo Sostenible	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	3	semestre 6	Gestión del Cuidado Enfermero en la Comunidad	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	3	semestre 6	Gestión del Cuidado Enfermero en Salud Mental y Psiquiatría	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	3	semestre 6	Gestión del Cuidado Enfermero Medicoquirúrgico	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	3	semestre 6	Enfermería Gerontogeríatrica	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	3	semestre 6	Gestión en Enfermería I	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	3	semestre 6	Metodología de la Investigación II	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	3	semestre 6	Inglés Técnico	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	4	semestre 7	Enfermería Pediátrica y Neonatología	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	4	semestre 7	Enfermería de la Mujer	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	4	semestre 7	Enfermería en Urgencia	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	4	semestre 7	Gestión del Cuidado Enfermero en Gerontogeriatría	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	4	semestre 7	Gestión en Enfermería II	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	4	semestre 7	Seminario de Tesis I	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	4	semestre 7	Responsabilidad Social y Emprendimiento	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	4	semestre 8	Gestión del Cuidado Enfermero en Pediatría	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	4	semestre 8	Legislación en Salud	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	4	semestre 8	Gestión del Cuidado en Urgencia	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	4	semestre 8	Bioética en Enfermería	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	4	semestre 8	Seminario de Tesis II	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	4	semestre 8	Preparación para la Vida Laboral	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	5	semestre 9	Internado Comunitario	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	ENFERMERIA	grado	5	semestre 10	Internado Intrahospitalario	https://udalba.cl/content/uploads/2026/10/Malla_Enfermeria-2026.pdf
+CHL	9	KINESIOLOGIA	grado	1	semestre 1	Anatomía General	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	1	semestre 1	Biofísica	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	1	semestre 1	Biología e Histología	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	1	semestre 1	Química General y Orgánica	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	1	semestre 1	Introducción a la Kinesiología	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	1	semestre 1	Tecnología e Innovación	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	1	semestre 2	Neuroanatomía	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	1	semestre 2	Anatomía del Aparato Locomotor	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	1	semestre 2	Bioquímica	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	1	semestre 2	Psicología General y del Desarrollo	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	1	semestre 2	Primeros Auxilios	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	1	semestre 2	Inglés Básico	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	2	semestre 3	Neurodesarrollo y Control Motor	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	2	semestre 3	Salud Pública y Epidemiología	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	2	semestre 3	Fisiología General	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	2	semestre 3	Anatomía Semiológica y Palpatoria	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	2	semestre 3	Biomecánica I	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	2	semestre 4	Bioestadística	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	2	semestre 4	Fisiopatología Aplicada a la Kinesiología	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	2	semestre 4	Traumatología y Ortopedia	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	2	semestre 4	Biomecánica II	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	2	semestre 4	Módulo Integrador Ciclo Inicial	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	3	semestre 5	Técnicas Kinésicas de Diagnóstico y Evaluación I	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	3	semestre 5	Fisiología del Ejercicio	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	3	semestre 5	Medicina Interna y Patología Quirúrgica	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	3	semestre 5	Pediatría Aplicada a la Kinesiología	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	3	semestre 5	Farmacología Aplicada a la Kinesiología	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	3	semestre 5	Metodología de la Investigación I	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	3	semestre 5	Desarrollo Sostenible	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	3	semestre 6	Técnicas Kinésicas de Diagnóstico y Evaluación II	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	3	semestre 6	Kinesiología Deportiva	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	3	semestre 6	Kinesiología Geriátrica	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	3	semestre 6	Salud Ocupacional y Ergonomía	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	3	semestre 6	Ética Aplicada a la Kinesiología	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	3	semestre 6	Metodología de la Investigación II	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	3	semestre 6	Inglés Técnico	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	4	semestre 7	Técnicas de Tratamiento Respiratorio I	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	4	semestre 7	Rehabilitación en Traumatología	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	4	semestre 7	Técnicas Kinésicas de Tratamiento en Neurología Infantil	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	4	semestre 7	Terapia por Agentes Físicos	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	4	semestre 7	Seminario de Tesis I	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	4	semestre 7	Responsabilidad Social y Emprendimiento	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	4	semestre 8	Técnicas de Tratamiento Respiratorio II	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	4	semestre 8	Terapia Manual Ortopédica	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	4	semestre 8	Módulo Integrador Ciclo Intermedio	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	4	semestre 8	Técnicas Kinésicas de Tratamiento en Neurología Adulto	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	4	semestre 8	Seminario de Tesis II	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	4	semestre 8	Preparación para la Vida Laboral	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	5	semestre 9	Práctica Profesional I	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	5	semestre 9	Práctica Profesional II	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	5	semestre 10	Práctica Profesional III	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	KINESIOLOGIA	grado	5	semestre 10	Práctica Profesional IV	https://udalba.cl/content/uploads/2026/10/Malla_Kinesiologia-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	1	semestre 1	Biología	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	1	semestre 1	Química General	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	1	semestre 1	Práctica I	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	1	semestre 1	Zoología	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	1	semestre 1	Introducción a la Medicina Veterinaria	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	1	semestre 1	Tecnología e Innovación	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	1	semestre 2	Histología y Embriología	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	1	semestre 2	Química Orgánica y Bioquímica	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	1	semestre 2	Estadística	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	1	semestre 2	Práctica II	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	1	semestre 2	Ecología	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	1	semestre 2	Inglés Básico	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	2	semestre 3	Anatomía I	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	2	semestre 3	Práctica III	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	2	semestre 3	Fisiología Veterinaria	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	2	semestre 3	Etología y Bienestar Animal	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	2	semestre 3	Gestión Ambiental y Conservación	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	2	semestre 4	Anatomía II	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	2	semestre 4	Integración Hospedero Patógeno	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	2	semestre 4	Módulo Integrador Ciclo Inicial	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	2	semestre 4	Fisiología Especial	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	2	semestre 4	Genética Pecuaria	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	2	semestre 4	Principios Éticos Veterinarios	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	3	semestre 5	Práctica IV	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	3	semestre 5	Patología Funcional	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	3	semestre 5	Alimentación y Nutrición Animal	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	3	semestre 5	Inspección y Control de Alimentos	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	3	semestre 5	Epidemiología	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	3	semestre 5	Desarrollo Sostenible	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	3	semestre 6	Práctica V	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	3	semestre 6	Patología Especial	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	3	semestre 6	Farmacología y Terapéutica	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	3	semestre 6	Hematología y Laboratorio Clínico	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	3	semestre 6	Semiología	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	3	semestre 6	Inglés Técnico	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	4	semestre 7	Práctica VI	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	4	semestre 7	Enfermedades Infecciosas y Parasitarias	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	4	semestre 7	Producción Animal I	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	4	semestre 7	Ginecología y Obstetricia	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	4	semestre 7	Metodología de la Investigación	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	4	semestre 7	Responsabilidad Social y Emprendimiento	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	4	semestre 8	Cirugía General	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	4	semestre 8	Salud Pública	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	4	semestre 8	Producción Animal II	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	4	semestre 8	Medicina Interna	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	4	semestre 8	Módulo Integrador Ciclo Intermedio	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	4	semestre 8	Preparación para la Vida Laboral	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	5	semestre 9	Técnicas Quirúrgicas	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	5	semestre 9	Imagenología	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	5	semestre 9	Clínica de Animales Mayores	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	5	semestre 9	Economía y Administración de Empresas Veterinarias	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	5	semestre 9	Clínica de Animales Menores	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	5	semestre 10	Módulo Integrado Profesional	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	5	semestre 10	Evaluación de Proyectos	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA VETERINARIA	grado	5	semestre 10	Salud Laboral y Legislación Veterinaria	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-Veterinaria-2026.pdf
+CHL	9	MEDICINA	grado	1	semestre 1	Biología Celular y Molecular	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	1	semestre 1	Química	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	1	semestre 1	Matemáticas	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	1	semestre 1	Anatomía I	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	1	semestre 1	Tecnología e Innovación	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	1	semestre 2	Bioquímica Humana	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	1	semestre 2	Microbiología	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	1	semestre 2	Genética	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	1	semestre 2	Biofísica	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	1	semestre 2	Anatomía II	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	1	semestre 2	Inglés Básico	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	2	semestre 3	Bioestadística	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	2	semestre 3	Fisiología I	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	2	semestre 3	Psicología Médica	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	2	semestre 3	Embriología	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	2	semestre 3	Inmunología	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	2	semestre 4	Fisiología II	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	2	semestre 4	Relación Médico-Paciente	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	2	semestre 4	Histología	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	2	semestre 4	Integrador del Ciclo Inicial: Epistemología Médica	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	2	semestre 4	Salud Pública y Epidemiología	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	2	semestre 4	Desarrollo Sostenible	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	3	semestre 5	Fisiopatología I	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	3	semestre 5	Farmacología I	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	3	semestre 5	Semiología I	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	3	semestre 5	Anatomía Patológica I	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	3	semestre 5	Transición Epidemiológica y Ciclo Vital	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	3	semestre 5	Inglés Técnico	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	3	semestre 6	Fisiopatología II	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	3	semestre 6	Farmacología II	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	3	semestre 6	Semiología II	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	3	semestre 6	Anatomía Patológica II	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	3	semestre 6	Responsabilidad Social y Emprendimiento	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	4	semestre 7	Medicina Interna I	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	4	semestre 7	Pediatría I	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	4	semestre 7	Medicina Legal	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	4	semestre 7	Cirugía I	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	4	semestre 7	Historia de la Medicina	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	4	semestre 7	Gestión en Salud I	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	4	semestre 8	Medicina Interna II	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	4	semestre 8	Pediatría II	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	4	semestre 8	Psicología Social	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	4	semestre 8	Cirugía II	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	4	semestre 8	Salud Comunitaria	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	4	semestre 8	Gestión en Salud II	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	4	semestre 8	Preparación para la Vida Laboral	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	5	semestre 9	Salud Mental y Psiquiatría I	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	5	semestre 9	Ginecología y Obstetricia I	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	5	semestre 9	Subespecialidades I	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	5	semestre 9	Urgencia I	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	5	semestre 9	Antropología Médica	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	5	semestre 9	Bioética	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	5	semestre 10	Salud Mental y Psiquiatría II	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	5	semestre 10	Ginecología y Obstetricia II	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	5	semestre 10	Subespecialidades II	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	5	semestre 10	Urgencia II	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	5	semestre 10	Integrador del Ciclo Intermedio: Red de Salud	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	5	semestre 10	Metodología de la Investigación	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	6	semestre 11	Internado Ginecología y Obstetricia	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	6	semestre 11	Internado Cirugía	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	6	semestre 12	Internado Pediatría	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	7	semestre 13	Internado Atención Primaria de Salud	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	7	semestre 14	Internado de Medicina Interna	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	MEDICINA	grado	7	semestre 14	Integrado de Conocimientos Médicos	https://udalba.cl/content/uploads/2026/10/Malla_Medicina-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	1	semestre 1	Biología e Histología	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	1	semestre 1	Química General y Orgánica	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	1	semestre 1	Anatomía General	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	1	semestre 1	Alimentos	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	1	semestre 1	Introducción a la Nutrición	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	1	semestre 1	Tecnología e Innovación	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	1	semestre 2	Psicología General y del Desarrollo	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	1	semestre 2	Bioquímica	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	1	semestre 2	Primeros Auxilios	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	1	semestre 2	Producción Alimentaria	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	1	semestre 2	Microbiología, Virología y Parásitos	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	1	semestre 2	Inglés Básico	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	2	semestre 3	Fisiología General	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	2	semestre 3	Salud Pública y Epidemiología	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	2	semestre 3	Técnicas Básicas de los Alimentos	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	2	semestre 3	Alimentación del Ciclo Vital	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	2	semestre 3	Nutrición Básica	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	2	semestre 3	Bioquímica de los Alimentos	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	2	semestre 4	Bioestadística	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	2	semestre 4	Ética Aplicada a la Nutrición	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	2	semestre 4	Evaluación Nutricional Materno Infantil	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	2	semestre 4	Farmacología	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	2	semestre 4	Fisiopatología Aplicada a la Nutrición	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	2	semestre 4	Módulo Integrador Ciclo Inicial	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	3	semestre 5	Técnicas Dietéticas Avanzadas	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	3	semestre 5	Evaluación Nutricional Adulto y Adulto Mayor	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	3	semestre 5	Gestión en Salud	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	3	semestre 5	Calidad de los Alimentos	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	3	semestre 5	Metodología de la Investigación I	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	3	semestre 5	Desarrollo Sostenible	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	3	semestre 6	Alimentación Colectiva I	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	3	semestre 6	Nutrición Materno Infantil	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	3	semestre 6	Nutrición Adulto y Adulto Mayor	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	3	semestre 6	Educación y Promoción en Salud	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	3	semestre 6	Metodología de la Investigación II	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	3	semestre 6	Inglés Técnico	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	4	semestre 7	Alimentación Colectiva II	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	4	semestre 7	Dietoterapia Materno Infantil	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	4	semestre 7	Dietoterapia Adulto y Adulto Mayor	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	4	semestre 7	Nutrición Comunitaria I	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	4	semestre 7	Seminario de Tesis I	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	4	semestre 7	Responsabilidad Social y Emprendimiento	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	4	semestre 8	Dietoterapia en el Ciclo Vital	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	4	semestre 8	Nutrición Comunitaria II	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	4	semestre 8	Módulo Integrador Ciclo Intermedio	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	4	semestre 8	Seminario de Tesis II	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	4	semestre 8	Preparación para la Vida Laboral	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	5	semestre 9	Práctica Profesional I	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	5	semestre 9	Práctica Profesional II	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	5	semestre 10	Práctica Profesional III	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	NUTRICION Y DIETETICA	grado	5	semestre 10	Práctica Profesional IV	https://udalba.cl/content/uploads/2026/10/Malla_Nutricion-y-Dietetica-2026.pdf
+CHL	9	PSICOLOGIA	grado	1	semestre 1	Introducción a la Psicología	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	1	semestre 1	Neurofisiología	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	1	semestre 1	Ética y Deontología en la Psicología	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	1	semestre 1	Metodología de la Investigación I	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	1	semestre 1	Tecnología e Innovación	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	1	semestre 2	Ciclo Evolutivo Infanto Juvenil	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	1	semestre 2	Bases de la Personalidad	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	1	semestre 2	Neurociencia Cognitiva	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	1	semestre 2	Fundamentos Epistemológicos del Comportamiento Humano	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	1	semestre 2	Metodología de la Investigación II	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	1	semestre 2	Inglés Básico	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	2	semestre 3	Ciclo Evolutivo Adulto	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	2	semestre 3	Procesos Afectivos y Motivaciones	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	2	semestre 3	Procesos Cognitivos	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	2	semestre 3	Psicología Social	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	2	semestre 3	Semiología de la Patología Mental	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	2	semestre 3	Técnicas de Recolección y Análisis de Datos	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	2	semestre 4	Género, Identidad y Diversidad	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	2	semestre 4	Procesos de Aprendizaje	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	2	semestre 4	Psicología Comunitaria	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	2	semestre 4	Estructuras Clínicas y Trastornos de la Personalidad	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	2	semestre 4	Módulo Integrador Ciclo Inicial: Elaboración de Proyectos	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	3	semestre 5	Ciclo Vital Familiar	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	3	semestre 5	Psicología Educacional	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	3	semestre 5	Psicología Jurídica	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	3	semestre 5	Psicología del Trabajo y las Organizaciones	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	3	semestre 5	Introducción a la Clínica Infanto Juvenil	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	3	semestre 5	Enfoques en Terapia Psicológica I	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	3	semestre 5	Desarrollo Sostenible	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	3	semestre 6	Psicogerontología	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	3	semestre 6	Evaluación Psicoeducativa	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	3	semestre 6	Diseño y Gestión de Proyectos Psicosociales	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	3	semestre 6	Atracción, Reclutamiento y Selección de Personas	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	3	semestre 6	Introducción a la Clínica Adultos	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	3	semestre 6	Enfoques en Terapia Psicológica II	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	3	semestre 6	Inglés Técnico	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	4	semestre 7	Intervención Psicoeducativa	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	4	semestre 7	Desarrollo y Cambio Organizacional	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	4	semestre 7	Psicodiagnóstico en Psicología Adulto	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	4	semestre 7	Psicodiagnóstico en Psicología Infanto Juvenil	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	4	semestre 7	Tesis de Licenciatura en Psicología I	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	4	semestre 7	Responsabilidad Social y Emprendimiento	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	4	semestre 8	Gestión Estratégica de Personas	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	4	semestre 8	Intervención en Psicología Adulto	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	4	semestre 8	Intervención en Psicología Infanto Juvenil	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	4	semestre 8	Módulo Integrador Ciclo Intermedio: Tesis de Licenciatura en Psicología II	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	4	semestre 8	Preparación para la Vida Laboral	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	5	semestre 9	Práctica Profesional I	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	PSICOLOGIA	grado	5	semestre 10	Módulo Integrado Ciclo Final: Práctica Profesional II	https://udalba.cl/content/uploads/2026/10/Malla_Psicologia-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	1	semestre 1	Anatomía General	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	1	semestre 1	Biología e Histología	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	1	semestre 1	Biofísica	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	1	semestre 1	Ciencias de la Ocupación I	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	1	semestre 1	Tecnología e Innovación	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	1	semestre 2	Morfología de Sistemas	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	1	semestre 2	Biomecánica y Anatomía Funcional	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	1	semestre 2	Psicología General y del Desarrollo	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	1	semestre 2	Ciencias de la Ocupación II	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	1	semestre 2	Inglés Básico	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	2	semestre 3	Neurociencias Aplicadas	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	2	semestre 3	Fisiopatología General	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	2	semestre 3	Salud Pública y Epidemiología	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	2	semestre 3	Psicología del Trabajo y la Ocupación	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	2	semestre 3	Ocupación, Ética y Razonamiento Profesional	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	2	semestre 4	Neurología	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	2	semestre 4	Desarrollo Psico-sensoriomotor	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	2	semestre 4	Condiciones de Salud Mental y Ocupación Humana	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	2	semestre 4	Políticas Públicas y Legislación en Terapia Ocupacional	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	2	semestre 4	Modelos de Intervención en Terapia Ocupacional	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	2	semestre 4	Promoción de Salud en Terapia Ocupacional	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	3	semestre 5	Evaluación e Intervención en Infancia y Adolescencia	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	3	semestre 5	Inclusión Social y Educativa	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	3	semestre 5	Órtesis y Adaptaciones	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	3	semestre 5	Estrategias y Recursos en Terapia Ocupacional I	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	3	semestre 5	Metodología de la Investigación I	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	3	semestre 5	Desarrollo Sostenible	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	3	semestre 6	Evaluación e Intervención en Adultez	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	3	semestre 6	Inclusión Laboral	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	3	semestre 6	Terapia Ocupacional Basada en la Evidencia	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	3	semestre 6	Estrategias y Recursos en Terapia Ocupacional II	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	3	semestre 6	Metodología de la Investigación II	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	3	semestre 6	Inglés Técnico	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	4	semestre 7	Evaluación e Intervención en Personas Mayores	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	4	semestre 7	Terapia Ocupacional Comunitaria	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	4	semestre 7	Gestión de la Inclusión Laboral	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	4	semestre 7	Estrategias y Recursos en Terapia Ocupacional III	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	4	semestre 7	Practica Integrada Evaluación y Diseño Terapéutico	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	4	semestre 7	Seminario de Tesis I	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	4	semestre 7	Responsabilidad Social y Emprendimiento	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	4	semestre 8	Gestión y Servicios en Terapia Ocupacional	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	4	semestre 8	Práctica Integrada en Contextos Socio-Comunitarios	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	4	semestre 8	Seminario de Tesis II	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	4	semestre 8	Preparación para la Vida Laboral	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	5	semestre 9	Práctica Profesional I	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	5	semestre 9	Práctica Profesional II	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	5	semestre 10	Práctica Profesional III	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf
+CHL	9	TERAPIA OCUPACIONAL	grado	5	semestre 10	Práctica Profesional IV	https://udalba.cl/content/uploads/2026/10/Malla_Terapia-Ocupacional-2026.pdf

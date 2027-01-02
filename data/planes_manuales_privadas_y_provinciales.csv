@@ -1,0 +1,711 @@
+﻿universidad;carrera;posgrado_id;donde_buscar;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas
+IUPFA;Especialización en Investigación Científica del Lugar del Hecho;f081b25d-3e5d-4356-96df-62ac73911362;https://universidad-policial.edu.ar/p_esp_inv_cientifica_lugar_hecho.html;https://universidad-policial.edu.ar/pdf/PlanesEstudio/plan_posgradoInvCientificaLugarHecho.pdf;"1 | Criminalística General
+1 | Balística Forense Aplicada
+1 | Identidad Humana y Papiloscopía Aplicada
+1 | Medicina Legal
+1 | Tratamiento de Evidencias Documentales e Informáticas
+1 | Aplicación de la Biología a la Investigación Criminal
+1 | Estudio de Rastros Biológicos y Químicos
+1 | Toxicología Forense
+1 | Investigación de Siniestros
+1 | Contaminación Ambiental
+1 | Derecho Procesal Penal Aplicado
+1 | Antropología y Arqueología Forense
+2 | Accidentología Vial
+2 | Psicopatología Forense
+2 | Seminario de Actualización Profesional
+2 | Metodología de la Investigación de Campo
+2 | Coordinación y Análisis de la Investigación de Campo
+2 | Taller Integrador Final";IA (Claude);;
+IUPFA;Especialización en Investigación de la Delincuencia Organizada;4510c289-5a67-4e2e-a6c9-84ded2547805;https://universidad-policial.edu.ar/p_esp_Investigacion_Delincuencia_Organizada.html;https://universidad-policial.edu.ar/pdf/PlanesEstudio/Plan_posgradoInvestigacionDelincuenciaOrganizada.pdf;"Normativa Penal sobre Delincuencia Organizada
+Sistema Acusatorio y Técnicas Procesales
+Método y Técnicas Operativas en la Investigación de los Delitos Complejos
+Análisis y Reflexión sobre las Prácticas de IC I
+Análisis de la Información
+Estudio de la Criminalidad Organizada
+Criminalística Aplicada a la Delincuencia Organizada
+Perspectiva de Género y Crimen Organizado
+Análisis y Reflexión sobre las Prácticas de IC II
+Litigación Oral
+Taller Final Integrador
+Investigación Aplicada I
+Investigación Aplicada II
+Análisis y Reflexión sobre las Prácticas de IC III";IA (Claude);;
+IUPFA;Especialización en Seguridad del Ambiente y los Recursos Naturales;8969df1e-d453-4969-9be0-aae0fa15eefd;https://universidad-policial.edu.ar/p_esp_Seguridad_Ambiente_Recursos_Naturales.html;https://universidad-policial.edu.ar/pdf/PlanesEstudio/Plan_posgradoSeguridadAmbienteRecursosNaturales.pdf;"Ambiente y Desarrollo Humano
+Legislación Internacional Ambiental
+Estrategia para la Toma de Decisiones
+Legislación Nacional Ambiental
+Geopolítica de los Recursos Naturales
+Recursos Naturales I
+Seguridad en Ambiente y Recursos Naturales
+Investigación de Delitos Ambientales
+Políticas Públicas Ambientales
+Recursos Naturales II
+Taller Metodológico Integrador
+Taller de Elaboración del TFI";IA (Claude);;
+UMSA;Especialización en Derecho Procesal Penal;f6232967-c04a-4de9-8b04-f55e76e6bd6d;https://www.umsa.edu.ar/carrera/especializacion-en-derecho-procesal-penal/;https://www.umsa.edu.ar/wp-content/uploads/2024/12/Especializacion-en-DERECHO-PROCESAL-PENAL.pdf;"El Proceso Penal y su Evolución
+Garantías Constitucionales y Convencionales en el Proceso Penal
+Teoría General del Proceso Penal
+Estructura del Proceso Penal
+Procesos Penales Comparados
+Procedimientos Especiales en Materia Penal y contravencional en el Proceso Penal
+Gestión e Investigación en el Sistema de Justicia Criminal
+Interpretación de la Ley en el Proceso Penal
+Métodos Alternativos de Resolución de Conflictos
+Taller de Litigación Penal
+Cuestiones de Criminología y Política Criminal
+Metodología de la investigación Jurídica";IA (Claude);;
+UMSA;Maestría en abordaje de consumo de Sustancias Psicoactivas desde una perspectiva sociosanitaria;90cfa7ec-271c-494b-98be-2385a155048c;https://www.umsa.edu.ar/carrera/maestria-en-abordaje-de-consumo-de-sustancias-psicoactivas-desde-una-perspectiva-sociosanitaria/;https://www.umsa.edu.ar/wp-content/uploads/2024/07/MAESTRIA-EN-ABORDAJE-DE-CONSUMO-DE-SUSTANCIAS-PSICOACTIVAS-DESDE-UNA-PERSPECTIVA-SOCIOSANITARIA_compressed.pdf;"1 | Introducción a la Prevención de las Adicciones
+1 | Introducción al Tratamiento Integral de las Adicciones
+1 | Epidemiología
+1 | Desafíos y Perspectivas del Sector Salud en Adicciones
+1 | Diseño y Evaluación de Políticas Públicas
+1 | Políticas de Drogas, Salud Pública y Derechos Humanos
+1 | Perspectiva del Análisis y Abordajes de los Consumos de Drogas
+1 | Diseños, Evaluación y Gestión de Políticas de Salud Mental y Adicciones
+2 | Herramientas de Tamizaje e Ingreso al Tratamiento
+2 | Consumo Problemático de Sustancias desde Perspectivas de Género
+2 | Abordaje Territorial de los Consumos Problemáticos
+2 | Métodos Cualitativos y Cuantitativos en Investigación Aplicada
+2 | Diseños, Monitoreo y Evaluación de Programas Basados en la Evidencia
+2 | Comorbilidad en Consumos Problemáticos
+2 | Modelo de Reducción en Riesgos y Daños
+2 | Taller de Tesis";IA (Claude);;"la tabla del PDF es una imagen; imprime «Prespectivas»"
+UMSA;Maestría en Bioética;a8e0e4d3-481a-4bab-95bf-5433452f618d;https://www.umsa.edu.ar/carrera/maestria-en-bioetica/;https://www.umsa.edu.ar/wp-content/uploads/2024/07/MAESTRiA-EN-BIOETICA-2024_compressed.pdf;"1 | Nociones de ecología
+1 | Ética filosófica: las grandes vertientes de la filosofía moral
+1 | Autocomprensión del hombre en la reflexión filosófica
+1 | Historia del pensamiento bioético
+1 | Regulaciones bioéticas internacionales
+1 | Bases epistemológicas para el análisis bioético
+1 | Metodología de la investigación
+2 | Aspectos bioéticos de las cuestiones médicas
+2 | Cuestiones bioéticas de la responsabilidad jurídica
+2 | Análisis bioético de las relaciones laborales y sus proyecciones económico-sociales
+2 | Biotecnologías: la complejidad política del discurso
+2 | Problemática bioética en el acceso a los recursos genéticos y culturales
+2 | Aportes de la bioética a las políticas de la protección ambiental
+2 | Tecnologías emergentes";IA (Claude);;la tabla del PDF es una imagen
+UMSA;Maestría en Gobierno y Gestión de la Educación;611ed12e-33ac-406b-a4c1-8a47f68a3c9f;https://www.umsa.edu.ar/carrera/maestria-en-gobierno-y-gestion-de-la-educacion/;https://www.umsa.edu.ar/wp-content/uploads/2025/03/Folleto-Maestria-en-Gobierno-y-Gestion-de-la-Educacion.pdf;"Estado y Políticas Públicas
+Política y Teoría Curricular
+Tecnología Educativa en América Latina
+Problemática Educativa Contemporánea
+Metodología de la investigación I
+Metodología de la investigación II
+Taller de Tesis
+Taller de escritura académica
+Gobierno y Gestión de la educación
+Planeamiento e innovación educativa
+Recursos humanos en el sistema educativo
+Economía de la educación
+Emprendimientos educativos tecnológicos
+Evaluación de la calidad educativa";IA (Claude);;
+UGD;Doctorado en Desarrollo Sustentable e Integración;c77d469e-d010-4301-90df-5890a002f47c;https://ugd.edu.ar/es/desarrollo-sustentable;https://virtual.ugd.edu.ar/pdfs/planes/Doctorado en Desarrollo Sustentable e Integración.pdf;"1 | Introducción a la Interdisciplinariedad
+1 | Introducción a la Metodología y Formulación del Proyecto de Investigación
+1 | Epistemología
+1 | Naturaleza y Sociedad
+1 | Teoría del Desarrollo
+1 | El Paradigma del Desarrollo Sustentable
+2 | Integración, Desarrollo y Globalización
+2 | Visión Histórica del Desarrollo y de los Procesos de Integración en América Latina
+2 | Metodología de la Investigación y Producción Científica
+2 | Taller de Tesis";IA (Claude);;
+UB;Maestría en Desarrollo de Emprendimientos Inmobiliarios;916b0e2e-2b0b-4a5b-bb34-15dddc54ad48;https://www.ub.edu.ar/facultad-de-arquitectura-y-urbanismo/maestria-en-desarrollo-de-emprendimientos-inmobiliarios;https://ub.edu.ar/sites/default/files/arquitectura_emp_inmoibiliario_plan.pdf;"La Problemática del Producto Arquitectónico en el Desarrollo Inmobiliario I
+Análisis de Factibilidad de Emprendimientos Inmobiliarios I
+Principios Contables y Financieros
+Seminarios Temáticos I
+Aspectos Impositivos
+La Problemática del Producto Arquitectónico en el Desarrollo Inmobiliario II
+Análisis de Factibilidad de Emprendimientos Inmobiliarios II
+Principios Legales
+Seminarios Temáticos II
+Marketing Inmobiliario
+Taller de Metodología de la Investigación
+Management de la Construcción y el Desarrollo Inmobiliario
+Liderazgo y Conducción Humana
+Sustentabilidad y Responsabilidad Social en la Construcción
+Taller de Tesis
+Estrategia Empresarial";IA (Claude);;
+UB;Especialización en Derecho Penal;589ba2fe-2efc-4c2a-b1af-4a44a53e0ceb;https://www.ub.edu.ar/escuela-de-posgrado-en-derecho/especializacion-en-derecho-penal;https://ub.edu.ar/sites/default/files/derecho_penal_plan.pdf;"Teoría del Delito I
+Derecho Procesal Penal
+Derecho Penal Constitucional
+Psiquiatría Forense
+Persona Jurídica y Responsabilidad Penal
+Teoría del Delito II
+Tipos Penales de Criminalidad Clásica
+Delito imprudente y mala praxis médica
+Corrupción de funcionarios públicos
+Litigación penal
+Violencia de Género y derecho penal
+Escritura académica forense
+Abordaje de la escena del crimen
+Tipos penales de criminalidad compleja
+Ejecución de la pena privativa de la libertad
+Régimen penal juvenil";IA (Claude);;
+UB;Especialización en Derecho Administrativo;0d872436-2cd1-4eda-88a5-8577ed63412e;https://www.ub.edu.ar/escuela-de-posgrado-en-derecho/especializacion-en-derecho-administrativo;https://ub.edu.ar/sites/default/files/derecho_administrativo_plan.pdf;"Acto Administrativo
+Fundamentos y Principios del Derecho Administrativo
+Organismos de Control no Jurisdiccionales
+Organización Administrativa
+Procedimiento Administrativo
+Proceso Administrativo
+Derecho Público Provincial Municipal y Regional
+Contratos Administrativos
+Derecho Público Ciudad Autónoma de Buenos Aires
+Servicio Público y Poder de Policía
+Responsabilidad del Estado
+Finanzas Públicas
+Régimen Jurídico de Bienes Públicos
+Derecho Público de los Tratados Internacionales";IA (Claude);;
+IUCSB;Especialización en Medicina Legal;17a9b46f-1e67-426e-92ef-8eb35c7cfeb0;http://www.barcelo.edu.ar/carreras-especializacion-en-medicina-legal;https://cms.barcelo.edu.ar/sites/default/files/2026-12/BCL1679-Barcelo%20-%20Posgrado_MedicinaLegal.pdf;"1 | Derecho Penal
+1 | Derecho Civil
+1 | Medicina Legal del Trabajo y Derecho Laboral
+1 | Histopatología Forense
+1 | Lesionología
+1 | Tanatología
+1 | Criminalística
+1 | Antropología Forense
+1 | Odontología Médico Legal
+1 | Seminario de Integración Medicina Legal I
+2 | Toxicología Forense
+2 | Psiquiatría Forense
+2 | Metodología de la Investigación
+2 | Genética Forense
+2 | Sexología Médico Legal
+2 | Bioética
+2 | Medicina Legal
+2 | Traumatología Médico Legal
+2 | Criminología y Victimología
+2 | Responsabilidad Profesional y Deontología Médica
+2 | Psicología Médico Legal
+2 | Sistema Penitenciario y Rehabilitación
+2 | Seminario de Integración Medicina Legal II";IA (Claude);;
+IUCSB;Especialización en Nutrición;0200f58f-2c68-45ae-b38d-b9dbd8f3e81e;http://www.barcelo.edu.ar/carreras-especializacion-en-nutricion;https://cms.barcelo.edu.ar/sites/default/files/2026-12/BCL1679-Barcelo%20-%20Posgrado_Nutricion.pdf;"1 | Práctica Hospitalaria I
+1 | Alimentación Normal del Niño y del Adulto I
+1 | Bioquímica Nutricional I
+1 | Química y Tecnología de los Alimentos
+1 | Introducción a la Investigación Científica: Bioestadística
+1 | Fisiopatología y Clínica de la Nutrición I
+1 | Alimentación Normal del Niño y del Adulto II
+1 | Bioquímica Nutricional II
+1 | Técnica Dietética
+2 | Práctica Hospitalaria II
+2 | Fisiopatología y Clínica de la Nutrición II
+2 | Dietoterapia y Farmacoterapia Nutricional I
+2 | Nutrición y Salud Pública I
+2 | Geografía Económica Alimentaria
+2 | Antropología, Sociología y Psicología en Nutrición
+2 | Fisiopatología y Clínica de la Nutrición III
+2 | Dietoterapia y Farmacoterapia Nutricional II
+2 | Nutrición y Salud Pública II
+2 | Asistencia y Política Alimentaria
+2 | Metodología Educativa en Nutrición
+3 | Investigación Científica";IA (Claude);;
+UCALP;Especialización en Políticas Públicas;eac33802-4e43-43d9-9541-81a878c7bdaa;https://www.ucalp.edu.ar/carrera/especializacion-en-politicas-publicas/;https://www.ucalp.edu.ar/wp-content/uploads/2023/09/derecho-polPublicas-sep23.pdf;"1 | El Estado, la Globalización y la Formulación de Políticas Públicas
+1 | El Análisis de las Políticas Públicas
+1 | Los Nuevos Paradigmas Administrativos
+1 | Las Estrategias de Promoción del Desarrollo en el Siglo XXI
+1 | Políticas Públicas y Protesta Social
+1 | Políticas Públicas y Técnicas de Gestión: Políticas Educativas
+1 | Políticas Públicas y Técnicas de Gestión: Políticas de Seguridad
+1 | Políticas Públicas y Técnicas de Gestión: Políticas de Desarrollo Local
+1 | Políticas Públicas y Técnicas de Gestión: Políticas de Salud
+1 | Metodología de la Investigación para el Análisis de las Políticas Públicas
+1 | Los Regímenes Jurídicos del Empleo Público en la provincia de Buenos Aires y sus Municipios";IA (Claude);;
+UCALP;Maestría en Gestión de Proyectos Sociales;55b3b289-81a5-4759-ad51-45356e631f48;https://www.ucalp.edu.ar/carrera/maestria-en-gestion-de-proyectos-sociales/;https://www.ucalp.edu.ar/wp-content/uploads/2025/11/MAESTRIA-GPS-folleto.pdf;"El Estado, la globalización y la formulación de políticas públicas
+El análisis de las políticas públicas
+Los nuevos paradigmas administrativos
+Las estrategias de promoción del desarrollo en el siglo XXI
+Planificación y evaluación social de proyectos locales
+Desarrollo local y paridad
+Políticas de transparencia y acceso a la información pública
+Innovación y políticas participativas
+Salud Pública
+Formación por competencias en la Educación Superior
+Comunicación gubernamental
+Taller de escritura académica
+Taller de Seguimiento del Espacio “Desempeño Profesional Situado (DPS)”
+Salud ambiental
+Introducción a la Economía de la Salud
+Planificación y programación en salud
+Tecnología aplicada a la educación. Tendencias y desafíos
+Planificación estratégica de la educación superior. Políticas comparadas
+Nuevos desafíos en contextos educativos diversos
+Conducción y liderazgo
+Burocracia y territorio
+Dimensión institucional del Estado
+Taller de Trabajo Final";IA (Claude);;
+UCSF;Especialización en Gestión Integral del Hábitat;1a6352cf-376d-43a7-9f19-b0d199594d6e;https://www.ucsf.edu.ar/posgrados/especializacion-en-gestion-integral-del-habitat/;https://www.ucsf.edu.ar/wp-content/uploads/2026/11/Esp.-en-gestion-del-habitat.pdf;"Desarrollo, Sociedad y Hábitat
+Fundamentos y Visión Integral de la Problemática del Hábitat
+Problemática Habitacional, Derecho a la Ciudad y Políticas Habitacionales
+Procesos de Urbanización y Estructuración del Territorio
+Gestión Local del Hábitat
+Derecho Urbanístico en Argentina
+Marco Legal Vigente para Políticas Locales de Hábitat
+Hábitat y Financiamiento Urbano
+Sustentabilidad Ambiental y Derechos Difusos
+Estadísticas e Indicadores de la Situación Habitacional
+Herramientas y Métodos de Información
+Herramientas para Políticas Locales de Suelo
+Tecnologías Constructivas y Modalidades Productivas para Vivienda
+Cogestión y Producción Participativa del Hábitat
+Estrategias Económico Financieras para Proyectos de Hábitat
+Formulación de Proyectos de Hábitat
+Taller de Práctica Integradora";IA (Claude);;el folleto imprime «Sustentatibilidad»
+UCSF;Maestría en Proyecto Arquitectónico y Urbano;7d7a41c1-2edb-40d4-983a-05bc76f3ba30;https://www.ucsf.edu.ar/posgrados/maestria-en-proyecto-arquitectonico-y-urbano/;https://www.ucsf.edu.ar/wp-content/uploads/2026/11/Maestria-en-Proyecto-Arquitectonico.pdf;"Taller de procesos proyectuales
+El proyecto en contextos patrimoniales
+Arquitectura y paisaje
+Ética
+Taller de materialidad
+Proyecto forma y materia
+Estudios y evaluación del impacto ambiental
+Tecnologías digitales aplicadas al proyecto
+Taller de proyecto urbano
+Visión integral del hábitat
+Proyecto arquitectónico y urbano
+El proyecto en contextos de vulnerabilidad socio territorial
+Taller de proyecto final";IA (Claude);;
+UBP;Maestría en Agronegocios;f35b4956-e233-44dd-b080-034195a52d76;https://www.ubp.edu.ar/carreras/maestria-en-agronegocios;https://www.ubp.edu.ar/carreras/maestria-en-agronegocios;"Macroeconomía y agroindustria
+Bioeconomía
+Administración estratégica de agronegocios
+Sostenibilidad
+Empresa familiar y familia empresaria
+Innovación y Nuevos Modelos de Negocio
+Indicadores de Gestión
+Administración financiera
+Proyectos de inversión y plan de negocio
+Dirección estratégica
+Cadena de valor agroindustrial para la producción
+Comercialización de commodities y specialities
+Tecnología y Negocios
+Operaciones y cadena de valor agroalimentaria
+Comportamiento organizacional
+Metodología de la investigación y trabajo final";IA (Claude);;
+UBP;Maestría en Derecho Empresario;13c98c32-2eba-4db0-a1c5-40f67bd7496f;https://www.ubp.edu.ar/carreras/maestria-en-derecho-empresario;https://www.ubp.edu.ar/carreras/maestria-en-derecho-empresario;"La Empresa
+Derecho Privado Actual
+Métodos alternativos de resolución de conflictos
+Derecho Societario
+Derecho Concursal
+Derecho bancario y financiero
+Derecho de los Negocios Internacionales
+Derecho de la competencia, competencia desleal y del consumidor
+Metodología de la investigación y trabajo final
+Derecho Económico y Contabilidad
+Derecho Tributario
+Derecho Penal Económico
+Derecho Comercial Internacional
+Bienes inmateriales
+Derecho y tecnología
+Relaciones de trabajo
+Derecho ambiental";IA (Claude);;
+UBP;Maestría en Dirección y Gestión de Recursos Humanos;7f2e64f7-af4f-4767-9af0-bfccf228d30e;https://www.ubp.edu.ar/carreras/maestria-en-recursos-humanos;https://www.ubp.edu.ar/carreras/maestria-en-recursos-humanos;"Gestión del Conocimiento y Aprendizaje Organizacional
+Liderazgo y Negociación
+Sostenibilidad
+Gestión de las Comunicaciones
+Comportamiento Organizacional
+Gestión de Empleos
+Gestión de la Innovación y Emprendedorismo
+Administración Estratégica
+Gestión de la Diversidad, Equidad e Inclusión
+Compensaciones y Beneficios
+Gestión del Talento
+Gestión del Clima y Compromiso
+Gestión por Competencias
+Gestión del Desempeño
+Analíticas de Recursos Humanos
+Dirección Estratégica de RRHH
+Análisis Organizacional y Gestión del Cambio
+Metodología y Trabajo Final";IA (Claude);;
+UBP;Maestría en Gestión del Desarrollo Sostenible;59a7bdde-873c-4cdf-aad3-cdc7427d9b59;https://www.ubp.edu.ar/carreras/maestria-en-desarrollo-sostenible;https://www.ubp.edu.ar/carreras/maestria-en-desarrollo-sostenible;"Ética y sostenibilidad
+Economía ecológica
+Desarrollo Sostenible – perspectiva territorial
+Marco regulatorio
+Administración estratégica
+Metodología de la investigación y Taller de Trabajo Final
+Patrimonio natural, social y cultural
+Ciudades inteligentes
+Gestión sostenible de los recursos
+Gestión sostenible de las operaciones
+Impacto ambiental y social
+Evaluación de proyectos y financiamiento
+Estrategia integral de comunicación
+Investigación, desarrollo e innovación
+Mediación y resolución de conflictos";IA (Claude);;
+UEAN;Especialización en Finanzas;6ddbe19d-54a4-4f0e-b378-2c4d18b0db86;https://www.uean.edu.ar/posgrados/especializacion-finanzas/;https://www.uean.edu.ar/folletos/posgrados/Especializacion-Finanzas.pdf;"1 | Contabilidad Financiera
+1 | Economía Aplicada a Países Emergentes
+1 | Matemática Financiera Avanzada
+1 | Mercados de Capitales
+1 | Métodos Cuantitativos Avanzados
+1 | Aspectos Legales de los Mercados de Capitales
+1 | Administración Financiera en Contextos Dinámicos
+2 | Valuación de Empresas, Intangibles y Opciones Reales
+2 | Finanzas Corporativas
+2 | Formulación y Evaluación de Proyectos y Emprendimientos
+2 | Fusiones y Adquisiciones
+2 | Taller de Trabajo Final
+2 | Trabajo de Campo";IA (Claude);;
+UEAN;Especialización en Negocios Internacionales;c65d0c06-f532-455c-8882-b47f51c8b6c1;https://www.uean.edu.ar/posgrados/especializacion-negocios-internacionales/;https://www.uean.edu.ar/folletos/posgrados/Especializacion-Negocios-Internacionales.pdf;"Operatoria de Comercio Internacional
+Marketing Internacional
+Logística Internacional
+Estructura Económica Mundial
+Negociación Internacional
+Procesos de Integración Regional y Cooperación Económica Comparados
+Derecho de los Negocios Internacionales
+Management Global y Procesos de Internacionalización de la Empresa
+Formulación y Evaluación de Proyectos Internacionales
+Pensamiento Estratégico Aplicado
+Taller de Trabajo Final
+Trabajo de Campo";IA (Claude);;
+UEAN;Maestría en Marketing y Experiencia del Usuario;ea1f241b-187d-426a-8699-84c9fd1fe33d;https://www.uean.edu.ar/posgrados/maestria-marketing/;https://www.uean.edu.ar/folletos/posgrados/Maestria-MKT-Experiencia-Usuario.pdf;"1 | Economía Aplicada a la Toma de Decisiones
+1 | Principios de Marketing y Mercados Internacionales
+1 | Transformación Digital y Ciencia de Datos
+1 | Sistemas y Plataformas Tecnológicas
+1 | Innovación y Transformación en el Mundo de los Mercados
+1 | Avances en Mercadotecnia Digital y Automatización de Ventas
+1 | Dirección Comercial orientada a Customer Experience
+1 | Experiencia Elevada del Usuario: de la marca al UX en marketing
+2 | Gestión Avanzada de la Comunicación y la Relación con el Cliente
+2 | Liderazgo 4.0: Empoderamiento de Equipos Remotos y Colaborativos
+2 | Ética y Privacidad en las Ventas en el Mundo Digital
+2 | Experiencia del Cliente 360°: Gestión Integral de los Servicios y Experiencia del Cliente
+2 | Horizonte Global I: Navegando Tendencias Mundiales
+2 | Horizonte Global II: Estrategias en la organización global 5.0
+2 | Metodología de Investigación";IA (Claude);;
+UFLO;Maestría en Derecho Internacional Privado;9c27ca12-03df-4f11-9fd6-d2176d3a6cae;https://www.uflouniversidad.edu.ar/carrera/maestria-derecho-internacional-privado;https://www.uflouniversidad.edu.ar/carrera/maestria-derecho-internacional-privado;"Introducción al estudio del Derecho internacional privado
+La cuestión de la fuente en el derecho internacional privado
+El derecho de los tratados
+La problemática de la jurisdicción Internacional
+La problemática del derecho aplicable
+La cooperación internacional en materia procesal
+El derecho internacional privado de las personas
+El derecho internacional privado de la familia
+La protección de niños, niñas y adolescentes
+El derecho internacional privado de los contratos
+El derecho internacional privado de la responsabilidad no derivada de los contratos
+El derecho internacional privado de los negocios internacionales
+El derecho internacional privado de la propiedad
+El derecho internacional Administrativo y fiscal
+Derecho Internacional Privado Patrimonial de afectación y transferencia patrimonial
+La resolución alternativa de controversias internacionales
+Derecho Penal Internacional
+Taller de Trabajo Final";IA (Claude);;
+UNRaf;Especialización en Robótica e Inteligencia Artificial;70b0703b-6afc-4b9d-9e3a-99106e924edd;https://unraf.edu.ar/que-estudio/posgrados/noti3681;https://www.unraf.edu.ar/images/PRIA_Plan_de_Estudios__V3.pdf;"Programación Básica
+Metodología de Trabajo Científico
+Industria 4.0 e Internet de las Cosas
+Inteligencia Artificial I
+Inteligencia Artificial II
+Visión Computacional
+Robótica Educativa
+Proyecto de Robots I
+Proyecto de Robots II
+Impacto Social de la Automatización
+Investigación en Robótica y Inteligencia Artificial I
+Investigación en Robótica y Inteligencia Artificial II";IA (Claude);;
+UNRaf;Maestría en Educación y Tecnologías Digitales;72779f06-9fed-43bc-bf0c-7f08f5df64b1;https://unraf.edu.ar/que-estudio/posgrados/noti0003;https://unraf.edu.ar/que-estudio/posgrados/noti0003;"1 | Problemáticas y perspectivas del campo educativo
+1 | Las Políticas Educativas y Científico – Tecnológicas
+1 | Debates pedagógico - didácticos contemporáneos
+1 | Educación y tecnologías: perspectivas históricas y epistemológicas
+1 | Sociedades, Tecnologías y Conocimientos
+1 | Taller de Trabajo Final I
+2 | Diseño de proyectos educativos – tecnológicos
+2 | Taller de Trabajo Final II
+2 | Educación a Distancia: genealogía de un campo
+2 | Taller de Trabajo Final III";IA (Claude);;
+UNRaf;Maestría en Energías Renovables;3c1fa032-0e23-41cc-97e0-e34c73e7cc35;https://unraf.edu.ar/que-estudio/posgrados/noti3426;https://unraf.edu.ar/que-estudio/posgrados/noti3426;"Evaluación de proyectos energéticos
+Mercado eléctrico mayorista y mercado de carbono
+Meteorología aplicada
+Energía renovable para el desarrollo sustentable
+Máquinas eléctricas y redes de transmisión
+Física aplicada y energía solar
+Termodinámica técnica y energía de la biomasa
+Energía eólica y probabilidad aplicada
+Empresa, sociedad y legislación
+Tecnología del hidrógeno
+Procesos fisicoquímicos aplicados
+Impacto Ambiental
+Recurso eólico
+Diseño de parques eólicos
+Aerodinámica y aeroelasticidad
+Sistemas de control de aerogeneradores
+Sistemas híbridos
+Integración en redes
+Práctica eólica
+Radiación Solar
+Arquitectura solar bioclimática
+Energía solar térmica
+Energía solar fotovoltaica
+Silicio y tecnología de fabricación de celdas solares
+Diseño de sistemas solares integrados
+Práctica solar
+Cultivos energéticos
+Planificación, gestión y regulación de las fuentes de biomasa
+Biodiesel
+Bioetanol y procesos lignocelulósicos
+Biogás y residuos sólidos urbanos
+Biomasa sólida
+Gasificación de biomasa
+Práctica sobre biomasa
+Seminario de tesis";IA (Claude);;ciclo común y las tres menciones: eólica, solar y biomasa
+UCP;Doctorado en Sistemas Alimentarios Sostenibles;a8be69d5-e71b-4eca-ba49-c36480cffd8f;https://ucp.edu.ar/posgrados/public/detalle/163;https://ucp.edu.ar/posgrados/public/detalle/163;"Enfoque Interdisciplinar de los Sistemas Alimentarios Sostenibles
+Problematización de la Realidad Nutricional
+Transición Epidemiológica Nutricional
+Desarrollo y Formulación de Alimentos
+Desarrollo de Cadenas Alimentarias Sustentables
+Higiene, Seguridad e Inocuidad en la Industria Alimentaria
+Enfoque Biopsicosocial
+Psicología Social Comunitaria
+Trastornos Alimentarios, de la Ingestión de Alimentos y Obesidad
+Psiconeuroinmunoendocrinología Alimentaria
+Soberanía y Seguridad Alimentaria
+Sostenibilidad y Ética. Políticas Públicas Alimentarias
+Diseño de Tesis I
+Diseño de Tesis II";IA (Claude);;
+UCP;Especialización en Intervenciones Psicoeducativas;abbb4bb2-9d2a-48f2-9587-5f1dce908a43;https://ucp.edu.ar/posgrados/public/detalle/104;https://ucp.edu.ar/posgrados/public/detalle/104;"Construcciones desde la psicología y la psicopedagogía en educación. La dimensión institucional de la intervención
+Infancias y adolescencias. Teorías, prácticas y políticas contemporáneas
+Subjetividad y aprendizaje
+Subjetividad e Instituciones
+Abordaje terapéutico de los problemas de aprendizaje
+Instituciones educativas e intervenciones educativas en contexto
+Enseñanza y evaluación en la escuela
+El abordaje institucional de la convivencia escolar
+Neurociencia Cognitiva y Aprendizaje
+Inclusión educativa y discapacidad: concepciones e intervenciones institucionales
+Práctica Profesional
+Taller de Producción del Trabajo Final Integrador";IA (Claude);;
+UCP;Especialización en Nutrición Clínica;2ae91cee-ca08-4725-a02f-3a7458e9be8e;https://ucp.edu.ar/posgrados/public/detalle/116;https://ucp.edu.ar/posgrados/public/detalle/116;"Investigación en Nutrición
+Visión Biopsicosocial de la Alimentación y su Relación con la Salud - Enfermedad
+Abordaje del Síndrome metabólico, Hipertensión Arterial y Dislipemias
+Tratamiento Integral de la Obesidad
+Abordaje Avanzado en Diabetes Mellitus
+Nutrición y Patología Renal
+Nutrición y Dietoterapia en el Paciente Oncológico
+Cuidado Nutricional en Patologías Gastrointestinales
+Nutrición en el Perioperatorio de Cirugías Digestivas
+Soporte Nutricional
+Taller de Evaluación Nutricional
+Taller de Trabajo Final Integrador
+Prácticas Profesionales";IA (Claude);;
+UPC;Maestría en Educación Física Escolar;82899884-5c7a-4ddd-9461-ebbc3220cd3b;https://www.upc.edu.ar/carreras/maestria-en-educacion-fisica-escolar/;https://www.upc.edu.ar/wp-content/uploads/2023/09/Res.-Rectoral-N°-19-22-Creacion-Carrera-de-Maestria-en-educacion-fisica-escolar.pdf;"Historia Social de la Educación Física Escolar
+Derechos Humanos y Educación
+Escritura Académica en el Posgrado
+Transformaciones Pedagógicas y Políticas Socioeducativas
+Problemáticas Epistemológicas de la Educación Física Escolar
+Perspectiva Etnográfica en Educación Física
+Educación Física Crítica I. Aproximaciones Teóricas
+Análisis Institucional de las Escuelas
+Subjetivación en Niños, Niñas, Adolescentes y Jóvenes en las Actuales Condiciones de Época
+Metodología de la Investigación Socioeducativa
+Educación Física Crítica II. Currículum y Planeamiento
+Perspectiva Interseccional y Educación Sexual Integral
+Educación Física Crítica III. Decisiones Didácticas
+Perspectivas Críticas de la Evaluación Didáctica en Educación Física Escolar
+Medios Digitales en la Enseñanza de la Educación Física
+Taller I. Diseño del Proyecto de Trabajo Final de Maestría
+Taller II. Trabajo Final de Maestría";IA (Claude);;
+UPC;Maestría en Recreación y Juego con Perspectiva Latinoamericana;2acfa01c-3382-454e-b1d9-202ad0305102;https://www.upc.edu.ar/carreras/maestria-en-recreacion-y-juego-con-perspectiva-latinoamericana/;https://www.upc.edu.ar/wp-content/uploads/2023/11/0212022-RR-Maestria-en-Recreacion-y-Juego-con-Perspectiva-Latinoamericana.pdf;"Paradigmas y Debates Actuales en el Campo de la Recreación
+El Juego desde una Perspectiva Crítica: Fundamentos, Discusiones y Propuestas
+Comunicación del Conocimiento a través de Textos Escritos y Visuales
+Recreación y Juego desde una Perspectiva de Derechos
+Taller de Trabajo Final I
+Procesos Grupales en Contextos Recreativos y Lúdicos
+Registro y Sistematización de Experiencias
+Procesos y Metodologías Participativas en Programas y Proyectos
+Prácticas Culturales, Artísticas y Corporales en el Marco de la Recreación y el Juego
+Recreación Comunitaria: Fundamentos, Experiencias y Propuestas
+Género, Juego y Recreación
+Investigación Social
+Abordajes Participativos en la Construcción de Conocimiento
+Recreación y Juego, desde una Perspectiva Intercultural y Decolonial
+Taller de Trabajo Final II
+Políticas Públicas, Planes y Programas
+Pedagogías Críticas en Recreación y Juego
+Recreación y Resistencias en América Latina
+Taller de Acompañamiento
+Infancias y Juegos
+Recreación y Juego en Personas Adultas Mayores
+Expresión Corporal Danza
+Lúdica, Lenguajes y Pantallas. Entrecruzamientos en Clave Contemporánea
+Recreación y Juego en y con Sujetos con Discapacidad
+Recreación como Intervención Educativa
+Análisis e Interpretación de Datos Cualitativos: Aportes de la Teoría Fundamentada y del Análisis del Discurso";IA (Claude);;19 obligatorias y 7 electivas
+UAP;Maestría en Teología;c973e2db-6026-4adc-8916-048162399163;https://uap.edu.ar/posgrado/maestria-en-teologia/;https://uap.edu.ar/wp-content/uploads/2026/05/UAP-Maestria-en-Teologia-Folleto-informativo_WEB.pdf;"Metodología del trabajo de investigación
+Hermenéutica bíblica
+Profundización en Doctrina de la Escritura
+Organización de servicios solidarios y comunitarios
+Morfosintaxis intermedia de griego neotestamentario
+Jesús en la actualidad teológica
+Seminario-taller en manifestaciones religiosas contemporáneas
+Taller de Investigación I
+Pensamiento bíblico judeocristiano
+Seminario-taller en exégesis del NT
+Profundización en Antropología
+Sintaxis intermedia del hebreo bíblico
+Administración y planificación pastoral
+Taller de recursos informáticos aplicados a los estudios bíblicos
+Historia del desarrollo doctrinal adventista
+Taller de Investigación II
+Hebreos
+Seminario-Taller en Teología del AT
+Orientación pastoral
+Seminario-taller en exégesis del AT
+Problemática contemporánea de la teología adventista
+Didáctica de la educación religiosa
+Taller de Investigación III
+Seminario-Taller en Teología del NT
+Seminario-taller en predicación bíblica
+Historia de Israel
+Profundización en Soteriología
+Teólogos latinoamericanos contemporáneos
+Taller de Tesis";IA (Claude);;cursado de la cohorte 2027, con los dos énfasis
+ITBA;Maestría en Inteligencia Artificial;b4a475ba-ca90-477c-a926-558ed4e91ff6;https://www.itba.edu.ar/posgrado/maestria-en-inteligencia-artificial/;https://www.itba.edu.ar/wp-content/uploads/2026/11/folleto-MIA-11-2026.pdf;"Fundamentos del Machine Learning
+Fundamentos del Deep Learning
+Estadística y matemática para I.A.
+Visión por computadora
+Procesamiento del lenguaje natural
+Ética y gobernanza en IA
+Aprendizaje por refuerzos
+Despliegue y operación de sistemas de Inteligencia Artificial 1
+Despliegue y operación de sistemas de Inteligencia Artificial 2
+Estado del arte y perspectivas en IA
+Taller de proyecto 1
+Taller de proyecto 2
+Taller de proyecto 3
+Taller de Proyecto Final";IA (Claude);;
+ESEADE;Maestría en Gestión de Arte y Curaduría;2ba3529e-4688-4992-becc-25e0d6f93477;https://go.eseade.edu.ar/mgac;https://go.eseade.edu.ar/mgac;"Arte Latinoamericano
+Estética
+Los circuitos del Arte desde el siglo XIX al XXI
+Arte en el contexto global I
+Seminario I: Montaje de exhibiciones
+Arte en el contexto global II
+La Crítica del Arte
+Gestión de la Cultura
+Seminario II: Formulación de Proyectos Culturales
+La Curaduría en la historia del arte
+Mercado de Arte y Coleccionismo
+Herramientas de la práctica curatorial
+Curaduría Contemporánea. Temas y Planteos
+Seminario III: Artes Combinadas";IA (Claude);;
+Maimónides;Especialización en Implantología;3e8519d0-f070-4f9f-a8ad-5e96427bf5a0;https://www.maimonides.edu/implantologia/;https://www.maimonides.edu/implantologia/;"1 | Fisioanatomía General de Cabeza y Cuello
+1 | Fundamentos de la Técnica y Clínica Quirúrgica
+1 | Preoperatorio
+1 | Postoperatorio
+1 | Biología de los Tejidos
+1 | Biomateriales
+1 | Anestesia Local y General
+1 | Estudios y Diagnóstico por Imágenes
+1 | Estomatología Clínica
+1 | Diagnóstico y Planificación Protética I
+1 | Oclusión I
+1 | Aspectos Legales de la Especialidad
+1 | Estadística, Planificación y Bibliotecología
+1 | Informática
+1 | Idioma
+1 | Taller de Apoyo al Trabajo Final Integrador I
+2 | Diagnóstico y Planificación Protética II
+2 | Oclusión II
+2 | Cirugía Implantológica
+2 | Cirugía Preimplantológica
+2 | Técnicas de Impresiones para Implantología. Materiales
+2 | Injertos y Sustitutos Óseos. Biomateriales
+2 | Complicaciones
+2 | Prótesis Restauratriz Buco Máxilo Facial
+2 | Taller de Apoyo al Trabajo Final Integrador II
+3 | Rehabilitación Oral
+3 | Taller de Apoyo al Trabajo Final Integrador III";IA (Claude);;
+Maimónides;Especialización en Ortodoncia;1c01b6a1-b504-4045-b8cd-94ecb6eda042;https://www.maimonides.edu/ortodoncia/;https://www.maimonides.edu/ortodoncia/;"1 | Anatomía
+1 | Métodos de Diagnóstico I
+1 | Métodos de Diagnóstico II
+1 | Biomecánica I
+1 | Ortodoncia Interceptiva I
+1 | Bioseguridad
+1 | Histología y Biología del Hueso y del Diente
+1 | Materiales Dentales y Laboratorio
+1 | Taller de Fotografía
+1 | Práctica Preclínica
+1 | Prácticas Primer Año
+1 | Biomecánica II
+1 | Ortodoncia Correctiva I
+1 | Ortodoncia en Pacientes Adultos I
+2 | Prácticas Segundo Año
+2 | Ortodoncia Interceptiva II
+2 | Ortodoncia Correctiva II
+2 | Ortodoncia en Pacientes Adultos II
+2 | Estomatología
+2 | Bibliotecología
+2 | Periodoncia II
+2 | Metodología de la Investigación
+2 | Cirugía
+2 | Taller de Elaboración de Trabajo Final I
+3 | Prácticas Tercer Año
+3 | Ortodoncia Interceptiva III
+3 | Ortodoncia Correctiva III
+3 | Ortodoncia en Pacientes Adultos III
+3 | Oclusión ATM
+3 | Psicología
+3 | Marketing
+3 | Aspectos Ético Legales
+3 | Taller de Discusión de Trabajo Científico
+3 | Taller de Elaboración de Trabajo Final II";IA (Claude);;
+IB;Diplomatura de posgrado en Física Médica Clínica en Medicina Nuclear;c71e157e-7270-48d8-ac32-13feb9ae9f07;https://www.ib.edu.ar/academicas/especializaciones-y-diplomaturas/diplomatura-fisica-medica-clinica-mnr/;https://www.ib.edu.ar/academicas/especializaciones-y-diplomaturas/diplomatura-fisica-medica-clinica-mnr/;"Conocimiento clínico
+Protección radiológica en el ámbito clínico
+Informática y redes clínicas
+Bioética profesional
+Modalidades de diagnóstico por imágenes y equipos híbridos
+Controles de calidad del equipamiento e instrumental de medicina nuclear y radiodiagnóstico
+Mediciones de radiactividad y dosimetría interna
+Aplicaciones clínicas de la medicina nuclear y radiodiagnóstico
+Adquisición de equipamiento, pruebas de aceptación y puesta en servicio
+Terapia con radionucleidos utilizando fuentes no selladas
+Sistemas de Gestión de Calidad
+Entrenamiento Clínico Supervisado I";IA (Claude);;
+IB;Diplomatura de posgrado en Física Médica Clínica en Radioterapia;d248473e-e11f-46eb-be46-9eb30d8255d7;https://www.ib.edu.ar/academicas/especializaciones-y-diplomaturas/diplomatura-fisica-medica-clinica-en-radioterapia/;https://www.ib.edu.ar/academicas/especializaciones-y-diplomaturas/diplomatura-fisica-medica-clinica-en-radioterapia/;"Conocimiento clínico
+Protección radiológica en el ámbito clínico
+Sistemas de gestión de calidad
+Informática y redes clínicas
+Bioética profesional
+Control de calidad y dosimetría en radioterapia
+Simulación de tratamientos
+Planificación de técnicas básicas de teleterapia
+Planificación de técnicas avanzadas de teleterapia
+Planificación de tratamientos de braquiterapia
+Adquisición de equipos de radioterapia, pruebas de aceptación y puesta en servicio
+Entrenamiento Clínico Supervisado I";IA (Claude);;
+IUPFA;Especialización en Medicina Legal;9855f5a5-07cd-47bb-a62f-77cc02bea91a;https://universidad-policial.edu.ar/p_esp_medicina_legal.html;https://universidad-policial.edu.ar/pdf/PlanesEstudio/posgrado-Esp-Medicina-Legal.pdf;"1 | Medicina Legal I
+1 | Introducción al Derecho
+1 | Antropología Cultural
+1 | Tanatología I
+1 | Psicopatología y Semiología
+1 | Deontología I
+1 | Laboratorio Médico Legal I
+1 | Medicina Legal II
+1 | Antropología y Arqueología Médico Legal
+1 | Derecho Civil General
+1 | Derecho Penal General
+1 | Tanatología II
+1 | Laboratorio Médico Legal II
+1 | Psiquiatría Clínica
+2 | Deontología II
+2 | Derecho Civil Especial
+2 | Derecho Penal Especial
+2 | Metodología de la Investigación I
+2 | Toxicología Forense General
+2 | Medicina Legal del Trabajo
+2 | Criminalística
+2 | Taller Integrador I
+2 | Psiquiatría Forense
+2 | Toxicología Forense Especial
+2 | Criminología
+2 | Deontología Pericial
+2 | Penología
+2 | Metodología de la Investigación II
+2 | Taller Integrador II";IA (Claude);;
+UNAHUR;Maestría en Política Educativa;28eb7451-3506-44c9-81b4-608d99592b7d;https://unahur.edu.ar/maestria-en-politica-educativa-inscripcion-a-la-segunda-cohorte/;https://unahur.edu.ar/wp-content/uploads/2019/12/contenidos_pdf_RCS-Nro.-095-12-12-2018-Mod.-Maestr.-en-Politica-Educativa1-2.pdf;"Teorías de la sociedad, política, estado y educación
+Bases normativas de la política educativa argentina
+Contexto histórico de la política educativa argentina
+Política educativa argentina: Economía y financiamiento
+Diseño de políticas educativas
+Análisis y evaluación de políticas públicas en educación
+Seminario educación y trabajo
+Políticas educativas: Una mirada internacional
+Política y gestión del curriculum
+Pensamiento Pedagógico Latinoamericano
+Metodología de la Investigación
+Taller de Tesis";IA (Claude);;Res. CS 95/2018, escaneada

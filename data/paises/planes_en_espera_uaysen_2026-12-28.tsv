@@ -1,0 +1,496 @@
+pais	codigo_institucion	programa	nivel	anio	periodo	nombre_materia	fuente_url
+CHL	896	AGRONOMIA	grado	1	semestre 1	Botánica	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	1	semestre 1	Geografía y Geomorfología	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	1	semestre 1	Álgebra y Trigonometría	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	1	semestre 1	Climatología	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	1	semestre 1	Taller Silvoagropecuario I	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	1	semestre 1	Herramientas Informáticas I	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	1	semestre 2	Taxonomía Vegetal	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	1	semestre 2	Química	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	1	semestre 2	Cálculo I	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	1	semestre 2	Herramientas Informáticas II	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	1	semestre 2	Inglés I	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	2	semestre 3	Bioquímica	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	2	semestre 3	Edafología y Morfología de Suelos	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	2	semestre 3	Física	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	2	semestre 3	Cálculo II	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	2	semestre 3	Taller Silvoagropecuario II	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	2	semestre 3	Inglés II	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	2	semestre 4	Fisiología Vegetal	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	2	semestre 4	Ecología de Ecosistemas	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	2	semestre 4	Zoología	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	2	semestre 4	Estadística	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	2	semestre 4	Taller Agroecología	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	2	semestre 4	Inglés III	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	3	semestre 5	Economía	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	3	semestre 5	Agroecología I	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	3	semestre 5	Fitopatología y Microbiología	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	3	semestre 5	Fertilidad y Nutrición Vegetal	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	3	semestre 5	Entomología	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	3	semestre 5	Inglés IV	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	3	semestre 6	Desarrollo y Extensión Rural	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	3	semestre 6	Ecología y Manejo de Praderas	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	3	semestre 6	Comercialización y Adm. de Empresas Silvoagropecuarias	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	3	semestre 6	Hidrología, Riego y Topografía	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	3	semestre 6	Manejo Sanitario Integrado	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	3	semestre 6	Genética	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	4	semestre 7	Fisiología y Alimentación Animal	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	4	semestre 7	Manejo Sustentable de Cereales y Cultivos	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	4	semestre 7	Recepción Remota y SIG	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	4	semestre 7	Tecnología de Ambientes Controlados y Uso de Energías Renovables	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	4	semestre 7	Economía y Naturaleza	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	4	semestre 7	Práctica Integrada	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	4	semestre 8	Formulación y Evaluación de Proyectos	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	4	semestre 8	Producción Animal Sustentable y Bienestar Animal I	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	4	semestre 8	Horticultura y Flores	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	4	semestre 8	Ordenación Territorial y Predial	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	4	semestre 8	Fruticultura Sustentable	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	5	semestre 9	Taller de Título I	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	5	semestre 9	Producción Animal Sustentable y Bienestar Animal II	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	5	semestre 9	Ética Profesional	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	5	semestre 9	Práctica Profesional I	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	5	semestre 10	Taller de Título II	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	5	semestre 10	Cambio Climático y su impacto en la Agricultura	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	5	semestre 10	Agroecología II	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	AGRONOMIA	grado	5	semestre 10	Estudios de Casos Agropecuarios	https://drive.google.com/uc?export=download&id=1K1NQTdijvhLwLvVnPSlwdN-jIkHlEbsF
+CHL	896	DERECHO	grado	1	semestre 1	Introducción al Derecho	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	1	semestre 1	Historia del Derecho	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	1	semestre 1	Fundamentos Filosóficos del Derecho	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	1	semestre 1	Instituciones Políticas	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	1	semestre 1	Herramientas Informáticas	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	1	semestre 2	Derecho Civil: Personas y Acto Jurídico	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	1	semestre 2	Derecho Constitucional	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	1	semestre 2	Metodología y Razonamiento Jurídico	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	1	semestre 2	Pensamiento Económico	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	1	semestre 2	Inglés I	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	2	semestre 3	Derecho Civil: Derechos Reales	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	2	semestre 3	Derecho Procesal Orgánico	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	2	semestre 3	Derechos Fundamentales	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	2	semestre 3	Inglés II	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	2	semestre 4	Derecho Civil: Derecho de las Obligaciones	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	2	semestre 4	Derecho Procesal: Disposiciones Comunes y Juicio Ordinario	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	2	semestre 4	Derecho Procesal Constitucional	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	2	semestre 4	Derecho Administrativo I	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	2	semestre 4	Inglés III	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	3	semestre 5	Derecho Civil: Derecho de Contratos	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	3	semestre 5	Derecho Procesal: Procedimiento Ejecutivo y Especiales	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	3	semestre 5	Derecho Penal: Parte General	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	3	semestre 5	Derecho Administrativo II	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	3	semestre 5	Derecho Económico	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	3	semestre 5	Inglés IV	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	3	semestre 6	Derecho de Daños	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	3	semestre 6	Derecho Procesal: Acciones y Recursos	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	3	semestre 6	Derecho Penal: Parte Especial I	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	3	semestre 6	Derecho Individual del Trabajo	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	3	semestre 6	Derecho Ambiental	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	3	semestre 6	Acto de Comercio y Contratación Mercantil	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	4	semestre 7	Derecho Civil: Derecho de Familia y Sucesorio	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	4	semestre 7	Derecho Procesal Penal	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	4	semestre 7	Derecho Penal: Parte Especial II	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	4	semestre 7	Derecho Colectivo del Trabajo y Seguridad Social	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	4	semestre 7	Derecho Tributario: Parte General	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	4	semestre 7	Organización Jurídica de los Negocios	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	4	semestre 8	Solución Alternativa de Conflictos	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	4	semestre 8	Internacional Público: Temas Actuales	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	4	semestre 8	Régimen Jurídico de Zonas Extremas	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	4	semestre 8	Derecho Tributario: Parte Especial	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	4	semestre 8	Derecho de los Recursos Naturales	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	5	semestre 9	Clínica Jurídica y Taller de Litigación y Redacción Jurídica I	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	5	semestre 9	Actividad de Licenciatura Seminario Integrativo de Derecho Privado	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	5	semestre 10	Clínica Jurídica y Taller de Litigación y Redacción Jurídica II	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	DERECHO	grado	5	semestre 10	Actividad de Licenciatura Seminario Integrativo de Derecho Público	https://drive.google.com/uc?export=download&id=15ry_f9F4DM0HkIaLN8lD7rjoHV1gaRFl
+CHL	896	ENFERMERIA	grado	1	semestre 1	Fundamentos Disciplinarios de la Enfermería	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	1	semestre 1	Biología Celular y Genética	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	1	semestre 1	Anatomía	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	1	semestre 1	Fundamentos Socioculturales de la Salud	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	1	semestre 1	Herramientas Informáticas	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	1	semestre 2	Cuidados de la Enfermería en el Ciclo Vital I	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	1	semestre 2	Química y Bioquímica	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	1	semestre 2	Fisiología General y de Sistemas	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	1	semestre 2	Histología	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	2	semestre 3	Cuidados de la Enfermería en el Ciclo Vital II	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	2	semestre 3	Inmunología y Agentes Vivos	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	2	semestre 3	Fisiopatología	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	2	semestre 3	Psicología General y del Desarrollo	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	2	semestre 3	Inglés I	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	2	semestre 4	Gestión del Cuidado de la Persona Adulta	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	2	semestre 4	Educación para la Salud e Interculturalidad	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	2	semestre 4	Farmacología	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	2	semestre 4	Salud Pública y Epidemiología I	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	2	semestre 4	Inglés II	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	3	semestre 5	Enfermería en Salud Mental y Psiquiatría	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	3	semestre 5	Gestión y Liderazgo en Salud	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	3	semestre 5	Salud Pública y Epidemiología II	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	3	semestre 5	Enfermería en Trabajo Comunitario y Ruralidad	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	3	semestre 5	Inglés III	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	3	semestre 6	Gestión del Cuidado en Recién Nacido, Infancia y Adolescencia I	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	3	semestre 6	Gestión del Cuidado de Personas Mayores I	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	3	semestre 6	Liderazgo en la Gestión del Cuidado I	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	3	semestre 6	Investigación en Salud I	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	3	semestre 6	Inglés IV	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	4	semestre 7	Gestión del Cuidado en Recién Nacido, Infancia y Adolescencia II	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	4	semestre 7	Gestión del Cuidado de Personas Mayores II	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	4	semestre 7	Liderazgo en la Gestión del Cuidado II	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	4	semestre 7	Investigación en Salud II	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	4	semestre 7	Módulo Integrado de Ética, Bioética y Género del Cuidado	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	4	semestre 8	Enfermería en Urgencias, Emergencias y Desastres	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	4	semestre 8	Formulación y Evaluación de Proyectos de Salud	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	4	semestre 8	Enfermería en el Paciente en Unidad de Agudo	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	4	semestre 8	Seminario de Investigación	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	5	semestre 9	Internado Profesional I	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	ENFERMERIA	grado	5	semestre 10	Internado Profesional II	https://drive.google.com/uc?export=download&id=1QIoR6cdtAG-TeMESqgsdB6AORon2NT9F
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	1	semestre 1	Álgebra y Trigonometría	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	1	semestre 1	Introducción al Cálculo	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	1	semestre 1	Química	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	1	semestre 1	Taller de Ingeniería I	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	1	semestre 1	Herramientas Informáticas	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	1	semestre 2	Álgebra Lineal	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	1	semestre 2	Cálculo I	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	1	semestre 2	Física I	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	1	semestre 2	Taller de Ingeniería II	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	1	semestre 2	Programación I	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	2	semestre 3	Cálculo II	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	2	semestre 3	Física II	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	2	semestre 3	Taller de Ingeniería III Energías Renovables	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	2	semestre 3	Programación II	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	2	semestre 3	Inglés I	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	2	semestre 4	Cálculo III	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	2	semestre 4	Física III	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	2	semestre 4	Probabilidad y Estadística Aplicada	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	2	semestre 4	Regulación y Mercado Energético	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	2	semestre 4	Inglés II	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	3	semestre 5	Fundamentos de Ingeniería Eléctrica	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	3	semestre 5	Termodinámica	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	3	semestre 5	Tecnologías de Generación Convencionales	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	3	semestre 5	Optimización	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	3	semestre 5	Inglés III	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	3	semestre 6	Sistemas Eléctricos de Potencia	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	3	semestre 6	Mecánica de Fluidos y Transferencia de Calor	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	3	semestre 6	Tecnologías de Generación No Convencionales I	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	3	semestre 6	Cambio Climático y Mecanismos de Mitigación	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	3	semestre 6	Normativa y Seguridad Eléctrica	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	3	semestre 6	Inglés IV	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	4	semestre 7	Planificación y Gestión Energética	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	4	semestre 7	Taller de Modelamiento de Recursos Energéticos	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	4	semestre 7	Tecnologías de Generación No Convencionales II	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	4	semestre 7	Sistemas de Control y Automatización	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	4	semestre 7	Taller de Generación Eléctrica e Instalación en Baja Tensión	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	4	semestre 8	Eficiencia Energética y Construcción Sustentable	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	4	semestre 8	Sistemas de Almacenamiento	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	4	semestre 8	Diseño y Evaluación de Proyectos Energéticos Sustentables	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	4	semestre 8	Operación y Mantenimiento de Sistemas Eléctricos	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	4	semestre 8	Participación Ciudadana	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	4	semestre 8	Taller Diseño y Proyecto de Instalaciones Eléctricas	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	5	semestre 9	Taller de Título I	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	5	semestre 9	Práctica Profesional	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL EN ENERGIAS RENOVABLES	grado	5	semestre 10	Taller de Título II	https://drive.google.com/uc?export=download&id=13BaelsAP01B-7gCOolOjTJeEQqHlr7Q8
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 1	Matemáticas	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 1	Química	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 1	Taller de Ingeniería I	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 1	Herramientas Informáticas	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 1	Inglés: Taller de Conversación	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 2	Cálculo I: Diferencial e Integral	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 2	Álgebra Lineal	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 2	Física I	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 2	Taller de Ingeniería II	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 2	Programación I: Introducción	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 3	Cálculo II: Cálculo en Varias Variables	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 3	Biociencias	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 3	Física II	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 3	Taller de Ingeniería III	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 3	Programación II: Creación de APP Computacionales	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 3	Inglés I	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 4	Cálculo III: Ecuaciones Diferenciales	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 4	Matemáticas Discretas: Combinatoria, Grafos	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 4	Física III	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 4	Taller de Ingeniería IV	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 4	Métodos Experimentales	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 4	Inglés II	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 5	Probabilidades y Estadísticas Aplicadas	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 5	Optimización	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 5	Física IV	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 5	Micro y Macroeconomía	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 5	Inglés III	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 6	Investigación de Operaciones	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 6	Emprendimiento e Innovación	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 6	Evaluación de Proyectos	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 6	Introducción a las TICA	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 6	Inglés IV	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	4	semestre 7	Gestión de Operaciones I	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	4	semestre 7	Marketing	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	4	semestre 7	Gestión de Recursos Humanos	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	4	semestre 7	Ingeniería de Datos	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	4	semestre 8	Gestión de Operaciones II	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	4	semestre 8	Finanzas	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	4	semestre 8	Gestión de Proyectos (PMO)	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	4	semestre 8	Taller de Proyecto TICA	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	5	semestre 9	Taller de Título I	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	5	semestre 9	Gestión Estratégica	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	5	semestre 9	Derecho para la Ingeniería	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INDUSTRIAL	grado	5	semestre 10	Taller de Título II	https://drive.google.com/uc?export=download&id=1Gwj6yib7D6sa8YnJS1WHYTarLE6KXOrw
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	1	semestre 1	Matemáticas	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	1	semestre 1	Química	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	1	semestre 1	Taller de Ingeniería I	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	1	semestre 1	Herramientas Informáticas	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	1	semestre 2	Cálculo I: Diferencial e Integral	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	1	semestre 2	Álgebra Lineal	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	1	semestre 2	Fundamentos de la Programación	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	1	semestre 2	Taller de Ingeniería II	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	1	semestre 2	Inglés I	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	2	semestre 3	Cálculo II: Cálculo en Varias Variables	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	2	semestre 3	Física I: Mecánica	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	2	semestre 3	Programación Avanzada	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	2	semestre 3	Taller de Ingeniería III	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	2	semestre 3	Inglés II	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	2	semestre 4	Cálculo III: Ecuaciones Diferenciales	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	2	semestre 4	Física II: Electromagnetismo y Óptica	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	2	semestre 4	Algoritmos y Estructuras de Datos	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	2	semestre 4	Taller de Ingeniería IV	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	2	semestre 4	Inglés III	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	3	semestre 5	Probabilidades y Estadísticas	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	3	semestre 5	Física III: Ondas y Física Moderna	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	3	semestre 5	Teoría de la Computación	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	3	semestre 5	Base de Datos	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	3	semestre 5	Inglés IV	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	3	semestre 6	Arquitectura de Computadores	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	3	semestre 6	Micro y Macroeconomía	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	3	semestre 6	Ingeniería de Software	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	3	semestre 6	Lenguajes de Programación	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	3	semestre 6	Minería de Datos	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	4	semestre 7	Sistemas Operativos	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	4	semestre 7	Gestión de Proyectos Informativos	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	4	semestre 7	Taller de Desarrollo Avanzado de Software	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	4	semestre 7	Visualización de Datos	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	4	semestre 8	Redes y Sistemas Distribuidos	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	4	semestre 8	Procesos de Gestión de Información	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	4	semestre 8	Proyecto de Software y Datos	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	4	semestre 8	Big Data	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	5	semestre 9	Taller de Título I	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	5	semestre 9	Gestión Estratégica de la Información	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA CIVIL INFORMATICA	grado	5	semestre 10	Taller de Título II	https://drive.google.com/uc?export=download&id=1aA7pQ9AGgpLwWKW3awDWJEzFPxkJqVgS
+CHL	896	INGENIERIA COMERCIAL	grado	1	semestre 1	Desarrollo Sostenible	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	1	semestre 1	Taller de Emprendimiento e Innovación I	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	1	semestre 1	Matemática	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	1	semestre 1	Teoría Económica	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	1	semestre 1	Herramientas Informáticas I	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	1	semestre 2	Taller de Emprendimiento e Innovación II	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	1	semestre 2	Administración I	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	1	semestre 2	Cálculo	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	1	semestre 2	Micro Economía	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	2	semestre 3	Dinámicas Empresariales e Impacto Socioambiental	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	2	semestre 3	Administración II	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	2	semestre 3	Contabilidad I	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	2	semestre 3	Macro Economía	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	2	semestre 3	Inglés I	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	2	semestre 4	Marketing	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	2	semestre 4	Gestión de Personas I	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	2	semestre 4	Contabilidad II	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	2	semestre 4	Estadísticas y Probabilidades	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	2	semestre 4	Inglés II	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	3	semestre 5	Negocios y Asociatividad	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	3	semestre 5	Economías en Contexto de Cambio Climático	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	3	semestre 5	Finanzas I	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	3	semestre 5	Legislación Empresarial y Laboral	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	3	semestre 5	Inferencia Estadística	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	3	semestre 5	Inglés III	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	3	semestre 6	Economía Digital y Nuevos Negocios	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	3	semestre 6	Gestión de Personas II	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	3	semestre 6	Finanzas II	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	3	semestre 6	Econometría	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	3	semestre 6	Inglés IV	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	4	semestre 7	Taller de Proyectos Sostenibles	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	4	semestre 7	Analítica de Marketing	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	4	semestre 7	Gestión Estratégica	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	4	semestre 7	Economía Internacional	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	4	semestre 7	Economía Política y Social	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	4	semestre 8	Formulación y Evaluación de Proyectos	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	4	semestre 8	Sistemas de Información y Control de Gestión	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	4	semestre 8	Gestión y Políticas Públicas	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	4	semestre 8	Políticas Económicas y Desarrollo	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	4	semestre 8	Legislación Tributaria y Finanzas del Sector Público	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	5	semestre 9	Práctica Profesional I	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	5	semestre 9	Taller de Titulación I	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	5	semestre 10	Práctica Profesional II	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA COMERCIAL	grado	5	semestre 10	Taller de Titulación II	https://drive.google.com/uc?export=download&id=1HPjUYnw2wZVhkawTDiTGzMdZ0gIIvmEH
+CHL	896	INGENIERIA FORESTAL	grado	1	semestre 1	Botánica	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	1	semestre 1	Geografía y Geomorfología	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	1	semestre 1	Álgebra y Trigonometría	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	1	semestre 1	Climatología	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	1	semestre 1	Taller Silvo-Agropecuario I	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	1	semestre 1	Herramientas Informáticas I	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	1	semestre 2	Taxonomía Vegetal	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	1	semestre 2	Química	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	1	semestre 2	Cálculo I	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	1	semestre 2	Herramientas Informáticas II	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	1	semestre 2	Inglés I	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	2	semestre 3	Bioquímica	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	2	semestre 3	Edafología y Morfología de Suelos	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	2	semestre 3	Física	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	2	semestre 3	Cálculo II	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	2	semestre 3	Taller Silvo-Agropecuario II	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	2	semestre 3	Inglés II	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	2	semestre 4	Fisiología Vegetal	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	2	semestre 4	Ecología de Ecosistemas	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	2	semestre 4	Zoología	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	2	semestre 4	Estadística	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	2	semestre 4	Uso y Conservación de Suelos	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	2	semestre 4	Inglés III	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	3	semestre 5	Economía	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	3	semestre 5	Sanidad Vegetal	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	3	semestre 5	Dendrometría y Dasometría	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	3	semestre 5	Percepción Remota y SIG	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	3	semestre 5	Ecofisiología	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	3	semestre 5	Inglés IV	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	3	semestre 6	Comercialización y Adm. de Empresas Silvoagropecuarias	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	3	semestre 6	Hidrología y Manejo de Cuencas	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	3	semestre 6	Mensura de Bosques	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	3	semestre 6	Genética	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	3	semestre 6	Ecología y Dinámica de Bosques	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	3	semestre 6	Propagación de Plantas y Establecimientos	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	4	semestre 7	Conservación Biológica	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	4	semestre 7	Prevención y Control de Incendios Forestales	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	4	semestre 7	Economía y Naturaleza	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	4	semestre 7	Legislación y Política Forestal y Ambiental	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	4	semestre 7	Silvicultura	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	4	semestre 7	Anatomía y Propiedades de la Madera	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	4	semestre 7	Práctica Integrada	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	4	semestre 8	Gestión Forestal	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	4	semestre 8	Gestión, Conservación de Humedales y Sectores Riparios	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	4	semestre 8	Industria de la Madera y Biomateriales I	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	4	semestre 8	Desarrollo y Extensión Rural	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	4	semestre 8	Ordenación Territorial y Predial	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	4	semestre 8	Formulación y Evaluación de Proyectos	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	5	semestre 9	Ecología de Restauración de Ecosistemas Terrestres	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	5	semestre 9	Ética Profesional	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	5	semestre 9	Industria de la Madera y Biomateriales II	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	5	semestre 9	Práctica Profesional	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	5	semestre 9	Taller de Título I	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	5	semestre 10	Técnicas y Prácticas de Restauración de Ecosistemas Terrestres	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	5	semestre 10	Evaluación de Impacto Ambiental	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	5	semestre 10	Gestión de Áreas Protegidas	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	5	semestre 10	Sistemas Agroforestales	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	INGENIERIA FORESTAL	grado	5	semestre 10	Taller de Título II	https://drive.google.com/uc?export=download&id=1OSDu9pZDucGC92swST65jbG1EQS_MZOu
+CHL	896	OBSTETRICIA	grado	1	semestre 1	Fundamentos Disciplinarios de la Profesión	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	1	semestre 1	Biología Celular y Genética	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	1	semestre 1	Anatomía	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	1	semestre 1	Fundamentos Socioculturales de la Salud	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	1	semestre 1	Herramientas Informáticas	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	1	semestre 2	Salud de la Mujer y Recién Nacido I	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	1	semestre 2	Química y Bioquímica	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	1	semestre 2	Fisiología General y de Sistemas	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	1	semestre 2	Histología	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	2	semestre 3	Salud de la Mujer y Recién Nacido II	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	2	semestre 3	Inmunología y Agentes Vivos	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	2	semestre 3	Fisiopatología	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	2	semestre 3	Psicología General y del Desarrollo	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	2	semestre 3	Inglés I	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	2	semestre 4	Salud de la Mujer y Recién Nacido III	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	2	semestre 4	Educación para la Salud e Interculturalidad	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	2	semestre 4	Farmacología	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	2	semestre 4	Salud Pública y Epidemiología I	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	2	semestre 4	Inglés II	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	3	semestre 5	Clínica Salud de la Mujer y Recién Nacido I	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	3	semestre 5	Gestión y Liderazgo en Salud I	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	3	semestre 5	Salud Pública y Epidemiología II	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	3	semestre 5	Inglés III	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	3	semestre 6	Salud de la Mujer y Recién Nacido IV	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	3	semestre 6	Gestión y Liderazgo en Salud II	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	3	semestre 6	Liderazgo en la Gestión del Cuidado I	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	3	semestre 6	Investigación en Salud I	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	3	semestre 6	Inglés IV	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	4	semestre 7	Salud de la Mujer y Recién Nacido V	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	4	semestre 7	Gestión y Liderazgo en Salud III	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	4	semestre 7	Investigación en Salud II	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	4	semestre 7	Bioética Clínica	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	4	semestre 8	Clínica Salud de la Mujer y Recién Nacido II: APS	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	4	semestre 8	Clínica Salud de la Mujer y Recién Nacido III: Intrahospitalaria	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	4	semestre 8	Formulación y Evaluación en Proyectos en Salud	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	5	semestre 9	Internado Obstetricia I	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	5	semestre 9	Internado Neonatología I	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	5	semestre 9	Internado Ginecología I	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	5	semestre 9	Internado APS I	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	5	semestre 10	Internado Obstetricia II	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	5	semestre 10	Internado Neonatología II	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	5	semestre 10	Internado Ginecología II	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	OBSTETRICIA	grado	5	semestre 10	Internado APS II	https://drive.google.com/uc?export=download&id=1xoZr4RHUPMdqRcQ90ypnl9REgvvkTmfi
+CHL	896	PSICOLOGIA	grado	1	semestre 1	Procesos Psicológicos I	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	1	semestre 1	Objeto de la Psicología	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	1	semestre 1	Bases Biológicas del Ser Humano	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	1	semestre 1	Filosofía y Ética	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	1	semestre 1	Historia Social y Política Contemporánea	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	1	semestre 1	Herramientas Informáticas	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	1	semestre 2	Procesos Psicológicos II	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	1	semestre 2	Individuo y Sociedad	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	1	semestre 2	Neurociencia	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	1	semestre 2	Introducción a la Investigación Social	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	1	semestre 2	Socioantropología	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	1	semestre 2	Epistemología de las Ciencias Sociales	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	2	semestre 3	Desarrollo y Aprendizaje I	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	2	semestre 3	Grupos e Instituciones	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	2	semestre 3	Psicopatología	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	2	semestre 3	Producción de Datos	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	2	semestre 3	Práctica Territorial y Metodologías Participativas	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	2	semestre 3	Inglés I	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	2	semestre 4	Desarrollo y Aprendizaje II	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	2	semestre 4	Psicodiagnóstico	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	2	semestre 4	Psiquiatría	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	2	semestre 4	Análisis de Datos	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	2	semestre 4	Práctica Territorial y Desarrollo Psicosocial	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	2	semestre 4	Inglés II	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	3	semestre 5	Salud Mental y Clínica I	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	3	semestre 5	Psicología y Educación I	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	3	semestre 5	Psicología, Trabajo y Organizaciones	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	3	semestre 5	Taller de Memoria I	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	3	semestre 5	Práctica Territorial y Políticas Públicas	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	3	semestre 5	Inglés III	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	3	semestre 6	Salud Mental y Clínica II	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	3	semestre 6	Psicología y Educación II	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	3	semestre 6	Gestión de RR.HH	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	3	semestre 6	Taller de Memoria II	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	3	semestre 6	Práctica Territorial y Evaluación de Proyectos	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	3	semestre 6	Inglés IV	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	4	semestre 7	Enfoques de Género en Ciencias Sociales	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	4	semestre 7	Taller de Memoria III	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	4	semestre 7	Psicología Ambiental	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	4	semestre 8	Psicología Jurídica	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	4	semestre 8	Taller de Licenciatura	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	4	semestre 8	Desarrollo Sustentable	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	5	semestre 9	Práctica Profesional I	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	PSICOLOGIA	grado	5	semestre 10	Práctica Profesional II	https://drive.google.com/uc?export=download&id=1M_WQzaFbc1JKFH2ML2RcIDilqRh-1cJb
+CHL	896	TRABAJO SOCIAL	grado	1	semestre 1	Introducción al Trabajo Social	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	1	semestre 1	Historia Social y Política Contemporánea	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	1	semestre 1	Introducción a la Psicología	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	1	semestre 1	Herramientas Informáticas	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	1	semestre 2	Trabajo Social Pobreza y Exclusión Social	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	1	semestre 2	Introducción a la Investigación Social	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	1	semestre 2	Sociología	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	1	semestre 2	Psicología Social	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	2	semestre 3	Fundamentos Teóricos del Trabajo Social	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	2	semestre 3	Metodología de Investigación Cualitativa	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	2	semestre 3	Economía Social	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	2	semestre 3	Derecho y Trabajo Social	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	2	semestre 3	Taller de Práctica I	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	2	semestre 4	Fundamentos de la Intervención Social	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	2	semestre 4	Análisis de Datos Cualitativos	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	2	semestre 4	Territorios I	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	2	semestre 4	Políticas Públicas I	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	2	semestre 4	Taller de Práctica II	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	3	semestre 5	Enfoques de Género y Trabajo Social	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	3	semestre 5	Metodología de Investigación Cuantitativa	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	3	semestre 5	Territorios II	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	3	semestre 5	Políticas Públicas II	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	3	semestre 5	Taller de Práctica III	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	3	semestre 5	Inglés I	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	3	semestre 6	Intervención Social en Familias	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	3	semestre 6	Análisis de Datos Cuantitativos	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	3	semestre 6	Territorios III	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	3	semestre 6	Políticas Públicas III	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	3	semestre 6	Inglés II	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	4	semestre 7	Diseño de Proyectos Sociales	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	4	semestre 7	Práctica Profesional I	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	4	semestre 7	Inglés III	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	4	semestre 8	Evaluación Social de Proyectos	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	4	semestre 8	Práctica Profesional II	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	4	semestre 8	Inglés IV	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	5	semestre 9	Seminario de Titulación I	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1
+CHL	896	TRABAJO SOCIAL	grado	5	semestre 10	Seminario de Titulación II	https://drive.google.com/uc?export=download&id=14Sszn4VDFSLfe4JbLksLfKbQN2AFnlv1

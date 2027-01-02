@@ -1,0 +1,45 @@
+pais	codigo_institucion	programa	nivel	anio	periodo	nombre_materia	fuente_url	modalidad
+CHL	100	INFORMATICA BIOMEDICA	grado	1	semestre 1	Introducción a la Programación Segura	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	1	semestre 1	Fundamentos de Bases de Datos	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	1	semestre 1	Fundamentos de Hardware y Software	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	1	semestre 1	Resolución de Problemas en Álgebra	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	1	semestre 1	Formación Ciudadana	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	1	semestre 2	Metodología de Desarrollo Ágil	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	1	semestre 2	Programación Orientada a Objeto Seguro	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	1	semestre 2	Base de Datos Estructurados	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	1	semestre 2	Modelamiento de Soluciones Informáticas	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	1	semestre 2	Funciones y Matrices	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	1	semestre 2	Administración	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	2	semestre 3	Sistemas Operativos	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	2	semestre 3	Bases de Datos no Estructurados	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	2	semestre 3	Programación Front End	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	2	semestre 3	Fundamentos de la Seguridad de información	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	2	semestre 3	Innovación y Emprendimiento	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	2	semestre 4	Ingeniería de Software	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	2	semestre 4	Aplicaciones Móviles para IoT	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	2	semestre 4	Proyecto Integrado	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	2	semestre 4	Inglés Inicial	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	2	semestre 4	Programación Back End	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	3	semestre 5	Diseño Seguro de Software Clínico	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	3	semestre 5	Terminología y Procesos Clínicos	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	3	semestre 5	Fundamentos de Salud Pública y Modelos Sanitarios	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	3	semestre 5	Estadística	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	3	semestre 5	Gestión de Personas	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	3	semestre 5	Innovación en Productos y Servicios	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	3	semestre 6	Inglés Habilitante	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	3	semestre 6	Arquitectura y Desarrollo de Software Clínico	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	3	semestre 6	Ética y Legislación en Salud Digital	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	3	semestre 6	Fundamentos en Interoperabilidad Clínica	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	3	semestre 6	Probabilidades	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	3	semestre 6	Finanzas	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	4	semestre 7	Integración Segura de Sistemas Clínicos	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	4	semestre 7	Macrodatos en Salud	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	4	semestre 7	Ciberseguridad en Dispositivos Médicos	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	4	semestre 7	Bioestadística y Epidemiología	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	4	semestre 7	Inglés Intermedio	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	4	semestre 7	Formulación y Gestión de Proyectos	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	4	semestre 8	Inteligencia de Negocios en Salud	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	4	semestre 8	Ingeniería en Procesos Automatizados en Salud	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	4	semestre 8	Proyecto de Título Profesional	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	4	semestre 8	Oportunidades en Negocios Innovadores	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	
+CHL	100	INFORMATICA BIOMEDICA	grado	5	semestre 9	Práctica Profesional	http://repo.inacapmovil.cl/pdf_mallas/ADMINISTRACION-Y-SERVICIOS/SALUD/INFORMATICA-BIOMEDICA-IBM-IBM-1.pdf	

@@ -1,0 +1,73 @@
+# Plans 2026 of the Facultad de Ciencias Químicas (UNA), copied by hand from the scanned resolutions of 22/12/2025.
+# ## page of the career | programme in the registry; then "semester: subject|subject". Electives, internships and the thesis are left out.
+## bioquimica | Bioquímica
+1: Biología General|Física|Cálculo Diferencial e Integral|Química General
+2: Anatomía Humana|Genética|Química Inorgánica|Química Orgánica I
+3: Bioestadística|Inglés Técnico|Química Analítica I|Química Orgánica II
+4: Bioquímica I|Fisicoquímica|Histología Humana|Química Analítica II
+5: Biología Celular|Biología Molecular|Bioquímica II|Química Analítica III
+6: Fisiología Humana|Inmunología|Metodología y Ética de la Investigación Científica|Química Ambiental
+7: Farmacología|Inmunología Clínica|Microbiología General|Toxicología
+8: Bioquímica Nutricional|Hematología|Microbiología Clínica|Parasitología
+9: Banco de Sangre y Hemovigilancia|Biotecnología|Química Clínica I|Química Legal y Forense|Salud Pública y Epidemiología
+10: Química Clínica II|Gestión Laboratorial|Guaraní
+## farmacia | Farmacia
+1: Biología General|Física|Geometría Analítica y Cálculo|Introducción a la Farmacia|Química General
+2: Botánica|Cálculo Diferencial e Integral|Guaraní|Inglés Técnico|Parasitología|Química Inorgánica
+3: Bioestadística|Farmacobotánica|Química Analítica I|Química Orgánica I
+4: Anatomía Humana|Microbiología General|Química Analítica II|Química Orgánica II
+5: Farmacognosia|Fisicoquímica Farmacéutica|Fisiología Humana|Química Analítica III
+6: Bioquímica|Fisiopatología Humana|Metodología y Ética de la Investigación Científica|Química Farmacéutica I
+7: Biología Molecular|Farmacotecnia I|Química Farmacéutica II|Salud Pública|Toxicología
+8: Biotecnología Farmacéutica|Farmacología I|Farmacotecnia II|Fitoquímica
+9: Administración y Marketing Farmacéutico|Análisis y Control de Medicamentos y Cosméticos|Farmacología II|Tecnología Farmacéutica
+10: Biofarmacia|Farmacia Clínica y Atención Farmacéutica|Gestión de Calidad|Legislación Farmacéutica y Deontología|Tecnología Cosmética
+## ingenieria-quimica | Ingeniería Química
+1: Cálculo I|Computación y Algoritmia para Ingeniería|Geometría Analítica|Guaraní|Química General
+2: Álgebra Lineal|Cálculo II|Física I|Química Inorgánica
+3: Ecuaciones Diferenciales|Estadística|Física II|Química Analítica I|Química Orgánica
+4: Cálculo Numérico|Diseño Técnico|Física III|Química Analítica II|Termodinámica I
+5: Balances de Masa y Energía|Bioquímica|Fisicoquímica|Metodología de la Investigación Científica
+6: Análisis Industrial|Ciencia y Resistencia de los Materiales|Fenómenos de Transporte I|Legislación Industrial y del Trabajo|Microbiología Industrial|Termodinámica II
+7: Diseño de Experimentos|Electrotecnia|Fenómenos de Transporte II|Gestión de Calidad|Laboratorio de Ingeniería Química I|Operaciones Unitarias I|Tecnología de los Materiales
+8: Fenómenos de Transporte III|Laboratorio de Ingeniería Química II|Operaciones Unitarias II|Reactores Químicos
+9: Administración|Ingeniería Bioquímica|Instrumentación y Control de Procesos|Laboratorio de Ingeniería Química III|Operaciones Unitarias III|Seguridad Industrial y Salud Ocupacional
+10: Ingeniería Ambiental|Ingeniería Económica|Laboratorio de Ingeniería Química IV|Procesos Industriales|Proyecto Industrial|Simulación y Optimización de Procesos
+## nutricion | NUTRICIÓN
+1: Anatomía Humana|Bioestadística Descriptiva|Biología|Histología Humana|Inglés Técnico|Química General|Sociología
+2: Alimentación y Cultura|Bromatología|Comunicación Oral y Escrita|Microbiología|Química Aplicada
+3: Bioquímica|Guaraní|Legislación Industrial, Alimentaria y del Trabajo|Metodología de la Investigación I|Nutrición Básica|Saneamiento Ambiental e Higiene de Alimentos|Técnica Culinaria
+4: Administración y Economía|Ética|Evaluación Nutricional|Fisiología Humana|Herramientas Informáticas
+5: Fisiopatología Humana|Nutrición del Adulto|Nutrición Deportiva|Nutrición Pediátrica|Salud Pública
+6: Bioestadística Aplicada|Dietoterapia del Adulto I|Educación Nutricional|Epidemiología Nutricional|Farmacología Aplicada a la Nutrición|Metodología de la Investigación II
+7: Dietoterapia del Adulto II|Gestión de Servicios de Alimentación|Gestión y Planificación de Proyectos|Marketing en Salud y Nutrición|Psicología en Nutrición
+8: Dietoterapia Pediátrica|Terapia Nutricional
+## ciencia-y-tecnologia-de-alimentos | Ciencia y Tecnología de Alimentos
+1: Biología General|Física I|Geometría Analítica y Cálculo|Química General
+2: Cálculo Diferencial e Integral|Física II|Guaraní|Microbiología General|Química Inorgánica|Recursos Naturales
+3: Estadística I|Microbiología de Alimentos|Química Analítica I|Química Orgánica I
+4: Gestión Gastronómica y Restauración Colectiva|Estadística II|Química Analítica II|Química Orgánica II
+5: Administración Industrial y Marketing|Evaluación de la conformidad|Fisicoquímica de Alimentos|Química Analítica III|Química y Bioquímica de Alimentos
+6: Análisis Sensorial de Alimentos|Gestión de Calidad|Biotecnología Alimentaria|Higiene y Gestión de Inocuidad Alimentaria|Introducción a la Ingeniería de Alimentos|Tecnología de Alimentos|Toxicología de Alimentos
+7: Alimentación, Nutrición y Salud Pública|Análisis de Alimentos|Legislación Industrial Alimentaria y del Trabajo|Metodología de la Investigación|Tecnología de Carnes y derivados|Tecnología de Lácteos y derivados
+8: Envases y Embalajes|Seguridad Industrial y Salud Ocupacional|Tecnología de Aceites y Grasas|Tecnología de Bebidas y afines|Tecnología de Cereales y derivados|Tecnología de Vegetales y derivados
+## ingenieria-de-alimentos | Ingeniería de Alimentos
+1: Cálculo I|Computación y Algoritmia para Ingeniería|Geometría Analítica|Guaraní|Química General
+2: Álgebra Lineal|Cálculo II|Física I|Química Inorgánica
+3: Ecuaciones Diferenciales|Estadística|Física II|Química Analítica I|Química Orgánica
+4: Cálculo Numérico|Diseño Técnico|Física III|Química Analítica II|Termodinámica I
+5: Balances de Masa y Energía|Ciencia y Tecnología de Materiales|Fisicoquímica|Metodología de la Investigación Científica|Química y Bioquímica de Alimentos
+6: Análisis Sensorial de Alimentos|Fenómenos de Transporte|Microbiología de Alimentos|Termodinámica II
+7: Análisis de Alimentos|Electrotecnia|Higiene y Gestión de Inocuidad Alimentaria|Laboratorio de Ingeniería de Alimentos I|Operaciones Unitarias I|Transferencia de Masa y Energía
+8: Gestión de Calidad|Instrumentación y Control de Procesos|Laboratorio de Ingeniería de Alimentos II|Operaciones Unitarias II|Seguridad Industrial y Salud Ocupacional
+9: Administración|Ingeniería Bioquímica|Laboratorio de Ingeniería de Alimentos III|Legislación Industrial Alimentaria y del Trabajo|Operaciones Unitarias III|Procesos en la Industria Alimentaria I
+10: Conservación y Envasado de Alimentos|Ingeniería Ambiental|Ingeniería Económica|Procesos en la Industria Alimentaria II|Proyecto Industrial|Simulación y Optimización de Procesos
+## quimica-industrial | Química Industrial
+1: Biología General|Física I|Geometría Analítica y Cálculo|Química General
+2: Cálculo Diferencial e Integral|Física II|Microbiología General|Química Inorgánica|Recursos Naturales
+3: Estadística I|Ética|Legislación Industrial y del Trabajo|Química Analítica I|Química Orgánica I
+4: Estadística II|Guaraní|Química Orgánica II|Química Analítica II
+5: Administración Industrial y Marketing|Análisis Microbiológico Industrial|Evaluación de la Conformidad|Fisicoquímica Aplicada|Química Analítica III
+6: Análisis Industrial Inorgánico|Gestión y Control de Procesos|Química Ambiental|Química de Alimentos|Química Industrial
+7: Análisis de Alimentos|Análisis Industrial Orgánico|Control Ambiental en Procesos|Metodología de la Investigación Científica|Química Analítica Aplicada al Peritaje|Seguridad Industrial y Salud Ocupacional
+8: Diseño de Laboratorio|Gestión de Calidad|Gestión y Manejo de Residuos|Metrología|Química de Suelos y Agroquímicos|Técnicas Analíticas Nucleares

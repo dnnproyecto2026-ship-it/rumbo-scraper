@@ -1,0 +1,39 @@
+﻿Grupo,País,Universidad,Carrera en la app,Nivel hoy en la app,Nivel que corresponde,Nombre propuesto,Años,Título oficial,Materias cargadas,Ofertas que ya usan esa carrera,Nota
+1 Licenciatura,Bolivia,Universidad Autónoma Juan Misael Saracho,Administración de Empresas,pregrado,grado,Licenciatura en Administración de Empresas,5.0,Licenciatura,44,BO:4 CL:141,
+1 Licenciatura,Bolivia,Universidad Católica Boliviana “San Pablo”,Administración de Empresas,pregrado,grado,Licenciatura en Administración de Empresas,,,89,BO:4 CL:141,
+1 Licenciatura,Bolivia,Universidad Central,Administración de Empresas,pregrado,grado,Licenciatura en Administración de Empresas,4.5,Licenciatura,53,BO:4 CL:141,
+1 Licenciatura,Bolivia,Universidad Mayor de San Simón,Administración de Empresas,pregrado,grado,Licenciatura en Administración de Empresas,5.0,Licenciatura,40,BO:4 CL:141,
+1 Licenciatura,Bolivia,"Universidad Mayor, Real y Pontificia de San Francisco Xavier",Administración de Empresas,pregrado,grado,Licenciatura en Administración de Empresas,5.0,Licenciatura,34,BO:4 CL:141,
+1 Licenciatura,Bolivia,Universidad Privada Boliviana,Administración de Empresas,pregrado,grado,Licenciatura en Administración de Empresas,4.0,Licenciatura,60,BO:4 CL:141,
+1 Licenciatura,Bolivia,Universidad Privada Domingo Savio,Administración de Empresas,pregrado,grado,Licenciatura en Administración de Empresas,4.5,Licenciatura,48,BO:4 CL:141,
+1 Licenciatura,Bolivia,Universidad Privada de Santa Cruz de la Sierra,Administración de Empresas,pregrado,grado,Licenciatura en Administración de Empresas,5.0,Licenciatura,55,BO:4 CL:141,
+1 Licenciatura,Bolivia,Universidad Privada del Valle,Administración de Empresas,pregrado,grado,Licenciatura en Administración de Empresas,4.0,Licenciatura,40,BO:4 CL:141,
+1 Licenciatura,Bolivia,Universidad Evangélica Boliviana,Agropecuaria,pregrado,grado,Licenciatura en Agropecuaria,4.5,Licenciatura,52,BO:5,
+1 Licenciatura,Bolivia,Universidad Mayor de San Andres,Electricidad,pregrado,grado,Licenciatura en Electricidad,5.0,Licenciatura,45,BO:1,
+1 Licenciatura,Bolivia,Universidad Evangélica Boliviana,Electromecánica,pregrado,grado,Licenciatura en Electromecánica,5.0,Licenciatura,53,BO:4 CL:3,
+1 Licenciatura,Bolivia,Universidad Mayor de San Andres,Electromecánica,pregrado,grado,Licenciatura en Electromecánica,5.0,Licenciatura,52,BO:4 CL:3,
+1 Licenciatura,Bolivia,Universidad Privada del Valle,Gastronomía,pregrado,grado,Licenciatura en Gastronomía,4.0,Licenciatura,46,CL:27,
+1 Licenciatura,Bolivia,Universidad Mayor de San Andres,Informática,posgrado,grado,Licenciatura en Informática,5.0,Licenciatura,21,PE:2,
+1 Licenciatura,Bolivia,Universidad Mayor de San Andres,Mecánica Automotriz,pregrado,grado,Licenciatura en Mecánica Automotriz,5.0,Licenciatura,53,BO:11,
+1 Licenciatura,Chile,UNIVERSIDAD MAYOR,Biotecnología,pregrado,grado,Licenciatura en Biotecnología,5.0,BIOTECNOLOGO,48,AR:1,
+1 Licenciatura,Chile,UNIVERSIDAD SANTO TOMAS,Biotecnología,pregrado,grado,Licenciatura en Biotecnología,5.0,BIOTECNOLOGO,50,AR:1,
+1 Licenciatura,Perú,Universidad Científica del Sur S.A.C.,Administración de Empresas,pregrado,grado,Licenciatura en Administración de Empresas,5,Bachiller en Administración de Empresas; Licenciado en Administración de Empresas,58,BO:4 CL:141,
+1 Licenciatura,Perú,Universidad Tecnológica del Perú S.A.C.,Administración de Empresas,pregrado,grado,Licenciatura en Administración de Empresas,5,Bachiller en Administración de Empresas; Licenciado en Administración de Empresas,54,BO:4 CL:141,
+1 Licenciatura,Perú,Universidad Peruana de Ciencias Aplicadas S.A.C.,Administración en Recursos Humanos,pregrado,grado,Licenciatura en Administración y Recursos Humanos,5,Bachiller en Administración de Recursos Humanos; Bachiller en Administración y Recursos Humanos; Licenciado en Administración; Licenciado en Administración/Licenciado en Recursos Humanos; Licenciado en Recursos Humanos,53,BO:2 CL:1,
+1 Licenciatura,Uruguay,Universidad de la República,Bibliotecología,pregrado,grado,Licenciatura en Bibliotecología,4,,43,AR:4,
+2 Técnico Superior,Bolivia,Universidad Mayor de San Simón,Agronomía,grado,pregrado,Técnico Superior en Agronomía,3.0,Técnico Superior,30,AR:7 BO:3 CL:24 PE:40,
+2 Técnico Superior,Bolivia,Universidad Técnica de Oruro,Construcciones Civiles,grado,pregrado,Técnico Superior en Construcciones Civiles,3.0,Técnico Superior,42,BO:1,
+2 Técnico Superior,Bolivia,Universidad Mayor de San Simón,Construcción Civil,grado,pregrado,Técnico Superior en Construcción Civil,3.0,Técnico Superior,33,CL:86,
+2 Técnico Superior,Bolivia,"Universidad Mayor, Real y Pontificia de San Francisco Xavier",Construcción Civil,grado,pregrado,Técnico Superior en Construcción Civil,3.0,Técnico Superior,39,CL:86,
+2 Técnico Superior,Bolivia,"Universidad Mayor, Real y Pontificia de San Francisco Xavier",Informática,posgrado,pregrado,Técnico Superior en Informática,3.0,Técnico Superior,24,PE:2,
+2 Técnico Superior,Bolivia,Universidad Nuestra Señora de la Paz,Instrumentación Quirúrgica,grado,pregrado,Técnico Superior en Instrumentación Quirúrgica,3.0,Técnico Superior,24,AR:4,
+2 Técnico Superior,Bolivia,Universidad Nuestra Señora de la Paz,Publicidad,grado,pregrado,Técnico Superior en Publicidad,3.0,Técnico Superior,43,CL:16 PE:1,
+2 Técnico Superior,Bolivia,Universidad Mayor de San Simón,Química Industrial,grado,pregrado,Técnico Superior en Química Industrial,3.0,Técnico Superior,29,BO:1 CL:3,
+2 Técnico Superior,Bolivia,"Universidad Mayor, Real y Pontificia de San Francisco Xavier",Química Industrial,grado,pregrado,Técnico Superior en Química Industrial,3.0,Técnico Superior,21,BO:1 CL:3,
+2 Técnico Superior,Bolivia,Universidad Autónoma Juan Misael Saracho,Tecnología en Alimentos,grado,pregrado,Técnico Superior en Tecnología en Alimentos,3.0,Técnico Superior,35,BO:1 CL:1,
+3 Contador Público,Perú,Universidad Continental S.A.C.,Contabilidad,pregrado,grado,Contador Público,5,Bachiller en Contabilidad; Contador Público,64,BO:6 CL:1,Es el título oficial y esa carrera ya existe en la app como grado
+3 Contador Público,Perú,Universidad Tecnológica del Perú S.A.C.,Contabilidad,pregrado,grado,Contador Público,5,Bachiller en Contabilidad; Contador Público,60,BO:6 CL:1,Es el título oficial y esa carrera ya existe en la app como grado
+4 Corregir en nuestra base,Uruguay,Universidad Católica del Uruguay,Analista en Informática,pregrado,grado,Analista en Informática,3.0,Analista en Informática – Nivel III,23,AR:3,Dura 3 años: el nivel de la app (pregrado) es el correcto; el equivocado es el de nuestra base
+4 Corregir en nuestra base,Uruguay,Universidad Tecnológica del Uruguay,Tecnólogo en Informática,pregrado,grado,Tecnólogo en Informática,3,Tecnólogo en Informática,16,UY:3,Dura 3 años: el nivel de la app (pregrado) es el correcto; el equivocado es el de nuestra base
+5 A decidir,Chile,UNIVERSIDAD DIEGO PORTALES,Cine de Animación,pregrado,grado,,4.5,REALIZADOR(A) DE ANIMACION,43,AR:1,No dice licenciatura en la carrera: falta elegir el nombre
+5 A decidir,Chile,IP DUOC UC,Gastronomía Internacional,pregrado,grado,,4.0,ADMINISTRADOR GASTRONOMICO / CHEF INTERNACIONAL,38,CL:12,No dice licenciatura en la carrera: falta elegir el nombre

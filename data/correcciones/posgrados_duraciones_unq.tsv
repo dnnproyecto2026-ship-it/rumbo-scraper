@@ -1,0 +1,9 @@
+# Duraciones de posgrados de la UNQ, tomadas de la ficha oficial de cada programa (url_oficial en unq.edu.ar/carrera/..., 2026-12-26). Solo frases de duración propia del programa (UNQ dicta 3 trimestres por año: 6 trimestres = 24 meses). Sin dato: plazos máximos (Doctorados en Ciencia y Tecnología y en Desarrollo Económico, Maestría en Comunicación Digital Audiovisual), fichas solo en horas, Doctorado en Ciencias de la Enfermería ('duración de un año', dudoso para un doctorado), Maestría en Filosofía (tabla hasta 4.º año, ambigua). Solo se escriben en posgrados que no tenían duración.
+# posgrado_id	nombre	duracion_meses
+c97a1d32-a5f0-410b-ad62-240983df5573	Diploma de Posgrado en Biotecnología, Industria y Negocios	12
+50d75828-fc51-43c4-ac3a-62206ad2f317	Doctorado en Ciencias Sociales y Humanas	60
+abfaaaac-6a6b-425a-b8e8-558263449070	Especialización en Nanotecnología Aplicada a la Salud	24
+38670ff6-d823-42da-9b81-f1fafd47512c	Maestría en Ciencia, Tecnología y Sociedad	24
+c6c28399-2421-41a9-9b19-b4b49c592a9b	Maestría en Biotecnología	24
+0c687ecb-9670-41a0-965b-88575a7a86ff	Maestría en Educación	24
+e9328041-bb6f-4d3f-a588-ddde3b925a3f	Maestría en Historia Pública y Divulgación de la Historia	24

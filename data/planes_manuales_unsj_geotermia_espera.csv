@@ -1,0 +1,23 @@
+universidad;carrera;posgrado_id;donde_buscar;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas
+UNSJ;Maestría en Geotermia Aplicada;c0bc9959-db0b-40ed-be3a-26ff1c6cb504;https://exactas.unsj.edu.ar/maestria/maestria-en-geotermia-aplicada/;"https://exactas.unsj.edu.ar/wp-content/uploads/2019/09/Plan-de-Estudios-%E2%80%93-Contenidos-Minimos-2.jpg
+https://exactas.unsj.edu.ar/wp-content/uploads/2019/09/Plan-de-Estudios-%E2%80%93-Contenidos-Minimos-1.jpg";"1 | Fundamentos de Petrología
+1 | Fundamentos de Tectónica
+1 | Flujo calórico terrestre y modelamiento térmico
+1 | Fundamentos de Geoquímica
+1 | Sistema Geotérmico
+1 | Fundamentos legales argentino-alemán
+1 | Métodos de Prospección Geotérmica
+1 | Sistemas Magmáticos Volcánicos
+1 | Exploración Geofísica
+2 | Interpretación Sísmica
+2 | Fundamentos de Eficiencia Energética y Diseño Bioclimático
+2 | Geofísica de Pozo
+2 | Petrofísica-Fracturamiento mecánico
+2 | Práctica de Campo
+2 | Mineralización en sistemas hidrotermales
+2 | Fundamentos de Hidrogeología
+2 | Ingeniería de Reservorio
+2 | Perforaciones
+2 | Gerenciamiento de Proyectos
+2 | Evaluación de riesgo
+2 | Práctica de Laboratorio";IA (Claude);;"Plan de Estudios – Contenidos Mínimos en dos imágenes del sitio de Exactas (la -2 enlazada en la ficha; la -1, actividades 1 a 9, en el mismo directorio). Semestres 1 y 2 = año 1, semestre 3 = año 2; afuera el Taller de Tesis de Maestría del 4.º semestre"

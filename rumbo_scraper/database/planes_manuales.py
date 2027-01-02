@@ -6,6 +6,8 @@ careers (``entregables/planes_caba_pendientes.csv``): the link of the plan
 they copied from, one subject per line ("2 | Derecho Civil I", or the name
 alone when the plan gives no year), who copied it and who checked it.
 
+A postgraduate's row gives ``posgrado_id`` in place of ``carrera_id``.
+
 A row is taken only when:
 
 - its career exists and has no subjects yet;
@@ -45,6 +47,18 @@ RESULTADO = Path("data/planes_manuales_resultado.csv")
 REVISADOS = Path("data/planes_revisados_a_mano.json")
 COLUMNA_MATERIAS = "materias (una por renglón: año | nombre)"
 _IMAGEN = re.compile(r"(?i)\.(?:png|jpe?g|webp|gif)$")
+# Names the verifier's reading of a document does not say, seen in it and accepted by the user one by one, for one
+# career and one document. Any other missing name still sends the row back.
+ACEPTADOS_SIN_LEER: dict[tuple[str, str], frozenset[str]] = {
+    # Instituto Técnico Renault, Motores: a scanned table. 2026-12-26.
+    ("9a77de8d-64be-4c84-b18b-d5f679f47bde", "http://itr.edu.ar/docs/terciario/EstructuraCurricularPlan2022.pdf"):
+        frozenset({"Educación Digital I", "Diseño Automotriz I", "Diseño Automotriz II",
+                   "Gestión de las Organizaciones", "Electromovilidad II"}),
+    # ESIL, Industrias Lácteas: the cell cuts the name, whose end is elsewhere in the PDF's text. 2026-12-26.
+    ("96e088f1-3f02-41a6-b9cb-a7f82762a3cf",
+     "https://www.escueladelecheria.edu.ar/views/pdfs/Plan-estudio-Industrias-Lacteas-1099-2026.pdf"):
+        frozenset({"Herramientas Digitales para la Industria Láctea"}),
+}
 
 
 def materias_de(texto: str) -> list[tuple[str, int | None]] | str:
@@ -120,6 +134,11 @@ def revisar(fila: dict[str, str], carrera: dict[str, Any] | None, universidad: d
     link = (fila.get("link_del_plan_usado") or "").strip()
     if not link:
         return "falta el link del plan usado", [], False
+    # A plan printed across two pictures or documents of the university's own site (UNSJ's Geotermia Aplicada,
+    # its table in two images) gives both links, one per line: each must be official and read, and every name
+    # must be in one of them.
+    if len(link.split()) > 1:
+        return _revisar_en_varios(fila, carrera, universidad, link.split(), fuentes)
     avalado = None
     if not v.es_oficial(link, universidad["sitio_web"]):
         avalado = enlazado_desde_la_universidad(link, (fila.get("donde_buscar") or "").strip(), universidad["sitio_web"], fuentes)
@@ -139,7 +158,8 @@ def revisar(fila: dict[str, str], carrera: dict[str, Any] | None, universidad: d
     # subject must be written in it. Only a picture copied by two people may
     # go on their word when its OCR does not read a name.
     leida = fuentes.leer(avalado, avalada=True) if avalado else fuentes.leer(link)
-    faltan = [n for n, _ in materias if not v.dice(leida["texto"], n)] if leida["ok"] else []
+    aceptados = ACEPTADOS_SIN_LEER.get((carrera["id"], link), frozenset())
+    faltan = [n for n, _ in materias if n not in aceptados and not v.dice(leida["texto"], n)] if leida["ok"] else []
     if not (imagen and not por_ia):
         if not leida["ok"]:
             return "no se pudo leer el link (¿es el documento del plan?)", materias, False
@@ -168,6 +188,39 @@ def revisar(fila: dict[str, str], carrera: dict[str, Any] | None, universidad: d
     return "", materias, imagen
 
 
+def _revisar_en_varios(fila: dict[str, str], carrera: dict[str, Any], universidad: dict[str, Any],
+                       links: list[str], fuentes: Any) -> tuple[str, list[tuple[str, int | None]], bool]:
+    """``revisar`` for a row whose plan spans several documents: no document
+    on anyone's word, every name read in one of them."""
+    for link in links:
+        if not v.es_oficial(link, universidad["sitio_web"]):
+            return f"el link no es del sitio oficial ({urlparse(link).netloc})", [], False
+    cargo = (fila.get("cargado_por") or "").strip()
+    reviso = (fila.get("revisado_por") or "").strip()
+    if not cargo.lower().startswith(("ia", "lector")) and (not cargo or not reviso or cargo.lower() == reviso.lower()):
+        return "faltan dos personas distintas en cargado_por y revisado_por", [], False
+    materias = materias_de(fila.get(COLUMNA_MATERIAS) or "")
+    if isinstance(materias, str):
+        return materias, [], False
+    textos = []
+    for link in links:
+        leida = fuentes.leer(link)
+        if not leida["ok"]:
+            return f"no se pudo leer el link {link}", materias, False
+        textos.append(leida["texto"])
+    # (Names the user accepted unread are keyed, like a single document's, by the first link.)
+    aceptados = ACEPTADOS_SIN_LEER.get((carrera["id"], links[0]), frozenset())
+    faltan = [n for n, _ in materias if n not in aceptados and not any(v.dice(t, n) for t in textos)]
+    if faltan:
+        return "no figuran en los documentos: " + "; ".join(faltan[:5]) + (" …" if len(faltan) > 5 else ""), \
+            materias, False
+    nombre = carrera["nombre_carrera"]
+    if not (_parece_el_plan_entero(nombre, materias, carrera.get("duracion_anios"))
+            or _plan_corto_entero(materias, carrera.get("duracion_anios"), nombre)):
+        return "no parece el plan completo (pocas materias o faltan años)", materias, False
+    return "", materias, False
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Cargar los planes copiados a mano")
     parser.add_argument("planilla", type=Path)
@@ -183,13 +236,19 @@ def main() -> None:
     universidades = {u["id"]: u for u in select_all(client.table("universidades").select("id,nombre_corto,sitio_web"))}
     carreras = {c["id"]: c for c in select_all(client.table("carreras").select(
         "id,universidad_id,nombre_carrera,duracion_anios"))}
-    con_materias = {m["carrera_id"] for m in select_all(client.table("materias").select("carrera_id")) if m["carrera_id"]}
+    # A postgraduate's row names it by ``posgrado_id`` (its resolution copied the same way); it is judged as a career
+    # of that name with no stored duration.
+    carreras.update({p["id"]: {"id": p["id"], "universidad_id": p["universidad_id"], "nombre_carrera": p["nombre_programa"],
+                               "duracion_anios": None, "posgrado": True}
+                     for p in select_all(client.table("posgrados").select("id,universidad_id,nombre_programa"))})
+    con_materias = {m["carrera_id"] or m["posgrado_id"] for m in select_all(client.table("materias").select(
+        "carrera_id,posgrado_id")) if m["carrera_id"] or m["posgrado_id"]}
 
     resultado, insertar, planes = [], [], []
     revisados = json.loads(REVISADOS.read_text()) if REVISADOS.exists() else {}
     por_sitio: dict[str, Any] = {}
     for fila in filas:
-        carrera = carreras.get((fila.get("carrera_id") or "").strip())
+        carrera = carreras.get((fila.get("carrera_id") or fila.get("posgrado_id") or "").strip())
         universidad = universidades.get(carrera["universidad_id"]) if carrera else None
         sitio = universidad["sitio_web"] if universidad else ""
         fuentes = por_sitio.setdefault(sitio, Fuentes(sitio))
@@ -202,13 +261,16 @@ def main() -> None:
         if motivo:
             continue
         con_materias.add(carrera["id"])
-        corto, link = universidad["nombre_corto"], fila["link_del_plan_usado"].strip()
+        # (Of a plan in several documents, the first is kept as its source; the verifier also reads the
+        # documents the programme's page links.)
+        corto, link = universidad["nombre_corto"], fila["link_del_plan_usado"].split()[0]
         vistas: set[str] = set()
         for nombre, anio in materias:
             if nombre.lower() not in vistas:
                 vistas.add(nombre.lower())
-                insertar.append({"universidad_id": universidad["id"], "carrera_id": carrera["id"],
-                                 "nombre_materia": nombre, "anio_cursada": anio})
+                propio = "posgrado_id" if carrera.get("posgrado") else "carrera_id"
+                insertar.append({"universidad_id": universidad["id"], "carrera_id": None, "posgrado_id": None,
+                                 propio: carrera["id"], "nombre_materia": nombre, "anio_cursada": anio})
         planes.append({"universidad": corto, "documento": link, "carrera": {"nombre_carrera": carrera["nombre_carrera"]}})
         if imagen:
             revisados.setdefault(corto.lower(), {})[carrera["nombre_carrera"]] = {

@@ -1,0 +1,132 @@
+# Nombres cotejados a la vista contra su malla el 2026-12-29. Falta la aceptación del usuario.
+
+# cenco
+Administración
+Administración Pública
+Bienestar y Seguridad Social
+Ciencias Políticas
+Contabilidad
+Costos y Gestión Presupuestaria Pública
+Desarrollo Psicosocial y Emocional del Niño al adolescente
+Desarrollo Psicosocial y Emocional del Niño y del Preadolescente
+Desarrollo de Personas
+Didáctica para la Iniciación Matemática en el Párvulo
+Dinámica Laboral del TNS en Asistente de Aula
+Dinámica Laboral del TNS en Educación Parvularia
+Dinámica Laboral del TNS en Inspector Educacional
+Estados Financieros Bajo IFRS y NICSP
+Evaluación de Desempeño y Sistemas de Compensaciones
+Fundamentos de Hardware y Software
+Gestión de Calidad
+Gestión de Proyectos Públicos
+Gestión de Remuneraciones en el Sector Público
+Gestión y control de Operaciones
+Inclusión y Necesidades Educativas Especiales
+Inglés Aplicado
+Legislación Laboral y Comercial
+Legislación Laboral y Previsional
+Legislación Tributaria
+Lenguajes Artísticos Integrados en Educación Parvularia
+Matemáticas Financieras
+Planificación del Recurso Humano
+Prevención de Riesgos y Primeros Auxilios en Educación
+Psicología Educativa
+Psicología Laboral
+Remuneraciones
+Seguridad Industrial
+Seguridad Laboral e Higiene Ambiental
+Sistemas Educativos Obligatorios en Chile
+Ética y Responsabilidad
+
+# cftaysen
+Control, automatización y programación de PLC
+Creatividad y recursos didácticos
+Cuidados de enfermería médico quirúrgicos
+Diseño de planos eléctricos
+Diversidad, inclusión e interculturalidad
+Escuela, familia, comunidad y redes de apoyo
+Gestión de proyectos turísticos
+Inspección de obras eléctricas
+Introducción a la educación parvularia y al primer ciclo de educación general básica
+Literatura infantil y teatro
+Metodología y evaluación
+Psicología del desarrollo evolutivo
+Psicomotricidad infantil
+Taller integrado de turismo
+Taller práctico integrativo
+Teoría del aprendizaje
+
+# cftmaule
+Comunicación inclusiva (lenguaje braille)
+Dirección y suspensión de frenos
+Formación I: nivelación competencias básicas
+Formación III: vida sana
+Herramientas de precisión
+Introducción a las transmisiones
+Modelos de apoyo para trastornos del lenguaje
+Proyecto integrador: práctica I (aprendizaje basado en retos)
+Proyecto integrador: práctica II (aprendizaje basado en problemas)
+Proyecto integrador: práctica III (A + S)
+Taller de física aplicada y electricidad
+Taller de sistema de tracción o transmisión
+Taller de sistema inyección a diesel
+
+# juanbohon
+Autonomía y Habilidades para la Vida
+Electricidad en Corriente Alterna
+Electricidad en Corriente Continua
+Instalaciones Eléctricas Domiciliarias e Industriales
+Interpretación de Planos Eléctricos P&ID
+Legislación Laboral y Seguridad Social
+Mantenimiento Preventivo de Máquinas y Equipos Electromecánicos
+Máquinas y Equipos Industriales
+Neurodiversidad y Neurodivergencia
+Políticas y Legislación de Inclusión y Diversidad
+Protecciones Eléctricas y Puesta a Tierra
+Sistemas Electroneumáticos y Electrohidráulicos
+Taller de Habilidades Sociales
+Tecnologías de la Información
+
+# losrios
+Técnicas básicas de enfermería y esterilización
+
+# inacap_b
+Auditoría IT/OT
+Innovación y Emprendimiento I
+Resolución de Problemas en Álgebra
+
+# inacap_c
+Integración Segura de Sistemas Clínicos
+Probabilidades
+
+# Caaguazú (Paraguay)
+Administración II
+Administración de Ventas, Créditos y Cobranzas
+Auditoría Impositiva II
+Auditoría Tributaria
+Contabilidad General
+Contrataciones Públicas II
+Delitos e Infracciones Fiscales I
+Delitos e Infracciones Fiscales II
+Desarrollo y Crecimiento Económico
+Econometría I
+Economía Bancaria y Crediticia
+Economía del Paraguay
+Finanzas Corporativas
+Formulación y Evaluación de Proyectos II
+Historia del Pensamiento Económico
+Impuesto al Consumo II
+Legislación Comercial
+Legislación Laboral
+Macroeconomía I
+Matemática Financiera II
+Matemática para Economistas I
+Matemática para Economistas II
+Microeconomía II
+Organización, Sistemas y Métodos II
+Procedimientos Tributarios
+Seminario de Tributación II
+Taller de Casos Prácticos
+Teorías de las Ciencias Políticas
+Tributación III
+Tributación IV

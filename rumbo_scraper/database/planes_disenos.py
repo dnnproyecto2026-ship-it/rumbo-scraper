@@ -35,7 +35,7 @@ from typing import Any
 from rumbo_scraper.database.planes_documentos import (CACHE, _FUERA_DEL_PLAN, _parece_el_plan_entero,
                                                       guardar_las_fuentes)
 from rumbo_scraper.database.terciarios import REGISTRO
-from rumbo_scraper.parsers import disenos_chaco, disenos_ronda5, disenos_santa_fe, disenos_sur, disenos_caba_cba, disenos_centro, disenos_litoral, disenos_noa, disenos_pba, planes_sitios
+from rumbo_scraper.parsers import disenos_caba_artes, disenos_chaco, disenos_la_rioja, disenos_ronda5, disenos_santa_fe, disenos_sur, disenos_caba_cba, disenos_centro, disenos_litoral, disenos_noa, disenos_pba, planes_sitios
 from rumbo_scraper.verificacion import es_oficial
 
 
@@ -292,6 +292,9 @@ DISENOS: dict[str, dict[str, tuple[str, Any]]] = {
     # Santa Fe's designs (Res. 528/09 and 529/09), as its Escuela Normal
     # Superior N° 35 publishes them on its INFoD site.
     "Santa Fe": {
+        "Profesorado de Artes Visuales": (
+            "https://isfda-sfe.infd.edu.ar/sitio/profesorado-de-artes-visuales/",
+            disenos_santa_fe.plan_sfe_artes_visuales),
         "Profesorado de Lengua y Literatura": (
             "https://isp15-sfe.infd.edu.ar/sitio/wp-content/uploads/2024/09/Profesorado-en-Lengua-y-Literatura.pdf",
             planes_sitios.plan_tablas_pdf_con_titulo),
@@ -615,10 +618,12 @@ DE_ALGUNOS_INSTITUTOS: list[tuple[str, str, str, Any, str]] = [
      disenos_caba_cba.plan_caba_secuencia_cuatrimestres, r"(?i)\bA-(691|825|1239|1243|1462|1493)\b|Tezza|Escuela Central de Especialidades Param|Fundación Docencia e Investigación para la Salud|Superior de Ciencias de la Salud$|Madre Deus|\bFacultar\b"),
     ("Ciudad Autónoma de Buenos Aires", "Profesorado de Educación Inicial",
      "https://ens5-caba.infd.edu.ar/sitio/wp-content/uploads/2025/10/Plan-de-Estudios-Aprobado-PEI-%E2%80%93-RES-N%C2%B0893-25-%E2%80%93-MEDGC-2026.pdf",
-     disenos_caba_cba.plan_caba_secuencia, r"\bA-(29|58|74|238|338|399|492|587|672|730|792|817|1282|1283|1486|1532)\b|Escuela Normal Superior N° ?0?(1|3|4|5|6|7|8|9|10|11)\b|Juan B\.\s?Justo|Eccleston"),
+     disenos_caba_cba.plan_caba_secuencia, r"\bA-(29|58|74|238|338|399|492|587|672|730|792|817|1282|1283|1486|1532)\b|Escuela Normal Superior N° ?0?(1|3|4|5|6|7|8|9|10|11)\b|Juan B\.\s?Justo|Eccleston|Instituto San Ambrosio|Sh\. I\. Agnon|Instituto Nuestra Señora de las Nieves|Conservaci[oó]n de la Fe N° ?5|Buen Perpetuo Socorro|Nuestra Señora de Fátima|Instituto Saint Jean"),
     ("Ciudad Autónoma de Buenos Aires", "Profesorado de Educación Primaria",
      "https://ens5-caba.infd.edu.ar/sitio/wp-content/uploads/2025/10/Plan-de-Estudios-Aprobado-PEP-%E2%80%93-RES-N%C2%B0-890-25-%E2%80%93-MEDGC-2026.pdf",
-     disenos_caba_cba.plan_caba_secuencia, r"\bA-(29|58|74|86|238|338|492|587|672|730|792|817|1282|1283|1390|1486|1496|1522|1532)\b|Escuela Normal Superior N° ?0?(1|2|3|4|5|7|8|9|10|11)\b|Juan B\.\s?Justo"),
+     # Four private institutes of the Res. 890/25 Annex II carry no A-number in the catalogue's names (A-0238, A-0338,
+     # A-0492, A-0587): matched by name. San Cayetano A-101 and Santa Ana y San Joaquín A-252 are not in the annex.
+     disenos_caba_cba.plan_caba_secuencia, r"\bA-(29|58|74|86|238|338|492|587|672|730|792|817|1282|1283|1390|1486|1496|1522|1532)\b|Escuela Normal Superior N° ?0?(1|2|3|4|5|7|8|9|10|11)\b|Juan B\.\s?Justo|Instituto Nuestra Señora de las Nieves|Conservaci[oó]n de la Fe N° ?5|Buen Perpetuo Socorro|Instituto Saint Jean"),
     ("Ciudad Autónoma de Buenos Aires", "Profesorado de Danza con Orientación en Danza Clásica",
      "https://ramicone-caba.infd.edu.ar/sitio/wp-content/uploads/2021/03/PLAN-DE-ESTUDIO-PROF.-DANZA-CLASICA.pdf",
      disenos_caba_cba.plan_caba_danza_ramicone, r"^Instituto Superior de Formación Artística Nelly Ramicone$"),
@@ -668,6 +673,16 @@ DE_ALGUNOS_INSTITUTOS: list[tuple[str, str, str, Any, str]] = [
     ("Córdoba", "Tecnicatura Superior en Diseño Gráfico",
      "https://esbagomezclara-cba.infd.edu.ar/sitio/plan-de-estudios-3/",
      disenos_caba_cba.plan_cba_pagina_diseno_grafico, r"^Escuela Superior de Bellas Artes Emiliano Gómez Clara$"),
+    # One plan for the province's own institutes: Res. 1580/18 (Marketing Digital) and 1000/13 (Maquinarias), as the
+    # ministry's "Oferta académica superior 2025" gives them. Named here, the ones the 2026 registry has as Estatal.
+    ("Córdoba", "Tecnicatura Superior en Marketing Digital",
+     "https://ensvslasvarillas-cba.infd.edu.ar/sitio/tecnico-superior-en-marketing-digital/",
+     disenos_caba_cba.plan_cba_pagina_marketing_digital,
+     r"^(?:Instituto Superior Villa del Rosario|Instituto Tecnológico Foro de los Ríos"
+     r"|Escuela Superior de Comercio y Bachillerato|Instituto Superior Zarela Moyano de Toledo)$"),
+    ("Córdoba", "Tecnicatura Superior en Maquinarias y Equipos Agropecuarios",
+     "https://ensvslasvarillas-cba.infd.edu.ar/sitio/tecnicatura-superior-en-maquinarias-y-equipos-agropecuarios/",
+     disenos_caba_cba.plan_cba_pagina_maquinarias, r"^Instituto Superior Zarela Moyano de Toledo$"),
 ]
 
 
@@ -983,6 +998,14 @@ DE_ALGUNOS_INSTITUTOS += [
     ('La Rioja', 'Profesorado de Matemática',
      'https://ifdcjvgonzalez-lrj.infd.edu.ar/sitio/wp-content/uploads/2019/03/Diseño-Curricular-Matemática.pdf',
      disenos_sur.plan_campos_rioja, ''),
+    # Its Lengua y Literatura design (Res. 1064/14), as the INFoD's CEDOC keeps it. The design says it is "vigente para
+    # las cohortes 2014-2018", but Res. MECyT 1549/19 (published by the ISFD Cavero) gives it a new regime of
+    # correlatives "para la cohorte 2019 y subsiguientes" and names the four state institutes that teach it: only them
+    # (the private Torres Molina adds Teología to the plan).
+    ('La Rioja', 'Profesorado de Lengua y Literatura',
+     'https://cedoc.infd.edu.ar/wp-content/uploads/2020/01/La_Rioja_LyL_1_2.pdf',
+     disenos_la_rioja.plan_la_rioja_unidades,
+     r"Albino Sánchez Barros|Lengua y Literatura, Historia y Matemática|Gregorio Cavero|Eusebio N\.? ?Pa[eé]z"),
     ('La Rioja', 'Tecnicatura Superior en Actividades de Montaña - Guía de Trekking en Cordilleraontaña',
      'https://ifdcpaez-lrj.infd.edu.ar/sitio/wp-content/uploads/2021/10/Plan-de-Estudios-Tec-Montana.pdf',
      disenos_sur.plan_tablas_por_anio, ''),
@@ -1073,6 +1096,15 @@ DE_ALGUNOS_INSTITUTOS += [
     ('Neuquén', 'Profesorado de Educación Secundaria en Biología',
      'https://isfd14-nqn.infd.edu.ar/sitio/wp-content/uploads/2025/03/PlanEstudioBiologia.pdf',
      disenos_sur.plan_tablas_por_anio, ''),
+    # The province's Plan N° 662, which its five music schools give, as the Zapala school's page lists it.
+    ('Neuquén', 'Profesorado de Música',
+     'https://esmz-nqn.infd.edu.ar/sitio/pre-grado/plan-de-estudios/',
+     disenos_santa_fe.plan_neuquen_musica_662, ''),
+    # The province's Plan N° 688 of Educación Física, as the private IFES lists it on its own page (its Neuquén and
+    # Zapala offers); IFD N° 2's is only on neuquen.edu.ar and Séneca's page gives the older Plan 525 with names joined.
+    ('Neuquén', 'Profesorado de Educación Física',
+     'https://ifes.edu.ar/carreras/educacion-fisica',
+     disenos_sur.plan_ifes_educacion_fisica, '^Instituto de Formación y (?:Educación|Enseñanza) Superior$'),
     ('Chaco', 'Profesorado de Química',
      'https://isfdsarmiento-cha.infd.edu.ar/sitio/wp-content/uploads/2022/03/Disenio_de_quimica.pdf',
      disenos_sur.plan_quimica_chaco, ''),
@@ -1147,6 +1179,18 @@ DE_ALGUNOS_INSTITUTOS += [
     ('Ciudad Autónoma de Buenos Aires', 'Tecnicatura Superior en Gestión Ambiental',
      'https://www.ias.org.ar/wp-content/uploads/2022/09/GA-2021-Presencial-724x1024.png',
      disenos_santa_fe.plan_ias_gestion_ambiental, '^(?:Instituto\\ Privado\\ Escuela\\ Superior\\ de\\ Seguridad\\ e\\ Higiene\\ Industrial)$'),
+    # The same institutes list the career twice, with and without the orientation; their only Educación Especial
+    # orientation is Discapacidad Intelectual (the other orientations are ISP 8's and ISP 16's), so the plain row is that plan.
+    ('Santa Fe', 'Profesorado de Educación Especial',
+     'https://isp2-sfe.infd.edu.ar/sitio/wp-content/uploads/sitio/PLAN_DE_ESTUDIOSDISCAPACITADOS_INTELECTUALES.pdf',
+     disenos_noa.plan_santa_fe_horas,
+     '^(?:Instituto\\ Superior\\ de\\ Profesorado\\ N°\\ 2\\ Dr\\.\\ Joaquin\\ V\\.\\ Gonzalez|Instituto\\ Superior\\ de\\ Profesorado\\ N°\\ 5\\ Perito\\ Francisco\\ Moreno|Instituto\\ de\\ Educación\\ Superior\\ N°\\ 7\\ Brigadier\\ Estanislao\\ Lopez)$'),
+    ('Santa Fe', 'Profesorado de Educación Especial con orientación en Sordos e Hipoacúsicos',
+     'https://isp16-sfe.infd.edu.ar/sitio/plan-de-estudios-3/',
+     disenos_santa_fe.plan_isp16_sordos, '^(?:Instituto\\ Superior\\ de\\ Profesorado\\ N°\\ 16\\ Dr\\.\\ Bernardo\\ A\\.\\ Houssay)$'),
+    ('Santa Fe', 'Profesorado de Educación Especial Orientación en Ciegos y Disminuidos Visuales',
+     'https://isp16-sfe.infd.edu.ar/sitio/plan-de-estudios-7/',
+     disenos_santa_fe.plan_isp16_ciegos, '^(?:Instituto\\ Superior\\ de\\ Profesorado\\ N°\\ 16\\ Dr\\.\\ Bernardo\\ A\\.\\ Houssay)$'),
     ('Santa Fe', 'Profesorado de Educación Especial Orientación en Ciegos y Disminuidos Visuales',
      'https://www.ispbrown.edu.ar/portal/index.php/profesorado-de-educacion-especial-con-orientacion-en-ciegos-y-disminuidos-visuales',
      disenos_santa_fe.plan_ispbrown_numerado, '^(?:Instituto\\ Superior\\ de\\ Profesorado\\ N°\\ 8\\ Alte\\.\\ Guillermo\\ Brown)$'),
@@ -1466,6 +1510,9 @@ def _registrar_los_hallados() -> None:
     DISENOS.setdefault("Corrientes", {})["Tecnicatura Superior en Desarrollo de Software"] = (
         "https://ifdferreyra-crr.infd.edu.ar/sitio/wp-content/uploads/2023/05/DISENO-T.S.-DESARROLLO-DE-SOFTWARE.pdf",
         disenos_litoral.plan_cuatrimestres_corrientes)
+    DISENOS.setdefault("Corrientes", {})["Profesorado de Biología"] = (
+        "https://cedoc.infd.edu.ar/wp-content/uploads/2020/01/Corrientes_Biologia_completo.pdf",
+        disenos_santa_fe.plan_corrientes_biologia)
     DISENOS.setdefault("Corrientes", {})["Profesorado de Inglés"] = (
         "https://iscontte-crr.infd.edu.ar/sitio/wp-content/uploads/sitio/ProfesoradoIngles.pdf",
         disenos_litoral.plan_numeradas_corrientes)
@@ -1558,6 +1605,319 @@ DE_ALGUNOS_INSTITUTOS += [
     # Santiago del Estero's jurisdictional design of the rural orientation, as ISFD 1 publishes it (a picture per year).
     ("Santiago del Estero", "Profesorado de Educación Primaria con orientación en Educación Rural",
      "https://isfd1-sgo.infd.edu.ar/sitio/plan-de-est-orient-ruralidad/", disenos_santa_fe.plan_sgo_primaria_rural, ""),
+    # Its Inglés teaching degree: ISFD 1's plan (a picture per year) for ISFD 1 only, and the private San José's own plan,
+    # which differs (Teología, split units), for San José; the other institutes publish none. ISFD 1's pictures are
+    # small and the verifier's OCR reads too few of their names: that one waits for the user's acceptance.
+    ("Santiago del Estero", "Profesorado de Inglés",
+     "https://isfd1-sgo.infd.edu.ar/sitio/plan-de-estudios/", disenos_santa_fe.plan_sgo_ingles_isfd1,
+     r"^Instituto Superior de Formación Docente N° 1$"),
+    ("Santiago del Estero", "Profesorado de Inglés",
+     "https://isanjose-sgo.infd.edu.ar/sitio/plan-de-estudios-2/", disenos_santa_fe.plan_sgo_ingles_san_jose,
+     r"^Instituto San José Ll-2$"),
+]
+
+
+# Santiago del Estero's jurisdictional design of the Historia teaching degree (DCJ), as ISFD 1 publishes it.
+DISENOS.setdefault("Santiago del Estero", {})["Profesorado de Historia"] = (
+    "https://isfdc1-sgo.infd.edu.ar/sitio/dcj-historia/upload/DISEN_O_CURRICULAR_HISTORIA_version_borrador.pdf",
+    disenos_santa_fe.plan_santiago_historia)
+
+# Santiago del Estero's Geografía teaching degree (Res. 1265/13), as ISFD N° 3 of Fernández publishes its structure.
+DISENOS.setdefault("Santiago del Estero", {})["Profesorado de Geografía"] = (
+    "https://ifd3-sgo.infd.edu.ar/sitio/wp-content/uploads/2020/02/Taller-Proped%C3%A9utico-2020-GEOGRAFIA.pdf",
+    disenos_santa_fe.plan_santiago_geografia)
+
+# Santiago del Estero's Economía teaching degree: the jurisdictional design as the DES publishes it (2014).
+DISENOS.setdefault("Santiago del Estero", {})["Profesorado de Economía"] = (
+    "https://des-sgo.infd.edu.ar/sitio/upload/Prof._Econom%EDa_DOCUMENTO_EN_PROCESO_DE_APROBACI%D3N.pdf",
+    disenos_santa_fe.plan_santiago_economia)
+
+# Chaco's Educación Física design (Res. 0277/17), as the Quitilipi institute publishes it; the province's institutes
+# name the career both ways.
+for _carrera in ("Profesorado de Educación Física", "Profesorado de Educación Superior en Educación Física"):
+    DISENOS.setdefault("Chaco", {})[_carrera] = (
+        "https://insquitilipi-cha.infd.edu.ar/sitio/wp-content/uploads/2025/07/Resol-0277_17-DC-EDUC-FISICA-nuevo.pdf",
+        disenos_santa_fe.plan_chaco_educacion_fisica)
+
+# Chaco's design of the Artes Visuales teaching degree, Pintura orientation (Res. 7603/14), from Castelli's IES.
+# DORMANT unless the verifier's OCR reads the photographed scan (in the scheduled task's sandbox tesseract reads nothing).
+DISENOS.setdefault("Chaco", {})["Profesorado de Artes Visuales con orientación en Pintura"] = (
+    "https://inscastelli-cha.infd.edu.ar/sitio/wp-content/uploads/2021/10/PE-ARTES-VISUALES-RESOLUCION-7603-14-2015.pdf",
+    disenos_santa_fe.plan_chaco_artes_visuales_pintura)
+
+# Misiones' design for Educación Inicial (Res. 183/24), linked by the ministry's repository (repomecyt.blogspot.com).
+DISENOS.setdefault("Misiones", {})["Profesorado de Educación Inicial"] = (
+    "https://drive.google.com/uc?export=download&id=1vj-IaRhGkz-kS7OVSrtnTKRQgDO4jFZx",
+    disenos_santa_fe.plan_misiones_inicial)
+
+# Corrientes' jurisdictional design of the Historia teaching degree (Res. 4657/15), as the national ministry publishes it.
+DISENOS.setdefault("Corrientes", {})["Profesorado de Historia"] = (
+    "https://www.mec.gob.ar/descargas/Documentos/Disenos%20Curriculares/Educacion%20Superior/ProfesoradoHistoria.pdf",
+    disenos_santa_fe.plan_corrientes_historia)
+
+# Corrientes' jurisdictional designs of the Economía and Ciencias de la Administración teaching degrees (2013), as the
+# province's ministry publishes them.
+DISENOS.setdefault("Corrientes", {})["Profesorado de Economía"] = (
+    "https://www.mec.gob.ar/descargas/Documentos/Disenos%20Curriculares/Educacion%20Superior/ProfesoradoEconomia.pdf",
+    disenos_santa_fe.plan_corrientes_economia)
+DISENOS.setdefault("Corrientes", {})["Profesorado de Ciencias de la Administración"] = (
+    "https://www.mec.gob.ar/descargas/Documentos/Disenos%20Curriculares/Educacion%20Superior/ProfesoradoAdministracion.pdf",
+    disenos_santa_fe.plan_corrientes_administracion)
+# Its Geografía teaching degree (2012), from the same directory.
+DISENOS.setdefault("Corrientes", {})["Profesorado de Geografía"] = (
+    "https://www.mec.gob.ar/descargas/Documentos/Disenos%20Curriculares/Educacion%20Superior/ProfesoradoGeografia.pdf",
+    disenos_santa_fe.plan_corrientes_geografia)
+
+# Buenos Aires' design of the technology teaching degree in Equipos e Instalaciones Electromecánicas (Res. 4435/00,
+# Annex I), as abc.gob.ar publishes it; the institutes name the career both ways.
+for _carrera in ("Profesorado de Educación Secundaria en Tecnologías c/orient. en Equipos e Instalaciones Electromecánicas",
+                 "Profesorado en Tecnologías de Equipos e Instalaciones Electromecánicas"):
+    DISENOS.setdefault("Buenos Aires", {})[_carrera] = (
+        "https://abc.gob.ar/secretarias/sites/default/files/2021-12/Anexo_I-Res_4435%20tecnicaturas%20superiores.pdf",
+        disenos_santa_fe.plan_pba_tecnologias_electromecanicas)
+
+# Corrientes' design of the Bibliotecología tecnicatura, as the province's Dirección General de Nivel Superior publishes it.
+DISENOS.setdefault("Corrientes", {})["Tecnicatura Superior en Bibliotecología"] = (
+    "https://superior.mec.gob.ar/documento/02-documentos/curriculares/tecnicaturas/DC-Tec-Bibliotecologia.pdf",
+    disenos_santa_fe.plan_corrientes_bibliotecologia)
+
+# Chaco's design of the Intercultural Bilingüe teaching degree for primary school (Res. 7628/14, Annex I), as Pampa del
+# Indio's IES publishes it; the institutes name the career both ways. DORMANT until the user accepts the nine names the
+# verifier's OCR of the photographed scan reads broken (see disenos_santa_fe._CHACO_EIB_SIN_LEER).
+for _carrera in ("Profesorado de Educación Intercultural Bilingüe", "Profesorado de Intercultural Bilingüe"):
+    DISENOS.setdefault("Chaco", {})[_carrera] = (
+        "https://inspampadelindio-cha.infd.edu.ar/sitio/wp-content/uploads/2020/04/Plan-de-Estudio-del-Professorado-EIB-Primaria-2015.pdf",
+        disenos_santa_fe.plan_chaco_intercultural_bilingue)
+
+# Chaco's design of the Educación Especial teaching degree, Discapacidad Intelectual orientation (Res. 7591/14; its plan,
+# Res. 7629/14 Annex I), as San Fernando Rey's IES publishes it.
+DISENOS.setdefault("Chaco", {})["Profesorado de Educación Especial con orientación en Discapacidad Intelectual"] = (
+    "https://ispsfrey-cha.infd.edu.ar/sitio/upload/Plan_de_Estudios_PROF_intelectuales.pdf",
+    disenos_santa_fe.plan_chaco_especial_intelectual)
+
+# Entre Ríos' Educación Tecnológica teaching degree (Res. 4798/15 CGE), jurisdictional: the INFoD lists it as the
+# "Profesorado de Tecnología" of all seven institutes; its plan as ISDICA's page publishes it.
+DISENOS.setdefault("Entre Ríos", {})["Profesorado de Tecnología"] = (
+    "https://isptconcordia-ers.infd.edu.ar/sitio/plan-de-estudios/",
+    con_titulo(disenos_centro.plan_concordia_tecnologica, "Profesorado de Educación Tecnológica", 4))
+
+# Catamarca's (2014 design) and Santa Fe's (Res. 2719/14) Educación Tecnológica teaching degrees, jurisdictional: the
+# INFoD lists them as the "Profesorado de Tecnología" (title "Profesor/a de Educación Tecnológica") of four institutes
+# each; the same design and reader as the career under its own name.
+for _provincia in ("Catamarca", "Santa Fe"):
+    _url, _lector = DISENOS[_provincia]["Profesorado de Educación Tecnológica"]
+    DISENOS[_provincia]["Profesorado de Tecnología"] = (
+        _url, con_titulo(_lector, "Profesorado de Educación Tecnológica", 4))
+
+# Entre Ríos' Ciencia Política teaching degree (Res. 4800/15 CGE), jurisdictional; the design on the DES's site is a
+# scan, the plan as the correlatives app of Concordia's Profesorado Superior de Ciencias Sociales carries it.
+DISENOS.setdefault("Entre Ríos", {})["Profesorado de Ciencia Política"] = (
+    "https://iscsconcordia-ers.infd.edu.ar/sitio/app-correlativas-profesorado-de-ciencia-politica/",
+    con_titulo(disenos_centro.plan_concordia_ciencia_politica, "Profesorado de Educación Secundaria en Ciencia Política", 4))
+
+# Entre Ríos' Ciencias de la Educación teaching degree (Res. 4796/15 CGE), jurisdictional; the design on the DES's site is
+# a scan, the plan as the page of Gualeguaychú's ISPED D-149 carries it (34 units in 5 years, the UDI left out).
+DISENOS.setdefault("Entre Ríos", {})["Profesorado de Ciencias de la Educación"] = (
+    "https://isped-ers.infd.edu.ar/sitio/plan-de-estudio-ciencias/",
+    con_titulo(disenos_centro.plan_isped_ciencias_educacion, "Profesorado de Educación Superior en Ciencias de la Educación", 5))
+
+# Entre Ríos' Filosofía (Res. 4793/15 CGE) and Psicología (Res. 4797/15 CGE) teaching degrees, jurisdictional; the
+# designs on the DES's site are scans, the plans as the Instituto de Profesorado "Concordia" lists them (UDI left out).
+DISENOS["Entre Ríos"]["Profesorado de Filosofía"] = (
+    "https://ippc-ers.infd.edu.ar/sitio/profesorado-de-filosofia/",
+    con_titulo(disenos_centro.plan_ippc_filosofia, "Profesorado de Educación Secundaria en Filosofía", 4))
+DISENOS["Entre Ríos"]["Profesorado de Psicología"] = (
+    "https://ippc-ers.infd.edu.ar/sitio/profesorado-de-psicologia/",
+    con_titulo(disenos_centro.plan_ippc_psicologia, "Profesorado de Educación Secundaria en Psicología", 4))
+
+# Corrientes' Educación Física teaching degree (R.M. 2614/15), from the annex of correlatives its ISEF publishes.
+DISENOS.setdefault("Corrientes", {})["Profesorado de Educación Física"] = (
+    "https://isef-crr.infd.edu.ar/sitio/wp-content/uploads/2022/04/Correlatividades-2614.pdf",
+    disenos_santa_fe.plan_corrientes_educacion_fisica)
+
+# Salta's Inglés teaching degree (Res. 1219/19), from the annex of correlatives the province's DGES publishes. DORMANT
+# until the user accepts the nine names the verifier's OCR of the scan reads broken (see disenos_santa_fe.plan_salta_ingles).
+DISENOS.setdefault("Salta", {})["Profesorado de Inglés"] = (
+    "https://dges-sal.infd.edu.ar/sitio/wp-content/uploads/2019/07/"
+    "Disp.-conjunta-129-y-143-2019-regimen-de-correlatividades-Ingl.pdf",
+    disenos_santa_fe.plan_salta_ingles)
+
+# Salta's Física, Química and Biología teaching degrees (Res. 2290/14, 511/14 and 510/14), the designs the DGES publishes.
+DISENOS["Salta"].update({
+    "Profesorado de Educación Secundaria en Física": (
+        "https://dges-sal.infd.edu.ar/sitio/profesorados/upload/Res-2290-14_1.pdf", disenos_santa_fe.plan_salta_fisica),
+    "Profesorado de Educación Secundaria en Química": (
+        "https://dges-sal.infd.edu.ar/sitio/wp-content/uploads/2018/07/Res-511-14_Prof._de_QUIMICA.pdf",
+        disenos_santa_fe.plan_salta_quimica),
+    "Profesorado de Educación Secundaria en Biología": (
+        "https://dges-sal.infd.edu.ar/sitio/profesorados/upload/Res-510-14_Prof._de_BIOLOGIA.pdf",
+        disenos_santa_fe.plan_salta_biologia),
+})
+
+# Santa Fe's Filosofía teaching degree (Res. Ministerial 425/17), from the plan's form of its Escuela Normal Superior N° 35.
+DISENOS.setdefault("Santa Fe", {})["Profesorado de Filosofía"] = (
+    "https://ens35-sfe.infd.edu.ar/sitio/wp-content/uploads/sitio/FILOSOFIA_425-2017.pdf",
+    disenos_santa_fe.plan_santa_fe_filosofia)
+
+# Catamarca's Música teaching degree (2014), as the province's Dirección de Educación Superior publishes it.
+DISENOS.setdefault("Catamarca", {})["Profesorado de Música"] = (
+    "https://des-cat.infd.edu.ar/sitio/wp-content/uploads/sitio/Disen_o_Curricular_Profesorado_de_Musica_2014_Final.pdf",
+    disenos_santa_fe.plan_catamarca_musica)
+
+# Technical degrees whose design an official page links on Google Drive (see verificacion.DOCUMENTOS_DE_LA_EDUCACION). In
+# Misiones each institute has its own resolution, so a design goes only to the institute the repository lists it for;
+# Formosa's are jurisdictional.
+DE_ALGUNOS_INSTITUTOS += [
+    ("Misiones", "Tecnicatura Superior en Higiene y Seguridad en el Trabajo",
+     "https://drive.google.com/uc?export=download&id=1KGaxuyNO8frithTHZIY-5mWP4fWEi3UN",
+     disenos_santa_fe.plan_misiones_higiene_seguridad, "^Instituto Técnico Superior Instituto Tecnológico Superior N° 2$"),
+    ("Misiones", "Tecnicatura Superior en Economía Social y Desarrollo Local",
+     "https://drive.google.com/uc?export=download&id=1jyUfj-mu8OcEV_hpRVIhvI62eKyctm_F",
+     disenos_santa_fe.plan_misiones_economia_social, "^Colegio Provincial Martín de Moussy$"),
+    ("Misiones", "Tecnicatura Superior en Bromatología",
+     "https://drive.google.com/uc?export=download&id=1IQmk00WHnG_usGyHQVfwqpsi2g4OnftC",
+     disenos_santa_fe.plan_misiones_bromatologia, "^Colegio Provincial Martín de Moussy$"),
+    ("Misiones", "Tecnicatura Superior en Gestión Ambiental",
+     "https://drive.google.com/uc?export=download&id=17wTZyeVsCOOOFap-g_yt59FEoDUqQ2NA",
+     disenos_santa_fe.plan_misiones_gestion_ambiental, "^Colegio Provincial Martín de Moussy$"),
+    ("Misiones", "Tecnicatura Superior en Seguridad Vial",
+     "https://drive.google.com/uc?export=download&id=13fQbGWcXeqksTUfdC7_PDVuBncdZesEV",
+     disenos_santa_fe.plan_misiones_seguridad_vial, "^Instituto Técnico Superior Instituto de Educación Técnica Superior en Seguridad Vial$"),
+    ("Formosa", "Tecnicatura Superior en Desarrollo de Software",
+     "https://drive.google.com/uc?export=download&id=1iatahPD7u6KpgSq99qHvCjYJwGozAO4m",
+     disenos_santa_fe.plan_formosa_listado, ""),
+    ("Formosa", "Tecnicatura Superior en Gestión de la Producción Agropecuaria",
+     "https://drive.google.com/uc?export=download&id=10pGtdFLyIo2DRdfXUtdzVYF_jKT92-oO",
+     disenos_santa_fe.plan_formosa_listado, ""),
+    ("Formosa", "Tecnicatura Superior en Tecnología de los Alimentos",
+     "https://drive.google.com/uc?export=download&id=1FooKm9IivrnhWU9qCr2ojoTML2suOxC4",
+     disenos_santa_fe.plan_formosa_listado, ""),
+]
+
+
+# Buenos Aires' technical degrees of the arts schools (Res. 13253/99 and 13255/99): jurisdictional, for every school.
+_PBA_ARTES_VISUALES = "http://catalogo.abc.gov.ar/cendie/checkFile.php?id=13253-99&doctype=RM"
+_PBA_ACTUACION = (
+    "https://abc.gob.ar/secretarias/sites/default/files/2025-12/"
+    "Resoluci%C3%B3n%20DGCYE%20N%C2%BA13255-99%20%20Tecnicatura%20de%20Actuaci%C3%B3n%20Teatral%20Estructura%20Curricular_0.pdf")
+DE_ALGUNOS_INSTITUTOS += [
+    ("Buenos Aires", "Actor/Actriz", _PBA_ACTUACION, disenos_santa_fe.plan_pba_actor, ""),
+    ("Buenos Aires", "Tecnicatura en Actuación Teatral", _PBA_ACTUACION, disenos_santa_fe.plan_pba_actor, ""),
+    ("Buenos Aires", "Tecnicatura Superior en Diseño Gráfico", _PBA_ARTES_VISUALES, disenos_santa_fe.plan_pba_diseno_grafico, ""),
+    ("Buenos Aires", "Técnico en Diseño Gráfico", _PBA_ARTES_VISUALES, disenos_santa_fe.plan_pba_diseno_grafico, ""),
+    ("Buenos Aires", "Tecnicatura Superior en Fotografía y Fotógrafo Profesional", _PBA_ARTES_VISUALES, disenos_santa_fe.plan_pba_fotografia, ""),
+    ("Buenos Aires", "Fotógrafo/a Profesional", _PBA_ARTES_VISUALES, disenos_santa_fe.plan_pba_fotografia, ""),
+    ("Buenos Aires", "Tecnicatura Superior Ilustrador Profesional", _PBA_ARTES_VISUALES, disenos_santa_fe.plan_pba_ilustrador, ""),
+    ("Buenos Aires", "Ilustrador Profesional", _PBA_ARTES_VISUALES, disenos_santa_fe.plan_pba_ilustrador, ""),
+    ("Buenos Aires", "Tecnicatura Superior Ceramista", _PBA_ARTES_VISUALES, disenos_santa_fe.plan_pba_ceramista, ""),
+    ("Buenos Aires", "Ceramista Técnico Superior", _PBA_ARTES_VISUALES, disenos_santa_fe.plan_pba_ceramista, ""),
+    ("Buenos Aires", "Tecnicatura Superior Vitralista", _PBA_ARTES_VISUALES, disenos_santa_fe.plan_pba_vitralista, ""),
+    ("Buenos Aires", "Tecnicatura Superior Escenógrafo",
+     "https://abc.gob.ar/secretarias/sites/default/files/2025-12/"
+     "Resoluci%C3%B3n%20N%C2%BA%203100-2000%20Escenopl%C3%A1sticas%20Tecnicaturas_0.pdf",
+     disenos_santa_fe.plan_pba_escenografo, ""),
+    ("Buenos Aires", "Tecnicatura Superior en Realizador de Artes Visuales",
+     "https://abc.gob.ar/secretarias/sites/default/files/2025-12/"
+     "Resoluci%C3%B3n%20N%C2%BA%20283_03%20Realizador%20en%20Artes%20VIsuales.pdf",
+     disenos_santa_fe.plan_pba_realizador, r"(?i)Pilar"),
+]
+# Buenos Aires' music technical degrees (Res. 13235/99): one plan for every instrument and genre of the same title.
+_PBA_MUSICA = "https://cbblanca-bue.infd.edu.ar/sitio/wp-content/uploads/2022/03/Anexo-Res.-13235-"
+_PBA_MUSICOS = "Cañuelas|Carlos Morel|^Escuela Superior Municipal de Música$|^Instituto Municipal de Música$"
+_PBA_MUSICA_POPULAR = (
+    "Cantante en Música Popular Folklore",
+    "Cantante en Música Popular Folklore- Jazz- Tango",
+    "Cantante en Música Popular Jazz",
+    "Cantante en Música Popular Tango",
+    "Instrumentista en Música Popular Bajo Eléctrico Folklore- Jazz- Tango",
+    "Instrumentista en Música Popular Bajo Folklore",
+    "Instrumentista en Música Popular Bajo Jazz",
+    "Instrumentista en Música Popular Bajo Tango",
+    "Instrumentista en Música Popular Batería Folklore",
+    "Instrumentista en Música Popular Batería Folklore- Jazz- Tango",
+    "Instrumentista en Música Popular Batería Jazz",
+    "Instrumentista en Música Popular Batería Tango",
+    "Instrumentista en Música Popular Charango Folklore",
+    "Instrumentista en Música Popular Contrabajo Jazz- Tango- Folklore",
+    "Instrumentista en Música Popular Guitarra Folklore",
+    "Instrumentista en Música Popular Guitarra Folklore- Tango- Jazz",
+    "Instrumentista en Música Popular Guitarra Jazz",
+    "Instrumentista en Música Popular Guitarra Tango",
+    "Instrumentista en Música Popular Percusión Folklore- Jazz- Tango",
+    "Instrumentista en Música Popular Piano Folklore",
+    "Instrumentista en Música Popular Piano Folklore- Jazz- Tango",
+    "Instrumentista en Música Popular Piano Jazz",
+    "Instrumentista en Música Popular Piano Tango",
+    "Instrumentista en Música Popular Saxo Folklore",
+    "Instrumentista en Música Popular Saxo Jazz",
+    "Instrumentista en Música Popular Saxo Tango",
+    "Instrumentista en Música Popular Saxofón Folklore- Jazz- Tango",
+    "Instrumentista en Música Popular Trombón Folklore",
+    "Instrumentista en Música Popular Trombón Jazz",
+    "Instrumentista en Música Popular Trombón Tango",
+    "Instrumentista en Música Popular Trompeta Folklore",
+    "Instrumentista en Música Popular Trompeta Jazz",
+    "Instrumentista en Música Popular Trompeta Tango",
+    "Instrumentista en Música Popular Violín Folklore- Tango- Jazz",
+)
+_PBA_INSTRUMENTISTA_SUPERIOR = (
+    "Instrumentista Superior Arpa",
+    "Instrumentista Superior Bajo Eléctrico",
+    "Instrumentista Superior Bandoneón",
+    "Instrumentista Superior Batería",
+    "Instrumentista Superior Clarinete",
+    "Instrumentista Superior Contrabajo",
+    "Instrumentista Superior Flauta",
+    "Instrumentista Superior Flauta Dulce",
+    "Instrumentista Superior Flauta Traversa",
+    "Instrumentista Superior Guitarra",
+    "Instrumentista Superior Guitarra Eléctrica",
+    "Instrumentista Superior Oboe",
+    "Instrumentista Superior Percusión",
+    "Instrumentista Superior Piano",
+    "Instrumentista Superior Saxofón",
+    "Instrumentista Superior Trombón",
+    "Instrumentista Superior Trompa",
+    "Instrumentista Superior Trompeta",
+    "Instrumentista Superior Tuba",
+    "Instrumentista Superior Viola",
+    "Instrumentista Superior Violoncello",
+    "Instrumentista Superior Violín",
+    "Instrumentista Superior Órgano",
+)
+DE_ALGUNOS_INSTITUTOS += [
+    ("Buenos Aires", carrera, _PBA_MUSICA + documento, lector, _PBA_MUSICOS)
+    for carreras, documento, lector in (
+        (_PBA_MUSICA_POPULAR, "Tecnicatura-en-Capacitacion-Instrumental-Vocal-Musica-Popular.pdf",
+         disenos_santa_fe.plan_pba_musica_popular),
+        (_PBA_INSTRUMENTISTA_SUPERIOR, "Tecnicaturas-en-Capacitacion-Instrumental.pdf",
+         disenos_santa_fe.plan_pba_instrumentista_superior),
+        (("Cantante Superior",), "Tecnicaturas-en-Capacitacion-Vocal.pdf", disenos_santa_fe.plan_pba_cantante_superior))
+    for carrera in carreras
+]
+
+# The City's art schools: each one's Plan Curricular Institucional, from the Boletín Oficial's annex with the resolution
+# that approves it (parsers/disenos_caba_artes.py). Lola Mora's Pintura (Res. 47/SSPLINED/16) and Grabado (48/16, the
+# same units as its 227/18) and Fernando Arranz's Cerámica (166/16). The other schools' PCIs (Lola Mora's Artes
+# Visuales, Dibujo and Escultura, Belgrano's Artes Visuales, Yrurtia's four orientations) are linked from the City's
+# page of the career on static.buenosaires.gob.ar, a host the verifier does not take: they wait for the user.
+_BOLETIN_CABA = "https://documentosboletinoficial.buenosaires.gob.ar/publico/"
+DE_ALGUNOS_INSTITUTOS += [
+    ("Ciudad Autónoma de Buenos Aires", "Profesorado de Artes Visuales con orientación en Pintura",
+     _BOLETIN_CABA + "20160330ax.pdf", disenos_caba_artes.plan_caba_lola_mora_pintura, r"\bLola Mora\b"),
+    ("Ciudad Autónoma de Buenos Aires", "Profesorado de Artes Visuales con orientación en Grabado",
+     _BOLETIN_CABA + "20160330ax.pdf", disenos_caba_artes.plan_caba_lola_mora_grabado, r"\bLola Mora\b"),
+    ("Ciudad Autónoma de Buenos Aires", "Profesorado de Artes Visuales con Orientación Cerámica",
+     _BOLETIN_CABA + "20160610ax.pdf", disenos_caba_artes.plan_caba_arranz_ceramica, r"\bFernando Arranz\b"),
+]
+
+# Buenos Aires' Ciencias Sagradas teaching degrees are the private institutes' own plans (the DGCyE has no
+# jurisdictional design for the career). Santo Cura de Ars (Mercedes) lists its plan on its own page; Pedro Goyena's
+# (Lomas de Zamora, Res. 380/03) is only in the buttons' pictures, and the other four institutes publish none.
+DE_ALGUNOS_INSTITUTOS += [
+    ("Buenos Aires", "Profesorado de Ciencias Sagradas",
+     "https://institutosantocuradears.edu.ar/blog/profesorado-en-ciencias-sagradas",
+     disenos_centro.plan_isca_sagradas, r"^Instituto Santo Cura de Ars$"),
 ]
 
 

@@ -1,0 +1,41 @@
+# Duraciones de posgrados de la UNTREF, tomadas de la ficha oficial de cada programa (url_oficial en untref.edu.ar/posgrado/..., 2026-12-25). Solo frases de duración del propio programa; 1 cuatrimestre = 6 meses. Sin dato: plazos máximos de doctorados, ficha sin duración, programa combinado Maestría y Especialización. Solo se escriben en posgrados que no tenían duración.
+# posgrado_id	nombre	duracion_meses
+9138d7e7-6db3-48c9-aa2a-a43f77a8f27f	Diplomatura en Escritura Creativa	12
+26311c38-5196-4331-a30e-3fbf7f6a0420	Diplomatura en Inclusión Escolar, con orientación en TES	18
+7a74ea21-38c2-43c2-8511-36d05edcd2fa	Diplomatura en Industrias Culturales en la Convergencia Digital	4
+55d68221-cf9f-4139-89ca-2b740a46d771	Diplomatura en Prevención y Tratamiento de las Adicciones (tóxicas y no tóxicas)	10
+e23ce811-f284-42be-b665-9e89acf434a8	Diplomatura en Producción Técnica de Eventos y Espectáculos	12
+73de7e94-9a12-4a32-a942-42f615bc22ce	Diplomatura en Transición Justa y Empleo Verde desde el Diálogo Social	12
+ca76ccbb-4b14-43e2-a5c8-09f58501e1e8	Diplomatura Superior en América Latina Contemporánea	6
+f8e5f5f4-277c-44ec-927b-e3279e663ccf	Diplomatura Superior en Criminología y Seguridad Ciudadana	12
+f97323d0-75d2-4798-ab70-901bd744a03c	Diplomatura Superior en Gestión del Patrimonio Cultural	6
+9934c12b-fe2e-4514-84cd-3ba3d0e24e90	Diplomatura Superior en Inteligencia Artificial y Sociedad	12
+5f62106c-efc0-4eab-9cfc-e24143c57d93	Diplomatura Superior en Orientación Vocacional y Educativa	12
+1e4d97b6-e7d8-4a93-b9d3-3dd5bf7c1569	Diplomatura Superior en Relaciones América del Sur – Países Árabes	12
+c7e02bd1-8f25-43ff-b0eb-c8965d46ac03	Especialización en Dirección y Gestión de Proyectos	18
+95196398-ac92-4545-be4a-82ab21e6d355	Especialización en Docencia Universitaria	24
+c3f0afcc-4d5e-45d4-9b0f-32d09e4fecea	Especialización en Enfermería en Atención del Paciente Crítico Pediátrico	18
+a398da41-d387-4c6e-8146-49609425a80e	Especialización en Enfermería en la Atención del Paciente Crítico Pediátrico	18
+24bb6f10-0663-46dc-bb80-bb468e65e733	Especialización en Estadísticas e Indicadores Educativos	18
+f9b15255-aa62-482e-b704-1242d5da198f	Especialización en Genética, Derechos Humanos y Sociedad	24
+e48ba7a0-1436-416d-b7da-7d29b736fc69	Especialización en Intervención y Gestión Gerontológica	18
+d39ba7de-4f96-48c9-a886-a12eb7157371	Especialización en Orientación Vocacional y Educativa	24
+3746ff98-a29e-4ac6-a04c-286a464e6848	Especialización en Políticas Agroalimentarias	24
+a94f5606-b20c-40bb-a25d-804e7a969f90	Especialización en Tributación Local	24
+354ed17d-f108-4c8d-bc30-c455a61547df	Maestría en Análisis Político	24
+043d6336-5c04-40d0-8ee7-d58d1d48f5e7	Maestría en Criminología y Seguridad Ciudadana	24
+5fad97d9-4508-4460-b000-499986533b08	Maestría en Economía y Negocios con Asia Pacífico e India	24
+cb42ea9a-0b3f-48ee-a372-9754da5abcb1	Maestría en Enseñanza de la Historia	24
+46c79270-05ae-4392-bca8-d3e672c8e69b	Maestría en Epistemología e Historia de la Ciencia	36
+8b7f8bab-3fc8-4688-b672-11dcc1f33dbc	Maestría en Estudios Literarios Latinoamericanos	24
+42c7d415-dd74-41a2-984e-25e0a8ee2d7d	Maestría en Estudios y Políticas de Género	24
+7de03b3d-6208-439e-99ea-92f5b031a65e	Maestría en Generación y Análisis de Información Estadística	24
+e7d477d5-1ac8-489c-a1fc-d44f04cb72cb	Maestría en Gestión de Lenguas	24
+fd94be5d-bf5c-49cc-94bc-4dfd99871ff8	Maestría en Historia	24
+e084e067-aca2-409c-a40e-c8c18e18133d	Maestría en Integración Latinoamericana	24
+b47269ad-1cbc-4c4c-b519-ab78e2bfb00d	Maestría en Metodología de la Investigación Social	24
+29d3405f-3a02-443a-8cbf-ee3b5a3bdc2c	Maestría en Ópera Experimental	24
+d34768f9-195f-46d2-93b0-f1c4b46a7417	Maestría en Periodismo Documental	24
+064e344f-ed2e-4339-bd45-637cfdb745c8	Maestría en Políticas y Gestión de las Migraciones Internacionales	24
+65549fd7-f4cb-4228-b24a-16122971eeb6	Maestría en Relaciones Comerciales Internacionales	24
+823eb6f1-6ef5-4667-9f6a-771c650a7851	Maestría en Sociología Política Internacional	18

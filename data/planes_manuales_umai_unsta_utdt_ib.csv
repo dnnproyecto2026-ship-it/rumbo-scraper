@@ -1,0 +1,227 @@
+universidad;carrera;posgrado_id;donde_buscar;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas
+Maimónides;Especialización en Implantología;3e8519d0-f070-4f9f-a8ad-5e96427bf5a0;https://www.maimonides.edu/implantologia/;https://www.maimonides.edu/implantologia/;"1 | Fisioanatomía General de Cabeza y Cuello
+1 | Fundamentos de la Técnica y Clínica Quirúrgica
+1 | Preoperatorio
+1 | Postoperatorio
+1 | Biología de los Tejidos
+1 | Biomateriales
+1 | Anestesia Local y General
+1 | Estudios y Diagnóstico por Imágenes
+1 | Estomatología Clínica
+1 | Diagnóstico y Planificación Protética I
+1 | Oclusión I
+1 | Aspectos Legales de la Especialidad
+1 | Estadística, Planificación y Bibliotecología
+1 | Informática
+1 | Idioma
+1 | Taller de Apoyo al Trabajo Final Integrador I
+2 | Diagnóstico y Planificación Protética II
+2 | Oclusión II
+2 | Cirugía Implantológica
+2 | Cirugía Preimplantológica
+2 | Técnicas de Impresiones para Implantología. Materiales
+2 | Injertos y Sustitutos Óseos. Biomateriales
+2 | Complicaciones
+2 | Prótesis Restauratriz Buco Máxilo Facial
+2 | Taller de Apoyo al Trabajo Final Integrador II
+3 | Rehabilitación Oral
+3 | Taller de Apoyo al Trabajo Final Integrador III";lector página de la carrera UMAI (Claude);;"Plan de estudios por año de la ficha (Primer a Tercer año); se omiten las tres Evaluaciones Finales Integradoras"
+Maimónides;Especialización en Ortodoncia;1c01b6a1-b504-4045-b8cd-94ecb6eda042;https://www.maimonides.edu/ortodoncia/;https://www.maimonides.edu/ortodoncia/;"1 | Anatomía
+1 | Métodos de Diagnóstico I
+1 | Métodos de Diagnóstico II
+1 | Biomecánica I
+1 | Ortodoncia Interceptiva I
+1 | Bioseguridad
+1 | Histología y Biología del Hueso y del Diente
+1 | Materiales Dentales y Laboratorio
+1 | Taller de Fotografía
+1 | Práctica Preclínica
+1 | Prácticas Primer Año
+1 | Biomecánica II
+1 | Ortodoncia Correctiva I
+1 | Ortodoncia en Pacientes Adultos I
+2 | Prácticas Segundo Año
+2 | Ortodoncia Interceptiva II
+2 | Ortodoncia Correctiva II
+2 | Ortodoncia en Pacientes Adultos II
+2 | Estomatología
+2 | Bibliotecología
+2 | Periodoncia II
+2 | Metodología de la Investigación
+2 | Cirugía
+2 | Taller de Elaboración de Trabajo Final I
+3 | Prácticas Tercer Año
+3 | Ortodoncia Interceptiva III
+3 | Ortodoncia Correctiva III
+3 | Ortodoncia en Pacientes Adultos III
+3 | Oclusión ATM
+3 | Psicología
+3 | Marketing
+3 | Aspectos Ético Legales
+3 | Taller de Discusión de Trabajo Científico
+3 | Taller de Elaboración de Trabajo Final II";lector página de la carrera UMAI (Claude);;Plan de estudios por año de la ficha (Primer a Tercer año)
+UNSTA;Especialización en Dirección Estratégica de Recursos Humanos;22b3a6a0-50a4-4e1d-b771-41c2d0baa7d9;https://www.unsta.edu.ar/economia/direccion-estrategica-de-recursos-humanos/;https://www.unsta.edu.ar/economia/direccion-estrategica-de-recursos-humanos/;"1 | Management Estratégico y Desarrollo de la Empresa
+1 | Administración y Diseño Organizacional
+1 | Comportamiento Organizacional
+1 | La Conducción Estratégica de Recursos Humanos
+1 | Modelos y Metodologías para la Selección de Personal
+1 | Gestión Estratégica del Talento y Revolución Generacional
+1 | Capacitación y Estrategias de Desarrollo
+1 | Metodologías Agiles en la Gestión de Personas y Equipos
+1 | Taller de Aplicaciones al análisis organizacional y la evaluación de Recursos Humanos
+1 | Gestión de las Remuneraciones e Incentivos
+1 | Marco Legal de las Relaciones Laborales
+1 | Derecho Colectivo y Negociación de Alta Complejidad
+2 | Planificación Estratégica
+2 | Taller de Indicadores de Gestión Estratégica en Recursos Humanos
+2 | Ética en el Trabajo
+2 | El Cambio y su Gestión en las Organizaciones
+2 | Responsabilidad Social Empresaria
+2 | Control y Auditoría Estratégica de Recursos Humanos
+2 | Taller de Trabajo Final Integrador";lector página de la carrera UNSTA (Claude);;Programa de la ficha por semestre (primero y segundo = año 1, tercero = año 2). Duplicado en la base: e7419eca (Dirección Estratégica en Recursos Humanos)
+UNSTA;Especialización en Marketing Estratégico y Negocios Digitales;709779fc-cf25-498c-b548-467fce1c831f;https://www.unsta.edu.ar/economia/mktestrategico/;https://www.unsta.edu.ar/economia/mktestrategico/;"1 | Dirección y planificación estratégica
+1 | Políticas de desarrollo y gestión de productos y marcas
+1 | Logística y gestión de la distribución
+1 | El consumidor en la era digital
+1 | Políticas de fijación y gestión de precios
+1 | Desarrollo y gestión de campañas digitales
+1 | Design thinking y metodologías ágiles
+1 | Liderazgo Organizacional
+1 | Responsabilidad Social y ética empresarial
+1 | Taller de Técnicas de resolución de conflictos y negociación
+1 | Taller de seguridad informática y prevención de negocios digitales
+1 | Análisis de negocios digitales para la toma de decisiones
+1 | Taller de Trabajo Final Integrador
+2 | Investigación de Mercados
+2 | Marketing Digital
+2 | E-Business – E-Commerce
+2 | Social Media
+2 | Analítica Digital
+2 | Plan de Negocios Digitales";lector página de la carrera UNSTA (Claude);;Plan de estudios de la ficha: 19 cursos y talleres en tres áreas (Primer Año 1 a 13, Segundo Año 14 a 19)
+UTDT;Especialización en Políticas Públicas;1407bfcc-e3aa-4d87-a486-01f05262853f;https://www.utdt.edu/ver_contenido.php?id_contenido=796&id_item_menu=1877;https://www.utdt.edu/listado_contenidos.php?id_item_menu=23958;"1 | Actores y Procesos en las Políticas Públicas
+1 | Estado y Administración Pública
+1 | Microeconomía
+1 | Historia Económica
+1 | Macroeconomia
+1 | Introducción a Métodos Cuantitativos
+1 | Métodos Cuantitativos Aplicados a Políticas Públicas
+1 | Derecho Administrativo
+1 | Evaluación de Políticas Públicas
+1 | Economía del Sector Público
+1 | Diseño de Políticas Públicas
+2 | Políticas de Seguridad
+2 | Políticas de Salud
+2 | Educación
+2 | Políticas Públicas para Problemas Urbanos
+2 | Presupuesto y Gasto Social
+2 | Desarrollo Regional
+2 | Finanzas Internacionales
+2 | Distribución del ingreso y Protección Social
+2 | Dilemas Actuales en Política Comercial
+2 | Economía de la Inteligencia Artificial
+2 | Ciencia de Datos
+2 | Ciencia de Datos II
+2 | Clínica de Datos (taller intensivo)
+2 | Evaluación de Políticas Públicas II
+2 | Instrumentos de Análisis Cualitativo
+2 | Taller: Gobernar con Evidencia
+2 | Métodos Cuantitativos aplicados a políticas públicas II
+2 | Análisis Prospectivo y Narrativas del Futuro
+2 | Clínica de Políticas Públicas
+2 | Las Políticas Públicas: del Laboratorio a la realpolitik
+2 | Pensando los Gobiernos Locales
+2 | Taller de Negociación
+2 | Taller de Oratoria
+2 | Movilidad y Espacio Público en la Ciudad Sostenible
+2 | Política y Gestión Ambiental
+2 | Economía Circular y Desarrollo Sostenible
+2 | Ciudades Inteligentes
+2 | Desarrollo Urbano y Social en Argentina y América Latina
+2 | Desarrollo e Innovación Productiva
+2 | Digitalización y uso de datos en el Estado
+2 | Inteligencia Artificial y Gobierno";lector página de la carrera UTDT (Claude);;Plan de estudios común a la Maestría y la Especialización: primer año común, orientaciones y optativas por eje del segundo año (la Especialización cursa un ciclo específico de un trimestre)
+UTDT;MBA - Maestría en Dirección de Empresas;3b76922c-322d-46e1-9cba-3079acd22790;https://www.utdt.edu/ver_contenido.php?id_contenido=580&id_item_menu=236;https://www.utdt.edu/ver_contenido.php?id_contenido=580&id_item_menu=236;"Análisis Financiero
+Comportamiento Organizacional
+Contabilidad Gerencial
+Decisiones Gerenciales
+Economía Empresaria
+Business Analytics
+Control Global
+Dirección de Marketing
+Dirección de Operaciones
+Finanzas Corporativas
+Estrategia Empresaria
+Estrategias Digitales para Negocios
+Negocios Digitales
+Negocios y Economía Política
+Operaciones de Clase Mundial
+Operaciones y Procesos Digitales
+Desafíos de Liderazgo / Nuevos Líderes
+Entrepreneurship
+Negociación y Técnicas de Comunicación
+Recursos Humanos en Organizaciones Innovadoras
+Liderazgo, Analytics + AI
+Liderazgo para la Alta Performance
+Pensamiento Crítico
+El Gerente Reflexivo
+Media Relations and Crisis Management
+The Peoples Side of Business
+Liderazgo y Aprendizajes de Montaña
+Autoconocimiento para Ser Mejor Líder
+El Salto del Dueño
+Innovación Disruptiva
+Strategic Foresight
+Agile Mindset
+Startup 101 en la Era de la AI
+Internacionalización de Negocios
+Diseño de Experiencia del Cliente
+Customer Experience & Innovation
+Inversiones Personales
+Wealth Management
+Advanced Portfolio Management
+Mergers & Acquisitions
+Operaciones de Servicios
+Tópicos Avanzados en Finanzas
+Operations Strategy and EM
+International Business Strategies
+La Ciencia de la Felicidad
+Smart Working and Being
+Comunicación Efectiva
+Marketing en el Mundo Real
+Arts & Management
+Gen AI for Business
+Construcción de Asistentes de AI
+Proyectos Estratégicos en la Era Digital
+Business Analytics: Métodos y Casos
+Blockchain, Negocios y Web 3.0
+Data Science
+Negocios, Ética y Sustentabilidad
+Liderar con Perspectiva de Género
+Social Business in Emerging Markets
+Nuevas Estrategias para Mercados Emergentes";lector página de la carrera UTDT (Claude);;Materias core (Pillars, Operations, Strategy, Leadership) y electivas de los tracks temáticos de la ficha. Duplicado en la base: 3aa6aa60 (MBA Maestría en Dirección de Empresas)
+IB;Especialización en Aplicaciones Tecnológicas de la Energía Nuclear;e07789ea-78f2-4723-9908-bb556826cd88;https://www.ib.edu.ar/academicas/especializaciones-y-diplomaturas/especializacion-ceaten/;https://www.ib.edu.ar/wp-content/uploads/2024/08/O_CS_0055_2021_Vigente.pdf;"Elementos de Matemáticas
+Elementos de Física Nuclear
+Elementos de Materiales
+Elementos de Protección Radiológica
+Elementos de Física de Reactores
+Elementos de Mecánica de fluidos
+Elementos de Transferencia de Energía
+Laboratorio de Física Nuclear
+Elementos de Combustibles Nucleares
+Elementos de Cinética y Dinámica
+Elementos de Reactores Experimentales
+Elementos de Reactores de Potencia
+Laboratorio de Mediciones Nucleares
+Elementos de Control
+Elementos de Seguridad Nuclear
+Elementos de Electrotecnia
+Introducción a los Ensayos no Destructivos
+Elementos de Comparación de Fuentes Energéticas
+Elementos de Química de Reactores
+Elementos de Ingeniería Ambiental
+Elementos de Política Nuclear
+Elementos de Redes Eléctricas
+Introducción a las Aplicaciones Industriales y Agropecuarias
+Elementos de Radioquímica
+Elementos de Gestión de Desechos Radioactivos
+Elementos de Radiobiología y Aplicaciones Médicas";IA (plan oficial leído);;"Ord. CS 55/2021, Anexo II, 6- Distribución curricular (escaneada, OCR): 26 espacios curriculares de las etapas 1 y 2; sin Pasantías ni Trabajo Final. Un nombre ilegible en la tabla se toma de los contenidos mínimos del mismo anexo"

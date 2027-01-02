@@ -1,0 +1,710 @@
+pais	codigo_institucion	programa	nivel	anio	periodo	nombre_materia	fuente_url
+CHL	92	BIOINGENIERIA MEDICA	grado	1	semestre 1	Introducción a la Bioingeniería Médica	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	1	semestre 1	Fundamentos de la Estructura del Cuerpo Humano I	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	1	semestre 1	Matemática y Computación I	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	1	semestre 1	Física Aplicada	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	1	semestre 1	Estructura y Reactividad Molecular	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	1	semestre 1	Fundamentos de la Función del Cuerpo Humano I	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	1	semestre 2	Fundamentos de la Estructura del Cuerpo Humano II	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	1	semestre 2	Matemática y Computación II	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	1	semestre 2	Fundamentos de la Función del Cuerpo Humano II	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	1	semestre 2	Bioquímica I	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	1	semestre 2	Metrología de Variables Biomédicas	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	1	semestre 2	Inglés I	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	2	semestre 3	Electrónica I	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	2	semestre 3	Bioestadística y Metodología de la Investigación Científica	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	2	semestre 3	Bioquímica II	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	2	semestre 3	Biofísica	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	2	semestre 3	Sistemas de Señales Biomédicas	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	2	semestre 3	Inglés II	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	2	semestre 4	Comunicación Persona-Máquina	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	2	semestre 4	Electrónica II	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	2	semestre 4	Materiales	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	2	semestre 4	Instrumentación Biomédica	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	2	semestre 4	Taller de Investigación y Formación I	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	2	semestre 4	Inglés III	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	3	semestre 5	Fisiopatología Médica	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	3	semestre 5	Procesamiento de Señales Fisiológicas	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	3	semestre 5	Ingeniería de Tejidos y Órganos	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	3	semestre 5	Empresa y Economía	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	3	semestre 5	Mecánica de Sistemas	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	3	semestre 5	Introducción a la Fe	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	3	semestre 6	Gestión Hospitalaria y Telemedicina	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	3	semestre 6	Bioética	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	3	semestre 6	Terapia Celular y Medicina Regenerativa	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	3	semestre 6	Bioinformática	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	3	semestre 6	Ética Cristiana	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	4	semestre 7	Inteligencia Artificial	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	4	semestre 7	Neuroingeniería	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	4	semestre 7	Biomecánica	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	4	semestre 7	Farmacología Molecular	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	4	semestre 7	Metodología de Proyectos	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	4	semestre 8	Robótica	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	4	semestre 8	Imágenes Biomédicas	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	4	semestre 8	Práctica I	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	4	semestre 8	Nanotecnología	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	4	semestre 8	Taller de Investigación y Formación II	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	5	semestre 9	Práctica II	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	5	semestre 9	Radioterapia y Bioseguridad	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	5	semestre 9	Implantología y Biomateriales	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	BIOINGENIERIA MEDICA	grado	5	semestre 10	Proyecto de Bioingeniería Médica	https://files.griddo.ucm.cl/mallas-bioingenieria-medica-2020.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	1	semestre 1	Interpretación de Planos y CAD	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	1	semestre 1	Introducción a la Construcción	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	1	semestre 1	Tecnologías de Información	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	1	semestre 1	Matemática para la Construcción I	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	1	semestre 1	Aprendizaje Académico	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	1	semestre 2	Software Métodos Gráficos	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	1	semestre 2	Materiales de la Construcción	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	1	semestre 2	Topografía General y de Obras	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	1	semestre 2	Matemática para la Construcción II	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	1	semestre 2	Introducción a Instalaciones de Obras	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	2	semestre 3	Energías Renovables y Sustentabilidad en Construcción	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	2	semestre 3	Edificación I	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	2	semestre 3	Prevención de Riesgos y Legislación Laboral en la Construcción	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	2	semestre 3	Tecnología del Hormigón y Morteros	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	2	semestre 3	Módulo Integrador I (Práctica Trabajador Especializado)	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	2	semestre 4	Obras Viales	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	2	semestre 4	Edificación II	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	2	semestre 4	Proyecto de Vivienda y Urbanización	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	2	semestre 4	Introducción a Presupuesto y Costos; Programación y Control de Obras	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	2	semestre 4	Inglés I	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	3	semestre 5	BIM	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	3	semestre 5	Física Aplicada para la Construcción	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	3	semestre 5	Economía Circular y Estadística	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	3	semestre 5	Matemática para la Construcción III	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	3	semestre 5	Inglés II	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	3	semestre 6	Presupuesto y Costos; Programación y Control de Obras	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	3	semestre 6	Mecánica	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	3	semestre 6	Construcción de Instalaciones Eléctricas y de Gas	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	3	semestre 6	Construcción de Instalaciones Sanitarias	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	3	semestre 6	Módulo Integrador II	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	3	semestre 6	Fundamentos de la Fe Cristiana	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	4	semestre 7	Evaluación de Proyectos	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	4	semestre 7	Construcción Industrializada	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	4	semestre 7	Hidráulica y Construcciones Hidráulicas	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	4	semestre 7	Mecánica de Suelos	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	4	semestre 7	Ética y Antropología Cristiana	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	4	semestre 8	Administración de la Construcción	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONSTRUCCION CIVIL	grado	4	semestre 8	Módulo Integrador Profesional (Práctica Profesional)	https://files.griddo.ucm.cl/malla-construccion-civil-ucm-2018.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	1	semestre 1	Fundamentos de la Profesión Contabilidad y Tributaria	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	1	semestre 1	Fundamentos de la Profesión Auditoría y Gestión	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	1	semestre 1	Introducción a las Matemáticas	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	1	semestre 1	Herramientas para el Aprendizaje y Comunicación Efectiva	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	1	semestre 1	Inglés I	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	1	semestre 2	Contabilidad	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	1	semestre 2	Derecho Empresarial	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	1	semestre 2	Administración I	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	1	semestre 2	Matemáticas I	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	1	semestre 2	Tecnologías de la Información	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	1	semestre 2	Inglés II	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	2	semestre 3	Normas Contables I	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	2	semestre 3	Derecho Laboral	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	2	semestre 3	Administración II	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	2	semestre 3	Matemáticas II	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	2	semestre 3	Ética y Responsabilidad Social Empresarial	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	2	semestre 3	Inglés III	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	2	semestre 4	Normas Contables II	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	2	semestre 4	Contabilidad de Costos	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	2	semestre 4	Fundamentos de la Economía	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	2	semestre 4	Administración de personal	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	2	semestre 4	Estadísticas I	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	2	semestre 4	Módulo Integrativo I	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	2	semestre 4	Introducción a la Fe	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	3	semestre 5	Normas Contables III	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	3	semestre 5	Contabilidad Gerencial	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	3	semestre 5	Macroeconomía	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	3	semestre 5	Código Tributario	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	3	semestre 5	Estadísticas II	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	3	semestre 5	Ética Cristiana	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	3	semestre 6	Estados Financieros	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	3	semestre 6	Sistemas de Información I	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	3	semestre 6	Habilidades Directivas	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	3	semestre 6	Impuesto al Valor Agregado	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	3	semestre 6	Control Interno	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	3	semestre 6	Metodología de la Investigación	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	4	semestre 7	Práctica Temprana	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	4	semestre 7	Contabilidad Avanzada	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	4	semestre 7	Cálculo Financiero y Presupuestario	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	4	semestre 7	Renta Empresas	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	4	semestre 7	Auditoría	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	4	semestre 7	Seminario I	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	4	semestre 8	Módulo Integrativo II	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	4	semestre 8	Sistemas de Información II	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	4	semestre 8	Gestión Financiera	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	4	semestre 8	Renta Personas	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	4	semestre 8	Auditoría a Estados Financieros	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	4	semestre 8	Seminario II	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	5	semestre 9	Estrategias Financieras	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	5	semestre 9	Auditoría Tributaria	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	5	semestre 9	Análisis de Datos	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	5	semestre 9	Control de Gestión	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	5	semestre 10	Práctica Final	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	5	semestre 10	Auditoría de Gestión	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	CONTADOR PUBLICO Y AUDITOR	grado	5	semestre 10	Auditoría Informática	https://files.griddo.ucm.cl/mallas-contador-publico-auditor-2020.pdf
+CHL	92	DERECHO	grado	1	semestre 1	Derecho Político	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	1	semestre 1	Instituciones de Derecho Romano	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	1	semestre 1	Introducción al Derecho I	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	1	semestre 1	Historia del Derecho	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	1	semestre 1	Fundamentos Filosóficos del Derecho	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	1	semestre 1	Lenguaje y Comunicación	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	1	semestre 2	Derecho Constitucional	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	1	semestre 2	Derecho Civil I, Conceptos Generales y Persona	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	1	semestre 2	Introducción al Derecho II	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	1	semestre 2	Derecho Procesal Orgánico	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	1	semestre 2	Derecho y Sociedad, Responsabilidad Social	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	1	semestre 2	Derecho Internacional Público	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	2	semestre 3	Derechos Humanos	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	2	semestre 3	Derecho Civil II, Acto Jurídico	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	2	semestre 3	Bases de Derecho Económico	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	2	semestre 3	Derecho Procesal I, Normas Comunes	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	2	semestre 3	Taller de Lectura y Redacción Jurídica	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	2	semestre 3	Inglés I	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	2	semestre 4	Garantías y Procesos Constitucionales	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	2	semestre 4	Derecho Civil III, Obligaciones	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	2	semestre 4	Argumentación Jurídica (HITO I)	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	2	semestre 4	Derecho Procesal II, Juicio Ordinario	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	2	semestre 4	Ética Profesional del Abogado	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	2	semestre 4	Inglés II	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	3	semestre 5	Derecho Administrativo	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	3	semestre 5	Derecho Civil IV, Derechos Reales	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	3	semestre 5	Derecho Comercial I	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	3	semestre 5	Derecho Procesal III, Sumario y Ejecutivo	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	3	semestre 5	Derecho del Trabajo I	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	3	semestre 5	Introducción a la Fe	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	3	semestre 6	Derecho Penal General	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	3	semestre 6	Derecho Civil V, Contratos Civiles y Mercantiles	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	3	semestre 6	Derecho Comercial II	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	3	semestre 6	Derecho Procesal IV, Recursos	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	3	semestre 6	Derecho del Trabajo II	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	3	semestre 6	Ética Cristiana	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	4	semestre 7	Derecho Penal Especial I	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	4	semestre 7	Derecho Civil VI, Contratos Civiles y Mercantiles	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	4	semestre 7	Derecho CIvil VII, Familia	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	4	semestre 7	Derecho Procesal V, Procedimientos Especiales	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	4	semestre 7	Seguridad Social	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	4	semestre 8	Derecho Penal Especial II	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	4	semestre 8	Derecho Civil VIII, Responsabilidad Civil	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	4	semestre 8	Derecho Civil IX, Sucesorio	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	4	semestre 8	Derecho Procesal Penal	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	4	semestre 8	Taller de Análisis Jurídico (HITO II)	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	5	semestre 9	Taller de Litigación	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	5	semestre 9	Derecho Internacional Privado	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	5	semestre 9	Conceptos del Derecho Tributario	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	5	semestre 9	Investigación Jurídica Aplicada	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	5	semestre 10	Clínica Jurídica	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	5	semestre 10	Profundización de Derecho Civil	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	5	semestre 10	Profundización de Derecho Procesal	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	DERECHO	grado	5	semestre 10	Filosofía del Derecho	https://files.griddo.ucm.cl/mallas-derecho-2019.pdf
+CHL	92	ENFERMERIA	grado	1	semestre 1	Bases Conceptuales y Disciplinares de Enfermería	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	1	semestre 1	Biología	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	1	semestre 1	Química	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	1	semestre 1	Morfología Humana I	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	1	semestre 1	Primeros Auxilios	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	1	semestre 1	Fundamentos Psicológicos para la Interculturalidad en Salud	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	1	semestre 1	Inglés I	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	1	semestre 2	Salud Pública I	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	1	semestre 2	Bioquímica	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	1	semestre 2	Fisiología Humana	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	1	semestre 2	Morfología Humana II	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	1	semestre 2	Biomatemáticas	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	1	semestre 2	Salud Intercultural para el Cuidado	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	1	semestre 2	Inglés II	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	2	semestre 3	Salud Pública II	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	2	semestre 3	Cuidados en el Curso de Vida I	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	2	semestre 3	Fisiopatología	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	2	semestre 3	Microbiología	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	2	semestre 3	Bioestadística	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	2	semestre 3	Fe Cristiana	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	2	semestre 3	Inglés III	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	2	semestre 4	Cuidados en el Curso de Vida II	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	2	semestre 4	Farmacología	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	2	semestre 4	Integración de Competencias I	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	2	semestre 4	Introducción a la Investigación	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	2	semestre 4	Discernimiento Ético Cristiano	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	2	semestre 4	Inglés IV	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	3	semestre 5	Cuidados Ambulatorios para la Infancia y Adolescencia I	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	3	semestre 5	Cuidados Ambulatorios del Adulto y Persona Mayor I	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	3	semestre 5	Cuidados de Salud Mental y Psiquiatría	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	3	semestre 5	Paradigmas y Metodologías para la Investigación	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	3	semestre 5	Planificación y Liderazgo en Enfermería	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	3	semestre 5	Inglés V	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	3	semestre 6	Cuidados Ambulatorios para la Infancia y Adolescencia II	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	3	semestre 6	Cuidados Hospitalarios del Adulto y Persona Mayor I	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	3	semestre 6	Bioética y Legislación en Enfermería	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	3	semestre 6	Formulación de Proyectos Investigativos	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	3	semestre 6	Calidad y Gestión del Cuidado	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	4	semestre 7	Cuidados Hospitalarios para la Infancia y la Adolescencia I	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	4	semestre 7	Cuidados Hospitalarios del Adulto y Persona Mayor II	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	4	semestre 7	Seminario Investigativo	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	4	semestre 7	Cuidados Ambulatorios del Adulto y Persona Mayor II	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	4	semestre 8	Cuidados Hospitalarios para la Infancia y la Adolescencia II	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	4	semestre 8	Integración de Competencias II	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	4	semestre 8	Gestión en Centros de Salud	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	4	semestre 8	Enfermería en Salud Comunitaria	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	4	semestre 8	Enfermería en urgencias, emergencias y desastres	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	5	semestre 9	Gestión del Cuidado I	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	ENFERMERIA	grado	5	semestre 10	Gestión del Cuidado II	https://files.griddo.ucm.cl/matriz-curricular-enfermeria-1.pdf
+CHL	92	INGENIERIA CIVIL	grado	1	semestre 1	Cálculo I	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	1	semestre 1	Álgebra	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	1	semestre 1	Introducción a la Física	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	1	semestre 1	Introducción a la Ingeniería Civil	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	1	semestre 1	Tecnología de la Información	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	1	semestre 1	Aprendizaje Académico	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	1	semestre 1	Inglés I	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	1	semestre 2	Cálculo II	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	1	semestre 2	Álgebra Lineal	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	1	semestre 2	Física I	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	1	semestre 2	Química General	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	1	semestre 2	Programación	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	1	semestre 2	Dibujo e Ingeniería	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	1	semestre 2	Inglés II	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	2	semestre 3	Cálculo III	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	2	semestre 3	Física II	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	2	semestre 3	Estática	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	2	semestre 3	Ciencias de los Materiales	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	2	semestre 3	Probabilidad y Estadística	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	2	semestre 3	Fe Cristiana	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	2	semestre 3	Inglés III	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	2	semestre 4	Ecuaciones Diferenciales	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	2	semestre 4	Termodinámica	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	2	semestre 4	Investigación de Operaciones	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	2	semestre 4	Cinemática y Dinámica	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	2	semestre 4	Módulo Integrador I	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	2	semestre 4	Discernimiento Ético Cristiano	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	2	semestre 4	Inglés IV	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	3	semestre 5	Cálculo Avanzado	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	3	semestre 5	Cálculo Numérico	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	3	semestre 5	Geología	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	3	semestre 5	Resistencia de Materiales	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	3	semestre 5	Economía y Finanzas para Proyectos de Ingeniería	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	3	semestre 5	Topografía	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	3	semestre 5	Inglés V	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	3	semestre 6	Mecánica de Suelos I	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	3	semestre 6	Mecánica de Fluidos	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	3	semestre 6	Análisis Estructural	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	3	semestre 6	Materiales y Procesos Constructivos	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	3	semestre 6	Gestión de Proyectos de Ingeniería	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	4	semestre 7	Mecánica de Suelos II	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	4	semestre 7	Hidráulica	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	4	semestre 7	Dinámica Estructural	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	4	semestre 7	Ingeniería del Transporte	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	4	semestre 7	Formulación y Evaluación de Proyectos	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	4	semestre 7	Metodología de la Investigación	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	4	semestre 8	Fundaciones	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	4	semestre 8	Hidrología	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	4	semestre 8	Diseño en Hormigón Armado	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	4	semestre 8	BIM	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	4	semestre 8	Gestión de la Innovación y Calidad	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	4	semestre 8	Módulo Integrador II	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	5	semestre 9	Ingeniería Sanitaria	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	5	semestre 9	Diseño en Acero	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	5	semestre 9	Modelación Numérica en Ingeniería Civil	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	5	semestre 9	Tránsito y Demanda	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	5	semestre 9	Diseño Vial	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	5	semestre 9	Práctica en Obras Civiles	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	5	semestre 10	Ingeniería Ambiental	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	5	semestre 10	Diseño en Madera y Albañilería	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	5	semestre 10	Evaluación Sustentable de Proyectos	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	5	semestre 10	Diseño de Pavimentos	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	5	semestre 10	Anteproyecto de Título	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	6	semestre 11	Práctica Profesional	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA CIVIL	grado	6	semestre 11	Módulo Integrador III: Proyecto de Título	https://files.griddo.ucm.cl/malla-ingenieria-civil-ucm-2018.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	1	semestre 1	Introducción a las Ciencias Sociales	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	1	semestre 1	Matemática Aplicada a la CCSSEE I	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	1	semestre 1	Epistemología de las CCSS	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	1	semestre 1	Economía y Sociedad	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	1	semestre 1	Comunicación Oral y Escrita	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	1	semestre 1	TICS para las CCSSEE	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	1	semestre 2	Fenómenos y Contextos Sociales	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	1	semestre 2	Historia Social y Política de Chile	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	1	semestre 2	Matemática Aplicada a la CCSSEE II	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	1	semestre 2	Introducción a la Investigación en Ciencias Sociales	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	1	semestre 2	Macroeconomía	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	1	semestre 2	Comunicación para la Investigación	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	1	semestre 2	Inglés I	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	2	semestre 3	Territorios y Actores Socieconómicos	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	2	semestre 3	Metodología Cuantitativa	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	2	semestre 3	Metodología Cualitativa	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	2	semestre 3	Microeconomía	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	2	semestre 3	Profundización I	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	2	semestre 3	Inglés II	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	2	semestre 4	Organizaciones	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	2	semestre 4	Estadísticas para las Ciencias Sociales y Administrativas	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	2	semestre 4	Taller de Diseño de Proyectos de Investigación	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	2	semestre 4	Economía y Territorio	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	2	semestre 4	Profundización II	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	2	semestre 4	Inglés III	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	3	semestre 5	Administración	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	3	semestre 5	Derecho y Empresa	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	3	semestre 5	Inferencia Estadística para Economía y Negocios	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	3	semestre 5	Contabilidad Financiera	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	3	semestre 5	Macroeconomía para la Gestión	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	3	semestre 5	Marketing II	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	3	semestre 5	Introducción a la Fe	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	3	semestre 6	Gestión de Personas	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	3	semestre 6	Cálculo Financiero y Presupuestario	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	3	semestre 6	Organización Industrial	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	3	semestre 6	Contabilidad de Gestión	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	3	semestre 6	Emprendimiento	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	3	semestre 6	Ética Cristiana	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	4	semestre 7	Estrategia	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	4	semestre 7	Gestión del Cambio Organizacional	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	4	semestre 7	Econometría	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	4	semestre 7	Gestión Financiera	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	4	semestre 7	Innovación Empresarial	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	4	semestre 7	Sustentabilidad y Responsabilidad Social Empresarial	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	4	semestre 8	Práctica Inicial	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	4	semestre 8	Implementación Estratégica	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	4	semestre 8	Gestión de Operaciones	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	4	semestre 8	Investigación de Mercados	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	4	semestre 8	Formulación y Evaluación de Proyectos	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	5	semestre 9	Práctica Profesional	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	5	semestre 9	Contabilidad Gerencial	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	5	semestre 9	Estrategia Financiera	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	5	semestre 9	Seminario de Investigación	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	5	semestre 9	Diseño de Negocios	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	5	semestre 10	Taller Profesional	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA COMERCIAL	grado	5	semestre 10	Tesis	https://files.griddo.ucm.cl/mallas-ing-comercial-2020.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	1	semestre 1	Introducción a la Ingeniería en Geomensura	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	1	semestre 1	Tecnologías de Información	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	1	semestre 1	Dibujo de Ingeniería	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	1	semestre 1	Matemática para Geomensura I	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	1	semestre 1	Aprendizaje Académico	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	1	semestre 2	Topografía I	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	1	semestre 2	Cartografía	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	1	semestre 2	Taller de Instrumentos Topográficos	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	1	semestre 2	Matemática para Geomensura II	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	1	semestre 2	Lenguaje de Programación	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	2	semestre 3	Topografía en Obras Civiles y Edificación	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	2	semestre 3	Topografía en Agricultura	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	2	semestre 3	Fotogrametría I (Introducción y Cálculos)	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	2	semestre 3	Módulo Integrador I	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	2	semestre 3	Software Topográficos	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	2	semestre 4	Topografía en Minería	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	2	semestre 4	Catastro y Planificación Territorial	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	2	semestre 4	Geodesia	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	2	semestre 4	Prevención de Riesgos	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	2	semestre 4	Inglés I	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	3	semestre 5	Fotogrametría II (Proyectos Fotogramétricos)	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	3	semestre 5	Cálculo para Geomensura	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	3	semestre 5	Legislación General	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	3	semestre 5	Geociencias (Geología y Geomorfología)	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	3	semestre 5	Inglés II	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	3	semestre 6	Percepción Remota (Teledetección)	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	3	semestre 6	Hidrología y Obras de Riego	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	3	semestre 6	Sistemas de Información Geográficas	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	3	semestre 6	Módulo Integrador II	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	3	semestre 6	Ajustes de Observaciones Geodésicas	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	4	semestre 7	Geofísica y Gravimetría	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	4	semestre 7	Sensores Remotos	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	4	semestre 7	Evaluación de Proyectos	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	4	semestre 7	Introducción a la Fe	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	4	semestre 8	Módulo Integrador Profesional (Práctica Profesional)	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	4	semestre 8	Diseño Geométrico de Obras Viales	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	4	semestre 8	Geodesia Satelital	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	INGENIERIA EJECUCION EN GEOMENSURA	grado	4	semestre 8	Ética Cristiana	https://files.griddo.ucm.cl/mallas-ing-geomensura-admision-2021.pdf
+CHL	92	KINESIOLOGIA	grado	1	semestre 1	Fundamentos para la Investigación	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	1	semestre 1	Comprensión del Movimiento y la Función	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	1	semestre 1	Bases para el Razonamiento Profesional	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	1	semestre 1	Introducción a la Kinesiología I	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	1	semestre 1	Asistencia en Centros de Baja Complejidad I	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	1	semestre 1	Inglés I	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	1	semestre 2	Metodología de la Investigación en Kinesiología	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	1	semestre 2	Interpretación del Movimiento y la Función	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	1	semestre 2	Exploración del Movimiento y la Función	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	1	semestre 2	Introducción a la Kinesiología II	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	1	semestre 2	Asistencia en Centros de Baja Complejidad II	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	1	semestre 2	Inglés II	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	2	semestre 3	Diseños Descriptivos de Investigación Aplicada	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	2	semestre 3	Interpretación del Movimiento y la Disfunción	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	2	semestre 3	Desarrollo de la Función en el Ciclo Vital	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	2	semestre 3	Interacción en Centros de Baja Complejidad	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	2	semestre 3	Introducción a la Fe	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	2	semestre 4	Diseños de Investigación e Inferencia Estadística	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	2	semestre 4	Análisis del Movimiento en el Ciclo Vital	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	2	semestre 4	Riesgo de Disfunción en el Ciclo Vital	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	2	semestre 4	Hito Evaluativo I	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	2	semestre 4	Interacción en Centros de Mediana Complejidad	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	2	semestre 4	Ética Cristiana	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	3	semestre 5	Formulación Proyecto de Investigación	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	3	semestre 5	Mecanismos Fisiológicos de Disfunción en Sistemas I	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	3	semestre 5	Razonamiento Profesional y Toma de Decisiones	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	3	semestre 5	Desempeño Profesional Tutoriado I	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	3	semestre 6	Ejecución de Investigación en Kinesiología	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	3	semestre 6	Mecanismos Fisiológicos de Disfunción en Sistemas II	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	3	semestre 6	Diagnóstico e Intervención	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	3	semestre 6	Desempeño Profesional Tutoriado II	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	4	semestre 7	Ejecución y Evaluación de la Investigación en Kinesiología	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	4	semestre 7	Bases Disciplinares para Intervención en Contextos Críticos	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	4	semestre 7	Razonamiento para la Intervención en Contextos de Dependencia	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	4	semestre 7	Desempeño Profesional Supervisado I	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	4	semestre 8	Informe de Licenciatura de Investigación en Kinesiología	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	4	semestre 8	Disciplina y Fundamentos en Tópicos Emergentes	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	4	semestre 8	Intervención Problematizada en Contextos de Dependencia	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	4	semestre 8	Hito Evaluativo II	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	4	semestre 8	Desempeño Profesional Supervisado II	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	5	semestre 9	Unidad de Investigación I	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	5	semestre 9	Programa Profesional Intensivo I	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	5	semestre 10	Unidad de Investigación II	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	KINESIOLOGIA	grado	5	semestre 10	Programa Profesional Intensivo II	https://files.griddo.ucm.cl/mallas-kinesiologia-2019.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	1	semestre 1	Introducción a la Matronería	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	1	semestre 1	Socioantropología de la Salud	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	1	semestre 1	Química General y Orgánica	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	1	semestre 1	Biología Celular e Histología	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	1	semestre 1	Anatomía Humana	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	1	semestre 1	Salud Pública	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	1	semestre 1	Inglés I	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	1	semestre 2	Fundamentos Médico-Quirúrgicos	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	1	semestre 2	Matronería y Modelo de Atención Integral de Salud	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	1	semestre 2	Matemáticas Aplicadas a la Matronería	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	1	semestre 2	Microbiología y Parasitología	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	1	semestre 2	Anatomía Aplicada a la Matronería	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	1	semestre 2	Bioquímica	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	1	semestre 2	Inglés II	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	2	semestre 3	Cuidados Médico-Quirúrgicos	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	2	semestre 3	Embriología y Genética	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	2	semestre 3	Bioestadística	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	2	semestre 3	Fisiología	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	2	semestre 3	Psicología del Curso de la Vida	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	2	semestre 3	Fe Cristiana	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	2	semestre 3	Inglés III	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	2	semestre 4	Práctica Clínica Cuidados Médico-Quirúrgicos	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	2	semestre 4	Obstetricia Fisiológica	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	2	semestre 4	Ginecología Fisiológica	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	2	semestre 4	Educación para la Salud	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	2	semestre 4	Farmacología Aplicada a la Matronería	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	2	semestre 4	Gestión en Salud	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	2	semestre 4	Discernimiento Ético	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	2	semestre 4	Inglés IV	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	3	semestre 5	Morbilidad Obstétrica I	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	3	semestre 5	Neonatología Fisiológica	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	3	semestre 5	Ginecología Patológica	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	3	semestre 5	Fisiopatología	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	3	semestre 5	Bioética	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	3	semestre 5	Metodología de la Investigación	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	3	semestre 5	Inglés V	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	3	semestre 6	Morbilidad Obstétrica II	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	3	semestre 6	Neonatología Patológica	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	3	semestre 6	Consejería en Salud Sexual y Reproductiva	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	3	semestre 6	Práctica Clínica de Gestión y Salud Familiar y Comunitaria	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	4	semestre 7	Práctica Clínica Obstétrica en Nivel Terciario de Atención	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	4	semestre 7	Práctica Clínica Ginecológica en Nivel Terciario de Atención	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	4	semestre 7	Práctica Clínica Salud Sexual y Reproductiva en Nivel Secundario de Atención	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	4	semestre 7	Seminario de Investigación I	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	4	semestre 8	Práctica Clínica Atención Neonatal	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	4	semestre 8	Práctica Clínica Salud Sexual y Reproductiva en Atención Primaria de Salud	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	4	semestre 8	Seminario de Investigación II	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	5	semestre 9	Internado de Matronería en Atención Intrahospitalaria	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	OBSTETRICIA Y PUERICULTURA	grado	5	semestre 10	Internado de Matronería en Atención Primaria de Salud	https://files.griddo.ucm.cl/mallas-obstetricia-puericultura-2024.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	1	semestre 1	Lingüística General	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	1	semestre 1	Introducción a la Literatura	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	1	semestre 1	Literatura Universal: Letras Clásicas y Medievales	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	1	semestre 1	Taller de Competencias Comunicativas I	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	1	semestre 1	Construcción del Ser Docente y Rol Pedagógico	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	1	semestre 1	Historia de la Educación en Chile y Políticas Públicas	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	1	semestre 1	Inglés I	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	1	semestre 2	Fonología y Morfología del Español	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	1	semestre 2	Literatura Española: Medioevo y Siglo de Oro	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	1	semestre 2	Literatura Universal Moderna y Contemporánea	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	1	semestre 2	Taller de Competencias Comunicativas II	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	1	semestre 2	Diversidad y Convivencia Escolar	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	1	semestre 2	Psicología del Desarrollo Humano	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	1	semestre 2	Inglés II	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	2	semestre 3	Gramática Española I	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	2	semestre 3	Evolución de los Estudios Literarios	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	2	semestre 3	Literatura Latinoamericana I	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	2	semestre 3	Literatura Infantil y Juvenil	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	2	semestre 3	Teorías del Aprendizaje y su Relación con el Desarrollo Humano	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	2	semestre 3	Taller Pedagógico I	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	2	semestre 3	Introducción a la Fe	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	2	semestre 4	Gramática Española II	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	2	semestre 4	Literatura Española: Moderna y Contemporánea	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	2	semestre 4	Literatura Latinoamericana II	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	2	semestre 4	Didáctica de la Literatura	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	2	semestre 4	Semántica y Pragmática	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	2	semestre 4	Orientación Educacional	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	2	semestre 4	Taller Pedagógico II (Hito Evaluativo I)	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	3	semestre 5	Historia de la Lengua Española	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	3	semestre 5	Lingüística del Texto	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	3	semestre 5	Literatura Latinoamericana III	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	3	semestre 5	Didáctica de la Comprensión del Discurso	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	3	semestre 5	Diseño y Planificación Curricular para la Educación Media	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	3	semestre 5	Gestión Escolar	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	3	semestre 5	Taller Pedagógico III	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	3	semestre 6	Dialectología y Sociolingüística	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	3	semestre 6	Literatura Chilena I	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	3	semestre 6	Didáctica de la Producción del Discurso Escrito	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	3	semestre 6	Evaluación de los Aprendizajes en Educación Media	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	3	semestre 6	Metodologías de la Investigación	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	3	semestre 6	Taller Pedagógico IV	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	3	semestre 6	Ética Cristiana	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	4	semestre 7	Desarrollo de la Expresión Teatral	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	4	semestre 7	Literatura Chilena II	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	4	semestre 7	Didáctica de la Producción del Discurso Oral	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	4	semestre 7	Investigación Acción en la Escuela	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	4	semestre 7	Taller Pedagógico de Investigación I	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	4	semestre 8	Debates Actuales de los Estudios Literarios	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	4	semestre 8	Didáctica Multicultural	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	4	semestre 8	Literatura Chilena III	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	4	semestre 8	Síntesis de Grado en Educación	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	4	semestre 8	Taller Pedagógico de Investigación II (Hito II)	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	5	semestre 9	Análisis del Discurso	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	5	semestre 9	Taller Pedagógico en Contextos no Convencionales	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	PEDAGOGIA EN LENGUA CASTELLANA Y COMUNICACION	grado	5	semestre 10	Práctica Profesional	https://files.griddo.ucm.cl/mallas-ped-leng-castellana-comunicacion-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	1	semestre 1	Química General I	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	1	semestre 1	Biología Celular y Molecular	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	1	semestre 1	Morfología Humana I	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	1	semestre 1	Matemática I	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	1	semestre 1	Aprendizaje Eficiente	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	1	semestre 1	Introducción a la Farmacia y las Ciencias I	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	1	semestre 2	Química General II	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	1	semestre 2	Bioquímica General y Molecular	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	1	semestre 2	Morfología Humana II	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	1	semestre 2	Matemática II	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	1	semestre 2	Física aplicada a las Cs. Farmacéuticas	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	1	semestre 2	Introducción a la Farmacia y las Ciencias II	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	1	semestre 2	Inglés I	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	2	semestre 3	Qca. Analítica Cualitativa y Cuantitativa	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	2	semestre 3	Química Orgánica Farmacéutica I	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	2	semestre 3	Introducción a la intervención Farmacológica I	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	2	semestre 3	Bioestadística Farmacéutica	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	2	semestre 3	Fisicoquímica Farmacéutica	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	2	semestre 3	Taller de Iniciación Farmacéutica	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	2	semestre 3	Inglés II	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	2	semestre 4	Análisis Instrumental para Cs. Farmacéuticas	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	2	semestre 4	Química Orgánica Farmacéutica II	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	2	semestre 4	Introducción a la Intervención Farmacológica II	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	2	semestre 4	Elementos Inmunes de la Terapéutica	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	2	semestre 4	Genética y Genómica Farmacéutica	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	2	semestre 4	Taller de Formación Farmacéutica	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	3	semestre 5	Análisis de Medicamentos	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	3	semestre 5	Bioquímica Clínica	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	3	semestre 5	Fundamentos de Salud Alterada y Fármacos I	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	3	semestre 5	Fundamentos de Microbiología y Bacteriología	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	3	semestre 5	Epidemiología y Salud Pública	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	3	semestre 5	Farmacología I	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	3	semestre 5	Introducción a la Fe	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	3	semestre 6	Farmacoquímica I	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	3	semestre 6	Farmacognosia	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	3	semestre 6	Fundamentos de Salud Alterada y Fármacos II	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	3	semestre 6	Microbiología y Parasitología	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	3	semestre 6	Relaciones Interpersonales	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	3	semestre 6	Farmacología II	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	3	semestre 6	Ética Cristiana	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	4	semestre 7	Farmacoquímica II	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	4	semestre 7	Toxicología	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	4	semestre 7	Tecnología Farmacéutica I	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	4	semestre 7	Gestión Farmacéutica	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	4	semestre 7	Iniciación a la Fcia. Clínica	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	4	semestre 8	Nutrición Clínica	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	4	semestre 8	Tecnología Farmacéutica II	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	4	semestre 8	Diseño Computacional	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	4	semestre 8	Biofarmacia y Farmacocinética Clínica	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	4	semestre 8	Farmacia Clínica I	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	4	semestre 8	Legislación Farmacéutica	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	5	semestre 9	Farmacia Asistencial	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	5	semestre 9	Manejo de Bases de Datos en Ciencias Farmacéuticas	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	5	semestre 9	Asuntos Regulatorios	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	5	semestre 9	Farmacia Clínica II	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	5	semestre 10	Farmacovigilancia - Farmacoeconomía	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	5	semestre 10	Farmacia Clínica III	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	5	semestre 10	Atención Farmacéutica	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	5	semestre 10	Metodología de Proyectos	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	QUIMICA Y FARMACIA	grado	6	semestre 11	Práctica Profesional	https://files.griddo.ucm.cl/mallas-quimica-farmacia-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	1	semestre 1	Fundamentos de Terapia Ocupacional I	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	1	semestre 1	Habilidades Comunicativas para el Trabajo en Equipo	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	1	semestre 1	Anatomía I	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	1	semestre 1	Biología	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	1	semestre 1	Psicología General	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	1	semestre 1	Primeros Auxilios	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	1	semestre 2	Fundamentos de Terapia Ocupacional II	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	1	semestre 2	Rehabilitación y Ocupación Humana	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	1	semestre 2	Anatomía II	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	1	semestre 2	Física	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	1	semestre 2	Psicología del Desarrollo	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	1	semestre 2	Inglés I	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	2	semestre 3	Actividades de la Vida Diaria	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	2	semestre 3	Desarrollo Psicomotor	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	2	semestre 3	Psicología Socio-Comunitaria	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	2	semestre 3	Biomecánica I	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	2	semestre 3	Fisiopatología Orientada a la Terapia Ocupacional	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	2	semestre 3	Inglés II	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	2	semestre 4	Accesibilidad y Diseño Universal	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	2	semestre 4	Juego, Recreación y Desarrollo Creativo	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	2	semestre 4	Modelos en Intervención en Terapia Ocupacional	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	2	semestre 4	Biomecánica II	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	2	semestre 4	Neuropatología	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	3	semestre 5	Ayudas Técnicas y Tecnología Asistiva I	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	3	semestre 5	Integrado Salud Física Infanto-Juvenil	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	3	semestre 5	Integrado Salud Mental y Comunitaria Infanto-Juvenil	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	3	semestre 5	Deporte Inclusivo	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	3	semestre 5	Inclusión Escolar	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	3	semestre 5	Salud Pública	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	3	semestre 5	Introducción a la Fe	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	3	semestre 6	Ayudas Técnicas y Tecnología Asistiva II	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	3	semestre 6	Integrado Salud Física Adulto	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	3	semestre 6	Integrado Salud Mental y Comunitaria Adulto	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	3	semestre 6	Integrado de Salud en Adulto Mayor	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	3	semestre 6	Inclusión Socio-Laboral	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	3	semestre 6	Gestión Aplicada a la Terapia Ocupacional	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	3	semestre 6	Ética Cristiana	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	4	semestre 7	Órtesis y Prótesis I	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	4	semestre 7	Intervención de Terapia Ocupacional en Adulto Mayor	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	4	semestre 7	Intervención de Terapia Ocupacional en Salud Física Infanto-Juvenil	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	4	semestre 7	Intervención de Terapia Ocupacional en Salud Mental y Comunitaria Infanto-Juvenil	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	4	semestre 7	Salud Ocupacional y Ergonomía	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	4	semestre 7	Metodología de la Investigación	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	4	semestre 8	Órtesis y Prótesis II	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	4	semestre 8	Razonamiento Profesional	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	4	semestre 8	Intervención de Terapia Ocupacional en Salud Física Adulto	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	4	semestre 8	Intervención de Terapia Ocupacional en Salud Mental y Comunitaria Adulto	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	4	semestre 8	Seminario de Investigación	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	5	semestre 9	Práctica Profesional I	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	5	semestre 9	Práctica Profesional II	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	5	semestre 10	Práctica Profesional III	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	TERAPIA OCUPACIONAL	grado	5	semestre 10	Práctica Profesional IV	https://files.griddo.ucm.cl/mallas-terapia-ocupacional-2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	1	semestre 1	Ciencias Naturales	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	1	semestre 1	Comunicación Científica	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	1	semestre 1	Matemática	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	1	semestre 1	Práctica I: Rol del profesorado de Ciencias	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	1	semestre 1	Construcción del Ser Docente y Rol Pedagógico	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	1	semestre 1	Historia de la Educación en Chile y Políticas Públicas	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	1	semestre 1	Inglés I	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	1	semestre 2	Biología General I	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	1	semestre 2	Química General I	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	1	semestre 2	Física General I	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	1	semestre 2	Álgebra	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	1	semestre 2	Diversidad y Convivencia Escolar	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	1	semestre 2	Psicología del Desarrollo Humano	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	1	semestre 2	Inglés II	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	2	semestre 3	Biología General II	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	2	semestre 3	Química General II	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	2	semestre 3	Física General II	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	2	semestre 3	Cálculo Diferencial e Integral	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	2	semestre 3	Didáctica de las Ciencias Experimentales	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	2	semestre 3	Teorías del Aprendizaje y su Relación con el Desarrollo Humano	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	2	semestre 3	Fe Cristiana	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	2	semestre 3	Inglés III	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	2	semestre 4	Biología General III	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	2	semestre 4	Química General III	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	2	semestre 4	Física General III	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	2	semestre 4	Práctica II: Ciencia Escolar I (Hito I)	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	2	semestre 4	Orientación Educacional	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	2	semestre 4	Discernimiento Ético Cristiano	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	2	semestre 4	Inglés IV	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	3	semestre 5	Práctica III: Ciencia Escolar II	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	3	semestre 5	Diseño y Planificación Curricular para la Educación Media	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	3	semestre 5	Gestión Escolar	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	3	semestre 5	Inglés V	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	3	semestre 6	Estadística	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	3	semestre 6	Evaluación de los Aprendizajes en Educación Media	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	3	semestre 6	Metodologías de la Investigación	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	4	semestre 7	Práctica IV: Diseño e Implementación I	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	4	semestre 7	Investigación Acción en la Escuela	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	4	semestre 8	Ciencias para la Ciudadanía	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	4	semestre 8	Educación sexual integral y salud	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	4	semestre 8	Práctica V: Diseño e Implementación II (Hito II)	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	4	semestre 8	Síntesis de Grado en Educación	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	5	semestre 9	Historia y Filosofía de las Ciencias	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	5	semestre 9	Práctica VI: Profesional I	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf
+CHL	92	PEDAGOGIA EN CIENCIAS MENCION EN BIOLOGIA, FISICA, QUIMICA	grado	5	semestre 10	Práctica VII: Profesional II (Hito III)	https://files.griddo.ucm.cl/malla-pedagogia-en-ciencias2020.pdf

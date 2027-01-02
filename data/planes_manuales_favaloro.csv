@@ -1,0 +1,27 @@
+universidad;carrera;posgrado_id;donde_buscar;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas
+Favaloro;Especialización en Enfermería en Atención del Paciente Crítico Pediátrico;a44f1a58-0a8a-46d5-aca1-c43ed9b7dc72;https://www.favaloro.edu.ar/informacion/enfAPCP_especializacion-en-enfermeria-en-la-atencion-del-paciente-critico-pediatrico/;https://www.favaloro.edu.ar/files/progacad/enfAPCP.pdf;"1 | Cuidados de Enfermería en pacientes críticos pediátricos I
+1 | Atención emocional a pacientes en estado crítico y familia
+1 | Bioética y aspectos legales
+1 | Soporte biotecnológico
+1 | Educación al paciente pediátrico y su familia
+1 | Cuidados de Enfermería en pacientes críticos pediátricos II
+1 | Infectología
+2 | Trasplantes
+2 | Investigación
+2 | Informática en salud
+2 | Gerencia y administración
+2 | Proyectos de desarrollo en Unidades de Cuidado Crítico";lector plan de la carrera Favaloro (Claude);;"Organización del plan de estudios (3.5) por año: 7 módulos de primer año y 5 de segundo; sin Actividades de Investigación y Tutorías, Examen Integrador ni Trabajo Final"
+Favaloro;Especialización en Endocrinología Ginecológica y de la Reproducción;99e26a2f-aa43-4d4a-80a7-faf8fadb3d6c;https://www.favaloro.edu.ar/informacion/gemEGIN_especializacion-en-endocrinologia-ginecologica-y-de-la-reproduccion/;https://www.favaloro.edu.ar/files/progacad/gemEGIN.pdf;"1 | Neuroendocrinología
+1 | Endocrinología Básica
+1 | Anatomía y Fisiología Endocrina-ginecológica
+1 | Inmunología Endócrina Básica
+1 | Fisiopatología Endocrina- ginecológica I
+1 | Laboratorio Bioquímico y Anatomopatológico en Endocrina- ginecología
+1 | Diagnóstico por Imágenes en Endocrinología ginecológica
+1 | Práctica I: Endocrino-ginecología (primera parte)
+2 | Fisiopatología Endocrina-ginecológica II
+2 | Esterilidad Endócrina
+2 | Inmunología de la Reproducción
+2 | Práctica II: Infertilidad (primera parte)
+3 | Práctica I: Endocrino-ginecología (segunda parte)
+3 | Práctica II: Infertilidad (segunda parte)";lector plan de la carrera Favaloro (Claude);;"Detalle de Actividades curriculares (3.6) por año; sin Tutoría y Preparación del TFE, Trabajo Final ni Evaluación Final Integradora. El PDF está en el mismo directorio /files/progacad/ que los programas enlazados desde otras fichas; esta ficha no lo enlaza"

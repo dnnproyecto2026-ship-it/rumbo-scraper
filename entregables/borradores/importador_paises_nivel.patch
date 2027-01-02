@@ -1,0 +1,188 @@
+diff -ru a/database/scripts/importar_paises.py b/database/scripts/importar_paises.py
+--- a/database/scripts/importar_paises.py	2026-12-28 09:44:17
++++ b/database/scripts/importar_paises.py	2026-12-28 09:44:17
+@@ -10,6 +10,8 @@
+     python3 importar_paises.py [--publicar] [--paises=CL,PE] > paises.sql
+     psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f paises.sql
+ 
++Con `--solo-nivel` emite sólo las ofertas que llevan el nombre de su nivel (abajo).
++
+ Después, siempre, el código Holland de las carreras nuevas (pasos 2 y 3 de
+ `reimportar.sh`, o `clasificar_holland.py` con las carreras de grado por
+ stdin). Sin código una carrera no entra al test: hasta el 2026-12-26 el test de
+@@ -27,8 +29,10 @@
+   crea con el nombre bien escrito (Chile escribe todo en mayúsculas y sin tildes,
+   y las tildes se reponen con las palabras que ya están escritas bien en la base).
+ * Si el nombre ya existe con otro nivel (una tecnicatura que se llama igual que
+-  un grado), la oferta no se carga: no se le cambia el nivel a la carrera de la
+-  Argentina. Se informa por stderr.
++  un grado), a la carrera de la base no se le cambia el nivel: la de afuera va con
++  el nombre del suyo ("Licenciatura en X", "Técnico Superior en X"; `con_su_nivel`).
++  Las que no admiten ese nombre (`SIN_NOMBRE_DE_NIVEL`) no se cargan y se informan
++  por stderr.
+ * Diplomados de Chile: no entran, igual que las diplomaturas en la Argentina
+   (son cursos). Tampoco los programas que en 2026 no toman alumnos nuevos.
+ * Sede: una por ciudad donde se dicta. Cuando la fuente no dice dónde (casi todo
+@@ -385,10 +389,42 @@
+     return None
+ 
+ 
++# Lo mismo entre grado y pregrado. Las que no siguen la regla del prefijo van a mano, por país, programa (sin
++# tildes) y nivel de la fuente.
++CON_SU_NIVEL = {("PE", clave("Contabilidad"), "grado"): "Contador Público",
++                ("PE", clave("Administración y Recursos Humanos"), "grado"):
++                    "Licenciatura en Administración y Recursos Humanos",
++                ("CL", clave("Intérprete en Danza"), "grado"): "Interpretación en Danza",
++                ("CL", clave("Dibujante Proyectista"), "pregrado"): "Técnico Superior Dibujante Proyectista",
++                ("BO", clave("Artes Musicales"), "pregrado"): "Técnico Medio en Artes Musicales"}
++# Un plan común no es una carrera con título propio; las otras esperan un nombre decidido a mano.
++SIN_NOMBRE_DE_NIVEL = {(p, clave(n)) for p, n in (
++    ("CL", "Ingeniería Civil, Plan Común"), ("CL", "Ingeniería, Plan Común"), ("CL", "Analista Químico"),
++    ("CL", "Cine de Animación"), ("CL", "Gastronomía Internacional"),
++    ("UY", "Analista en Informática"), ("UY", "Tecnólogo en Informática"))}
++
++
++def con_su_nivel(pais: str, programa: str, carrera: str, nivel: str | None, titulo: str = "") -> str | None:
++    """El nombre de una carrera de grado o pregrado cuando el suyo ya lo usa otra de otro nivel."""
++    base = clave(programa)
++    if (pais, base) in SIN_NOMBRE_DE_NIVEL:
++        return None
++    if (pais, base, nivel) in CON_SU_NIVEL:
++        return CON_SU_NIVEL[(pais, base, nivel)]
++    if nivel == "grado":
++        return f"Licenciatura en {carrera}"
++    if nivel == "pregrado":
++        medio = sin_tildes(titulo.lower()).startswith("tecnico medio")
++        return f"Técnico {'Medio' if medio else 'Superior'} en {carrera}"
++    return None
++
++
+ # ---------------------------------------------------------------------------------------------------------------
+ 
+-def generar(paises: list[str], publicar: bool) -> str:
+-    carreras_base = {clave(n): (n, nv) for n, nv in psql("select nombre, nivel from carreras")}
++def generar(paises: list[str], publicar: bool, solo_nivel: bool = False) -> str:
++    leidas_c = psql("select nombre, nivel from carreras")
++    carreras_base = {clave(n): (n, nv) for n, nv in leidas_c}
++    exactas = {n: (n, nv) for n, nv in leidas_c}  # hay claves repetidas: el nombre exacto primero
+     unis_base = {n: (s, pa) for n, s, pa in psql("select nombre_oficial, slug, pais from universidades")}
+     slugs_base = {v[0] for v in unis_base.values()}
+     nombres_usados: set[str] = set()
+@@ -403,6 +439,7 @@
+     unis: dict[tuple, dict] = {}
+     ofertas: dict[tuple, dict] = {}
+     choques: dict[str, int] = {}
++    con_nombre_de_nivel: set[tuple] = set()
+     provs: set[tuple[str, str]] = set()
+     locs: set[tuple[str, str, str]] = set()
+ 
+@@ -442,16 +479,18 @@
+             k = clave(nombre_c)
+             if not k:
+                 continue
+-            if k in carreras_base:
+-                nombre_c, nivel_c = carreras_base[k]
+-                if nivel_c != p["nivel"]:
+-                    choques[f"{nombre_c} ({nivel_c} / {p['nivel']})"] = choques.get(f"{nombre_c} ({nivel_c} / {p['nivel']})", 0) + 1
++            conocida = carreras_base.get(k) or nuevas_carreras.get(k)
++            de_nivel = bool(conocida and conocida[1] != p["nivel"])
++            if de_nivel:
++                otro = con_su_nivel(pais, p["programa"], conocida[0], p["nivel"], p["titulo"])
++                otra = otro and (exactas.get(otro) or carreras_base.get(clave(otro)) or nuevas_carreras.get(clave(otro)))
++                if not otro or (otra and otra[1] != p["nivel"]):
++                    aviso = f"{conocida[0]} ({conocida[1]} / {p['nivel']})"
++                    choques[aviso] = choques.get(aviso, 0) + 1
+                     continue
+-            elif k in nuevas_carreras:
+-                nombre_c, nivel_c = nuevas_carreras[k][0], nuevas_carreras[k][1]
+-                if nivel_c != p["nivel"]:
+-                    choques[f"{nombre_c} ({nivel_c} / {p['nivel']})"] = choques.get(f"{nombre_c} ({nivel_c} / {p['nivel']})", 0) + 1
+-                    continue
++                nombre_c, k, conocida = otro, clave(otro), otra
++            if conocida:
++                nombre_c = conocida[0]
+             else:
+                 sc = slug(nombre_c) or "carrera"
+                 base_sc, n = sc, 2
+@@ -474,9 +513,21 @@
+                     titulo = esc.nombre(p["titulo"])[:300] if p["titulo"] else None
+                     if ko in ofertas:
+                         continue
++                    if de_nivel:
++                        con_nombre_de_nivel.add(ko)
+                     ofertas[ko] = {"titulo": titulo, "duracion": p["duracion"],
+                                    "programa": esc.nombre(p["programa"]) if esc.nombre(p["programa"]) != nombre_c else None}
+ 
++    if solo_nivel:
++        ofertas = {k: o for k, o in ofertas.items() if k in con_nombre_de_nivel}
++        usadas = {(k[0], k[2]) for k in ofertas}
++        unis = {k: u | {"sedes": {n: l for n, l in u["sedes"].items() if (u["slug"], n) in usadas}}
++                for k, u in unis.items() if any(u["slug"] == s for s, _ in usadas)}
++        nuevas_carreras = {k: c for k, c in nuevas_carreras.items() if c[0] in {o[1] for o in ofertas}}
++        lugares = {(u["pais"], *lugar) for u in unis.values() for lugar in u["sedes"].values()}
++        locs &= lugares
++        provs &= {(pa, prov) for pa, prov, _ in lugares}
++
+     # Provincias y localidades de afuera.
+     w.append("create temp table t_prov (iso2 text, nombre text) on commit drop;")
+     if provs:
+@@ -544,9 +595,9 @@
+ join (values {", ".join(f"({sql(p)}, {sql(FUENTE[p])})" for p in PAISES)}) f(pais, url) on f.pais = u.pais
+ on conflict (carrera_id, sede_id, modalidad, especificacion) do update set
+   titulo_otorgado = case when 'titulo_otorgado' = any(ofertas.editado_por_universidad)
+-                         then ofertas.titulo_otorgado else excluded.titulo_otorgado end,
++                         then ofertas.titulo_otorgado else coalesce(excluded.titulo_otorgado, ofertas.titulo_otorgado) end,
+   duracion_anios = case when 'duracion_anios' = any(ofertas.editado_por_universidad)
+-                        then ofertas.duracion_anios else excluded.duracion_anios end,
++                        then ofertas.duracion_anios else coalesce(excluded.duracion_anios, ofertas.duracion_anios) end,
+   estado_publicacion = case when ofertas.estado_publicacion = 'publicada' then 'publicada'
+                             else excluded.estado_publicacion end,
+   actualizada_en = now();""")
+@@ -570,7 +621,7 @@
+     for a in sys.argv[1:]:
+         if a.startswith("--paises="):
+             paises = [x.strip().upper() for x in a.split("=", 1)[1].split(",")]
+-    sys.stdout.write(generar(paises, publicar))
++    sys.stdout.write(generar(paises, publicar, "--solo-nivel" in sys.argv))
+ 
+ 
+ if __name__ == "__main__":
+diff -ru a/database/scripts/importar_planes_paises.py b/database/scripts/importar_planes_paises.py
+--- a/database/scripts/importar_planes_paises.py	2026-12-28 09:44:17
++++ b/database/scripts/importar_planes_paises.py	2026-12-28 09:44:17
+@@ -37,7 +37,7 @@
+ 
+ sys.path.insert(0, str(Path(__file__).parent))
+ from filtro_materias import no_es_materia  # noqa: E402
+-from importar_paises import MISMA_CARRERA, NIVEL, Escritura, sin_tildes, sql  # noqa: E402
++from importar_paises import MISMA_CARRERA, NIVEL, Escritura, con_su_nivel, sin_tildes, sql  # noqa: E402
+ from nombre_carrera import clave  # noqa: E402
+ 
+ ANIO_PLAN = 2026
+@@ -46,17 +46,6 @@
+ PAIS_NOMBRE = {"CL": "Chile", "PE": "Perú", "BO": "Bolivia", "UY": "Uruguay"}
+ 
+ 
+-# Una carrera tiene un solo nivel en la app: el grado que se llama igual que una tecnicatura (o al revés) está
+-# cargado con el nombre de su nivel.
+-CON_SU_NIVEL = {("PE", "contabilidad", "grado"): "Contador Público",
+-                ("PE", "administracion y recursos humanos", "grado"): "Licenciatura en Administración y Recursos Humanos"}
+-
+-
+-def con_su_nivel(pais: str, programa: str, carrera: str, nivel: str | None) -> str:
+-    prefijo = {"grado": "Licenciatura en", "pregrado": "Técnico Superior en"}.get(nivel or "", "")
+-    return CON_SU_NIVEL.get((pais, sin_tildes(programa.lower().strip()), nivel)) or f"{prefijo} {carrera}"
+-
+-
+ def psql(consulta: str) -> list[list[str]]:
+     """Con PGHOST puesto (el servidor de carga) la dirección no viaja en la lista de procesos."""
+     destino = [] if os.environ.get("PGHOST") else [os.environ["DATABASE_URL"]]
+@@ -89,7 +78,7 @@
+             continue
+         if carrera[1] != nivel:
+             otro = con_su_nivel(pais, f["programa"], carrera[0], nivel)
+-            carrera = carreras.get(otro) or carreras.get(clave(otro))  # el nombre exacto primero: hay claves repetidas
++            carrera = otro and (carreras.get(otro) or carreras.get(clave(otro)))  # el nombre exacto primero: hay claves repetidas
+         if not carrera or carrera[1] != nivel:
+             afuera.setdefault("la carrera está con otro nivel", set()).add(origen)
+             continue

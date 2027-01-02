@@ -1,0 +1,16 @@
+# Duraciones de posgrados de UNPAZ, UNCA (Humanidades), UNVM y UNO, tomadas de la ficha oficial de cada carrera (url_oficial, 2026-12-27). Cuatrimestre = 6 meses; UNPAZ declara cuatro cuatrimestres de cursado (el plazo del trabajo final va aparte). Las dos filas de TIC de la UNVM son la misma carrera repetida en la base. Sin dato claro: Diplomatura en Derecho Procesal Penal de UNPAZ ('39 semanas'). Solo se escriben en posgrados que no tenían duración.
+# posgrado_id	nombre	duracion_meses
+520e9501-f7cc-4279-b20e-664305f3870f	Maestría en Derecho Procesal Penal	24
+9b0124f5-cc6c-4f4e-9f97-9fe6ec059d35	Maestría en Desarrollo Económico Regional	24
+b1eb5069-1b79-4af0-8f4c-7c6bab550fe7	Maestría en Políticas Públicas y Feminismos	24
+b43ab54b-8338-4570-b9aa-29110eab8031	Maestría en Políticas de Vinculación con China	24
+c74d58ee-95af-4630-aae0-ed91e5dadc62	Especialización en Políticas Públicas sobre Género y Violencia de Género	18
+837e5d9c-0ed0-4bf3-89b5-681f793310e6	Especialización en Tecnologías de la Información y la Comunicación para la Enseñanza en Educación Superior	18
+6ea47e24-2f23-4f5d-99f1-4dff230b4a4e	Especialización en TIC para la Enseñanza en Educación Superior	18
+ec888a99-9eb8-464a-b8a5-493f831302af	Doctorado en Ciencias – Mención Agroalimentos	60
+e08bdd40-0ce6-4278-9964-4d7f66a75c4b	Especialización en nutrición y alimentación de bovinos	24
+18213fbc-47a9-4ad7-9729-f59359d27485	Maestría en producción de carne bovina	24
+8ba69f23-0941-4527-a7fc-3b7970969622	Diplomatura Superior en Constitución y Derecho	6
+c3dc942c-d3f9-418c-af63-e38d128eac93	Diplomatura Superior en Atención Odontopediátrica Integral, Prevención y Mínima Intervención	10
+844b735c-08b4-47d4-b98b-66a705af779c	Diplomatura Superior en Derechos de Consumidores y Usuarios	5
+e4c162bb-be09-44cf-8031-754c524f2a2c	Diplomatura Internacional en Derecho Constitucional y Magistratura	3

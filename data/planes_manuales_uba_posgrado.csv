@@ -1,0 +1,337 @@
+﻿universidad;carrera;posgrado_id;donde_buscar;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas
+UBA;Maestría en Análisis del Discurso;08d3c762-d396-4c2a-8f83-4a3f0bc91230;https://posgrado.filo.uba.ar/m-analisis-del-discurso;https://posgrado.filo.uba.ar/plandeestudios-160;"Introducción al Análisis del Discurso
+Análisis de la interacción (verbal y no verbal)
+Lectura (Lectura de Textos e Imágenes)
+Escritura (Sistemas de escritura, relación oralidad / escritura)
+Prácticas de reformulación
+Argumentación
+Enunciación
+Descripción
+Explicación/ Exposición
+Discurso Político
+Discurso Jurídico
+Discurso Científico
+Discursos Literarios
+Discurso Publicitario
+Discurso Periodístico
+Discursos Audiovisuales
+Teoría del Sujeto
+Teoría de la Ideología
+Teoría de la Interpretación
+Narratología Poética
+Seminario de Tesis
+Taller de Escritura de Tesis";IA (Claude, texto de la página);;"Curso introductorio, seminarios de las cuatro áreas y preparación de la tesis; afuera la pasantía optativa"
+UBA;Especialización en Asesoría Jurídica de Universidades;5b41ed89-3c5a-4ec2-89b9-a9b11db98bbb;https://www.derecho.uba.ar/academica/posgrados/carr_esp_der_asesoria_juridica_de_universidades.php;https://www.derecho.uba.ar/academica/posgrados/carr_esp_der_asesoria_juridica_de_universidades.php;"Historia y desarrollo de la educación superior
+Derecho a la educación
+Las universidades en la Constitución Nacional. Organización administrativa y potestad reglamentaria
+Regímenes laborales en las universidades
+Régimen disciplinario en las universidades
+Contratos administrativos
+Gestión de recursos humanos
+Procedimiento administrativo
+Control administrativo y judicial de la actividad universitaria
+Responsabilidad del Estado y sus agentes
+Carreras, titulaciones y reconocimiento de cualificaciones relativas a la educación superior
+Concursos docentes y no docentes
+Fortalecimiento institucional
+Taller de metodología de la investigación";IA (Claude, texto de la página);;"Las 14 asignaturas del cuadro; afuera los seminarios temáticos a elección"
+UBA;Maestría en Psiconeurofarmacología Aplicada;52062ae5-aec3-4f37-bbf7-2f06d0db9481;https://www.fmed.uba.ar/index.php/maestrias/oferta-de-maestrias;https://www.fmed.uba.ar/sites/default/files/2023-09/IF-2023-03721971-UBA-SG%25REC.pdf;"1 | Neuroanatomía
+1 | Fundamentos de medicina basada en la evidencia
+1 | Clínica neuropsiquiátrica I
+1 | Introducción a la farmacología
+1 | Neurofisiología
+1 | Psiconeurofarmacología clínica I
+1 | Clínica Neuropsiquiátrica II
+1 | Investigación en psicofarmacología
+1 | Taller de Tesis
+1 | Psiconeurofarmacología clínica II
+2 | Investigación clínica en psiconeurofarmacología
+2 | Farmacogenética
+2 | Clínica neuropsiquiátrica III
+2 | Aspectos legales y bioéticos en farmacología
+2 | Innovación en psiconeurofarmacología y psicofarmacología traslacional";IA (Claude, cuadro de la resolución en PDF);;Cuadro correspondiente al Plan de estudios de la resolución que publica la Facultad de Medicina
+UBA;Especialización en Medicina de la Industria Farmacéutica;3c78dcce-302d-45ca-91af-985c8557a59c;https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion;https://www.fmed.uba.ar/sites/default/files/2023-08/MEDICINA%20DE%20LA%20INDUSTRIA%20FARMAC%C3%89UTICA.pdf;"1 | Bioestadística y metodología de la investigación
+1 | Medicina basada en evidencias
+1 | Marketing en la industria farmacéutica
+1 | Capacitación, información y promoción
+1 | Aspectos legales, regulatorios y éticos
+2 | Farmacología experimental y farmacocinética
+2 | Farmacología clínica
+2 | Farmacovigilancia
+2 | Farmacoeconomía
+2 | Farmacotoxicología
+2 | Farmacología molecular
+2 | Biodisponibilidad/ bioequivalencia
+2 | Estrategia y Planificación estratégica
+2 | La informática en la medicina de la industria farmacéutica";IA (Claude, cuadro de la resolución en PDF);;"La última lleva el nombre de los contenidos mínimos (Asignatura 14); el cuadro la abrevia"
+UBA;Especialización en Cirugía Cardiovascular;db03265a-5b47-4d20-a7bb-d78a207ece0a;https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion;https://www.fmed.uba.ar/sites/default/files/2023-08/CIRUG%C3%8DA%20CARDIOVASCULAR.pdf;"1 | Anatomía y fisiología cardiovascular
+1 | Patología cardíacas y vasculares
+1 | Procedimientos diagnósticos invasivos y no invasivos
+1 | Terapia intensiva y recuperación cardiovascular
+2 | Enfermedades de la Aorta Torácica. Tronco Supraaórticos. Vasos de Cuello
+2 | Enfermedades Coronarias. Pericardiopatías
+2 | Enfermedades aortoiliacas y de los vasos viscerales
+2 | Enfermedades vasculares de los miembros. Arteriales venosas linfáticas
+3 | Enfermedades Valvulares cardíacas. Transplantes. Cardíacos, pulmonares, renales
+3 | Cardiopatías Congénitas
+3 | Cirugía de las Arritmias
+3 | Bioestadística
+3 | Aspectos Médico Legales";IA (Claude, cuadro de la resolución en PDF);;Cuadro correspondiente al Plan de estudios de la resolución que publica la Facultad de Medicina
+UBA;Especialización en Gerontología y Geriatría Kinesfisiátrica;f317b22f-49b1-4d2e-b686-07bf196e616f;https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion;https://www.fmed.uba.ar/sites/default/files/2023-08/GERONTOLOGIA%20Y%20GERIATRIA%20KINEFISI%C3%81TRICA_0.pdf;"Generalidades de la Gerontología y Geriatría
+Metodología de la investigación y su aplicación
+Atención primaria de la salud y los sistemas de salud en Gerontología
+Aspectos legales y gerenciamiento en Geronto-Geriatría
+Prótesis y Ortesis. Valoración Integral en contextos gerontológicos
+Técnicas kinefisiátricas preventivas
+Diferentes alteraciones que se producen en el proceso envejecimiento
+Trastornos de diversa etiología en adultos, ancianos senescentes
+Situaciones especiales que pueden padecer los adultos mayores
+Enfermedad terminal, cuidados paliativos y calidad vida
+Abordaje kinefisiátrico en la atención de las distintas afecciones
+Técnicas kinefisiátricas terapéuticas";IA (Claude, cuadro de la resolución en PDF);;Cuadro correspondiente al Plan de estudios de la resolución que publica la Facultad de Medicina
+UBA;Especialización en Terapia Intensiva Pediátrica;8ea58824-5b61-4867-9c6e-caa373035785;https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion;https://www.fmed.uba.ar/sites/default/files/2023-08/TERAPIA%20INTENSIVA%20PEDI%C3%81TRICA.pdf;"Neumonología
+Sedación, analgesia y anestesia
+Cardiovascular
+Investigación y bioestadística
+Reanimación y shock
+Gestión y escores
+Toxicología
+Bioética y familia
+Hematología y oncología
+Nefrología y medio interno
+Neurointensivismo
+Trauma y transporte
+Infectología crítica
+Gastroenterología y nutrición
+Endocrinología y metabolismo
+Inmunología y trasplante";IA (Claude, cuadro de la resolución en PDF);;"Las 16 unidades de los 4 módulos; la resolución dice que cada unidad es una asignatura"
+UBA;Especialización en Tocoginecología;6f190af5-d464-4f07-bf25-4914d6d3139f;https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion;https://www.fmed.uba.ar/sites/default/files/2023-08/TOCOGINECOLOG%C3%8DA.pdf;"Obstetricia normal I
+Obstetricia normal II
+Ginecología general e infanto juvenil
+Ginecología preventiva
+Obstetricia patológica I
+Obstetricia patológica II
+Obstetricia operatoria
+Ginecología reproductiva y uroginecológica
+Ginecología oncológica y patología mamaria
+Tocoginecología legal
+Historia de la Obstetricia y la Ginecología
+Bioestadística y metodología de la investigación
+Genética perinatal
+Fisiopatología perinatal
+Medicina basada en las evidencias y apreciación crítica de la literatura médica";IA (Claude, cuadro de la resolución en PDF);;9 asignaturas por año y 6 módulos que se cursan a lo largo de la carrera: va sin años
+UBA;Especialización en Transplante Renal;639951df-62c9-4b05-87d9-263e37423eed;https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion;https://www.fmed.uba.ar/sites/default/files/2023-08/TRANSPLANTE%20RENAL_0.pdf;"Historia del trasplante
+Inmunología básica y aplicada al trasplante
+Procuración de órganos
+Pre y peri trasplante renal
+Inmunosupresión
+Disfunción del injerto
+Diagnóstico por imágenes
+Infectología
+Complicaciones I (gastroenterológicas)
+Complicaciones II
+Diabetes y riñón
+Trasplante pediátrico
+Seguimiento alejado";IA (Claude, cuadro de la resolución en PDF);;Cuadro correspondiente al Plan de estudios de la resolución que publica la Facultad de Medicina
+UBA;Especialización en Auditoría Médica;bb4f8290-3c2c-4130-b13a-001c957f7056;https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion;https://www.fmed.uba.ar/sites/default/files/2023-08/AUDITOR%C3%8DA%20M%C3%89DICA.pdf;"1 | Introducción a la auditoría médica
+1 | Calidad en servicios de salud
+1 | Calidad de la atención médica
+1 | Información, registros y documentación
+1 | Recursos informáticos en auditoría médica
+1 | Economía y salud
+2 | Auditoría operativa I
+2 | Auditoría operativa II
+2 | Auditoría médica, legal y bioética
+2 | Proyección de la auditoría médica
+2 | Seminarios de integración";IA (Claude, cuadro de la resolución en PDF);;Módulo XI: el cuadro agrega «Trabajo final» debajo de los seminarios de integración
+UBA;Especialización en Diagnóstico por Imágenes;72580e5d-1438-426f-91cb-b3151b2859a3;https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion;https://www.fmed.uba.ar/sites/default/files/2023-08/DIAGN%C3%93STICO%20POR%20IM%C3%81GENES.pdf;"Física aplicada a la producción de bioimágenes
+Introducción al diagnóstico por imágenes
+Radiofísica sanitaria. Control de calidad y principios de radiobiología
+Medios de contraste
+Anatomía radiológica y técnicas de examen en los diferentes órganos
+Principios de emergentología
+Metodología de la investigación
+Osteoarticulomuscular
+Sistema respiratorio. Diafragma, mediastino y caja torácica
+Sistema cardiovascular y Doppler
+Sistema digestivo
+Aparato urinario y retroperitoneo
+Imagenología mamaria
+Diagnóstico por imágenes en ginecobstetricia
+Medicina legal
+Radiología intervencionista
+Cabeza ósea, encéfalo, meninges y vasos del endocráneo
+Columna vertebral y contenido raquídeo. Medula espinal
+Medicina nuclear
+Diagnóstico por imágenes de la región cervicomaxilofacial
+Endocrinología en diagnóstico por imágenes
+Diagnóstico por imágenes en pediatría";IA (Claude, cuadro de la resolución en PDF);;Cuadro correspondiente al Plan de estudios de la resolución que publica la Facultad de Medicina
+UBA;Especialización en Kinesiología Deportiva;0bba8b92-c6b0-4b0b-abde-c18dcde54222;https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion;https://www.fmed.uba.ar/sites/default/files/2024-06/KINESIOLOG%C3%8DA%20DEPORTIVA.pdf;"Introducción a la kinesiología del deporte 1
+Cualidades, agentes físicos y kineantropometría
+Idioma
+Introducción a la kinesiología del deporte 2
+Agentes fisio-kinésicos deportivos y farmacología
+Psicología del deporte
+Biomecánica deportiva
+Patología clínica kinésica deportiva y técnicas kinésicas especiales
+Metodología de la investigación científica
+Patología quirúrgica kinésica deportiva
+Kinesiología legal deportiva
+Análisis de patologías especiales en deporte";IA (Claude, cuadro de la resolución en PDF);;Cuadro correspondiente al Plan de estudios de la resolución que publica la Facultad de Medicina
+UBA;Especialización en Kinesiología y Fisiatría Pediátrica y Neonatal;1fdb7862-f864-4583-b824-571c918e59fe;https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion;https://www.fmed.uba.ar/sites/default/files/2023-08/KINESIOLOGIA%20Y%20FISIATRIA%20PEDIATRICA%20Y%20NEONATAL_0.pdf;"1 | Kinesiología en atención primaria de la salud y niño sano
+1 | Psicología
+1 | Atención kinésica en pacientes con patologías oncológicas, ortopédicas y traumatológicas
+1 | Enfermedades óseas y del colágeno
+1 | Kinesiología en neuroortopedia
+1 | Bioética
+1 | Inglés I
+1 | Metodología de la investigación I
+1 | Kinesiología en las afecciones cardiorrespiratorias en el área ambulatoria
+1 | Seminario de integración y práctica profesional
+2 | El niño en UCI polivalente
+2 | Kinesiología en el niño quemado en toda complejidad
+2 | Inglés II
+2 | Abordaje kinésico y seguimiento del recién nacido de alto riesgo
+2 | Metodología de la investigación II
+2 | Discapacidad en la infancia
+2 | Reanimación cardiopulmonar";IA (Claude, cuadro de la resolución en PDF);;Cuadro correspondiente al Plan de estudios de la resolución que publica la Facultad de Medicina
+UBA;Especialización en Salud Reproductiva y Sexual de la Mujer;a20b7fea-ecb7-49ad-9c76-b14f529be9dc;https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion;https://www.fmed.uba.ar/sites/default/files/2023-08/SALUD%20REPRODUCTIVA%20Y%20SEXUAL%20DE%20LA%20MUJER_0.pdf;"1 | Ginecología aplicada a la salud sexual y reproductiva (módulo I)
+1 | Endocrinología ginecológica y de la reproducción (módulo I)
+1 | Ginecología aplicada a la salud sexual y reproductiva (módulo II)
+1 | Endocrinología ginecológica y de la reproducción (módulo II)
+1 | Seminario de nutrición
+2 | Salud reproductiva (módulo I)
+2 | Salud sexual (módulo I)
+2 | Salud sexual (talleres)
+2 | Salud reproductiva (módulo II)
+2 | Salud sexual (módulo II)
+2 | Seminario de bioética";IA (Claude, cuadro de la resolución en PDF);;Cuadro correspondiente al Plan de estudios de la resolución que publica la Facultad de Medicina
+UBA;Maestria en difusiòn de informacion en salud y Ambiente;ae6d79f5-7de7-4052-9103-02e585f8e6a4;https://www.fmed.uba.ar/index.php/maestrias/oferta-de-maestrias;https://www.fmed.uba.ar/sites/default/files/2018-06/CS_2076-15.pdf;"1 | Métodos de investigación: bioestadística, análisis de riesgo y difusión
+1 | Bioética en las ciencias de la salud y del ambiente
+1 | Soportes informativos y bases de datos científicas y periodísticas
+1 | Actualidad de la información en ciencias de la salud y del ambiente
+1 | Taller de tesis o trabajo final I
+1 | Información y difusión
+1 | Recuperación y divulgación de la información científica
+1 | Semiosis social, redes, y comunicación de crisis
+1 | Información y universidad
+1 | Taller de tesis o trabajo final II
+2 | Psicología de la salud
+2 | Psicología y ambiente
+2 | Salud y sociedad
+2 | Salud, alimentación y ambiente
+2 | La salud en los medios
+2 | Taller de tesis o trabajo final III
+2 | Desarrollo histórico del concepto de medio ambiente
+2 | La comunicación ambiental: un enfoque multidisciplinar
+2 | Las tendencias ambientales
+2 | Los medios de comunicación masiva y la percepción pública de los problemas ambientales
+2 | El caso de las biotecnologías
+2 | Problemáticas ambientales
+2 | Taller de tesis o trabajo final IV";IA (Claude, cuadro de la resolución en PDF);;Cuadro correspondiente al Plan de estudios de la resolución que publica la Facultad de Medicina
+UBA;Maestría en Ortopedia y Traumatología de Alta Complejidad;0e6cd3a3-e0fe-46e3-920d-6b74c124e1d1;https://www.fmed.uba.ar/index.php/maestrias/oferta-de-maestrias;https://www.fmed.uba.ar/sites/default/files/2018-06/CS_6691-17.pdf;"1 | Ortopedia y Traumatología. Clínica General
+1 | Ortopedia y Traumatología. Cirugía General
+1 | Medicina legal aplicada
+1 | Inglés técnico
+2 | Formación Académica y Metodológica
+2 | Hombro y Codo-Clínica
+2 | Hombro y Codo-Cirugía
+2 | Mano y Miembro Superior-Clínica
+2 | Mano y Miembro Superior-Cirugía
+2 | Columna Vertebral-Clínica
+2 | Columna Vertebral-Cirugía
+2 | Cadera y Rodilla-Clínica
+2 | Cadera y Rodilla-Cirugía
+2 | Pierna, Tobillo y Pie-Clínica
+2 | Pierna, Tobillo y Pie-Cirugía
+2 | Artroscópica-Clínica
+2 | Cirugía Artroscópica
+2 | Tumores Musculoesqueléticos-Clínica
+2 | Tumores Musculoesqueléticos-Cirugía
+2 | Infecciones Musculoesqueléticas-Clínica
+2 | Infecciones Musculoesqueléticas-Cirugía
+2 | Ortopedia Infantil-Clínica
+2 | Ortopedia Infantil-Cirugía
+2 | Biomateriales-Estudios Clínicos
+2 | Biomateriales-Técnicas de Implantes Quirúrgicos
+2 | Neuro-ortopedia-Clínica
+2 | Neuro-ortopedia-Cirugía
+2 | Reimplantes y Microcirugía-Clínica
+2 | Reimplantes y Microcirugía-Cirugía
+2 | Trauma Ortopédico-Clínica
+2 | Trauma Ortopédico-Cirugía
+2 | Traumatología del Deporte-Clínica
+2 | Traumatología del Deporte-Cirugía
+2 | Clínica Ortoplástica y Reconstructiva
+2 | Cirugía Ortoplástica y Reconstructiva
+2 | Traumatología Laboral-Clínica
+2 | Traumatología Laboral-Cirugía";IA (Claude, cuadro de la resolución en PDF);;5 asignaturas obligatorias y las 16 orientaciones electivas de segundo año, dos asignaturas cada una
+UBA;Especialización en Desarrollo Infantil;c62cd67c-02a0-44e1-a8be-caa34efc7bc4;https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion;https://www.fmed.uba.ar/sites/default/files/2023-08/DESARROLLO%20INFANTIL.pdf;"1 | Fundamentos orgánicos y fisiológicos del neurodesarrollo
+1 | Conducta y métodos de evaluación del neurodesarrollo
+1 | Vínculo familiar y neurodesarrollo
+1 | Fisiopatología
+1 | Patología I
+2 | Foniatría y Neurosensorial I
+2 | Neurosensorial II
+2 | Patología II. Métodos diagnósticos
+2 | Aprendizaje I
+2 | Aprendizaje II
+2 | Rehabilitación-Interdisciplina";IA (Claude, cuadro de la resolución en PDF);;Ciclo 1 y Ciclo 2 = año 1 y 2 (la resolución: dos ciclos lectivos de marzo a diciembre)
+UBA;Especialización en Kinesiología y Fisiatría en Estimulación Temprana y Psicomotricidad;e84246c4-27f1-4187-979e-8b80fb4f72a7;https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion;https://www.fmed.uba.ar/sites/default/files/2023-08/KINESIOLOG%C3%8DA%20Y%20FISIATR%C3%8DA%20EN%20ESTIMULACI%C3%93N%20TEMPRANA%20Y%20PSICOM_0.pdf;"1 | Formación en teoría y práctica de la estimulación temprana
+1 | Formación en teoría y práctica de la psicomotricidad I
+1 | Desarrollo humano I
+1 | Bioética, salud y enfermedad
+1 | Propuestas y estrategias del abordaje psicomotor I
+1 | Herramientas instrumentales en estimulación temprana y psicomotricidad
+1 | Metodología de la investigación
+1 | Inglés técnico I
+1 | Lectura obligatoria: análisis e interpretación de textos I
+2 | Desarrollo humano II
+2 | Abordaje kinésico-psicomotor en la 1º y 2º Infancia, adolescencia, adulto y gerente
+2 | Aspectos legales del ejercicio de la especialidad
+2 | Propuestas y estrategias del abordaje psicomotor II
+2 | Inglés técnico II
+2 | Formación en teoría y práctica de la psicomotricidad II
+2 | Lectura obligatoria análisis e interpretación de textos II";IA (Claude, cuadro de la resolución en PDF);;1.º y 2.º ciclo = año 1 y 2 (ciclos lectivos anuales)
+UBA;Especialización en Kinesiología y Fisiatría en Ortopedia y Traumatología;b1dad2bf-18f4-4239-89b5-18e582dabfe7;https://www.fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion;https://www.fmed.uba.ar/sites/default/files/2023-08/KINESIOLOG%C3%8DA%20Y%20FISIATR%C3%8FA%20EN%20ORTOPEDIA%20Y%20TRAUMATOLOGIA_0.pdf;"1 | Embriología, Histología, Fisiología y Biomecánica del tejido conectivo
+1 | Fisiopatología de partes blandas
+1 | Fisiopatología ósea
+1 | Biomecánica de materiales extraorgánicos
+1 | Métodos complementarios de diagnóstico
+1 | Aspectos legales del ejercicio de la especialidad
+1 | Fisiopatología de la cintura escapular y tercio proximal y medio de húmero
+1 | Fisiopatología de codo y diafisarias de cúbito y radio
+1 | Fisiopatología de muñeca y mano
+1 | Fisiopatología del raquis cervical
+1 | Fisiopatología del sistema estomatogmático
+1 | Metodología de la investigación científica
+2 | Fisiopatología del dolor
+2 | Fisiopatología del raquis dorsolumbosacro
+2 | Fisiopatología de la cintura pelviana, cadera y mediodiafisiaria de fémur
+2 | Fisiopatología de rodilla y mediodiafisiaria de tibia y peroné
+2 | Fisiopatología de tobillo y pie
+2 | Pediatría
+2 | Alteraciones posturales
+2 | Alteraciones de la marcha
+2 | Fisiopatología del amputado
+2 | Geriatría
+2 | Inglés técnico";IA (Claude, cuadro de la resolución en PDF);;Primer y segundo ciclo = año 1 y 2 (ciclos lectivos anuales)
+UBA;Maestría en Gestión y Desarrollo en Seguridad Social;a0402b13-0cd1-45b2-bcad-421dd4d15d86;https://www.fmed.uba.ar/index.php/maestrias/oferta-de-maestrias;https://www.fmed.uba.ar/sites/default/files/2018-06/CS_3142-07.pdf;"Administrativo organizacional I
+Desarrollo y gestión I
+Sistemas sanitarios I
+Estructura asistencial prestacional I
+Administrativo organizacional II
+Desarrollo y gestión II
+Sistemas sanitarios II
+Estructura asistencial prestacional II
+Administrativo organizacional III
+Desarrollo y gestión III
+Sistemas sanitarios III
+Estructura asistencial prestacional III
+Administrativo organizacional IV
+Desarrollo y gestión IV
+Sistemas sanitarios IV
+Estructura asistencial prestacional IV
+Economía y finanzas
+Legislación nacional y comparada
+Seminario de tesis";IA (Claude, cuadro de la resolución en PDF);;"Asignaturas de los 4 cuatrimestres; el Seminario de tesis se repite en cada uno y va una vez"

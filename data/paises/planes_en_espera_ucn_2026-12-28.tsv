@@ -1,0 +1,941 @@
+pais	codigo_institucion	programa	nivel	anio	periodo	nombre_materia	fuente_url
+CHL	91	ARQUITECTURA	grado	1	semestre 1	Taller I: Cuerpo y Espacio	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	1	semestre 1	Patrimonio 1: Historia, Teoría y Crítica	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	1	semestre 1	Hombre Entorno 1: Cuerpo y Percepción	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	1	semestre 1	Representación 1: Composición Plana y Tridimensional	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	1	semestre 1	Tecnología y Construcción 1: Formas Comprimidas y Traccionadas	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	1	semestre 1	Matemáticas 1: Geometría Euclidiana	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	1	semestre 1	Formación en Identidad UCN Nivel 1	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	1	semestre 2	Taller 2: Cuerpo y Territorio	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	1	semestre 2	Patrimonio 2: Historia, Teoría y Crítica	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	1	semestre 2	Hombre Entorno 2: Física del Ambiente	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	1	semestre 2	Representación 2: Proyecciones	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	1	semestre 2	Tecnología y Construcción 2: Formas Discretas	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	1	semestre 2	Matemáticas 2: Álgebra y Funciones Elementales	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	2	semestre 3	Taller 3: Arquitectura y Cobijo	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	2	semestre 3	Patrimonio 3: Cobijo	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	2	semestre 3	Hombre Entorno 3: Confort y Clima	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	2	semestre 3	Representación 3: Diseño Asistido por Computador	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	2	semestre 3	Tecnología y Construcción 3: Criterios Estructurales	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	2	semestre 3	Matemáticas 3: Introducción al Cálculo Diferencial e Integral	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	2	semestre 4	Taller 4: Arquitectura y recursos	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	2	semestre 4	Patrimonio 4: Recursos	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	2	semestre 4	Hombre Entorno 4: Materia y Energía	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	2	semestre 4	Representación 4: Composición y Expresión Gráfica	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	2	semestre 4	Tecnología y Construcción 4: Introducción al Diseño Estructural	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	2	semestre 4	Formación en Identidad UCN Nivel 2	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	3	semestre 5	Taller 5: Arquitectura y Lenguaje	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	3	semestre 5	Patrimonio 5: Lenguaje	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	3	semestre 5	Hombre Entorno 5: Luz y Sonido	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	3	semestre 5	Representación 5: Representación Compleja de Proyectos	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	3	semestre 5	Tecnología y Construcción 5: Procesos Constructivos y Predimensionamiento	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	3	semestre 5	Inglés 1	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	3	semestre 6	Taller 6: Arquitectura y Contexto	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	3	semestre 6	Patrimonio 6: Contexto	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	3	semestre 6	Hombre Entorno 6: Ecología y Sostenibilidad	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	3	semestre 6	Representación 6: Representación Virtual Inmersiva de Proyectos	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	3	semestre 6	Tecnología y Construcción 6: Diseño Sismorresistente	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	3	semestre 6	Inglés 2	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	4	semestre 7	Taller 7: Arquitectura y Materialización Integrador I	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	4	semestre 7	Hombre Entorno 7: Sistemas de Acondicionamiento	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	4	semestre 7	Tecnología y Construcción 7: Proyecto de Especialidades	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	4	semestre 7	Gestión 1: Normatividad	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	4	semestre 7	Inglés 3	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	4	semestre 7	Formación en Identidad UCN Nivel 3	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	4	semestre 8	Taller 8: Arquitectura y Energía	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	4	semestre 8	Urbanismo	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	4	semestre 8	Gestión 2: Formulación y Administración de Proyectos	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	4	semestre 8	Inglés 4	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	4	semestre 8	Ética Profesional	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	5	semestre 9	Taller 9: Diseño Urbano	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	5	semestre 9	Práctica Profesional	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	5	semestre 10	Taller 10: Seminario de Investigación Proyectual	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	5	semestre 10	Formación General Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	6	semestre 11	Taller 11: Proyecto de Título Integrador 2	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	6	semestre 11	Formación Profesional Electiva 1	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	6	semestre 11	Formación Profesional Electiva 2	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	6	semestre 11	Formación Profesional Electiva 3	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	6	semestre 12	Taller 12: Actividad de Titulación	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	ARQUITECTURA	grado	6	semestre 12	Formación Profesional Electiva 4	https://admision.ucn.cl/content/uploads/2020/12/malla-arquitectura-2027-1.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	1	semestre 1	Introducción a la Administración	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	1	semestre 1	Introducción a la Economía	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	1	semestre 1	Matemática I	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	1	semestre 1	Taller de Habilidades	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	1	semestre 1	Nociones de Derecho Civil y Comercial	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	1	semestre 1	Formación en Identidad UCN Nivel 1	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	1	semestre 2	Administración	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	1	semestre 2	Macroeconomía	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	1	semestre 2	Matemática II	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	1	semestre 2	Matemática Financiera	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	1	semestre 2	Introducción a la Contabilidad	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	1	semestre 2	Nociones de Derecho Laboral	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	2	semestre 3	Microeconomía	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	2	semestre 3	Estadística I	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	2	semestre 3	Levantamiento y Modelamiento de Datos	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	2	semestre 3	Contabilidad I	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	2	semestre 3	Inglés 1	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	2	semestre 4	Recursos Humanos	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	2	semestre 4	Estadística II	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	2	semestre 4	Modelamiento de Procesos y Sistemas	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	2	semestre 4	Contabilidad II	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	2	semestre 4	Formación en Identidad UCN Nivel 2	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	2	semestre 4	Inglés 2	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	3	semestre 5	Costos I	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	3	semestre 5	Contabilidad III	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	3	semestre 5	Gestión Tributaria I	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	3	semestre 5	Control Interno	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	3	semestre 5	Formación en Identidad UCN Nivel 3	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	3	semestre 5	Inglés 3	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	3	semestre 6	Fundamentos de Dirección Estratégica	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	3	semestre 6	Costos II	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	3	semestre 6	Gestión Tributaria II	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	3	semestre 6	Inglés 4	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	3	semestre 6	Integrador I Taller Contable	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	4	semestre 7	Control de Gestión	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	4	semestre 7	Gestión Financiera	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	4	semestre 7	Gestión Tributaria III	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	4	semestre 7	Auditoría de Estados Financieros I	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	4	semestre 7	Ética Profesional	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	4	semestre 7	Formación General Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	4	semestre 7	Práctica Pre-Profesional	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	4	semestre 8	Planificación de Sistemas de Información	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	4	semestre 8	Finanzas Corporativas	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	4	semestre 8	Planificación y Auditoría Tributaria	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	4	semestre 8	Auditoría Estados Financieros II	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	4	semestre 8	Auditoría Gestión	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	4	semestre 8	Formación General Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	5	semestre 9	Formación Profesional Electiva I	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	5	semestre 9	Formación Profesional Electiva II	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	5	semestre 9	Formación Profesional Electiva III	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	5	semestre 9	Formación Profesional Electiva: Preparación Actividad de Titulación	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	5	semestre 9	Integrador II: Taller de Auditoría	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	CONTADOR AUDITOR/CONTADOR PUBLICO	grado	5	semestre 10	Formación Profesional Electiva (Actividad de Titulación)	https://admision.ucn.cl/content/uploads/2020/12/malla-contador-auditor-contador-publico-2027.pdf
+CHL	91	GEOLOGIA	grado	1	semestre 1	Fundamentos de Geología 1	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	1	semestre 1	Fundamentos de Geoquímica	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	1	semestre 1	Cálculo Aplicado 1	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	1	semestre 1	Álgebra Aplicada 1	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	1	semestre 1	Física para Geociencias	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	1	semestre 1	Formación en Identidad UCN Nivel 1	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	1	semestre 2	Fundamentos de Geología 2	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	1	semestre 2	Cartografía	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	1	semestre 2	Mineralogía y Cristalografía	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	1	semestre 2	Cálculo Aplicado 2	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	1	semestre 2	Álgebra Aplicada 2	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	1	semestre 2	Mecánica Aplicada a Geología	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	2	semestre 3	Asignatura Clave 1: Petrografía Macroscópica	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	2	semestre 3	Geología Estructural	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	2	semestre 3	Geoquímica Endógena	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	2	semestre 3	Ecuaciones Diferenciales Aplicadas	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	2	semestre 3	Óptica y Electromagnetismo	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	2	semestre 3	Inglés 1	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	2	semestre 4	Geomorfología	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	2	semestre 4	Mineralogía Óptica	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	2	semestre 4	Geoquímica Exógena	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	2	semestre 4	Geoestadística	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	2	semestre 4	Formación en Identidad UCN Nivel 2	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	2	semestre 4	Inglés 2	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	3	semestre 5	Teledetección	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	3	semestre 5	Petrología Ígnea y Metamórfica	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	3	semestre 5	Petrología Sedimentaria	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	3	semestre 5	Termodinámica Aplicada a Geología	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	3	semestre 5	Programación para Geociencias	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	3	semestre 5	Inglés 3	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	3	semestre 6	Geotectónica	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	3	semestre 6	Depósitos Minerales	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	3	semestre 6	Estratigrafía	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	3	semestre 6	Paleontología	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	3	semestre 6	Gestión y Evaluación de Proyectos	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	3	semestre 6	Formación General Electiva 1	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	3	semestre 6	Inglés 4	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	4	semestre 7	Geología del Territorio	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	4	semestre 7	Metalogénesis Andina	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	4	semestre 7	Asignatura Clave 2: Geología de Campo 1	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	4	semestre 7	Hidrogeología	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	4	semestre 7	Formación en Identidad UCN Nivel 3	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	4	semestre 7	Práctica Profesional	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	4	semestre 8	Peligros Geológicos	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	4	semestre 8	Geología de Minas	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	4	semestre 8	Geología de Campo 2	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	4	semestre 8	Geología Ambiental	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	4	semestre 8	Geotecnia	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	5	semestre 9	Formación Profesional Electiva 1	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	5	semestre 9	Formación Profesional Electiva 2	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	5	semestre 9	Formación Profesional Electiva 3	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	5	semestre 9	Formación Profesional Electiva 4	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	5	semestre 9	Taller de Título	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	5	semestre 10	Formación Profesional Electiva 5	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	5	semestre 10	Formación Profesional Electiva 6	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	GEOLOGIA	grado	5	semestre 10	Asignatura Clave 3: Actividad de Titulación	https://admision.ucn.cl/content/uploads/2020/12/malla-geologia-2027-1.pdf
+CHL	91	INGENIERIA CIVIL	grado	1	semestre 1	Introducción al Cálculo	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	1	semestre 1	Geometría Euclidiana	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	1	semestre 1	Introducción a la Física	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	1	semestre 1	Introducción a la Ingeniería	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	1	semestre 1	Inglés 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	1	semestre 1	Formación en Identidad UCN Nivel 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	1	semestre 1	Comunicación Efectiva I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	1	semestre 2	Cálculo 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	1	semestre 2	Álgebra 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	1	semestre 2	Física 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	1	semestre 2	Química General	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	1	semestre 2	Inglés 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	1	semestre 2	Dibujo Planimétrico de Ingeniería	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	1	semestre 2	Comunicación Efectiva II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	2	semestre 3	Cálculo 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	2	semestre 3	Álgebra 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	2	semestre 3	Física 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	2	semestre 3	Introducción a la Programación	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	2	semestre 3	Mecánica Racional	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	2	semestre 3	Geomensura	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	2	semestre 4	Probabilidad y Estadística	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	2	semestre 4	Ecuaciones Diferenciales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	2	semestre 4	Termodinámica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	2	semestre 4	Geología para Ingeniería	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	2	semestre 4	Estática Aplicada	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	2	semestre 4	Formación en Identidad UCN Nivel 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	2	semestre 4	Formación General Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	3	semestre 5	Cálculo Numérico	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	3	semestre 5	Ingeniería Económica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	3	semestre 5	Mecánica de Fluidos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	3	semestre 5	Mecánica de Sólidos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	3	semestre 5	Análisis Estructural	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	3	semestre 5	Máquinas y Equipos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	3	semestre 6	Diseño en Hormigón Armado	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	3	semestre 6	Materiales de Ingeniería	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	3	semestre 6	Hidráulica General	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	3	semestre 6	Mecánica de Suelos 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	3	semestre 6	Ingeniería en Tránsito	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	3	semestre 6	Hidrología	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	4	semestre 7	Procesos Constructivos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	4	semestre 7	Diseño en Acero	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	4	semestre 7	Ingeniería Sanitaria y Ambiental	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	4	semestre 7	Mecánica de Suelos 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	4	semestre 7	Formación Profesional Electiva 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	4	semestre 7	BIM Aplicado a Ingeniería Civil	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	4	semestre 7	Formación en Identidad UCN Nivel 3	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	4	semestre 7	Práctica en Obras	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	4	semestre 8	Dinámica de Estructuras	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	4	semestre 8	Fundaciones	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	4	semestre 8	Programación de Obras	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	4	semestre 8	Ingeniería para el Desarrollo Sustentable	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	4	semestre 8	Formación Profesional Electiva 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	4	semestre 8	Proyecto de Infraestructura Vial	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	5	semestre 9	Diseño Sísmico de Edificios	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	5	semestre 9	Gestión y Administración de Obras	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	5	semestre 9	Construcción y Montaje de Obras Industriales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	5	semestre 9	Formación Profesional Electiva 3	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	5	semestre 9	Proyecto de Estructuras Industriales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	5	semestre 9	Proyecto de Obras Hidráulicas	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	5	semestre 9	Práctica Ingeniero Ayudante	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	5	semestre 10	Proyecto Integrador 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	5	semestre 10	Formación Profesional Electiva 4	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	5	semestre 10	Formación Profesional Electiva 5	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	5	semestre 10	Aspectos Legales en Ingeniería Civil	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	6	semestre 11	Proyecto Integrador 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL	grado	6	semestre 11	Formación Profesional Electiva 6	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	1	semestre 1	Cálculo I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	1	semestre 1	Introducción a la Física	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	1	semestre 1	Álgebra I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	1	semestre 1	Formación en Identidad UCN Nivel 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	1	semestre 1	Inglés 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	1	semestre 1	Comunicación Efectiva I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	1	semestre 1	Proyecto Introducción a la Ingeniería	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	1	semestre 2	Cálculo II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	1	semestre 2	Mecánica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	1	semestre 2	Química General	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	1	semestre 2	Álgebra II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	1	semestre 2	Formación en Identidad UCN Nivel 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	1	semestre 2	Inglés 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	2	semestre 3	Cálculo III	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	2	semestre 3	Ecuaciones Diferenciales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	2	semestre 3	Termodinámica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	2	semestre 3	Química Ambiental	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	2	semestre 3	Formación en Identidad UCN Nivel 3	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	2	semestre 3	Formación General Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	2	semestre 3	Proyecto Uso Sustentable de Recursos Naturales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	2	semestre 4	Electromagnetismo	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	2	semestre 4	Estadística	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	2	semestre 4	Mecánica de Fluidos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	2	semestre 4	Métodos Numéricos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	2	semestre 4	Ética Profesional	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	2	semestre 4	Proyecto Producción Limpia en la Industria de Procesos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	3	semestre 5	Biología y Microbiología	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	3	semestre 5	Operaciones Unitarias para Ingeniería Ambiental	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	3	semestre 5	Balance de Materia y Energía	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	3	semestre 5	Contaminación Atmosférica y Calidad del Aire	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	3	semestre 5	Modelación Ambiental	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	3	semestre 5	Emprendimiento	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	3	semestre 5	Comunicación Efectiva II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	3	semestre 6	Reactores Químicos y Biorreactores	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	3	semestre 6	Tratamiento de Aguas y Efluentes Líquidos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	3	semestre 6	Legislación Ambiental	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	3	semestre 6	Ecología y Biodiversidad	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	3	semestre 6	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	3	semestre 6	Proyecto Modelación de Procesos Ambientales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	3	semestre 6	Práctica Profesional	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	4	semestre 7	Tecnologías para el Control de la Contaminación Atmosférica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	4	semestre 7	Gestión de Residuos Sólidos y Residuos Peligrosos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	4	semestre 7	Gestión Ambiental	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	4	semestre 7	Procesos Bioquímicos del Medio Ambiente	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	4	semestre 7	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	4	semestre 7	Proyecto Tratamiento y Gestión de Residuos Líquidos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	4	semestre 8	Evaluación de Impacto Ambiental	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	4	semestre 8	Cartografía Ambiental y Sistemas de Información Geográfica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	4	semestre 8	Sistemas Integrados de Gestión	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	4	semestre 8	Ingeniería Económica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	4	semestre 8	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	4	semestre 8	Proyecto Tratamiento y Gestión de Residuos Sólidos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	5	semestre 9	Muestreo y Seguimiento Ambiental	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL AMBIENTAL	grado	5	semestre 10	Capstone Project	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-ambiental-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	1	semestre 1	Cálculo I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	1	semestre 1	Introducción a la Física	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	1	semestre 1	Álgebra I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	1	semestre 1	Formación en Identidad UCN Nivel 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	1	semestre 1	Inglés 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	1	semestre 1	Comunicación Efectiva I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	1	semestre 1	Proyecto Introducción a la Ingeniería	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	1	semestre 2	Cálculo II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	1	semestre 2	Mecánica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	1	semestre 2	Química General	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	1	semestre 2	Álgebra II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	1	semestre 2	Formación en Identidad UCN Nivel 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	1	semestre 2	Inglés 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	2	semestre 3	Cálculo III	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	2	semestre 3	Ecuaciones Diferenciales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	2	semestre 3	Programación	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	2	semestre 3	Materiales y Estática	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	2	semestre 3	Formación en Identidad UCN Nivel 3	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	2	semestre 3	Formación General Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	2	semestre 3	Proyecto Diseño e Innovación	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	2	semestre 4	Electromagnetismo	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	2	semestre 4	Estadística	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	2	semestre 4	Termodinámica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	2	semestre 4	Geología General y Estructural	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	2	semestre 4	Ética Profesional	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	2	semestre 4	Proyecto Introducción a la Minería	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	3	semestre 5	Ingeniería Económica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	3	semestre 5	Ingeniería y Desarrollo Sustentable	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	3	semestre 5	Carguío y Transporte	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	3	semestre 5	Geomensura	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	3	semestre 5	Geología Económica Minera	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	3	semestre 5	Modelamiento Geoestadístico	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	3	semestre 6	Computación Aplicada a la Minería	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	3	semestre 6	Geomecánica I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	3	semestre 6	Minería a Cielo Abierto	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	3	semestre 6	Perforación y Tronadura	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	3	semestre 6	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	3	semestre 6	Proyecto Evaluación de Yacimientos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	4	semestre 7	Planificación Minera	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	4	semestre 7	Geomecánica II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	4	semestre 7	Minería Subterránea	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	4	semestre 7	Procesos Metalúrgicos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	4	semestre 7	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	4	semestre 7	Proyecto Operaciones Unitarias Mina	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	4	semestre 7	Práctica Pre-Profesional	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	4	semestre 8	Gestión de Operaciones y Proyectos Mineros	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	4	semestre 8	Legislación y Seguridad Minera	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	4	semestre 8	Ventilación de Minas	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	4	semestre 8	Emprendimiento	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	4	semestre 8	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	4	semestre 8	Comunicación Efectiva II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	4	semestre 8	Proyecto Minero	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL DE MINAS	grado	5	semestre 10	Capstone Project	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-de-minas-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	1	semestre 1	Introducción al Cálculo	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	1	semestre 1	Introducción a la Física	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	1	semestre 1	Álgebra I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	1	semestre 1	Geometría Euclidiana	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	1	semestre 1	Inglés 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	1	semestre 1	Formación en Identidad UCN Nivel 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	1	semestre 1	Proyecto Introducción a la Construcción	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	1	semestre 2	Cálculo I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	1	semestre 2	Física I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	1	semestre 2	Álgebra II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	1	semestre 2	Química General	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	1	semestre 2	Inglés 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	1	semestre 2	Comunicación Efectiva I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	1	semestre 2	Proyecto Dibujo de Ingeniería	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	2	semestre 3	Cálculo II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	2	semestre 3	Física II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	2	semestre 3	Introducción a la Gestión de la Construcción	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	2	semestre 3	Ingeniería de Materiales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	2	semestre 3	Inglés 3	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	2	semestre 3	Comunicación Efectiva II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	2	semestre 3	Proyecto Gestión de BIM	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	2	semestre 4	Ecuaciones Diferenciales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	2	semestre 4	Dinámica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	2	semestre 4	Ingeniería de Procesos de Construcción	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	2	semestre 4	Materiales de Construcción	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	2	semestre 4	Inglés 4	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	2	semestre 4	Formación en Identidad UCN Nivel 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	2	semestre 4	Proyecto Ingeniería Geomática	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	3	semestre 5	Métodos Numéricos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	3	semestre 5	Estática y Mecánica de Materiales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	3	semestre 5	Construcción de Estructuras	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	3	semestre 5	Termodinámica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	3	semestre 5	Estadística	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	3	semestre 5	Formación en Identidad UCN Nivel 3	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	3	semestre 5	Proyecto Ingeniería de Materiales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	3	semestre 5	Práctica I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	3	semestre 6	Geotecnia	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	3	semestre 6	Análisis y Diseño Estructural	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	3	semestre 6	Ingeniería Económica y Control de Gestión	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	3	semestre 6	Ingeniería Hidráulica Sanitaria I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	3	semestre 6	Estadística Aplicada	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	3	semestre 6	Proyecto Sistemas Constructivos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	4	semestre 7	Fundaciones e Interacción Suelo Estructura	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	4	semestre 7	Programación	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	4	semestre 7	Planificación y Control de Proyectos I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	4	semestre 7	Ingeniería Hidráulica Sanitaria II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	4	semestre 7	Administración e Innovación de la Construcción	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	4	semestre 7	Proyectos Eléctricos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	4	semestre 7	Práctica II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	4	semestre 8	Gestión de Personas, Comunicación e Interesados	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	4	semestre 8	Simulación	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	4	semestre 8	Planificación y Control de Proyectos II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	4	semestre 8	Formación General Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	4	semestre 8	Emprendimiento	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	4	semestre 8	Formación Profesional Electiva 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	4	semestre 8	Proyecto Ingeniería Sanitaria Ambiental	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	5	semestre 9	Gestión Estratégica de Proyectos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	5	semestre 9	Movimiento de Tierras	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	5	semestre 9	Gestión de Riesgos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	5	semestre 9	Gestión Integrada Calidad, Ambiente y Seguridad	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	5	semestre 9	Formación Profesional Electiva 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	5	semestre 9	Proyecto Integrador Gestión de la Construcción	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	5	semestre 9	Práctica III	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	5	semestre 10	Proyectos de Investigación Tecnológica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	5	semestre 10	Infraestructura de Transportes	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	5	semestre 10	Contratos y Derecho de la Construcción	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	5	semestre 10	Ingeniería y Desarrollo Sustentable	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	5	semestre 10	Formación Profesional Electiva 3	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	5	semestre 10	Formación Profesional Electiva 4	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL EN CONSTRUCCION	grado	6	semestre 11	Capstone Project	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-en-construccion-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	1	semestre 1	Cálculo I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	1	semestre 1	Introducción a la Física	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	1	semestre 1	Álgebra I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	1	semestre 1	Formación en Identidad UCN Nivel 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	1	semestre 1	Inglés 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	1	semestre 1	Comunicación Efectiva I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	1	semestre 1	Proyecto Introducción a la Ingeniería	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	1	semestre 2	Cálculo II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	1	semestre 2	Mecánica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	1	semestre 2	Química General	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	1	semestre 2	Álgebra II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	1	semestre 2	Formación en Identidad UCN Nivel 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	1	semestre 2	Inglés 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	2	semestre 3	Ecuaciones Diferenciales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	2	semestre 3	Cálculo III	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	2	semestre 3	Termodinámica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	2	semestre 3	Geología y Mineralogía	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	2	semestre 3	Formación en Identidad UCN Nivel 3	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	2	semestre 3	Formación General Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	2	semestre 3	Proyecto Diseño e Innovación	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	2	semestre 4	Electromagnetismo	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	2	semestre 4	Estadística	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	2	semestre 4	Operaciones Mecánicas	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	2	semestre 4	Termodinámica Aplicada	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	2	semestre 4	Ética Profesional	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	2	semestre 4	Proyecto Introducción a la Ingeniería Metalúrgica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	3	semestre 5	Ingeniería y Desarrollo	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	3	semestre 5	Programación	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	3	semestre 5	Procesamiento de Minerales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	3	semestre 5	Cinética Metalúrgica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	3	semestre 5	Operaciones Mineras	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	3	semestre 5	Métodos Numéricos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	3	semestre 6	Mecánica de Fluidos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	3	semestre 6	Ingeniería Económica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	3	semestre 6	Transferencia de Masa y Calor	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	3	semestre 6	Disolución de Sistemas Acuosos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	3	semestre 6	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	3	semestre 6	Proyecto Procesamiento de Minerales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	3	semestre 6	Práctica Profesional	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	4	semestre 7	Electrotecnia	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	4	semestre 7	Separación Sólido Líquido	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	4	semestre 7	Procesos de Fusión	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	4	semestre 7	Tratamiento de Soluciones y Electrometalurgia	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	4	semestre 7	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	4	semestre 7	Proyecto Hidrometalúrgico	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	4	semestre 8	Materiales y sus Propiedades	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	4	semestre 8	Refinación a Alta Temperatura	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	4	semestre 8	Seguridad y Legislación Laboral	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	4	semestre 8	Emprendimiento	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	4	semestre 8	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	4	semestre 8	Comunicación Efectiva II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	4	semestre 8	Proyecto Nuevas Tecnologías en Metalurgia Extractiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	5	semestre 9	Control de Procesos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL METALURGICA	grado	5	semestre 10	Actividad de Titulación	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-metalurgica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	1	semestre 1	Cálculo I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	1	semestre 1	Introducción a la Física	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	1	semestre 1	Álgebra I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	1	semestre 1	Formación en Identidad UCN Nivel 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	1	semestre 1	Inglés 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	1	semestre 1	Comunicación Efectiva I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	1	semestre 1	Proyecto Introducción a la Ingeniería	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	1	semestre 2	Cálculo II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	1	semestre 2	Mecánica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	1	semestre 2	Química General	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	1	semestre 2	Álgebra II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	1	semestre 2	Formación en Identidad UCN Nivel 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	1	semestre 2	Inglés 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	2	semestre 3	Cálculo III	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	2	semestre 3	Ecuaciones Diferenciales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	2	semestre 3	Termodinámica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	2	semestre 3	Programación	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	2	semestre 3	Formación en Identidad UCN Nivel 3	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	2	semestre 3	Formación General Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	2	semestre 3	Proyecto Procesos Industriales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	2	semestre 4	Electromagnetismo	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	2	semestre 4	Estadística	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	2	semestre 4	Métodos Numéricos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	2	semestre 4	Balance de Masa y Energía	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	2	semestre 4	Ética Profesional	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	2	semestre 4	Proyecto Ingeniería Energética	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	3	semestre 5	Mecánica de Fluidos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	3	semestre 5	Diseño y Análisis de Ensayos Industriales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	3	semestre 5	Fenómenos de Transporte	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	3	semestre 5	Estrategias Cálculo de Procesos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	3	semestre 5	Química Industrial	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	3	semestre 5	Termoquímica Aplicada	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	3	semestre 6	Ingeniería Económica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	3	semestre 6	Ingeniería de Fluidos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	3	semestre 6	Transferencia de Calor Aplicada	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	3	semestre 6	Fenómenos de Superficies	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	3	semestre 6	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	3	semestre 6	Proyecto Simulación y Optimización de Procesos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	4	semestre 7	Reactores Químicos y Biológicos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	4	semestre 7	Procesos de Separación	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	4	semestre 7	Laboratorio de Operaciones Unitarias I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	4	semestre 7	Emprendimiento	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	4	semestre 7	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	4	semestre 7	Comunicación Efectiva II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	4	semestre 7	Proyecto Diseño de Procesos y Plantas Industriales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	4	semestre 7	Práctica Profesional	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	4	semestre 8	Ingeniería y Desarrollo Sustentable	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	4	semestre 8	Materiales de Ingeniería y Diseño Mecánico	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	4	semestre 8	Control de Riesgo Operacional	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	4	semestre 8	Laboratorio de Operaciones Unitarias II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	4	semestre 8	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	4	semestre 8	Proyecto Dinámica de Procesos y Control Automático	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	5	semestre 9	Administración de la Producción	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	5	semestre 9	Administración Proyectos Industriales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	5	semestre 9	Tecnologías Control Contaminación Ambiental	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA CIVIL QUIMICA	grado	5	semestre 10	Capstone Project	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-civil-quimica-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	1	semestre 1	Introducción a la Acuicultura	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	1	semestre 1	Ecosistema y Sociedad	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	1	semestre 1	Química General	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	1	semestre 1	Biología	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	1	semestre 1	Álgebra	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	1	semestre 1	Comunicación Efectiva I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	1	semestre 1	Formación en Identidad UCN Nivel 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	1	semestre 2	Producción de Organismos Vivos y Análisis de Datos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	1	semestre 2	Medio Ambiente y Desarrollo Sustentable	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	1	semestre 2	Metodología de la Investigación Científica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	1	semestre 2	Química Biológica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	1	semestre 2	Estadística	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	1	semestre 2	Cálculo I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	1	semestre 2	Formación en Identidad UCN Nivel 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	2	semestre 3	Calidad de Agua de Cultivos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	2	semestre 3	Recursos Hidrobiológicos I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	2	semestre 3	Formación General Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	2	semestre 3	Física I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	2	semestre 3	Cálculo II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	2	semestre 3	Inglés 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	2	semestre 4	Mecánica Estática	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	2	semestre 4	Recursos Hidrobiológicos II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	2	semestre 4	Fisiología de Organismos Acuáticos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	2	semestre 4	Ecuaciones Diferenciales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	2	semestre 4	Física II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	2	semestre 4	Inglés 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	2	semestre 4	Formación en Identidad UCN Nivel 3	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	3	semestre 5	Termodinámica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	3	semestre 5	Resistencia de Materiales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	3	semestre 5	Nutrición y Alimentación en Organismos Acuáticos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	3	semestre 5	Relaciones Ambientales y Recursos Hidrobiológicos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	3	semestre 5	Legislación Acuícola y Medio Ambiental	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	3	semestre 5	Inglés 3	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	3	semestre 5	Especialización I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	3	semestre 6	Hidráulica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	3	semestre 6	Ingeniería en Sistemas Acuáticos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	3	semestre 6	Oceanografía	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	3	semestre 6	Ciencia, Tecnología y Sociedad	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	3	semestre 6	Desarrollo de Actitud Emprendedora	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	3	semestre 6	Especialización II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	3	semestre 6	Genética	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	4	semestre 7	Ingeniería de Sistemas Terrestres	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	4	semestre 7	Cultivo de Algas	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	4	semestre 7	Microbiología	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	4	semestre 7	Introducción a la Economía	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	4	semestre 7	Introducción a la Administración	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	4	semestre 7	Seguridad y Producción Limpia	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	4	semestre 7	Práctica 1: Dominio Integrador I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	4	semestre 8	Cultivo de Peces	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	4	semestre 8	Cultivo de Crustáceos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	4	semestre 8	Cultivo de Moluscos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	4	semestre 8	Enfermedades	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	4	semestre 8	Instrumentación y Control	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	4	semestre 8	Liderazgo de Personas	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	4	semestre 8	Modelos de Producción	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	5	semestre 9	Modelamiento del Sistema de Producción Acuícola	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	5	semestre 9	Formulación y Evaluación de Proyectos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	5	semestre 9	Práctica 2: Dominio Integrador II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	5	semestre 9	Ética Profesional	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	5	semestre 9	Proyecto de Memoria	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	5	semestre 10	Actividad de Titulación	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	5	semestre 10	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN ACUICULTURA	grado	5	semestre 10	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-acuicultura-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	1	semestre 1	Introducción al Cálculo	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	1	semestre 1	Introducción a la Física	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	1	semestre 1	Álgebra I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	1	semestre 1	Geometría Euclidiana	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	1	semestre 1	Inglés 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	1	semestre 1	Formación en Identidad UCN Nivel 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	1	semestre 1	Proyecto Introducción a la Construcción	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	1	semestre 2	Cálculo I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	1	semestre 2	Física I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	1	semestre 2	Álgebra II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	1	semestre 2	Química General	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	1	semestre 2	Inglés 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	1	semestre 2	Comunicación Efectiva I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	1	semestre 2	Proyecto Dibujo de Ingeniería	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	2	semestre 3	Cálculo II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	2	semestre 3	Física II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	2	semestre 3	Ingeniería Procesos Constructivos I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	2	semestre 3	Ingeniería de Materiales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	2	semestre 3	Inglés 3	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	2	semestre 3	Proyecto Modelamiento BIM	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	2	semestre 3	Práctica I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	2	semestre 3	Comunicación Efectiva II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	2	semestre 4	Estadística	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	2	semestre 4	Fundamentos para el Análisis Estructural	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	2	semestre 4	Ingeniería Procesos Constructivos II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	2	semestre 4	Materiales de Construcción	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	2	semestre 4	Inglés 4	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	2	semestre 4	Formación en Identidad UCN Nivel 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	2	semestre 4	Proyecto Ingeniería Geomática	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	3	semestre 5	Proyectos Eléctricos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	3	semestre 5	Comportamiento Estructural	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	3	semestre 5	Construcción de Estructuras	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	3	semestre 5	Formación Profesional Electiva 1	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	3	semestre 5	Formación General Electiva	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	3	semestre 5	Formación en Identidad UCN Nivel 3	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	3	semestre 5	Proyecto Ingeniería de Materiales	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	3	semestre 5	Práctica II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	3	semestre 6	Geotecnia	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	3	semestre 6	Ingeniería Hidráulica Sanitaria I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	3	semestre 6	Introducción a la Gestión de Proyectos de Construcción	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	3	semestre 6	Formación Profesional Electiva 2	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	3	semestre 6	Ingeniería Económica y Control de Gestión	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	3	semestre 6	Proyecto Integrador de Ingeniería de Procesos	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	4	semestre 7	Movimiento de Tierras	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	4	semestre 7	Ingeniería Hidráulica Sanitaria II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	4	semestre 7	Planificación y Control de Proyectos I	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	4	semestre 7	Formación Profesional Electiva 3	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	4	semestre 7	Administración e Innovación de la Construcción	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	4	semestre 7	Gestión Integrada Calidad, Ambiente y Seguridad	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	4	semestre 7	Práctica III	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	4	semestre 8	Infraestructura de Transporte	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	4	semestre 8	Proyectos de Investigación Tecnológica	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	4	semestre 8	Planificación y Control de Proyectos II	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	4	semestre 8	Formación Profesional Electiva 4	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	4	semestre 8	Gestión Integrada de Proyectos de Construcción	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	4	semestre 8	Gestión de Personas, Comunicación e Interesados	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	INGENIERIA EN CONSTRUCCION	grado	5	semestre 9	Capstone Project	https://admision.ucn.cl/content/uploads/2020/12/malla-ingenieria-en-construccion-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	1	semestre 1	Desarrollo y Aprendizaje Humano	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	1	semestre 1	Rol Docente en Educación Básica	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	1	semestre 1	Ciencias Naturales I: Construcción del Conocimiento Científico	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	1	semestre 1	Ciencias Sociales I: Conocimiento Histórico, Geográfico y Social	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	1	semestre 1	Habilidades Comunicativas en la Profesión Docente	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	1	semestre 1	Educación Matemática I	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	1	semestre 1	Formación en Identidad UCN Nivel 1	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	1	semestre 2	Psicología Educacional y Escolar	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	1	semestre 2	Fundamentos y Perspectivas de la Educación Básica	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	1	semestre 2	Ciencias Naturales II: Materia, Fuerzas y Energía	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	1	semestre 2	Ciencias Sociales II: Historia y Geografía de Chile	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	1	semestre 2	Fundamentos Lingüísticos para la Enseñanza del Lenguaje en Educación Básica	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	1	semestre 2	Educación Matemática II	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	1	semestre 2	Formación General Electiva I	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	2	semestre 3	Educar para la Inclusión en Contextos Diversos	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	2	semestre 3	Currículum y sus Fundamentos	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	2	semestre 3	Ciencias Naturales III: Ser Humano, Seres Vivos y Ecosistemas	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	2	semestre 3	Ciencias Sociales III: Pensamiento Social y Educación Ciudadana	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	2	semestre 3	Literatura Infantil y Mediación Lectora	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	2	semestre 3	Educación Matemática III	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	2	semestre 3	Inglés 1	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	2	semestre 4	Ambientes de Aula y Contextos Educativos	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	2	semestre 4	Práctica I: Observación y Colaboración	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	2	semestre 4	Didáctica de las Ciencias Naturales	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	2	semestre 4	Didáctica de la Historia, Geografía y Ciencias Sociales	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	2	semestre 4	Didáctica de la Lectura y Escritura Inicial	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	2	semestre 4	Educación Matemática IV	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	2	semestre 4	Inglés 2	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	3	semestre 5	Sistema Escolar	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	3	semestre 5	Proyecto A+S: Apoyo Pedagógico	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	3	semestre 5	Diseño y Estrategias de Enseñanza para el Aprendizaje	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	3	semestre 5	Educación Artística y Pensamiento Creativo	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	3	semestre 5	Didáctica de la Lengua y Literatura Integrada	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	3	semestre 5	Didáctica de la Matemática I	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	3	semestre 5	Formación en Identidad UCN Nivel 2	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	3	semestre 6	Escuela y Liderazgo	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	3	semestre 6	Práctica II	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	3	semestre 6	Evaluación del Aprendizaje	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	3	semestre 6	Educación Tecnológica, Digital y Habilidades para el Siglo XXI	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	3	semestre 6	Formación en Identidad UCN Nivel 3	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	4	semestre 7	Convivencia Educativa	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	4	semestre 7	Práctica III	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	4	semestre 7	Metodologías de Investigación en Educación I	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	4	semestre 7	Didáctica Interdisciplinar	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	4	semestre 8	Orientación y Jefatura de Curso	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	4	semestre 8	Proyecto A+S: Contexto Social	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	4	semestre 8	Metodologías de Investigación en Educación II	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	4	semestre 8	Taller Pedagógico I	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	4	semestre 8	Formación Profesional Electiva I	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	5	semestre 9	Formación Profesional Electiva II	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	5	semestre 9	Práctica Profesional I: Especialidad	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	5	semestre 9	Seminario de Grado I	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	5	semestre 9	Formación General Electiva II	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	5	semestre 10	Taller Pedagógico II	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	5	semestre 10	Práctica Profesional II: Inmersiva	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION BASICA CON ESPECIALIZACION	grado	5	semestre 10	Seminario de Grado II	https://admision.ucn.cl/content/uploads/2020/12/malla-pedagogia-en-educacion-basica-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	1	semestre 1	Introducción al Quehacer Filosófico	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	1	semestre 1	Pensamiento Filosófico Antiguo	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	1	semestre 1	Iniciación Bíblica	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	1	semestre 1	Historia de la Iglesia Antigua y Medieval	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	1	semestre 1	Fundamentos Psicológicos del Desarrollo Humano	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	1	semestre 1	Comunidad y Educación	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	1	semestre 1	TIV: Jornada Vocación Proyecto de Vida	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	1	semestre 1	Formación en Identidad UCN Nivel 1	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	1	semestre 2	Lógica y Argumentación	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	1	semestre 2	Pensamiento Filosófico Medieval	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	1	semestre 2	Curso Integrador Filosofía-Teología 1	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	1	semestre 2	Historia de la Salvación	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	1	semestre 2	Historia de la Iglesia Moderna y Contemporánea	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	1	semestre 2	Psicología del Aprendizaje	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	1	semestre 2	Realidad de la Educación Chilena	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	1	semestre 2	Filosofía de la Educación	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	2	semestre 3	Problemas de la Filosofía Moderna	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	2	semestre 3	Antropología Filosófica	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	2	semestre 3	Jesucristo en la Escritura	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	2	semestre 3	Visión Cristiana del Hombre	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	2	semestre 3	Currículum de la Enseñanza de la Filosofía y la Religión	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	2	semestre 3	Experiencia Laboral I	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	2	semestre 3	Inglés 1	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	2	semestre 4	Pensamiento y Método Científico	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	2	semestre 4	Problemas de la Filosofía Contemporánea	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	2	semestre 4	El Dios de Jesucristo	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	2	semestre 4	Mundo, Historia y Esperanza	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	2	semestre 4	Didáctica de la Enseñanza de la Filosofía y la Religión	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	2	semestre 4	Experiencia Laboral II	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	2	semestre 4	Inglés 2	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	3	semestre 5	Elaboración de Proyectos para la Mejora Educativa	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	3	semestre 5	Conocimiento y Ciencia	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	3	semestre 5	Jesucristo y la Humanidad	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	3	semestre 5	Comunidad y Servicio	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	3	semestre 5	Evaluación en la Enseñanza de la Filosofía y la Religión	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	3	semestre 5	Experiencia Laboral III	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	3	semestre 5	Inglés 3	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	3	semestre 6	Diversidad e Inclusión en el Aula	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	3	semestre 6	Filosofía del Lenguaje	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	3	semestre 6	Autores Escogidos	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	3	semestre 6	Comunidad y Celebración	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	3	semestre 6	Recursos Didácticos	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	3	semestre 6	Experiencia Laboral IV	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	3	semestre 6	Inglés 4	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	4	semestre 7	Orientación Educacional	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	4	semestre 7	Ética y Axiología	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	4	semestre 7	Perspectiva Psicológica del Ser Humano	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	4	semestre 7	Ética de la Persona	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	4	semestre 7	Pensamiento y Cultura Latinoamericana	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	4	semestre 7	Ecumenismo y Diálogo Interreligioso	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	4	semestre 7	Generación Ambiente Enseñanza-Aprendizaje	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	4	semestre 8	Metodología de la Investigación PEI-2	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	4	semestre 8	Filosofía Social y Política	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	4	semestre 8	Taller Integrador Módulo Persona y Sociedad	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	4	semestre 8	Ética de la Convivencia	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	4	semestre 8	Mariología y Religiosidad Popular	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	4	semestre 8	Curso Integrador Filosofía Teológica	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	4	semestre 8	Práctica Jefatura y Orientación	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	5	semestre 9	Pastoral y Celebraciones	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	5	semestre 9	Proyecto de Titulación Pedagogía en Filosofía y Religión	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	5	semestre 10	Práctica Profesional	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN FILOSOFIA Y RELIGION	grado	5	semestre 10	Trabajo de Titulación	https://admision.ucn.cl/content/uploads/2021/01/malla-pedagogia-en-filosofia-y-religion-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 1	Educación y Desarrollo Humano	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 1	Fundamentos Filosóficos y Socio Antropológicos de la Educación	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 1	Acceso Universal para el Aprendizaje	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 1	Rol del Educador Diferencial y Perspectivas de la Educación Inclusiva	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 1	Formación en Identidad UCN Nivel 1	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 2	Inclusión y Diversidad	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 2	Desarrollo Humano y Diversidad Funcional	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 2	Diseño de Aprendizajes Inclusivos para la Educación Diferencial	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 2	Práctica 1: Para la Mediación Acercamiento al Sistema Educativo	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 2	Formación General Electiva I	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 3	Fundamentos del Currículum	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 3	Evaluación Auténtica de los Aprendizajes	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 3	Desarrollo del Lenguaje y Habilidades Comunicativas	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 3	Entornos Educativos y Tecnologías Asistivas	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 3	Contextos Transformadores para el Aprendizaje	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 3	Práctica 2: Para la Mediación Diagnóstico de Contexto en Educación Diferencial	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 3	Inglés 1	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 4	Bases Neuropsicológicas de la Educación	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 4	Evaluación Multidimensional y Dinámica	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 4	Desarrollo del Pensamiento Matemático y Científico	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 4	Dimensiones para el Desarrollo Emocional y Cognitivo	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 4	Práctica 3: Para la Mediación Colaborativa	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 4	Inglés 2	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 5	Innovación y Liderazgo Pedagógico en el Aula	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 5	Planificación de las Experiencias Educativas Complejas y Mediadas	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 5	Potencialidades del Desarrollo Psicomotor y Sensorial	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 5	Culturas, Territorios y Aprendizaje	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 5	Práctica 4: Para la Mediación Didáctica y Aprendizaje	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 5	Inglés 3	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 6	Convivencia y Diversidad Escolar	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 6	Evaluación Psicopedagógica del y para el Aprendizaje	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 6	Formación Profesional Electiva 1	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 6	Mediación para la Transformación Emocional y Cognitiva	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 6	Práctica 5: Para la Mediación del Aprendizaje y Diversidades	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 6	Inglés 4	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 6	Formación en Identidad UCN Nivel 2	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 7	Metodología de la Investigación en Educación	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 7	Propensión a Aprender de Jóvenes y Adultos con Diversidad Funcional	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 7	Proyecto Comunitario (A+S)	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 7	Rutas para el Aprendizaje y Mapas Cognitivos	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 7	Práctica 6: Para la Mediación y Transformación de la Cultura Escolar	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 7	Formación General Electiva II	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 8	Proyectos de Investigación para la Mejora Educativa	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 8	Gestión de Redes de Apoyo en Contextos Diversos	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 8	Formación Profesional Electiva 2	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 8	Diseño de Propuestas Mediadoras para el Desarrollo Emocional y Cognitivo	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 8	Práctica 7: Para la Mediación Colaborativa Transdisciplinar	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 8	Formación en Identidad UCN Nivel 3	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	5	semestre 9	Seminario de Grado I	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	5	semestre 9	Práctica Profesional para la Mediación Emocional y Cognitiva en Educación Diferencial	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	5	semestre 9	Ética y Moral Profesional	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	5	semestre 10	Seminario de Grado II	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION DIFERENCIAL CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	5	semestre 10	Práctica Profesional en Educación Diferencial	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-diferencial-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 1	Educación y Desarrollo Humano	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 1	Fundamentos Filosóficos y Socio Antropológicos de la Educación	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 1	Bases Biosicosociales de la Infancia	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 1	Ética en las Infancias	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 1	Desarrollo de la Identidad del Educador/a	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 1	Formación en Identidad UCN Nivel 1	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 2	Inclusión y Diversidad	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 2	Epistemología Infantil	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 2	Corporeidad y Educación Infantil	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 2	Práctica 1: Acercamiento al Sistema Educativo	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	1	semestre 2	Formación General Electiva I	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 3	Fundamentos del Currículum	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 3	Evaluación Auténtica de los Aprendizajes	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 3	Jardín Infantil, Ciudadanía y Protagonismo Infantil	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 3	Contextos Transformadores para el Aprendizaje	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 3	Práctica 2: Acercamiento al Sist. Educacional / Jardines Infantiles	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 3	Inglés 1	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 4	Bases Neuropsicológicas de la Educación	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 4	Juegos e Infancias	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 4	Currículum de la Educación Parvularia	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 4	Dimensiones para el Desarrollo Emocional y Cognitivo	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 4	Práctica 3: Mediación Colaborativa	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	2	semestre 4	Inglés 2	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 5	Innovación y Liderazgo Pedagógico en el Aula	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 5	Planificación de las Experiencias Educativas Complejas y Mediadas	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 5	Didáctica Interdisciplinar 1	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 5	Cultura, Territorios y Aprendizaje	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 5	Práctica 4: Mediación y Experiencias de Aprendizaje	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 5	Inglés 3	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 6	Convivencia y Diversidad Educativa	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 6	Didáctica Interdisciplinar 2	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 6	Mediación para la Transformación Emocional y Cognitiva	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 6	Práctica 5: Mediación e Inclusión Infantil	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 6	Inglés 4	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	3	semestre 6	Formación en Identidad UCN Nivel 2	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 7	Metodología de la Investigación en Educación	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 7	Formación Profesional Electiva I	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 7	Rutas para el Aprendizaje y Mapas Cognitivos	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 7	Práctica 6: Transformación de la Cultura Educativa	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 7	Formación General Electiva II	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 8	Proyectos de Investigación para la Mejora Educativa	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 8	Formación Profesional Electiva II	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 8	Diseño de Propuestas Mediadoras	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 8	Práctica 7: Mediación Colaborativa Transdisciplinar	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	4	semestre 8	Formación en Identidad UCN Nivel 3	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	5	semestre 9	Seminario de Grado I	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	5	semestre 9	Práctica 8: Profesional para el Desarrollo Emocional y Cognitivo	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	5	semestre 9	Ética Profesional	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	5	semestre 10	Seminario de Grado II	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	PEDAGOGIA EN EDUCACION PARVULARIA CON MENCION EN DESARROLLO EMOCIONAL Y COGNITIVO	grado	5	semestre 10	Práctica 9: Profesional en Educación Parvularia	https://admision.ucn.cl/content/uploads/2021/08/malla-pedagogia-en-educacion-parvularia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	1	semestre 1	Cálculo I	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	1	semestre 1	Introducción a la Física	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	1	semestre 1	Álgebra I	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	1	semestre 1	Formación en Identidad UCN Nivel 1	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	1	semestre 1	Inglés 1	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	1	semestre 1	Comunicación Efectiva I	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	1	semestre 1	Proyecto Introducción a la Ingeniería	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	1	semestre 2	Cálculo II	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	1	semestre 2	Mecánica	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	1	semestre 2	Química General	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	1	semestre 2	Álgebra II	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	1	semestre 2	Formación en Identidad UCN Nivel 2	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	1	semestre 2	Inglés 2	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	2	semestre 3	Cálculo III	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	2	semestre 3	Ecuaciones Diferenciales	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	2	semestre 3	Programación	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	2	semestre 3	Termodinámica	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	2	semestre 3	Formación General Electiva	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	2	semestre 3	Proyecto Diseño e Innovación	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	2	semestre 4	Electromagnetismo	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	2	semestre 4	Estadística	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	2	semestre 4	Mecánica de Fluidos	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	2	semestre 4	Circuitos Eléctricos I	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	2	semestre 4	Comunicación Efectiva II	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	2	semestre 4	Desarrollo de Proyectos Energéticos	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	3	semestre 5	Óptica y Física Moderna	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	3	semestre 5	Máquinas Térmicas	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	3	semestre 5	Circuitos Eléctricos II	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	3	semestre 5	Sistemas de Generación I	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	3	semestre 5	Transferencia de Masa y Calor	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	3	semestre 5	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	3	semestre 6	Ingeniería Económica	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	3	semestre 6	Máquinas Eléctricas	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	3	semestre 6	Sistemas de Generación II	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	3	semestre 6	Conversión de Energía	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	3	semestre 6	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	3	semestre 6	Desarrollo de Proyectos de Generación Distribuida	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	4	semestre 7	Ingeniería y Desarrollo Sustentable	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	4	semestre 7	Electrónica de Potencia	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	4	semestre 7	Emprendimiento	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	4	semestre 7	Mercado Energético	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	4	semestre 7	Práctica Profesional	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	4	semestre 7	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	4	semestre 7	Formación en Identidad UCN Nivel 3	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	4	semestre 7	Evaluación de Proyectos Energéticos	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	4	semestre 8	Optimización	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	4	semestre 8	Almacenamiento de la Energía	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	4	semestre 8	Eficiencia Energética	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	4	semestre 8	Regulación Energética	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	4	semestre 8	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	4	semestre 8	Ética Profesional	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	4	semestre 8	Gestión de Proyectos Energéticos	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	5	semestre 9	Energías Aplicadas a Industrias	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	5	semestre 9	Formación Profesional Electiva	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf
+CHL	91	INGENIERIA CIVIL EN ENERGIA	grado	5	semestre 10	Capstone Project	https://admision.ucn.cl/content/uploads/2023/08/malla-ingenieria-civil-en-energia-2027.pdf

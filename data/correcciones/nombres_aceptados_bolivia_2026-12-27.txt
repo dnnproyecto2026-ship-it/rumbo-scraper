@@ -1,0 +1,261 @@
+Historia de la arquitect. y el urbanismo universal
+Políticas planific. y planes urbano ambientales
+Contabilidad de bancos y entidades financieras
+Gest. int. riesgo de des. y adap. cambio climático
+Tópicos eléctricos II (electrónica de pot. II)
+Estructura y semántica de lenguajes de programación
+Práctica en clínicas farmac. y cirugía veterinaria
+Ergonomía y seguridad de la maquinaria agrícola
+Materiales odontológicos y técnicas de laboratorio
+Infraestructura para espacios urbanos y rurales
+Planificación organización y control de calidad
+Fundamentos de la sociología para trabajo social
+Fundamentos de la psicología para trabajo social
+Estudios avanzados en interv. social individual
+Estudios avanzados en interv social comunitaria
+Incidencia en política public y acción colectiva
+Investigación cuantitativa aplicada a la lingüística
+Lenguaje I
+Lenguaje II
+Lógica formal
+Axiología
+Metafísica
+Epistemología
+Ontología
+Hormigón Armado I
+Emprendimiento empresarial
+Laboratorio Química Analítica Cualitativa
+Microbiología II
+Microbiología y parasitología
+Bienes y derechos reales
+Taller de lógica e interpretación en la argumentación jurídica
+Fisioterapia y kinesiología de especialidades I
+Taller de servicios culinarios
+Componentes y medidas electrónicas
+Soluciones con inteligencia artificial
+Tecnología industrial de oleaginosas
+Construcciones I
+Microprocesadores y microcontroladores
+Ensamblaje de comp. y conexiones de redes LAN
+Ingeniería de requerimientos
+Termodinámica
+Fruticultura y horticultura
+Ética y deontología en comunicación
+Análisis del entorno
+Introducción a la EDTI
+Dirección estratégica
+Contabilidad I
+Metodología de la invest. I
+Anatomía descriptiva vet. I
+Química farmacéutica
+Taller electr. I - SIPES II
+Dirección coral e instrum. I
+Sistema de información geográfica
+Industrias forestales I
+Industrias forestales II
+Actividad de profesionalización II
+Recursos naturales no renovables
+Seminario de investigación II
+Cálculo I
+Módulo I
+Producción de oleaginosas
+Seminario I
+Procesos fisicoquímicos de tratamiento de agua y laboratorio
+Actividad de profesionalización I
+Microbiología y parasitología
+Anatomía y fisiología II
+Farmacología I
+Enf. comunitaria II
+Enf. de atención a la mujer y RN I
+Administración Financiera I
+Análisis Estadístico I
+Análisis Numérico y Elementos Finitos
+Análisis de Circuitos I
+Arquitectura y Urbanismo
+Auditoría de Sistemas y Gestión de Calidad
+Campos Electromagnéticos
+Ciclo Regenerativo de Residuos
+Ciencia de Datos y Machine Learning
+Comunicaciones Inalámbricas y Redes Móviles
+Control y Robótica Inteligente
+Derecho Autonómico y Municipal
+Derecho Civil III
+Derecho Constitucional y Garantías Constitucionales
+Derecho Laboral y Seguridad Social
+Derecho Penal I
+Derecho Procesal Civil y Gestión de Procesos
+Derechos Humanos, Género e Interculturalidad
+Dibujo para Ingeniería
+Dinámica Estructural y Sismoresistente
+Diseño de Base de Datos I
+Estabilidad y Tipología de las Estructuras
+Física I
+Gestión de Proyectos y Emprendimientos
+Hidrología Aplicada
+Hidráulica I
+Ingeniería Legal
+Ingeniería de Control I y Laboratorio
+Ingeniería de Control II y Laboratorio
+Ingeniería de Redes I
+Ingeniería de Redes II
+Ingeniería de Sistemas I
+Ingeniería de Sistemas II
+Ingeniería de Software
+Legislación y Normativas Digitales
+Legislación y Política Ambiental
+Limnología y Dinámica de Cuencas
+Mecánica de Suelos I
+Modelado Estadístico y Probabilidad
+Negociación Empresarial
+Preparación y Evaluación de Proyectos
+Procesamiento Digital de Señales
+Programación con Innovación Tecnológica I
+Programación de Sistemas Inteligentes
+Resistencia de Materiales I
+Señales y Sistema de Telecomunicaciones
+Simulación Predictiva Climática
+Sistemas Electrónicos Análogos I y Laboratorio
+Sistemas Electrónicos Digitales II y Laboratorio
+Ética y Justicia Ambiental
+Inglés Técnico I
+Programación I
+Probabilidades y Estadísticas I
+Base de Datos I
+Ingeniería Legal y Medioambiental
+Tecnología Mecánica I
+Tecnología Mecánica II
+Electrónica Analógica I
+Electrónica Analógica II
+Líneas de Transmisión Eléctrica
+Sist. Neumáticos y Oleohidráulicos
+Control I
+Costos I
+Formación Social Boliviana
+Análisis Experimental de la Conducta Humana
+Técnicas Psicométricas I
+Neuropsicología I
+Psicoanálisis II
+Técnicas Psicométricas II
+Estadística Aplicada a la Psicología II
+Técnicas Psicodinámicas
+Psicología de los Grupos
+Intervención Organizacional RRHH I
+Método de Investigación Cuantitativa
+Intervención Clínica Psicoanalítica
+Intervención Clínica Humanista
+Intervención Organizacional RRHH II
+Proyectos I
+Métodos de Investigación Cualitativa
+Intervención Clínica Cognitivo Conductual I
+Intervención Clínica Sistémica
+Psicología del Trabajo
+Intervención Clínica Cognitivo Conductual II
+Terapias de la Tercera Generación
+Equipamiento de Edificios I
+Proyecto de Grado I
+Producción de Textos y Expresión Oral
+Psicología del Desarrollo Humano
+Políticas y Legislación Educativa
+Matemática Básica
+Inglés I
+Realidad Nacional
+Productos de Oficina I
+Inglés II
+Introducción a la Informática
+Productos de Oficina II
+Cálculo II
+Álgebra
+Gráfica por Computadora I
+Productos de Oficina III
+Soporte Técnico I
+Sistema Operativo I
+Práctica Profesionales II
+Sistema Operativo II
+Teleinformática II
+Contabilidad General
+Temas Especiales I
+Ecuaciones Diferenciales Ordinarias
+Sistemas de Información Geográfica
+Estructuras de Hormigón Armado I
+Estructuras de Hormigón Armado II
+Preparación y Evaluación de Proyectos para Ingeniería
+Optimización de Operaciones Empresariales
+Innovación, Desarrollo y Tecnología
+Tecnologías y Sistemas de Información
+Gerencia de Operaciones y Tecnología
+Introducción a la Ingeniería Industrial
+Antropología Cristiana
+Introducción a la Ingeniería Mecatrónica
+Derecho del Trabajo y Seguridad Social
+Medios Publicitarios I
+Gestión y Manejo de Base de Datos I
+Taller desarrollo personal
+Educación (PDyC) y educación alimentaria y nutricional
+Odontología legal y deontología
+Geometría I
+Geometría II
+Heurística Matemática
+Computación Científica I
+Computación Científica II
+Teoría de Números
+Análisis en Rn
+Probabilidades y Estadística
+Lógica Matemática y Teoría de Conjuntos
+Topología General
+Teoría de la Medida en Espacios Euclidianos
+Geometría Diferencial
+Tecnología de los materiales y laboratorio
+Informática I
+Informática II
+Electrotecnia industrial I y laboratorio
+Electrotecnia industrial II y laboratorio
+Electrónica industrial y laboratorio
+Resistencia de materiales y laboratorio
+Microbiología General
+Álgebra II
+Procesos industriales sostenibles
+Sistemas de Información Geográficos
+Administración Hospitalaria
+Derecho de Familia y del Menor I
+Fundamentos de la Filosofía
+Estadística Educativa II
+Gineco Obstetricia I
+Gineco Obstetricia II
+E-Business (Comercio Electrónico)
+Metodología de la Investigación
+Endodoncia II
+Cirugía IV
+Medicina Interna en Odontología
+Prostodoncia Fija II
+Gerencia de Tecnologías de Información y la Comunicación (TIC's)
+Matemática Financiera y Actuariales
+Administración y Evaluación de Proyectos
+Análisis y Toma de Decisiones
+Imagenología y Diagnóstico
+Tecnologías Electrofísicas Básicas
+Neurokinesioterapia del Adulto
+Fisioterapia Cardiorrespiratoria
+Fundamentos Neuropsicológicos del Aprendizaje I
+Derecho Romano
+Derechos Humanos, Pluralismo Jurídico e Interculturalidad
+Derecho Civil I - Personas
+Derecho Penal I - Parte General
+Derecho Constitucional
+Derecho Civil II - Reales
+Derecho Penal II - Especial
+Derecho Laboral, Seguridad Social y su Procedimiento
+Derecho de Familia y Legislación Niño, Niña, Adolescente
+Derecho Administrativo
+Derecho Comercial
+Derecho Civil III - Obligaciones
+Derecho Procesal Penal
+Derecho Aduanero y Comercio Internacional
+Derecho Agrario y Forestal
+Derecho Notarial y Registral
+Derecho Civil IV - Contratos
+Derecho Procesal y Procedimiento Civil
+Derecho de Transporte y Telecomunicaciones
+Derecho Internacional Público y Procesos de Integración
+Derecho Ambiental, Recursos Naturales y Desarrollo Sostenible
+Derecho Minero, Hidrocarburos y Recursos Evaporíticos
+Derecho Bancario, Bursátil y de Seguros

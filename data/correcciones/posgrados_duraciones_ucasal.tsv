@@ -1,0 +1,43 @@
+# Duraciones de posgrados de la Universidad Católica de Salta, tomadas del bloque 'Título de Posgrado / N Años|Meses / Hs de cursado' de la ficha oficial de cada carrera (ucasal.edu.ar/carrera/..., 2026-12-26). Años x 12 = meses. Sin dato: Maestría en Gestión Estratégica de la Comunicación (su ficha da 404). Solo se escriben en posgrados que no tenían duración.
+# posgrado_id	nombre	duracion_meses
+eaea02c3-ed3f-4b54-92ac-b437f4b7471c	Doctorado en Ciencias Empresariales	24
+261f88c0-032f-47b0-9f33-a22e92e36fce	Doctorado en Ciencias Jurídicas	30
+18906c5b-f749-45f2-b4af-32ed09ea8fcc	Especialización en Administración de Base de Datos	18
+59d99e41-2e75-4b72-bfeb-be09dc1d50a5	Especialización en Auditoría y Control de Gestión	18
+1f04cec5-889d-4a41-b482-d74343f68a3f	Especialización en Big Data y Análisis de Datos Estratégicos	18
+e92d9457-d232-432a-8f4f-8987fb9ff42c	Especialización en Ciencias Penales	20
+499ccab4-c621-4d72-8060-6bcf99548252	Especialización en Cirugía de Pequeños Animales Domésticos	18
+97ae4c01-a861-42f0-8c7c-eb57b62a91f0	Especialización en Clínica de Pequeños Animales Domésticos	18
+aa318172-6177-433f-a06c-bceb680549b9	Especialización en Deportes y Actividad Física para la Salud	18
+35e8bf6c-f2b3-42b8-91a7-6a1e1073c395	Especialización en Derecho de Familia	20
+8380ae61-0f19-42a0-925f-2b9915950682	Especialización en Dirección de Recursos Humanos	18
+15fb7570-d61f-4f44-8706-af9210a43748	Especialización en Dirección y Gestión Hotelera	18
+ac1588bb-9d4a-4ffe-82fd-5967fcd19a05	Especialización en Diseño Arquitectónico Bioambiental	18
+78f16a22-b79f-469f-a537-ce9495c4762f	Especialización en Docencia Universitaria	17
+e328ddb2-8a90-4ed0-9396-22ec22ad3f89	Especialización en Educación de Jóvenes y Adultos	13
+9085b5ed-bfa6-49db-8a3b-7d4d3310171d	Especialización en Educación Digital	18
+2db10533-8131-4769-9f83-3a7d6a980a7f	Especialización en Evaluación de Impacto Ambiental	18
+dadf3a4c-7b96-41de-a470-a910326e54b4	Especialización en Finanzas de Empresas	18
+7853ade0-3e7c-484f-9df9-cd994f1487a9	Especialización en Formulación de Proyectos de Gestión del Patrimonio Territorial	12
+efcde662-b45a-422f-924f-5914a8a36324	Especialización en Gestión de las Tecnologías de la Información	18
+23f452e1-318e-4851-aa63-c84e40b6d425	Especialización en Logística	18
+ee1f83bc-f016-4a34-b919-3f9d9bb3565b	Especialización en Negocios Agrobiotecnológicos	18
+b7396dbf-9a85-424b-80c8-010bb03ac810	Especialización en Psicopedagogía en Salud con orientación en Neurodesarrollo y Aprendizaje	18
+780ca0d6-b1ea-477e-96f9-b1106240f44d	Especialización en Seguridad e Higiene en el Trabajo	18
+5e3f0232-7544-4504-a185-acf7dd0d18d8	Especialización en Sostenibilidad y Gobernanza	12
+45da2373-dbcc-4749-9774-09d7d74716f9	Maestría en Administración de Negocios	24
+a52a2fb1-c095-40db-a08a-5b06213e2bbc	Maestría en Ciencias de Datos	24
+544a34c1-9393-4521-9a95-de333cd38316	Maestría en Comercio Internacional	18
+9e1f650c-be93-4f37-82e7-15ae2690d24d	Maestría en Derecho Administrativo y Administración Pública	20
+34cb675f-bb7d-4880-8212-f214d4a87012	Maestría en Derecho del Trabajo	20
+d78f6156-40b8-4177-b230-123672b28494	Maestría en Entrenamiento y Nutrición Deportiva	24
+4a46e4f0-ce42-4fcc-8c07-0129a63b4f91	Maestría en Gestión Ambiental	24
+2023cbae-7976-4736-90cb-57e1e59f8500	Maestría en Gestión del Turismo Sostenible	24
+767963f2-7fa1-47e3-a187-52f4fdd22099	Maestría en Gestión de Negocios Agrobiotecnológicos	24
+e361ee06-3158-45e7-b278-0ca3f2137bf8	Maestría en Integración y Cooperación Internacional	20
+55c5df8a-3497-45d1-8c12-27e692b55164	Maestría en Intervención e Investigación Social y Comunitaria	24
+684ae712-5191-4410-a121-47b2903ca07f	Maestría en Prevención y Control de Infecciones	18
+a3b6415a-49e9-4c2d-adaf-03a34e926d68	Maestría en Producción Bovina	24
+58150f22-0f27-4844-a891-ede3a8385716	Maestría en Psicoanálisis de la Infancia y Adolescencia	24
+ce36acbe-3417-4981-be8b-0d4184d1f6ad	Maestría en Trabajo Social Forense	18
+66b51f52-dc8c-468c-b25f-5dbd5196dbcd	Maestría en Valoración del Patrimonio Natural y Cultural	24

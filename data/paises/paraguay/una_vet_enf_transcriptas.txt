@@ -1,0 +1,18 @@
+# Copied by hand from the scanned resolutions: Veterinaria 610-00-18 (by course), Enfermería 0778-00-2016 (by semester).
+# The professional practices, internships, research tutoring and final project are left out.
+## vet | Ciencias Veterinarias | curso
+1: Anatomía Descriptiva Comparada|Biofísica|Bioquímica|Comunicación y Redacción Técnica|Histología y Embriología|Zoología|Matemática Aplicada|Bienestar Animal
+2: Anatomía Topográfica|Fauna Silvestre y Animales de Laboratorio|Bioestadística|Ecología e Higiene Pecuaria|Fisiología Animal|Inglés Técnico|Microbiología e Inmunología|Parasitología
+3: Anatomía Patológica|Enfermedades Infecciosas y Contagiosas|Enfermedades Parasitarias|Farmacología y Toxicología|Genética Animal|Semiología|Sociología Rural y Extensión Ganadera|Epidemiología|Zootecnia|Legislación y Deontología Veterinaria
+4: Andrología y Biotecnologías Reproductivas|Biología y Patología Pesquera|Bromatología, Nutrición y Alimentación Animal|Economía de la Producción Pecuaria|Ginecología y Obstetricia|Patología Médica|Patología Quirúrgica y Podología|Terapéutica|Medicina Preventiva y Salud Pública|Patología Clínica|Patología de Rumiantes
+5: Clínica de Rumiantes|Clínica Médica|Clínica Quirúrgica|Industria e Inspección de Carne y Derivados|Industria e Inspección de Leche y Derivados|Metodología de la Investigación Científica|Patología y Clínica Aviar|Patología y Clínica Equina|Patología y Clínica Porcina|Imagenología|Técnica Operatoria
+6: Acuicultura|Administración de Empresas Ganaderas|Agrostología y Edafología|Cunicultura|Producción Bovina de Carne|Producción Bovina de Leche|Producción de Aves|Producción Equina|Producción Ovina y Caprina|Producción Porcina|Apicultura|Proyectos y Plan de Negocios
+## enf | Enfermería | semestre
+1: Socio-antropología|Comunicación Oral y Escrita|Psicología General y Evolutiva|Ciencias Biológicas I|Ciencias Químicas I|Bases Epistemológicas de Enfermería|Tecnología en Enfermería I|Enfermería en Salud Pública
+2: Médico Quirúrgico|Metodología del Trabajo Intelectual|Psicología Social|Ciencias Biológicas II|Ciencias Químicas II|Enfermería en Salud Pública I|Tecnología en Enfermería II
+3: Enfermería Médico Quirúrgico|Enfermería en Salud del Niño y del Adolescente I|Gineco – Obstetricia|Enfermería en Primeros Auxilios|Enfermería en Salud Pública II|Nutrición en Enfermería|Tecnología en Enfermería III
+4: Pediatría|Estadística|Enfermería en Salud del Adulto y Adulto Mayor|Enfermería en Salud de la Mujer I|Introducción a la Investigación|Enfermería en Salud del Niño y del Adolescente II|Salud Ambiental
+5: Enfermería en Salud Mental I|Ética Profesional|Enfermería en Enfermedades Infecciosas y Transmisibles|Epidemiología|Metodología de la Investigación|Bioestadística
+6: Enfermería en Cuidados Intensivos Adultos|Enfermería en Salud Mental II|Enfermería en Salud de la Mujer II|Guaraní Técnico|Enfermería en Urgencias y Emergencias|Enfermería en Salud Comunitaria
+7: Enfermería en Salud Familiar|Bioética|Investigación en Enfermería|Administración y Gestión de Enfermería en Salud Pública|Administración y Gestión de Enfermería Hospitalaria
+8: Legislación en Salud|Salud y Economía|Realidad Nacional|Administración y Gestión de la Atención en Salud|Didáctica
