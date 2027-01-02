@@ -461,6 +461,8 @@ def informe(cola: c.Cola, cfg: dict[str, Any], carpeta: Path, ejemplos: int = 2)
         lineas.append(f"EN TURNO: {PAISES[pais][1]}" + (f", ronda {r['numero']} ({NOMBRES[r['estado']]})" if r else ", todavía sin rondas"))
         if r and r["nota"]:
             lineas.append(f"  {r['nota']}")
+        if t := next(iter(cola.listar("tipo in ('decidir', 'ubicar_ia', 'lector') and pais = ? and estado in ('espera_ia', 'en_ia')", pais)), None):
+            lineas.append("  el líder o el modelo barato " + ("está trabajando" if t["estado"] == c.EN_IA else "tiene algo pendiente" + (f": {t['motivo']}" if t["motivo"] else "" if cfg["ia"]["activa"] else ": la IA está apagada")))
         if r and r["estado"] == "leyendo":
             n = Counter(t["estado"] for t in _tareas(cola, [r["plan_id"]], "'leer', 'ubicar', 'revisar'"))
             faltan = sum(n[e] for e in c.ABIERTOS)

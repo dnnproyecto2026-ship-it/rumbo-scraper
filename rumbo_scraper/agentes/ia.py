@@ -64,7 +64,11 @@ def preguntar(cola: Cola, cfg: dict[str, Any], tarea: dict[str, Any], pedido: st
              "--max-turns", str(cfg["ia"]["turnos_max"][motor]), "--permission-mode", "dontAsk", "--no-session-persistence", "--tools", herramientas]
     if herramientas:
         orden += ["--allowedTools", herramientas]
-    r = correr(orden, cwd=RAIZ, env={**entorno(), "RUMBO_AGENTE": tarea["agente"]}, capture_output=True, text=True, timeout=1800)
+    try:
+        r = correr(orden, cwd=RAIZ, env={**entorno(), "RUMBO_AGENTE": tarea["agente"]}, capture_output=True, text=True, timeout=1800)
+    except FileNotFoundError as error:   # (not the task's fault: it waits, and the rest goes on)
+        cola.ajuste("sin_cuota_hasta", cola.reloj() + cfg["ia"]["pausa_sin_cuota_seg"])
+        raise SinIA("Claude Code no está instalado en esta máquina, o el servicio no lo encuentra") from error
     try:
         sobre = json.loads(r.stdout)
     except ValueError:

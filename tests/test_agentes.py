@@ -368,6 +368,13 @@ class LiderTest(Base):
         self.assertEqual(len(correr.ordenes), 1)
         self.assertEqual(len(d.cola.listar("tipo = 'decidir' and estado = 'espera_ia'")), 1)
 
+    def test_sin_claude_code_espera_y_no_cuenta_como_falla(self):
+        d = self.malo(mock.Mock(side_effect=FileNotFoundError("claude")), activa=True)
+        d.correr(hasta_vaciar=True)
+        t = d.cola.listar("tipo = 'decidir'")[0]
+        self.assertEqual((t["estado"], t["intentos"]), ("espera_ia", 0))
+        self.assertIn("no está instalado", t["motivo"])
+
     def test_una_respuesta_rara_no_hace_nada(self):
         for mala in ({}, {"acciones": []}, {"acciones": [{"decision": "publicar_todo", "porque": "x"}]}, {"acciones": [{"decision": "mejorar_lector", "porque": "x"}]}):
             with self.assertRaises(ValueError):
