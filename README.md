@@ -685,6 +685,10 @@ se rechazan, porque de lo contrario un enlace ajeno podría quedar guardado como
 evidencia oficial. Un campo vacío sigue siendo válido: significa que la fuente no
 lo publica.
 
+## Agentes
+
+Una cola persistente, un despachador y 34 agentes que buscan huecos, leen, auditan y preparan lotes para los seis países. Cómo funcionan, cómo se prenden y qué no hacen: [`agentes/README.md`](agentes/README.md).
+
 ## VPS: operador permanente y mailing
 
 En el VPS (Ubuntu 24.04, usuario no root), con las claves en `~/rumbo-secrets.env`:

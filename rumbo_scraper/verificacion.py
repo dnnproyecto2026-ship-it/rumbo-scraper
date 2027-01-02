@@ -32,15 +32,16 @@ FUENTE_CAIDA = "fuente_caida"
 FUENTE_NO_OFICIAL = "fuente_no_oficial"
 SIN_FUENTE = "sin_fuente"
 
-_SEGUNDO_NIVEL = frozenset({"edu", "com", "gob", "gov", "org", "net"})
+_SEGUNDO_NIVEL = frozenset({"edu", "com", "gob", "gov", "gub", "org", "net"})
 
 
 def dominio(url: str | None) -> str:
     """The registrable domain of an address: ``fi.uba.ar`` is ``uba.ar``,
-    ``www.unq.edu.ar`` is ``unq.edu.ar``."""
+    ``www.unq.edu.ar`` is ``unq.edu.ar``. The same in every country: ``posgrado.pucp.edu.pe`` is ``pucp.edu.pe``, and not
+    ``edu.pe``, which would make every Peruvian university's page official for any other."""
     host = urlparse(url or "").netloc.lower().split(":")[0].removeprefix("www.")
     partes = [p for p in host.split(".") if p]
-    if len(partes) >= 3 and partes[-1] == "ar" and partes[-2] in _SEGUNDO_NIVEL:
+    if len(partes) >= 3 and len(partes[-1]) == 2 and partes[-2] in _SEGUNDO_NIVEL:
         return ".".join(partes[-3:])
     return ".".join(partes[-2:])
 

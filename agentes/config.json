@@ -1,0 +1,23 @@
+{
+  "_LEEME": "Límites y permisos de los agentes. Producción y la IA vienen apagadas: las prende una persona. Ver agentes/README.md.",
+  "paises": ["AR", "CL", "UY", "PY", "PE", "BO"],
+  "concurrencia": {"lectores": 3, "auditores": 2, "ia": 1, "por_dominio": 1},
+  "cortesia": {"pausa_por_dominio_seg": 2.0, "bloqueo_dias": 30, "timeout_seg": 30},
+  "cola": {"lease_seg": 300, "max_intentos": 3, "espera_base_seg": 60, "sin_dato_dias": 90},
+  "plan": {"tareas_por_plan": 40, "planes_abiertos": 2, "paginas_por_institucion": 40},
+  "expectativas": {"leidas_con_dato_pct": 50, "aprobadas_pct": 85, "errores_pct_max": 15, "tokens_max": 0},
+  "vigilancia": {"cada_dias": 14, "descanso_seg": 300},
+  "reserva": {"dias": 2},
+  "ia": {
+    "activa": false,
+    "modelos": {"capaz": "opus", "barato": "haiku"},
+    "tokens_por_dia": 300000,
+    "llamadas_por_dia": {"capaz": 4, "barato": 40},
+    "turnos_max": {"capaz": 6, "barato": 12},
+    "pausa_sin_cuota_seg": 1800
+  },
+  "lineas_existentes": {"activas": false, "maximo": 1},
+  "lotes": {"max_instituciones": 8, "min_datos": 1, "max_pisados_pct": 0},
+  "staging": {"hosts": ["localhost", "127.0.0.1", "::1"]},
+  "produccion": {"habilitada": false, "hora_desde": 1, "hora_hasta": 8, "aprobacion_por_lote": true, "paises_publicos_mcp": ["AR"]}
+}

@@ -1,0 +1,17 @@
+[Unit]
+Description=Rumbo scraper: despachador de los agentes (cola persistente)
+After=network-online.target
+
+[Service]
+WorkingDirectory=__REPO__
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=PYTHONPATH=.
+ExecStart=__REPO__/.venv/bin/python -m rumbo_scraper.agentes despachar
+# Con SIGTERM termina lo que tiene y sale. Si se corta la máquina, al volver retoma lo que quedó a medias.
+TimeoutStopSec=180
+Restart=on-failure
+RestartSec=30
+Nice=10
+
+[Install]
+WantedBy=default.target

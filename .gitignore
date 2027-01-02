@@ -28,3 +28,5 @@ data/mailing/
 *contactos*.csv
 # Estado de la máquina fija.
 maquina_fija/PARAR
+# La cola, staging y el panel de los agentes: viven en la máquina, el repo es público.
+maquina_fija/agentes/
