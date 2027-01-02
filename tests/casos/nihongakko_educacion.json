@@ -1,0 +1,16 @@
+{
+ "clave": "PY:nihongakko:doctorado:educacion",
+ "sitio": "nihongakko.edu.py",
+ "url": "https://nihongakko.edu.py/doctorados/doctorado-en-ciencias-de-la-educacion/",
+ "programa": "Doctorado en Ciencias de la Educación",
+ "nivel": "doctorado",
+ "esperado": {
+  "titulo": "Doctor en Ciencias de la Educación"
+ },
+ "callados": [
+  "duracion_anios",
+  "modalidad"
+ ],
+ "pendiente": [],
+ "html": "<html><head><title>Doctorado en Ciencias de la Educación</title></head><body><main><h1>Doctorado en Ciencias de la Educación</h1><p>Duración</p><p>0 Meses</p><p>Titulación</p><p>Doctor en Ciencias de la Educación</p></main></body></html>"
+}

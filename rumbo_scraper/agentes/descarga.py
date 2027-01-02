@@ -38,6 +38,10 @@ class NoEsta(Exception):
     """The page is gone (404, 410) or is not a page."""
 
 
+class NoEsLaSuya(NoEsta):
+    """It answers, and it is not this career's page: another one has to be looked for."""
+
+
 @dataclass(frozen=True)
 class Pagina:
     url: str          # where it ended up after redirects

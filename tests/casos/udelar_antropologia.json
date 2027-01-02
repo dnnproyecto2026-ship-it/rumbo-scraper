@@ -1,0 +1,15 @@
+{
+ "clave": "UY:udelar:grado:antropologia",
+ "sitio": "udelar.edu.uy",
+ "url": "https://udelar.edu.uy/carrera/antropologia",
+ "programa": "Antropología",
+ "nivel": "grado",
+ "esperado": {},
+ "callados": [
+  "duracion_anios",
+  "titulo",
+  "modalidad"
+ ],
+ "pendiente": [],
+ "html": "<html><head><title>Antropología</title></head><body><main><h1>Antropología</h1><p>Duración (meses)</p><p>175 años Udelar</p><p>Títulos</p><p>Entorno Virtual de Aprendizaje (EVA)</p></main></body></html>"
+}

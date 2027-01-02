@@ -1,0 +1,14 @@
+{
+ "clave": "PY:unibe:maestria:salud-publica",
+ "sitio": "unibe.edu.py",
+ "url": "https://www.unibe.edu.py/carrera/maestria-en-salud-publica/",
+ "programa": "Maestría en Salud Pública",
+ "nivel": "maestria",
+ "esperado": {
+  "titulo": "Magíster en Salud Pública",
+  "modalidad": "Presencial"
+ },
+ "callados": [],
+ "pendiente": [],
+ "html": "<html><head><title>Maestría en Salud Pública</title></head><body><main><h1>Maestría en Salud Pública</h1><p>20 meses</p><p>de duración</p><p>772 horas</p><p>de carga horaria</p><p>Título otorgado</p><p>Magíster en Salud Pública</p><p>Modalidad</p><p>Presencial con apoyo de herramientas tecnológicas</p></main></body></html>"
+}

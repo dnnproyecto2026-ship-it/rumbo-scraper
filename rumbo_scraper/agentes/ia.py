@@ -21,9 +21,9 @@ from rumbo_scraper.agentes.organigrama import BARATO, CAPAZ, POR_CODIGO
 
 RAIZ = Path(__file__).resolve().parents[2]
 _SIN_CUOTA = re.compile(r"(?i)usage limit|limit reached|rate limit|out of (credits|usage)|resets (at )?\d")
-_CLAVES = ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "OPENAI_API_KEY", "FIRECRAWL_API_KEY", "CLAUDE_CODE_USE_BEDROCK", "CLAUDE_CODE_USE_VERTEX")
+_CLAVES = ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "OPENAI_API_KEY", "FIRECRAWL_API_KEY", "RUMBO_ESTADO_SECRETO", "CLAUDE_CODE_USE_BEDROCK", "CLAUDE_CODE_USE_VERTEX")
 # What each kind of call may use. ``guardia.py`` checks every one of them again, by path and by command.
-HERRAMIENTAS = {"decidir": "", "ubicar_ia": "Read,Grep,WebFetch,WebSearch", "lector": "Read,Grep,Glob,Edit,Write,Bash"}
+HERRAMIENTAS = {"decidir": "", "ubicar_ia": "Read,Grep,WebFetch,WebSearch", "lector": "Read,Grep,Glob,Edit,Write"}
 
 
 class SinIA(Exception):

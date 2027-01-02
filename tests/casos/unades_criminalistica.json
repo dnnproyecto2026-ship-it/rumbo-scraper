@@ -1,0 +1,15 @@
+{
+ "clave": "PY:unades:grado:criminalistica",
+ "sitio": "unades.edu.py",
+ "url": "https://www.unades.edu.py/criminalistica/",
+ "programa": "Licenciatura en Criminalística",
+ "nivel": "grado",
+ "esperado": {
+  "titulo": "Licenciado en Criminalística"
+ },
+ "callados": [
+  "modalidad"
+ ],
+ "pendiente": [],
+ "html": "<html><head><title>Licenciatura en Criminalística</title></head><body><main><h1>Licenciatura en Criminalística</h1><p>TÍTULO OTORGADO</p><p>Licenciado en Criminalística</p><p>DURACIÓN</p><p>8 semestres + Tutoría de Tesis</p></main></body></html>"
+}

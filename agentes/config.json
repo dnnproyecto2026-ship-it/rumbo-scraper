@@ -6,16 +6,22 @@
   "argentina": {"operador": "", "padron_horas": 24, "linea_quieta_horas": 48},
   "cortesia": {"pausa_por_dominio_seg": 2.0, "bloqueo_dias": 30, "timeout_seg": 30},
   "cola": {"lease_seg": 300, "max_intentos": 3, "espera_base_seg": 60, "sin_dato_dias": 90},
-  "plan": {"tareas_por_plan": 40, "paginas_por_institucion": 40},
+  "plan": {"tareas_por_plan": 40, "paginas_por_institucion": 40, "paginas_relacionadas": 2},
+  "rondas": {
+    "activas": true, "paginas": 40, "por_sitio": 3, "instituciones_por_buscar": 6, "repaso": 20,
+    "umbrales": {"correccion": 95, "rendimiento": 80, "paginas_utiles": 70, "muestra_min": 15},
+    "max_sin_muestra": 4, "max_sin_mejora": 3, "casos_por_sitio": 3, "casos_por_pais": 300
+  },
+  "freno": {"lecturas_sin_dato": 5, "lecturas_ajenas": 8, "lecturas_bloqueadas": 2, "lecturas_fallidas": 1, "sitio_caido_horas": 24},
   "expectativas": {"leidas_con_dato_pct": 50, "aprobadas_pct": 85, "errores_pct_max": 15, "tokens_max": 0},
   "vigilancia": {"cada_dias": 14, "descanso_seg": 300},
   "reserva": {"dias": 2, "traer_main_horas": 1},
   "ia": {
-    "activa": false,
+    "activa": false, "adoptar_lectores": false,
     "modelos": {"capaz": "opus", "barato": "haiku"},
     "tokens_por_dia": 300000,
     "llamadas_por_dia": {"capaz": 4, "barato": 40},
-    "turnos_max": {"capaz": 6, "barato": 12},
+    "turnos_max": {"capaz": 6, "barato": 20},
     "pausa_sin_cuota_seg": 1800
   },
   "lineas_existentes": {"activas": false, "maximo": 1},

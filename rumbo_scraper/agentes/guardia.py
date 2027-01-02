@@ -14,7 +14,8 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
 # (A reader being written lives in its own worktree, and the lock with it: the paths are that tree's.)
-ESCRIBE = {"especialista": ("rumbo_scraper/parsers/", "tests/"), "mejora": ("rumbo_scraper/parsers/", "tests/", "agentes/MEMORIA.md"),
+# (Only the reader of one site and its test: the parsers everybody shares are a person's.)
+ESCRIBE = {"especialista": ("rumbo_scraper/parsers/de_sitio/", "tests/test_de_sitio_*"), "mejora": ("rumbo_scraper/parsers/de_sitio/", "tests/test_de_sitio_*", "agentes/MEMORIA.md"),
            "gestor": ("agentes/MEMORIA.md",), "coordinador": (), "auditor": (), "publicador": ()}
 _PROPIOS = ("estado", "panel", "organigrama", "ver", "leer", "cobertura")
 ORDENES = {
@@ -32,13 +33,15 @@ def por_que_no(clase: str, herramienta: str, entrada: dict) -> str | None:
         if not ruta.is_relative_to(RAIZ):
             return "fuera del repositorio"
         relativa = ruta.relative_to(RAIZ).as_posix()
-        if any(relativa == p or (p.endswith("/") and relativa.startswith(p)) for p in ESCRIBE[clase]):
+        if any(relativa == p or (p.endswith(("/", "*")) and relativa.startswith(p.rstrip("*"))) for p in ESCRIBE[clase]):
             return None
         return f"{clase} no escribe en {relativa}"
     if herramienta in ("Read", "Grep", "Glob"):
         ruta = os.path.realpath(RAIZ / (entrada.get("file_path") or entrada.get("path") or "."))
         if re.search(r"(^|/)\.env|secrets|\.ssh(/|$)|credentials", ruta + "/" + str(entrada.get("glob") or entrada.get("pattern") if herramienta == "Glob" else "")):
             return "las claves no se leen"
+        if not Path(ruta).is_relative_to(RAIZ):
+            return "fuera del repositorio"
         return None
     if herramienta == "Bash":
         orden = entrada.get("command") or ""

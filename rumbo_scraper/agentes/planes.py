@@ -9,10 +9,14 @@ the counts and a few examples, never the pages, and answers with a decision from
 
 from __future__ import annotations
 
+import hashlib
 import json
+import re
 import time
 from collections import Counter
+from dataclasses import replace
 from typing import Any
+from urllib.parse import urlsplit
 
 from rumbo_scraper.agentes import cola as c
 from rumbo_scraper.agentes.huecos import Fuentes, Programa
@@ -20,56 +24,150 @@ from rumbo_scraper.agentes.organigrama import AGENTES, PAISES, POR_CODIGO
 from rumbo_scraper.verificacion import dominio
 
 DECISIONES = ("seguir", "mejorar_lector", "ubicar_con_ia", "bajar_prioridad", "pedir_persona")
-TERMINADOS = (c.APROBADA, c.EN_STAGING, c.PUBLICADA, c.RECHAZADA, c.SIN_DATO, c.BLOQUEADA, c.FALLIDA, c.HECHA, c.ESPERA_IA)
+TERMINADOS = (c.APROBADA, c.EN_STAGING, c.PUBLICADA, c.RECHAZADA, c.SIN_DATO, c.BLOQUEADA, c.FALLIDA, c.HECHA, c.ESPERA_IA, c.GUARDADA)
 
 
-def repartir(programas: list[Programa], cuantos: int) -> list[Programa]:
-    """What the coordinator does: a share for each specialist in turn, those with more fields missing first, and a page of each site before
-    the second of any: a site is read one page at a time, and a plan of a single site would keep a single reader busy."""
-    mesas: dict[str, list[Programa]] = {}
+# What a country's web address ends in: another country's is not its institution's, whatever a file says.
+_TLD = {"ar", "cl", "uy", "py", "pe", "bo"}
+# Why a read ended with no datum, when the page itself was the wrong one to ask.
+AJENA = ("la página no nombra%", "la página no es la propia%", "la página lleva a otro sitio%", "la página es de un ciclo%", "no es una página%", "contesta 4%")
+
+
+def repartir(programas: list[Programa], cuantos: int, por_sitio: int = 10**6) -> list[Programa]:
+    """What the coordinator does: a share for each specialist in turn and a page of each site before the second of any: a site is read one page
+    at a time, and a plan of a single site would keep a single reader busy.
+
+    Within a site, first the pages likeliest to have the answer: those whose address names the career, and those with more fields missing. Who only
+    lacks the modality goes last: few pages say it, and the importer already has a rule for it."""
+    mesas: dict[str, list[tuple]] = {}
     vueltas: Counter = Counter()
-    for p in sorted(programas, key=lambda p: -len(p.faltan)):
+    orden = lambda p: (p.faltan == ["modalidad"], not _la_nombra(p), -len(p.faltan))
+    for p in sorted(programas, key=orden):
         vueltas[sitio := (p.agente, dominio(p.url))] += 1
-        mesas.setdefault(p.agente, []).append((vueltas[sitio], p))
+        mesas.setdefault(p.agente, []).append(((p.faltan == ["modalidad"], vueltas[sitio]), p))
     mesas = {a: [p for _, p in sorted(suyos, key=lambda x: x[0])] for a, suyos in mesas.items()}
-    salida = []
+    salida, del_sitio = [], Counter()
     while len(salida) < cuantos and any(mesas.values()):
         for mesa in mesas.values():
-            if mesa and len(salida) < cuantos:
-                salida.append(mesa.pop(0))
+            while mesa and len(salida) < cuantos:
+                p = mesa.pop(0)
+                if del_sitio[dominio(p.url)] < por_sitio:
+                    del_sitio[dominio(p.url)] += 1
+                    salida.append(p)
+                    break
     return salida
 
 
-def planificar(cola: c.Cola, pais: str, programas: list[Programa], fuentes: Fuentes, cfg: dict[str, Any],
-               reserva: dict[str, float] | None = None) -> str | None:
+def _la_nombra(p: Programa) -> bool:
+    from rumbo_scraper.agentes.lectura import _DE_OTRO_TIPO, _palabras
+
+    tema = _palabras(p.programa) - _DE_OTRO_TIPO
+    return bool(tema) and bool(tema & _palabras(urlsplit(p.url).path))
+
+
+def apartados(cola: c.Cola, cfg: dict[str, Any], version: str) -> dict[str, str]:
+    """Site -> why it is not asked now: a person or the lead dropped it, it forbids it, it does not answer, or it has given nothing in several reads."""
+    ahora, f = cola.reloj(), cfg["freno"]
+    salida = {d: f"descartado: {porque}" for d, porque in (cola.ajuste("descartados") or {}).items()}
+    for x in cola.db.execute("select dominio, motivo from dominios where bloqueado_hasta > ?", (ahora,)):
+        salida.setdefault(x["dominio"], x["motivo"] or "el sitio no deja leer")
+    datos: dict[str, Counter] = {}
+    for x in cola.db.execute("select dominio, estado, actualizada, json_extract(datos, '$.version') v, " + " or ".join(["motivo like ?"] * len(AJENA)) + " ajena, count(*) n "
+                             "from tareas where tipo = 'leer' and dominio <> '' group by dominio, estado, v, ajena, actualizada > ?", (*AJENA, ahora - f["sitio_caido_horas"] * 3600)):
+        n = datos.setdefault(x["dominio"], Counter())
+        if x["estado"] in (c.APROBADA, c.EN_STAGING, c.PUBLICADA, c.RECHAZADA):
+            n["con"] += x["n"]
+        elif x["estado"] == c.BLOQUEADA:
+            n["no_deja"] += x["n"]
+        elif x["estado"] == c.FALLIDA and x["actualizada"] > ahora - f["sitio_caido_horas"] * 3600:
+            n["caido"] += x["n"]
+        elif x["estado"] == c.SIN_DATO and x["v"] == version:
+            n["ajenas" if x["ajena"] else "sin"] += x["n"]
+    for d, n in datos.items():
+        if n["con"] or d in salida:
+            continue
+        if n["no_deja"] >= f["lecturas_bloqueadas"]:
+            salida[d] = f"no deja leer sus páginas ({n['no_deja']} veces)"
+        elif n["caido"] >= f["lecturas_fallidas"]:
+            salida[d] = "no contesta: se prueba de nuevo mañana"
+        elif n["sin"] >= f["lecturas_sin_dato"]:
+            salida[d] = f"{n['sin']} lecturas y ningún dato"
+        elif n["ajenas"] >= f["lecturas_ajenas"]:
+            salida[d] = f"{n['ajenas']} páginas y ninguna era la de la carrera"
+    return salida
+
+
+def candidatos(cola: c.Cola, pais: str, programas: list[Programa], fuentes: Fuentes, cfg: dict[str, Any], reserva: dict[str, float], version: str) -> tuple[list[Programa], list[Programa]]:
+    """(those with a page worth asking now, those whose page has to be found). What was already answered is not asked again:
+
+    - read, or the page does not say it: no, until ``sin_dato_dias`` go by;
+    - the page says it and the reader missed it, or the audit sent it back: once more, when the code has changed;
+    - the page was not the career's: another one is looked for, and the same is not read twice."""
+    ahora = cola.reloj()
+    hechas = {f["clave"]: f for f in cola.db.execute("select clave, estado, motivo, actualizada, json_extract(datos, '$.version') v, json_extract(datos, '$.url') url, "
+                                                     "json_extract(resultado, '$.clases') clases, " + " or ".join(["motivo like ?"] * len(AJENA)) + " ajena from tareas "
+                                                     "where tipo = 'leer' and pais = ?", (*AJENA, pais))}
+    buscadas = {x for f in cola.db.execute("select datos from tareas where tipo = 'ubicar' and pais = ?", (pais,)) for x in (p["clave"] for p in json.loads(f["datos"])["programas"])}
+    fuera, evitar = apartados(cola, cfg, version), cola.ajuste("evitar") or {}
+    con, sin = [], []
+    for p in programas:
+        url, f = p.url, hechas.get(f"leer:{p.clave}")
+        if f:
+            if f["estado"] == c.GUARDADA:
+                url = f["url"] or url
+            elif f["estado"] == c.SIN_DATO and f["ajena"]:
+                url = "" if f["url"] == url or not url else url
+            elif f["estado"] == c.FALLIDA:
+                if f["actualizada"] > ahora - cfg["freno"]["sitio_caido_horas"] * 3600:
+                    continue
+            elif f["estado"] == c.SIN_DATO and f["actualizada"] < ahora - cfg["cola"]["sin_dato_dias"] * 86400:
+                pass
+            elif f["estado"] in (c.SIN_DATO, c.RECHAZADA, c.EN_STAGING):
+                # (One approved in part, with a field the page says and nobody read, is asked for the rest.)
+                if f["v"] == version or ((f["v"] or f["estado"] == c.EN_STAGING) and f["estado"] != c.RECHAZADA and '"no_leido"' not in (f["clases"] or "")):
+                    continue
+            else:
+                continue
+        d = dominio(url) if url else ""
+        if url and (re.search(r"(?i)\.(?:pdf|docx?|jpe?g|png)(?:$|\?)", url) or (d.rsplit(".", 1)[-1] in _TLD and d.rsplit(".", 1)[-1] != pais.lower())
+                    or any(x in url for x in evitar.get(d, []))):
+            url = ""
+        if url and fuentes.sitio_de(p.codigo, url):
+            if reserva.get(d, 0) <= ahora and d not in fuera:
+                con.append(replace(p, url=url))
+        elif p.codigo in fuentes.sitio and p.clave not in buscadas:
+            d = dominio("https://" + fuentes.sitio[p.codigo])
+            if reserva.get(fuentes.sitio[p.codigo], 0) <= ahora and d not in fuera and not (d.rsplit(".", 1)[-1] in _TLD and d.rsplit(".", 1)[-1] != pais.lower()):
+                sin.append(replace(p, url=""))
+    return con, sin
+
+
+def planificar(cola: c.Cola, pais: str, programas: list[Programa], fuentes: Fuentes, cfg: dict[str, Any], reserva: dict[str, float] | None = None, version: str = "",
+               cuantas: int | None = None, por_sitio: int | None = None, creado_por: str = "codigo") -> str | None:
     """A plan for the country's next gaps, with its tasks queued. None when there is nothing new to do."""
-    reserva, ahora = reserva or {}, cola.reloj()
-    conocidas = {f["clave"] for f in cola.db.execute("select clave from tareas where pais = ?", (pais,))}
-    nuevos = [p for p in programas if f"leer:{p.clave}" not in conocidas]
-    con_pagina = [p for p in nuevos if p.url and (d := fuentes.sitio_de(p.codigo, p.url)) and reserva.get(d, 0) <= ahora]
+    cuantas, ahora = cuantas or cfg["plan"]["tareas_por_plan"], cola.reloj()
+    con_pagina, sin_pagina = candidatos(cola, pais, programas, fuentes, cfg, reserva or {}, version)
     plan_id = f"{pais}-{time.strftime('%Y%m%d%H%M%S', time.gmtime(ahora))}-{cola.db.execute('select count(*) from planes').fetchone()[0] + 1}"
     tareas = 0
-    for p in repartir(con_pagina, cfg["plan"]["tareas_por_plan"]):
+    for p in repartir(con_pagina, cuantas, por_sitio or 10**6):
         tareas += encolar_lectura(cola, p.pais, p.agente, {"clave": p.clave, "codigo": p.codigo, "universidad": p.universidad, "programa": p.programa,
                                                           "nivel": p.nivel, "campos": p.faltan, "url": p.url, "sitio": fuentes.sitio_de(p.codigo, p.url),
-                                                          "archivo": p.archivo, "borrados": p.borrados}, cfg, plan_id) is not None
-    # One task finds the pages of a whole institution: its sitemap is read once.
-    sin_pagina: dict[str, list[Programa]] = {}
-    for p in nuevos:
-        if not p.url and p.codigo in fuentes.sitio and reserva.get(fuentes.sitio[p.codigo], 0) <= ahora:
-            sin_pagina.setdefault(p.codigo, []).append(p)
-    for codigo, suyos in sorted(sin_pagina.items(), key=lambda x: -len(x[1])):
-        if tareas >= cfg["plan"]["tareas_por_plan"]:
-            break
-        tareas += cola.agregar(f"ubicar:{pais}:{codigo}", "ubicar", pais, pais, {
-            "codigo": codigo, "universidad": suyos[0].universidad, "sitio": fuentes.sitio[codigo],
+                                                          "archivo": p.archivo, "borrados": p.borrados, "version": version}, cfg, plan_id) is not None
+    # One task finds the pages of a whole institution: its sitemap is read once for each group of programmes.
+    grupos: dict[str, list[Programa]] = {}
+    for p in sin_pagina:
+        grupos.setdefault(p.codigo, []).append(p)
+    lugar = cfg["rondas"]["instituciones_por_buscar"] if por_sitio else cuantas - tareas
+    for codigo, suyos in sorted(grupos.items(), key=lambda x: -len(x[1]))[:max(lugar, 0)]:
+        huella = hashlib.sha256("|".join(sorted(p.clave for p in suyos)).encode()).hexdigest()[:8]
+        tareas += cola.agregar(f"ubicar:{pais}:{codigo}:{huella}", "ubicar", pais, pais, {
+            "codigo": codigo, "universidad": suyos[0].universidad, "sitio": fuentes.sitio[codigo], "version": version, "por_sitio": por_sitio,
             "programas": [{"clave": p.clave, "programa": p.programa, "nivel": p.nivel, "agente": p.agente, "campos": p.faltan, "archivo": p.archivo, "borrados": p.borrados}
                           for p in suyos]}, dominio=dominio("https://" + fuentes.sitio[codigo]), prioridad=40, plan_id=plan_id,
             max_intentos=cfg["cola"]["max_intentos"]) is not None
     if not tareas:
         return None
-    e = cfg["expectativas"]
-    abrir_plan(cola, plan_id, pais, f"Completar {tareas} huecos de {PAISES[pais][1]}", e, "codigo")
+    abrir_plan(cola, plan_id, pais, f"Completar {tareas} huecos de {PAISES[pais][1]}", cfg["expectativas"], creado_por)
     return plan_id
 
 
@@ -79,15 +177,24 @@ def abrir_plan(cola: c.Cola, plan_id: str, pais: str, objetivo: str, expectativa
     cola.evento("GES", f"plan abierto: {objetivo}", detalle=plan_id)
 
 
-def encolar_lectura(cola: c.Cola, pais: str, agente: str, datos: dict, cfg: dict, plan_id: str | None, prioridad: int = 50) -> str | None:
-    return cola.agregar(f"leer:{datos['clave']}", "leer", agente, pais, datos, nivel=datos["nivel"], dominio=dominio(datos["url"]),
-                        prioridad=prioridad, plan_id=plan_id, max_intentos=cfg["cola"]["max_intentos"])
+def encolar_lectura(cola: c.Cola, pais: str, agente: str, datos: dict, cfg: dict, plan_id: str | None, prioridad: int = 50, estado: str = c.PENDIENTE) -> str | None:
+    """The offer's read, new or once more: the offer is one task for ever, and who holds it or already approved it is not disturbed."""
+    clave, ahora = f"leer:{datos['clave']}", cola.reloj()
+    nueva = cola.agregar(clave, "leer", agente, pais, datos, nivel=datos["nivel"], dominio=dominio(datos["url"]), prioridad=prioridad, plan_id=plan_id, estado=estado,
+                         max_intentos=cfg["cola"]["max_intentos"])
+    if nueva:
+        return nueva
+    fila = cola.db.execute("update tareas set estado = ?, datos = ?, dominio = ?, plan_id = ?, intentos = 0, disponible_en = 0, resultado = null, motivo = null, actualizada = ? "
+                           "where clave = ? and (estado in ('guardada', 'sin_dato', 'rechazada', 'fallida') or estado = 'en_staging' and json_extract(resultado, '$.clases') like '%\"no_leido\"%') returning id",
+                           (estado, json.dumps(datos, ensure_ascii=False), dominio(datos["url"]), plan_id, ahora, clave)).fetchall()
+    return fila[0]["id"] if fila else None
 
 
-def releer_en(cola: c.Cola, clave: str, url: str) -> bool:
+def releer_en(cola: c.Cola, clave: str, url: str, plan_id: str | None = None) -> bool:
     """An offer whose page was not its own gets another one and goes back to the queue, once for each page."""
-    return bool(cola.db.execute("update tareas set estado = 'pendiente', intentos = 0, resultado = null, motivo = null, datos = json_set(datos, '$.url', ?) where clave = ? "
-                                "and estado = 'sin_dato' and json_extract(datos, '$.url') <> ? returning id", (url, f"leer:{clave}", url)).fetchall())
+    return bool(cola.db.execute("update tareas set estado = 'pendiente', intentos = 0, resultado = null, motivo = null, plan_id = coalesce(?, plan_id), datos = json_set(datos, '$.url', ?), "
+                                "dominio = ? where clave = ? and estado = 'sin_dato' and json_extract(datos, '$.url') <> ? returning id",
+                                (plan_id, url, dominio(url), f"leer:{clave}", url)).fetchall())
 
 
 def medir(cola: c.Cola, plan_id: str) -> dict[str, Any]:

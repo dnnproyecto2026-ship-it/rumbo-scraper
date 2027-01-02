@@ -12,7 +12,8 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 from bs4 import BeautifulSoup
 
-from rumbo_scraper.agentes.descarga import Lector, NoEsta, Pagina
+from rumbo_scraper.agentes import lectores, segunda
+from rumbo_scraper.agentes.descarga import Lector, NoEsta, NoEsLaSuya, Pagina
 from rumbo_scraper.agentes.huecos import es_suyo
 from rumbo_scraper.database.completar_titulos import es_de_la_carrera
 from rumbo_scraper.database.exportar_catalogo import _UN_CICLO
@@ -29,8 +30,25 @@ POSGRADO = {"maestria", "doctorado", "especializacion", "posgrado"}
 _MODALIDAD = {"Híbrida": "Semipresencial", "Presencial": "Presencial", "Virtual": "Virtual"}
 
 
-def valores(html: str, programa: str, nivel: str) -> dict[str, object]:
-    """What the page says of the programme, by the reader of its level; only what it says once and clearly."""
+# How the sites outside Argentina say it, turned into the words the repository's readers already know. Each came from a page of the first run.
+_OTRAS_FORMAS = (
+    # "Titulación" / "Doctor en Ciencias de la Educación" (Nihon Gakko); "Titulación: Magíster en Salud".
+    (re.compile(r"(?im)^\s*titulaci[oó]n(?:\s+(?:otorgada|obtenida|final|a\s+obtener))?\s*(?::\s*|\n\s*)"), "Título otorgado: "),
+    # "El título otorgado por la carrera es el de Ingeniero en Energía o Ingeniera en Energía." (Politécnica de la UNA)
+    (re.compile(r"(?i)\b(?:el\s+)?t[íi]tulo\s+(?:que\s+)?otorga(?:do)?\b[^.:\n]{0,70}?\s(?:es|ser[áa])\s+(?:el\s+)?(?:de\s+|:\s*)"), "\nTítulo otorgado: "),
+    # "La duración de la carrera de Doctorado en Ciencias Ambientales es de tres años." (Ciencias, Udelar)
+    (re.compile(r"(?i)\bduraci[oó]n\s+(?:total\s+)?de(?:l|\s+la|\s+el)\s+(?:carrera|programa|plan|maestr[íi]a|doctorado|especializaci[oó]n|diploma)\b[^.:\n\d]{0,110}?\s+es\s+de\s+"), "Duración: "),
+)
+
+
+def _una_forma(titulo: str) -> str:
+    """"Ingeniero en Energía o Ingeniera en Energía" is one degree in its two forms: the first."""
+    partes = re.split(r"\s+(?:o|u|/)\s+", titulo)
+    raiz = lambda x: re.sub(r"[oa]\b", "", comparison_key(x))
+    return partes[0] if len(partes) == 2 and raiz(partes[0]) == raiz(partes[1]) else titulo
+
+
+def _los_de_siempre(html: str, programa: str, nivel: str) -> dict[str, object]:
     if nivel in POSGRADO:
         d = datos_de_posgrado(html, programa)
         meses = d["duracion_meses"]
@@ -41,22 +59,37 @@ def valores(html: str, programa: str, nivel: str) -> dict[str, object]:
             "modalidad": _MODALIDAD.get(_primero(_lineas(html), _ROTULO_DE_MODALIDAD, generico.modalidad) or "")}
 
 
+def valores(html: str, programa: str, nivel: str, sitio: str = "") -> dict[str, object]:
+    """What the page says of the programme, only if it says it once and clearly: by the reader of its level, by the same one over the other ways
+    of saying it, and by the site's own reader if a round adopted one."""
+    dicho = _los_de_siempre(html, programa, nivel)
+    if any(v is None for v in dicho.values()):
+        texto = otro = "\n".join(_lineas(html))
+        for patron, asi in _OTRAS_FORMAS:
+            otro = patron.sub(asi, otro)
+        if otro != texto:
+            mas = _los_de_siempre(_pagina_de(otro), programa, nivel)
+            dicho = {c: mas.get(c) if v is None else v for c, v in dicho.items()}
+    dicho |= lectores.leer(sitio, html, programa, nivel)
+    return {**dicho, "titulo": _una_forma(dicho["titulo"]) if dicho["titulo"] else None}
+
+
 def _pagina_de(texto: str) -> str:
     return "<html><body><main>" + "".join(f"<p>{html_.escape(l)}</p>" for l in texto.split("\n")) + "</main></body></html>"
 
 
-def relee(evidencia: str, programa: str, nivel: str, campo: str) -> object:
+def relee(evidencia: str, programa: str, nivel: str, campo: str, sitio: str = "") -> object:
     """What the proof alone says: the same reader over that line and nothing else."""
-    return valores(_pagina_de(evidencia), programa, nivel).get(campo)
+    return valores(_pagina_de(evidencia), programa, nivel, sitio).get(campo)
 
 
-def evidencia(html: str, programa: str, nivel: str, campo: str, valor: object) -> str | None:
+def evidencia(html: str, programa: str, nivel: str, campo: str, valor: object, sitio: str = "") -> str | None:
     """The shortest run of the page's own lines that says the value by itself."""
     lineas = _lineas(html)
     for largo in (1, 2, 3):
         for i in range(len(lineas) - largo + 1):
             texto = "\n".join(lineas[i:i + largo])
-            if len(texto) <= 400 and relee(texto, programa, nivel, campo) == valor:
+            if len(texto) <= 400 and relee(texto, programa, nivel, campo, sitio) == valor:
                 return texto
     return None
 
@@ -78,24 +111,78 @@ def no_es_la_suya(html: str, datos: dict) -> str | None:
     return None
 
 
-def leer_oferta(datos: dict, lector: Lector) -> dict:
-    """The task's fields read from its page: ``{"observaciones": [...], "sin_dato": {field: reason}}``."""
+_MEDIO = re.compile(r"(?i)plan(?:es)?[-_ ]de[-_ ]estudio|perfil|t[íi]tul|duraci|modalidad|malla|informaci[oó]n[-_ ]general|presentaci|acerca|ficha|sobre[-_ ]la[-_ ]carrera")
+
+
+def relacionadas(pagina: Pagina, datos: dict, tope: int) -> list[str]:
+    """The career's other pages, as its own page links them: those under its address first, then those that promise what is missing and name it."""
+    propia, tema = urlsplit(pagina.url), _palabras(datos["programa"]) - _DE_OTRO_TIPO
+    dentro, cerca = [], []
+    for a in BeautifulSoup(pagina.html, "html.parser").find_all("a", href=True):
+        try:
+            url = urljoin(pagina.url, a["href"].strip()).split("#")[0]
+            ruta = urlsplit(url).path
+        except ValueError:
+            continue
+        if not _es_web(url) or re.search(r"(?i)\.(?:pdf|docx?|xlsx?|pptx?|jpe?g|png|gif|webp|zip|mp4)$", ruta) or urlsplit(url).netloc != propia.netloc or ruta.rstrip("/") == propia.path.rstrip("/"):
+            continue
+        if not _MEDIO.search(ruta.rsplit("/", 2)[-1] + ruta.rstrip("/").rsplit("/", 1)[-1] + " " + a.get_text(" ")):
+            continue
+        if len(propia.path) > 3 and ruta.startswith(propia.path.rstrip("/") + "/"):
+            dentro.append(url)
+        elif tema and tema <= _palabras(ruta):
+            cerca.append(url)
+    return list(dict.fromkeys(dentro + cerca))[:tope]
+
+
+def leer_oferta(datos: dict, lector: Lector, otras: int = 2) -> dict:
+    """The task's fields read from its page, and what it does not say from the career's other pages:
+    ``{"observaciones": [...], "sin_dato": {field: reason}, "clases": {field: why, by segunda}, "pistas": {field: the page's words}, "paginas": {url: html}}``."""
     pagina: Pagina = lector.leer(datos["url"])
     if not es_suyo(pagina.url, datos["sitio"]):
-        raise NoEsta(f"la página lleva a otro sitio: {urlsplit(pagina.url).netloc}")
+        raise NoEsLaSuya(f"la página lleva a otro sitio: {urlsplit(pagina.url).netloc}")
     if motivo := no_es_la_suya(pagina.html, datos):
-        raise NoEsta(motivo)
-    leidos = valores(pagina.html, datos["programa"], datos["nivel"])
-    observaciones, sin_dato = [], {}
-    for campo in datos["campos"]:
-        valor = leidos.get(campo)
-        prueba = evidencia(pagina.html, datos["programa"], datos["nivel"], campo, valor) if valor is not None else None
-        if prueba is None:
-            sin_dato[campo] = "la página no lo dice de forma que se pueda leer" if valor is None else "leído, pero ninguna línea sola lo prueba"
+        raise NoEsLaSuya(motivo)
+    r = {"observaciones": [], "sin_dato": {}, "clases": {}, "pistas": {}, "paginas": {}}
+    _leer_pagina(pagina, datos["url"], datos["campos"], datos, r)
+    faltan = lambda: [c for c, clase in r["clases"].items() if clase == segunda.NO_DICE]
+    for url in relacionadas(pagina, datos, otras) if faltan() else []:
+        if not faltan():
+            break
+        try:
+            otra = lector.leer(url)
+        except Exception:   # (a second page that does not answer takes nothing from what the first one said)
             continue
-        observaciones.append({"campo": campo, "valor": valor, "url_oficial": pagina.url, "evidencia": prueba, "huella": pagina.huella,
-                              "verificado_en": pagina.leida_en, "estado": "sin_auditar"})
-    return {"observaciones": observaciones, "sin_dato": sin_dato}
+        if es_suyo(otra.url, datos["sitio"]) and not no_es_la_suya(otra.html, datos):
+            _leer_pagina(otra, url, faltan(), datos, r)
+    return r
+
+
+_MOTIVO = {segunda.NO_DICE: "la página no lo dice", segunda.NO_LEIDO: "la página lo dice y el lector no lo entendió",
+           segunda.NO_PUBLICABLE: "la página lo da con un rango, un máximo o algo aparte: no se publica", segunda.VARIOS: "la página da más de un valor"}
+
+
+def _leer_pagina(pagina: Pagina, pedida: str, campos: list[str], datos: dict, r: dict) -> None:
+    programa, nivel, sitio = datos["programa"], datos["nivel"], datos["sitio"]
+    leidos = valores(pagina.html, programa, nivel, sitio)
+    r["paginas"][pagina.url] = pagina.html
+    for campo in campos:
+        valor = leidos.get(campo)
+        prueba = evidencia(pagina.html, programa, nivel, campo, valor, sitio) if valor is not None else None
+        if prueba is None or (campo == "duracion_anios" and segunda.NO_ES_UNA_DURACION.search(prueba)):
+            clase, pista = segunda.que_pasa(pagina.html, campo, programa, nivel)
+            if prueba is not None:
+                clase, pista = segunda.NO_PUBLICABLE, prueba
+            elif valor is not None:
+                clase, pista = segunda.NO_LEIDO, pista or f"leído {valor}, sin una línea que lo pruebe sola"
+            if clase != segunda.NO_DICE or campo not in r["clases"]:
+                r["sin_dato"][campo], r["clases"][campo] = _MOTIVO[clase], clase
+                r["pistas"][campo] = pista[:200]
+            continue
+        for x in ("sin_dato", "clases", "pistas"):
+            r[x].pop(campo, None)
+        r["observaciones"].append({"campo": campo, "valor": valor, "url_oficial": pagina.url, "pedida": pedida, "evidencia": prueba, "huella": pagina.huella,
+                                   "verificado_en": pagina.leida_en, "estado": "sin_auditar"})
 
 
 # ------------------------------------------------------------------------------------------------ finding each page

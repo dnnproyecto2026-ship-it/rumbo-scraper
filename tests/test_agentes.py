@@ -72,6 +72,7 @@ def config(**cambios):
     cfg = configuracion(local=Path("/no/hay"))
     cfg["cortesia"]["pausa_por_dominio_seg"] = 0
     cfg["cola"]["espera_base_seg"] = 0.01
+    cfg["rondas"]["activas"] = False   # (the tests of the rounds turn them on)
     for k, v in cambios.items():
         cfg[k] = {**cfg[k], **v}
     return cfg
@@ -367,30 +368,6 @@ class LiderTest(Base):
         self.assertEqual(len(correr.ordenes), 1)
         self.assertEqual(len(d.cola.listar("tipo = 'decidir' and estado = 'espera_ia'")), 1)
 
-    def test_un_lector_nuevo_queda_en_su_rama_solo_si_trae_prueba_y_pasa(self):
-        for cuerpo, llega in (("self.assertTrue(True)", True), ("self.assertTrue(False)", False)):
-            with self.subTest(llega=llega), tempfile.TemporaryDirectory() as tmp:
-                raiz = repo(Path(tmp) / "repo", [], [])
-                git = lambda *a: subprocess.run(["git", "-c", "user.name=x", "-c", "user.email=x@x", *a], cwd=raiz, check=True, capture_output=True, text=True).stdout
-                git("init", "-q")
-                git("add", "-A")
-                git("commit", "-qm", "x")
-
-                def correr(orden, **k):
-                    (Path(k["cwd"]) / "tests").mkdir()
-                    (Path(k["cwd"]) / "tests" / "test_lector_a.py").write_text(
-                        f"import unittest\nclass T(unittest.TestCase):\n    def test_a(self):\n        {cuerpo}\n")
-                    return _claude({"archivos": [], "que_lee": "la duración"})(orden, **k)
-
-                d = Despachador(Path(tmp) / "agentes", config(ia={"activa": True}), raiz, lambda: Lector(5, 0, sitio({})), correr)
-                d.cola.agregar("lector:a", "lector", "BO-GRA", "BO", {"sitio": "a.edu.bo", "urls": [], "pedido": "x"}, estado=c.ESPERA_IA, max_intentos=1)
-                d.correr(hasta_vaciar=True)
-                self.assertEqual(d.cola.listar("tipo = 'lector'")[0]["estado"], c.HECHA if llega else c.FALLIDA)
-                self.assertEqual("test_lector_a" in git("log", "--name-only", "lector/a-edu-bo"), llega)
-                self.assertNotIn("test_lector_a", git("log", "--name-only", "HEAD"))
-                d.cola.cerrar()
-                d.staging.cerrar()
-
     def test_una_respuesta_rara_no_hace_nada(self):
         for mala in ({}, {"acciones": []}, {"acciones": [{"decision": "publicar_todo", "porque": "x"}]}, {"acciones": [{"decision": "mejorar_lector", "porque": "x"}]}):
             with self.assertRaises(ValueError):
@@ -412,13 +389,15 @@ class PerfilesTest(unittest.TestCase):
         no = guardia.por_que_no
         cmd = lambda x: {"command": x}
         self.assertIsNone(no("gestor", "Bash", cmd("python -m rumbo_scraper.agentes estado")))
-        self.assertIsNone(no("especialista", "Write", {"file_path": "rumbo_scraper/parsers/nuevo.py"}))
+        self.assertIsNone(no("mejora", "Write", {"file_path": "rumbo_scraper/parsers/de_sitio/a_edu_bo.py"}))
+        self.assertIsNone(no("mejora", "Write", {"file_path": "tests/test_de_sitio_a_edu_bo.py"}))
         for clase, herramienta, entrada in (
                 ("publicador", "Bash", cmd("python -m rumbo_scraper.agentes aplicar BO-1")), ("gestor", "Bash", cmd("python -m rumbo_scraper.agentes ia prender")),
                 ("gestor", "Bash", cmd("python -m rumbo_scraper.agentes aprobar BO-1")), ("especialista", "Bash", cmd("python -m rumbo_scraper.agentes estado; git push")),
                 ("especialista", "Bash", cmd("git push origin main")), ("auditor", "Bash", cmd("psql $DATABASE_URL")), ("especialista", "Write", {"file_path": "data/paises/x.csv"}),
                 ("especialista", "Write", {"file_path": "rumbo_scraper/parsers/../database/x.py"}), ("auditor", "Edit", {"file_path": "rumbo_scraper/agentes/auditoria.py"}),
-                ("mejora", "Read", {"file_path": ".env"}), ("otro", "Read", {"file_path": "README.md"})):
+                ("mejora", "Read", {"file_path": ".env"}), ("mejora", "Read", {"file_path": "/etc/passwd"}), ("mejora", "Write", {"file_path": "rumbo_scraper/parsers/titulo.py"}),
+                ("mejora", "Edit", {"file_path": "agentes/config.json"}), ("gestor", "Edit", {"file_path": "agentes/config.json"}), ("otro", "Read", {"file_path": "README.md"})):
             self.assertIsNotNone(no(clase, herramienta, entrada), (clase, entrada))
         r = subprocess.run([sys.executable, str(RAIZ / "rumbo_scraper" / "agentes" / "guardia.py"), "auditor"], input="esto no es json", text=True, capture_output=True)
         self.assertEqual(r.returncode, 2)

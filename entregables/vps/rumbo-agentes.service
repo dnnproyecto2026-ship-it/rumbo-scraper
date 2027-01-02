@@ -6,10 +6,15 @@ After=network-online.target
 WorkingDirectory=__REPO__
 Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
 Environment=PYTHONPATH=.
+# A dónde mandar el estado para verlo en el panel del equipo. Si el archivo no está, no se manda nada.
+EnvironmentFile=-__REPO__/maquina_fija/agentes/tablero.env
 ExecStart=__REPO__/.venv/bin/python -m rumbo_scraper.agentes despachar
 # Con SIGTERM termina lo que tiene y sale. Si se corta la máquina, al volver retoma lo que quedó a medias.
 TimeoutStopSec=180
+# Vuelve solo si se cae o si se cuelga (una hora sin dar señales), y al reiniciar el servidor si el usuario tiene enable-linger.
 Restart=on-failure
+NotifyAccess=main
+WatchdogSec=3600
 RestartSec=30
 Nice=10
 

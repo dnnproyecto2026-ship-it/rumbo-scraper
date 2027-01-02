@@ -1,0 +1,16 @@
+{
+ "clave": "PY:una:grado:ingenieria-en-energia",
+ "sitio": "una.py",
+ "url": "https://www.pol.una.py/carreras/ien",
+ "programa": "Ingeniería en Energía",
+ "nivel": "grado",
+ "esperado": {
+  "duracion_anios": 5.0,
+  "titulo": "Ingeniero en Energía"
+ },
+ "callados": [
+  "modalidad"
+ ],
+ "pendiente": [],
+ "html": "<html><head><title>Ingeniería en Energía</title></head><body><main><h1>Ingeniería en Energía</h1><p>5 Años</p><p>duración</p><p>TITULACION</p><p>El título otorgado por la carrera es el de Ingeniero en Energía o Ingeniera en Energía.</p></main></body></html>"
+}

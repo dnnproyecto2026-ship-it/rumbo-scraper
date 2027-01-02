@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import re
 
+from rumbo_scraper.agentes import segunda
 from rumbo_scraper.agentes.descarga import Lector
 from rumbo_scraper.agentes.huecos import CAMPOS, es_suyo
 from rumbo_scraper.agentes.lectura import dice_literal, no_es_la_suya, relee, valores
@@ -15,8 +16,6 @@ from rumbo_scraper.normalizers.text import comparison_key
 # The country an address says, and the years each level can last there.
 _TLD = {"AR": "ar", "CL": "cl", "UY": "uy", "PY": "py", "PE": "pe", "BO": "bo"}
 RANGO = {"grado": (3, 7), "pregrado": (1, 4), "tecnicatura": (1, 4), "maestria": (1, 3), "doctorado": (2, 6), "especializacion": (0.5, 5)}
-# The team's own rules (TRASPASO.md): no range, no maximum, nothing that adds something apart ("+ tesis"), no abbreviated degree.
-_NO_ES_UNA_DURACION = re.compile(r"(?i)\+|m[áa]xim[oa]|\bhasta\b|\bentre\s+\d|\d\s*(?:a|o|-|–|u)\s*\d+\s*(?:años|meses|semestres|cuatrimestres)")
 _TITULO_ABREVIADO = re.compile(r"(?i)^(?:lic|ing|prof|mag|mg|dr|dra|esp|tec|téc|bach)\.|(?:\.\.\.|…)$|\b(?:en|de|y|la|el)$")
 
 
@@ -25,11 +24,13 @@ def auditar(tarea: dict, lector: Lector, aprobados: dict[tuple[str, str], object
     datos = tarea["datos"]
     if quien == tarea["agente"]:
         raise ValueError("nadie audita lo que leyó")
-    pagina = lector.leer(datos["url"])
-    leidos = valores(pagina.html, datos["programa"], datos["nivel"])
-    ajena = no_es_la_suya(pagina.html, datos)
+    vistas: dict[str, tuple] = {}
     si, no = [], []
     for o in tarea["resultado"]["observaciones"]:
+        if (pedida := o.get("pedida") or datos["url"]) not in vistas:
+            pagina = lector.leer(pedida)
+            vistas[pedida] = pagina, valores(pagina.html, datos["programa"], datos["nivel"], datos["sitio"]), no_es_la_suya(pagina.html, datos)
+        pagina, leidos, ajena = vistas[pedida]
         campo, valor, fallas = o["campo"], o["valor"], []
         tld = o["url_oficial"].split("/")[2].split(":")[0].rsplit(".", 1)[-1]
         if campo not in CAMPOS or campo not in datos["campos"]:
@@ -42,14 +43,16 @@ def auditar(tarea: dict, lector: Lector, aprobados: dict[tuple[str, str], object
             fallas.append(ajena)
         if not (o.get("evidencia") or "").strip() or not dice_literal(pagina.html, o["evidencia"]):
             fallas.append("la evidencia no está en la página")
-        elif relee(o["evidencia"], datos["programa"], datos["nivel"], campo) != valor:
+        elif relee(o["evidencia"], datos["programa"], datos["nivel"], campo, datos["sitio"]) != valor:
             fallas.append("la evidencia no dice ese valor")
         if leidos.get(campo) != valor:
             fallas.append("releída hoy, la página dice otra cosa")
+        elif campo in CAMPOS and valor is not None and not segunda.confirma(pagina.html, campo, valor):
+            fallas.append("una segunda lectura, hecha de otra manera, no lo confirma")
         bajo, alto = RANGO.get(datos["nivel"], (0.5, 7))
         if campo == "duracion_anios" and not (isinstance(valor, (int, float)) and bajo <= valor <= alto):
             fallas.append(f"duración fuera de lo posible para {datos['nivel']}")
-        if campo == "duracion_anios" and (_NO_ES_UNA_DURACION.search(o.get("evidencia") or "") or (isinstance(valor, (int, float)) and valor * 2 % 1)):
+        if campo == "duracion_anios" and (segunda.NO_ES_UNA_DURACION.search(o.get("evidencia") or "") or (isinstance(valor, (int, float)) and valor * 2 % 1)):
             fallas.append("la página da un rango, un máximo o una duración que no es de años o medios años")
         if campo == "titulo" and _TITULO_ABREVIADO.search(str(valor)):
             fallas.append("título abreviado o cortado")

@@ -1,0 +1,15 @@
+{
+ "clave": "PY:sancarlos:grado:zootecnia",
+ "sitio": "sancarlos.edu.py",
+ "url": "https://www.sancarlos.edu.py/carrera/zootecnia",
+ "programa": "Zootecnia",
+ "nivel": "grado",
+ "esperado": {
+  "titulo": "Ingeniero/a Zootecnista"
+ },
+ "callados": [
+  "modalidad"
+ ],
+ "pendiente": [],
+ "html": "<html><head><title>Zootecnia</title></head><body><main><h1>Zootecnia</h1><p>Título que otorga:</p><p>Ingeniero/a Zootecnista</p><p>Duración:</p><p>4 años más Defensa de Trabajo Final de Grado.</p></main></body></html>"
+}

@@ -29,12 +29,13 @@ PARA_AUDITAR, EN_AUDITORIA = "para_auditar", "en_auditoria"
 APROBADA, RECHAZADA, EN_STAGING, PUBLICADA = "aprobada", "rechazada", "en_staging", "publicada"
 SIN_DATO, BLOQUEADA, FALLIDA, HECHA = "sin_dato", "bloqueada", "fallida", "hecha"
 ESPERA_IA, EN_IA = "espera_ia", "en_ia"
+GUARDADA = "guardada"   # known, and nobody takes it until a plan asks for it again
 TOMAR = {PENDIENTE: EN_CURSO, PARA_AUDITAR: EN_AUDITORIA, ESPERA_IA: EN_IA}
 DEVOLVER = {b: a for a, b in TOMAR.items()}
 CON_LEASE = tuple(DEVOLVER)
 ABIERTOS = (PENDIENTE, EN_CURSO, PARA_AUDITAR, EN_AUDITORIA)
 ESTADOS = (PENDIENTE, EN_CURSO, PARA_AUDITAR, EN_AUDITORIA, APROBADA, EN_STAGING, PUBLICADA, RECHAZADA, SIN_DATO, BLOQUEADA,
-           FALLIDA, HECHA, ESPERA_IA, EN_IA)
+           FALLIDA, HECHA, ESPERA_IA, EN_IA, GUARDADA)
 
 ESQUEMA = """
 create table if not exists tareas (
@@ -57,6 +58,14 @@ create table if not exists eventos (
   id integer primary key, momento real not null, agente text not null, que text not null, tarea_id text, detalle text);
 create table if not exists vistas (url text primary key, huella text not null, vista real not null);
 create table if not exists ajustes (clave text primary key, valor text not null);
+create table if not exists rondas (
+  id integer primary key, pais text not null, numero integer not null, tipo text not null, plan_id text not null, estado text not null, version text not null,
+  medido text, causas text, nota text, creada real not null, cerrada real);
+create table if not exists intentos (
+  id integer primary key, ronda_id integer not null, pais text not null, decision text not null, sitio text not null default '', porque text not null,
+  antes text, despues text, resultado text, momento real not null);
+create table if not exists lectores (
+  sitio text primary key, pais text not null, estado text not null, ronda_id integer, que_lee text, nota text, momento real not null);
 """
 
 

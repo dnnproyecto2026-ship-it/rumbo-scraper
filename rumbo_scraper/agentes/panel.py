@@ -11,6 +11,7 @@ from typing import Any
 from rumbo_scraper.agentes import cola as c
 from rumbo_scraper.agentes.huecos import cobertura
 from rumbo_scraper.agentes.organigrama import AGENTES, PAISES, POR_CODIGO
+from rumbo_scraper.agentes import rondas, tablero
 from rumbo_scraper.agentes.staging import Staging
 
 _COBERTURA: dict[str, tuple[float, list]] = {}
@@ -93,7 +94,7 @@ def escribir(cola: c.Cola, staging: Staging, cfg: dict[str, Any], con_cobertura:
     planes_ = []
     for p in d["planes"]:
         ev = json.loads(p["evaluacion"]) if p["evaluacion"] else {}
-        planes_.append([_e(p["id"]), _e(p["objetivo"]), _e({"abierto": "En curso", "cumplido": "Cumplido", "no_cumplido": "No llegó a lo esperado"}[p["estado"]]),
+        planes_.append([_e(p["id"]), _e(p["objetivo"]), _e({"abierto": "En curso", "cumplido": "Cumplido", "no_cumplido": "No llegó a lo esperado", "reemplazado": "Reemplazado por las rondas"}[p["estado"]]),
                         _e("; ".join(ev.get("fallas") or [])), str(ev.get("datos_aprobados", "")), str(d["gasto_por_plan"].get(p["id"], 0))])
     cob = [[_e(POR_CODIGO[f["agente"]].titulo), str(f["programas"]), *(_pct(f[x], f["programas"]) for x in ("duracion_anios", "titulo", "modalidad"))] for f in d["cobertura"]]
     sin = [PAISES[p][1] for p in cfg["paises"] if not any(f["agente"].startswith(p) for f in d["cobertura"])]
@@ -106,6 +107,9 @@ def escribir(cola: c.Cola, staging: Staging, cfg: dict[str, Any], con_cobertura:
 <h2>Por qué no salió</h2>{_tabla(['Motivo', 'Estado', 'Tareas'], [[_e(m['motivo']), _e(m['estado'].replace('_', ' ')), str(m['n'])] for m in sorted(d['motivos'], key=lambda m: -m['n'])[:15]], {2})}
 <h2>Lotes</h2>{_tabla(['Lote', 'Estado', 'Datos', 'Avisos'], [[_e(x['id']), _e(x['estado']), str(x['datos']), _e('; '.join((json.loads(x['informe']) if x['informe'] else {}).get('avisos', [])))] for x in d['lotes']], {2})}
 <h2>Bitácora</h2>{_tabla(['Cuándo', 'Agente', 'Qué', 'Detalle'], [[_hora(x['momento']), _e(x['agente']), _e(x['que'].replace('_', ' ')), _e(x['detalle'])] for x in d['eventos']])}"""
+    tablero.escribir(cola, staging, cfg, {p: x[1] for p, x in _COBERTURA.items()})
+    if cfg["rondas"]["activas"]:
+        cuerpo = cuerpo.replace("<h2>Planes</h2>", f'<h2>La ronda de ahora</h2><div class="caja"><pre style="margin:0;white-space:pre-wrap">{_e(rondas.informe(cola, cfg, staging.carpeta))}</pre></div><h2>Planes</h2>', 1)
     salida = staging.carpeta / "panel.html"
     temporal = salida.with_suffix(".tmp")
     temporal.write_text(f'<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta http-equiv="refresh" content="30">'

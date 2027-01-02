@@ -12,12 +12,21 @@ from rumbo_scraper.agentes import cola as c
 from rumbo_scraper.agentes.organigrama import AGENTES
 
 
+def avisar_a_systemd() -> None:
+    """Tell the service manager the loop turns (``WatchdogSec``): one that hangs is started again, not only one that dies."""
+    import socket
+
+    if destino := os.environ.get("NOTIFY_SOCKET"):
+        with socket.socket(socket.AF_UNIX, socket.SOCK_DGRAM) as s:
+            s.sendto(b"WATCHDOG=1", "\0" + destino[1:] if destino.startswith("@") else destino)
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="python -m rumbo_scraper.agentes", description=__doc__)
     p.add_argument("--carpeta", type=Path, default=c.CARPETA, help="donde viven la cola y staging")
     sub = p.add_subparsers(dest="orden", required=True)
     sub.add_parser("organigrama", help="los 34 agentes")
-    sub.add_parser("estado", help="la cola de un vistazo")
+    sub.add_parser("estado", help="el país en turno, sus medidas, por qué no salió lo que no salió, y los demás países")
     sub.add_parser("cobertura", help="qué falta por país y especialista")
     sub.add_parser("panel", help="escribe el panel en HTML")
     d = sub.add_parser("despachar", help="el proceso permanente")
@@ -37,6 +46,10 @@ def main(argv: list[str] | None = None) -> int:
     l.add_argument("pais")
     i = sub.add_parser("ia", help="prende o apaga los modelos en esta máquina")
     i.add_argument("valor", choices=("prender", "apagar"))
+    i.add_argument("--adoptar", action="store_true", help="con prender: los lectores que pasan el ensayo se prueban solos, y se deshacen solos si no mejoran")
+    for nombre, ayuda in (("seguir", "otra ronda para un país que espera a una persona"), ("saltear", "pasar al país siguiente sin aprobar este")):
+        x = sub.add_parser(nombre, help=ayuda)
+        x.add_argument("pais", type=str.upper)
     pa = sub.add_parser("paises", help="en qué países trabaja esta máquina")
     pa.add_argument("lista", nargs="+", type=str.upper, choices=("AR", "CL", "UY", "PY", "PE", "BO"))
     for nombre, ayuda in (("aprobar", "el sí de una persona para llevar un lote a producción"), ("ensayar", "importa el lote y vuelve atrás, y dice qué cambiaría"), ("aplicar", "escribe un lote ya ensayado"), ("deshacer", "vuelve atrás un lote")):
@@ -60,7 +73,7 @@ def main(argv: list[str] | None = None) -> int:
         local = a.carpeta / "config.local.json"
         a.carpeta.mkdir(parents=True, exist_ok=True)
         actual = json.loads(local.read_text(encoding="utf-8")) if local.exists() else {}
-        nuevo = {"ia": {**actual.get("ia", {}), "activa": a.valor == "prender"}} if a.orden == "ia" else {"paises": a.lista} if a.orden == "paises" else \
+        nuevo = {"ia": {**actual.get("ia", {}), "activa": a.valor == "prender", "adoptar_lectores": a.valor == "prender" and a.adoptar}} if a.orden == "ia" else {"paises": a.lista} if a.orden == "paises" else \
             {"argentina": {**actual.get("argentina", {}), "operador": str(operador)}}
         local.write_text(json.dumps({**actual, **nuevo}, indent=2), encoding="utf-8")
         print((f"IA {'prendida' if a.valor == 'prender' else 'apagada'}" if a.orden == "ia" else f"Países: {', '.join(a.lista)}" if a.orden == "paises"
@@ -80,16 +93,19 @@ def main(argv: list[str] | None = None) -> int:
                 print(f"  {f['agente']}  {f['programas']:6} programas   duración {f['duracion_anios']:6}   título {f['titulo']:6}   modalidad {f['modalidad']:6}")
         return 0
     if a.orden == "despachar":
+        from rumbo_scraper.agentes import tablero
         from rumbo_scraper.agentes.panel import escribir
 
         d = Despachador(a.carpeta, cfg)
         d.escuchar_senales()
-        ultimo = [0.0]
+        ultimo, envio = [0.0], tablero.Envio(d.cola)
 
         def girar(x: Despachador) -> None:
+            avisar_a_systemd()
             if x.cola.reloj() - ultimo[0] > 15:
                 ultimo[0] = x.cola.reloj()
                 escribir(x.cola, x.staging, x.cfg)
+                envio.mandar(x.carpeta / "estado.json")
 
         d.correr(hasta_vaciar=a.una_vez, al_girar=girar)
         escribir(d.cola, d.staging, cfg)
@@ -97,7 +113,14 @@ def main(argv: list[str] | None = None) -> int:
 
     cola = c.Cola(a.carpeta / "cola.sqlite")
     if a.orden == "estado":
+        from rumbo_scraper.agentes import rondas
+
+        if cfg["rondas"]["activas"]:
+            print(rondas.informe(cola, cfg, a.carpeta))
         cuentas = {f["estado"]: f["n"] for f in cola.contar("estado")}
+        latido = cola.ajuste("latido")
+        print("COLA" + (f", última señal hace {max(0, int(cola.reloj() - latido))} segundos" if latido else ", sin señal todavía") + f". IA {'prendida' if cfg['ia']['activa'] else 'apagada'}"
+              f", lectores {'a prueba solos' if cfg['ia']['adoptar_lectores'] else 'los revisa una persona'}, producción {'prendida' if cfg['produccion']['habilitada'] else 'apagada'}")
         print(" · ".join(f"{e} {cuentas[e]}" for e in c.ESTADOS if e in cuentas) or "la cola está vacía")
         print(f"tokens usados: {cola.gastado()['tokens']} en {cola.gastado()['llamadas']} llamadas" + ("   EN PAUSA" if (a.carpeta / "PAUSA").exists() else ""))
     elif a.orden == "ver":
@@ -113,6 +136,15 @@ def main(argv: list[str] | None = None) -> int:
         from rumbo_scraper.agentes.planes import evaluar
 
         print(json.dumps(evaluar(cola, cfg), ensure_ascii=False, indent=2))
+    elif a.orden in ("seguir", "saltear"):
+        from rumbo_scraper.agentes import rondas
+
+        r = rondas.ultima(cola, a.pais)
+        if r is None or r["estado"] == "leyendo":
+            print("ese país no tiene una ronda cerrada")
+            return 1
+        cola.db.execute("update rondas set estado = ?, nota = ? where id = ?", ("salteada" if a.orden == "saltear" else "sin_muestra", "lo pidió una persona", r["id"]))
+        print(f"{a.pais}: {'se pasa al siguiente' if a.orden == 'saltear' else 'se abre otra ronda'}")
     elif a.orden == "pausar":
         (a.carpeta / "PAUSA").touch()
     elif a.orden == "reanudar":

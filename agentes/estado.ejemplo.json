@@ -1,0 +1,783 @@
+{
+ "version": 1,
+ "generado": "2027-01-02T12:00:00Z",
+ "senal": {
+  "ultima_senal": "2027-01-02T11:59:58Z",
+  "sin_senal_despues_de_seg": 600,
+  "en_pausa": false,
+  "trabajando": 4,
+  "tareas_ultima_hora": 212
+ },
+ "interruptores": {
+  "ia": true,
+  "adopta_lectores": true,
+  "publica": false
+ },
+ "tokens": {
+  "hoy": 64200,
+  "tope_por_dia": 300000,
+  "total": 118900,
+  "llamadas_hoy": {
+   "capaz": 1,
+   "barato": 1
+  },
+  "tope_de_llamadas": {
+   "capaz": 4,
+   "barato": 40
+  }
+ },
+ "lider": {
+  "esperando": null,
+  "decisiones": [
+   {
+    "momento": "2027-01-02T11:41:20Z",
+    "pais": "AR",
+    "ronda": 2,
+    "decision": "mejorar_lector",
+    "decision_texto": "Escribir un lector para el sitio",
+    "sitio": "una-ejemplo.edu.ar",
+    "porque": "Cinco páginas dicen la duración en años y nuestro lector no la entiende.",
+    "resultado": "en prueba"
+   },
+   {
+    "momento": "2027-01-02T11:02:07Z",
+    "pais": "AR",
+    "ronda": 1,
+    "decision": "descartar_fuente",
+    "decision_texto": "Descartar el sitio",
+    "sitio": "listados-ejemplo.edu.ar",
+    "porque": "Todas sus páginas son listados y ninguna es la de una carrera.",
+    "resultado": "mejoró"
+   }
+  ]
+ },
+ "turno": {
+  "pais": "AR",
+  "nombre": "Argentina",
+  "ronda": 3,
+  "tipo": "misma",
+  "estado": "leyendo",
+  "estado_texto": "leyendo",
+  "nota": null,
+  "empezo": "2027-01-02T11:55:30Z",
+  "tareas": {
+   "hechas": 17,
+   "total": 40
+  },
+  "medido": {
+   "correccion": 100.0,
+   "rendimiento": 76.5,
+   "paginas_utiles": 90.0,
+   "paginas": 17,
+   "muestra": 17,
+   "ok": 13,
+   "mal": 0,
+   "no_leido": 4,
+   "no_dice": 3,
+   "no_publicable": 1,
+   "varios": 0,
+   "ajenas": 1,
+   "sitios": 0,
+   "revisadas": 0,
+   "cambiadas": 0
+  }
+ },
+ "umbrales": {
+  "correccion": 95,
+  "rendimiento": 80,
+  "paginas_utiles": 70,
+  "muestra_min": 15
+ },
+ "rondas": [
+  {
+   "pais": "AR",
+   "numero": 1,
+   "tipo": "nueva",
+   "estado": "no_llega",
+   "estado_texto": "no llega",
+   "nota": "rendimiento 48.3% (hace falta 80%); paginas_utiles 55.0% (hace falta 70%)",
+   "cerrada": "2027-01-02T10:58:44Z",
+   "medido": {
+    "correccion": 93.3,
+    "rendimiento": 48.3,
+    "paginas_utiles": 55.0,
+    "paginas": 40,
+    "muestra": 29,
+    "ok": 14,
+    "mal": 1,
+    "no_leido": 14,
+    "no_dice": 9,
+    "no_publicable": 2,
+    "varios": 1,
+    "ajenas": 15,
+    "sitios": 3,
+    "revisadas": 0,
+    "cambiadas": 0
+   }
+  },
+  {
+   "pais": "AR",
+   "numero": 2,
+   "tipo": "nueva",
+   "estado": "no_llega",
+   "estado_texto": "no llega",
+   "nota": "rendimiento 61.3% (hace falta 80%)",
+   "cerrada": "2027-01-02T11:39:02Z",
+   "medido": {
+    "correccion": 95.0,
+    "rendimiento": 61.3,
+    "paginas_utiles": 78.9,
+    "paginas": 40,
+    "muestra": 31,
+    "ok": 19,
+    "mal": 1,
+    "no_leido": 11,
+    "no_dice": 10,
+    "no_publicable": 2,
+    "varios": 0,
+    "ajenas": 8,
+    "sitios": 2,
+    "revisadas": 0,
+    "cambiadas": 0
+   }
+  }
+ ],
+ "causas": [
+  {
+   "clase": "no_leido",
+   "causa": "La página lo dice y el lector no lo entendió",
+   "detalle": "duracion_anios",
+   "casos": 4,
+   "sitios": [
+    {
+     "sitio": "una-ejemplo.edu.ar",
+     "casos": 3
+    },
+    {
+     "sitio": "sur-ejemplo.edu.ar",
+     "casos": 1
+    }
+   ],
+   "ejemplos": [
+    {
+     "programa": "Licenciatura en Geología",
+     "url": "https://una-ejemplo.edu.ar/carreras/geologia"
+    }
+   ]
+  },
+  {
+   "clase": "no_dice",
+   "causa": "La página no lo dice",
+   "detalle": "duracion_anios",
+   "casos": 3,
+   "sitios": [
+    {
+     "sitio": "instituto-uno.ejemplo.edu.ar",
+     "casos": 3
+    }
+   ],
+   "ejemplos": [
+    {
+     "programa": "Tecnicatura Superior en Enfermería",
+     "url": "https://instituto-uno.ejemplo.edu.ar/enfermeria"
+    }
+   ]
+  }
+ ],
+ "paises": [
+  {
+   "codigo": "AR",
+   "nombre": "Argentina",
+   "en_turno": true,
+   "estado": "leyendo",
+   "estado_texto": "leyendo",
+   "rondas": 3,
+   "aprobadas": 31,
+   "rechazadas": 3,
+   "sin_dato": 47,
+   "bloqueadas": 29,
+   "fallidas": 14,
+   "cobertura": {
+    "programas": 8228,
+    "duracion_anios": 4224,
+    "titulo": 7198,
+    "modalidad": 8228
+   }
+  },
+  {
+   "codigo": "CL",
+   "nombre": "Chile",
+   "en_turno": false,
+   "estado": "espera_turno",
+   "estado_texto": "espera su turno",
+   "rondas": 0,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0,
+   "bloqueadas": 0,
+   "fallidas": 0,
+   "cobertura": {
+    "programas": 8248,
+    "duracion_anios": 8248,
+    "titulo": 8248,
+    "modalidad": 8248
+   }
+  },
+  {
+   "codigo": "UY",
+   "nombre": "Uruguay",
+   "en_turno": false,
+   "estado": "espera_turno",
+   "estado_texto": "espera su turno",
+   "rondas": 0,
+   "aprobadas": 59,
+   "rechazadas": 0,
+   "sin_dato": 182,
+   "bloqueadas": 4,
+   "fallidas": 0,
+   "cobertura": {
+    "programas": 753,
+    "duracion_anios": 490,
+    "titulo": 594,
+    "modalidad": 46
+   }
+  },
+  {
+   "codigo": "PY",
+   "nombre": "Paraguay",
+   "en_turno": false,
+   "estado": "espera_turno",
+   "estado_texto": "espera su turno",
+   "rondas": 0,
+   "aprobadas": 23,
+   "rechazadas": 15,
+   "sin_dato": 88,
+   "bloqueadas": 0,
+   "fallidas": 28,
+   "cobertura": {
+    "programas": 3259,
+    "duracion_anios": 416,
+    "titulo": 488,
+    "modalidad": 3228
+   }
+  },
+  {
+   "codigo": "PE",
+   "nombre": "Perú",
+   "en_turno": false,
+   "estado": "espera_turno",
+   "estado_texto": "espera su turno",
+   "rondas": 0,
+   "aprobadas": 1,
+   "rechazadas": 0,
+   "sin_dato": 9,
+   "bloqueadas": 0,
+   "fallidas": 0,
+   "cobertura": {
+    "programas": 7518,
+    "duracion_anios": 6449,
+    "titulo": 7518,
+    "modalidad": 6967
+   }
+  },
+  {
+   "codigo": "BO",
+   "nombre": "Bolivia",
+   "en_turno": false,
+   "estado": "espera_turno",
+   "estado_texto": "espera su turno",
+   "rondas": 0,
+   "aprobadas": 9,
+   "rechazadas": 3,
+   "sin_dato": 76,
+   "bloqueadas": 0,
+   "fallidas": 2,
+   "cobertura": {
+    "programas": 1882,
+    "duracion_anios": 1839,
+    "titulo": 1882,
+    "modalidad": 314
+   }
+  }
+ ],
+ "agentes": [
+  {
+   "codigo": "GES",
+   "nombre": "Yaguareté",
+   "emoji": "🐆",
+   "rol": "Gestor maestro",
+   "clase": "gestor",
+   "pais": null,
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "AR",
+   "nombre": "Hornero",
+   "emoji": "🐦",
+   "rol": "Coordinación Argentina",
+   "clase": "coordinador",
+   "pais": "AR",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "CL",
+   "nombre": "Huemul",
+   "emoji": "🦌",
+   "rol": "Coordinación Chile",
+   "clase": "coordinador",
+   "pais": "CL",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "UY",
+   "nombre": "Tero",
+   "emoji": "🐤",
+   "rol": "Coordinación Uruguay",
+   "clase": "coordinador",
+   "pais": "UY",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "PY",
+   "nombre": "Carpincho",
+   "emoji": "🐹",
+   "rol": "Coordinación Paraguay",
+   "clase": "coordinador",
+   "pais": "PY",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "PE",
+   "nombre": "Vicuña",
+   "emoji": "🦙",
+   "rol": "Coordinación Perú",
+   "clase": "coordinador",
+   "pais": "PE",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "BO",
+   "nombre": "Flamenco",
+   "emoji": "🦩",
+   "rol": "Coordinación Bolivia",
+   "clase": "coordinador",
+   "pais": "BO",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "AR-GRA",
+   "nombre": "Puma",
+   "emoji": "🐆",
+   "rol": "Grado Argentina",
+   "clase": "especialista",
+   "pais": "AR",
+   "haciendo": {
+    "que": "Lee una página",
+    "programa": "Licenciatura en Geología",
+    "institucion": "Universidad Nacional de Ejemplo",
+    "sitio": "una-ejemplo.edu.ar",
+    "desde": "2027-01-02T11:59:17Z"
+   },
+   "aprobadas": 14,
+   "rechazadas": 1,
+   "sin_dato": 9
+  },
+  {
+   "codigo": "AR-PRE",
+   "nombre": "Mara",
+   "emoji": "🐇",
+   "rol": "Pregrado Argentina",
+   "clase": "especialista",
+   "pais": "AR",
+   "haciendo": {
+    "que": "Lee una página",
+    "programa": "Martillero Público",
+    "institucion": "Universidad de Ejemplo del Sur",
+    "sitio": "sur-ejemplo.edu.ar",
+    "desde": "2027-01-02T11:59:18Z"
+   },
+   "aprobadas": 6,
+   "rechazadas": 0,
+   "sin_dato": 7
+  },
+  {
+   "codigo": "AR-POS",
+   "nombre": "Ballena",
+   "emoji": "🐋",
+   "rol": "Posgrado Argentina",
+   "clase": "especialista",
+   "pais": "AR",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "AR-TER",
+   "nombre": "Tatú",
+   "emoji": "🦔",
+   "rol": "Terciarios Argentina",
+   "clase": "especialista",
+   "pais": "AR",
+   "haciendo": {
+    "que": "Lee una página",
+    "programa": "Tecnicatura Superior en Enfermería",
+    "institucion": "Instituto Superior de Ejemplo N° 1",
+    "sitio": "instituto-uno.ejemplo.edu.ar",
+    "desde": "2027-01-02T11:59:20Z"
+   },
+   "aprobadas": 11,
+   "rechazadas": 2,
+   "sin_dato": 31
+  },
+  {
+   "codigo": "CL-GRA",
+   "nombre": "Pudú",
+   "emoji": "🦌",
+   "rol": "Grado Chile",
+   "clase": "especialista",
+   "pais": "CL",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "CL-PRE",
+   "nombre": "Chungungo",
+   "emoji": "🦦",
+   "rol": "Pregrado Chile",
+   "clase": "especialista",
+   "pais": "CL",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "CL-POS",
+   "nombre": "Cachalote",
+   "emoji": "🐳",
+   "rol": "Posgrado Chile",
+   "clase": "especialista",
+   "pais": "CL",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "CL-TER",
+   "nombre": "Degú",
+   "emoji": "🐭",
+   "rol": "Terciarios Chile",
+   "clase": "especialista",
+   "pais": "CL",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "UY-GRA",
+   "nombre": "Ñandú",
+   "emoji": "🦃",
+   "rol": "Grado Uruguay",
+   "clase": "especialista",
+   "pais": "UY",
+   "haciendo": null,
+   "aprobadas": 38,
+   "rechazadas": 0,
+   "sin_dato": 60
+  },
+  {
+   "codigo": "UY-PRE",
+   "nombre": "Apereá",
+   "emoji": "🐹",
+   "rol": "Pregrado Uruguay",
+   "clase": "especialista",
+   "pais": "UY",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "UY-POS",
+   "nombre": "Lobo marino",
+   "emoji": "🦭",
+   "rol": "Posgrado Uruguay",
+   "clase": "especialista",
+   "pais": "UY",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "UY-TER",
+   "nombre": "Mulita",
+   "emoji": "🦔",
+   "rol": "Terciarios Uruguay",
+   "clase": "especialista",
+   "pais": "UY",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "PY-GRA",
+   "nombre": "Jaguar",
+   "emoji": "🐆",
+   "rol": "Grado Paraguay",
+   "clase": "especialista",
+   "pais": "PY",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "PY-PRE",
+   "nombre": "Coatí",
+   "emoji": "🦝",
+   "rol": "Pregrado Paraguay",
+   "clase": "especialista",
+   "pais": "PY",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "PY-POS",
+   "nombre": "Tapir",
+   "emoji": "🐗",
+   "rol": "Posgrado Paraguay",
+   "clase": "especialista",
+   "pais": "PY",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "PY-TER",
+   "nombre": "Tucán",
+   "emoji": "🦜",
+   "rol": "Terciarios Paraguay",
+   "clase": "especialista",
+   "pais": "PY",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "PE-GRA",
+   "nombre": "Gallito",
+   "emoji": "🐓",
+   "rol": "Grado Perú",
+   "clase": "especialista",
+   "pais": "PE",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "PE-PRE",
+   "nombre": "Otorongo",
+   "emoji": "🐅",
+   "rol": "Pregrado Perú",
+   "clase": "especialista",
+   "pais": "PE",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "PE-POS",
+   "nombre": "Delfín rosado",
+   "emoji": "🐬",
+   "rol": "Posgrado Perú",
+   "clase": "especialista",
+   "pais": "PE",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "PE-TER",
+   "nombre": "Cuy",
+   "emoji": "🐹",
+   "rol": "Terciarios Perú",
+   "clase": "especialista",
+   "pais": "PE",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "BO-GRA",
+   "nombre": "Llama",
+   "emoji": "🦙",
+   "rol": "Grado Bolivia",
+   "clase": "especialista",
+   "pais": "BO",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "BO-PRE",
+   "nombre": "Chinchilla",
+   "emoji": "🐭",
+   "rol": "Pregrado Bolivia",
+   "clase": "especialista",
+   "pais": "BO",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "BO-POS",
+   "nombre": "Jucumari",
+   "emoji": "🐻",
+   "rol": "Posgrado Bolivia",
+   "clase": "especialista",
+   "pais": "BO",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "BO-TER",
+   "nombre": "Paraba",
+   "emoji": "🦜",
+   "rol": "Terciarios Bolivia",
+   "clase": "especialista",
+   "pais": "BO",
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "AUD",
+   "nombre": "Búho",
+   "emoji": "🦉",
+   "rol": "Auditoría independiente",
+   "clase": "auditor",
+   "pais": null,
+   "haciendo": {
+    "que": "Audita un dato",
+    "programa": "Abogacía",
+    "institucion": "Universidad de Ejemplo del Sur",
+    "sitio": "sur-ejemplo.edu.ar",
+    "desde": "2027-01-02T11:59:51Z"
+   },
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "PUB",
+   "nombre": "Golondrina",
+   "emoji": "🕊️",
+   "rol": "Publicación en rumboi",
+   "clase": "publicador",
+   "pais": null,
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  },
+  {
+   "codigo": "MEJ",
+   "nombre": "Zorro",
+   "emoji": "🦊",
+   "rol": "Planificación y mejora",
+   "clase": "mejora",
+   "pais": null,
+   "haciendo": null,
+   "aprobadas": 0,
+   "rechazadas": 0,
+   "sin_dato": 0
+  }
+ ],
+ "aprobados": {
+  "total": 146,
+  "ultimos": [
+   {
+    "momento": "2027-01-02T11:58:31Z",
+    "pais": "AR",
+    "institucion": "Universidad Nacional de Ejemplo",
+    "programa": "Licenciatura en Química",
+    "nivel": "grado",
+    "campo": "duracion_anios",
+    "campo_texto": "Duración",
+    "valor": 5.0,
+    "url_oficial": "https://una-ejemplo.edu.ar/carreras/quimica",
+    "evidencia": "Duración: 5 años"
+   },
+   {
+    "momento": "2027-01-02T11:58:31Z",
+    "pais": "AR",
+    "institucion": "Universidad Nacional de Ejemplo",
+    "programa": "Licenciatura en Química",
+    "nivel": "grado",
+    "campo": "titulo",
+    "campo_texto": "Título",
+    "valor": "Licenciado/a en Química",
+    "url_oficial": "https://una-ejemplo.edu.ar/carreras/quimica",
+    "evidencia": "Título que otorga: Licenciado/a en Química"
+   }
+  ]
+ },
+ "lectores": [
+  {
+   "sitio": "una-ejemplo.edu.ar",
+   "pais": "AR",
+   "estado": "a_prueba",
+   "que_lee": "La duración cuando la página escribe \"se cursa en cinco años\".",
+   "nota": "se queda solo si la próxima ronda mejora",
+   "momento": "2027-01-02T11:54:12Z"
+  }
+ ],
+ "sitios_apartados": [
+  {
+   "sitio": "listados-ejemplo.edu.ar",
+   "porque": "descartado: Todas sus páginas son listados y ninguna es la de una carrera."
+  }
+ ],
+ "para_una_persona": []
+}

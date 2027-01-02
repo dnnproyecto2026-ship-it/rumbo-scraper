@@ -28,6 +28,8 @@ RAIZ = Path(__file__).resolve().parents[2]
 CAMPOS = ("duracion_anios", "titulo", "modalidad")
 # The registers of each State: they say that a programme exists, and they are the site of no institution.
 REGISTROS = {"cones.gov.py", "mec.gov.py", "sunedu.gob.pe", "minedu.gob.pe", "minedu.gob.bo", "mec.gub.uy", "www.gub.uy", "gub.uy", "mifuturo.cl", "mineduc.cl",
+             # (Argentina's: the Ministry's guide and search pages, and the Province's, which answers JSON. In the first run 39 reads of these gave nothing.)
+             "educacion.gob.ar", "argentina.gob.ar", "abc.gob.ar", "siu.edu.ar",
              # (Shared hosts: whoever has an account there, and every force's school.)
              "google.com", "googleapis.com", "facebook.com", "blogspot.com", "wordpress.com", "wixsite.com", "b-cdn.net", "mil.py", "mil.pe", "mil.bo", "mil.cl", "mil.uy"}
 
@@ -91,7 +93,9 @@ def padron(pais: str, raiz: Path = RAIZ, carpeta: Path | None = None) -> list[Pr
                 vistos.add(p.clave)
                 # (A register without the column has the datum elsewhere: SUNEDU gives Peru's degree as "grado_academico".)
                 # Paraguay and Chile give it with each place: "presencial@Capital/Asunción".
-                p.faltan = [c for c in CAMPOS if c in f and not (f[c] or "").strip() and not (c == "modalidad" and "@" in (f.get("ofertas") or ""))]
+                # Bolivia's register has an empty "titulo" and the degree in "grado_academico", and rumboi already shows one for nearly all its offers.
+                p.faltan = [c for c in CAMPOS if c in f and not (f[c] or "").strip() and not (c == "modalidad" and "@" in (f.get("ofertas") or ""))
+                            and not (c == "titulo" and (f.get("grado_academico") or "").strip())]
                 salida.append(p)
     return salida
 

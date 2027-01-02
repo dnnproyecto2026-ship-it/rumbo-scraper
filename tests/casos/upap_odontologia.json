@@ -1,0 +1,15 @@
+{
+ "clave": "PY:upap:grado:odontologia",
+ "sitio": "upap.edu.py",
+ "url": "https://upap.edu.py/carreras/odontologia/",
+ "programa": "Odontología",
+ "nivel": "grado",
+ "esperado": {
+  "titulo": "Odontólogo/a"
+ },
+ "callados": [
+  "modalidad"
+ ],
+ "pendiente": [],
+ "html": "<html><head><title>Odontología</title></head><body><main><h1>Odontología</h1><p>Duración</p><p>5 años con 5 meses</p><p>Título</p><p>Odontólogo/a</p></main></body></html>"
+}

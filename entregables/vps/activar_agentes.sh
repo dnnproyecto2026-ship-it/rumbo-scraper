@@ -30,10 +30,10 @@ systemctl --user restart rumbo-agentes   # arranca, o retoma con lo nuevo si ya 
 
 cat <<EOF
 
-Andando. Lee y audita, y deja lo aprobado en staging.
+Andando. Un país por vez, por rondas: lee, audita y deja lo aprobado en staging.
 Ver:        PYTHONPATH=. .venv/bin/python -m rumbo_scraper.agentes estado
 Panel:      $REPO/maquina_fija/agentes/panel.html
 Pausar:     PYTHONPATH=. .venv/bin/python -m rumbo_scraper.agentes pausar     (seguir: reanudar)
 Apagar:     systemctl --user disable --now rumbo-agentes
-Prender IA: PYTHONPATH=. .venv/bin/python -m rumbo_scraper.agentes ia prender && systemctl --user restart rumbo-agentes
+Prender IA: PYTHONPATH=. .venv/bin/python -m rumbo_scraper.agentes ia prender --adoptar && systemctl --user restart rumbo-agentes
 EOF
