@@ -512,8 +512,833 @@ plan_ips_construcciones = _transcripto("96e36413036c5e2a63ac14037543f184", [
 ])
 plan_ips_construcciones.__name__ = "plan_ips_construcciones"
 
+# Corrientes' Profesorado de Educación Secundaria en Biología (its design, as INFoD's document centre publishes it): the
+# structure table breaks its year headings across the rows, so its 36 numbered units are transcribed by year (1-9, 10-19,
+# 20-30 and 31-36) and every name must be said by the PDF.
+plan_corrientes_biologia = _transcripto("ffccc3107663c7a9e594c007fcff40d5", [
+    'Pedagogía;Psicología Educacional;Didáctica General;Lectura y Escritura Académica;Biología General;Diversidad Vegetal;Química General;Química Biológica y Biofísica;Práctica I: Métodos y Técnicas de Recolección / Instituciones Educativas',
+    'Tecnologías de la Información y la Comunicación;Historia Argentina y Latinoamericana;Didáctica de la Biología 1;Filosofía;Sujeto de la Educación Secundaria;Diversidad Animal;Matemática y Bioestadística;Biología del Organismo Humano;Microbiología y Micología;Práctica II: Programación de la Enseñanza / Curriculum y Organizaciones Escolares',
+    'Propuesta variable o complementaria 1;Historia y Política de la Educación Argentina;Lengua Extranjera-Inglés;Sociología de la Educación;Ética y Ciudadanía;Tecnologías de la Información y la Comunicación en la Enseñanza;Didáctica de la Biología 2;Biología Celular y Molecular;Metodología de investigación;Salud y Medio Ambiente;Práctica III: Coordinación de grupos de Aprendizaje / Evaluación de los Aprendizajes',
+    'Educación Sexual Integral;Propuesta variable o complementaria 2;Ecología y Etología;Genética;Evolución;Residencia Pedagógica: Sistematización de experiencias',
+], sin_leer=("Tecnologías de la Información y la Comunicación en la Enseñanza",))  # split across two pages in the PDF; accepted by the user
+plan_corrientes_biologia.__name__ = "plan_corrientes_biologia"
+
+
+# Santiago del Estero, Profesorado de Educación Secundaria en Historia: the jurisdictional design (DCJ, 137 pages) that
+# the province's institutes publish. Its structure tables break every row across columns, so the 33 named units are
+# transcribed by year and every name must be said by the PDF. The "Definición Institucional" slots have no name (each
+# institute fills them), so they are left out.
+plan_santiago_historia = _transcripto("ba8fca46c79c635302e019562f2a78ae", [
+    "Pedagogía;Psicología Educacional;Alfabetización Académica;Filosofía;Historia de la educación y política educacional argentina;"
+    "Práctica I;Introducción a la Historia;Culturas originarias americanas y argentinas;"
+    "Historia de América I;Historia Antigua (Oriente y Clásica)",
+    "Epistemología de las Ciencias;Problemática Socioantropológica Educativa;Didáctica General;Práctica II;"
+    "Sujeto de la Educación;Historia medieval;Historia Moderna;Historia de América II;Historia de la Argentina I",
+    "Sociología de la Educación;Tecnología de la Información y la Comunicación;Práctica III;Didáctica de la Historia;"
+    "Historia de América III;Historia de la Argentina II;Historia de Santiago del Estero y del NOA I;"
+    "Corrientes historiográficas contemporáneas",
+    "Educación Sexual Integral;Formación Ética y Ciudadana;Residencia y Sistematización de Experiencias;"
+    "Historia Argentina reciente;Historia de Santiago del Estero y del NOA II;Historia Contemporánea",
+])
+plan_santiago_historia.__name__ = "plan_santiago_historia"
+
+
+# Santiago del Estero, Profesorado de Educación Secundaria en Geografía: the structure of Res. Ministerial 1265/13 (Anexo,
+# a two-page scan on des-sgo.infd.edu.ar), as ISFD N° 3 of Fernández gives it as text in its 2020 propaedeutic booklet
+# ("Plan de Estudios 2014"). The 34 named units, read by eye against the resolution's scan, match it; the booklet says
+# "Sujetos de la Educación" where the resolution says "Sujeto", and its spelling is kept because it is the source the
+# verifier reads. The "Definición Institucional" slots have no name (each institute fills them), so they are left out.
+plan_santiago_geografia = _transcripto("4d0b863861ff8d16decb81067da2bd09", [
+    "Pedagogía;Psicología Educacional;Alfabetización Académica;Historia Argentina y Latinoamericana;"
+    "Historia de la Educación y Política Educacional Argentina;"
+    "Práctica I: La Institución Educativa: aproximaciones desde un enfoque investigativo;"
+    "Fundamentos y Evolución de la Ciencia Geográfica;Geografía Ambiental I;Estadística;Espacio y Sociedad;"
+    "Perspectivas Emergentes en la Geografía",
+    "Sociología de la Educación;Tecnología de la Información y la Comunicación;Didáctica General;"
+    "Práctica II: Curriculum, sujetos y contextos: aproximaciones desde un enfoque investigativo;Sujetos de la Educación;"
+    "Geografía de la Población;Geografía Ambiental II;Cartografía;Geografía Urbana y Rural",
+    "Filosofía;Integración e Inclusión Educativa;"
+    "Práctica III: Programación Didáctica y Gestión de Micro-Experiencias de Enseñanza;Organización del Espacio Mundial;"
+    "Geografía Económica;Didáctica Especial de la Geografía;Geoinformática;Geografía Política;"
+    "Geografía del Espacio Latinoamericano",
+    "Educación Sexual Integral;Formación Ética y Ciudadana;"
+    "Residencia y Sistematización de Experiencias: diseño, enseñanza y evaluación;Organización del Espacio Argentino;"
+    "Geografía de Santiago del Estero",
+])
+plan_santiago_geografia.__name__ = "plan_santiago_geografia"
+
+
+# Santiago del Estero, Profesorado de Educación Secundaria en Economía: the jurisdictional design (2014, "documento en
+# proceso de aprobación", 129 pages, des-sgo.infd.edu.ar), whose structure table is a picture. The 38 named units are
+# taken from the unit sheets, each with its own "Ubicación en el plan de estudios", and agree with the index and with
+# the design's count of 41 spaces (11, 10, 11 and 9 by year, three of them "Definición Institucional" slots without a
+# name, left out as in the other designs).
+plan_santiago_economia = _transcripto("b48dcfa5ab641d7415cb713fccd4a1bc", [
+    "Pedagogía;Psicología Educacional;Alfabetización Académica;Historia Argentina y Latinoamericana;"
+    "Historia de la Educación y Política Educacional Argentina;Práctica I: La Institución Educativa;"
+    "Principios de Economía;Matemática I;Contabilidad I;Introducción al Derecho;Matemática II",
+    "Sociología de la Educación;Tecnología de la Información y la Comunicación;Didáctica General;"
+    "Práctica II: Curriculum, Sujetos y Contextos;Administración I;Microeconomía;Derecho Empresario;"
+    "Estadística Descriptiva e Inferencial;Contabilidad II;Sujeto de la Educación",
+    "Filosofía de la Educación;Integración e Inclusión Educativa;Epistemología de las Ciencias;"
+    "Práctica III: Programación Didáctica y Gestión de Micro-Experiencias de Enseñanza para el Nivel Secundario;"
+    "Macroeconomía;Cálculo Financiero;Administración II;Economía Financiera;TIC Aplicada;Didáctica de la Economía",
+    "Educación Sexual Integral;Formación Ética y Ciudadana;"
+    "Práctica IV: Residencias y Sistematización de Experiencias;Economía y Desarrollo;Economía del Sector Público;"
+    "Formulación y Evaluación de Proyectos;Historia Económica y Social",
+])
+plan_santiago_economia.__name__ = "plan_santiago_economia"
+
+
+# Chaco, Profesorado de Educación Superior en Educación Física (Res. 0277/17, five years): the structure table is a
+# grid the text layer scrambles, so the units are transcribed by year from the table and the unit cards (each card
+# says its own year). The two "Propuesta Variable" units of fifth year are each institute's own pick among four
+# options and are left out, as the institutional-definition slots are in the other designs.
+plan_chaco_educacion_fisica = _transcripto("56ab6bf7738cb323db377c27e630704b", [
+    "Pedagogía;Psicología Educacional;Alfabetización Académica;La Gimnasia y su Enseñanza I;Los Juegos y su Enseñanza I;"
+    "Los Deportes y su Enseñanza;Anatomía Funcional;Handball;"
+    "El sujeto de la educación del nivel inicial y primario en contextos diversos;Práctica Docente I",
+    "Didáctica General;Filosofía;Teoría y Epistemología de la Educación Física;Biomotricidad y Fisiología del Ejercicio;"
+    "Fútbol;Atletismo I;La Gimnasia y su Enseñanza II;Los Juegos y su Enseñanza II;"
+    "El sujeto de la educación del nivel secundario y superior en contextos diversos;Prácticas Docentes II",
+    "Tecnología de la Información y de la Comunicación en Educación;Sociología de la Educación;"
+    "Historia y Política de la Educación Latinoamericana, Argentina y Chaqueña;La Gimnasia y sus Prácticas;Atletismo II;"
+    "Basquetbol;Didáctica de la Educación Física Nivel Inicial y Primario;"
+    "Didáctica de la Educación Física Nivel Secundario y Superior;Natación I;Prácticas Docentes III",
+    "Formación en Derechos Humanos, Ética y Ciudadanía;Cultura y Lengua Originaria;Natación II;Voleibol;"
+    "Teoría y Práctica del Entrenamiento;Prácticas Corporales en el Medioambiente II;Educación Física y Diversidad;"
+    "Residencia Pedagógica I",
+    "Psicosociología de la Formación;Prácticas corporales en el medio acuático;"
+    "Gestión y Legislación en el Campo de la Educación Física;Investigación en Educación Física;Residencia Pedagógica II",
+])
+plan_chaco_educacion_fisica.__name__ = "plan_chaco_educacion_fisica"
+
+
+# Chaco, Profesorado de Educación Superior en Artes Visuales con Orientación en Pintura (Res. 7603/14 M.E.C.C. y T.,
+# Annex I: the plan of the design approved by Res. 7498/14), as Castelli's IES "Dr. René Favaloro" publishes it. The
+# resolution is a photographed scan: transcribed by eye, year by year, from its table; Pintura's own unit is taken from
+# the rows that offer the three orientations ("Pintura II o Escultura II o Grabado II"). Taken only while the verifier's
+# OCR of the scan says every name or the user has accepted the ones it does not (see below).
+_CHACO_PINTURA_POR_ANIO = [
+    "Didáctica General;Alfabetización Académica;Pedagogía;Dibujo I;Pintura I;Escultura I;Grabado I;"
+    "Sujeto de la Educación en Artes;Práctica Docente I",
+    "Tecnología de la Información y de la Comunicación en Educación;Psicología Educacional;Filosofía y Estética;"
+    "Historia del Arte Visual I;Dibujo II;Fundamentos Visuales del Arte I;"
+    "Didáctica Especial para la Educación Inicial y Primaria;Pintura II;Práctica Docente II",
+    "Sociología de la Educación;Historia y Política de la Educación Latinoamericana. Argentina. Chaqueña;"
+    "Cultura y Lengua Originarias;Didáctica Especial para la Educación Secundaria y Superior;Dibujo III;"
+    "Fundamentos Visuales del Arte II;Pintura III;Historia del Arte Visual II;Práctica Docente III",
+    "Formación en Derechos Humanos, Ética y Ciudadanía;Metodología de la Investigación;Fundamentos Visuales del Arte III;"
+    "Dibujo IV;Pintura IV;Historia del Arte Visual III;"
+    "Tecnología de la Información y de la Comunicación y la Enseñanza del Arte Visual;Residencia Pedagógica I",
+    "Semiótica;Producción Artística en Pintura;Mural y Arte Público;Residencia Pedagógica II",
+]
+# The photographed table is read by the verifier's OCR for 7 of its 39 names (the page's grey border throws the
+# layout off). The user accepted the transcription on 2026-12-26, after it was compared by eye with each page of
+# the scan: all 39 names stand as "sin_leer".
+plan_chaco_artes_visuales_pintura = _transcripto(
+    "9817b7680682cdb5451e80d654c4eae2", _CHACO_PINTURA_POR_ANIO,
+    sin_leer=tuple(n.strip() for bloque in _CHACO_PINTURA_POR_ANIO for n in bloque.split(";")))
+plan_chaco_artes_visuales_pintura.__name__ = "plan_chaco_artes_visuales_pintura"
+
+
+# Misiones, Profesorado de Educación Inicial (Res. 043/23, corrected by 183/24, for the cohorts from 2025 on): its tables
+# by year run the units side by side, so they are transcribed; the "Unidad Curricular de Definición Institucional" of
+# each year is each institute's own and is left out.
+plan_misiones_inicial = _transcripto("c7413ff1c90f0420bde882ad77ffe000", [
+    "Taller de Oralidad, Lectura y Escritura;Pedagogía;Didáctica General;"
+    "Lenguajes Expresivos: Corporal, Musical y Plástico visuales;Taller de Literatura Infantil;Educación Física;"
+    "Práctica I",
+    "Psicología Educacional;Historia y Política de la Educación Argentina;Cultura Digital;Filosofía;"
+    "Sujetos de la Educación Inicial: infancias, construcción histórica, contextos y subjetividades;"
+    "Didáctica de la Educación Inicial I;Lengua y Literatura y su Enseñanza I;Matemática y su Enseñanza I;"
+    "Ciencias Naturales y su Enseñanza I;Ciencias Sociales y su Enseñanza I;Práctica II",
+    "Educación Sexual Integral;Sociología de la Educación;Alfabetización Inicial;Matemática y su Enseñanza II;"
+    "Ciencias Naturales y su Enseñanza II;Ciencias Sociales y su Enseñanza II;"
+    "Área Estético Expresiva: sus Lenguajes y Enseñanza;Didáctica de la Educación Inicial II;"
+    "Educación con perspectiva de Discapacidad;Práctica III",
+    "Deontología Profesional;Sistematización de Experiencias;"
+    "Taller de reflexión acción: Lengua y Literatura, Matemática, Ciencias Naturales, Ciencias Sociales y Área Estético "
+    "Expresiva: sus Lenguajes y Enseñanza;Residencia",
+])
+plan_misiones_inicial.__name__ = "plan_misiones_inicial"
+
+
+# Corrientes, Profesorado de Educación Secundaria en Historia (Res. 4657/15, the province's design as the national
+# ministry publishes it): its table of 37 units by year (rows wrap and the 21st sits under fourth year), transcribed by
+# year; the "Propuesta Variable Complementaria" seminars are each institute's own pick and are left out.
+plan_corrientes_historia = _transcripto("9033f4d23999be29b9cc78ab0597068e", [
+    "Pedagogía;Psicología Educacional;Didáctica General;Lectura y Escritura Académica;Introducción a la Historia;"
+    "Historia Antigua;Antropología, Prehistoria y Arqueología;Práctica Docente I",
+    "Historia y Política de la Educación Argentina;Tecnología de la Información y la comunicación;Historia Medieval;"
+    "Sociedad y Espacios Geográficos;Historia de la Modernidad;Análisis de las Teorías Económicas;"
+    "Historia Colonial Americana y Argentina;Didáctica Especial de la Historia;Sujeto de la Educación Secundaria;"
+    "Práctica Docente II",
+    "Filosofía de la Educación;Sociología de la Educación;Historia de la Provincia de Corrientes;"
+    "Historia Mundial del Siglo XIX;Historia Argentina del S. XIX;Historia Americana del S. XIX;"
+    "Historia de las Ideas Políticas;Historia Americana S. XX;TIC en la enseñanza de la Historia;Práctica Docente III",
+    "Ética y Ciudadanía;Educación Sexual Integral;Metodología de la Investigación y Seminario;Historia Mundial del Siglo XX;"
+    "Historia Argentina del Siglo XX;Lengua Extranjera;Residencia Pedagógica: Sistematización de experiencias",
+])
+plan_corrientes_historia.__name__ = "plan_corrientes_historia"
+
+
+# Corrientes, Profesorado de Educación Secundaria en Economía and Profesorado en Ciencias de la Administración (the
+# province's 2013 jurisdictional designs, as its ministry publishes them next to Historia's): their tables of 38 units
+# by year (rows wrap and the numbers slip a line), transcribed by year; the "Propuesta Variable o Complementaria"
+# seminars are each institute's own pick and are left out. "Didáctica de la Ciencias Económicas" is the table's own
+# wording.
+plan_corrientes_economia = _transcripto("09ce567e219414372d6497366aa0befc", [
+    "Pedagogía;Psicología Educacional;Didáctica General;Lectura y Escritura Académica;Matemática;Principios de Economía;"
+    "Contabilidad Básica;Geografía Económica;Práctica Docente I",
+    "Tecnologías de la Información y la Comunicación;Historia Argentina y Latinoamericana;Filosofía de la Educación;"
+    "Estadística;Sistema de Información Contable I;Administración General;Microeconomía;"
+    "Didáctica de la Ciencias Económicas I;Sujeto de la Educación;Derecho Privado;Práctica Docente II",
+    "Sociología de la Educación;Historia y Política de la Educación Argentina;Lengua Extranjera;"
+    "Didáctica de la Ciencias Económicas II;Macroeconomía;Derecho Público;Sistema de Información Contable II;"
+    "Teoría y Gestión de las Organizaciones;Tecnología de la Información y Comunicación en la Enseñanza;"
+    "Práctica Docente III",
+    "Educación Sexual Integral;Ética Docencia y Ciudadanía;Finanzas Públicas;Historia Económica;"
+    "Diseño y Gestión de Emprendimientos;Economía Política;Residencia Pedagógica: Sistematización de experiencias",
+])
+plan_corrientes_economia.__name__ = "plan_corrientes_economia"
+
+plan_corrientes_administracion = _transcripto("3a90c1f5e2021181f36c354c57fbf3a1", [
+    "Pedagogía;Psicología Educacional;Filosofía de la Educación;Lectura y Escritura Académica;Administración General;"
+    "Matemática Orientada;Introducción a la Economía;Sujeto de la Educación Secundaria;Práctica Docente I",
+    "Tecnologías de la Información y la Comunicación;Historia Argentina y Latinoamericana;Didáctica General;Estadística;"
+    "Geografía Económica para la Administración;Sistema de Información Contable;Microeconomía;"
+    "Administración Comercial y Marketing;Derecho Privado;Práctica Docente II",
+    "Sociología de la Educación;Historia y Política de la Educación Argentina;Lengua Extranjera;Didáctica Específica;"
+    "Macroeconomía;Derecho Público;Administración de Recursos Humanos;Contabilidad de Gestión y de Costos;"
+    "Tecnología de la Información y Comunicación en la Enseñanza;Práctica Docente III",
+    "Educación Sexual Integral;Ética Docencia y Ciudadanía;Administración Financiera;Diseño y Gestión de Emprendimientos;"
+    "Tributos;Administración y Gestión de la Producción;Residencia Pedagógica: Sistematización de experiencias",
+])
+plan_corrientes_administracion.__name__ = "plan_corrientes_administracion"
+
+
+# Corrientes, Profesorado de Educación Secundaria en Geografía (the province's 2012 jurisdictional design, from the same
+# ministry directory): the 4.2 table of units by year (numbered 1 to 36, with no 24), transcribed by year. Its fourth
+# year ends in "Residencia", which the table of the practice field calls "Práctica Docente IV"; the year table's name
+# is kept. The parenthetical descriptions of the two Geografía Ambiental units are left out.
+plan_corrientes_geografia = _transcripto("fe95b88a946fc35c5aa2935c40bb37d7", [
+    "Lectura y Escritura Académica;Introducción a las Ciencias Sociales;Historia de la Educación Argentina;"
+    "Cartografía y Sensores Remotos;Geografía Ambiental I;Teoría y Epistemología de Geografía;"
+    "Filosofía de la Educación;Práctica Docente I",
+    "Didáctica General;Pedagogía;Estadística y Geo-informática;Sujetos del Aprendizaje;Geografía Ambiental II;"
+    "Geografía Argentina I;Geografía de los Espacios Rurales y Urbanos;Geografía Social y de la Población;"
+    "Idioma Extranjero (Inglés);Práctica Docente II;Tecnología de la Información y la Comunicación",
+    "Tecnología de la Información y la Comunicación en la Enseñanza;Sociología de la Educación;"
+    "Didáctica de la Geografía;Geografía Económica;Historia Social y Política Latinoamericana y Argentina;"
+    "Geografía Argentina II;Geografía del NEA;Práctica Docente III;"
+    "Nuevos temas y Nuevos Problemas en la Enseñanza de la Geografía;Espacios Geográficos Latinoamericanos",
+    "Educación Sexual Integral;Geografía de los Espacios Mundiales Contemporáneos;Seminario de Geografía;"
+    "Educación Ambiental;Nuevas Configuraciones Político-Territoriales;Residencia",
+])
+plan_corrientes_geografia.__name__ = "plan_corrientes_geografia"
+
+
+# Corrientes, Tecnicatura Superior en Bibliotecología (the province's design, as its Dirección General de Nivel Superior
+# publishes it): the table of 28 units by year, transcribed (its regimes read "Cuat 1º", which the generic reader of
+# the province's tables does not take); every name must be said by the PDF.
+plan_corrientes_bibliotecologia = _transcripto("2a1f490de768761b89c0c910c9d5fdbe", [
+    "Ciudadanía y Espacio Publico;Fundamentos de la Bibliotecología y las Ciencias de la Información;Alfabetización Digital;"
+    "Análisis y Producción de Textos;Fuentes y Unidades de Información;Inglés;Promoción y Animación de la Lectura;"
+    "Servicios y Productos de Información;Práctica Profesional 1, en Bibliotecas Públicas y Populares",
+    "Conservación de Recursos de Información;Identidad Diversidad y Desigualdades Socioculturales;Desarrollo de Colecciones;"
+    "Organización de la Información;Organización del Conocimiento;"
+    "Educación Social y la Dimensión Pedagógica de la Biblioteca Escolar;Economía y Trabajo;"
+    "TIC en la Gestión de Sistemas y Servicios de Información;Práctica Profesional 2, en Bibliotecas Escolares",
+    "Bases de Datos y Redes de Información;Metodología de la Investigación Social;"
+    "Gestión de Bibliotecas y Unidades de Información;Análisis Documental y Resúmenes;Portugués;"
+    "Estudios y Alfabetización de Usuarios de Información;Políticas y Legislación de Información para el Desarrollo Local;"
+    "Recuperación de la Información;Sociedad de la Información y del Conocimiento;"
+    "Práctica Profesional 3, en Bibliotecas Especiales y Especializadas",
+])
+plan_corrientes_bibliotecologia.__name__ = "plan_corrientes_bibliotecologia"
+
+
+# Chaco, Profesorado Intercultural Bilingüe para la Educación Primaria (Res. 7628/14 M.E.C.C. y T., Annex I: the plan of
+# the design approved by Res. 7590/14; title "Profesor/a Intercultural Bilingüe", four years), as Pampa del Indio's IES
+# publishes it. A photographed scan: transcribed by eye, year by year, from its table ("Trabajo de Campo" runs in each
+# of the first three years under the same name). The verifier's OCR says 32 of the 41 names; the nine whose rows wrap
+# it reads interleaved with the next cells, so the plan stays DORMANT until the user accepts them (``sin_leer``).
+_CHACO_EIB_SIN_LEER = (
+    "Taller: Método y Técnicas de Recolección y Análisis de Información en Contextos Escolares de Educación "
+    "Intercultural Bilingüe",
+    "Taller: Las Instituciones Educativas en Contextos de Educación Intercultural Bilingüe",
+    "Historia Argentina Latinoamericana y del Gran Chaco",
+    "Didáctica de la Lengua QOM, WICHI, MOCOVI",
+    "Taller: Programación de la Enseñanza y Gestión de la Clase en Instituciones Interculturales Bilingües",
+    "Identidad e Interculturalidad en Contextos de Educación Intercultural Bilingüe",
+    "Historia y Política de la Educación Latinoamericana, Argentina y Chaqueña",
+    "Etnomatemática QOM o WICHI o MOCOVI",
+    "Taller: Sistematización de Experiencias en Educación Intercultural Bilingüe",
+)
+plan_chaco_intercultural_bilingue = _transcripto("2c8aec21aee3ee543142c82c89185649", [
+    "Pedagogía Intercultural Bilingüe;Alfabetización Académica;Didáctica General;Psicología Educacional;Matemática;"
+    "Lengua QOM o WICHI o MOCOVI;Lengua y Literatura Española;Sujetos de la Educación Primaria;Ciencias Sociales;"
+    "Taller: Método y Técnicas de Recolección y Análisis de Información en Contextos Escolares de Educación "
+    "Intercultural Bilingüe;Taller: Las Instituciones Educativas en Contextos de Educación Intercultural Bilingüe;"
+    "Trabajo de Campo",
+    "Sociología de la Educación;Educación Tecnológica y TIC;Historia Argentina Latinoamericana y del Gran Chaco;"
+    "Didáctica de la Lengua QOM, WICHI, MOCOVI;Didáctica de las Ciencias Sociales;Ciencias Naturales;"
+    "Didáctica de la Lengua Española;Didáctica de la Matemática;Taller: Currículo y Organización Escolar;"
+    "Taller: Programación de la Enseñanza y Gestión de la Clase en Instituciones Interculturales Bilingües;"
+    "Trabajo de Campo",
+    "Identidad e Interculturalidad en Contextos de Educación Intercultural Bilingüe;"
+    "Historia y Política de la Educación Latinoamericana, Argentina y Chaqueña;"
+    "Literatura y Literatura QOM o WICHI o Mocoví;Alfabetización Inicial;Didáctica de las Ciencias Naturales;"
+    "Educación Física y su Didáctica;Etnomatemática QOM o WICHI o MOCOVI;"
+    "Taller: Elaboración de Material Didáctico para la Educación Intercultural Bilingüe;"
+    "Taller: Evaluación de los Aprendizajes;Trabajo de Campo",
+    "Cultura y Cosmovisión;Formación Ética y Ciudadana;Sistema Educativo y Legislación Indígena;"
+    "Educación Sexual Integral;Arte Indígena;Elaboración de Material;"
+    "Taller: Sistematización de Experiencias en Educación Intercultural Bilingüe;Residencia",
+])
+plan_chaco_intercultural_bilingue.__name__ = "plan_chaco_intercultural_bilingue"
+
+
+# Santa Fe, Profesorado de Educación Secundaria en Filosofía (Res. Ministerial 425/17, from the 2017 cohort). The
+# resolution its normal school publishes leaves out its Annex (kept on a Drive folder); the same school's form for the
+# plan "425/2017" names every unit under its year, as text, and the correlatives of Res. 893/17 agree. "UCCV:" heads
+# a unit of variable content (its name follows); the optional unit and the institution's own unit are not named.
+plan_santa_fe_filosofia = _transcripto("0d0c1022ba8c33c05105ca2f5168d571", [
+    "Pedagogía;Sociología;Iniciación a la Lectura y Escritura Filosófica;Psicología y Educación;"
+    "Introducción a la Filosofía;Lógica;Historia de la Filosofía Antigua;Griego;Práctica Docente I: Escenarios Educativos",
+    "Didáctica y Currículum;Instituciones Educativas;Didáctica de la Filosofía I;Sujetos de la Educación Secundaria;"
+    "Historia de la Filosofía Medieval;Latín;Antropología Filosófica;Teoría del Conocimiento;"
+    "Práctica Docente II: La Institución Escolar",
+    "Historia y Política de la Educación Argentina;Didáctica de la Filosofía II;Filosofía de la Educación;"
+    "Historia de la Filosofía Moderna;Metafísica;Filosofía Política;Ética;"
+    "Práctica Docente III: La Clase, los Procesos del Aprender y del Enseñar",
+    "Metodología y Práctica de la Investigación;Filosofía de la Cultura;Educación Sexual Integral;"
+    "Filosofía del Lenguaje;Historia del Pensamiento Argentino y Latinoamericano;"
+    "Historia de la Filosofía Contemporánea;Epistemología;Estética;"
+    "Práctica Docente IV: Residencia: El Rol Docente y su Práctica",
+])
+
 
 # A kept reading is filed under the reader's name: each transcription its own.
 for _nombre, _lector in list(globals().items()):
     if callable(_lector) and hasattr(_lector, "huella"):
         _lector.__name__ = _nombre
+
+
+# Santa Fe, ISP N° 16 "Dr. Bernardo A. Houssay": its own pages for the two orientations (Plan Decreto N° 260/03). The
+# "Unidad de Definición Institucional" (E.D.I.) and the optional seminars are each institute's choice, so they are not
+# here. Sordos names the studios of each workshop one by one; Ciegos is kept with the abbreviations the page uses.
+plan_isp16_sordos = _transcripto_de_pagina([
+    "Pedagogía;Teoría del Currículo y Didáctica;Psicología y Cultura del Alumno I;Introducción a la Educación Especial;"
+    "Etiopatogenia de los Síndromes Auditivos;Audiología I;Lengua y Literatura I y su Didáctica;Expresión Corporal;"
+    "Lengua de Señas Argentina I;Plástica;Taller de Docencia I",
+    "Política e Historia Educativa Argentina;Organización y Gestión Institucional;Psicología y Cultura del Alumno II;"
+    "Fonoarticulación I;Audiología II;Psicolingüística;Matemática I y su Didáctica;Lengua y Literatura II y su Didáctica;"
+    "Didáctica de la Educ. Especial e Integración I;Gramática I y su Didáctica;Lengua de Señas Argentina II;"
+    "Taller de Docencia II",
+    "Filosofía;Ética Profesional;Fonoarticulación II;Música;Educación Física;Ciencias Sociales y su Didáctica;"
+    "Ciencias Naturales y su Didáctica;Matemática II y su Didáctica;Didáctica de la Educ. Especial e Integración II;"
+    "Gramática II y su Didáctica;Lengua de Señas Argentina III;Taller de Docencia III",
+    "Metodología de la Investigación Educativa;Problemática del Mundo Contemporáneo;"
+    "Formación Ética y Ciudadana y su Didáctica;Tecnología y su Didáctica;Seminario de Integración y Síntesis;"
+    "Taller de Docencia IV",
+])
+plan_isp16_ciegos = _transcripto_de_pagina([
+    "Pedagogía;Teoría del Currículo y Didáctica;Psicología y Cultura del Alumno I;Educación Especial;"
+    "Neuroanatomía y Fisiología;Adapt. Curric I: Lengua – Braile I;Adapt. Curric II: Abaco – Matemática;"
+    "Taller de Docencia I",
+    "Política e Historia Educativa Argentina;Organización y Gestión Institucional;Psicología y Cultura del Alumno II;"
+    "Problemática Psic. del Discapacitado Visual;Etiopat. de los Síndromes Visuales;"
+    "T.C.E. I: Did. Esp, Braile II, Abaco II y R. Tifotecnología;Matemática II y su Didáctica;"
+    "Lengua y Literatura II y su Didáctica;Taller de Expresión I: Música, Educ. Plástica y Educ. Física;"
+    "Taller de Docencia II",
+    "Filosofía;Ética Profesional;Psicomotricidad;Psicopatología;"
+    "T.C.E. II: Est. Visual, Rehabilitación, Orientación y Movilidad;"
+    "Taller de Expresión II: Música, Educ. Plástica y Educ. Física;"
+    "M. Nat., Soc y Tec: Sociales, Naturales, Tecnológica y sus Didácticas;Taller de Docencia III",
+    "Metodología de la Investigación Educativa;Problemática del Mundo Contemporáneo;Estimulación Temprana;"
+    "Cs. Sociales II y su Didáctica;Cs. Naturales II y su Didáctica;Integración de Alumnos con N.E.E.;"
+    "Formación Ética y Ciudadana y su Didáctica;Alumnos Discapacitados Visuales con Patologías Asociadas;"
+    "Seminario de Integración y Síntesis;Taller de Docencia IV",
+])
+
+
+# Santa Fe, Profesorado de Arte en Artes Visuales con orientación en Producción (Res. 528/09): the plan its Instituto
+# Superior de Formación Docente en Artes N° 5074 publishes by year on its INFoD site (the school's own "Unidad de
+# Definición Institucional" is each one's, so it is not here). The Plano and Espacio spaces are one each: Dibujo/Pintura
+# and Cerámica/Escultura are the studio the student takes within them.
+plan_sfe_artes_visuales = _transcripto_de_pagina([
+    "Pedagogía;Didáctica y Currículum;Psicología y Educación;Problemática de la Cultura Argentina y Latinoamericana;"
+    "Forma y Color I;Lenguaje Visual I;Producción en el Plano I;Producción en el Espacio I;"
+    "Problemática Histórica del Arte I;Práctica Docente I",
+    "Historia Social y Política de la Educación Argentina;Antropología Sociocultural;Didáctica de las Artes Visuales I;"
+    "Sujetos de la Educación I;Forma y Color II;Lenguaje Visual II;Producción en el Plano II;Producción en el Espacio II;"
+    "Gráfica y Técnicas de Impresión I;Problemática Histórica del Arte II;Práctica Docente II",
+    "Problemática Filosófica;Educación Sexual Integral;Didáctica de las Artes Visuales II;Sujetos de la Educación II;"
+    "Lenguaje Visual III;Producción en el Plano III;Producción en el Espacio III;Gráfica y Técnicas de Impresión II;"
+    "Problemática del Arte Argentino y Latinoamericano;Práctica Docente III",
+    "Ética y Trabajo Docente;Prácticas Investigativas;Estética;Proyecto de Producción en el Plano;"
+    "Proyecto de Producción en el Espacio;Gráfica y Técnicas de Impresión III;Tecnologías de la Imagen;"
+    "Estéticas Contemporáneas;Práctica Docente IV",
+])
+
+
+# Buenos Aires, Profesorado (y Tecnicatura Superior) en Tecnologías de Equipos e Instalaciones Electromecánicas
+# (Res. 4435/00, Annex I, as abc.gob.ar publishes it): the first year common to the four technology specialties and the
+# specialty's second to fourth years, transcribed from the structure tables (their names are split by hyphens across the
+# cells); the E.D.I. slots have no name and are left out. Every name must be said by the PDF.
+plan_pba_tecnologias_electromecanicas = _transcripto("38cd7a93f59977ecc7b36a6c08e9e86c", [
+    "Perspectiva Filosófico-Pedagógica I;Perspectiva Pedagógico-Didáctica I;Perspectiva Socio-Política;"
+    "Psicología y Cultura en la Educación;Aplicaciones de la Matemática a la Tecnología I;"
+    "Fundamentos Físicos de la Tecnología;Fundamentos Químicos de la Tecnología;Lenguaje Tecnológico I;"
+    "Teoría e Historia Social de la Tecnología;Práctica Docente I",
+    "Perspectiva Filosófico-Pedagógica II;Perspectiva Pedagógico-Didáctica II;"
+    "Psicología y Cultura del Alumno de Educación Polimodal;Aplicaciones de la Matemática a la Tecnología II;"
+    "Lenguaje Tecnológico II;Proyecto Tecnológico I;Electrotecnia y Electrónica;"
+    "Tecnología de los Materiales Mecánicos, Ensayos y Procesamientos Mecánicos;Práctica Docente II",
+    "Perspectiva Filosófico-Pedagógico-Didáctica;Perspectiva Político-Institucional;"
+    "Economía y Gestión de la Producción;Proyecto Tecnológico II;"
+    "Operación, Mantenimiento y Ensayo de Máquinas Térmicas;"
+    "Tecnología de los Materiales Eléctricos, Máquinas Eléctricas y Ensayos;Sistemas Neumáticos y Oleohidráulicos;"
+    "Resistencia y Cálculo de Elementos de Máquinas;Práctica Docente III",
+    "Emprendimientos Productivos;Dispositivos de Accionamiento y Control;"
+    "Ensayo y Mantenimiento de Equipos e Instalaciones de Servicios Auxiliares;Procesamiento Mecánico;"
+    "Proyecto Tecnológico III;Centrales Eléctricas y Canalizaciones;Práctica Docente IV",
+])
+plan_pba_tecnologias_electromecanicas.__name__ = "plan_pba_tecnologias_electromecanicas"
+
+
+# Misiones, technical degrees: designs the ministry's repository links, transcribed from their scanned tables by year.
+# Higiene y Seguridad is Res. 448/17; Economía Social, 105/15; Bromatología, 362/22 (cohorts 2023 to 2026); Gestión
+# Ambiental, 447/17; Seguridad Vial, 484/16. Telecomunicaciones (075/13) stays out: its file ends inside the third year.
+plan_misiones_higiene_seguridad = _transcripto("a496127f7eaf0f9f4a68d08e6c8bdcb6", [
+    "Administración de las Organizaciones;Psicología Laboral;Física I;Química I;Medios de Representación;"
+    "Medicina del Trabajo I;Normas de Seguridad I;Derecho del Trabajo;Práctica Profesionalizante I",
+    "Estadísticas;Física II;Química II;Inglés Técnico I;Ergonomía;Normas de Seguridad II;"
+    "Higiene Laboral y Medio Ambiente I;Medicina de Trabajo II;Práctica Profesionalizante II",
+    "Comunicación y Administración de Medios;Capacitación de Personal;Normas de Seguridad III;"
+    "Higiene Laboral y Medio Ambiente II;Inglés Técnico II;Control de Contaminación;"
+    "Práctica Profesionalizante III: Pasantías",
+    # A vertical line of the scan crosses these five; read in the picture and accepted by the user (2026-12-26).
+], sin_leer=("Administración de las Organizaciones", "Medicina del Trabajo I", "Práctica Profesionalizante II",
+             "Comunicación y Administración de Medios", "Práctica Profesionalizante III: Pasantías"))
+plan_misiones_higiene_seguridad.__name__ = "plan_misiones_higiene_seguridad"
+
+plan_misiones_economia_social = _transcripto("e7ed8519bbfe38ea38030b48f36a44c3", [
+    "Problemática Sociocultural y Antropológica;Lenguajes e Imaginarios Sociales;Informática Aplicada;"
+    "Territorio y Desarrollo Local;Economía Social I;Práctica Profesionalizante I;Economía General;"
+    "Problematización del mundo del Trabajo;Estadística Aplicada al Desarrollo local",
+    "Economía Social II;Comunicación y Participación Social;Metodología de la Investigación Social;"
+    "Taller de Programas y Proyectos;Procesos Productivos;Práctica Profesionalizante II;"
+    "Medio Ambiente, Territorio y Desarrollo Sustentable;Procesos Latinoamericanos del Desarrollo",
+    "Estado y Sociedad;Grupos, Organizaciones y Redes;Portugués;"
+    "Gestión, Administración y Planeamiento Estratégico en y de las Organizaciones de la Economía Social;"
+    "Práctica Profesionalizante III;Ética Profesional;Intercambios y Comercialización;Comunidades de Aprendizaje",
+])
+plan_misiones_economia_social.__name__ = "plan_misiones_economia_social"
+
+plan_misiones_bromatologia = _transcripto("ff58082c63654d64c4616ffb5b7bc85e", [
+    "Fundamentos de Química General;Química de los Alimentos;Legislación Alimentaria;Física Aplicada;"
+    "Matemática Aplicada;Introducción a la Bromatología;Microbiología de los Alimentos;Práctica Profesionalizante I",
+    "Tecnología de la Información y la Comunicación (TIC);Estadística Aplicada;Bioquímica de los Alimentos;"
+    "Inspección y Control de Calidad de los Alimentos;Bromatología I;"
+    "Seguridad e Higiene Industrial y del Medio Ambiente;Práctica Profesionalizante II;"
+    "Laboratorio de Análisis de Alimentos I",
+    "Lengua Extranjera: Portugués;Inclusión Educativa;Salud Pública;"
+    "Organización y Gestión de Microemprendimientos Alimentarios;Bromatología II;Toxicología Alimentaria;"
+    "Práctica Profesionalizante III;Laboratorio de Análisis de Alimentos II",
+])
+plan_misiones_bromatologia.__name__ = "plan_misiones_bromatologia"
+
+plan_misiones_gestion_ambiental = _transcripto("2241fdaf63a2e5fadb945d8e4f43649b", [
+    "Ecología General;Problemática Ambiental;Práctica Profesionalizante I;Matemática;Química General;TIC;"
+    "Introducción a la Biología;Química Ambiental;Física;Portugués;Ciencias de la Tierra",
+    "Gestión de los Recursos Naturales;Gestión Integral de los Residuos Sólidos Urbanos;"
+    "Economía, Ambiente y Sociedad;Inglés;Derecho Ambiental;Sistemas de Gestión y Seguridad Ambiental;Estadística;"
+    "Práctica Profesionalizante II",
+    "Evaluación de Impacto Ambiental;Proyecto de Gestión Ambiental;Ordenamiento Territorial y Planificación Ambiental;"
+    "Educación y Comunicación Ambiental;Ética Profesional;Práctica Profesionalizante III",
+], sin_leer=("Práctica Profesionalizante I",))  # read in the scan; accepted by the user, 2026-12-26
+plan_misiones_gestion_ambiental.__name__ = "plan_misiones_gestion_ambiental"
+
+plan_misiones_seguridad_vial = _transcripto("698e440673536b106b998f6d98ca23bc", [
+    "Primeros Auxilios Mecánicos;Primeros Auxilios Sanitarios;Ciudadanía y Seguridad Vial;Legislación de Tránsito;"
+    "Dibujo Técnico;Defensa Civil;Comunicación Social;Lengua Portuguesa I;Psicología Aplicada a la Conducción;"
+    "Prevención y Seguridad Vial",
+    "Planeamiento Urbano y Tránsito I;Conducción del Automóvil;Historia Regional y Mercosur;Lengua Portuguesa II;"
+    "Química;Física;Informática I;Rutas y Señalización;Verificación Vehicular",
+    "Planeamiento Urbano y Tránsito II;Transporte de Sustancias Peligrosas;Educación Vial y Promoción Multimedial;"
+    "Ambiente Urbano y Rural;Sociología, Ética y Deontología Profesional;Procedimientos Administrativos;"
+    "Práctica Profesional;Planificación Estratégica de Educación y Seguridad Vial",
+])
+plan_misiones_seguridad_vial.__name__ = "plan_misiones_seguridad_vial"
+
+
+def plan_formosa_listado(texto):
+    """Formosa's list of a technical degree ("Año Materia Hr cat. total Hr cat. semanal Formato Período"), one unit a
+    line. The "Espacio de Definición Institucional" is each institute's own and is left out."""
+    filas = []
+    for linea in texto.splitlines():
+        m = re.match(r"\s*([1-4])\s+(\S.*?)\s+\d{2,3}\s+\d{1,2}\s+(?:Asignatura|Taller|Seminario|Laboratorio|Módulo)\b", linea)
+        if m and "definición institucional" not in m[2].lower():
+            filas.append((" ".join(m[2].split()), int(m[1])))
+    return filas
+
+
+# Buenos Aires, technical degrees of the arts schools: Res. 13253/99 (visual arts, from the province's catalogue of norms)
+# and 13255/99 (acting). Their tables run the units side by side, so they are transcribed. Each "Espacio Institucional" and
+# Ilustración's three "Espacios de Especialización" are each school's own and are left out.
+plan_pba_actor = _transcripto("6c972c38a9b741c6d8e656e0e05758d8", [
+    "Movimiento I;Voz I;Maquillaje I;Teatro y Literatura Dramática I;Teorías de la percepción y comunicación;"
+    "Actuación I",
+    "Movimiento II;Voz II;Maquillaje II;Escenografía;Teatro y Literatura Dramática II;"
+    "Teorías y tendencias teatrales contemporáneas;Análisis del espectáculo;Actuación II",
+    "Movimiento III;Voz III;Organización y gestión de espectáculos;Teatro y Literatura Dramática III;"
+    "Arte, cultura y estética del mundo contemporáneo;Actuación III",
+])
+plan_pba_actor.__name__ = "plan_pba_actor"
+plan_pba_actor.titulo, plan_pba_actor.anios = "Tecnicatura Superior", 3
+
+plan_pba_diseno_grafico = _transcripto("fb63f51665b7a6bf01959a96aba759a5", [
+    "Tipografía I;Gráfica asistida por Computadora I;Dibujo;Percepción Visual;Taller de Texto;"
+    "Historia del Arte y el Diseño;Comunicación;Taller de Diseño I",
+    "Tipografía II;Gráfica asistida por Computadora II;Tecnología I;Semiología de la Imagen;"
+    "Historia del Diseño;Organización de las Instituciones;Taller de Diseño II",
+    "Taller de Multimedia;Fotografía;Tecnología II;Sociología de la Comunicación;Etica y legislación;"
+    "Taller de Diseño III y Proyecto",
+])
+plan_pba_diseno_grafico.__name__ = "plan_pba_diseno_grafico"
+plan_pba_diseno_grafico.titulo, plan_pba_diseno_grafico.anios = "Tecnicatura Superior", 3
+
+plan_pba_fotografia = _transcripto("fb63f51665b7a6bf01959a96aba759a5", [
+    "Fotografía I;Tecnología I;Fotografía Digital I;Laboratorio Monocromo;Percepción Visual;"
+    "Medios Audiovisuales I;Historia de la Fotografía y la Cultura I;Comunicación",
+    "Fotografía II;Tecnología II;Fotografía Digital II;Luminotecnia;Semiología de la Imagen;"
+    "Medios Audiovisuales II;Historia de la Fotografía y la Cultura II",
+    "Fotografía III;Laboratorio Color;Taller de Preimpresión;Taller de Impresión;Iluminación aplicada;"
+    "Taller de Texto;Medios Audiovisuales III;Historia de la Fotografía y la Cultura III;Etica y Legislación;"
+    "Diseño y Fotografía",
+    "Fotografía de Medio y Gran Formato;Fotografía en el área de prensa;Fotografía en área científica;"
+    "Proyectos de fotografía;Arte, cultura y estética en el mundo contemporáneo",
+])
+plan_pba_fotografia.__name__ = "plan_pba_fotografia"
+plan_pba_fotografia.titulo, plan_pba_fotografia.anios = "Tecnicatura Superior", 4
+
+plan_pba_ilustrador = _transcripto("fb63f51665b7a6bf01959a96aba759a5", [
+    "Dibujo I;Diseño Gráfico;Gráfica asistida por Computadora I;Técnicas Bidimensionales de Ilustración I;"
+    "Percepción Visual;Taller de Texto;Historia del Arte y el Diseño;Comunicación;Taller de Ilustración I",
+    "Dibujo II;Tecnología I;Gráfica asistida por Computadora II;Técnicas Bidimensionales de Ilustración II;"
+    "Semiología de la Imagen;Taller de Sonido;Historia de la Ilustración;Taller de Ilustración II",
+    "Dibujo III;Fotografía;Imagen Digital;Técnicas tridimensionales de Ilustración;"
+    "Sociología de la Comunicación;Etica y legislación;Taller de Ilustración III",
+    "Taller de Ilustración aplicada;Arte, cultura y estética en el mundo contemporáneo",
+])
+plan_pba_ilustrador.__name__ = "plan_pba_ilustrador"
+plan_pba_ilustrador.titulo, plan_pba_ilustrador.anios = "Tecnicatura Superior", 4
+
+# Res. 3100/00, annex III: three years of its own. The one-year "Formación Básica" (annex I) is an entry requirement
+# shared by all the stage-design careers, not a year of this one: that is why its units start at "II".
+plan_pba_escenografo = _transcripto("2a2ecaf77cfa075ef16f388bf457e209", [
+    "Dibujo, Pintura y Composición Escenográfica II;Escenografía II;Iluminación I;Arte y Arquitectura II;Música;"
+    "Historia del Traje II;Fundamentos del Diseño II;Teorías y tendencias teatrales contemporáneas;"
+    "Teatro y Literatura Dramática II",
+    "Dibujo, Pintura y Composición Escenográfica III;Escenografía III;Iluminación II;Arte y Arquitectura III;Cine;"
+    "Historia del Traje III;Análisis del Espectáculo;Teatro y Literatura Dramática III",
+    "Producción;Vestuario I;Escenografía y Realización;Escenotecnia;Iluminación;Vestuario II;Escenografía",
+], sin_leer=("Arte y Arquitectura II", "Dibujo, Pintura y Composición Escenográfica III"))  # accepted by the user, 2026-12-26
+plan_pba_escenografo.__name__ = "plan_pba_escenografo"
+plan_pba_escenografo.titulo, plan_pba_escenografo.anios = "Tecnicatura Superior", 3
+
+# Res. 283/03. Fourth year's three workshops are "Práctica Profesional IV (Taller Principal)", etc. in the scan.
+plan_pba_realizador = _transcripto("d947ce8e35fa6c614c0fad2908abd881", [
+    "Lenguaje Visual I;Historia del Arte I;Perspectiva Filosófica;Dibujo I;Pintura I;Escultura I;Grabado I",
+    "Lenguaje Visual II;Historia del Arte II;Teorías de la Percepción y la Comunicación;Dibujo II;Pintura II;"
+    "Escultura II;Grabado II",
+    "Medios Audiovisuales;Historia del Arte III y Proyecto de Análisis;Dibujo III;Pintura III;Escultura III;"
+    "Grabado III;Proyecto",
+    "Arte, Cultura y Estética del Mundo Contemporáneo;Dibujo IV;Taller Principal;Taller Complementario I;"
+    "Taller Complementario II",
+], sin_leer=("Taller Principal", "Taller Complementario I", "Taller Complementario II"))  # the user's yes, 2026-12-26
+plan_pba_realizador.__name__ = "plan_pba_realizador"
+plan_pba_realizador.titulo, plan_pba_realizador.anios = "Tecnicatura Superior", 4
+
+plan_pba_ceramista = _transcripto("fb63f51665b7a6bf01959a96aba759a5", [
+    "Dibujo;Química Aplicada;Alfarería;Moldería I;Lenguaje Visual I;Historia del Arte I;Cerámica",
+    "Proyecto y Diseño Cerámico I;Tecnología aplicada a la Cerámica I;Moldería II;Lenguaje Visual II;"
+    "Teoría de la Percepción y la Comunicación;Historia del Arte II;Cerámica y Alfarería",
+    "Proyecto y Diseño Cerámico II;Tecnología aplicada a la Cerámica II;"
+    "Artes, culturas y estéticas en el mundo contemporáneo;Historia de la Cerámica y Proyecto de análisis;"
+    "Cerámica – Moldería – Alfarería",
+])
+plan_pba_ceramista.__name__ = "plan_pba_ceramista"
+plan_pba_ceramista.titulo, plan_pba_ceramista.anios = "Tecnicatura Superior", 3
+
+plan_pba_vitralista = _transcripto("fb63f51665b7a6bf01959a96aba759a5", [
+    "Dibujo;Química Aplicada;Esmaltes sobre Vidrio;Lenguaje Visual I;Historia del Arte I;Vitral I",
+    "Proyecto y Diseño del Vitral I;Tecnología Aplicada al Vitral I;Termomoldeado del Vidrio;"
+    "Lenguaje Visual II;Teoría de la Percepción y la Comunicación;Historia del Arte II;Vitral II",
+    "Proyecto y Diseño del Vitral II;Tecnología Aplicada al Vitral II;Escultura en Vidrio;"
+    "Artes, culturas y estéticas contemporáneas;Historia del Arte III;Vitral III",
+])
+plan_pba_vitralista.__name__ = "plan_pba_vitralista"
+plan_pba_vitralista.titulo, plan_pba_vitralista.anios = "Tecnicatura Superior", 3
+
+# Res. 13235/99, the music technical degrees (four years), read from the annexes the Conservatorio de Bahía Blanca publishes.
+plan_pba_instrumentista_superior = _transcripto("75d7ab59ced88ad054ef528a7ad6f026", [
+    "Instrumento I;Instrumento armónico;Conjunto de Cámara I;Espacio Institucional alternativo I;"
+    "Taller de Trabajo Corporal;Elementos Técnicos de la Música I;Historia de la Música I",
+    "Instrumento II;Conjunto de Cámara II;Espacio Institucional Alternativo II;Taller de Música Popular;"
+    "Elementos Técnicos de la Música II;Historia de la Música II",
+    "Instrumento III;Conjunto de Cámara III;Acústica;Técnicas de Improvisación;"
+    "Elementos Técnicos de la Música III;Historia de la Música III",
+    "Instrumento IV;Conjunto de Cámara IV;Medios Electroacústicos;Elementos Técnicos de la Música IV;"
+    "Historia de la Música Argentina y Latinoamericana;Literatura;Artes Visuales",
+])
+plan_pba_instrumentista_superior.__name__ = "plan_pba_instrumentista_superior"
+plan_pba_instrumentista_superior.titulo, plan_pba_instrumentista_superior.anios = "Tecnicatura Superior", 4
+
+plan_pba_cantante_superior = _transcripto("d94ada322d4352f14195dfb172d187e1", [
+    "Canto I;Instrumento armónico;Conjunto de Cámara I;Repertorio I;Práctica Escénica I;"
+    "Elementos Técnicos de la Música I;Historia de la Música I",
+    "Canto II;Conjunto de Cámara II;Repertorio II;Práctica Escénica II;Elementos Técnicos de la Música II;"
+    "Taller o Seminario",
+    "Canto III;Conjunto de Cámara III;Repertorio III;Acústica;Elementos Técnicos de la Música III;"
+    "Historia de la Música III",
+    "Canto IV;Repertorio IV;Conjunto de Cámara IV;Medios Electroacústicos;Elementos Técnicos de la Música IV;"
+    "Historia de la Música Argentina y Latinoamericana;Literatura;Artes Visuales",
+])
+plan_pba_cantante_superior.__name__ = "plan_pba_cantante_superior"
+plan_pba_cantante_superior.titulo, plan_pba_cantante_superior.anios = "Tecnicatura Superior", 4
+
+plan_pba_musica_popular = _transcripto("308390d09ff96169da9da2e7dd39ee0f", [
+    "Instrumento – Canto I (género);Instrumento – Canto I (género complementario 1);"
+    "Instrumento – Canto I (género complementario 2);Instrumento armónico I;"
+    "Práctica de Conjunto vocal e instrumental;Taller de Trabajo Corporal;Elementos Técnicos de la Música I;"
+    "Historia de la Música I",
+    "Instrumento – Canto II;Instrumento armónico II;Práctica de Conjunto del género I;"
+    "Elementos Técnicos del Género I;Historia de la Música II",
+    "Instrumento Canto III;Práctica de Conjunto del Género II;Acústica;Elementos Técnicos del Género II;"
+    "Historia del Género;Música Latinoamericana I",
+    "Instrumento – Canto de Género IV;Práctica de Conjunto del Género III;Medios Electroacústicos;"
+    "Arreglos Vocales e Instrumentales;Elementos Técnicos del Género III;Música Latinoamericana II;"
+    "Medios Audiovisuales",
+])
+plan_pba_musica_popular.__name__ = "plan_pba_musica_popular"
+plan_pba_musica_popular.titulo, plan_pba_musica_popular.anios = "Tecnicatura Superior", 4
+
+
+# Chaco, Profesorado de Educación Especial con Orientación en Discapacidad Intelectual (Res. 7629/14 M.E.C.C. y T.,
+# Annex I: the plan of the design approved by Res. 7591/14), as San Fernando Rey's IES publishes it: its 37 units by
+# year, transcribed (the table's field column cuts several names in two); every name must be said by the PDF.
+plan_chaco_especial_intelectual = _transcripto("cc87a9816a7c0960299e2bb331c35bf2", [
+    "Pedagogía;Alfabetización Académica;Didáctica General;Neurociencia y Aprendizaje;Sujetos de la Educación Especial;"
+    "Problemática Contemporánea de la Educación Especial;Lengua y Literatura;Matemática;Práctica Docente I",
+    "Psicología Educacional;Filosofía;Tecnología de la Información y de la Comunicación en Educación;"
+    "Cultura y Lengua Originarias;Matemática y su Didáctica;Lengua y Literatura y su Didáctica;Educación Psicomotriz;"
+    "Alfabetización Inicial;Desarrollo del Lenguaje;Diversidad Funcional;Práctica Docente II",
+    "Sociología de la Educación;Historia y Política de la Educación Latinoamericana, Argentina y Chaqueña;"
+    "Ciencias Sociales y su Didáctica;Ciencias Naturales y su Didáctica;Abordaje Pedagógico I;TIC en Educación Especial;"
+    "Educación Sexual Integral (ESI);Práctica Docente III",
+    "Formación en Derechos Humanos, Ética y Ciudadanía;Educación Rural;Arte en Educación Especial I: Artes Visuales;"
+    "Arte en Educación Especial II: Expresión Corporal y Musical;"
+    "Detección de Barreras al Aprendizaje y la Participación;Subjetividad y Discapacidad;Abordaje Pedagógico II;"
+    "Formación Pre Profesional y Ocupacional;Residencia",
+])
+plan_chaco_especial_intelectual.__name__ = "plan_chaco_especial_intelectual"
+
+
+# Corrientes, Profesorado de Educación Física (R.M. 2614/15, which the ISEF "Antonio A. Álvarez" and Bella Vista's
+# institute both name as their plan; the design on mec.gob.ar is the earlier one, of 2010): the 35 units by year of the
+# annex of correlatives the ISEF publishes as text, the same as the resolution's tables, which its page of the plan
+# gives as pictures. The two "E.D.I." of fourth year are each institute's own pick and are left out.
+plan_corrientes_educacion_fisica = _transcripto("d310bb4b8047bc152c6529c9967c544f", [
+    "Pedagogía;Didáctica General;Lectura y Escritura Académica;Anatomía Funcional y Biomotricidad;"
+    "Prácticas Gimnásticas y Expresivas;Juego y Recreación;Deporte Individual (Atletismo);Deportes Colectivos I;"
+    "Práctica Docente I",
+    "Psicología Educacional;Historia Latinoamericana y Argentina;TIC;Didáctica Específica I (N Inicial y Primaria);"
+    "Sujeto de la Educación (Inicial y Primaria);Fisiología y Motricidad;Deportes Colectivos II;"
+    "Historia e Investigación en la Educ. Física;Práctica Docente II",
+    "Filosofía de la Educación;Historia y Política de la Educación Argentina;TIC en la Enseñanza;"
+    "Didáctica Específica II (N. Secundario);Sujeto de la Educación (Nivel Secundario);Sociología de la Educación;"
+    "Prácticas Acuáticas;Deportes Colectivos III (Fútbol, Rugby, Softbol);Prácticas en Ambientes Naturales I;"
+    "Práctica Docente III",
+    "Práctica en Ambientes Naturales II;Educ. Física en la Educ. Especial;Teoría del Entrenamiento I;"
+    "Cs. de la Salud y ESI;Teoría del Entrenamiento II;Ética y Ciudadanía;Residencia Docente",
+])
+plan_corrientes_educacion_fisica.__name__ = "plan_corrientes_educacion_fisica"
+
+
+# Salta, Profesorado de Inglés (Res. 1219/19): the 34 units by year of the annex of correlatives (Disposición Conjunta
+# 129 y 143/2019), a cleaner scan than the design's own, read by eye; the "EDI" of fourth year is left out. The verifier's
+# OCR breaks nine names over the lines of their narrow cells, so the plan stays DORMANT until the user accepts them
+# (``sin_leer``): Gramática Inglesa I; Práctica Docente I, III and IV; Lengua Inglesa III and IV; the two Didáctica
+# Especial; Historia de la Cultura II.
+plan_salta_ingles = _transcripto("35e789bf8573989f2cb7cb6689f47838", [
+    "Pedagogía;Psicología Educacional;Didáctica General;Lectura y Escritura Académica en Lengua Castellana;"
+    "Lengua Inglesa I;Gramática Inglesa I;Fonética Inglesa;Práctica Docente I: Contexto, Comunidad y Escuela",
+    "Historia Argentina y Latinoamericana;Sociología de la Educación;"
+    "Tecnologías de la Información y de la Comunicación (TIC);Lengua Inglesa II;Gramática Inglesa II;"
+    "Fonética Inglesa II;Sujetos de la Educación;Producción de Textos;"
+    "Práctica Docente II: Gestión Institucional, Currículum y Enseñanza",
+    "Historia y Política de la Educación Argentina;Educación Sexual Integral;Filosofía;Historia de la Cultura I;"
+    "Lengua Inglesa III;Literatura de la Lengua Inglesa I;Lingüística;"
+    "Didáctica Especial de la Lengua Inglesa en el Nivel Inicial y Educación Primaria;"
+    "Didáctica Especial de la Lengua Inglesa en el Nivel Secundario y Modalidades;"
+    "Práctica Docente III: Práctica y Residencia en el Nivel Inicial y Primario",
+    "Ética y Deontología de la Profesión Docente;Inclusión Educativa;Historia de la Cultura II;Lengua Inglesa IV;"
+    "Literatura de la Lengua Inglesa II;Análisis del Discurso;"
+    "Práctica Docente IV: Residencia Pedagógica en el Nivel Secundario",
+])
+plan_salta_ingles.__name__ = "plan_salta_ingles"
+
+
+# Catamarca, Profesorado de Música (DCJ 2014, 4160 class hours in four years): the 39 units of its "Estructura curricular por
+# año de estudios", whose tables break the names over several lines; the "EDI" of first year is left out. The table repeats
+# "Instrumento Principal (1)" and "Instrumento Complementario (2)" every year: they carry the number (I to IV, I to III)
+# that the sheet of each one gives them. The optional units (Música Vocal, Creación Musical, Producción Final) go once.
+plan_catamarca_musica = _transcripto("4a6f5a61ce45c35cf254ce8a9ca46fc9", [
+    "Pedagogía;Psicología Educacional;Instrumento Principal I;Instrumento Complementario I;Lenguaje Musical;"
+    "Formación Vocal y Canto;Prácticas instrumentales en conjuntos convencionales y no convencionales;"
+    "Práctica de producción musical I;Música y contextos I;Escuela y Comunidad",
+    "Didáctica General;Sociología de la Educación;Sujeto de educación inicial, primaria y secundaria;"
+    "Instrumento Principal II;Instrumento Complementario II;Conjunto vocal - Conjunto Instrumental;"
+    "Música y contextos II;Didáctica de la Música I;Práctica de producción musical II;Institución Escolar;"
+    "Programación Curricular",
+    "Historia y Política de la Educación Argentina;Filosofía de la Educación;Instrumento Principal III;"
+    "Instrumento Complementario III;Música y contexto III;Música Vocal I;Didáctica de la Música II;"
+    "Prácticas de Producción Musical III;Prácticas de Enseñanza",
+    "Ética Profesional;Tecnología de la Información y la Comunicación;Instrumento Principal IV;"
+    "Didáctica de la música para sujetos con N. E. E.;Creación Musical;Tecnología musical básica;Producción Final;"
+    "Práctica Docente y Residencia;Música Vocal II",
+])
+plan_catamarca_musica.__name__ = "plan_catamarca_musica"
+
+
+# Neuquén, Profesorado de Música: the province's Plan N° 662 (in force since 2017), which the five music schools that
+# give the career follow (the ESMN and its Zapala annex, Zapala's, Chos Malal's and San Martín de los Andes' schools).
+# Transcribed from the Consejo Provincial de Educación's plan (60 spaces in four years), as the Zapala school's INFoD
+# page names them; the two optional seminars of the fourth year are one space each.
+plan_neuquen_musica_662 = _transcripto_de_pagina([
+    "Audioperceptiva I;Instrumento Armónico I (Piano o Guitarra);Instrumento Armónico Popular I (Piano o Guitarra);"
+    "Canto I;Flauta Dulce/Aerófonos Andinos y Ensamble;Instrumento Popular de Percusión y Ensamble;Expresión Corporal;"
+    "Informática y Nuevos Medios I;Didáctica General;Taller de Lectura, Escritura y Oralidad;"
+    "Taller de Práctica Institucional y Construcción de la Identidad Profesional;Psicología General;Pedagogía General;"
+    "Sujeto del Aprendizaje I;Historia Argentina Contemporánea",
+    "Audioperceptiva II;Elementos de Análisis Musical I;Instrumento Armónico II (Piano o Guitarra);"
+    "Instrumento Armónico Popular II (Piano o Guitarra);Canto II;Coro;Historia de la Música I;"
+    "Informática y Nuevos Medios II;Expresión Teatral;"
+    "Taller de Práctica Docente y Construcción de la Identidad Profesional I;Sujeto del Aprendizaje II;"
+    "Didáctica de la Música para Nivel Inicial;Historia Social de la Educación;Didáctica de la Música para Nivel Primario",
+    "Elementos de Análisis Musical II;Instrumento Armónico III (Piano o Guitarra);Danzas Folklóricas;"
+    "Instrumento Popular Complementario I;Canto III;Instrumento de Rock / Jazz;Dirección Coral;Historia de la Música II;"
+    "Taller de Práctica Docente y Construcción de la Identidad Profesional II;Instituciones Educativas;"
+    "Didáctica de la Música para Nivel Medio;Praxis y Elementos Técnicos en la Música Popular I (Latinoamericana);"
+    "Sociología de la Educación;Ensamble con Orientación Popular I (Latinoamericana);Filosofía de la Educación",
+    "Canto IV;Técnicas de Improvisación;Elementos de Análisis Musical III;"
+    "Metodología de la Investigación con fines Educativos y Artísticos;Instrumento Popular Complementario II;"
+    "Historia Social del Arte;Residencia en Nivel Inicial;Praxis y Elementos Técnicos en la Música Popular II (Tango / Rock);"
+    "Taller de la Práctica Vocal Instrumental y de Recursos Musicales para Nivel Inicial y Primario;"
+    "Residencia en Nivel Primario;Estéticas Contemporáneas;Residencia en Nivel Medio;Seminario optativo;"
+    "Ensamble con Orientación Popular II (Tango / Rock);"
+    "Taller de la Práctica Vocal Instrumental y de Recursos Musicales para Nivel Medio;Seminario Taller",
+])
+plan_neuquen_musica_662.__name__ = "plan_neuquen_musica_662"
+
+
+# Salta, Profesorados de Educación Secundaria en Física (Res. 2290/14), Química (Res. 511/14) and Biología (Res. 510/14):
+# the scanned designs of the province's DGES, whose "Estructura curricular" tables (one per year, numbered 1 to 40) the
+# OCR breaks; transcribed by eye and checked against each unit's sheet ("Denominación"). The three share the general
+# training and the first three Prácticas. Química's "E.D.I." of fourth year is left out (each institute's own); Física's
+# "Unidad Variable Complementaria" is one unit whose content the institute picks among four.
+_SALTA_GENERAL = [
+    "Pedagogía;Didáctica General;Psicología Educacional;Lectura y Escritura Académica",
+    "Sociología de la Educación;Historia Argentina y Latinoamericana;Tecnologías de la Información y la Comunicación",
+    "Historia y Política de la Educación Argentina;Filosofía;Inclusión Educativa en el Nivel Secundario",
+    "Formación Ética y Ciudadana;Educación Sexual Integral",
+]
+_SALTA_PRACTICAS = ["Práctica Docente I: Contexto, Comunidad y Escuela",
+                    "Práctica Docente II: Gestión Institucional, Currículum y Enseñanza",
+                    "Práctica Docente III: Prácticas de Enseñanza"]
+
+
+def _salta_secundaria(huella, especificos):
+    return _transcripto(huella, [_SALTA_GENERAL[i] + ";" + especificos[i] + (";" + _SALTA_PRACTICAS[i] if i < 3 else "")
+                                 for i in range(4)])
+
+
+plan_salta_fisica = _salta_secundaria("5a7016dde700e6410ce0c41ca0a7e729", [
+    "Física I;Matemática I;Introducción a la Química;Álgebra y Geometría Analítica",
+    "Sujetos de la Educación Secundaria;Matemática II;Didáctica Especial de la Física;Biología General;Física II",
+    "Física III;Química Orgánica y Biológica;Física Experimental I;Fisicoquímica I;"
+    "Problemática de la Enseñanza de la Física en la Escuela Secundaria;Probabilidad y Estadística",
+    "Historia y Epistemología de la Física;Astrofísica;Física Experimental II;Física IV;Unidad Variable Complementaria;"
+    "Fisicoquímica II;Práctica Docente IV: Residencia",
+])
+plan_salta_fisica.__name__ = "plan_salta_fisica"
+
+plan_salta_quimica = _salta_secundaria("fd8df45ceb2115f97e5eb75cbc13d8aa", [
+    "Fundamentos de Química General I;Fundamentos de Química General II;Matemática;Laboratorio I",
+    "Sujetos de la Educación Secundaria;Química Inorgánica;Química Orgánica I;Didáctica Especial de la Química;Física;"
+    "Laboratorio II",
+    "Química Analítica;Química Biológica;Fisicoquímica;Biología;Química Orgánica II;Geología",
+    "Problemática de la Enseñanza de la Química en la Escuela;Química Industrial;Química Ambiental y Salud;"
+    "Química de los Alimentos;Investigación Científica en el Contexto Escolar;Estadística;"
+    "Historia y Epistemología de la Química;Práctica Docente IV: Residencia en el Nivel Secundario",
+])
+plan_salta_quimica.__name__ = "plan_salta_quimica"
+
+plan_salta_biologia = _salta_secundaria("fabcbcd89e05a99957ad5b552395a6b9", [
+    "Biología General;Matemática y Estadística;Química General;Física Aplicada a la Biología",
+    "Sujetos de la Educación;Morfología y Diversidad Vegetal;Ciencias de la Tierra;Química Orgánica y Biológica;"
+    "Didáctica de la Biología y las Ciencias Naturales",
+    "Morfología y Diversidad Animal;Genética;Biología Celular y Molecular;Microbiología y Micología;Fisiología Vegetal",
+    "Problemáticas de la Enseñanza de la Biología;Evolución;Ecología y Etología;Fisiología Humana y Animal;"
+    "Educación Sanitaria y Ambiental;Investigación Científica en el Contexto Escolar;"
+    "Epistemología de las Ciencias Naturales e Historia de la Biología;Práctica Docente IV: Residencia en el Nivel Secundario",
+])
+plan_salta_biologia.__name__ = "plan_salta_biologia"
+
+
+# Santiago del Estero, Profesorado de Educación Secundaria en Inglés: ISFD 1's page of the plan gives its four years as
+# pictures (one per year, 33 units numbered in order), the same page layout as its rural Primaria.
+plan_sgo_ingles_isfd1 = _transcripto_de_imagenes_de_pagina(
+    [("1_de_ingles.jpg", "f770e1811cbf49d7c81670f34eb137e0"), ("2_de_ingles.jpg", "1cbafad3c8f9f4753234c996b7842e04"),
+     ("3_de_ingles.jpg", "b1cb718c10ed612b04359ea324cbebb4"), ("4_de_ingles.jpg", "55cded6c8620bc007773aa4411f7e5d1")],
+    [
+        "Pedagogía;Psicología Educacional;Alfabetización Académica;Historia Argentina y Latinoamericana;"
+        "Historia de la educación y política educacional argentina;"
+        "Práctica I: La Institución Educativa, aproximaciones desde un enfoque investigativo;"
+        "Prácticas discursivas en inglés I;Gramática inglesa I;Fonética y Fonología I",
+        "Sociología de la Educación;Tecnología de la Información y la Comunicación;Didáctica General;"
+        "Práctica II: Currículum, Sujetos y Contextos, Aproximaciones desde un enfoque investigativo;"
+        "Prácticas discursivas en inglés II;Gramática inglesa II;Fonética y Fonología II;Sujetos del aprendizaje",
+        "Filosofía;Integración e Inclusión Educativa;"
+        "Práctica III: Programación Didáctica y Gestión de Micro-experiencias de enseñanza para Nivel Primario y Secundario;"
+        "Prácticas discursivas en inglés III;Lingüística general;Análisis del discurso;"
+        "Literatura de pueblos de habla inglesa I;Didáctica de la enseñanza del inglés;"
+        "Estudios socioculturales de los pueblos de habla inglesa",
+        "Formación Ética y Ciudadana;Educación Sexual Integral;"
+        "Residencia y Sistematización de Exp. Diseño, enseñanza y evaluación;Prácticas discursivas en inglés IV;"
+        "Literatura de pueblos de habla inglesa II;Psicolingüística;Sociolingüística",
+    ])
+plan_sgo_ingles_isfd1.__name__ = "plan_sgo_ingles_isfd1"
+plan_sgo_ingles_isfd1.base = "https://isfd1-sgo.infd.edu.ar/sitio/plan-de-estudios/"
+
+# The private Instituto San José of Santiago publishes its own Inglés plan as text: 33 numbered units (the subjects of
+# learning and the didactics split in two, Lingüística I and II) plus Teología I to IV, one a year. Its "DI" spaces,
+# the institute's own definition, stay out.
+plan_sgo_ingles_san_jose = _transcripto_de_pagina([
+    "Pedagogía;Psicología educacional;Alfabetización Académica;Historia Argentina y Latinoamericana;"
+    "Historia de la educación y pol. educ. argentina;Práctica I;Prácticas discursivas en Inglés I;Gramática Inglesa I;"
+    "Fonética y Fonología I;Teología I",
+    "Sociología de la educación;Tecnología de la Información y la Comunicación;Didáctica General;Práctica II;"
+    "Prácticas Discursivas en Inglés II;Gramática Inglesa II;Fonética y Fonología II;Sujetos del aprendizaje I;"
+    "Sujetos del aprendizaje II;Teología II",
+    "Filosofía;Integración e Inclusión educativa;Práctica III;Prácticas discursivas en Inglés III;Lingüística I;"
+    "Literatura de pueblos de habla inglesa I;Didáctica de la enseñanza del inglés I;"
+    "Didáctica de la enseñanza del inglés II;Estudios sociológicos de los pueblos de habla inglesa;Teología III",
+    "Educación Sexual Integral;Formación Ética y Ciudadana;Residencia y Sistematización de experiencias;"
+    "Prácticas discursivas en Inglés IV;Literatura de pueblos de habla inglesa II;Lingüística II;Teología IV",
+])
+plan_sgo_ingles_san_jose.__name__ = "plan_sgo_ingles_san_jose"

@@ -1,0 +1,50 @@
+﻿universidad;carrera;posgrado_id;donde_buscar;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas
+UNJu;Especialización en Docencia Superior;b810e21d-15ff-418d-b460-752c8342de07;https://unju.edu.ar/especialista_docencia_superior.html;https://www.fhycs.unju.edu.ar/secretaria_posgrado/posgrado_articulo.php?id=29;"Debates pedagógicos contemporáneos
+Política, organización y gestión de la Educación Superior
+Diversidad y Educación
+Prácticas de Escritura en Educación Superior
+Sujeto del aprendizaje en el nivel de Educación Superior
+Teoría y diseño curricular en Educación Superior
+Enseñanza en el nivel de Educación Superior
+Análisis y reflexión de la práctica docente
+La evaluación de los aprendizajes en Educación Superior
+Enseñanza de Educación Superior mediada por tecnologías
+Investigación Educativa
+Intervención pedagógica y dispositivos de formación para Educación Superior
+Proyecto de Memoria Docente";IA (Claude, texto de la página);;"Ficha de la Secretaría de Posgrado de la FHyCS: 'Trece Módulos Presenciales' en tres ejes (el último incluye el Proyecto de Memoria Docente); tres cuatrimestres, sin año por módulo"
+UNMdP;Especialización en Pesquerías Marinas;95ec0d32-9de6-458b-90cf-eb99ac8bb231;https://exactas.mdp.edu.ar/escuela-de-postgrado/carreras-de-posgrado/especializacion-en-pesquerias-marinas;http://digesto.mdp.edu.ar/archivos/40766.pdf;"1 | Métodos y Conceptos en la Biología Pesquera
+1 | Diversidad de Recursos Marinos de Argentina
+1 | Administración de Pesquerías
+1 | Introducción a la Economía Pesquera
+1 | Oceanografía Física Aplicada a Procesos Biológico-Pesqueros
+1 | Pesquerías Marinas
+1 | Modelos de Evaluación de Recursos Pesqueros
+2 | Tecnología de Productos Pesqueros
+2 | Epistemología de la Investigación Científica
+2 | Ecología cuantitativa
+2 | Ecología Pesquera y Reproductiva
+2 | Cambio Climático Global: impactos físicos y ecológicos
+2 | Introducción al Diseño de Muestreo
+2 | Modelos Lineales. Análisis de Datos de Captura y Esfuerzo
+2 | Puntos Biológicos de Referencia
+2 | Programación y Métodos Numéricos
+2 | Estimación de Parámetros y Evaluación de Incertidumbre
+2 | Artes de Pesca
+2 | Adquisición y Procesamiento de Datos Oceanográficos
+2 | Hidroacústica Pesquera
+2 | Procesos de Certificación en Pesquerías";IA (Claude, texto del PDF);;"RR 3452/2020 (plan vigente según la ficha): ciclos 1 y 2 en el año 1, ciclo 3 en el año 2 con los cursos optativos del Anexo IV (80 hs mínimo); sin el Trabajo Final"
+UNT;Maestría en Estadística Aplicada;5ac34db3-20c6-428c-a223-6a4ef6134589;https://face.unt.edu.ar/web/posgrados/posgrados/maestria-en-estadistica-aplicada/;https://face.unt.edu.ar/web/posgrados/wp-content/uploads/sites/3/2025/06/Maestria-en-Estadistica-Rectificativa-3-5.pdf;"1 | Estadística Descriptiva
+1 | Probabilidades
+1 | Inferencia Estadística
+1 | Fundamentos de Estadística
+1 | Muestreo
+1 | Taller de Introducción a la Metodología de Investigación Científica
+1 | Taller de R
+1 | Taller de Tópicos de Bioestadística
+2 | Análisis Estadístico Multivariado
+2 | Estadística No Paramétrica
+2 | Modelos Lineales Generalizados
+2 | Series Cronológicas
+2 | Temas de Estadística Aplicada
+2 | Investigaciones y Seminarios
+2 | Seminarios de Tesis y Trabajo de Tesis";IA (Claude, OCR del PDF);;"Anexo IF-2024-131060709 (RESOL-2025-547-APN-SE#MCH): primer y segundo ciclo; las dos optativas se eligen de una lista de 8, no cargadas"

@@ -50,6 +50,26 @@ REINTENTO = 7 * 24 * 3600
 HILOS = 6
 
 
+def _con_la_codificacion_de_la_pagina(respuesta: Any) -> str | None:
+    """The page decoded as its own ``<meta charset>`` says, when the header names no encoding and it is not
+    UTF-8 (Institución Cervantes' plans are ISO-8859-1: every accent was lost); None otherwise."""
+    if respuesta.charset_encoding:
+        return None
+    contenido = respuesta.content
+    declarada = re.search(rb"(?i)<meta[^>]+charset=[\"']?([\w-]+)", contenido[:4096])
+    if not declarada:
+        return None
+    try:
+        contenido.decode("utf-8")
+        return None
+    except UnicodeDecodeError:
+        pass
+    try:
+        return contenido.decode(declarada[1].decode("ascii"))
+    except (LookupError, UnicodeDecodeError):
+        return None
+
+
 class Fuentes:
     """The sources of one university, each fetched once and kept on disk."""
 
@@ -168,7 +188,7 @@ class Fuentes:
             return {"ok": True, "html": "", "crudo": respuesta.text,
                     "texto": v.plano(f" {v.CORTE} ".join(textos))}
         try:
-            html = respuesta.text
+            html = _con_la_codificacion_de_la_pagina(respuesta) or respuesta.text
         except UnicodeDecodeError:
             # A page whose header names an encoding it is not in (IUSM's says UTF-32).
             html = respuesta.content.decode("utf-8", errors="replace")
@@ -444,9 +464,9 @@ def _leer_pdf(contenido: bytes) -> tuple[str, bool]:
             texto += " " + texto_escaneado(documento)
             # And each page as a picture, laid out column by column (a plan
             # in two columns: the page's lines alone interleave them).
-            from rumbo_scraper.parsers.ocr import texto_de_imagen
+            from rumbo_scraper.parsers.ocr import tamano, texto_de_imagen
 
-            subprocess.run(["pdftoppm", "-r", "200", "-png", "-l", "12", str(documento), str(Path(carpeta) / "p")],
+            subprocess.run(["pdftoppm", *tamano(documento, 200), "-png", "-l", "12", str(documento), str(Path(carpeta) / "p")],
                            capture_output=True, timeout=300)
             for imagen in sorted(Path(carpeta).glob("p-*.png")):
                 texto += " " + texto_de_imagen(imagen.read_bytes())
@@ -632,6 +652,13 @@ _FUENTES_PROPIAS = {"UAI": _plan_uai, "UTN": _fuentes_utn, "UBA": _fuentes_uba,
 
 
 REVISADOS_A_MANO = Path("data/planes_revisados_a_mano.json")
+# A subject the official plan misspells, accepted by the user one by one: (short name, career, subject) and the page with
+# the misspelling it must still say. Any other name the plan does not say stays contradicted.
+ERRATAS_ACEPTADAS: dict[tuple[str, str, str], tuple[str, str]] = {
+    # "Auditoría de getión" in the plan's own page. 2026-12-27.
+    ("unt", "Contador Público", "Auditoría de gestión"):
+        ("https://face.unt.edu.ar/web/programas/app/contador-publico-2018.html", "Auditoría de getión"),
+}
 
 
 # {university's short name: {programme's comparison key: page or document}}, for plans read once by hand-run readers.
@@ -789,6 +816,8 @@ def verificar_universidad(datos: dict[str, Any], planes: dict[tuple[str, str], s
                                 if leida["ok"]:
                                     textos[documento] = leida["texto"]
             for materia, (estado, fuente, corregida) in v.materias_del_plan(materias, textos).items():
+                if estado == v.NO_LO_DICE:
+                    estado, fuente = _errata_aceptada(corto, carrera, materia, textos) or (estado, fuente)
                 fila = {"carrera": carrera, "materia": materia, "estado": estado, "fuente": fuente}
                 if corregida:
                     fila["como_la_dice_la_fuente"] = corregida
@@ -821,6 +850,12 @@ def _veredictos_que_siguen(anterior: dict[str, Any] | None,
     return [fila for fila in (anterior or {}).get("materias") or []
             if (fila["carrera"], fila["materia"]) not in vistas
             and (fila["estado"] == v.NO_LO_DICE or fila.get("como_la_dice_la_fuente"))]
+
+
+def _errata_aceptada(corto: str, carrera: str, materia: str, textos: dict[str, str]) -> tuple[str, str] | None:
+    """The verdict of a subject whose misspelling in its plan the user accepted, while the page still has it."""
+    url, errata = ERRATAS_ACEPTADAS.get((corto, carrera, materia), ("", ""))
+    return (v.VERIFICADO, url) if url in textos and v.dice(textos[url], errata) else None
 
 
 def _contradichas_antes(anterior: dict[str, Any] | None) -> list[dict[str, Any]]:

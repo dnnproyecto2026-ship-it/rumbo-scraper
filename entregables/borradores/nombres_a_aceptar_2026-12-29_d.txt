@@ -1,0 +1,10 @@
+# Nombres vistos a ojo en su malla que el verificador no pudo leer. Entran solo si el usuario los acepta.
+# Universidad Diego Portales: Pedagogía en Educación Diferencial y Pedagogía en Inglés; impresos tal cual
+Fundamentos para la enseñanza de la lengua I
+Números y su didáctica I
+Sistema Educativo & Curriculum Escolar
+Curriculum & Planning
+# Universidad Alberto Hurtado, Interpretación Superior en Dirección Coral; la malla repite "Solfeo Superior I" en los semestres 7 y 8
+Solfeo Superior II
+# Universidad Alberto Hurtado, Interpretación Superior en Música Antigua; la malla repite "Expresión Oral y Escrita I" en los semestres 1 y 2
+Expresión Oral y Escrita II

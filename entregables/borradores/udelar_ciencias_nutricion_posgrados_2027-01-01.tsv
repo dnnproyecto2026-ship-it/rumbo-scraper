@@ -1,0 +1,20 @@
+facultad	nivel	nombre	duracion_anios	sede	plan	nota	fuente
+Ciencias	especializacion	Especialización en Ciencias Ambientales	1	Montevideo	no: una sola actividad obligatoria, el resto optativas	mínimo 1 año	https://fcien.edu.uy/posgrados-en-ciencias-ambientales/
+Ciencias	maestria	Maestría en Ciencias Ambientales	2	Montevideo	sí: 5 materias obligatorias	mínimo 2 años	https://fcien.edu.uy/maestria-en-ciencias-ambientales/
+Ciencias	doctorado	Doctorado en Ciencias Ambientales	3	Montevideo	no: tesis	mínimo 3 años	https://fcien.edu.uy/doctorado-en-ciencias-ambientales/
+Ciencias	maestria	Maestría en Biotecnología	2	Montevideo	no: plan individual		https://fcien.edu.uy/maestria-en-biotecnologia/
+Ciencias	doctorado	Doctorado en Biotecnología	3	Montevideo	no: tesis	mínimo 3 años	https://fcien.edu.uy/maestria-en-biotecnologia/
+Ciencias	maestria	Maestría en Ciencias Biológicas		Montevideo	no: plan individual	con PEDECIBA; la ficha no da la duración	https://fcien.edu.uy/maestria-en-ciencias-biologicas/
+Ciencias	doctorado	Doctorado en Ciencias Biológicas		Montevideo	no: tesis	con PEDECIBA; la ficha no da la duración	https://fcien.edu.uy/maestria-en-ciencias-biologicas/
+Ciencias	maestria	Maestría en Ciencias Nutricionales	2	Montevideo	no: cursos a elección		https://fcien.edu.uy/maestria-en-ciencias-nutricionales/
+Ciencias	especializacion	Especialización en Educación Ambiental	1.5	Montevideo	no: solo nombra núcleos	con ANEP; 3 semestres	https://fcien.edu.uy/especializacion-y-maestria-en-educacion-ambiental/
+Ciencias	maestria	Maestría en Educación Ambiental	2	Montevideo	no: solo nombra núcleos	con ANEP; 4 semestres	https://fcien.edu.uy/especializacion-y-maestria-en-educacion-ambiental/
+Ciencias	especializacion	Diplomado en Matemática	2	Montevideo	no: solo nombra núcleos	con ANEP; 3 semestres de cursos y 1 de tesina	https://fcien.edu.uy/diplomado-en-matematica/
+Ciencias	especializacion	Diplomado en Geografía	1.5	Montevideo	no: solo nombra núcleos	con ANEP; 3 semestres	https://fcien.edu.uy/diplomado-en-geografia/
+Ciencias	maestria	Maestría en Geociencias	2	Montevideo	no: plan individual	con PEDECIBA	https://fcien.edu.uy/maestria-en-geociencias/
+Ciencias	doctorado	Doctorado en Geociencias	3	Montevideo	no: tesis	con PEDECIBA; entre 3 y 5 años	https://fcien.edu.uy/doctorado-en-geociencias/
+Ciencias	maestria	Maestría en Matemática	2	Montevideo	no: plan individual	con PEDECIBA	https://fcien.edu.uy/maestria-en-matematica/
+Ciencias	doctorado	Doctorado en Matemática	3	Montevideo	no: tesis	con PEDECIBA; entre 3 y 4 años	https://fcien.edu.uy/doctorado-en-matematica/
+Ciencias	especializacion	Especialización en Manejo Costero Integrado		Montevideo	no	interfacultades; la maestría ya está en la app; la ficha no da la duración de la especialización	https://fcien.edu.uy/maestria-en-manejo-costero-integrado-del-cono-sur/
+Nutrición	especializacion	Especialidad en Enfermedades Crónicas no Transmisibles	1.5	Montevideo	no: 4 módulos sin nombre	3 semestres	https://www.nutricion.edu.uy/?page_id=1381
+Nutrición	especializacion	Especialidad en Gerencia de Servicios de Alimentación Colectiva	1.5	Montevideo	sí: 5 módulos con nombre	3 semestres; en mayo de 2023 empezó a dictarse	https://www.nutricion.edu.uy/?page_id=1381

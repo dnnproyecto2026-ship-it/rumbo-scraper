@@ -1,3 +1,97 @@
+> Este archivo junta los traspasos de dos sesiones que trabajan en paralelo: primero la que carga los planes de estudio (sesión "scraper"), después el chat de calidad de datos.
+
+# Traspaso: planes de estudio y catálogo de países
+
+Estado al 1 de enero de 2027, 21:30 (hora argentina). Lo escribe la sesión que carga los planes de Chile, Uruguay, Perú, Bolivia y Paraguay y cuida la calidad de esos datos. El repositorio es público: acá no hay claves, direcciones de servidores ni correos.
+
+## Qué hace esta sesión
+
+1. Busca en sitios oficiales el plan de materias de cada carrera sin plan. Lee `robots.txt` antes y no saltea bloqueos ni formularios.
+2. Lo pasa a una tabla con un lector por universidad (`rumbo_scraper/paises/mallas_*.py`; los terminados en `_a_mano` son transcripciones).
+3. Verifica cada materia contra su documento y carga solo lo confirmado (`rumbo_scraper/paises/planes.py`).
+4. Una pasada automática lleva los planes nuevos a la app, únicamente a ofertas que no tienen plan.
+5. Corrige duraciones, títulos, áreas, repetidas y ofertas cerradas. Toda escritura de ese tipo en producción lleva respaldo, ensayo y aprobación del usuario.
+
+Uso del cargador. Sin `--aplicar` es una prueba en seco:
+
+```bash
+export RUMBO_SERVIDOR=...   # equipo donde está la base del scraper
+python -m rumbo_scraper.paises.planes cargar ARCHIVO.tsv --espera ESPERA.tsv
+python -m rumbo_scraper.paises.planes cargar ARCHIVO.tsv --aceptados NOMBRES.txt --aplicar
+```
+
+## Cobertura
+
+Ofertas publicadas en la app que tienen plan de materias:
+
+| País | Publicadas | Con plan | % |
+|---|---:|---:|---:|
+| Argentina | 16.971 | 12.301 | 72 |
+| Uruguay | 775 | 430 | 55 |
+| Chile | 9.549 | 4.436 | 46 |
+| Perú | 14.073 | 4.612 | 33 |
+| Bolivia | 2.147 | 527 | 25 |
+| Paraguay | 4.785 | 983 | 21 |
+
+Al medir en la base del scraper hay que sumar dos tablas: `paises_materias` y `paises_materias_alcance` (planes de una sola sede o modalidad). Mirar solo la primera hace parecer sin plan a carreras que sí lo tienen.
+
+## Qué está corriendo
+
+- **Pasada automática a la app**: en el servidor, cada 30 minutos. Si no hay planes nuevos termina en segundos; eso es normal.
+- **Tareas programadas en la Mac**:
+  - `rumbo-paises-planes`, cada 3 horas: planes de los cinco países.
+  - `rumbo-posgrado-universidades`, cada 3 horas: posgrados de Argentina.
+  - `rumbo-terciarios-diario`, 3 veces por día: terciarios de Argentina.
+  - `rumbo-paises-diario` está **pausada** por decisión del usuario; no reactivarla.
+- **Respaldo de la base** de la Mac al servidor: lleva más de 16 horas corriendo. No lo inició esta sesión y no se tocó. Conviene revisar si quedó trabado.
+- **Otra sesión** trabaja en paralelo sobre enlaces oficiales, duraciones y títulos. Varias comparten la misma carpeta: commitear solo archivos propios.
+
+## Último trabajo (Uruguay)
+
+- 8 planes nuevos en la base: 6 posgrados de ORT (Creatividad ×2, Moda ×2, Dirección de Comunicación, Experiencia de Usuario) y 2 de CLAEH (Didáctica de la Educación Superior).
+- Esos 8, más Diabetología y Fisioterapia Traumatológica de la Universidad Católica, **todavía no se confirmaron en la app**: falta ver la próxima pasada.
+- 44 ofertas que ya no figuran en los sitios, archivadas con aprobación y respaldo: 32 de la Católica, 3 de CLAEH y 9 de Montevideo. Lista en `data/correcciones/uruguay_no_vigentes_archivadas_2027-01-01.tsv`.
+
+## Qué falta
+
+**Uruguay**
+- Universidad de la República: 220 ofertas sin plan (55 de grado o pregrado, 165 de posgrado). La mayoría ya se leyó y no publica lista fija de materias. Quedan Psicología (el sitio no responde) y Agronomía (pide pocas descargas por hora, de 0 a 9 h).
+- Católica: Medicina publica solo 3 de sus 6 años. Hay unas 12 carreras de grado y pregrado que no aparecen en su listado actual (Gestión Logística, Recreación Educativa, Seguridad y Salud Ocupacional, Farmacia, entre otras). Falta confirmarlo y, si corresponde, pedir el sí para archivarlas.
+- ORT: Ingeniería y Diseño rechazan la lectura automática. Hay una carta lista para que la mande el usuario.
+
+**Otros países**: en volumen faltan sobre todo Perú y Chile; en porcentaje, Paraguay y Bolivia. El usuario pidió priorizar Chile y Uruguay. Los `data/paises/planes_en_espera_*.tsv` son materias que el verificador no pudo leer: entran solo si el usuario acepta los nombres. Algunos ya se resolvieron; comparar contra la base antes de reutilizarlos.
+
+**Decisiones que esperan al usuario**
+- `entregables/borradores/duraciones_a_revisar_2026-12-29.tsv`: 107 duraciones; no corregir nada antes de su revisión.
+- Producción Más Limpia y Derecho de la Empresa (Montevideo), y 4 posgrados viejos de la Católica: si se archivan.
+- 2 ofertas en revisión de la Universidad Técnica de Oruro y 2 carreras uruguayas con nivel dudoso.
+- Blas Pascal: no cargar más hasta revisar su modalidad.
+
+## Problemas encontrados
+
+- **La historia local y la de GitHub están separadas**: al preparar esta rama, el `main` local tenía 549 commits que no están en GitHub, y GitHub 249 que no están en el local. Por eso esta rama es un solo commit sobre `origin/main`, sin la historia local. Unir ambas queda pendiente.
+- **Ocho archivos de datos chocaban**. En los cinco de Bolivia y Uruguay quedó la versión de esta sesión; en `ofertas_para_titulados_archivadas.tsv`, `paraguay_sitios_web.tsv` y `titulos_borrados.tsv`, la de GitHub. Revisarlos antes de unir con `main`.
+- **Dirección del servidor en el código**: 6 archivos la traían escrita. En esta rama se lee de las variables `RUMBO_SERVIDOR` o `SRV`; sin ellas, los programas no conectan. El `main` local todavía la tiene: no subirlo tal cual.
+- Muchos sitios prohíben o bloquean la lectura automática (robots, error 403, folletos detrás de formularios). No se saltean.
+- Google Drive, SharePoint y CDN externos no están autorizados en general; solo archivos puntuales que aprobó el usuario.
+- Varias universidades publican áreas y créditos en lugar de materias, o una lista distinta por sede u orientación. Un plan parcial no se carga como completo.
+- En Uruguay, "Obs" al final de un nombre significa programa obsoleto según el Ministerio; no es parte del nombre.
+- Pruebas de países: 4 fallan en esta rama y también en la carpeta local: 3 de `test_paises_mallas_ipp_unach` y 1 de `test_mallas_unslp_utb_unicen` (Utb). Sin corregir.
+- Los lectores necesitan `data/vocabulario_materias.txt`, que nunca se había subido; está incluido acá.
+
+## Qué no está en esta rama
+
+- Cartas a universidades sin enviar, documentos descargados, cachés, respaldos y archivos sin commitear de otras sesiones.
+- Cambios del repositorio de la app: los importadores `importar_paises.py` e `importar_planes_paises.py` viven allá. `importar_planes_paises.py` todavía no está commiteado en ese repositorio.
+
+## Reglas a mantener
+
+- No escribir en producción fuera de la pasada automática sin un sí explícito del usuario.
+- No agregar excepciones al control de calidad ni sitios "oficiales" nuevos sin su aprobación.
+- Registrar cada institución trabajada en el registro de avance, para no repetir las que no tienen fuente.
+
+---
+
 # Traspaso: chat de calidad de datos
 
 Fecha: 1/1/2027. Esta rama sale de `main` e incluye el plan de trabajo, que no estaba subido. No cambia código.

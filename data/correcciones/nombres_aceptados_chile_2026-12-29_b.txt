@@ -1,0 +1,57 @@
+# Nombres que el verificador no pudo leer, cotejados a la vista con su malla y aceptados por el usuario el 2026-12-29
+# Santo Tomás, Derecho; la malla dice 'Derecho Fundamentales'
+Derechos Fundamentales
+# CFT de Antofagasta, 7 carreras; la malla de Electricidad dice 'planta fotovoltaicas', la de Enfermería 'en e adulto mayor', la de Equipos Mineros 'Herramienta tecnológicas', la de Parvularia repite 'Experiencia de integración curricular I'
+Ética y responsabilidad social laboral
+Género y derechos humanos
+Bases curriculares en educación parvularia I
+Experiencia de integración curricular II
+Instalación y mantenimiento de plantas fotovoltaicas
+Cuidados de enfermería en el adulto mayor
+Herramientas tecnológicas
+Inglés I
+Inglés III
+# Playa Ancha, Administración Pública y Contabilidad; la malla dice 'Administación', 'Administracióin', 'Procedimietos' y 'Fudamentos'
+Administración en Organizaciones
+Herramientas Digitales Aplicadas a la Administración Pública
+Legislación Laboral y Procedimientos de Contratación
+Fundamentos de Auditoría Contable y Control de Gestión
+# Universidad Mayor, Psicología
+Evaluación y procesos psicodiagnósticos adulto I
+# CFT estatales: Arica (Obras Civiles), Valparaíso (Gestión de Empresas; 'ESP' está impreso así, después de Taller de Inglés III) y Los Lagos (2)
+Laboratorio de obras viales I
+Gestión de ventas y oportunidades comerciales
+ESP
+Gestión efectiva del tiempo y trabajo en equipo
+Matemática y resolución de problemas
+# La Frontera, Medicina; la malla repite 'Fisiología Integrada I' en los niveles 3 y 4
+Fisiología Integrada II
+# Universidad de Antofagasta: Mantenimiento Industrial, Educación Física, Imagenología, Laboratorio Clínico, Biotecnología
+Mantenimiento de Elem. Hidráulicos y Sistemas de Lubricación
+Currículum
+Investigación Aplicada a la Actividad Física y el Deporte
+Metodología de Diagnóstico II
+Anatomía Patológica por Imágenes II
+Bioestadística y Epidemiología
+Cálculo Diferencial e integral
+Diseño Experimental en Biotecnología
+# Universidad de Antofagasta, Logística; la página de la malla está impresa girada y el verificador no la lee (se listan las 19; una sí la confirma)
+Introducción a la Logística
+Matemática Aplicada
+Contabilidad para la Logística
+Estadística Descriptiva
+Herramientas Computacionales para la Logística
+Sistema de Gestión, Calidad y Medio Ambiente
+Procesos de Abastecimiento
+Almacenaje e Inventario
+Tecnología Aplicada a la Logística
+Administración Logística
+Taller de Integración I
+Transporte y Distribución
+Coordinación de Flotas
+Comercio Exterior
+Diseño de Operaciones Logísticas
+Taller de Liderazgo
+Supervisión de Operaciones Logísticas
+Control de Gestión Logístico
+Taller de Integración

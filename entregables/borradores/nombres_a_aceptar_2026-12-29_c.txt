@@ -1,0 +1,41 @@
+# Nombres vistos a ojo en su malla que el verificador no pudo leer. Entran solo si el usuario los acepta.
+# Universidad de Aconcagua (Derecho, Enfermería, Ingeniería en Mecánica); la malla imprime "Dereccho", "Enfemería" y "Riegos"
+Derecho Concursal
+Enfermería Médico-Quirúrgico I
+Enfermería Médico-Quirúrgico II
+Enfermería en Salud Mental y Psiquiatría
+Técnicas Avanzadas de Prevención de Riesgos para Procesos Industriales
+# Universidad de Concepción, Antropología; la malla imprime "Anqueología"
+Arqueología General
+# Universidad de Aysén, Derecho e Ingeniería Comercial; vistos en la malla, semestre 4
+Derecho Administrativo I
+Gestión de Personas I
+# Universidad de Santiago (USACH): Gestión de Personas, Medicina, Pedagogía en Educación Física, Pedagogía en Química y Biología; vistos en la malla
+Gestión I Bienestar y Calidad de Vida
+Métodos Cuantitativos I
+Legislación Laboral I
+Anatomía Humana I
+Fisiopatología Clínica I
+Farmacología Clínica I
+Anatomía Patológica I
+Medicina Interna I
+Aprendizaje y Desarrollo Motriz I
+Actividad Física en la Naturaleza I
+Diseño, Planificación y Evaluación de la Educación Física para la Educación Básica
+Diseño, Planificación y Evaluación de la Educación Física para la Educación Media
+Química Orgánica I
+# USACH, Terapia Ocupacional; la malla imprime "Ssistencias"
+Accesibilidad y Asistencias Tecnológicas
+# Universidad Finis Terrae: Arquitectura, Ingeniería Civil Informática y Telecomunicaciones, Medicina, Periodismo y Comunicación; vistos en la malla
+Antropología
+Construcción Espacial I
+De Territorio a Ciudad I
+Ética
+Taller de Pensamiento, Comunicación y Arte
+Ecuaciones Diferenciales
+Ingeniería de Software II
+Evaluación de Proyectos
+Innovación y Emprendimiento
+Integrado de Medicina Interna I
+Identidad Personal y Proyecto de Vida
+Seminario de Investigación II

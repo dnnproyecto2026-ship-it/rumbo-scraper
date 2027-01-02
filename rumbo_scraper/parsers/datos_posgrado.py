@@ -566,6 +566,24 @@ def plan_untref(html: str) -> list[str]:
     return _nombres_de_plan(de_tabla) or _nombres_de_plan(con_guion)
 
 
+def plan_untref_con_horas(html: str) -> list[str]:
+    """UNTREF's plan as lines of a name and, on the next line, its hours ("Idioma I" / "64"), under "ASIGNATURAS DE LA
+    ESPECIALIZACION" or "Plan de estudios"; the subtotals, areas and terms between them are not subjects."""
+    lineas = [" ".join(l.split()) for l in BeautifulSoup(html or "", "html.parser").get_text("\n").split("\n") if l.strip()]
+    inicio = next((i for i, l in enumerate(lineas) if re.match(r"(?i)^((programa de )?asignaturas de\b|plan de estudios?\s*:?$)", l)), None)
+    if inicio is None:
+        return []
+    nombres: list[str] = []
+    for i in range(inicio + 1, len(lineas) - 1):
+        l = lineas[i]
+        if re.match(r"(?i)^(total de horas|solicitar m[aá]s|notas relacionadas|equipo\b|materias optativas)", l):
+            break
+        if re.fullmatch(r"\d{1,3}", lineas[i + 1]) and not re.fullmatch(r"\d{1,3}", l) and 5 < len(l) <= 150 \
+                and not re.match(r"(?i)^(subtotal|total|[aá]rea\b|.*\b(cuatrimestre|semestre|ciclo|bimestre)\b$)", l):
+            nombres.append(l)
+    return _nombres_de_plan(list(dict.fromkeys(nombres))) if len(nombres) >= 4 else []
+
+
 _MARCA_FCJS = re.compile(r"(?i)^(?:m[óo]dulo|materia|unidad|secci[óo]n)\s*(?:n[º°]\s*)?(?:\d{1,2}|[IVXL]{1,5})\s*(?:[:.\-–]|$)\s*(.*)$")
 _CREDITOS_FCJS = re.compile(r"(?i)\s*\([^()]*(?:UCAs?\b|\bhoras\b|\bhs\b)[^()]*\)\.?$")
 

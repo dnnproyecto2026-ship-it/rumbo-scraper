@@ -1,0 +1,279 @@
+pais	codigo_institucion	programa	nivel	anio	periodo	nombre_materia	fuente_url	modalidad	sede
+CHL	85	DISEÑO INDUSTRIAL	grado	1	semestre 1	Diseño y Cultura	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	1	semestre 1	Diseño Industrial I	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	1	semestre 1	Lab. De expresión y Creatividad	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	1	semestre 1	Tecnología de los Materiales I	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	1	semestre 1	Presentación Técnica Digital I	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	1	semestre 1	Dibujo I	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	1	semestre 1	Habilidades de Trabajo Académico	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	1	semestre 2	Historia del Arte	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	1	semestre 2	Diseño Industrial II	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	1	semestre 2	Tecnología de los materiales II	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	1	semestre 2	Representación Técnica Digital II	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	1	semestre 2	Dibujo II	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	1	semestre 2	Ergonomía I	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	1	semestre 2	Habilidades del Razonamiento Lógico	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	2	semestre 3	Movimiento del Diseño Industrial	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	2	semestre 3	Diseño Industrial III	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	2	semestre 3	Sistemas de Producción I	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	2	semestre 3	Producción Asistida por Computador	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	2	semestre 3	Dibujo III	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	2	semestre 3	Estudio de Usuario y Consumidor	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	2	semestre 3	Taller de Principios de Sustentabilidad	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	2	semestre 4	Estética Aplicada al Diseño	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	2	semestre 4	Diseño Industrial IV	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	2	semestre 4	Sistemas de Producción II	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	2	semestre 4	Lab. de Producción Asistida	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	2	semestre 4	Fotografía	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	2	semestre 4	Ergonomía II	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	2	semestre 4	Taller de Ciencia y Tecnología	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	3	semestre 5	Teoría del Diseño	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	3	semestre 5	Práctica Técnico Profesional, Taller de Vinculación Laboral	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	3	semestre 5	Fotorrealismo	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	3	semestre 5	Factores Humanos Aplicados al Diseño	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	3	semestre 5	Taller de Innovación y Emprendimiento	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	3	semestre 6	Sociología del Diseño	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	3	semestre 6	Semiología del Objeto	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	3	semestre 6	Diseño Industrial VI	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	3	semestre 6	Sistemas Inteligentes I	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	3	semestre 6	Producción y Entorno	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	3	semestre 6	Gestión de Negocios Guiado por Diseño	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	4	semestre 7	Diseño y Objetos de Uso Público	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	4	semestre 7	Seminario de Diseño Industrial I	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	4	semestre 7	Diseño Industrial VII	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	4	semestre 7	Sistemas Inteligentes II	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	4	semestre 7	Lab. de Experimentación de Materiales	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	4	semestre 7	Formulación de Proyectos Guiados por el Diseño	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	4	semestre 7	Ingles I	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	4	semestre 8	Lab. de Investigación en Diseño Industrial II	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	4	semestre 8	Seminario de Diseño Industrial II	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	4	semestre 8	Diseño Industrial VIII	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	4	semestre 8	Portafolio	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	4	semestre 8	Lab. de Proyectos Guiados por el Diseño	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	4	semestre 8	Ingles II	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	5	semestre 9	Taller de Título I	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	5	semestre 9	Lab. de Proyectos de Diseño Industrial	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	5	semestre 9	Diseño de Interacción	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	5	semestre 9	Diseño de Experiencia de Usuario y Usabilidad	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	5	semestre 10	Taller de Título II	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	DISEÑO INDUSTRIAL	grado	5	semestre 10	Práctica Profesional	https://www.utem.cl/carreras/diseno-industrial/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	1	semestre 1	Química General	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	1	semestre 1	Dibujo Técnico para Ingeniería	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	1	semestre 1	Taller de Matemática	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	1	semestre 1	Introducción a la Ingeniería	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	1	semestre 1	Computación Aplicada	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	1	semestre 1	Habilidades para el Razonamiento Lógico	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	1	semestre 1	Formación Integral (Vida y Bienestar)	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	1	semestre 2	Ciencias de los Materiales	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	1	semestre 2	Mecánica Clásica	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	1	semestre 2	Cálculo Diferencial	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	1	semestre 2	Álgebra y Geometría	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	1	semestre 2	Pensamiento Crítico	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	1	semestre 2	Habilidades de trabajo Académico	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	2	semestre 3	Programación de Computadores	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	2	semestre 3	Electromagnetismo	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	2	semestre 3	Cálculo Integral	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	2	semestre 3	Álgebra Matricial	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	2	semestre 3	Taller de Electrotecnia	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	2	semestre 3	Formación Sello 1 Sustentabilidad	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	2	semestre 4	Teoría de Sistemas	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	2	semestre 4	Óptica y Ondas	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	2	semestre 4	Cálculo en Varias Variables	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	2	semestre 4	Ecuaciones Diferenciales	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	2	semestre 4	Estadística y Probabilidades	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	2	semestre 4	Inglés I	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	3	semestre 5	Administración	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	3	semestre 5	Termodinámica	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	3	semestre 5	Análisis de Redes I	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	3	semestre 5	Análisis de Señales	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	3	semestre 5	Física Atómica	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	3	semestre 5	Inglés	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	3	semestre 6	Gestión y Evaluación de Proyectos y Legislación Laboral	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	3	semestre 6	Introducción a la Economía	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	3	semestre 6	Análisis de Redes II	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	3	semestre 6	Electrónica I	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	3	semestre 6	Ingeniería Ambiental	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	3	semestre 6	Inglés III	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	4	semestre 7	Conversión de la Energía Electromagnética	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	4	semestre 7	Investigación de Operaciones	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	4	semestre 7	Electrónica II	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	4	semestre 7	Análisis de Sistemas	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	4	semestre 7	Redes de Comunicación	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	4	semestre 7	Taller Metodología de la Investigación	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	4	semestre 8	Automatización Industrial	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	4	semestre 8	Microondas y Líneas de Transmisión	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	4	semestre 8	Sistemas Digitales	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	4	semestre 8	Fundamentos de Control de Sistemas	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	4	semestre 8	Práctica Intermedia	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	5	semestre 9	Microprocesadores	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	5	semestre 9	Procesamiento Digital de Señales	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	5	semestre 9	Sistemas de Telecomunicaciones	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	5	semestre 9	Formación Sello 2 Tecnología	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	5	semestre 10	Electrónica de Potencia	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	5	semestre 10	Diseño de Circuitos de Radiofrecuencia	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	5	semestre 10	Antenas y Radiopropagación	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	5	semestre 10	Formación Integral Ciudadanía	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	6	semestre 11	Trabajo de Título	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	6	semestre 11	Formación Integral Ética Profesional	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	6	semestre 11	Práctica Profesional	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN ELECTRONICA	grado	6	semestre 11	Formación Integral Empleabilidad	https://www.utem.cl/carreras/ingenieria-civil-electronica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	1	semestre 1	Computación Aplicada	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	1	semestre 1	Taller de Matemática	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	1	semestre 1	Introducción al Dibujo Mecánico	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	1	semestre 1	Química General	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	1	semestre 1	Introducción a la Ingeniería Mecánica	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	1	semestre 1	Habilidades de Razonamiento Lógico	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	1	semestre 1	Vida y Bienestar	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	1	semestre 2	Ciencia de los Materiales	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	1	semestre 2	Cálculo Diferencial	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	1	semestre 2	Dibujo Mecánico Computacional	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	1	semestre 2	Mecánica Clásica	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	1	semestre 2	Álgebra y Geometría	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	1	semestre 2	Habilidades de Trabajo Académico	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	2	semestre 3	Teoría de Sistemas	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	2	semestre 3	Cálculo Integral	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	2	semestre 3	Procesos de Fabricación	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	2	semestre 3	Electromagnetismo	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	2	semestre 3	Álgebra Matricial	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	2	semestre 3	Pensamiento Crítico	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	2	semestre 4	Estadística y Probabilidades	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	2	semestre 4	Cálculo en Varias Variables	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	2	semestre 4	Estática	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	2	semestre 4	Herramientas de Programación para Ingeniería Mecánica	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	2	semestre 4	Ecuaciones Diferenciales	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	2	semestre 4	Ciudadanía	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	3	semestre 5	Administración	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	3	semestre 5	Modelos Matemáticos para Ingeniería Mecánica	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	3	semestre 5	Dinámica	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	3	semestre 5	Termodinámica	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	3	semestre 5	Computación Numérica en Ingeniería Mecánica	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	3	semestre 5	Inglés I	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	3	semestre 6	Introducción a la Economía	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	3	semestre 6	Ingeniería Ambiental	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	3	semestre 6	Mecánica de Sólidos I	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	3	semestre 6	Fundamentos de Mecánica de Fluidos	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	3	semestre 6	Electricidad y Electrónica	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	3	semestre 6	Ingles II	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	4	semestre 7	Investigación de Operaciones	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	4	semestre 7	Termodinámica Aplicada	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	4	semestre 7	Mecánica de Sólidos II	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	4	semestre 7	Redes Hidráulicas y Turbomáquinas	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	4	semestre 7	Mecanismos y Vibraciones	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	4	semestre 7	Ingles III	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	4	semestre 8	Taller de Metodología de la Investigación	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	4	semestre 8	Transferencia de Calor	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	4	semestre 8	Manufactura Moderna	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	4	semestre 8	Evaluación de proyectos Mecánicos	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	4	semestre 8	Conversión de Energía Eléctrica	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	4	semestre 8	Práctica Intermedia	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	5	semestre 9	Gestión de la Mantención	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	5	semestre 9	Centrales de Energía	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	5	semestre 9	Diseño de Elementos y Sistemas Mecánicos	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	5	semestre 9	Automatización y Control Industrial	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	5	semestre 9	Sustentabilidad	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	5	semestre 10	Gestión de la Producción y Calidad	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	5	semestre 10	Gestión Energética Sustentable	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	5	semestre 10	Innovación de Productos y Procesos	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	5	semestre 10	Tecnología	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	6	semestre 11	Trabajo de Título	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	6	semestre 11	Práctica Profesional	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	6	semestre 11	Ética Profesional	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL EN MECANICA	grado	6	semestre 11	Empleabilidad	https://www.utem.cl/carreras/ingenieria-civil-en-mecanica/		
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 1	Química General	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 1	Dibujo Técnico para Ingeniería	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 1	Taller de Matemática	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 1	Introducción a la Ingeniería Industrial	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 1	Computación Aplicada	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 1	Habilidades para el Razonamiento Lógico	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 1	Formación Integral (Vida Saludable)	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 2	Ciencia de los Materiales	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 2	Mecánica Clásica	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 2	Cálculo Diferencial	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 2	Álgebra y Geometría	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 2	Fundamentos de Programación en la Industria	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	1	semestre 2	Habilidades de Trabajo Académico	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 3	Mecánica de Materiales	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 3	Electromagnetismo	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 3	Cálculo Integral	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 3	Álgebra Matricial	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 3	Sistemas de Información para la Gestión Industrial	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 3	Formación Integral (Pensamiento Crítico)	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 4	Teoría de Sistemas	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 4	Física de Fluidos y Calor	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 4	Cálculo en Varias Variables	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 4	Ecuaciones Diferenciales	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 4	Estadística y Probabilidades	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	2	semestre 4	Inglés I	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 5	Administración	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 5	Circuitos Eléctricos	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 5	Inferencia Estadística	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 5	Contabilidad Gerencial	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 5	Termodinámica	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 5	Inglés II	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 6	Introducción a la Economía	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 6	Investigación de Operaciones	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 6	Procesos Industriales y Control de Calidad	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 6	Costos Industriales	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 6	Ingeniería Ambiental	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	3	semestre 6	Inglés III	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	4	semestre 7	Sistemas Microeconómicos	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	4	semestre 7	Investigación de Operaciones II	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	4	semestre 7	Gestión de Operaciones	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	4	semestre 7	Finanzas	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	4	semestre 7	Taller de Metodología de la Investigación	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	4	semestre 7	Formación Sello I Sustentabilidad	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	4	semestre 8	Sistemas Macroeconómicos	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	4	semestre 8	Métodos Cuantitativos	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	4	semestre 8	Gestión Logística	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	4	semestre 8	Ingeniería Económica	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	4	semestre 8	Práctica Intermedia	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	4	semestre 8	Formación Sello 2 Tecnología	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	5	semestre 9	Marketing	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	5	semestre 9	Gestión de Personas	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	5	semestre 9	Gestión de Calidad	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	5	semestre 9	Formación y Evaluación de Proyectos	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	5	semestre 9	Sistemas de Gestión de Datos en la Industria	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	5	semestre 9	Formación Integral (Ciudadanía)	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	5	semestre 10	Gestión Estratégica	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	5	semestre 10	Simulación de Procesos	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	5	semestre 10	Taller de Evaluación de Proyectos	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	5	semestre 10	Inteligencia de Negocios	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	6	semestre 11	Trabajo de Título	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	6	semestre 11	Formación Integral (Ética)	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	6	semestre 11	Formación Integral (Empleabilidad)	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA CIVIL INDUSTRIAL	grado	6	semestre 11	Práctica Profesional	https://www.utem.cl/carreras/ingenieria-civil-industrial/	presencial	
+CHL	85	INGENIERIA EN INFORMATICA	grado	1	semestre 1	Design Thinking	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	1	semestre 1	Introducción a la Matemática para Ingeniería	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	1	semestre 1	Introducción a la Ingeniería en Informática Actividad Práctica de Motivación	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	1	semestre 1	Algoritmos y Programación	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	1	semestre 1	Habilidades de Razonamiento Lógico	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	1	semestre 2	Física General	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	1	semestre 2	Cálculo I	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	1	semestre 2	Álgebra I	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	1	semestre 2	Estructura de Datos	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	1	semestre 2	Habilidades de Trabajo Académico	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	2	semestre 3	Electromagnetismo	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	2	semestre 3	Cálculo II	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	2	semestre 3	Álgebra II	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	2	semestre 3	Lenguaje de Programación	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	2	semestre 3	Bases de Datos	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	2	semestre 4	Electrotecnia	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	2	semestre 4	Fundamentos de Administración	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	2	semestre 4	Estadística y Probabilidades	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	2	semestre 4	Grafos y Lenguajes Formales	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	2	semestre 4	Desarrollo Ágil	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	3	semestre 5	Ingeniería y Medio Ambiente	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	3	semestre 5	Fundamentos de Economía	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	3	semestre 5	Arquitectura de Computadores	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	3	semestre 5	Ingeniería de Software (Práctica Intermedia A+S)	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	3	semestre 5	Introducción a la Computación en la Nube	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	3	semestre 6	Evaluación de Proyectos de Software	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	3	semestre 6	Fundamentos de data Science	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	3	semestre 6	Redes y Comunicación de Datos	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	3	semestre 6	Computación Web y Móvil	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	4	semestre 7	Computación en la Nube	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	4	semestre 7	Gestión de Proyectos Informáticos	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	4	semestre 7	Cyberseguridad	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	4	semestre 8	Actividad Integradora de Certificación de Grado y Título Profesional	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	4	semestre 8	Práctica Profesional	https://www.utem.cl/carreras/ingenieria-en-informatica/		
+CHL	85	INGENIERIA EN INFORMATICA	grado	4	semestre 8	Taller de Empleabilidad	https://www.utem.cl/carreras/ingenieria-en-informatica/		

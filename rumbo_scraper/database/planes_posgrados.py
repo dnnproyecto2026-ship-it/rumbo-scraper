@@ -34,6 +34,7 @@ from rumbo_scraper.parsers.datos_posgrado import (nombra_el_programa, plan_con_h
                                                   plan_unlu, plan_untref, plan_usal, plan_fcjs,
                                                   plan_unq, plan_ucasal, plan_en_tablas_pdf)
 from rumbo_scraper.parsers.planes_posgrado_sitios import plan_del_sitio
+from rumbo_scraper.parsers.planes_posgrado_unsa import plan_unsa
 from rumbo_scraper.parsers.unidad import es_la_pagina_de
 from rumbo_scraper.spiders.visitante import Visitante
 
@@ -50,6 +51,13 @@ _NO_ES_MATERIA = re.compile(r"(?i)descarg|^director|cuotas?\b|^otros? requisitos
 _DE_MENU = re.compile(r"(?i)^(ingreso|ingresantes|graduados|egresados|publicaciones|novedades|noticias|contacto|inicio|autoridades|institucional|"
                       r"extensi[oó]n|biblioteca|alumnos|estudiantes|docentes|inscripci[oó]n|requisitos|preguntas frecuentes|campus virtual|"
                       r"especializaci[oó]n|maestr[ií]a|doctorado|posgrados?)$")
+# What a page puts between its subjects that is not one (2026-12-25: a search box's "Generic filters", "4 cursos
+# obligatorios", "1° Trimestre", "(Es requisito tener aprobadas...)", "Total de horas"). Two of them mean the page
+# is not the plan; one is dropped.
+_RUIDO_DE_PAGINA = re.compile(
+    r"(?i)generic filters|filter by custom post type|m[aá]s resultados|^search$|^[0-9]+\s*[°º]\s*(trimestre|cuatrimestre)\b|"
+    r"^total( de horas)?\b|^(contenidos|objetivos)$|^[0-9]+\s+(cursos?|talleres?|seminarios?|asignaturas|pr[aá]cticas?)"
+    r"(\s+obligatorios?)?$|^[0-9]+\s+(seminarios?|talleres?|cursos?) de\b|^\(.*\)$|^unidad\s+[0-9]+\b|^\d+(er|do|ro|to)?\s+trimestre$")
 _CORTADO = re.compile(r"(?i)\b(de|del|la|las|los|el|en|y|e|con|para|a|al|por)$")
 
 
@@ -66,10 +74,17 @@ def _dominios_de(url: str) -> tuple[str, ...]:
     return (host, host.split(".", 1)[-1]) if host.count(".") > 2 else (host,)
 
 
+def _plan_untref(html: str) -> list[str]:
+    """UNTREF's pages come in three layouts: a dashed list or table, bullets under "Seminarios:", or names with hours."""
+    from rumbo_scraper.parsers.datos_posgrado import plan_untref_con_horas
+    from rumbo_scraper.parsers.planes_posgrado_privadas import plan_untref_pagina
+    return plan_untref(html) or plan_untref_pagina(html) or plan_untref_con_horas(html)
+
+
 # Sites whose plan has a layout of its own, read by its reader.
-_LECTORES_PROPIOS = {"economicas.uba.ar": plan_economicas_uba, "untref.edu.ar": plan_untref, "unlu.edu.ar": plan_unlu,
+_LECTORES_PROPIOS = {"economicas.uba.ar": plan_economicas_uba, "untref.edu.ar": _plan_untref, "unlu.edu.ar": plan_unlu,
                      "usal.edu.ar": plan_usal, "unq.edu.ar": plan_unq,
-                     "ucasal.edu.ar": plan_ucasal}
+                     "ucasal.edu.ar": plan_ucasal, "unsa.edu.ar": plan_unsa}
 
 
 def _plan_propio(html: str, url: str) -> list[str]:
@@ -202,6 +217,9 @@ def leer(client: Any, solo: set[str] = frozenset(), documentos: bool = False, gu
                 # ("01 Introducción a la Bioética": a number with no mark, UNC's.)
                 materias = [re.sub(r'^\d{1,2}\s*[.\-)]\s*|^\d{2}\s+(?=[A-ZÁÉÍÓÚ])|^["“]|["”]$', "", m).strip() for m in materias]
                 materias = [m for m in materias if not _NO_ES_MATERIA.search(m)]
+                if sum(bool(_RUIDO_DE_PAGINA.search(m)) for m in materias) >= 2:
+                    materias = []
+                materias = [m for m in materias if not _RUIDO_DE_PAGINA.search(m)]
                 # A plan of three lines is a fragment, not the programme's plan.
                 if len(materias) < 4 or parece_un_menu(materias):
                     materias = []

@@ -1,0 +1,205 @@
+pais	codigo_institucion	programa	nivel	anio	periodo	nombre_materia	fuente_url	modalidad	sede
+CHL	93	LICENCIATURA EN DERECHO	grado	1	semestre 1	Derecho romano I	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	1	semestre 1	Teoría del derecho I	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	1	semestre 1	Derecho político I	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	1	semestre 1	Derecho económico I	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	1	semestre 1	Historia del derecho	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	1	semestre 1	Fundamentos filosóficos	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	1	semestre 2	Derecho romano II	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	1	semestre 2	Teoría del derecho II	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	1	semestre 2	Derecho político II	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	1	semestre 2	Derecho económico II	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	1	semestre 2	Comunicación en español	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	1	semestre 2	Integración del saber	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	2	semestre 3	Derecho civil I	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	2	semestre 3	Derecho procesal I	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	2	semestre 3	Derecho constitucional I	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	2	semestre 3	Derecho internacional público	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	2	semestre 3	Seminario jurídico	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	2	semestre 3	Comunicación en inglés	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	2	semestre 4	Derecho civil II	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	2	semestre 4	Derecho procesal II	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	2	semestre 4	Derecho constitucional II	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	2	semestre 4	Derecho internacional de los derechos humanos	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	2	semestre 4	Derecho administrativo I	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	2	semestre 4	Fundamentos teológicos	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	3	semestre 5	Derecho civil III	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	3	semestre 5	Derecho procesal III	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	3	semestre 5	Derecho comercial I	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	3	semestre 5	Derecho penal parte general I	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	3	semestre 5	Derecho administrativo II	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	3	semestre 5	Derecho del trabajo I	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	3	semestre 6	Derecho civil IV	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	3	semestre 6	Derecho procesal IV	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	3	semestre 6	Derecho comercial II	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	3	semestre 6	Derecho penal parte general II	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	3	semestre 6	Seminario jurídico II	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	3	semestre 6	Derecho del trabajo II	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	4	semestre 7	Derecho civil V	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	4	semestre 7	Derecho procesal V	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	4	semestre 7	Derecho comercial III	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	4	semestre 7	Derecho penal parte especial	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	4	semestre 7	Derecho tributario I	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	4	semestre 7	Ética profesional	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	4	semestre 8	Derecho civil VI	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	4	semestre 8	Derecho procesal VI	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	4	semestre 8	Derecho comercial IV	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	4	semestre 8	Litigación	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	4	semestre 8	Derecho tributario II	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	4	semestre 8	Seminario jurídico III	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	5	semestre 9	Derecho civil VII	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	5	semestre 9	Derecho procesal VII	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	5	semestre 9	Anteproyecto de investigación	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	5	semestre 9	Práctica profesional	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	5	semestre 10	Derecho civil VIII	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	5	semestre 10	Derecho internacional privado	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	LICENCIATURA EN DERECHO	grado	5	semestre 10	Tesina	https://admision.ucsc.cl/carreras/derecho/		
+CHL	93	NUTRICION Y DIETETICA	grado	1	semestre 1	Química	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	1	semestre 1	Ciencia de los alimentos	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	1	semestre 1	Anatomía humana	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	1	semestre 1	Introducción a la nutrición y dietética	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	1	semestre 1	Fundamentos filosóficos	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	1	semestre 1	Comunicación en inglés	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	1	semestre 2	Biología celular	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	1	semestre 2	Bromatología	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	1	semestre 2	Epidemiología	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	1	semestre 2	Integración I	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	1	semestre 2	Fundamentos teológicos	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	1	semestre 2	Salud pública	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	1	semestre 2	Integración del saber	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	2	semestre 3	Bioquímica nutricional	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	2	semestre 3	Técnicas dietéticas	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	2	semestre 3	Multiculturalidad y sostenibilidad alimentaria	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	2	semestre 3	Nutrición I	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	2	semestre 3	Fisiología y fisiopatología I	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	2	semestre 3	Gestión en salud y servicios de alimentación	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	2	semestre 4	Microbiología y parasitología	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	2	semestre 4	Dietética I	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	2	semestre 4	Evaluación del estado nutricional I	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	2	semestre 4	Integración II	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	2	semestre 4	Nutrición II	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	2	semestre 4	Fisiología y fisiopatología II	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	3	semestre 5	Calidad e inocuidad alimentaria	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	3	semestre 5	Dietética II	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	3	semestre 5	Evaluación del estado nutricional II	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	3	semestre 5	Educación y marketing socioalimentario I	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	3	semestre 5	Nutrición clínica I	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	3	semestre 5	Ética profesional	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	3	semestre 6	Tecnología alimentaria	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	3	semestre 6	Salud familiar y comunitaria I	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	3	semestre 6	Alimentación institucional I	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	3	semestre 6	Educación y marketing socioalimentario II	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	3	semestre 6	Nutrición deportiva	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	3	semestre 6	Nutrición clínica II	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	4	semestre 7	Salud familiar y comunitaria II	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	4	semestre 7	Alimentación institucional II	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	4	semestre 7	Integración III	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	4	semestre 7	Fundamentos de la investigación	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	4	semestre 7	Nutrición clínica III	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	4	semestre 8	Proyectos de innovación y emprendimiento en nutrición y dietética	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	4	semestre 8	Integración en salud pública	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	4	semestre 8	Integración en gestión alimentaria	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	4	semestre 8	Taller de grado	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	4	semestre 8	Integración en nutrición clínica	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	4	semestre 8	Psicología y bioética alimentaria	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	5	semestre 9	Internado I	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	NUTRICION Y DIETETICA	grado	5	semestre 10	Internado II	https://admision.ucsc.cl/carreras/nutricion-y-dietetica/		
+CHL	93	ODONTOLOGIA	grado	1	semestre 1	Introducción a la Odontología	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	1	semestre 1	Biología celular y molecular	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	1	semestre 1	Morfología humana	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	1	semestre 1	Bases científicas de la Odontología	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	1	semestre 1	Comunicación en español	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	1	semestre 1	Comunicación en inglés	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	1	semestre 2	Microbiología e inmunología	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	1	semestre 2	Histología general	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	1	semestre 2	Morfología cabeza y cuello	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	1	semestre 2	Autorregulación y autocuidado	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	1	semestre 2	Bioestadística	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	1	semestre 2	Integración del saber	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	2	semestre 3	Microbiología oral y cariología	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	2	semestre 3	Histología oral	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	2	semestre 3	Fisiología	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	2	semestre 3	Bioquímica	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	2	semestre 3	Fundamentos filosóficos	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	2	semestre 4	Epidemiología	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	2	semestre 4	Fisiopatología y patología general	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	2	semestre 4	Bioquímica y fisiología oral	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	2	semestre 4	Biomateriales y preclínico I	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	2	semestre 4	Fundamentos teológicos	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	3	semestre 5	Imagenología I	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	3	semestre 5	Semiología	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	3	semestre 5	Cirugía bucal I	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	3	semestre 5	Biomateriales y preclínico II	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	3	semestre 5	Farmacología I	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	3	semestre 5	Educación y promoción de la salud	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	3	semestre 6	Imagenología II	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	3	semestre 6	Oclusión y ortodoncia	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	3	semestre 6	Cirugía bucal II	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	3	semestre 6	Biomateriales y preclínico III	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	3	semestre 6	Farmacología II	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	3	semestre 6	Ética profesional y bioética	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	4	semestre 7	Salud pública	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	4	semestre 7	Patología dentomaxilar I	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	4	semestre 7	Cirugía dentomaxilar I	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	4	semestre 7	Clínica general adultos	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	4	semestre 7	Periodoncia	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	4	semestre 7	Endodoncia	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	4	semestre 8	Gestión en salud	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	4	semestre 8	Patología dentomaxilar II	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	4	semestre 8	Cirugía dentomaxilar II	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	5	semestre 9	Metodología de la investigación	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	5	semestre 9	Patología maxilofacial I	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	5	semestre 9	Cirugía y traumatología maxilofacial I	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	5	semestre 9	Clínica integrada persona joven y persona mayor	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	5	semestre 9	Odontología pediátrica	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	5	semestre 10	Proyecto de investigación	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	5	semestre 10	Patología maxilofacial II	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	5	semestre 10	Cirugía y traumatología maxilofacial II	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	6	semestre 11	Internado en salud familiar y comunitaria	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	ODONTOLOGIA	grado	6	semestre 11	Internado clínico asistencial	https://admision.ucsc.cl/carreras/odontologia/		
+CHL	93	PERIODISMO	grado	1	semestre 1	Fundamentos de la comunicación	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	1	semestre 1	Comunicación en español	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	1	semestre 1	Tecnologías de información y comunicación	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	1	semestre 1	Taller de análisis del presente	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	1	semestre 1	Taller de trabajo académico I	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	1	semestre 1	Imagen y visualidad aplicada	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	1	semestre 1	Comunicación en inglés	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	1	semestre 2	Géneros y tendencias periodísticas	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	1	semestre 2	Periodismo y sociedad	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	1	semestre 2	Arquitectura de la información digital	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	1	semestre 2	Contextos histórico-culturales contemporáneos	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	1	semestre 2	Taller de trabajo académico II	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	1	semestre 2	Teorías y enfoques de la comunicación	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	1	semestre 2	Comunicación en inglés II	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	2	semestre 3	Pensamiento y criterio periodístico	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	2	semestre 3	Comunicación y estrategia en organizaciones I	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	2	semestre 3	Contextos histórico-culturales de América Latina	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	2	semestre 3	Teoría social clásica	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	2	semestre 3	Fundamentos filosóficos	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	2	semestre 3	Comunicación en inglés III	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	2	semestre 3	Integración del saber	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	2	semestre 4	Producción de contenidos escritos I	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	2	semestre 4	Producción de contenidos sonoros I	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	2	semestre 4	Producción de contenidos audiovisuales I	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	2	semestre 4	Contextos histórico-culturales de Chile	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	2	semestre 4	Comunicación y estrategia en organizaciones II	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	2	semestre 4	Fundamentos teológicos	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	2	semestre 4	Comunicación en inglés IV	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	3	semestre 5	Producción de contenidos escritos II	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	3	semestre 5	Producción de contenidos sonoros II	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	3	semestre 5	Producción de contenidos audiovisuales II	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	3	semestre 5	Fundamentos de la investigación social I	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	3	semestre 5	Derecho de la información	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	3	semestre 5	Producción de contenidos multimedia I	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	3	semestre 6	Producción de contenidos escritos III	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	3	semestre 6	Producción de contenidos sonoros III	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	3	semestre 6	Producción de contenidos audiovisuales III	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	3	semestre 6	Ética y comunicación social	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	3	semestre 6	Fundamentos de la investigación social II	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	3	semestre 6	Producción de contenidos multimedia II	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	3	semestre 6	Comunicación y estrategia en organizaciones III	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	4	semestre 7	Fundamentos de la investigación social III	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	4	semestre 7	Pre-práctica	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	4	semestre 8	Proyecto de investigación	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	4	semestre 8	Deontología	https://admision.ucsc.cl/carreras/periodismo/		
+CHL	93	PERIODISMO	grado	5	semestre 9	Práctica profesional	https://admision.ucsc.cl/carreras/periodismo/		

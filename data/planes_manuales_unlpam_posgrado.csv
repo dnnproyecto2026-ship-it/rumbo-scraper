@@ -1,0 +1,81 @@
+﻿universidad;carrera;posgrado_id;donde_buscar;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas
+UNLPam;Maestría en Recursos Hídricos;347cf84b-60b8-4513-9dc1-f6a3d8f607f0;http://www.exactas.unlpam.edu.ar/carreras/posgrado/maestria-en-recursos-hidricos;https://exactas.unlpam.edu.ar/wp-content/uploads/2024/08/132-2008.pdf;"1 | Elementos de Hidrología I
+1 | Elementos de Hidrología II
+1 | Hidroquímica e Hidrogeoquímica
+1 | Estadística aplicada a la Hidrología
+1 | Método Científico
+1 | Taller de tesis
+2 | Modelación hidrológica superficial
+2 | Modelación hidrológica subterránea
+2 | Modelación Hidrológica Ambiental
+2 | Teledetección y SIG Aplicado a la Hidrología
+2 | Contaminación y protección de los Recursos Hídricos
+2 | La Hidrogeología en la Problemática Ambiental
+2 | Hidrodinámica de la zona no saturada
+2 | Planificación y Gestión del Agua
+2 | Economía del Agua
+2 | Exploración de aguas subterráneas
+2 | Recarga de Acuíferos y Modelos de Balance Hidrológico";IA (Claude, texto del documento);;"Res. CS 132/08 de creación, enlazada en la ficha de Exactas: 6 cursos básicos formativos obligatorios del primer año y los 11 cursos optativos ofrecidos para el segundo año; 3 años según la ficha"
+UNLPam;Especialización en Manejo Integrado de Plagas en Cultivos Extensivos;27a2201a-11ee-433a-91fe-3951b9cedf4d;https://www.agro.unlpam.edu.ar/index.php/escuela-de/carreras/especializacion;https://www.agro.unlpam.edu.ar/index.php/escuela-de/carreras/especializacion/1327-actividades-curriculares-contenido-minimos;"Introducción a los Sistemas de Producción Extensivos
+Ecofisiología de Cultivos Extensivos
+Malezas en los Cultivos Extensivos
+Enfermedades en los Cultivos Extensivos
+Artrópodos-plaga en los Cultivos Extensivos
+Identificación de Artrópodos y Enfermedades Postcosecha
+Plaguicidas y Ambiente
+Manejo de las Principales Malezas, Enfermedades y Artrópodos-plaga
+Manejo de Plagas en Granos Almacenados
+Procesos y Tecnología de Aplicación
+Legislación Agroambiental y Certificaciones
+Espacio Práctico Integrador";IA (Claude, texto del documento);;"Actividades curriculares de la ficha de la Facultad de Agronomía (01 a 12, en tres módulos), sin el Trabajo Final; la dirección de la base da 404"
+UNLPam;Especialización en Medicina Interna Veterinaria en Animales de Compañía;f4fe8fbe-a4df-4ac4-9c0c-cda93e807215;https://www.vet.unlpam.edu.ar/posgrado#especializaciones;https://www.vet.unlpam.edu.ar/media/uploads/files/2024-06-07_112839.233848-bResolucin_N_365-22_CS_UNLPam.pdf;"Cardiología
+Sistema Respiratorio
+Sistema Nervioso
+Oftalmología
+Emergentología
+Cuidados Intensivos
+Toxicología
+Anestesiología y Algiología
+Médica Quirúrgica
+Endocrinología
+Medicina Reproductiva
+Dermatología
+Gastroenterología
+Hematología
+Nefrourología
+Radiología
+Ecografía
+Oncología
+Inmunología
+Infectología
+Etología Clínica";IA (Claude, texto del documento);;"Res. CS 365/2022 (escaneada, OCR), cuadro b.2 del Plan de Estudios: 21 asignaturas, sin el Taller de Trabajo Final Integrador; 24 meses de cursado"
+UNLPam;Especialización en Salud Pública Veterinaria;6e6eb437-a599-4240-85df-42a60b4fac6d;https://www.vet.unlpam.edu.ar/posgrado#especializaciones;https://www.vet.unlpam.edu.ar/media/uploads/files/2022-03-21_105848.751316-b4_7_2015_171_5o5O0Pk.pdf;"Gerencia de programas de control de zoonosis, control de alimentos, control de vectores
+Administración de recursos económicos y procedimientos administrativos
+Diseño y evaluación de instalaciones de radiodiagnóstico médico, dental y veterinario
+Control de Zoonosis prevalentes (hidatidosis, triquinosis, chagas, rabia, hantavirus)
+Control de Zoonosis urbanas. Dinámica de poblaciones caninas
+Control de inocuidad de alimentos
+Fiscalización y habilitación de la industria de la alimentación
+Identificación de peligros y puntos críticos de control en diferentes tipos de establecimientos elaboradores de alimentos
+Programas de buenas prácticas de manipulación de alimentos en la industria de la alimentación
+Seguridad alimentaria en comedores escolares, comedores comunitarios e institucionales y/o otras situaciones sociales de riesgo
+Investigación y vigilancia epidemiológica
+Corredores endémicos e índices epidémicos
+Investigación de brotes de enfermedades de origen alimentario
+Control de roedores urbanos
+Evaluación de sistemas de disposición final de residuos sólidos
+Sistemas de disposición de residuos patológicos y/o peligrosos
+Control de la calidad del agua de bebida
+Laboratorio de control de alimentos
+Laboratorio de control de calidad de agua de bebida
+Laboratorio de análisis biológicos para detección de toxinas marinas
+Manejo de bioterio
+Laboratorio de Zoonosis
+Bioestadística
+Epidemiología general: identificación de factores de riesgo
+Epidemiología descriptiva: estudios transversales
+Epidemiología analítica: estudios de casos y controles
+Laboratorio de histopatología: interpretación de estudios histopatológicos y su correlación con diagnósticos macroscópicos post mortem en enfermedades zoonóticas identificables en salas de faena
+Investigación científica
+Planificación y programación en salud
+Atención primaria de la salud";IA (Claude, texto del documento);;"Res. 171/2015 (modificación del diseño curricular, enlazada en la página de posgrado de Veterinarias), punto 9.1: las 30 actividades curriculares de la residencia; 3 años"

@@ -1,0 +1,370 @@
+pais	codigo_institucion	programa	nivel	anio	periodo	nombre_materia	fuente_url
+CHL	88	INGENIERIA CIVIL MECANICA	grado	1	semestre 1	Comunicación Efectiva en Español / Inglés I	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	1	semestre 1	Educación Física I	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	1	semestre 1	Proyecto Inicial de Ingeniería Mecánica	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	1	semestre 1	Introducción a la Física	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	1	semestre 1	Introducción al Cálculo	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	1	semestre 1	Álgebra & Geometría	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	1	semestre 2	Comunicación Efectiva en Español / Inglés II	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	1	semestre 2	Educación Física II	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	1	semestre 2	Introducción a la Programación	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	1	semestre 2	Física General Mecánica	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	1	semestre 2	Cálculo en una Variable	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	1	semestre 2	Álgebra Lineal	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	2	semestre 3	Comunicación Efectiva en Español / Inglés III	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	2	semestre 3	Análisis Crítico de Texto	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	2	semestre 3	Estática	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	2	semestre 3	Elementos de Sistemas Mecánicos	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	2	semestre 3	Cálculo en Varias Variables	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	2	semestre 3	Química para Ingeniería	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	2	semestre 4	Comunicación Efectiva en Español / Inglés IV	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	2	semestre 4	Gráfica de Sistemas Mecánicos	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	2	semestre 4	Dinámica	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	2	semestre 4	Materiales para Ingeniería	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	2	semestre 4	Electricidad y Magnetismo	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	2	semestre 4	Ecuaciones Diferenciales	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	2		Práctica I	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	3	semestre 5	Inglés Disciplinar	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	3	semestre 5	Probabilidades y Estadística	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	3	semestre 5	Termodinámica I	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	3	semestre 5	Mecánica de Materiales	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	3	semestre 5	Tecnologías de Fabricación	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	3	semestre 5	Electrotecnia Básica	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	3	semestre 6	Análisis Numérico	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	3	semestre 6	Mecánica de Fluidos I	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	3	semestre 6	Termodinámica II	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	3	semestre 6	Elementos de Máquinas I	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	3	semestre 6	Mecánica de Máquinas	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	3	semestre 6	Administración y Sostenibilidad Organizacional	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	4	semestre 7	Computación en Ingeniería Mecánica	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	4	semestre 7	Mecánica de Fluidos II	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	4	semestre 7	Procesos de Manufactura	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	4	semestre 7	Elementos de Máquinas II	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	4	semestre 7	Ingeniería Ambiental	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	4	semestre 7	Ingeniería Económica	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	4	semestre 8	Diseño Mecánico	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	4	semestre 8	Transferencia de Calor para Ingeniería	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	4	semestre 8	Automatización y Control	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	4	semestre 8	Turbomáquinas	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	4	semestre 8	Tecnologías Energéticas	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	4		Práctica II	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	5	semestre 9	Proyectos de Ingeniería Mecánica	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	5	semestre 9	Taller de Innovación y Emprendimiento en Ingeniería Mecánica	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	5	semestre 9	Sistemas Autónomos y Mecatrónica	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	5	semestre 9	Mantenimiento y Gestión de Activos	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	5	semestre 9	Ingeniería Térmica	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL MECANICA	grado	5	semestre 10	Actividad de Titulación	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-CIVIL-MECA%CC%81NICA_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	1	semestre 1	Comunicación efectiva en Español / Inglés I	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	1	semestre 1	Introducción a la Física	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	1	semestre 1	Introducción al Cálculo	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	1	semestre 1	Álgebra & Geometría	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	1	semestre 1	Educación Física I	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	1	semestre 1	Introducción a la Programación	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	1	semestre 2	Comunicación efectiva en Español / Inglés II	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	1	semestre 2	Física General Mecánica	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	1	semestre 2	Cálculo en una Variable	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	1	semestre 2	Álgebra Lineal	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	1	semestre 2	Educación Física II	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	1	semestre 2	Proyecto Inicial	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	2	semestre 3	Análisis Crítico de Texto	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	2	semestre 3	Física para Ingeniería Civil	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	2	semestre 3	Cálculo en Varias Variables	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	2	semestre 3	Ecuaciones Diferenciales (EDO&EDP)	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	2	semestre 3	Estática para Ingeniería Civil	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	2	semestre 3	Tecnología de Materiales	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	2	semestre 4	Comunicación efectiva en Español / Inglés III	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	2	semestre 4	Mecánica Vectorial y Analítica	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	2	semestre 4	Probabilidad y Estadística	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	2	semestre 4	Representación y Análisis Geoespacial para Ingeniería Civil	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	2	semestre 4	Mecánica de Materiales para Ingeniería Civil	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	2	semestre 4	Mecánica de Fluidos para Ingeniería Civil	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	3	semestre 5	Comunicación efectiva en Español / Inglés IV	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	3	semestre 5	Administración & Sostenibilidad Organizacional	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	3	semestre 5	Análisis Numérico	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	3	semestre 5	Geotecnia I	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	3	semestre 5	Análisis Estructural	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	3	semestre 5	Hidrología	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	3	semestre 5	Ética y Responsabilidad en la Profesión	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	3	semestre 6	Ingeniería Económica	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	3	semestre 6	Ingeniería y Gestión de la Construcción	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	3	semestre 6	Ingeniería Vial	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	3	semestre 6	Geotecnia II	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	3	semestre 6	Dinámica de Estructuras	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	3	semestre 6	Hidráulica Fluvial y de Canales	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	3		Práctica I	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	4	semestre 7	Inglés Disciplinar	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	4	semestre 7	Evaluación de Proyectos de Ingeniería Civil	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	4	semestre 7	Diseño Estructural de Pavimentos	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	4	semestre 7	Diseño en Ingeniería	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	4	semestre 7	Diseño Sísmico	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	4	semestre 7	Hidráulica de Tuberías	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	4	semestre 8	Proyecto de Ingeniería	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	4	semestre 8	Planificación y Control de Proyectos	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	4	semestre 8	Gestión de Infraestructura Vial	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	4	semestre 8	Diseño en Acero	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	4	semestre 8	Diseño en Hormigón Armado	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	4	semestre 8	Diseño en Ingeniería Hidráulica	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	4		Práctica II	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	5	semestre 9	Gestión Integrada de Proyectos de Construcción	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	5	semestre 9	Sostenibilidad en Ingeniería y Construcción	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	5	semestre 10	Gestión de Innovación y Emprendimiento en Ingeniería Civil	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	INGENIERIA CIVIL	grado	5	semestre 10	Proyecto Integrado	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL_2026.webp
+CHL	88	ARQUITECTURA	grado	1	semestre 1	Fundamentos de Proyecto	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	1	semestre 1	Conceptos y Análisis de Arquitectura y Ciudad	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	1	semestre 1	Geometría y Pensamiento Espacial	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	1	semestre 1	Fundamentos de la Física	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	1	semestre 1	Introducción al Cálculo para Arquitectura	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	1	semestre 1	Educación Física I	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	1	semestre 2	Contexto e Ideación de Proyecto	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	1	semestre 2	Introducción a la T&H de la Arquitectura	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	1	semestre 2	Geometría Descriptiva	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	1	semestre 2	Física del Entorno	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	1	semestre 2	Aplicaciones de Cálculo para Arquitectura	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	1	semestre 2	Educación Física II	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	2	semestre 3	Métodos de Proyecto	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	2	semestre 3	Teoría del Habitar	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	2	semestre 3	Lenguajes de Representación	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	2	semestre 3	Fundamentos de las Estructuras	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	2	semestre 3	Computación Arquitectónica	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	2	semestre 3	Expresión Oral y Escrita	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	2	semestre 4	Tectónica del Proyecto	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	2	semestre 4	Programa, Tipología y Organización	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	2	semestre 4	Expresión Gráfica	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	2	semestre 4	Sistemas Estructurales	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	2	semestre 4	Prototipado y Fabricación Digital	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	2	semestre 4	Comunicación Efectiva Español — Inglés I	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	3	semestre 5	Proyecto y Tecnología Arquitectónica	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	3	semestre 5	Paradigmas Urbano-Territoriales	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	3	semestre 5	Lógicas Constructivas Básicas	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	3	semestre 5	Diseño Pasivo y Confort Ambiental	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	3	semestre 5	Comunicación Efectiva Español — Inglés II	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	3	semestre 6	Proyecto Urbano	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	3	semestre 6	Intervenciones Urbano-Territoriales	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	3	semestre 6	Sistemas Sismorresistentes	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	3	semestre 6	Sostenibilidad y Certificación de Edificaciones	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	3	semestre 6	Comunicación Efectiva Español — Inglés III	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	3		Práctica I - Obra	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	4	semestre 7	Proyecto Sostenible	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	4	semestre 7	Sistemas Constructivos Aplicados	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	4	semestre 7	Eficiencia Energética en Instalaciones y Tecnologías	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	4	semestre 7	Introducción a la Investigación	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	4	semestre 8	Desarrollo Territorial	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	4	semestre 8	Estructuras y Materiales	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	4	semestre 8	Investigación Básica y Aplicada	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	4		Práctica II - Oficina	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	5	semestre 9	Anteproyecto de Titulación	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	5	semestre 9	Introducción a la Metodología BIM	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	5	semestre 9	Proyecto de Investigación	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	5	semestre 10	Actividad de Titulación	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	ARQUITECTURA	grado	5	semestre 10	Gestión Profesional	https://usm.cl/wp-content/uploads/2026/07/ARQUITECTURA2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	1	semestre 1	Comunicación efectiva en Español / Inglés I	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	1	semestre 1	Educación Física I	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	1	semestre 1	Proyecto Inicial	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	1	semestre 1	Introducción a la Física	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	1	semestre 1	Introducción al Cálculo	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	1	semestre 1	Álgebra y Geometría	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	1	semestre 2	Comunicación efectiva en Español / Inglés II	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	1	semestre 2	Educación Física II	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	1	semestre 2	Introducción a la Programación	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	1	semestre 2	Física General Mecánica	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	1	semestre 2	Cálculo en una Variable	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	1	semestre 2	Álgebra Lineal	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	2	semestre 3	Análisis Crítico de Texto	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	2	semestre 3	Elementos de Mecánica y Resistencia de Materiales	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	2	semestre 3	Circuitos Eléctricos I	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	2	semestre 3	Electricidad y Magnetismo	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	2	semestre 3	Cálculo en Varias Variables	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	2	semestre 3	Ecuaciones Diferenciales Elementales	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	2	semestre 4	Comunicación efectiva en Español / Inglés III	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	2	semestre 4	Estadística Computacional	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	2	semestre 4	Circuitos Eléctricos II	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	2	semestre 4	Teoría Electromagnética	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	2	semestre 4	Sistemas Dinámicos	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	2	semestre 4	Calor y Ondas	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	3	semestre 5	Práctica en Acción Comunitaria	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	3	semestre 5	Administración y Sostenibilidad Organizacional	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	3	semestre 5	Fundamentos de Calor y Fluidos	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	3	semestre 5	Control Automático de Sistemas Eléctricos	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	3	semestre 5	Electrónica General	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	3	semestre 5	Modelación de Equipamiento Eléctrico	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	3	semestre 6	Comunicación efectiva en Español / Inglés IV	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	3	semestre 6	Economía I-A	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	3	semestre 6	Laboratorio de Circuitos Eléctricos	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	3	semestre 6	Electrónica de Potencia	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	3	semestre 6	Fundamentos de Máquinas Eléctricas	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	3	semestre 6	Simulación Computacional	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	3		Práctica I	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	4	semestre 7	Inglés Disciplinar	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	4	semestre 7	Ingeniería Económica	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	4	semestre 7	Investigación de Operaciones	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	4	semestre 7	Alta Tensión	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	4	semestre 7	Máquinas y Accionamientos Eléctricos	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	4	semestre 7	Sistemas de Energía y Potencia	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	4	semestre 8	Taller de Ingeniería	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	4	semestre 8	Gestión de Proyectos	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	4	semestre 8	Ingeniería de Plantas Industriales	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	4	semestre 8	Laboratorio de Alta Tensión	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	4	semestre 8	Laboratorio de Máquinas y Accionamientos Eléctricos	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	4	semestre 8	Sistemas de Distribución de Energía Eléctrica	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	4		Práctica II	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	5	semestre 9	Gestión de la Innovación y Emprendimiento	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	5	semestre 9	Proyectos Eléctricos	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	5	semestre 9	Integración de Energías Renovables	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	5	semestre 9	Regulación y Mercado del Sector Eléctrico	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	5	semestre 9	Operación y Control de Sistemas Eléctricos	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA ELECTRICA	grado	5	semestre 10	Proyecto de Título	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-ELECTRICA_2026.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	1	semestre 1	Comunicación efectiva en Español / Inglés I	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	1	semestre 1	Educación Física I	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	1	semestre 1	Proyecto Inicial	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	1	semestre 1	Introducción a la Física	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	1	semestre 1	Introducción al Cálculo	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	1	semestre 1	Álgebra y Geometría	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	1	semestre 2	Comunicación efectiva en Español / Inglés II	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	1	semestre 2	Educación Física II	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	1	semestre 2	Introducción a la Programación	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	1	semestre 2	Física General Mecánica	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	1	semestre 2	Cálculo en una Variable	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	1	semestre 2	Álgebra Lineal	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	2	semestre 3	Análisis Crítico de Texto	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	2	semestre 3	Introducción para la Biotecnología	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	2	semestre 3	Biología Celular	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	2	semestre 3	Ecuaciones Diferenciales Elementales	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	2	semestre 3	Química para la Ingeniería	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	2	semestre 3	Calor y Ondas	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	2	semestre 4	Comunicación efectiva en Español / Inglés III	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	2	semestre 4	Taller Aplicado en Biotecnología	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	2	semestre 4	Balance de Materia y Energía	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	2	semestre 4	Química Orgánica	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	2	semestre 4	Cálculo en Varias Variables	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	2	semestre 4	Electricidad y Magnetismo	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	3	semestre 5	Termodinámica para Procesos Biotecnológicos	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	3	semestre 5	Operaciones Unitarias I	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	3	semestre 5	Bioquímica	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	3	semestre 5	Química Analítica y Análisis Instrumental	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	3	semestre 5	Administración & Sostenibilidad Organizacional	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	3	semestre 6	Comunicación efectiva en Español / Inglés IV	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	3	semestre 6	Biología Molecular	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	3	semestre 6	Operaciones Unitarias II	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	3	semestre 6	Práctica en Acción Comunitaria	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	3	semestre 6	Estadística y Diseño de Experimentos para Ingeniería de Procesos	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	3	semestre 6	Ingeniería Económica	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	3		Práctica I	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	4	semestre 7	Inglés Disciplinar	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	4	semestre 7	Bioinformática	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	4	semestre 7	Microbiología	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	4	semestre 7	Biocatálisis y Biorreactores	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	4	semestre 7	Evaluación de Proyectos	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	4	semestre 8	Gestión de la Innovación para Bionegocios	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	4	semestre 8	Microbiología Industrial	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	4	semestre 8	Seminario de Biotecnología	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	4	semestre 8	Bioinformática y Métodos Computacionales	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	4	semestre 8	Proyecto Biotecnología	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	4		Práctica II	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	5	semestre 9	Gestión del Emprendimiento para Bionegocios	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	5	semestre 9	Gestión Integral de la Producción	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	5	semestre 9	Biología Computacional	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA CIVIL EN BIOTECNOLOGIA	grado	5	semestre 10	Actividad de Titulación	https://usm.cl/wp-content/uploads/2026/08/INGENIERIA-CIVIL-EN-BIOTECNOLOGIA_2026-1.webp
+CHL	88	INGENIERIA COMERCIAL	grado	1	semestre 1	Administración de Empresas	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	1	semestre 1	Programación y Tratamiento de Datos para la Gestión	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	1	semestre 1	Introducción a la Economía	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	1	semestre 1	Comunicación Escrita Textos Clásicos	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	1	semestre 1	Álgebra y Geometría	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	1	semestre 1	Educación Física I	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	1	semestre 1	Inglés I	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	1	semestre 2	Bases de Datos para la Gestión	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	1	semestre 2	Contabilidad I	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	1	semestre 2	Comunicación Oral Obras Clásicas	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	1	semestre 2	Pre-Cálculo	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	1	semestre 2	Álgebra Lineal	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	1	semestre 2	Educación Física II	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	1	semestre 2	Inglés II	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	2	semestre 3	Taller de Creatividad para el Emprendimiento	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	2	semestre 3	Legislación Empresarial	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	2	semestre 3	Programación para la Analítica de Gestión	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	2	semestre 3	Contabilidad II	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	2	semestre 3	Cálculo Diferencial	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	2	semestre 3	Inglés III	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	2	semestre 4	Taller de Pensamiento de Diseño para el Emprendimiento	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	2	semestre 4	Ingeniería Económica	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	2	semestre 4	Microeconomía I	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	2	semestre 4	Introducción a la Ingeniería Sostenible	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	2	semestre 4	Cálculo Integral	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	2	semestre 4	Deportes	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	2	semestre 4	Inglés IV	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	2		Práctica I	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	3	semestre 5	Marketing I	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	3	semestre 5	Personas y Organizaciones I	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	3	semestre 5	Macroeconomía I	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	3	semestre 5	Historia Económica	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	3	semestre 5	Dirección Tributaria	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	3	semestre 5	Probabilidad y Estadística	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	3	semestre 5	Inglés V	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	3	semestre 6	Personas y Organizaciones II	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	3	semestre 6	Econometría	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	3	semestre 6	Optimización para la Gestión	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	3	semestre 6	Macroeconomía II	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	3	semestre 6	Microeconomía II	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	3	semestre 6	Inglés VI	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	4	semestre 7	Evaluación Privada y Social de Proyectos	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	4	semestre 7	Entorno Legal de la Empresa	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	4	semestre 7	Dirección Estratégica I	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	4	semestre 7	Análisis de Datos para los Negocios I	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	4	semestre 7	Organización Industrial	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	4	semestre 7	Finanzas I	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	4	semestre 8	Preparación y Presentación de Proyectos	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	4	semestre 8	Marketing II	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	4	semestre 8	Dirección Estratégica II	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	4	semestre 8	Análisis de Datos para los Negocios II	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	4	semestre 8	Gestión de Operaciones	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	4	semestre 8	Finanzas II	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	4		Práctica II	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA COMERCIAL	grado	5	semestre 10	Seminario de Título	https://usm.cl/wp-content/uploads/2026/08/INGENIERA-COMERCIAL_2026.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	1	semestre 1	Fundamentos de Programación	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	1	semestre 1	Educación Física I	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	1	semestre 1	Herramientas de Autogestión para Vida Universitaria	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	1	semestre 1	Elementos de Álgebra y Cálculo	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	1	semestre 1	Introducción a la Física	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	1	semestre 1	Taller I: Ideación	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	1	semestre 2	Introducción a la Ingeniería Sostenible	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	1	semestre 2	Educación Física II	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	1	semestre 2	Álgebra Vectorial y Cálculo Integral	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	1	semestre 2	Física Básica: Mecánica	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	1	semestre 2	Taller II: Prototipado y Validación	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	1	semestre 2	Fundamentos y Evolución del Diseño de Productos	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	2	semestre 3	Elementos de Cálculo en Varias Variables	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	2	semestre 3	Física Básica: Oscilaciones, Ondas y Termodinámica	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	2	semestre 3	Diseño en Ingeniería	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	2	semestre 3	Taller III: Diseño de Servicios	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	2	semestre 3	Gráfica y Comunicación Digital	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	2	semestre 4	Elementos de Mecánica y Resistencia de Materiales	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	2	semestre 4	Deportes	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	2	semestre 4	Cálculo Vectorial y Elementos de Ecuaciones Diferenciales	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	2	semestre 4	Física Básica: Electromagnetismo y Óptica	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	2	semestre 4	Taller IV: Diseño para la Sostenibilidad	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	2	semestre 4	Estadística para Investigación de Usuarios	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	2	semestre 4	Práctica Industrial	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	3	semestre 5	Procesos de Manufactura sin Arranque de Viruta	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	3	semestre 5	Economía IA	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	3	semestre 5	Modelación Digital 3D	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	3	semestre 5	Gestión de Calidad en Productos y Servicios	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	3	semestre 5	Taller V: Diseño Centrado en Usuarios	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	3	semestre 6	Procesos de Taller y Manufactura	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	3	semestre 6	Fundamentos de Calor y Fluidos	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	3	semestre 6	Administración y Sostenibilidad Organizacional	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	3	semestre 6	Animación Digital 3D	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	3	semestre 6	Taller VI: Diseño Basado en Datos	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	4	semestre 7	Métodos Avanzados de Manufacturas	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	4	semestre 7	Gestión de Proyectos	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	4	semestre 7	Marketing I	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	4	semestre 7	Laboratorio de Experiencia Usuaria y Ergonomía	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	4	semestre 7	Seminario I: Diseño de Sistema Producto-Servicio	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	4	semestre 8	Fundamentos de Finanzas	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	4	semestre 8	Gestión y Visualización de Información	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	4	semestre 8	Estrategias en Ingeniería en Diseño	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	4	semestre 8	Emprendimiento y Organizaciones Innovativas	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	4	semestre 8	Seminario II: Diseño de Futuros	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	4	semestre 8	Práctica Profesional	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	5	semestre 9	Seminario III: Investigación en Diseño	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	5	semestre 9	Taller de Título I: Investigación y Propuesta Inicial	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	5	semestre 10	Seminario IV: Portafolio Profesional	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp
+CHL	88	INGENIERIA EN DISEÑO DE PRODUCTOS	grado	5	semestre 10	Taller de Título II: Desarrollo y Validación	https://usm.cl/wp-content/uploads/2026/08/INGENIERI%CC%81A-EN-DISEN%CC%83O-DE-PRODUCTOS.webp

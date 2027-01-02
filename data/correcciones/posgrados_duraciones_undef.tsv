@@ -1,0 +1,34 @@
+# Duraciones de posgrados de la Universidad de la Defensa Nacional, tomadas del campo 'Duración' de las páginas oficiales de oferta académica de cada facultad (undef.edu.ar/oferta-academica/..., 2026-12-26). '1 año y medio' = 18 meses. Las dos de Sistemas de Radar se emparejan por nombre completo (Especialización 1 año, Maestría 2 años). Sin dato: Maestría en Estrategia Militar ('1 o 2 años según modalidad de cursada', ambigua) y Especialización en Producción de Información Estratégica (no figura en las páginas). Solo se escriben en posgrados que no tenían duración.
+# posgrado_id	nombre	duracion_meses
+a5088880-92c9-464e-8734-4035b8d4e7d1	Doctorado en Energías Renovables	60
+64e2cd3a-0d0e-4c15-92e1-99ab21c61dfb	Especialización en Análisis de Inteligencia Estratégica	12
+d8976a3c-ca81-4afb-a0f3-9dba3802b4c5	Especialización en Conducción Superior de Organizaciones Militares Terrestres	12
+b3aeab1c-f5a4-4a82-b49b-bcf4de53655d	Especialización en Conducción Táctica y Operacional Naval	12
+4784c33f-9a44-4a71-85fd-ba6d5c41f0de	Especialización en Conducción de Fuerzas y Operaciones Aeroespaciales	12
+5e1113d3-1944-4e68-84e6-1c4acadcccc0	Especialización en Criptografía y Seguridad Teleinformática	12
+9e8f6732-3672-421e-af85-f6060f9c9e0b	Especialización en Derecho Aeronáutico, Espacial y Aeroportuario	12
+45f2dd41-2ef7-4bc7-aba3-0ed124d7e2ce	Especialización en Estrategia Operacional y Planeamiento Militar Conjunto	12
+3f7762fd-1566-41f0-b67d-48c3ba8a0434	Especialización en Finanzas y Abastecimientos Navales	12
+2bd7e349-bc8f-40cf-a841-ceb8085f3fb8	Especialización en Gestión de Información Militar Aeroespacial	12
+6b1c612a-de1a-479d-9be5-0ab8b3525f0c	Especialización en Gestión de Información Militar Terrestre	12
+187fc5a8-4fb5-4c4f-a061-18b4431bd25d	Especialización en Gestión de Información de los Espacios Marítimos y Fluviales	12
+a4432ceb-e1da-491d-a9a1-f22124cc3817	Especialización en Gestión de los Intereses Marítimos y Fluviales	18
+e691ff6c-fef0-4127-9cf3-08112cf420f6	Especialización en Historia Militar Contemporánea	12
+0f83e5eb-bf79-4ed5-aeec-c43d20580f90	Especialización en Mantenimiento Aeronáutico	18
+e88b6aaf-215a-49e0-85b1-e1dca2111dd8	Especialización en Planeamiento y Acción Naval Integrada	12
+a190b627-2fec-4917-acb0-2ccff94c6b05	Especialización en Planeamiento y Gestión de Recursos Humanos de Organizaciones Militares Terrestres	12
+35364e6c-f76c-486f-b392-6078008089bf	Especialización en Planificación y Gestión de Recursos Materiales de Organizaciones Militares Terrestres	12
+741531c7-c2ca-4b1a-8dd0-9bd861e0f786	Especialización en Seguridad Informática	18
+b15ab638-d1da-4926-bab5-d58f3363476d	Especialización en Sistemas Eléctricos Navales	12
+941611ec-6ae6-42dc-81c9-30f4eddb991b	Especialización en Sistemas Embebidos	18
+66451d51-ffa4-4f4c-950c-9bde4557d3a2	Especialización en Sistemas Mecánicos Navales	12
+62f36aec-2f61-49d9-9c49-405a80ed7888	Especialización en Sistemas de Control	18
+7c322d2a-f529-48e9-b30a-fd9e3f37495e	Especialización en Sistemas de Radar e Instrumentación	12
+fcd1c080-3414-40dd-829b-00cc2a8f8ba7	Especialización en Transporte Operativo	18
+3a103e15-2116-4b8e-beb2-9079823f291c	Maestría en Ciberdefensa	24
+bea22c09-da95-4b4a-90db-330183c5c4ca	Maestría en Estrategia y Geopolítica	24
+c0fd2e07-3bab-4a8c-9fda-8a576d73e704	Maestría en Estudios Estratégicos	12
+3d2079fb-f507-4612-9e1e-fd6356f874b1	Maestría en Historia de la Guerra	24
+ea0189d8-4883-4dbb-ab90-1138b2f272f6	Maestría en Ingeniería de Sistemas Embebidos	24
+469a8fc8-54d7-492c-8417-f2d67eb0c49c	Maestría en Seguridad e Higiene Ocupacional	24
+fac729a8-5449-4578-9c69-3f05068be144	Maestría en Sistemas de Radar e Instrumentación	24

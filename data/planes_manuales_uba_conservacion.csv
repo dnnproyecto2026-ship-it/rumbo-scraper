@@ -1,0 +1,31 @@
+universidad;carrera;posgrado_id;donde_buscar;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas
+UBA;Carrera de Especialización en Conservación de la Biodiversidad;72274458-ba55-4828-bd5b-211d8a18b918;https://conservacion.exactas.uba.ar/?page_id=18;https://conservacion.exactas.uba.ar/?page_id=18;"Biodiversidad
+Ecología y Manejo de Poblaciones
+Estadística
+Sociología y Conservación
+Política y Legislación en Conservación
+Áreas Protegidas
+Manejo de Proyectos
+Resolución de Conflictos
+Economía de la Conservación
+Seminarios de Conservación de la Biodiversidad 1
+Seminarios de Conservación de la Biodiversidad 2
+Prácticas en Conservación de la Biodiversidad 1";IA (Claude);;"Página Programa del posgrado (Exactas UBA), sección Materias de la Especialización (dos semestres); sin el Trabajo Final Integrador"
+UBA;Maestría en Conservación de la Biodiversidad;8f4f85de-120a-4333-a467-9bbdc82e6c2f;https://conservacion.exactas.uba.ar/?page_id=18;https://conservacion.exactas.uba.ar/?page_id=18;"1 | Biodiversidad
+1 | Ecología y Manejo de Poblaciones
+1 | Estadística
+1 | Sociología y Conservación
+1 | Política y Legislación en Conservación
+1 | Áreas Protegidas
+1 | Manejo de Proyectos
+1 | Resolución de Conflictos
+1 | Economía de la Conservación
+1 | Seminarios de Conservación de la Biodiversidad 1
+1 | Seminarios de Conservación de la Biodiversidad 2
+1 | Prácticas en Conservación de la Biodiversidad 1
+2 | Ecología de la Restauración
+2 | GIS y Teledetección
+2 | Seminario de Tesis 1 (epistemología y metodología)
+2 | Educación y Comunicación en Conservación
+2 | Prácticas en Conservación de la Biodiversidad 2
+2 | Seminario de Tesis 2 (discusión y escritura de proyectos)";IA (Claude);;"Misma página: la Maestría suma a los cursos de la Especialización (primer año) los 6 de la sección Maestría (tercer semestre); sin la Tesis de Maestría"

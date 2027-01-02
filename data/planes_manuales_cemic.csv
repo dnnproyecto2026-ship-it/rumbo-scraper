@@ -1,0 +1,284 @@
+﻿universidad;carrera;posgrado_id;donde_buscar;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas
+CEMIC;Especialización en Anatomía Patológica;f4b4832d-e5cf-4912-acbc-5a2da45026d9;https://cemic.edu.ar/instituto-universitario.php;http://www.cemic.edu.ar/descargas/CARRERA%20DE%20ESPECIALIZACI%C3%93N%20EN%20ANATOM%C3%8DA%20PATOL%C3%93GICA.pdf;"1 | Necropsia
+1 | Patología I: Introducción a la patología quirúrgica
+1 | Investigación I
+1 | Microscopía electrónica
+2 | Patología quirúrgica II
+2 | Biopsia intraoperatoria I
+2 | Técnica inmunohistoquímicas
+2 | Investigación II
+3 | Citopatología
+3 | Investigación III
+3 | Técnicas de Biología Molecular
+3 | Patología Quirúrgica III Subespecialidades de la Patología
+3 | Técnicas Histoquímicas
+3 | Citometría de flujo
+3 | Rotaciones Externas
+4 | Patología quirúrgica IV
+4 | Biopsias intraoperatorias II
+4 | Citología no ginecológica
+4 | Ateneos Institucionales
+4 | Investigación IV. Evaluación Final Integradora";IA (plan oficial leído);;
+CEMIC;Especialización en Bioquímica Clínica;39f81d77-4e0c-4b26-a69c-62f28d0bc1ff;https://cemic.edu.ar/instituto-universitario.php;http://www.cemic.edu.ar/descargas/CARRERA%20DE%20ESPECIALIZACI%C3%93N%20EN%20BIOQU%C3%8DMICA%20CL%C3%8DNICA.pdf;"1 | Laboratorio de emergencia I
+1 | Microbiología I
+1 | Química Clínica I. Instrumental para diagnóstico en el laboratorio y Bioseguridad
+1 | Hematología y Oncohematología
+1 | Metodología Científica
+2 | Laboratorio de emergencia II
+2 | Virología I
+2 | Inmunología y Reumatología I
+2 | Hemostasia I
+2 | Endocrinología I
+2 | Calidad total. Bioestadística
+3 | Laboratorio de emergencia III
+3 | Inmunología del trasplante
+3 | Genética humana
+3 | Gestión y administración de laboratorio de análisis clínicos I
+4 | Gestión y administración de laboratorio de análisis clínicos II
+4 | Trabajo Final Escrito";IA (plan oficial leído);;
+CEMIC;Especialización en Cirugía General;998e6a20-49db-4c81-a445-c228425984b6;https://cemic.edu.ar/instituto-universitario.php;http://www.cemic.edu.ar/descargas/CARRERA%20DE%20ESPECIALIZACI%C3%93N%20EN%20CIRUG%C3%8DA%20GENERAL.pdf;"1 | Clínica quirúrgica I
+1 | Patología de internación I
+1 | Integración e Investigación I
+1 | Guardia y Emergencia
+2 | Clínica quirúrgica II
+2 | Patología de internación II
+2 | Integración e investigación II
+2 | Guardia y emergencia II
+3 | Clínica quirúrgica III
+3 | Patología de internación III
+3 | Integración e investigación III
+3 | Guardia y emergencia III
+4 | Clínica quirúrgica IV
+4 | Patología de internación IV
+4 | Guardia y emergencia IV
+4 | Rotación electiva
+4 | Integración e investigación IV
+4 | Seminario final integrador";IA (plan oficial leído);;
+CEMIC;Especialización en Clínica Médica;7ed78241-a42e-42a3-9bee-34bf327514e3;https://cemic.edu.ar/instituto-universitario.php;http://www.cemic.edu.ar/descargas/CARRERA%20DE%20ESPECIALIZACI%C3%93N%20EN%20CL%C3%8DNICA%20M%C3%89DICA.pdf;"1 | Enfoque Inicial del Paciente Crítico I
+1 | Enfermedades de Manejo Habitual de la Clínica Medica I
+1 | Investigación I
+1 | Seguridad en la Atención de los Pacientes I
+2 | Enfoque Inicial del Paciente Crítico II y Cuidado Médico Postoperatorio I
+2 | Enfermedades de Manejo Habitual de la Clínica Medica II y Cuidado Médico Perioperatorio I
+2 | Rotación externa: Neurología
+2 | Investigación II
+2 | Seguridad en la Atención de los Pacientes II
+3 | Enfoque Inicial del Paciente Crítico III y Cuidado Médico Postoperatorio II
+3 | Enfermedades de Manejo Habitual de la Clínica Medica III y Cuidado Médico Perioperatorio II
+3 | Rotación Electiva Externa I
+3 | Paciente Terminal I Bioética y Aspectos Comunicacionales I
+3 | Investigación III
+4 | Enfoque Inicial del Paciente Crítico IV
+4 | Enfermedades de Manejo Habitual de la Clínica Medica IV y Cuidado Médico Perioperatorio III
+4 | Rotación Electiva Interna
+4 | Paciente Terminal II. Bioética y Aspectos Comunicacionales II
+4 | Rotación Electiva Externa II
+4 | Investigación IV. Trabajo Final Integrador";IA (plan oficial leído);;
+CEMIC;Especialización en Diagnóstico por Imágenes;d314c0b7-d35f-44ec-bbbb-c4195b08c931;https://cemic.edu.ar/instituto-universitario.php;http://www.cemic.edu.ar/descargas/CARRERA%20DE%20ESPECIALIZACI%C3%93N%20EN%20DIAGN%C3%93STICO%20POR%20IM%C3%81GENES.pdf;"1 | Radiología convencional. Técnicas. Cuarto oscuro
+1 | Radiología digestiva y Exámenes especiales
+1 | Tomografía Computada
+1 | Ecografía general
+1 | Densitometría ósea. Metodología de la Investigación
+2 | Doppler. Ecoginecología
+2 | Mamografía
+2 | Medicina Nuclear
+2 | Radiología Infantil
+2 | Rotación: Correlación Clínica-quirúrgica de Imágenes. Investigación I
+3 | Radiología Vascular
+3 | Resonancia Magnética Nuclear
+3 | Radiología Intervencionista
+3 | Rotación electiva. Investigación II
+4 | Hemodinamia
+4 | Neuro-imágenes
+4 | Investigación III
+4 | Algoritmos en Imágenes
+4 | Evaluación Final Integradora Teórico-Práctica. Trabajo Final Escrito";IA (plan oficial leído);;
+CEMIC;Especialización en Medicina de Familia;1bacf7f7-7a75-434e-b7a8-1ced2bfde678;https://cemic.edu.ar/instituto-universitario.php;http://www.cemic.edu.ar/descargas/CARRERA%20DE%20ESPECIALIZACI%C3%93N%20EN%20MEDICINA%20DE%20FAMILIA.pdf;"1 | Atención de pacientes adultos internados I
+1 | Salud del niño
+1 | Medicina Familiar y Comunitaria I
+1 | Enfoque psico-social y bioética de los cuidados de la salud I
+1 | Metodología de la Investigación I. Medicina basada en la Evidencia I
+2 | Salud de la mujer
+2 | Atención de pacientes adultos internados II
+2 | Medicina Familiar y Comunitaria II
+2 | Enfoque psico-social y bioética de los cuidados de la salud II
+2 | Metodología de la Investigación II. Medicina basada en la Evidencia II
+3 | Rotaciones Electivas
+3 | Medicina Familiar y Comunitaria III
+3 | Enfoque psico-social y bioética de los cuidados de la salud III
+3 | Metodología de la Investigación III. Medicina basada en la Evidencia III
+3 | Trabajo Final de Integración";IA (plan oficial leído);;
+CEMIC;Especialización en Odontología General;8d0e74ed-2e1f-45d1-8220-289fb6934c7f;https://cemic.edu.ar/instituto-universitario.php;http://www.cemic.edu.ar/descargas/CARRERA%20DE%20ESPECIALIZACI%C3%93N%20EN%20ODONTOLOG%C3%8DA%20GENERAL.pdf;"1 | Emergencias I
+1 | Clínica integrada I
+1 | Cirugía y traumatología Bucomaxilofacial I
+1 | Clínica integrada II
+1 | Clínica estomatológica
+1 | Odontología en atención primaria I
+1 | Metodología de la investigación I Ateneos I
+2 | Emergencias II
+2 | Clínica integrada III
+2 | Cirugía y traumatología Bucomaxilofacial II
+2 | Ortodoncia y ortopedia I
+2 | Clínica integrada IV
+2 | Clínica integral para niñas, niños y adolescentes
+2 | Odontología en atención Primaria II
+2 | Metodología de la investigación II Ateneos II
+3 | Emergencias III
+3 | Oclusión y articulación temporomandibular
+3 | Cirugía y traumatología Bucomaxilofacial III
+3 | Ortodoncia y ortopedia II
+3 | Clínica integrada V
+3 | Administración y gestión en salud
+3 | Odontología en atención Primaria III
+3 | Rotación electiva
+3 | Metodología de la investigación III Ateneos III Trabajo Final integrador";IA (plan oficial leído);;
+CEMIC;Especialización en Ortopedia y Traumatología;466daa48-7b9c-47c4-9bc2-efc0aecad625;https://cemic.edu.ar/instituto-universitario.php;http://www.cemic.edu.ar/descargas/ESPECIALIZACI%C3%93N%20EN%20ORTOPEDIA%20Y%20TRAUMATOLOG%C3%8DA.pdf;"1 | Atención en Internación I
+1 | Consultorio Externo I y Actividad Quirúrgica I Guardia I
+1 | Actividad Académica I
+2 | Atención en internación II
+2 | Actividad quirúrgica II consultorio externo II guardia II
+2 | Rotación por subespecialidades I
+2 | Actividad académica II
+3 | Atención en internación III
+3 | Actividad quirúrgica III consultorio externo III Y guardia III
+3 | Rotación por Subespecialidades II
+3 | Actividad Académica III
+4 | Atención en internación IV
+4 | Actividad quirúrgica IV, consultorios externos IV
+4 | Rotación por subespecialidades III
+4 | Actividad académica IV
+4 | Evaluación Final Integradora teórico / práctica";IA (plan oficial leído);;
+CEMIC;Especialización en Pediatría;bd2dc719-563e-4138-9fa7-3a7a1194f35d;https://cemic.edu.ar/instituto-universitario.php;http://www.cemic.edu.ar/descargas/CARRERA%20DE%20ESPECIALIZACI%C3%93N%20EN%20PEDIATR%C3%8DA.pdf;"1 | Atención Primaria y Atención Ambulatoria I
+1 | Atención Perineonatal I
+1 | Medicina Interna Pediátrica I
+2 | Medicina Interna Pediátrica II
+2 | Atención Primaria y Atención ambulatoria II
+2 | Atención Perineonatal II
+3 | Medicina Pediátrica Interna III
+3 | Atención primaria y atención ambulatoria III
+4 | Especialidades pediátricas II
+4 | Medicina interna pediátrica IV
+4 | Atención primaria y atención ambulatoria IV
+4 | Rotación electiva
+4 | Trabajo final de integración";IA (plan oficial leído);;
+CEMIC;Especialización en Tocoginecología;c00cd583-9363-4b62-bc19-8aca048fbb6a;https://cemic.edu.ar/instituto-universitario.php;http://www.cemic.edu.ar/descargas/CARRERA%20DE%20ESPECIALIZACI%C3%93N%20EN%20TOCOGINECOLOG%C3%8DA.pdf;"1 | Sala de Internación I. Ginecología y Obstetricia I. Actividades Académicas
+1 | Quirófano y Sala de Partos I
+1 | Consultorio Externo I. Exámenes Complementarios
+2 | Sala de Internación II. Actividad Académica
+2 | Consultorio de Emergencias I. Ginecología y Obstetricia II
+2 | Quirófano y Sala de Partos II
+2 | Patología cervical
+2 | Fertilidad
+2 | Embarazo alto riesgo
+3 | Consultorio Externo II y Emergencias II
+3 | Sala de Internación III. Actividad Académica. Gestión. Investigación
+3 | Quirófano y Sala de Partos III
+3 | Rotación Ginecología Oncológica y Mastología
+3 | Rotación genética y diagnóstico prenatal
+3 | Rotación Uroginecología
+3 | Rotación ginecología infantojuvenil
+3 | Rotación externa I
+4 | Atención primaria y Consultorio Externo
+4 | Sala de Internación IV. Organización y Liderazgo
+4 | Quirófano y Sala de parto IV
+4 | Actividad en Investigación. Evaluación Final Integradora
+4 | Rotación externa II
+4 | Rotación externa III
+4 | Rotación Electiva I
+4 | Rotación Electiva II";IA (plan oficial leído);;
+CEMIC;Especialización en Urología;9d0c15c9-a23e-446c-bc8d-da7d18302ec8;https://cemic.edu.ar/instituto-universitario.php;http://www.cemic.edu.ar/descargas/CARRERA%20DE%20ESPECIALIZACI%C3%93N%20EN%20UROLOG%C3%8DA.pdf;"1 | Actividad quirúrgica general I
+1 | Actividad Asistencial en Internación I
+1 | Ateneos e Investigación I
+1 | Guardia y emergencia I
+2 | Actividad quirúrgica general II
+2 | Actividad Asistencial en Internación II
+2 | Ateneos e Investigación II
+2 | Guardia y emergencia II
+3 | Actividad asitencial en internación III y Consultorios Externos I
+3 | Actividad Quirúrgica Urológica I
+3 | Ateneos e Investigación III
+4 | Actividad asistencial en internación IV y Consultorios Externos II
+4 | Actividad Quirúrgica Urológica II
+4 | Ateneos e Investigación IV
+4 | Rotaciones Externas Institucionales I
+5 | Actividad Asistencial en internación V y Consultorios Externos III
+5 | Actividad Quirúrgica Urológica III
+5 | Rotaciones Externas Institucionales II
+5 | Ateneos e Investigación V Evaluación Final Integradora";IA (plan oficial leído);;
+CEMIC;Especialización en Genética Médica;daf99ac1-d49a-4c2a-bdc1-e311df8e4409;https://cemic.edu.ar/instituto-universitario.php;http://www.cemic.edu.ar/descargas/CARRERA%20DE%20ESPECIALIZACI%C3%93N%20EN%20GEN%C3%89TICA%20M%C3%89DICA.pdf;"1 | Genética Clínica I
+1 | Citogenética I
+1 | Genética Molecular I
+1 | Investigación I
+1 | Genética del Cáncer I
+2 | Genética Clínica II
+2 | Citogenética II
+2 | Genética Molecular II
+2 | Aspectos ético-legales
+2 | Genética del Cáncer II
+2 | Investigación II. Trabajo Final de Integración";IA (plan oficial leído);;
+CEMIC;Especialización en Infectología;46018781-5ffe-4f4b-9d4c-c25a98bc6063;https://cemic.edu.ar/instituto-universitario.php;http://www.cemic.edu.ar/descargas/CARRERA%20DE%20ESPECIALIZACI%C3%93N%20EN%20INFECTOLOG%C3%8DA.pdf;"1 | Epidemiología
+1 | Bioética
+1 | Geografía Médica
+1 | Inmunología Clínica
+1 | Bacteriología Clínica y Clínica Infectológica I
+1 | Actividad asistencial, guardias, consultorio externo I
+1 | Metodología de la Investigación I
+2 | Actividad asistencial, guardias, Consultorio externo II
+2 | Clínica Infectológica II
+2 | Parasitología Clínica
+2 | Metodología de la Investigación II
+3 | Virología Clínica
+3 | Anatomía Patológica Infecciosa
+3 | Conducción y Liderazgo grupal
+3 | Actividad Asistencial, guardias, Consultorio externo III
+3 | Metodología de la Investigación III. Trabajo Final Escrito";IA (plan oficial leído);;
+CEMIC;Especialización en Nefrología;60f5788c-7188-494f-8d4d-dd2db715c9d3;https://cemic.edu.ar/instituto-universitario.php;http://www.cemic.edu.ar/descargas/CARRERA%20DE%20ESPECIALIZACI%C3%93N%20EN%20NEFROLOG%C3%8DA.pdf;"1 | Fisiopatología renal I
+1 | Clínica y Terapéutica I
+1 | Transplante renal y páncreas I
+1 | Legal y Bioética I
+1 | Investigación I
+2 | Fisiopatología renal II
+2 | Clínica y Terapéutica II
+2 | Transplante renal y páncreas II
+2 | Legal y Bioética II
+2 | Investigación II
+3 | Fisiopatología renal III
+3 | Clínica y Terapéutica III
+3 | Transplante renal y páncreas III
+3 | Legal y Bioética III
+3 | Investigación III Trabajo Final de Integración
+3 | Rotación externa I";IA (plan oficial leído);;
+CEMIC;Especialización en Oncología;3850c590-52eb-4a1d-a854-1a7db0ea83e4;https://cemic.edu.ar/instituto-universitario.php;http://www.cemic.edu.ar/descargas/CARRERA%20DE%20ESPECIALIZACI%C3%93N%20EN%20ONCOLOG%C3%8DA.pdf;"1 | Oncología Básica y Fundamentos de la Investigación
+1 | Etiología y Epidemiología del Cáncer
+1 | Diagnóstico y prevención del Cáncer. Aspectos comunicacionales y éticos
+1 | Bases del Tratamiento del Cáncer y cuidados paliativos
+1 | Aspectos prácticos del manejo de los tumores más frecuentes
+2 | Tumores del Sistema Nervioso Central, Cabeza y Cuello
+2 | Tumores Torácicos y Genitourinarios
+2 | Tumores Mamarios y Ginecológicos
+2 | Tumores digestivos, endócrinos y de origen desconocido
+2 | Sarcomas tejido blando. Tumores de piel
+2 | Metodología de la Investigación
+3 | Rotación electiva
+3 | Oncología integrativa
+3 | Actividad Asistencial y Actividad Académica Integrada
+3 | Aspectos Éticos y Legales. Manejo del riesgo médico-legal
+3 | Seminario. Trabajo Final Integrador";IA (plan oficial leído);;
+CEMIC;Especialización en Docencia Universitaria en Ciencias de la Salud;628d80d7-beac-4e37-b89f-00f7d067fbde;https://cemic.edu.ar/instituto-universitario.php;https://www.cemic.edu.ar/archivos/IUC/Carreras/Especializaci%C3%B3n/Plan%20de%20estudios%20Especialista%20en%20Docencia%20Universitaria.pdf;"El sujeto de la educación. Teorías del aprendizaje
+Comportamiento organizacional
+Currículum y políticas universitarias en salud
+Evolución de la enseñanza en salud
+Práctica docente: Estrategias de enseñanza
+Seminario de integración I
+Didáctica universitaria en Ciencias de la Salud
+Competencias profesionales
+Gestión educativa
+Práctica docente: Planificación de la enseñanza
+Seminario electivo I
+Seminario de integración II
+Cultura digital, diversidad y equidad en la educación superior
+Responsabilidad social universitaria
+Práctica docente: Evaluación educativa
+Investigación educativa en Ciencias de la Salud
+Seminario electivo II
+Seminario de integración III";IA (plan oficial leído);;

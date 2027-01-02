@@ -1,6 +1,7 @@
 """New readers for tertiary plans of Córdoba, Mendoza, Misiones, Corrientes, Jujuy, Formosa and Entre Ríos.
 
 HTML readers have .ruta = True and read the saved page as it was served."""
+import html
 import re
 import unicodedata
 
@@ -312,6 +313,23 @@ for _n, _t, _f in PAGINAS:
     _registrar(_n, _de_pagina(_t, _f))
 
 
+# --- Instituto Santo Cura de Ars (Mercedes, Buenos Aires), institutosantocuradears.edu.ar: the Profesorado en Ciencias
+# Sagradas page lists its plan by year ("Primer año" ... "Cuarto año") and closes with a note that the plan may change.
+# The EDI (the unit the institute defines) is not a named unit and stays out; the page prints "Historia de la Iglesia I"
+# in both the first and the second year, kept once (where it first appears).
+def plan_isca_sagradas(ruta: str):
+    materias, vistos = [], set()
+    for nombre, anio in plan_pagina("ciencias sagradas", r"El plan de estudios puede sufrir", ruta):
+        if re.match(r"EDI\b", nombre) or nombre.lower() in vistos:
+            continue
+        vistos.add(nombre.lower())
+        materias.append((nombre, anio))
+    return _seguidos(materias)
+
+
+plan_isca_sagradas.ruta = True
+
+
 # --- Corrientes, the designs as the Instituto Superior Curuzú Cuatiá publishes them: "1º año" over numbered rows
 # (number, unit, term, format, hours), a long name set above and below its number.
 def _curuzu(texto: str, titulo: str):
@@ -612,3 +630,89 @@ def plan_fisica_formosa(texto: str):
 
 def plan_inicial_formosa(texto: str):
     return _indice_formosa(texto, "educacion inicial", "8")
+
+
+# --- Entre Ríos, Ciencia Política teaching degree (Res. 4800/15 CGE), as the Profesorado Superior de Ciencias Sociales
+# of Concordia publishes it: its correlatives app carries the plan as data, one object per unit with its name and year.
+# The two UDI (units the institute defines) are not named by the design and stay out.
+def plan_concordia_ciencia_politica(ruta: str):
+    crudo = open(ruta, "rb").read().decode("utf-8", "replace")
+    if not re.search(r"RESOLUCI[ÓO]N N° 4800 C\.G\.E", crudo) or "Ciencia Política" not in crudo:
+        return []
+    inicio = crudo.find("const materias = [")
+    if inicio < 0:
+        return []
+    bloque = crudo[inicio:crudo.find("];", inicio)]
+    materias = [(html.unescape(nombre).strip(), int(anio))
+                for nombre, anio in re.findall(r'\{\s*id:\s*"[^"]+",\s*codigo:\s*"[^"]*",\s*nombre:\s*"([^"]+)",\s*año:\s*(\d)', bloque)]
+    if len(materias) != bloque.count("nombre:") or max((a for _, a in materias), default=0) != 4:
+        return []
+    return _seguidos([(n, a) for n, a in materias if not re.match(r"UDI\b", n)])
+
+
+plan_concordia_ciencia_politica.ruta = True
+
+
+# --- Entre Ríos, Ciencias de la Educación teaching degree (Res. 4796/15 CGE), as Gualeguaychú's ISPED D-149 publishes
+# it: one column per year ("1º AÑO" … "5º AÑO") of numbered units (code, name, format). The UDI (units the institute
+# defines) carry no code and stay out; unit 32's name is kept abbreviated, as the page and its PDF both print it.
+_ANIO_ISPED = {"1º AÑO": 1, "2º AÑO": 2, "3º AÑO": 3, "4º AÑO": 4, "5º AÑO": 5}
+
+
+def plan_isped_ciencias_educacion(ruta: str):
+    sopa = _sopa(ruta)
+    texto = sopa.get_text(" ")
+    if "Res. 4796/15 CGE" not in texto or "Ciencias de la Educación" not in texto:
+        return []
+    materias, codigos = [], []
+    for columna in sopa.select("section.year-column"):
+        cabeza = columna.select_one(".year-header")
+        anio = _ANIO_ISPED.get(_limpio(cabeza.get_text(" ")) if cabeza else "")
+        if not anio:
+            return []
+        for unidad in columna.select(".subject-info"):
+            codigo, nombre = unidad.select_one(".subject-code"), unidad.select_one(".subject-name")
+            if not nombre:
+                return []
+            if not codigo or not _limpio(codigo.get_text()).isdigit():
+                continue  # an UDI
+            codigos.append(int(_limpio(codigo.get_text())))
+            materias.append((re.sub(r"\s+", " ", nombre.get_text(" ")).strip(), anio))  # keeps "Sup."'s point
+    if codigos != list(range(1, 35)):
+        return []
+    return _seguidos(materias)
+
+
+plan_isped_ciencias_educacion.ruta = True
+
+
+# --- Entre Ríos, Filosofía (Res. 4793/15 CGE) and Psicología (Res. 4797/15 CGE) teaching degrees, as the Instituto de
+# Profesorado "Concordia" publishes them: one table row per unit (year, name, hours, regime), years in order. The UDI
+# (units the institute defines) are not named by the design and stay out; the row count is the plan's.
+_ANIO_IPPC = {"1º año": 1, "2º año": 2, "3º año": 3, "4º año": 4}
+
+
+def _ippc(resolucion: str, titulo: str, filas: int):
+    def lector(ruta: str):
+        sopa = _sopa(ruta)
+        cabeza = next((h for h in sopa.find_all("h3") if resolucion in h.get_text()), None)
+        if not cabeza or titulo not in cabeza.get_text():
+            return []
+        tabla = cabeza.find_next("table")
+        materias, vistas = [], 0
+        for fila in tabla.select("tbody tr") if tabla else []:
+            celdas = [_limpio(c.get_text(" ")) for c in fila.find_all("td")]
+            if len(celdas) != 4 or celdas[0] not in _ANIO_IPPC or not celdas[2].isdigit():
+                return []
+            vistas += 1
+            if celdas[1] != "UDI":
+                materias.append((celdas[1], _ANIO_IPPC[celdas[0]]))
+        if vistas != filas:
+            return []
+        return _seguidos(materias)
+    lector.ruta = True
+    return lector
+
+
+plan_ippc_filosofia = _ippc("Res. 4793/15 C.G.E.", "Profesor de Educación Secundaria en Filosofía", 39)
+plan_ippc_psicologia = _ippc("Resol. 4797/15 CGE", "Profesor de Educación Secundaria en Psicología", 38)

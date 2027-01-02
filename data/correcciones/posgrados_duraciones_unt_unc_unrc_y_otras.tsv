@@ -1,0 +1,10 @@
+# Duraciones que declara la ficha oficial de cada posgrado (2026-12-28): UNRC Lengua Inglesa (36 meses), UNC Animación y Videojuegos (24 meses), UNT Planificación e Intervención desde la Comunicación (filo.unt.edu.ar/mpic, 2 años) e Ingeniería Geotécnica (4 semestres), UNAHUR Política Educativa (dos años), UNER Doctorado en Ingeniería (5 años), UMendoza Derecho del Consumidor (cursado de 18 meses), UNSE Doctorado en Alimentos (5 años). Solo se escriben en posgrados que no tenían duración.
+# posgrado_id	nombre	duracion_meses
+de066aea-be79-4ba1-8697-995295c60f19	Maestría en Lengua Inglesa	36
+cc0ff89d-c778-4025-9643-d4e49d98bb44	Maestría en Dirección y Producción de Animación y Videojuegos	24
+6364c946-2916-4614-aba5-bdb69df556b7	Maestría en Planificación e Intervención desde la Comunicación	24
+28eb7451-3506-44c9-81b4-608d99592b7d	Maestría en Política Educativa	24
+e4908098-fb37-44f5-bcf8-b61a3a370be8	Doctorado en Ingeniería con Mención en Ciencias Agropecuarias, Bioingeniería y Ciencia y Tecnología de Alimentos	60
+2827bb25-a2cb-4544-a67b-3c5c206dad6a	Especialización en Derecho del Consumidor	18
+992e956f-af01-432b-abe5-c4d3f81539d6	Doctorado en Ciencias y Tecnologías de Alimentos	60
+0733232c-e901-46a1-bab3-f959485f5ee2	Maestría en Ingeniería Geotécnica	24

@@ -1,0 +1,9 @@
+[Unit]
+Description=Rumbo: carga a produccion cada media hora
+
+[Timer]
+OnCalendar=*:0/30
+Persistent=true
+
+[Install]
+WantedBy=timers.target

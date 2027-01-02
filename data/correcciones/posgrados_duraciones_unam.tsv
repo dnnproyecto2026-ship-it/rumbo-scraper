@@ -1,0 +1,5 @@
+# Duraciones que declara la fuente oficial de cada posgrado (2026-12-30): UNaM FCEQyN, Especialización en Investigación Educativa (fceqyn.unam.edu.ar/eie/?page_id=4644: «Su duración, hasta la presentación del Trabajo Final Integrador, será de 24 meses») y Maestría en Tecnología de los Alimentos (institucionales.fceqyn.unam.edu.ar/mta/: «Las actividades de la Maestría se desarrollan en 24 (veinticuatro) meses»); FIO, Maestría en Ingeniería de la Energía (ficha de fio.unam.edu.ar: «la duración total de las actividades es de 5 semestres (2,5 años académicos)»). Solo se escribe en posgrados que no tenían duración.
+# posgrado_id	nombre	duracion_meses
+97f198b4-2061-4e78-85d1-47dfddc47f9d	Especialización en Investigación Educativa	24
+6cf10285-4eb7-486a-b70e-92afc1ddad36	Maestría en Tecnología de los Alimentos	24
+543fc0d4-12a8-4e3d-8dd5-5d0f282b0c93	Maestría en Ingeniería de las Energías	30

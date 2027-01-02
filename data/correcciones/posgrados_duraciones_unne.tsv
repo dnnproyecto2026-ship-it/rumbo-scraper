@@ -1,0 +1,20 @@
+# Duraciones de posgrados de la Universidad Nacional del Nordeste, tomadas de la ficha oficial de cada carrera en los sitios de sus facultades (ing, eco, odn, arq, hum y vet .unne.edu.ar, 2026-12-26). El listado central unne.edu.ar/estudiar/posgrado no publica duración. Se usa la duración declarada de la carrera; cuando dice cursado + tesis o trabajo final se toma el cursado (Ciencias de la Ingeniería: 24 meses + 12 para tesis; Vivienda Social: 24 meses + tesis) salvo que la ficha dé el total (Historia Regional: 17 + 3 = 20). Doctorado en Geografía '4–5 años' = mínimo 48. Clínica de Animales de Compañía: 18 meses en sus dos modalidades. Sin cargar: Ortodoncia (la ficha muestra datos de Odontopediatría), Doctorado en Odontología (4 años mínimo y 2 a 5 en la misma ficha), Diagnóstico Anatomohistopatológico (solo horas), especializaciones de Ingeniería (duraciones sin nombre en texto). Solo se escriben en posgrados que no tenían duración.
+# posgrado_id	nombre	duracion_meses
+98250107-08f5-4bc7-ad3b-aa2f3c0bbfbc	Doctorado en Ingeniería	48
+24253cfc-c44d-465b-bd02-a678ee709254	Maestría en Ciencias de la Ingeniería	24
+41dec735-31a7-4ced-90e3-f924317f9025	Maestría en Gestión y Desarrollo de la Vivienda Social	24
+d37c781d-e6a2-4908-8cc8-ef90567b5905	Especialización en Gestión de la Empresa Agropecuaria	24
+7856d076-23c4-4f43-878b-58daef87b2e2	Maestría en Gestión Empresarial	30
+605c8096-89b5-435c-9d60-c3d57c2fc826	Especialización en Tributación	30
+9b4bd58c-f670-4a72-aa63-3ab0ccc8a6ab	Especialización en Prótesis Dentobucomaxilar	24
+fd0bfd19-a2e8-4d97-92cc-5c3bb5c4f88e	Especialización en Endodoncia	36
+c411cebb-1ae3-427d-99dc-2526c3e63114	Doctorado en Geografía	48
+e8893ae9-df73-4a04-8b2e-3782e2e82f80	Doctorado en Historia	48
+33a93b82-5dbf-4a11-97c4-935eb00c03b4	Especialización en Docencia de la Educación Superior	24
+83e3eac7-36bc-45cb-8804-20676a55da6a	Especialización en Docencia Universitaria	24
+bc24d4bd-2bb0-47d4-8468-f6e40c8fbbad	Especialización en Historia Regional	20
+3bf3aee5-20bc-4823-8247-d73729abcf48	Especialización en Infancias, Educación y Ciudadanía	24
+5c802261-10fb-492e-9676-93e8cbcf747d	Especialización en Cirugía de Pequeños Animales	24
+18601793-80dc-4379-ac97-9072a76dde1c	Especialización en Clínica de Animales de Compañía	18
+46cd4877-1a83-4a1f-9dd5-afc9ca714848	Especialización en Producción Bubalina	18
+ee351163-3fbd-4963-a734-56126f5655be	Maestría en Ciencias Veterinarias	36

@@ -1,0 +1,116 @@
+# Duraciones de las carreras de especialización de la UBA Medicina, tomadas de su listado oficial (fmed.uba.ar/carreras-de-especialistas/ofertas-de-carreras-de-especializacion, 2026-12-25). Solo se escriben en posgrados que no tenían duración.
+# posgrado_id	nombre	duracion_meses
+e8f88e05-980d-4f40-aae0-af336ee14448	Especialización en Alergia e Inmunología	36
+f426c64e-3632-41f3-b44c-066c9610b6be	Especialización en Anestesia, Analgesia y Reanimación	60
+ed35e591-8475-4f66-8c07-0a373acd4cb7	Especialización en Arritmias y Electrofisiologia Clínica	24
+dcd6d400-c441-486f-acdf-7d008de3462b	Especialización en Auditoría Kinesfisiátrica	24
+bb4f8290-3c2c-4130-b13a-001c957f7056	Especialización en Auditoría Médica	24
+d11f1009-4247-40a3-ae6b-25c41d27caaf	Especialización en Cardiología	36
+6d08f0c5-45ed-4b02-a501-d088995ce0c3	Especialización en Cirugía Bariátrica y Metabólica	24
+db03265a-5b47-4d20-a7bb-d78a207ece0a	Especialización en Cirugía Cardiovascular	36
+b001d711-6bfc-4e73-b847-fb697bc32be6	Especialización en Cirugía de Cabeza y Cuello	36
+d6433b8c-9ba3-4a96-8ccb-ea5f76516bbe	Especialización en Cirugía de Emergencias, Urgencias y Trauma	24
+0590ca9f-08c3-42c9-8295-e3d90ab1a0b2	Especialización en Cirugía Digestiva	24
+62bd064f-ca1b-43a3-8f89-74da57a23b52	Especialización en Cirugía General	36
+546f0885-6e49-48a9-8331-4a05497fa866	Especialización en Cirugía Pediátrica	36
+186565c5-f99d-4777-ad91-c82b63c4e403	Especialización en Cirugía Plástica Infantil y Craneomaxilofacial	36
+112b36d8-6011-497d-bce2-63e6ba15a7ff	Especialización en Cirugía Plástica y Reparadora	36
+7396d01e-1c70-405c-b3a4-99d9a177e892	Especialización en Cirugía Raquimedular	24
+911df57a-f50a-4b06-895c-0b5c21c2afde	Especialización en Cirugía Torácica	36
+90f8584f-f87f-4691-a0aa-274ae52f3f60	Especialización en Coloproctología	24
+90e0acdc-e150-4294-a687-5fb85076e76f	Especialización en Condiciones Crónicas Complejas en Pediatría	24
+92c5c086-69bc-4cf4-9dca-605353fbe39b	Especialización en Dermatología	36
+92a44d8b-4978-4fd9-9bc3-7b6ac619f7ac	Especialización en Dermatología Pediátrica	36
+c62cd67c-02a0-44e1-a8be-caa34efc7bc4	Especialización en Desarrollo Infantil	24
+72580e5d-1438-426f-91cb-b3151b2859a3	Especialización en Diagnóstico por Imágenes	48
+3e587b8f-586b-4d7e-9953-d7b6285a10b5	Especialización en Diagnostico por Imágenes Pediátrico	24
+64dbbaab-c234-4c01-b4cf-f5843ec3bd75	Especialización en Dirección de Establecimientos de Salud	24
+a74af052-15f7-4a8c-b4dc-cacf3e68f319	Especialización en Emergentología	24
+69165c5f-a4f0-4dfd-8007-0b4513004141	Especialización en Emergentología Pediátrica	24
+78056ee6-3d51-4583-86a0-6642a73928db	Especialización en Endocrinología	36
+45c83b04-6b85-463e-8f75-3120fe57f491	Especialización en Endocrinología Pediátrica	36
+530054a1-a7e1-470d-8105-0f90252bd15a	Especialización en Endoscopia Digestiva Diagnóstica y Terapéutica	24
+fbc26e3d-2c47-4c43-9c38-1a134db433d4	Especialización en Enfermería Cardiovascular	24
+61c83e7c-6c49-4d9e-b58b-3fafd97391c7	Especialización en Enfermería en Atención del Paciente Crítico Pediátrico	24
+f039df79-6635-4b41-8446-27a438a17675	Especialización en Enfermeria en Geriatria	24
+4ff5e35f-f9b3-4411-b33d-9b4bc4c0039d	Especialización en Enfermería Neonatal	24
+07d0f981-214e-41cb-a2bf-5f98568eb708	Especialización en Epidemiología	12
+114ec53c-5ef4-4200-b8e6-80957110deee	Especialización en Evaluación de Tecnologías Sanitarias	24
+4da33e1c-154a-4c48-ac76-f6d8222a2bda	Especialización en Farmacología Clínica	36
+e3e44e1a-a2b8-4aef-8a24-7c69a4291d95	Especialización en Flebologia y Linfología	24
+338af123-e5cf-41ac-8643-01a0b3f01f34	Especialización en Fonoestomatología	24
+8d84bbd3-5387-4531-a4c0-4a8f095abdc6	Especialización en Gastroenterología	36
+2f3fa5f4-e036-4548-8161-e5fcfea07263	Especialización en Gastroenterología Pediátrica	36
+634e36f6-7065-433f-a45c-5a9decce51e5	Especialización en Geriatría y Gerontologia	48
+f317b22f-49b1-4d2e-b686-07bf196e616f	Especialización en Gerontología y Geriatría Kinesfisiátrica	24
+e7e8f7ab-d9ae-424b-affb-5a6c9eb3d81a	Especialización en Ginecología Oncológica	36
+cffc76b9-1ad5-45d9-b4d4-b0b6d28fb95a	Especialización en Hemato Oncología Pediátrica	36
+14f2f29d-8c90-480d-a23a-2af0ef027b3d	Especialización en Hematología	36
+a25c52f8-c83a-40dc-baee-6e82f373e293	Especialización en Hemodinamia, Angiografía y Cardioangiología Intervencionista	36
+6b117a27-51ea-48a9-98e2-2b9697e7dd48	Especialización en Hemoterapia e Inmunohematología	24
+4baaf47e-84f3-4df3-bfd0-1e33e8c1067c	Especialización en Hepatología	24
+5ef7d8df-fbc6-45c4-8c42-c5f697a1f434	Especialización en Hepatología Pediátrica	36
+06bade8e-c2b6-4ae1-a1f6-264654b3365e	Especialización en Infectología	36
+0af6d257-5b88-44b1-bb60-e53c80c825c8	Especialización en Infectología Pediátrica	36
+bea00f68-df5c-4f34-b926-92ff795bf18b	Especialización en Intervencionismo Percutáneo y Cirugía Mínimamente Invasiva	24
+0bba8b92-c6b0-4b0b-abde-c18dcde54222	Especialización en Kinesiología Deportiva	24
+e84246c4-27f1-4187-979e-8b80fb4f72a7	Especialización en Kinesiología y Fisiatría en Estimulación Temprana y Psicomotricidad	24
+b1dad2bf-18f4-4239-89b5-18e582dabfe7	Especialización en Kinesiología y Fisiatría en Ortopedia y Traumatología	24
+8e3dfdeb-1ef1-4c3f-96bd-ec03041972b7	Especialización en Kinesiología y Fisiatría en Osteopatia	24
+06da589c-66df-45f4-9b33-08e9066d4028	Especialización en Kinesiología y Fisiatría Intensivista	24
+1fdb7862-f864-4583-b824-571c918e59fe	Especialización en Kinesiología y Fisiatría Pediátrica y Neonatal	24
+47aed384-4ad2-4d31-9d4c-75710dd53305	Especialización en Lactancia Materna y Crianza	24
+39f233e8-59d7-4492-8d0f-53a352744bd4	Especialización en Mastología	36
+95506504-8de2-4550-be70-674141d7ef40	Especialización en Medicina Aeronáutica y Espacial	36
+3025f814-202b-46c0-86f0-d0f1c0ccc4f8	Especialización en Medicina Crítica y Terapia Intensiva	24
+4f6816b9-cad9-4a46-a6c4-e0bae85d52d4	Especialización en Medicina de Adolescentes	24
+3c78dcce-302d-45ca-91af-985c8557a59c	Especialización en Medicina de la Industria Farmacéutica	24
+56e2e8fc-9abf-4107-843c-437a0938d718	Especialización en Medicina del Deporte	24
+003c9558-26ec-470a-87bd-2931130a13d3	Especialización en Medicina del Trabajo	24
+f65e41f7-629f-486a-9c8e-729ab7d6c007	Especialización en Medicina Estética	36
+928bbbaf-e1b2-44b2-a846-c7815c5bcb7d	Especialización en Medicina Física y Rehabilitación	36
+b6aa7725-77b2-4c56-8d0c-a859b05d54b1	Especialización en Medicina General y de Familia	48
+041c6998-76f3-4873-8e84-46868a4dc5ab	Especialización en Medicina Interna	48
+6bcc205d-3637-43ff-87cd-019016f9444c	Especialización en Medicina Interna Pediátrica	24
+502f35c0-8070-4c71-be89-27a7678835b5	Especialización en Medicina Legal	24
+29869af0-437d-4364-9a15-9110021a13f0	Especialización en Medicina Nuclear e Imágenes Moleculares	24
+3e7801de-332d-4b2e-87c5-284785a41ded	Especialización en Medicina Paliativa	24
+c2f75ace-2ccb-45ee-8bc9-537db3bcac7c	Especialización en Medicina Reproductiva	24
+4922ceaf-d8af-4740-ba27-c40325a7c389	Especialización en Medicina Sanitaria	24
+e0943b0f-edfc-4a9a-905a-88cb27670c95	Especialización en Movimientos Anormales	24
+d731103b-0a9d-43fb-aa94-02c62706f96e	Especialización en Nefrología Pediátrica	36
+d8626f55-1d37-45ea-8efd-43f219683fee	Especialización en Nefrología y Medio Interno	36
+f18cccf2-39f6-44a1-b584-c7ace1cc5f44	Especialización en Neonatología	24
+ba76c95a-4beb-4fbb-8c14-571dd4b89a78	Especialización en Neumonología	36
+7b805cfe-ef77-46b7-8a6c-493c876c4839	Especialización en Neumonología Pediátrica	24
+93118383-d5ac-4bfa-a9be-b32428706357	Especialización en Neurocirugía	36
+f8bbc174-3747-4d02-9009-fae21c26b19d	Especialización en Neurointervensionismo	24
+e6a61ca6-a2b4-42ed-acec-249b6b01d005	Especialización en Neurología	36
+531b9440-bde2-4a51-8cd3-94c4b7c6bbb3	Especialización en Neurología Cognitiva, Neuropsiquiatría y Demencias	24
+dbd981d2-b882-4910-ba40-3380f483c91e	Especialización en Neurología Infantil	36
+7915e5b8-a2df-49fe-8d20-631b8c110496	Especialización en Nutrición Clínica	24
+5387cc02-0323-4a5d-b3a3-ca0350c5f627	Especialización en Nutrición Pediátrica	36
+2843538b-cbae-40a2-a222-d3c3f9e8405d	Especialización en Nutrición Pediátrica (para licenciados en Nutrición)	24
+45faa150-c011-4d29-9f64-e86621628e57	Especialización en Oftalmología	36
+664f4b9f-06a2-4749-bc7f-9644c4e6bc90	Especialización en Oncología Quirúrgica	24
+bc173bec-1a52-46c8-bc77-0f6fc967215d	Especialización en Ortopedia y Traumatología	36
+dd0cfabb-ff56-496a-9ac7-1b1b9a9d940a	Especialización en Otorrinolaringología	36
+a070f21b-72de-4e17-8e9a-0c4ad8fecc82	Especialización en Patología del Tracto Genital Inferior y Colposcopia	24
+9ae97cc2-d10d-42cb-b031-ecdfad992770	Especialización en Patología Pediátrica	24
+db010017-cf7c-4110-827e-366803d0326d	Especialización en Patología y Cirugía de Columna Vertebral Pediátrica y del Adulto	24
+0d51fda6-d003-4b27-abbe-7231354e1686	Especialización en Pediatria Ambulatoria	24
+1273c344-d50e-43f5-9279-67f3974dbbdd	Especialización en Psiquiatría	36
+ac3d1582-dfe3-41a7-bef4-ae1484a45088	Especialización en Psiquiatría Infanto Juvenil	36
+28bd37d3-7ca5-47ce-8e47-8a3c0d2f37ed	Especialización en Radioterapia	36
+374f0d34-feef-4767-a782-3c3b3379599c	Especialización en Reumatología	36
+4931d199-1375-42d6-8175-e15baaec83d3	Especialización en Reumatología Pediátrica	24
+e83be250-3cd2-4480-8730-b64d2a6e6a35	Especialización en Salud Mental Comunitaria	12
+4ce8e882-3275-4e65-907b-036f06eb1170	Especialización en Salud Pública	24
+a20b7fea-ecb7-49ad-9c76-b14f529be9dc	Especialización en Salud Reproductiva y Sexual de la Mujer	24
+a748bc57-9d40-40a1-be92-4ae4841a137b	Especialización en Salud y Ambiente	24
+8ea58824-5b61-4867-9c6e-caa373035785	Especialización en Terapia Intensiva Pediátrica	24
+6f190af5-d464-4f07-bf25-4914d6d3139f	Especialización en Tocoginecología	48
+298af118-a83d-4859-9f51-60544b1b2820	Especialización en Toxicología	24
+639951df-62c9-4b05-87d9-263e37423eed	Especialización en Transplante Renal	12
+190a08dd-5219-44d7-aa32-7cea95314fb9	Especialización en Urología Pediátrica	24
+2bd40106-bc7e-42a7-85d0-ea86f619dab4	Especialización en Valoración del Daño Corporal	24

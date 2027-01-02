@@ -48,16 +48,37 @@ _RESTO = re.compile(
     r"|\b[A-Z]{0,3}\d+[\w./-]*\b|[|_\[\]{}=+*#~•·]")
 
 
+# A page larger than an A0 sheet (its long side is 3,370 points): San Lorenzo's plans, 3,589 points wide.
+_GIGANTE = 3400
+_LADO_GIGANTE = 6000    # pixels its long side is rendered to
+
+
+def tamano(documento: Path, puntos: int) -> list[str]:
+    """pdftoppm's size options: the resolution asked for, or, for a document
+    with a page larger than an A0, a cap on the picture's long side (at 200
+    dpi each such page takes a minute to render and the reading times out)."""
+    try:
+        datos = subprocess.run(["pdfinfo", "-f", "1", "-l", str(PAGINAS), str(documento)], capture_output=True,
+                               text=True, errors="replace", timeout=60).stdout
+    except (subprocess.SubprocessError, OSError):
+        datos = ""
+    lados = [float(n) for par in re.findall(r"(?m)^Page.*size:\s*([\d.]+) x ([\d.]+)", datos) for n in par]
+    if lados and max(lados) > _GIGANTE:
+        return ["-scale-to", str(_LADO_GIGANTE)]
+    return ["-r", str(puntos)]
+
+
 def texto(documento: Path, paginas: int = PAGINAS) -> str:
     """The document's text as tesseract reads it, page after page."""
     guardado = documento.with_suffix(documento.suffix + ".ocr.txt")
     if guardado.exists():
         return guardado.read_text()
     partes: list[str] = []
+    medida = tamano(documento, 400)
     with tempfile.TemporaryDirectory() as carpeta:
         for pagina in range(1, paginas + 1):
             imagen = Path(carpeta) / f"p{pagina}"
-            hecho = subprocess.run(["pdftoppm", "-r", "400", "-gray", "-png", "-singlefile", "-f", str(pagina),
+            hecho = subprocess.run(["pdftoppm", *medida, "-gray", "-png", "-singlefile", "-f", str(pagina),
                                     "-l", str(pagina), str(documento), str(imagen)], capture_output=True)
             if hecho.returncode != 0 or not imagen.with_suffix(".png").exists():
                 break

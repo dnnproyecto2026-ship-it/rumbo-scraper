@@ -1,0 +1,35 @@
+﻿universidad;carrera;posgrado_id;donde_buscar;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas
+UBA;Maestría en Cardiología Veterinaria;9b25503b-76ef-440d-a19b-01305bb58f78;https://www.fvet.uba.ar/maestria-cardiologia-veterinaria/;https://www.fvet.uba.ar/wp-content/uploads/migrado/archivos/postgrado/2024/maestriaCardio.pdf;"Anatomía y embriología del corazón y vasos sanguíneos
+Histología del corazón y vasos sanguíneos
+Fisiología cardiovascular y aparatos relacionados
+Bioquímica cardiovascular
+Semiología cardiovascular
+Equipamiento cardiológico
+Exploraciones complementarias en cardiología veterinaria
+Ultrasonido diagnóstico en cardiología
+Insuficiencia cardíaca y síndromes relacionados
+Patología del corazón y vasos sanguíneos
+Farmacología cardiovascular
+Terapéutica cardiovascular
+Cardiopatías congénitas
+Cardiopatías adquiridas en perros
+Cardiopatías adquiridas en gatos
+Cardiología en el caballo
+Urgencias cardiológicas
+Estadística
+Electrofisiología cardíaca
+Avances en ultrasonido diagnóstico cardiológico
+Marcadores biológicos cardíacos y eje cardiorrenal
+Enfermedades cardíacas en especies domésticas no convencionales de compañía
+Drogas electivas para la sedación y anestesia en pacientes cardiópatas
+Control cardiológico durante la sedación y anestesia en cardiópatas
+Estado actual de la cirugía cardiovascular en la medicina veterinaria
+Procedimientos quirúrgicos minimoinvasivos e invasivos utilizados actualmente en veterinaria
+Nuevas técnicas de imágenes aplicadas a la exploración cardiológica en medicina veterinaria
+Principios generales del manejo de pacientes referidos a la seguridad de los implicados en el acto clínico
+Aspectos legales en el ejercicio de la cardiología veterinaria
+Taller: Investigación, escritura científica y redacción de tesis
+Taller: Metodología de la búsqueda de información en ciencias veterinarias
+Taller: Manejo técnico de recursos de los software de office
+Taller: Manejo de herramientas de estadística
+Taller: metodología de la investigación";IA (Claude, texto del PDF);;"Folleto oficial de la carrera (Res. CS 6040/16 y RESCS-2022-1498): 29 asignaturas y 5 talleres, sin años; duración aproximada 27 meses. El enlace de la ficha está roto (<?= fileurl(...)); el archivo está en la carpeta migrada del mismo sitio."

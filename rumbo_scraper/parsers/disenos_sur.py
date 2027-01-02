@@ -599,3 +599,27 @@ def plan_codigos_salta(texto: str) -> list[tuple[str, int]]:
     if numeros != list(range(1, len(numeros) + 1)):
         return []
     return [(nombre, anio) for (anio, _), nombre in sorted(unidades.items())]
+
+
+# Neuquén, Profesorado de Educación Física: the province's Plan N° 688 as the private IFES (Neuquén and Zapala) lists it
+# on its own career page, by year; its five EDI are each institute's own and stay out.
+def _plan_ifes_educacion_fisica():
+    from rumbo_scraper.parsers.disenos_santa_fe import _transcripto_de_pagina
+
+    lector = _transcripto_de_pagina([
+        "Psicología Educacional;Didáctica General;Lectura y Escritura de Textos Académicos;Biomotricidad I;"
+        "Prácticas de Movimiento Expresivo;Prácticas Atléticas;Prácticas Lúdicas;Prácticas Deportivas I;Práctica Docente I",
+        "Pedagogía;Historia Social Argentina y Latinoamericana;Tecnologías y Alfabetizaciones;Biomotricidad II;"
+        "Prácticas Gimnásticas I;Prácticas Acuáticas y su Enseñanza;Prácticas Deportivas II;"
+        "Didáctica de la Educación Física;Práctica Docente II;Sujetos de la Educación I;Sujetos de la Educación II",
+        "Filosofía y Educación;Sociología y Educación;Prácticas Gimnásticas II;Prácticas de Ambientes Naturales;"
+        "Prácticas Deportivas III;Educación Física y Discapacidad;Didáctica de la Educación Física II;"
+        "Práctica y Residencia I;Historia de la Educación Física",
+        "E.S.I. y Género;Investigación de la Educación Física;Juegos y Deportes Regionales;Prácticas Deportivas IV;"
+        "Práctica y Residencia II;Cultura y Educación",
+    ])
+    lector.__name__ = "plan_ifes_educacion_fisica"
+    return lector
+
+
+plan_ifes_educacion_fisica = _plan_ifes_educacion_fisica()

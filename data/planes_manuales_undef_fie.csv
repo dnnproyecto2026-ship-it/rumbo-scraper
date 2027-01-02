@@ -1,0 +1,85 @@
+﻿universidad;carrera;posgrado_id;donde_buscar;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas
+UNDEF;Especialización en Criptografía y Seguridad Teleinformática;5e1113d3-1944-4e68-84e6-1c4acadcccc0;https://www.fie.undef.edu.ar/especializacion-en-criptografia-y-seguridad-teleinformatica-2/;https://www.fie.undef.edu.ar/wp-content/uploads/2024/10/criptografiaSeguridadTeleinformatica.pdf;"1 | Matemática aplicada a la Criptografía
+1 | Teleinformática y Redes de Computadoras
+1 | Gestión, Auditoria y Normas de Seguridad
+1 | Criptografía
+1 | Régimen Legal del Manejo de los Datos
+1 | Seguridad en Redes de Computadoras
+1 | Criptografía Aplicada
+1 | Criptografía Avanzada
+1 | Forensia Informática Aplicada";IA (Claude, texto del PDF);;"Plan de estudios en PDF enlazado desde la ficha de la Facultad de Ingeniería del Ejército. RM 142/2023; plan de un año en dos cuatrimestres"
+UNDEF;Especialización en Sistemas de Control;62f36aec-2f61-49d9-9c49-405a80ed7888;https://www.fie.undef.edu.ar/especializacion-en-sistemas-control/;https://www.fie.undef.edu.ar/wp-content/uploads/2024/10/sistemas-Control.pdf;"1 | Control Lineal
+1 | Modelos y Simulación
+1 | Análisis de Señales
+1 | Control Óptimo
+1 | Control Adaptativo
+1 | Control No Lineal
+1 | Control Estocástico
+1 | Control Robusto
+2 | Instrumentación y Control Industrial
+2 | Identificación de Sistemas Lineales y No Lineales
+2 | Taller de Trabajo Final Integrador
+2 | Robótica
+2 | Misiles Meteorológicos, Porta Satélites y Guerra
+2 | Control de Tráfico
+2 | Supervisión y Control
+2 | Sistemas de Guía y Estabilidad
+2 | Instrumentación y Automatismo Vehicular
+2 | Automatismo Lógico
+2 | Artillería: Detección y Predicción
+2 | Servomecanismos Aplicados a los Vehículos";IA (Claude, texto del PDF);;"Plan de estudios en PDF enlazado desde la ficha de la Facultad de Ingeniería del Ejército. RM 60/2023; las opciones de Electiva I, II y III van como materias de 2.º año; afuera los rótulos 'Electiva I/II/III'"
+UNDEF;Especialización en Transporte Operativo;fcd1c080-3414-40dd-829b-00cc2a8f8ba7;https://www.fie.undef.edu.ar/especializacion-en-transporte-operativo/;https://www.fie.undef.edu.ar/wp-content/uploads/2024/10/transporteOperativo.pdf;"1 | Introducción a los Sistemas de Transporte
+1 | Economía y Política de Transporte
+1 | Sistemas de Transporte de Cargas y Pasajeros
+1 | Envases y Embalajes
+1 | Mercancías y Residuos Peligrosos
+1 | Métodos Cuantitativos Aplicados al Transporte
+1 | Aseguramiento de Calidad y Seguridad en el Transporte
+1 | Análisis de Costos de Transporte
+1 | Aspecto Jurídico del Transporte
+1 | Evaluación de Proyectos de Transporte
+2 | Metodología del Trabajo Final Integrador
+2 | Transporte Terrestre
+2 | Transporte Aéreo
+2 | Transporte Marítimo y Fluvial";IA (Claude, texto del PDF);;"Plan de estudios en PDF enlazado desde la ficha de la Facultad de Ingeniería del Ejército. RM 1081/2021; las tres de transporte por modo son optativas; afuera el Trabajo Final Integrador (requisito, no materia)"
+UNDEF;Maestría en Ciberdefensa;3a103e15-2116-4b8e-beb2-9079823f291c;https://www.fie.undef.edu.ar/maestria-en-ciberdefensa-2/;https://www.fie.undef.edu.ar/wp-content/uploads/2025/04/maestriaCiberDefensa.pdf;"Introducción a la Seguridad Informática
+Criptografía
+Gestión, Auditoria y Normas de Seguridad
+Seguridad en Redes
+Forensía Informática Aplicada
+Criptografía Avanzada
+Criptografía Aplicada
+Régimen Legal del Manejo de Datos
+Introducción a la Ciberdefensa
+Metodologías de Tesis
+Infraestructuras Críticas
+Mecanismos de Ciberdefensa
+Identificación de Riesgos y Amenazas
+Defensas en Sistemas Distribuidos
+Comando y Control de la Ciberdefensa
+Ciberdefensa Aplicada";IA (Claude, texto del PDF);;"Plan de estudios en PDF enlazado desde la ficha de la Facultad de Ingeniería del Ejército. RM 2660/19; el PDF no separa años; afuera 'Trabajo Final - Tesis'"
+UNDEF;Maestría en Seguridad e Higiene Ocupacional;469a8fc8-54d7-492c-8417-f2d67eb0c49c;https://www.fie.undef.edu.ar/maestria-en-seguridad-e-higieneocupacional/;https://www.fie.undef.edu.ar/wp-content/uploads/2024/10/segHigieneOcupacional.pdf;"1 | Enfermedades Profesionales y Toxicología Laboral
+1 | Ergonomía y Organización del Trabajo
+1 | Metodología de la Investigación Científica
+1 | Psicosociología laboral
+1 | Operaciones Industriales y Riesgo Mecánico
+1 | Taller de Elaboración de Informes Técnicos
+1 | Contaminación y Efluentes Líquidos y Gaseosos
+1 | Prevención e Investigación de Accidentes
+1 | Gestión Ambiental
+1 | Capacitación en Seguridad e Higiene Ocupacional
+1 | Organización y Gestión de la Seguridad
+2 | Derecho en Seguridad e higiene del trabajo
+2 | Prevención y Extinción de Incendios
+2 | Riesgo en la Construcción y en Ambientes Hiper e Hipobáricos
+2 | Movimiento y Transporte de Materiales
+2 | Ambiente Térmico y Ventilación Industrial
+2 | Diseño y Verificación de recipientes
+2 | Taller de Investigación
+2 | Radiaciones
+2 | Ruido y vibraciones
+2 | Riesgo Eléctrico
+2 | Iluminación y Color
+2 | Riesgo en Locales de Servicios Comerciales y Hospitalarios
+2 | Higiene y Seguridad en Actividades rurales
+2 | Taller de Elaboración del Trabajo Final";IA (Claude, texto del PDF);;"Plan de estudios en PDF enlazado desde la ficha de la Facultad de Ingeniería del Ejército. RM 348/2023; afuera 'Tutorías' (otros requisitos)"

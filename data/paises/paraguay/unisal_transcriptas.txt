@@ -1,0 +1,68 @@
+# Universidad San Lorenzo: grids of the brochures of unisal.edu.py, read on the page and copied by hand.
+# "== programmes (separated by ;) | file"; then the year and its subjects separated by ";". Left out: electives' slots,
+# internships, "Práctica Rural" and "Seminario Temático".
+== Derecho | 2026/07/4_DERECHO-M.C.pdf
+1: Comunicación Oral y Escrita; Lengua Guaraní; Derecho Romano; Introducción a las Ciencias Jurídicas; Psicología Jurídica; Sociología Jurídica; Criminología; Metodología de la Investigación Científica
+2: Derecho Civil Persona y Familia; Derecho Constitucional; Hechos y Actos Jurídicos; Derecho Laboral; Teoría del Estado; Derechos Humanos; Derecho Penal Parte General; Filosofía del Derecho
+3: Derechos Reales; Derecho de la Niñez y la Adolescencia; Informática Jurídica; Derecho Penal Parte Especial; Derecho Internacional Público y Privado; Teoría General del Derecho; Derecho Civil Contratos; Derecho Administrativo
+4: Derecho Tributario; Derecho Civil Obligaciones; Derecho Mercantil; Derecho Civil Quiebras; Lógica Jurídica; Técnica Legislativa; Derecho Procesal Penal; Derecho Procesal Civil
+5: Técnica de Redacción Forense; Ética Profesional; Finanzas Públicas; Derecho Civil Sucesiones; Derecho Procesal Laboral; Técnica Jurídica; Técnica de Litigación Adversarial
+== Bioquímica | 2026/07/5_BIOQUIMICA-M.C.pdf
+1: Comunicación Oral y Escrita (Español - Guaraní); Geometría Analítica y Cálculo; Física; Química General; Ética y Bioética; Química Inorgánica; Cálculo Diferencial e Integral; Química Analítica Cualitativa
+2: Química Orgánica; Fisicoquímica; Biología General; Inglés Técnico; Química Analítica Cuantitativa; Anatomía e Histología; Fisiología Humana; Fisicoquímica Biológica
+3: Bioquímica I; Análisis Instrumental y Metodología de Radioisótopos; Biología Molecular; Fisiopatología; Bioquímica II; Farmacología; Toxicología; Genética
+4: Microbiología General; Inmunología; Parasitología; Biología Celular; Bioquímica Clínica I; Microbiología Clínica; Hematología Clínica; Química Ambiental
+5: Bioquímica Clínica II; Biotecnología; Salud Pública y Epidemiología; Citología Clínica; Química Legal y Forense; Bromatología y Bioquímica Nutricional; Orientación a la Bioquímica y Administración de Laboratorio; Metodología de la Investigación
+== Enfermería | 2026/07/9_ENFERMERIA-M.C.pdf
+1: Comunicación Oral y Escrita (Español - Guaraní); Ética; Epistemología de la Profesión; Biología; Metodología de la Investigación; Microbiología y Parasitología; Anatomía; Fundamentos de la Enfermería
+2: Farmacología; Fisiología; Salud Pública; Enfermería Salud del Adulto; Enfermedades Infecciosas; Psicología; Enfermería Médico-Quirúrgica; Enfermería en Cuidados Paliativos
+3: Enfermería en Salud Sexual y Reproductiva; Deontología; Enfermería Comunitaria; Antropología; Nutrición y Dietoterapia; Enfermería en Salud Mental; Educación en Enfermería; Enfermería del Niño y el Adolescente
+4: Enfermería en Rehabilitación; Investigación en Enfermería; Sociología; Gestión de los Servicios de Enfermería; Enfermería en Cuidados Intensivos; Enfermería Geriátrica; Legislación Laboral; Enfermería en Urgencias
+== Química y Farmacia | 2026/07/6_-QUIMICA-Y-FARMACIA-M.C.pdf
+1: Comunicación Oral y Escrita (Español - Guaraní); Ética y Legislación Farmacéutica; Salud Pública; Biología General; Metodología de la Investigación; Microbiología General; Anatomía Humana; Introducción a la Farmacia
+2: Matemática Básica y Geometría Analítica; Química General; Biología Molecular y Genética; Química Inorgánica; Fisiología; Física; Química Orgánica; Cálculo Diferencial e Integral
+3: Farmacología; Fisiopatología; Química Analítica Cualitativa; Botánica; Química Cuantitativa e Instrumental; Toxicología; Farmacobotánica; Fisicoquímica
+4: Parasitología; Farmacognosia; Fitoquímica; Farmacocinética Clínica; Biofarmacia; Bioestadística e Informática; Química Farmacéutica; Bioquímica
+5: Farmacotecnia; Tecnología Farmacéutica; Tecnología Cosmética; Control de Calidad / Análisis y Control de Medicamentos y Cosméticos; Farmacia Clínica y Atención Farmacéutica; Mercadotecnia / Administración y Marketing
+== Kinesiología y Fisioterapia | 2026/07/1_KYF-M.C.pdf
+1: Comunicación Oral y Escrita (Español - Guaraní); Ética y Bioética; Biología, Histología y Embriología; Bioquímica; Anatomía I; Biofísica; Introducción a la Kinesiología y Fisioterapia; Primeros Auxilios; Anatomía II; Salud Pública
+2: Biomecánica I; Psicología; Psicomotricidad y Neurodesarrollo; Fisiología; Biomecánica II; Kinefilaxia; Microbiología y Bioseguridad; Bioestadística y Epidemiología; Kinesiología Legal
+3: Farmacología; Semiopatología Kinésica Médica; Semiopatología Kinésica Quirúrgica; Diagnóstico por Imágenes; Técnicas Evaluativas y Funcionales; Diagnóstico Kinésico Funcional; Kinesioterapia I; Metodología de la Investigación; Marketing en Kinesiología y Fisioterapia; Gestión y Administración de Servicios de la Salud
+4: Fisioterapia; Kinesioterapia II; Clínica Kinésica Médica; Clínica Kinésica Quirúrgica; Ortopedia y Traumatología; Neurología Pediátrica; Cardiorrespiratorio Pediátrico
+5: Neurología del Adulto; Cardiorrespiratorio del Adulto
+== Psicología; Licenciatura en Psicología | 2026/07/7_PSICOLOGIA-M.C.pdf
+1: Historia de Psicología; Sociología; Lengua Castellana; Psicología General; Bases Biológicas del Comportamiento; Metodología de la Investigación; Epistemología; Deontología; Lengua Guaraní
+2: Fundamentos Filosóficos de la Psicología; Psicología Educacional; Educación Inclusiva; Diseño de Proyectos; Psicología del Desarrollo; Psicología Social; Psicología de la Personalidad; Psicología Comunitaria; Estadística; Intervención en Crisis
+3: Psicología Clínica; Evaluación Psicológica; Técnicas e Instrumentos de Evaluación Psicológica; Psicometría I; Psicología Experimental; Antropología Social y Cultural; Tecnologías de la Información y la Comunicación; Psicología Forense; Psicohigiene
+4: Metodología del Trabajo Intelectual; Teoría y Técnicas Psicoterapéuticas; Psicopatología; Neuropsicología; Psicología Laboral; Psicometría II; Realidad Nacional y Regional; Educación Ambiental; Psicología Deportiva
+== Análisis de Sistemas Informáticos | 2022/10/anallisis2022.pdf
+1: Comunicación Oral y Escrita; Álgebra Lineal; Información y Comunicación; Ética; Organización y Arquitectura de Computadoras; Metodología de la Investigación; Lógica de las Ciencias Informáticas; Diseño de Algoritmos y Programación; Inglés
+2: Física; Algorítmica y Lenguaje de Programación; Ecuaciones Diferenciales; Estructura de Datos; Matemática Discreta; Lenguaje de Programación; Contabilidad; Taller de Office Avanzado
+3: Autómata y Lenguaje de Programación; Redes de Computadoras; Cálculo y Análisis Numérico; Sistemas Operativos; Cálculo Avanzado; Base de Datos; Investigación de Operaciones; Taller de Diseño Web
+4: Probabilidad y Estadística; Fundamentos Informáticos; Sistemas Distribuidos; Derecho Informático; Economía; Análisis de Sistemas; Emprendedorismo; Estructura de los Lenguajes; Taller de Base de Datos
+== Notariado | 2023/04/not2022.pdf
+1: Comunicación oral y escrita; Metodología de la investigación; Derecho romano; Introducción a las ciencias jurídicas; Historia diplomática; Sociología; Criminología; Lengua guaraní
+2: Derecho civil persona y familia; Derecho constitucional; Hechos y actos jurídicos; Derecho laboral; Teoría del estado; Derechos humanos; Derecho penal parte general; Filosofía del derecho
+3: Derechos reales; Derecho de la niñez y la adolescencia; Derechos intelectuales e informático; Derecho penal parte especial; Derecho internacional público y privado; Derecho agrario y ambiental; Derecho civil contratos; Derecho administrativo
+4: Derecho procesal civil; Derecho civil obligaciones; Derecho mercantil; Derecho civil quiebras; Derecho notarial; Derecho registral; Ética profesional; Técnica de redacción instrumental; Laboratorio de práctica notarial; Laboratorio de práctica registral
+== Terapia Ocupacional | 2023/04/ter2022.pdf
+1: Comunicación oral y escrita; Ética profesional; Salud pública; Biología; Metodología de la investigación; Microbiología; Anatomía; Primeros auxilios
+2: Farmacología; Fisiología; Psicología general; Psicología social; Bioquímica; Biofísica; Biomecánica; Orientación educacional y vocacional
+3: Fisiopatología; Psicología médica; Atención primaria en salud; Kinefilaxia; Psicomotricidad y neurodesarrollo; Inglés; Terapia ocupacional general; Evaluación psicológica y psicometría
+4: Terapia ocupacional en salud mental; Terapia ocupacional y autocuidado; Terapia ocupacional en rehabilitación sicosocial; Abordajes grupales en terapia ocupacional; Terapia ocupacional en gerontología; Terapia ocupacional en rehabilitación cognitiva; Recursos terapéuticos alternados; Rehabilitación adulto e infantil
+== Dirección, Administración y Gestión Deportiva | 2022/12/dep2022.pdf
+1: Metodología de la enseñanza I; Comunicación oral y escrita; Técnica, Táctica; Reglamento I; Primeros Auxilios; Futbol y cultura local; Competencias para la vida; Técnica, táctica y estrategia I; Preparación física I; Reglamento II; Metodología de la enseñanza II; Planificación del entrenamiento I; Nutrición; Fisioterapia; Fisiología aplicada al futbol; Ética y valores; Psicología I; Historia del futbol del país
+2: Técnica Táctica y estrategia II; Preparación Física II; Dirección de jugadores y equipos I; Desarrollo de talentos; Planificación del entrenamiento II; Reglamento III; Biomecánica; Reglamento IV; Medicina deportiva y fisiología I; Psicología I; Organización y administración deportiva; Legislación deportiva I
+3: Técnica, Táctica, y estrategia III; Preparación Física; Dirección de jugadores y equipos II; Planificación del entrenamiento III; Administración y planeamiento estratégico; Reglamento V; Medicina Deportiva y Fisiología II; Recursos Humanos; Legislación Deportiva II; Futbol Internacional; Tecnología Aplicada al futbol I; Psicología III
+4: Marketing Deportivo I; Administración General; Elaboración y presentación de proyectos deportivos; Organización y método (OyM); Tecnología aplicada al futbol II; Marketing Deportivo II; Análisis de mercados deportivos; Costos y presupuestos; Negocios del deporte internacional; Estatuto del futbolista profesional; Relacionamiento con los medios de comunicación
+== Ingeniería en Informática; Ingeniería Informática | 2019/02/informatica.pdf
+1: Comunicación Oral y Escrita; Álgebra Lineal; Información y Comunicación; Ética Profesional; Organización y Arquitectura de Computadoras; Metodología de la Investigación; Lógica de las Ciencias Informáticas; Diseño de Algoritmos y Programación; Inglés
+2: Física; Algorítmica y Lenguaje de Programación; Ecuaciones Diferenciales; Estructura de Datos; Matemática Discreta; Lenguaje de Programación; Contabilidad; Taller de Office Avanzado
+3: Autómata y Lenguaje de Programación; Redes de Computadoras; Cálculo y Análisis Numérico; Sistema Operativo; Cálculo Avanzado; Base de Datos; Investigación de Operaciones; Taller de Diseño Web
+4: Probabilidad y Estadística; Fundamentos Informáticos; Introducción a la Ingeniería de Software; Derecho Informático; Economía; Ingeniería de Software; Emprendedurismo; Estructura de los Lenguajes; Taller de Base de Datos
+5: Ingeniería de Hardware; Elaboración y Evaluación de Proyectos Informáticos; Gestión de Organización Informática; Diseño de Compiladores; Auditoría Informática; Computación Gráfica; Taller de Lenguaje
+== Nutrición; Licenciatura en Nutrición | 2019/02/nutricion.pdf
+1: Comunicación Oral y Escrita; Ética y Legislación Laboral; Salud Pública En Nutrición y Política Alimentaria; Biología; Metodología de la Investigación; Microbiología; Anatomía e Histología Humana; Nutrición Humana o Básica en los Distintos Ciclos Biológicos
+2: Evaluación Nutricional en Pediatría y Adultos; Fisiología Humana; Química; Bioquímica de la Nutrición; Técnica Dietética y Culinaria; Bromatología y Tecnología Alimentaria; Técnica Dietoterápica; Arte Coquinario
+3: Fisiopatología; Saneamiento Ambiental e Higiene de los Alimentos, Bioseguridad en Nutrición; Farmacología en Nutrición; Nutrición Deportiva; Dietoterapia Especializada; Psicología en Nutrición; Dietoterapia del Adulto; Nutrición Infantil
+4: Bioestadística; Dietoterapia Pediátrica; Administración de Servicios de Alimentación; Dietoterapia del Adulto Mayor Geriatría; Informática Aplicada a la Nutrición; Educación en Nutrición

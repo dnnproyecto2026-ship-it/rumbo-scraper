@@ -1,0 +1,11 @@
+[Unit]
+Description=Rumbo: carga a produccion (un ciclo; lo repite el temporizador)
+After=network-online.target
+
+[Service]
+Type=oneshot
+Environment=EN_SERVIDOR=1 RUMBO_R=%h/rumbo-carga TZ=America/Argentina/Buenos_Aires
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/bin/bash %h/rumbo_trabajo/auto/cargar_en_servidor.sh
+Nice=10
+TimeoutStartSec=6h

@@ -1,0 +1,118 @@
+# Universidad Privada del Este (UPE): curricular grids linked from each career page of upe.edu.py, read on the PDF and copied by hand.
+# "== programmes (separated by ;) | path under https://www.upe.edu.py/docs/carreras/"; then "sN:" (semester N), "aN:" (year N) or
+# "eN:" (stage N of a postgraduate programme) and its subjects separated by ";". Left out: electives' slots, internships and internados,
+# the final work, thesis and its seminars or tutoring, university extension. Names with an obvious typo in the source are left out too.
+== Ciencias de la Educación; Licenciatura en Ciencias de la Educación | ciencias_educacion/Malla_2020-2024.pdf
+s1: Metodología del Trabajo Intelectual; Filosofía de la Educación; Psicología General; Lengua Española
+s2: Sociología de la Educación; Tecnología Educativa; Lengua Guaraní; Cultura Paraguaya
+s3: Matemática; Pedagogía General; Psicología de la Educación; Didáctica General
+s4: Historia de la Educación; Estadística Educacional; Didáctica Especial de la Educación Inicial; Práctica Profesional de la Educación Inicial
+s5: Didáctica Especial de la Educación Escolar Básica (1º y 2º Ciclos); Curriculum Educacional; Lengua Portuguesa; Práctica Profesional de la Educación Escolar Básica
+s6: Metodología de la Investigación; Pedagogía Diferencial; Proyectos Educativos; Didáctica Especial de la Educación Escolar Básica (3º Ciclo)
+s7: Evaluación del Aprendizaje; Gestión Institucional; Didáctica Especial de la Educación Media; Práctica Profesional de la Educación Media
+s8: Administración y Gestión Educacional; Orientación Educacional; Didáctica Especial de la Educación Superior; Práctica Profesional de la Educación Superior
+== Enfermería; Licenciatura en Enfermería | enfermeria/2024/Malla Curricular Enfermería 2023-2026.pdf
+s1: Comunicación Oral y Escrita; Bioquímica; Anatomía Humana; Estadística y Bioestadística; Biología Humana; Introducción a la Enfermería; Lengua Guaraní; Técnicas de Estudio e Introd. a la Invest.; Inglés
+s2: Salud Pública y Comunitaria; Farmacología Aplicada a la Enfermería; Fisiología Humana; Semiología en Enfermería; Microbiología y Parasitología; Tecnología en Enfermería I; Práctica Profesional I
+s3: Promoción de la Salud; Enfermería en Salud Sexual y Reproductiva; Enfermería Médico-Quirúrgica I; Salud y Economía; Sociología y Realidad Nacional; Tecnología en Enfermería II; Informática; Práctica Profesional II
+s4: Epidemiología y Educación Ambiental; Enfermería Médico-Quirúrgica II; Psicología General y Evolutiva; Antropología Cultural; Enfermería en Terapia y Rehabilitación Psicofísica; Práctica Profesional III
+s5: Enfermedades Infecciosas y Transmisibles; Enfermería Gineco-Obstetricia; Enfermería en Urgencias; Nutrición y Dietoterapia; Enfermería en Salud del Niño y del Adolescente; Práctica Profesional IV
+s6: Enfermería Geriátrica; Enfermería Neonatal Pediátrica; Administración y Gestión en Salud Pública; Metodología de la Investigación I; Práctica Profesional V
+s7: Enfermería en UTI; Ética Profesional y Bioética; Administración y Gestión Hospitalar; Metodología de la Investigación II; Práctica Profesional VI
+s8: Enfermería en Salud Mental y Psiquiátrica; Enfermería Legal y Forense; Didáctica en Enfermería; Práctica Profesional VII
+== Kinesiología y Fisioterapia | kine_fisio/malla/Malla curricular 2020-2024.pdf
+s1: Biología; Bioquímica; Anatomía Humana I Descriptiva; Comunicación Oral y Escrita: Castellano; Comunicación Oral y Escrita: Guaraní; Bioseguridad; Técnicas de Estudios y Orientación Profesional; Inglés Básico; Matemática
+s2: Microbiología; Histología y Embriología; Anatomía Humana II Fisiología; Biofísica; Introducción a la Kinesiología; Introducción a la Fisioterapia; Psicología Clínica; Antropología Aplicada a la Ciencias de la Salud
+s3: Farmacología; Fisiopatología; Biomecánica I; Fisiología del Ejercicio; Kinefilaxia; Neuroanatomía; Técnicas de Evaluación Kinésica y Fisioterapéutica I; Informática
+s4: Semiopatología; Biomecánica II; Primeros Auxilios; Kinesioterapia General; Fisioterapia I; Salud Pública; Técnicas de Evaluación Kinésica y Fisioterapéutica II; Sociología Aplicada a la Ciencias de la Salud
+s5: Diagnóstico por Imágenes; Atención Primaria a la Salud; Kinesioterapia Específica; Fisioterapia II; Técnicas de Tratamiento Neuro Pediátrico; Psicomotricidad y Neurodesarrollo; Práctica Clínica I
+s6: Rehabilitación Cardiovascular y Respiratorio Adulto; Técnicas de Tratamiento Ortopedia y Traumatología; Metodología de la Investigación; Técnicas de Tratamiento Neuro Adulto; Práctica Clínica II
+s7: Gestión Hospitalaria; Rehabilitación Cardiorrespiratorio Pediátrico; Ética Profesional; Bioestadística; Clínica Médica Kinésica; Práctica Clínica III
+s8: Gestión de Servicios de Kinesiología y Fisioterapia; Kinesiología Legal; Lectura y Redacción Científica; Clínica Kinésica Quirúrgica
+s9: Marketing en Kinesiología y Fisioterapia
+== Nutrición | nutricion/Malla NUTRICION 2024 v26.pdf
+s1: Nutrición Básica; Lengua Guaraní; Comunicación Oral y Escrita Castellana; Téc. de Estudio e Intr. Invest.; Anatomía Humana; Química Orgánica e Inorgánica; Biología; Inglés
+s2: Evaluación Nutricional; Saneamiento y Legislación Alimentaria y Ambiental; Promoción de la Salud; Bioquímica; Histología; Bioestadística
+s3: Nutrición en S. Pública; Sociología; Bromatología de los Alimentos; Fisiopatología del Niño; Microbiología y Parasitología; Antropología
+s4: Nutrición Normal; Higiene de los Alimentos; Técnica Dietética y Culinaria I; Tecnología de los Alimentos; Fisiopatología del Adulto
+s5: Nutrición Materno Infantil; Administ. de Serv. de Alimentos; Técnica Dietética y Culinaria II; Farmac. Aplic. a la Nutrición
+s6: Nutrición Geriátrica; Educación en Nutrición; Dietoterapia del Niño; Metodología de la Investigación I
+s7: Nutrición Hospitalar; Psi. y Psicopatol. de la Nutrición; Dietoterapia del Adulto; Metodología de la Investigación II
+s8: Nutrición Deportiva; Gestión y Marketing Nutricional; Dietoterapia en Patologías Complejas; Legislación Laboral
+== Medicina | medicina/plan_estudios/PLAN DE ESTUDIOS 2018.pdf
+a1: Anatomía Topográfica y Descriptiva; Histología y Embriología; Biofísica; Biología Molecular y Genética; Medicina de la Comunidad; Metodología de la Investigación
+a2: Fisiología; Microbiología y Parasitología; Bioquímica; Nutrición; Medicina Preventiva y Salud Pública; Epidemiología; Bioestadística y Demografía; Primeros Auxilios; Guaraní
+a3: Fisiopatología; Anatomía Patológica; Farmacología; Bioética; Medicina Familiar; Promoción de la Salud; Psicología; Socioantropología; Administración Hospitalaria; Inglés Médico
+a4: Semiología Médica; Patología Médica; Patología Quirúrgica; Semiología Quirúrgica; Ginecología y Obstetricia; Medicina en Imágenes; Terapéutica y Toxicología; Traumatología y Ortopedia; Dermatología; Oftalmología
+a5: Clínica Médica; Clínica Quirúrgica; Ética Médica; Clínica Pediátrica; Neumología; Psiquiatría; Medicina Legal; Urología
+== Ingeniería en Ciencias Ambientales | ambienal/malla_ing_ambiental.pdf
+a1: Introducción a las Ciencias Ambientales; Metodología de la Investigación; Biología General; Ecología General; Redacción Técnica y Comunicación; Matemática Aplicada; Conservación de Suelo; Educación y Salud Ambiental; Botánica General Aplicada; Química General Aplicada
+a2: Estadística Aplicada I; Ecología Urbana y Rural; Patrimonio Cultural y Aprendizaje del Entorno; Sociología y Antropología Ambiental; Estadística Aplicada II; Cartografía Ambiental; Patología Vegetal – Herbicida y Fitoreguladores; Factores Ambientales y Estilos de Desarrollo
+a3: Política y Legislación Ambiental; Contaminación y Control de la Calidad Ambiental; Valoración Económica de la Calidad Ambiental; Estudio y Evaluación de Impacto Ambiental I; Protección y Defensa Civil; Recuperación Conservación y Desarrollo de Cuencas Hidrológicas; Economía de los Recursos Naturales y Política Ambiental; Estudio y Evaluación de Impacto Ambiental II; Derecho Ambiental Paraguayo y Estatuto Agrario; Informaciones Básicas sobre Biodiversidad
+a4: Biotecnología Ambiental; Elaboración de Proyectos y Presupuestos Ambientales; Conductas Humanas y Medio Ambiente; Ecoturismo; Adm. Económica y Contabilidad Ambiental; Auditoría de Gestión Ambiental; El Medio Ambiente y las Org. Internacionales; Introducción a la Informática; Evaluación de Suelos; Estudio de la Contaminación Industrial y Urbana
+a5: Ecología del Paisaje y Toxicología Ambiental; Ingeniería Térmica Solar y Eólica; Sistema de Información Geográfica; Realidad Nacional y el Medio Ambiente; Gestión de Residuos y Reciclajes de Desechos; Relación Suelo - Planta; Agroforestería Sustentable; Elaboración y Evaluación de Proyectos de Inversión; Proyecto Planificación del Uso de la Tierra
+== Ciencias Veterinarias | veterinaria/MALLA_CURRICULAR_VETERINARIAS.pdf
+a1: Anatomía Descriptiva I; Histología; Química Biológica; Física Biológica; Zoología; Anatomía Descriptiva II; Fisiología Animal; Sociología Rural; Ecología e Higiene Pecuaria
+a2: Farmacología Veterinaria; Anatomía Topográfica; Semiología; Parasitología; Legislación Agraria, Ética Profesional y Medicina Legal; Anatomía Patológica; Enfermedades Parasitarias; Enfermedades Infecciosas y Contagiosas
+a3: Patología Quirúrgica; Patología de los Rumiantes; Ginecología y Obstetricia; Patología Médica; Clínica Quirúrgica; Clínica de los Rumiantes; Andrología, Inseminación Artificial; Clínica Médica
+a4: Nutrición Animal; Patología y Producción Pesquera; Patología y Producción Aviar; Patología y Producción Equina; Análisis Clínico; Agrostología; Inspección de Productos Alimenticios; Técnica Operatoria
+a5: Producción Bovina de Leche; Producción Bovina de Carne; Producción Porcina; Producción Ovina y Caprina
+== Administración Agropecuaria; Licenciatura en Administración Agropecuaria | admin_agro/Malla_Curricular.pdf
+s1: Introducción a la Producción Agraria; Gestión de Empresas Ganaderas I; Administración Agraria I; Matemática; Comunicación Oral y Escrita; Horticultura
+s2: Climatología; Gestión de Empresas Ganaderas II; Administración Agraria II; Parasitología; Praderas y Forrajes
+s3: Contabilidad General; Bovinotecnia I; Administración Agraria III; Enfermedades Parasitarias; Comercialización Agraria I
+s4: Economía de la Producción; Bovinotecnia II; Administración Financiera; Zootecnia General; Comercialización Agraria II
+s5: Legislación Agraria; Equinotecnia; Administración de la Producción Agropecuaria I; Producción Bovina de Leche; Costos Agropecuarios
+s6: Gestión de RR.HH; Avicultura; Administración de la Producción Agropecuaria II; Producción Ovina y Caprina; Instalaciones Maquinarias Agrícolas
+s7: Proceso Industrial I; Suinotecnia; Nutrición Animal; Bioestadística; Planificación de Empresas Agropecuarias
+s8: Proceso Industrial II; Acuicultura; Cunicultura; Metodología de la Investigación; Formulación, Elaboración y Evaluación de Proyectos
+== Ingeniería en Informática | informatica/malla/Malla-vigente-Ing-Informatica-2017.pdf
+s1: Metodología de la Investigación Científica; Matemática I; Inglés Técnico I; Algorítmica I Lenguaje C; Introducción a la Informática Taller I
+s2: Comunicación; Matemática II; Inglés Técnico II; Algorítmica II Lenguaje C; Taller II
+s3: Sistema Operativo I; Matemática III; Contabilidad; Algorítmica III Lenguaje C; Taller III
+s4: Sistema Operativo II; Administración; Introducción a la Economía; Ingeniería de Software I; Taller IV
+s5: Arquitectura de Computadores I; Organización y Métodos; Banco de Datos I; Ingeniería de Software II; Taller V
+s6: Arquitectura de Computadores II; Matemática Superior I; Banco de Datos II; Ingeniería de Software III; Taller VI
+s7: Redes de Computadores I; Matemática Superior II; Física I; Ingeniería de Software IV; Taller VII
+s8: Redes de Computadores II; Estadística I; Física II; Ingeniería de Software V; Ingeniería de la Información I
+s9: Sistemas Distribuidos; Estadística II; Ingeniería de Software VI; Ingeniería de la Información II
+s10: Inteligencia Artificial; Administración Centro de la Información; Ética Profesional; Gerencia de Proyectos
+== Ingeniería Electromecánica | electromecanica/Malla 2020.pdf
+s1: Cálculo I; Álgebra Lineal I; Física I; Dibujo Técnico I; Informática I; Inglés I
+s2: Cálculo II; Álgebra Lineal II; Física II; Química General; Dibujo Técnico II; Informática II; Inglés II
+s3: Cálculo III; Probabilidad y Estadística; Física III; Tecnología de los Materiales; Estática; Informática III
+s4: Cálculo IV; Termodinámica; Física IV; Mecánica de Materiales; Dinámica
+s5: Mediciones e Instrumentos; Circuitos Eléctricos I; Mecánica de Fluidos; Materiales de Ingeniería; Resistencia de los Materiales; Guaraní
+s6: Circuitos Eléctricos II; Elementos de Máquinas; Máquinas Eléctricas; Comunicación Castellana
+s7: Máquinas Térmicas; Máquinas Hidráulicas; Dinámica de Máquinas y Vibr.; Electrónica
+s8: Distrib. y Trans. de Energía Eléctrica; Sistemas de Control; Derecho Laboral
+s9: Instalaciones Eléctricas; Centrales Eléctricas; Economía y Eval. de Proyecto; Aire Acond y Refrigeración
+s10: Instalaciones Industriales; Impacto Ambiental; Seguridad e Higiene Laboral
+== Ingeniería Agronómica | agronomia/Malla_Curricular_2019.pdf
+s1: Biología; Matemática I; Agronomía General; Química General; Ecología; Comunicación Oral Bilingüe Castellano - Guaraní
+s2: Genética; Física Aplicada; Metodología de la Investigación; Química Agrícola; Botánica General; Matemática II; Mineralogía; Inglés Básico
+s3: Microbiología Agrícola; Estadística Aplicada; Zoología; Bioquímica; Botánica Sistemática; Redacción Técnica; Actividades Artísticas; Guaraní Oratoria
+s4: Inglés Técnico; Climatología; Entomología; Edafología; Fisiología Vegetal I; Informática; Actividades Deportivas
+s5: Métodos Estadísticos; Economía; Anatomía y Fisiología Animal; Fisiología Vegetal II; Sociología y Extensión Rural; Topografía y Cartografía
+s6: Fitotecnia; Fitopatología; Hidráulica; Fertilidad de Suelos y Nutrición de Plantas; Zootecnia; Control de Malezas y Agroquímicos; Portugués
+s7: Manejo y Conservación de los Suelos; Horticultura; Nutrición Animal; Construcción Rural; Cultivos Anuales y Perennes; Pasturas y Forrajes; Antropología Cultural
+s8: Terapéutica Vegetal; Administración Agropecuaria; Sanidad Animal; Ética y Aspectos Legales Agropecuarios; Silvicultura; Paisajismo y Jardinería; Seguridad Laboral y Ambiental
+s9: Conservación y Procesamiento de Productos Agropecuarios; Producción y Análisis de Semillas; Producción Animal; Conservación de Recursos Naturales; Fruticultura; Macroeconomía
+s10: Maquinarias Agrícolas; Agricultura de Precisión; Agroecología; Agroindustria; Formulación, Diseño y Evaluación de Proyectos Agropecuarios; Impacto Ambiental en Sistemas Agropecuarios
+== Odontología | odontologia/malla/Odontologia_malla_2023.pdf
+s1: Anatomía Humana I; Física Química Biológica I; Materiales Dentales I; Anatomía Dentaria I; Metodología de la Investigación I; Citología, Inmunología, Genética; Guaraní
+s2: Anatomía Humana II; Física Química Biológica II; Materiales Dentales II; Anatomía Dentaria II; Higiene Preventiva Dental y Ergonomía I; Metodología de la Investigación II; Histología y Embriología
+s3: Fisiología General; Microbiología General; Patología General y Fisiopatología I; Anatomía Patológica; Higiene Preventiva y Ergonomía II; Técnica Operatoria I; Oclusión I
+s4: Semiología I; Microbiología Odontológica; Psicología; Imagenología I; Técnica Operatoria II; Oclusión II; Administración y Marketing; Informática
+s5: Semiología II; Farmacología I; Patología Bucal; Técnica Prótesis a Placa I; Imagenología II; Clínica Operatoria Dental I; Cirugía Bucal I
+s6: Farmacología II; Endodoncia Preclínica I; Técnica Prótesis a Placa II; Periodoncia I; Clínica Operatoria Dental II; Cirugía Bucal II; Inglés Técnico I
+s7: Odontología Social; Inglés Técnico II; Endodoncia Preclínica II; Clínica de Prótesis Removible I; Periodoncia II; Cirugía Bucal III
+s8: Ortodoncia I; Cirugía Bucomaxilofacial I; Endodoncia Clínica I; Clínica Prótesis Removible II; Prótesis Fija I; Clínica Operatoria Dental IV
+s9: Ortodoncia II; Cirugía Bucomaxilofacial II; Endodoncia Clínica II; Odontopediatría I; Técnica de Prótesis Fija II; Clínica Integrada I
+== Maestría en Ciencias de la Educación | ciencias_educacion/posgrado/Malla_Curricular_Maestria.pdf
+e1: Filosofía de la Educación; Fundamentos Socioantropológicos de la Educación; Epistemología de la Educación; Tecnología y Sociedad
+e2: Teorías y Enfoques Curriculares; Aprendizaje y Prácticas Pedagógicas; Seminario I; Sociología de la Educación; Metodología de la Investigación
+e3: Liderazgo y Desarrollo Sustentable; Planificación Estratégica; Seminario II; Sociedad y Universidad; Trabajo de Campo
+e4: Evaluación Institucional; Proyectos Educativos
+== Especialización en Didáctica Universitaria | ciencias_educacion/posgrado/Malla_Curricular_Didactica.pdf
+-: Filosofía de la Educación; La Educación Universitaria. Paradigmas; Tecnologías de la Información y Comunicación en Educación Superior; Estrategias Didácticas en la Educación Superior; Evaluación del Aprendizaje en la Enseñanza Superior; Metodología de la Investigación Científica; Seminario I; Seminario II

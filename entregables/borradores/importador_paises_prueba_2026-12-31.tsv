@@ -1,0 +1,1116 @@
+tipo	país	universidad	carrera	sede	modalidad	hoy	quedaría
+duración cambia	CL	universidad-adolfo-ibanez	Doble Grado Derecho Ingeniería Comercial	Sede Peñalolén	presencial	6.0	6.5
+duración cambia	CL	universidad-andres-bello	Fonoaudiología	Sede Viña del Mar	distancia	5.0	4.0
+duración cambia	CL	universidad-autonoma-de-chile	Ingeniería en Administración	Sede Temuco	distancia	4.0	5.0
+duración cambia	CL	universidad-autonoma-de-chile	Ingeniería Civil Industrial	Sede Providencia	presencial	5.5	5.3
+duración cambia	CL	universidad-autonoma-de-chile	Ingeniería Civil Industrial	Sede Temuco	presencial	5.5	5.3
+duración cambia	CL	universidad-catolica-de-la-santisima-concepcion	Técnico Universitario en Administración	Sede Cañete	presencial	2.5	2.0
+duración cambia	CL	universidad-catolica-de-la-santisima-concepcion	Técnico Universitario en Administración	Sede Chillán	presencial	2.5	2.0
+duración cambia	CL	universidad-catolica-de-la-santisima-concepcion	Técnico Universitario en Administración	Sede Los Ángeles	presencial	2.5	2.0
+duración cambia	CL	universidad-catolica-de-la-santisima-concepcion	Técnico Universitario en Administración	Sede Talcahuano	presencial	2.5	2.0
+duración cambia	CL	universidad-catolica-de-la-santisima-concepcion	Técnico Universitario en Automatización Industrial	Sede Talcahuano	presencial	2.0	2.5
+duración cambia	CL	universidad-catolica-de-la-santisima-concepcion	Técnico Universitario en Logística	Sede Los Ángeles	presencial	2.5	2.0
+duración cambia	CL	universidad-catolica-de-la-santisima-concepcion	Técnico Universitario en Logística	Sede Talcahuano	presencial	2.5	2.0
+duración cambia	CL	universidad-de-atacama	Técnico Universitario en Minas	Sede Vallenar	presencial	2.0	2.5
+duración cambia	CL	universidad-de-atacama	Técnico Universitario en Administración de Empresas	Sede Vallenar	presencial	2.0	2.5
+duración cambia	CL	universidad-de-atacama	Técnico Universitario en Metalurgia	Sede Copiapó	presencial	2.5	2.0
+duración cambia	CL	universidad-de-las-americas	Psicología	Sede Concepción	semipresencial	5.0	5.5
+duración cambia	CL	universidad-de-las-americas	Psicología	Sede La Florida	semipresencial	5.0	5.5
+duración cambia	CL	universidad-de-las-americas	Psicología	Sede Maipú	semipresencial	5.0	5.5
+duración cambia	CL	universidad-de-las-americas	Psicología	Sede Providencia	semipresencial	5.0	5.5
+duración cambia	CL	universidad-de-las-americas	Psicología	Sede Santiago	semipresencial	5.0	5.5
+duración cambia	CL	universidad-de-las-americas	Psicología	Sede Viña del Mar	semipresencial	5.0	5.5
+duración cambia	CL	universidad-san-sebastian	Postitulo de Especialización Odontológica en Rehabilitación Oral: Protesica, Estética e Implantologica	Sede Concepción	presencial	2.3	2.5
+duración cambia	CL	universidad-de-las-americas	Magister en Administración y Empresas (Mba)	Sede Providencia	distancia	1.2	2.0
+duración cambia	CL	universidad-mayor	Magister en Salud Pública y Planificación Sanitaria	Sede Providencia	presencial	2.0	2.5
+duración cambia	CL	universidad-san-sebastian	Magister en Dirección y Gestión Estratégica en Salud	Sede Santiago	distancia	1.3	1.5
+duración cambia	CL	ip-aiep	Entrenador Personal	Sede San Bernardo	presencial	2.0	2.5
+duración cambia	CL	ip-aiep	Técnico en Enfermería e Instrumentación Quirúrgica	Sede San Antonio	semipresencial	2.5	2.0
+duración cambia	CL	ip-aiep	Técnico en Enfermería e Instrumentación Quirúrgica	Sede San Bernardo	semipresencial	2.5	2.0
+duración cambia	CL	ip-chileno-britanico-de-cultura	Ingeniería en Comercio Exterior Bilingüe	Sede Santiago	distancia	2.7	4.0
+duración cambia	CL	ip-chileno-britanico-de-cultura	Ingeniería en Comercio Exterior Bilingüe	Sede Santiago	presencial	2.7	4.0
+duración cambia	CL	ip-chileno-britanico-de-cultura	Técnico en Comercio Exterior Bilingüe	Sede Santiago	distancia	1.3	2.0
+duración cambia	CL	ip-chileno-britanico-de-cultura	Técnico en Comercio Exterior Bilingüe	Sede Santiago	presencial	1.3	2.0
+duración cambia	CL	ip-diego-portales	Ingeniería en Geomensura	Sede Chillán	semipresencial	4.0	4.5
+duración cambia	CL	ip-diego-portales	Ingeniería en Geomensura	Sede Ñuñoa	semipresencial	4.0	4.5
+duración cambia	CL	ip-diego-portales	Nutrición y Dietética	Sede Chillán	semipresencial	4.5	4.0
+duración cambia	CL	ip-dr-virginio-gomez-g	Técnico en Mantenimiento Industrial	Sede Concepción	presencial	2.0	1.5
+duración cambia	CL	ip-dr-virginio-gomez-g	Técnico en Administración	Sede Chillán	presencial	2.0	1.5
+duración cambia	CL	ip-dr-virginio-gomez-g	Técnico en Administración	Sede Concepción	presencial	2.0	1.5
+duración cambia	CL	ip-dr-virginio-gomez-g	Técnico en Electricidad	Sede Concepción	presencial	2.0	1.5
+duración cambia	CL	ip-duoc-uc	Analista Programador Computacional	Sede Providencia	distancia	1.7	2.5
+duración cambia	CL	ip-duoc-uc	Ingeniería en Marketing Digital	Sede Providencia	distancia	4.0	3.5
+duración cambia	CL	ip-duoc-uc	Ingeniería en Prevención de Riesgos	Sede Providencia	distancia	4.0	3.5
+duración cambia	CL	ip-duoc-uc	Relaciones Públicas y Comunicación Organizacional	Sede Providencia	distancia	4.0	3.5
+duración cambia	CL	ip-duoc-uc	Técnico en Prevención de Riesgos Laborales	Sede Providencia	distancia	1.7	2.0
+duración cambia	CL	ip-duoc-uc	Técnico en Prevención de Riesgos Laborales	Sede Arauco	presencial	1.7	2.5
+duración cambia	CL	ip-iacc	Ingeniería de Minas	Sede Providencia	distancia	3.0	4.0
+duración cambia	CL	ip-ipg	Ingeniería en Prevención de Riesgos	Sede Panguipulli	presencial	4.0	4.5
+duración cambia	CL	ip-ipg	Técnico de Nivel Superior en Transporte Marítimo	Sede Concepción	presencial	2.5	2.0
+duración cambia	CL	ip-latinoamericano-de-comercio-exterior-iplacex	Licenciatura en Diseño Gráfico y Digital	Sede Santiago	distancia	3.3	4.0
+duración cambia	CL	ip-latinoamericano-de-comercio-exterior-iplacex	Ingeniería de Ejecución en Electricidad	Sede Santiago	semipresencial	3.3	4.0
+duración cambia	CL	ip-san-sebastian	Técnico en Enfermería	Sede Concepción	presencial	2.5	2.3
+duración cambia	CL	ip-santo-tomas	Técnico en Trabajo Social	Sede San Joaquín	distancia	1.8	2.5
+duración cambia	CL	ip-santo-tomas	Técnico en Trabajo Social	Sede Santiago	presencial	1.8	2.5
+duración cambia	CL	ip-santo-tomas	Ingeniería en Automatización e Instrumentación Industrial	Sede San Joaquín	distancia	3.3	4.0
+duración cambia	CL	ip-santo-tomas	Ingeniería en Automatización e Instrumentación Industrial	Sede Antofagasta	presencial	3.3	4.0
+duración cambia	CL	ip-santo-tomas	Técnico en Automatización e Instrumentación Industrial	Sede San Joaquín	distancia	1.8	2.5
+duración cambia	CL	ip-santo-tomas	Técnico en Automatización e Instrumentación Industrial	Sede Antofagasta	presencial	1.8	2.5
+duración cambia	CL	ip-santo-tomas	Técnico en Minería y Metalurgia	Sede San Joaquín	distancia	1.8	2.5
+duración cambia	CL	cft-cenco	Técnico de Nivel Superior Prevención de Riesgos	Sede Santiago	distancia	2.2	2.0
+duración cambia	CL	cft-de-enac	Técnico en Educación Párvulos 1 y 2 Básico	Sede Santiago	semipresencial	2.0	2.5
+duración cambia	CL	cft-de-la-region-de-magallanes-y-antartica-chilena	Técnico en Administración Pública	Sede Porvenir	presencial	2.2	2.5
+duración cambia	CL	cft-de-la-region-de-magallanes-y-antartica-chilena	Técnico en Administración Pública	Sede Punta Arenas	semipresencial	2.2	2.5
+duración cambia	CL	cft-del-medio-ambiente	Técnico en Paisajismo Sustentable	Sede Ñuñoa	presencial	1.7	2.5
+duración cambia	CL	cft-del-medio-ambiente	Técnico en Paisajismo Sustentable	Sede Ñuñoa	semipresencial	1.7	2.0
+duración cambia	CL	cft-santo-tomas	Técnico en Comercio Exterior	Sede Santiago	distancia	1.8	2.5
+duración cambia	CL	cft-santo-tomas	Técnico en Comercio Exterior	Sede Santiago	presencial	1.8	2.5
+título que falta	CL	pontificia-universidad-catolica-de-chile	Bachillerato en Ciencias Naturales y Matemática	Sede Macul	presencial		Bachiller en Ciencias Naturales y Matemática
+título que falta	CL	pontificia-universidad-catolica-de-chile	Bachillerato en Ciencias Naturales y Matemática	Sede Villarrica	presencial		Bachiller en Ciencias Naturales y Matemática
+título que falta	CL	pontificia-universidad-catolica-de-chile	Bachillerato en Ciencias Sociales	Sede Macul	presencial		Bachiller en Ciencias Sociales
+título que falta	CL	pontificia-universidad-catolica-de-chile	Bachillerato en Ciencias Sociales	Sede Villarrica	presencial		Bachiller en Ciencias Sociales
+título que falta	CL	pontificia-universidad-catolica-de-chile	Matemática	Sede Macul	presencial		Licenciado/a en Matemática
+título que falta	CL	pontificia-universidad-catolica-de-chile	Filosofía	Sede Macul	presencial		Licenciado/a en Filosofía
+título que falta	CL	pontificia-universidad-catolica-de-chile	Historia	Sede Macul	presencial		Licenciado/a en Historia
+título que falta	CL	pontificia-universidad-catolica-de-valparaiso	Bachillerato en Ingeniería	Sede Valparaíso	presencial		Bachiller en Ingeniería
+título que falta	CL	pontificia-universidad-catolica-de-valparaiso	Bachillerato en Ciencias	Sede Valparaíso	presencial		Bachiller en Ciencias
+título que falta	CL	universidad-alberto-hurtado	Bachillerato en Filosofía	Sede Santiago	presencial		Bachiller en Filosofía
+título que falta	CL	universidad-alberto-hurtado	Bachillerato en Humanidades	Sede Santiago	presencial		Bachiller en Humanidades
+título que falta	CL	universidad-andres-bello	Bachillerato en Ciencias de la Salud	Sede Concepción	presencial		Bachiller en Ciencias de la Salud
+título que falta	CL	universidad-andres-bello	Bachillerato en Ciencias de la Salud	Sede Las Condes	presencial		Bachiller en Ciencias de la Salud
+título que falta	CL	universidad-andres-bello	Bachillerato en Ciencias de la Salud	Sede Santiago	presencial		Bachiller en Ciencias de la Salud
+título que falta	CL	universidad-andres-bello	Bachillerato en Ciencias de la Salud	Sede Viña del Mar	presencial		Bachiller en Ciencias de la Salud
+título que falta	CL	universidad-catolica-cardenal-raul-silva-henriquez	Bachillerato en Ciencias y Humanidades	Sede Santiago	presencial		Bachiller en Ciencias y Humanidades
+título que falta	CL	universidad-catolica-del-maule	Bachillerato en Ciencias Biomédicas	Sede Talca	presencial		Bachiller en Ciencias Biomédicas
+título que falta	CL	universidad-de-antofagasta	Bachillerato en Ciencias de la Salud	Sede Antofagasta	presencial		Bachiller en Ciencias de la Salud
+título que falta	CL	universidad-de-antofagasta	Bachillerato en Ciencias Sociales y Artes	Sede Antofagasta	presencial		Bachiller en Ciencias Sociales y Artes
+título que falta	CL	universidad-de-antofagasta	Bachillerato en Ciencias	Sede Antofagasta	presencial		Bachiller en Ciencias
+título que falta	CL	universidad-de-concepcion	Bachillerato en Humanidades	Sede Concepción	presencial		Bachiller en Humanidades
+título que falta	CL	universidad-de-concepcion	Bachillerato en Ciencias e Innovación	Sede Concepción	presencial		Bachiller en Ciencias e Innovación
+título que falta	CL	universidad-de-la-frontera	Bachillerato en Ciencias Sociales	Sede Temuco	presencial		Bachiller en Ciencias Sociales
+título que falta	CL	universidad-de-los-andes	Historia	Sede Las Condes	presencial		Licenciado/a en Historia
+título que falta	CL	universidad-de-los-andes	Filosofía	Sede Las Condes	presencial		Licenciado/a en Filosofía
+título que falta	CL	universidad-de-santiago-de-chile	Bachillerato en Ciencias y Humanidades	Sede Estación Central	presencial		Bachiller en Ciencias y Humanidades
+título que falta	CL	universidad-del-bio-bio	Bachillerato en Ciencias	Sede Chillán	presencial		Bachiller en Ciencias
+título que falta	CL	universidad-del-bio-bio	Bachillerato en Ciencias	Sede Concepción	presencial		Bachiller en Ciencias
+título que falta	CL	universidad-del-desarrollo	Bachillerato en Diseño	Sede Las Condes	presencial		Bachiller en Diseño
+título que falta	CL	universidad-del-desarrollo	Bachillerato en Enfermería	Sede Las Condes	presencial		Bachiller en Enfermería
+título que falta	CL	universidad-del-desarrollo	Bachillerato en Derecho, Ciencias Sociales y Humanidades	Sede Las Condes	presencial		Bachiller en Derecho, Ciencias Sociales y Humanidades
+título que falta	CL	universidad-del-desarrollo	Bachillerato en Psicología	Sede Las Condes	presencial		Bachiller en Psicología
+título que falta	CL	universidad-diego-portales	Artes Visuales	Sede Santiago	presencial		Licenciado/a en Artes Visuales
+título que falta	CL	universidad-diego-portales	Bachillerato en Administración y Economía	Sede Santiago	presencial		Bachiller en Administración y Economía
+título que falta	CL	universidad-diego-portales	Bachillerato en Ciencias Sociales y Humanidades	Sede Santiago	presencial		Bachiller en Ciencias Sociales y Humanidades
+título que falta	CL	universidad-finis-terrae	Dirección y Gestión de Artes Culinarias	Sede Providencia	presencial		Licenciado/a en Dirección y Gestión de Artes Culinarias
+título que falta	CL	universidad-finis-terrae	Bachillerato en Artes, Arquitectura y Diseño	Sede Providencia	presencial		Bachiller en Artes, Arquitectura y Diseño
+título que falta	CL	universidad-finis-terrae	Bachillerato en Ciencias Sociales	Sede Providencia	presencial		Bachiller en Ciencias Sociales
+título que falta	CL	universidad-finis-terrae	Bachillerato en Humanidades	Sede Providencia	presencial		Bachiller en Humanidades
+título que falta	CL	universidad-finis-terrae	Bachillerato en Medicina y Ciencias Biomédicas	Sede Providencia	presencial		Bachiller en Medicina y Ciencias Biomédicas
+título que falta	CL	universidad-gabriela-mistral	Licenciatura en Historia	Sede Providencia	distancia		Licenciado/a en Historia
+título que falta	CL	universidad-gabriela-mistral	Licenciatura en Literatura	Sede Providencia	distancia		Licenciado/a en Literatura
+título que falta	CL	universidad-gabriela-mistral	Licenciatura en Filosofía	Sede Providencia	distancia		Licenciado/a en Filosofía
+título que falta	CL	universidad-san-sebastian	Bachillerato en Ciencias de la Salud	Sede Concepción	presencial		Bachiller en Ciencias de la Salud
+título que falta	CL	universidad-san-sebastian	Bachillerato en Ciencias de la Salud	Sede Puerto Montt	presencial		Bachiller en Ciencias de la Salud
+título que falta	CL	universidad-san-sebastian	Bachillerato en Ciencias de la Salud	Sede Santiago	presencial		Bachiller en Ciencias de la Salud
+título que falta	CL	universidad-san-sebastian	Bachillerato en Ciencias de la Salud	Sede Valdivia	presencial		Bachiller en Ciencias de la Salud
+título que falta	CL	universidad-san-sebastian	Licenciatura en Arte y Conservación del Patrimonio	Sede Santiago	presencial		Licenciado/a en Arte y Conservación del Patrimonio
+título que falta	CL	universidad-tecnologica-metropolitana	Bachillerato en Ciencias de la Ingeniería	Sede Ñuñoa	presencial		Bachiller en Ciencias de la Ingeniería
+título que falta	CL	universidad-adolfo-ibanez	Magister en Economía y Políticas Públicas	Sede Peñalolén	presencial		Magister en Economía y Políticas Públicas
+título que falta	CL	universidad-adolfo-ibanez	Magister en Gestión de Negocios	Sede Las Condes	distancia		Magister en Gestión de Negocios
+título que falta	CL	universidad-adolfo-ibanez	Magister en Gestión de Negocios	Sede Vitacura	presencial		Magister en Gestión de Negocios
+título que falta	CL	universidad-andres-bello	Doctorado en Ciencias de la Enfermería	Sede Santiago	presencial		Doctor/a en Ciencias de la Enfermería
+título que falta	CL	universidad-austral-de-chile	Magister en Literatura Hispanoamericana Contemporánea	Sede Valdivia	semipresencial		Magister en Literatura Hispanoamericana Contemporánea
+título que falta	CL	universidad-autonoma-de-chile	Magister en Dirección de Empresas Mba	Sede Temuco	distancia		Magister en Dirección de Empresas Mba
+título que falta	CL	universidad-autonoma-de-chile	Magister en Dirección de Empresas Mba	Sede Providencia	presencial		Magister en Dirección de Empresas Mba
+título que falta	CL	universidad-autonoma-de-chile	Magister en Neuro Rehabilitación	Sede Temuco	distancia		Magister en Neuro Rehabilitación
+título que falta	CL	universidad-central-de-chile	Magister en Gestión y Liderazgo Educacional	Sede Santiago	distancia		Magister en Gestión y Liderazgo Educacional
+título que falta	CL	universidad-central-de-chile	Magister en Gestión y Liderazgo Educacional	Sede Santiago	presencial		Magister en Gestión y Liderazgo Educacional
+título que falta	CL	universidad-central-de-chile	Magister en Gestión y Liderazgo Educacional	Sede La Serena	presencial		Magister en Gestión y Liderazgo Educacional
+título que falta	CL	universidad-de-chile	Magister en Administración de la Salud	Sede Santiago	presencial		Magister en Administración de la Salud
+título que falta	CL	universidad-de-los-andes	Master en Desarrollo e Inversion Inmobiliaria	Sede Las Condes	presencial		Magister en Desarrollo e Inversion Inmobiliaria
+título que falta	CL	universidad-de-los-andes	Master en Derecho de la Empresa	Sede Las Condes	presencial		Magister en Derecho de la Empresa
+título que falta	CL	universidad-de-los-andes	Master en Dirección Financiera e Inversiones	Sede Las Condes	semipresencial		Magister en Dirección Financiera e Inversiones
+título que falta	CL	universidad-de-valparaiso	Magister en Gestión de Organizaciones	Sede Valparaíso	semipresencial		Magister en Gestión de Organizaciones
+título que falta	CL	universidad-del-bio-bio	Magister en Enseñanza de las Ciencias	Sede Chillán	presencial		Magister en Enseñanza de las Ciencias
+título que falta	CL	universidad-metropolitana-de-ciencias-de-la-educacion	Magister en Didáctica de las Ciencias Naturales y de las Matemáticas	Sede Ñuñoa	presencial		Magister en Didáctica de las Ciencias Naturales y de las Matemáticas
+título, escritura	CL	pontificia-universidad-catolica-de-chile	Derecho	Sede Santiago	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	pontificia-universidad-catolica-de-chile	Pedagogía en Educación Parvularia	Sede Macul	presencial	Educador (A) de Párvulos	Educador/a de Párvulos
+título, escritura	CL	pontificia-universidad-catolica-de-chile	Pedagogía en Educación Parvularia	Sede Villarrica	presencial	Educador (A) de Párvulos	Educador/a de Párvulos
+título, escritura	CL	pontificia-universidad-catolica-de-chile	Ingeniería en Recursos Naturales	Sede Macul	presencial	Ingeniero (A) en Recursos Naturales	Ingeniero/a en Recursos Naturales
+título, escritura	CL	pontificia-universidad-catolica-de-chile	Pedagogía en Educación Especial	Sede Macul	presencial	Profesor (A) de Educación Especial	Profesor/a de Educación Especial
+título, escritura	CL	pontificia-universidad-catolica-de-chile	Trabajo Social	Sede Macul	presencial	Trabajador(A) Social	Trabajador/a Social
+título, escritura	CL	pontificia-universidad-catolica-de-chile	Enfermería	Sede Macul	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	pontificia-universidad-catolica-de-chile	Antropología-Arqueología	Sede Macul	presencial	Antropologo(A)/ Arqueologo(A)	Antropologo/a/ Arqueologo/a
+título, escritura	CL	pontificia-universidad-catolica-de-valparaiso	Derecho	Sede Valparaíso	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-academia-de-humanismo-cristiano	Arquitectura	Sede Santiago	presencial	Arquitecto/A	Arquitecto/a
+título, escritura	CL	universidad-academia-de-humanismo-cristiano	Enfermería	Sede Providencia	presencial	Enfermero/A	Enfermero/a
+título, escritura	CL	universidad-academia-de-humanismo-cristiano	Kinesiología	Sede Providencia	presencial	Kinesiologo/A	Kinesiologo/a
+título, escritura	CL	universidad-academia-de-humanismo-cristiano	Tecnología Médica	Sede Providencia	presencial	Tecnólogo/A Médico/A	Tecnólogo/a Médico/a
+título, escritura	CL	universidad-academia-de-humanismo-cristiano	Obstetricia	Sede Providencia	presencial	Matrón(A)	Matrón/a
+título, escritura	CL	universidad-academia-de-humanismo-cristiano	Ingeniería en Informática y Ciencias de Datos	Sede Santiago	presencial	Ingeniero(A) en Informática y Ciencia de Datos	Ingeniero/a en Informática y Ciencia de Datos
+título, escritura	CL	universidad-academia-de-humanismo-cristiano	Medicina Veterinaria	Sede Providencia	presencial	Médico(A) Veterinario(A)	Médico/a Veterinario/a
+título, escritura	CL	universidad-academia-de-humanismo-cristiano	Química y Farmacia	Sede Providencia	presencial	Químico(A) Farmacéutico(A)	Químico/a Farmacéutico/a
+título, escritura	CL	universidad-academia-de-humanismo-cristiano	Trabajo Social	Sede Santiago	presencial	Trabajador/A Social	Trabajador/a Social
+título, escritura	CL	universidad-academia-de-humanismo-cristiano	Antropología	Sede Santiago	presencial	Antropologo(A)	Antropologo/a
+título, escritura	CL	universidad-academia-de-humanismo-cristiano	Psicología	Sede Providencia	presencial	Psicologo(A)	Psicologo/a
+título, escritura	CL	universidad-academia-de-humanismo-cristiano	Derecho	Sede Santiago	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-academia-de-humanismo-cristiano	Danza	Sede Santiago	presencial	Intérprete/Coreografo(A)/Profesor(A) Especialista en Danza	Intérprete/Coreografo/a/Profesor/a Especialista en Danza
+título, escritura	CL	universidad-academia-de-humanismo-cristiano	Ingeniería Civil Industrial	Sede Santiago	presencial	Ingeniero(A) Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-academia-de-humanismo-cristiano	Teatro	Sede Santiago	presencial	Actor-Actriz/Dramaturgo(A)/Profesor(A) Especialista en Teatro	Actor-Actriz/Dramaturgo/a/Profesor/a Especialista en Teatro
+título, escritura	CL	universidad-adolfo-ibanez	Ingeniería Civil en Informática	Sede Peñalolén	presencial	Ingeniero/A Civil en Informático/A	Ingeniero/a Civil en Informático/a
+título, escritura	CL	universidad-adolfo-ibanez	Ingeniería Civil en Informática	Sede Viña del Mar	presencial	Ingeniero/A Civil en Informático/A	Ingeniero/a Civil en Informático/a
+título, escritura	CL	universidad-adolfo-ibanez	Ingeniería Comercial	Sede Peñalolén	presencial	Ingeniero/A Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-adolfo-ibanez	Ingeniería Comercial	Sede Viña del Mar	presencial	Ingeniero/A Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-adolfo-ibanez	Ingeniería Civil	Sede Viña del Mar	presencial	Ingeniero/A Civil	Ingeniero/a Civil
+título, escritura	CL	universidad-adolfo-ibanez	Ingeniería Civil Industrial	Sede Peñalolén	presencial	Ingeniero/A Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-adolfo-ibanez	Ingeniería Civil Industrial	Sede Viña del Mar	presencial	Ingeniero/A Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-adolfo-ibanez	Derecho	Sede Peñalolén	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-adolfo-ibanez	Derecho	Sede Viña del Mar	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-adolfo-ibanez	Psicología	Sede Peñalolén	presencial	Psicologo/A	Psicologo/a
+título, escritura	CL	universidad-adolfo-ibanez	Psicología	Sede Viña del Mar	presencial	Psicologo/A	Psicologo/a
+título, escritura	CL	universidad-adolfo-ibanez	Doble Grado Derecho Ingeniería Comercial	Sede Peñalolén	presencial	Abogado(A) e Ingeniero(A) Comercial	Abogado/a e Ingeniero/a Comercial
+título, escritura	CL	universidad-adolfo-ibanez	Doble Grado Derecho Ingeniería Comercial	Sede Viña del Mar	presencial	Abogado(A) e Ingeniero(A) Comercial	Abogado/a e Ingeniero/a Comercial
+título, escritura	CL	universidad-adolfo-ibanez	Ingeniería en Negocios y Tecnología	Sede Peñalolén	presencial	Ingeniero(A) en Negocios y Tecnología	Ingeniero/a en Negocios y Tecnología
+título, escritura	CL	universidad-adolfo-ibanez	Ingeniería en Negocios y Tecnología	Sede Viña del Mar	presencial	Ingeniero(A) en Negocios y Tecnología	Ingeniero/a en Negocios y Tecnología
+título, escritura	CL	universidad-adolfo-ibanez	Comunicación Estratégica Periodismo, Doble Título	Sede Peñalolén	presencial	Comunicador(A) Estratégico(A) o Periodista	Comunicador/a Estratégico/a o Periodista
+título, escritura	CL	universidad-adolfo-ibanez	Comunicación Estratégica Periodismo, Doble Título	Sede Viña del Mar	presencial	Comunicador(A) Estratégico(A) o Periodista	Comunicador/a Estratégico/a o Periodista
+título, escritura	CL	universidad-adolfo-ibanez	International Management	Sede Peñalolén	presencial	Ingeniero(A) Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-adolfo-ibanez	International Management	Sede Viña del Mar	presencial	Ingeniero(A) Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-adolfo-ibanez	Ingeniería Civil en Bioingeniería	Sede Peñalolén	presencial	Ingeniero/A Civil en Bioingeniería	Ingeniero/a Civil en Bioingeniería
+título, escritura	CL	universidad-adolfo-ibanez	Ingeniería Civil en Bioingeniería	Sede Viña del Mar	presencial	Ingeniero/A Civil en Bioingeniería	Ingeniero/a Civil en Bioingeniería
+título, escritura	CL	universidad-adolfo-ibanez	Ingeniería Civil en Minería	Sede Peñalolén	presencial	Ingeniero/A Civil en Minería	Ingeniero/a Civil en Minería
+título, escritura	CL	universidad-adolfo-ibanez	Ingeniería Civil Mecánica	Sede Peñalolén	presencial	Ingeniero/A Civil Mecánico/A	Ingeniero/a Civil Mecánico/a
+título, escritura	CL	universidad-adolfo-ibanez	Ingeniería en Diseño	Sede Peñalolén	presencial	Ingeniero/A en Diseño	Ingeniero/a en Diseño
+título, escritura	CL	universidad-adolfo-ibanez	Ingeniería Civil en Energía	Sede Peñalolén	presencial	Ingeniero/A Civil en Energía	Ingeniero/a Civil en Energía
+título, escritura	CL	universidad-adolfo-ibanez	Ingeniería en Computer Science	Sede Peñalolén	presencial	Ingeniero(A) en Computer Science	Ingeniero/a en Computer Science
+título, escritura	CL	universidad-adolfo-ibanez	Ingeniería Aeroespacial	Sede Peñalolén	presencial	Ingeniero(A) Aeroespacial	Ingeniero/a Aeroespacial
+título, escritura	CL	universidad-adolfo-ibanez	Doble Título Ingeniería Comercial Sociología	Sede Peñalolén	presencial	Ingeniero(A) Comercial y Sociologo	Ingeniero/a Comercial y Sociologo
+título, escritura	CL	universidad-adventista-de-chile	Química y Farmacia	Sede Chillán	presencial	Químico/A Farmacéutico/A	Químico/a Farmacéutico/a
+título, escritura	CL	universidad-alberto-hurtado	Ingeniería Comercial	Sede Santiago	presencial	Ingeniero/A Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-alberto-hurtado	Gestión de Información, Bibliotecología y Archivistica	Sede Santiago	presencial	Gestor/A de Información, Bibliotecario/A y Archivista	Gestor/a de Información, Bibliotecario/a y Archivista
+título, escritura	CL	universidad-alberto-hurtado	Antropología	Sede Santiago	presencial	Antropologo/A	Antropologo/a
+título, escritura	CL	universidad-alberto-hurtado	Pedagogía en Matemática	Sede Santiago	presencial	Profesor/A de Matemática	Profesor/a de Matemática
+título, escritura	CL	universidad-alberto-hurtado	Pedagogía Educación Básica	Sede Santiago	presencial	Profesor/A de Educación Básica con Mención (Lenguaje, Matemática, Ciencias Naturales, Historia Geografía y Ciencias Sociales)	Profesor/a de Educación Básica con Mención (Lenguaje, Matemática, Ciencias Naturales, Historia Geografía y Ciencias Sociales)
+título, escritura	CL	universidad-alberto-hurtado	Geografía	Sede Santiago	presencial	Geografo/A con Mención en Tecnologías de la Información Geográfica	Geografo/a con Mención en Tecnologías de la Información Geográfica
+título, escritura	CL	universidad-alberto-hurtado	Sociología	Sede Santiago	presencial	Sociologo/A	Sociologo/a
+título, escritura	CL	universidad-alberto-hurtado	Pedagogía en Artes Visuales	Sede Santiago	presencial	Profesor/A de Artes Visuales	Profesor/a de Artes Visuales
+título, escritura	CL	universidad-alberto-hurtado	Trabajo Social	Sede Santiago	presencial	Trabajador/A Social	Trabajador/a Social
+título, escritura	CL	universidad-alberto-hurtado	Contador Público Auditor	Sede Santiago	presencial	Contador/A Público/A Auditor/A	Contador/a Público/a Auditor/a
+título, escritura	CL	universidad-alberto-hurtado	Arqueología	Sede Santiago	presencial	Arqueologo/A	Arqueologo/a
+título, escritura	CL	universidad-alberto-hurtado	Administración Pública	Sede Santiago	presencial	Administrador/A Público/A	Administrador/a Público/a
+título, escritura	CL	universidad-alberto-hurtado	Pedagogía en Biología y Ciencias Naturales en Educación Media	Sede Santiago	presencial	Profesor/A de Biología y Ciencias Naturales en Educación Media	Profesor/a de Biología y Ciencias Naturales en Educación Media
+título, escritura	CL	universidad-alberto-hurtado	Pedagogía en Educación Diferencial Mención Dificultades del Aprendizaje Escolar	Sede Santiago	presencial	Profesor/A de Educación Diferencial con Mención en Dificultades del Aprendizaje Escolar	Profesor/a de Educación Diferencial con Mención en Dificultades del Aprendizaje Escolar
+título, escritura	CL	universidad-alberto-hurtado	Derecho	Sede Santiago	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-alberto-hurtado	Interpretación Superior en Dirección Coral	Sede Santiago	presencial	Director/A de Coro	Director/a de Coro
+título, escritura	CL	universidad-alberto-hurtado	Educación Parvularia	Sede Santiago	presencial	Educador/A de Párvulos	Educador/a de Párvulos
+título, escritura	CL	universidad-alberto-hurtado	Pedagogía en Historia y Ciencias Sociales	Sede Santiago	presencial	Profesor/A de Historia y Ciencias Sociales	Profesor/a de Historia y Ciencias Sociales
+título, escritura	CL	universidad-alberto-hurtado	Pedagogía en Filosofía	Sede Santiago	presencial	Profesor/A de Filosofía	Profesor/a de Filosofía
+título, escritura	CL	universidad-alberto-hurtado	Pedagogía en Inglés	Sede Santiago	presencial	Profesor/A de Inglés	Profesor/a de Inglés
+título, escritura	CL	universidad-alberto-hurtado	Pedagogía en Música	Sede Santiago	presencial	Profesor/A de Música	Profesor/a de Música
+título, escritura	CL	universidad-alberto-hurtado	Ciencia Política y Relaciones Internacionales	Sede Santiago	presencial	Cientista Político/A con Especialización (Gobierno y Gestión Pública, Análisis Político, Relaciones Internacionales)	Cientista Político/a con Especialización (Gobierno y Gestión Pública, Análisis Político, Relaciones Internacionales)
+título, escritura	CL	universidad-andres-bello	Ingeniería Civil	Sede Santiago	presencial	Ingeniero (A) Civil	Ingeniero/a Civil
+título, escritura	CL	universidad-andres-bello	Ingeniería Civil Industrial	Sede Santiago	distancia	Ingeniero (A) Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-andres-bello	Ingeniería Civil Industrial	Sede Santiago	presencial	Ingeniero (A) Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-andres-bello	Ingeniería Civil Industrial	Sede Santiago	semipresencial	Ingeniero (A) Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-andres-bello	Ingeniería Civil Industrial	Sede Concepción	presencial	Ingeniero (A) Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-andres-bello	Ingeniería Civil Industrial	Sede Concepción	semipresencial	Ingeniero (A) Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-andres-bello	Ingeniería Civil Industrial	Sede Las Condes	presencial	Ingeniero (A) Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-andres-bello	Ingeniería Civil Industrial	Sede Viña del Mar	presencial	Ingeniero (A) Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-andres-bello	Ingeniería Civil en Informática	Sede Santiago	distancia	Ingeniero (A) Civil Informático	Ingeniero/a Civil Informático
+título, escritura	CL	universidad-andres-bello	Ingeniería Civil en Informática	Sede Santiago	presencial	Ingeniero (A) Civil Informático	Ingeniero/a Civil Informático
+título, escritura	CL	universidad-andres-bello	Ingeniería Civil en Informática	Sede Concepción	presencial	Ingeniero (A) Civil Informático	Ingeniero/a Civil Informático
+título, escritura	CL	universidad-andres-bello	Ingeniería Civil en Informática	Sede Las Condes	presencial	Ingeniero (A) Civil Informático	Ingeniero/a Civil Informático
+título, escritura	CL	universidad-andres-bello	Ingeniería Civil en Informática	Sede Viña del Mar	presencial	Ingeniero (A) Civil Informático	Ingeniero/a Civil Informático
+título, escritura	CL	universidad-andres-bello	Ingeniería en Administración de Empresas	Sede Santiago	presencial	Ingeniero (A) en Administración de Empresas Mención Marketing o Mención Finanzas	Ingeniero/a en Administración de Empresas Mención Marketing o Mención Finanzas
+título, escritura	CL	universidad-andres-bello	Ingeniería en Administración de Empresas	Sede Viña del Mar	presencial	Ingeniero (A) en Administración de Empresas Mención Marketing o Mención Finanzas	Ingeniero/a en Administración de Empresas Mención Marketing o Mención Finanzas
+título, escritura	CL	universidad-andres-bello	Ingeniería en Administración de Empresas	Sede Santiago	distancia	Ingeniero (A) en Administración de Empresas	Ingeniero/a en Administración de Empresas
+título, escritura	CL	universidad-andres-bello	Ingeniería Ambiental	Sede Santiago	presencial	Ingeniero (A) Ambiental	Ingeniero/a Ambiental
+título, escritura	CL	universidad-andres-bello	Ingeniería Comercial	Sede Concepción	presencial	Ingeniero (A) Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-andres-bello	Ingeniería Comercial	Sede Las Condes	presencial	Ingeniero (A) Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-andres-bello	Ingeniería Comercial	Sede Santiago	presencial	Ingeniero (A) Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-andres-bello	Ingeniería Comercial	Sede Viña del Mar	presencial	Ingeniero (A) Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-andres-bello	Química y Farmacia	Sede Concepción	presencial	Químico (A)Farmacéutico (A)	Químico/aFarmacéutico/a
+título, escritura	CL	universidad-andres-bello	Química y Farmacia	Sede Santiago	presencial	Químico (A)Farmacéutico (A)	Químico/aFarmacéutico/a
+título, escritura	CL	universidad-andres-bello	Química y Farmacia	Sede Viña del Mar	presencial	Químico (A)Farmacéutico (A)	Químico/aFarmacéutico/a
+título, escritura	CL	universidad-andres-bello	Medicina	Sede Concepción	presencial	Médico (A) Cirujano (A)	Médico/a Cirujano/a
+título, escritura	CL	universidad-andres-bello	Medicina	Sede Santiago	presencial	Médico (A) Cirujano (A)	Médico/a Cirujano/a
+título, escritura	CL	universidad-andres-bello	Medicina	Sede Viña del Mar	presencial	Médico (A) Cirujano (A)	Médico/a Cirujano/a
+título, escritura	CL	universidad-andres-bello	Educación Parvularia	Sede Las Condes	presencial	Educador (A) de Párvulos	Educador/a de Párvulos
+título, escritura	CL	universidad-andres-bello	Educación Parvularia	Sede Santiago	presencial	Educador (A) de Párvulos	Educador/a de Párvulos
+título, escritura	CL	universidad-andres-bello	Educación Parvularia	Sede Viña del Mar	presencial	Educador (A) de Párvulos	Educador/a de Párvulos
+título, escritura	CL	universidad-andres-bello	Administración de Ecoturismo	Sede Concepción	presencial	Administrador (A) en Ecoturismo	Administrador/a en Ecoturismo
+título, escritura	CL	universidad-andres-bello	Administración de Ecoturismo	Sede Santiago	presencial	Administrador (A) en Ecoturismo	Administrador/a en Ecoturismo
+título, escritura	CL	universidad-andres-bello	Administración de Ecoturismo	Sede Viña del Mar	presencial	Administrador (A) en Ecoturismo	Administrador/a en Ecoturismo
+título, escritura	CL	universidad-andres-bello	Sociología	Sede Santiago	presencial	Sociologo (A)	Sociologo/a
+título, escritura	CL	universidad-andres-bello	Biología Marina	Sede Santiago	presencial	Biologo (A) Marino	Biologo/a Marino
+título, escritura	CL	universidad-andres-bello	Geología	Sede Concepción	presencial	Geologo (A)	Geologo/a
+título, escritura	CL	universidad-andres-bello	Geología	Sede Santiago	presencial	Geologo (A)	Geologo/a
+título, escritura	CL	universidad-andres-bello	Geología	Sede Viña del Mar	presencial	Geologo (A)	Geologo/a
+título, escritura	CL	universidad-andres-bello	Enfermería	Sede Concepción	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-andres-bello	Enfermería	Sede Las Condes	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-andres-bello	Enfermería	Sede Santiago	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-andres-bello	Enfermería	Sede Viña del Mar	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-andres-bello	Ingeniería Civil de Minas	Sede Santiago	presencial	Ingeniero (A) Civil en Minas	Ingeniero/a Civil en Minas
+título, escritura	CL	universidad-andres-bello	Ingeniería Civil de Minas	Sede Viña del Mar	presencial	Ingeniero (A) Civil en Minas	Ingeniero/a Civil en Minas
+título, escritura	CL	universidad-andres-bello	Obstetricia	Sede Concepción	presencial	Matrón(A)	Matrón/a
+título, escritura	CL	universidad-andres-bello	Obstetricia	Sede Santiago	presencial	Matrón(A)	Matrón/a
+título, escritura	CL	universidad-andres-bello	Obstetricia	Sede Viña del Mar	presencial	Matrón(A)	Matrón/a
+título, escritura	CL	universidad-andres-bello	Ingeniería en Computación e Informática	Sede Santiago	distancia	Ingeniero (A) en Computación e Informática	Ingeniero/a en Computación e Informática
+título, escritura	CL	universidad-andres-bello	Ingeniería en Computación e Informática	Sede Santiago	semipresencial	Ingeniero (A) en Computación e Informática	Ingeniero/a en Computación e Informática
+título, escritura	CL	universidad-andres-bello	Ingeniería en Computación e Informática	Sede Viña del Mar	presencial	Ingeniero (A) en Computación e Informática	Ingeniero/a en Computación e Informática
+título, escritura	CL	universidad-andres-bello	Ingeniería en Construcción	Sede Santiago	presencial	Ingeniero (A) Constructor	Ingeniero/a Constructor
+título, escritura	CL	universidad-andres-bello	Ingeniería en Construcción	Sede Santiago	semipresencial	Ingeniero (A) en Construcción	Ingeniero/a en Construcción
+título, escritura	CL	universidad-andres-bello	Biología	Sede Santiago	presencial	Biologo (A)	Biologo/a
+título, escritura	CL	universidad-andres-bello	Ingeniería en Información y Control de Gestión	Sede Santiago	distancia	Ingeniero (A) en Información y Control de Gestión	Ingeniero/a en Información y Control de Gestión
+título, escritura	CL	universidad-andres-bello	Ingeniería en Información y Control de Gestión	Sede Santiago	semipresencial	Ingeniero (A) en Información y Control de Gestión	Ingeniero/a en Información y Control de Gestión
+título, escritura	CL	universidad-andres-bello	Arquitectura	Sede Concepción	presencial	Arquitecto (A)	Arquitecto/a
+título, escritura	CL	universidad-andres-bello	Arquitectura	Sede Santiago	presencial	Arquitecto (A)	Arquitecto/a
+título, escritura	CL	universidad-andres-bello	Arquitectura	Sede Viña del Mar	presencial	Arquitecto (A)	Arquitecto/a
+título, escritura	CL	universidad-andres-bello	Trabajo Social	Sede Santiago	presencial	Trabajador (A) Social	Trabajador/a Social
+título, escritura	CL	universidad-andres-bello	Trabajo Social	Sede Viña del Mar	presencial	Trabajador (A) Social	Trabajador/a Social
+título, escritura	CL	universidad-andres-bello	Derecho	Sede Concepción	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-andres-bello	Derecho	Sede Las Condes	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-andres-bello	Derecho	Sede Santiago	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-andres-bello	Derecho	Sede Viña del Mar	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-andres-bello	Ingeniería en Computación e Informática	Sede Santiago	presencial	Ingeniero (A) en Computación e Informática	Ingeniero/a en Computación e Informática
+título, escritura	CL	universidad-andres-bello	Ingeniería Civil Eléctrica	Sede Santiago	presencial	Ingeniero (A) Civil Eléctrico	Ingeniero/a Civil Eléctrico
+título, escritura	CL	universidad-andres-bello	Ingeniería Industrial	Sede Santiago	distancia	Ingeniero (A) Industrial	Ingeniero/a Industrial
+título, escritura	CL	universidad-andres-bello	Ingeniería Industrial	Sede Santiago	presencial	Ingeniero (A) Industrial	Ingeniero/a Industrial
+título, escritura	CL	universidad-andres-bello	Ingeniería Industrial	Sede Santiago	semipresencial	Ingeniero (A) Industrial	Ingeniero/a Industrial
+título, escritura	CL	universidad-andres-bello	Ingeniería Industrial	Sede Viña del Mar	semipresencial	Ingeniero (A) Industrial	Ingeniero/a Industrial
+título, escritura	CL	universidad-andres-bello	Psicología	Sede Concepción	presencial	Psicologo (A)	Psicologo/a
+título, escritura	CL	universidad-andres-bello	Psicología	Sede Las Condes	presencial	Psicologo (A)	Psicologo/a
+título, escritura	CL	universidad-andres-bello	Psicología	Sede Santiago	presencial	Psicologo (A)	Psicologo/a
+título, escritura	CL	universidad-andres-bello	Psicología	Sede Viña del Mar	presencial	Psicologo (A)	Psicologo/a
+título, escritura	CL	universidad-andres-bello	Ingeniería en Ciencias de Datos	Sede Santiago	distancia	Ingeniero (A) en Ciencias de Datos	Ingeniero/a en Ciencias de Datos
+título, escritura	CL	universidad-andres-bello	Ingeniería en Automatización y Robótica	Sede Santiago	distancia	Ingeniero (A) en Automatización y Robótica	Ingeniero/a en Automatización y Robótica
+título, escritura	CL	universidad-andres-bello	Ingeniería en Automatización y Robótica	Sede Santiago	presencial	Ingeniero (A) en Automatización y Robótica	Ingeniero/a en Automatización y Robótica
+título, escritura	CL	universidad-andres-bello	Ingeniería en Automatización y Robótica	Sede Concepción	presencial	Ingeniero (A) en Automatización y Robótica	Ingeniero/a en Automatización y Robótica
+título, escritura	CL	universidad-andres-bello	Ingeniería en Biotecnología	Sede Santiago	presencial	Ingeniero (A) en Biotecnología	Ingeniero/a en Biotecnología
+título, escritura	CL	universidad-andres-bello	Ingeniería en Biotecnología	Sede Viña del Mar	presencial	Ingeniero (A) en Biotecnología	Ingeniero/a en Biotecnología
+título, escritura	CL	universidad-andres-bello	Administración Pública	Sede Santiago	distancia	Administrador (A) Público (A)	Administrador/a Público/a
+título, escritura	CL	universidad-andres-bello	Ingeniería Eléctrica	Sede Santiago	distancia	Ingeniero (A) Eléctrico (A)	Ingeniero/a Eléctrico/a
+título, escritura	CL	universidad-andres-bello	Ingeniería de Minas	Sede Santiago	distancia	Ingeniero (A) en Minas	Ingeniero/a en Minas
+título, escritura	CL	universidad-andres-bello	Ingeniería en Negocios Turísticos	Sede Santiago	distancia	Ingeniero (A) en Negocios Turísticos	Ingeniero/a en Negocios Turísticos
+título, escritura	CL	universidad-andres-bello	Ingeniería en Negocios Internacionales y Gestión Global	Sede Santiago	distancia	Ingeniero(A) en Negocios Internacionales y Gestión Global	Ingeniero/a en Negocios Internacionales y Gestión Global
+título, escritura	CL	universidad-andres-bello	Ingeniería Física	Sede Santiago	presencial	Ingeniero (A) Físico	Ingeniero/a Físico
+título, escritura	CL	universidad-andres-bello	Kinesiología	Sede Concepción	presencial	Kinesiologo (A)	Kinesiologo/a
+título, escritura	CL	universidad-andres-bello	Kinesiología	Sede Las Condes	presencial	Kinesiologo (A)	Kinesiologo/a
+título, escritura	CL	universidad-andres-bello	Kinesiología	Sede Viña del Mar	presencial	Kinesiologo (A)	Kinesiologo/a
+título, escritura	CL	universidad-andres-bello	Psicopedagogía	Sede Las Condes	presencial	Psicopedagogo (A)	Psicopedagogo/a
+título, escritura	CL	universidad-andres-bello	Psicopedagogía	Sede Viña del Mar	presencial	Psicopedagogo (A)	Psicopedagogo/a
+título, escritura	CL	universidad-andres-bello	Ingeniería en Administración Hotelera Internacional	Sede Las Condes	presencial	Ingeniero (A) en Administración Hotelera Internacional	Ingeniero/a en Administración Hotelera Internacional
+título, escritura	CL	universidad-andres-bello	Fonoaudiología	Sede Concepción	distancia	Fonoaudiologo (A)	Fonoaudiologo/a
+título, escritura	CL	universidad-andres-bello	Fonoaudiología	Sede Concepción	presencial	Fonoaudiologo (A)	Fonoaudiologo/a
+título, escritura	CL	universidad-andres-bello	Fonoaudiología	Sede Las Condes	distancia	Fonoaudiologo (A)	Fonoaudiologo/a
+título, escritura	CL	universidad-andres-bello	Fonoaudiología	Sede Las Condes	presencial	Fonoaudiologo (A)	Fonoaudiologo/a
+título, escritura	CL	universidad-andres-bello	Fonoaudiología	Sede Viña del Mar	presencial	Fonoaudiologo (A)	Fonoaudiologo/a
+título, escritura	CL	universidad-andres-bello	Fonoaudiología	Sede Viña del Mar	distancia	Fonoaudiologo (A)	Fonoaudiologo
+título, escritura	CL	universidad-andres-bello	Diseño de Juegos Digitales	Sede Concepción	presencial	Diseñador(A) de Juegos Digitales	Diseñador/a de Juegos Digitales
+título, escritura	CL	universidad-andres-bello	Diseño de Juegos Digitales	Sede Las Condes	presencial	Diseñador(A) de Juegos Digitales	Diseñador/a de Juegos Digitales
+título, escritura	CL	universidad-andres-bello	Diseño de Vestuario y Textil	Sede Las Condes	presencial	Diseñador(A) de Vestuario y Textil	Diseñador/a de Vestuario y Textil
+título, escritura	CL	universidad-andres-bello	Pedagogía en Educación Física	Sede Las Condes	presencial	Profesor (A) de Educación Física	Profesor/a de Educación Física
+título, escritura	CL	universidad-andres-bello	Pedagogía en Educación Física	Sede Viña del Mar	presencial	Profesor (A) de Educación Física	Profesor/a de Educación Física
+título, escritura	CL	universidad-andres-bello	Pedagogía en Inglés para la Enseñanza Básica y Media	Sede Concepción	presencial	Profesor (A) de Inglés para Enseñanza Básica y Media	Profesor/a de Inglés para Enseñanza Básica y Media
+título, escritura	CL	universidad-andres-bello	Pedagogía en Inglés para la Enseñanza Básica y Media	Sede Las Condes	presencial	Profesor (A) de Inglés para Enseñanza Básica y Media	Profesor/a de Inglés para Enseñanza Básica y Media
+título, escritura	CL	universidad-andres-bello	Pedagogía en Inglés para la Enseñanza Básica y Media	Sede Viña del Mar	presencial	Profesor (A) de Inglés para Enseñanza Básica y Media	Profesor/a de Inglés para Enseñanza Básica y Media
+título, escritura	CL	universidad-andres-bello	Ingeniería en Turismo y Hotelería	Sede Las Condes	presencial	Ingeniero (A) en Turismo y Hotelería	Ingeniero/a en Turismo y Hotelería
+título, escritura	CL	universidad-andres-bello	Ingeniería en Turismo y Hotelería	Sede Viña del Mar	presencial	Ingeniero (A) en Turismo y Hotelería	Ingeniero/a en Turismo y Hotelería
+título, escritura	CL	universidad-andres-bello	Ingeniería en Negocios Internacionales	Sede Concepción	presencial	Ingeniero (A) en Negocios Internacionales	Ingeniero/a en Negocios Internacionales
+título, escritura	CL	universidad-andres-bello	Ingeniería en Negocios Internacionales	Sede Las Condes	presencial	Ingeniero (A) en Negocios Internacionales	Ingeniero/a en Negocios Internacionales
+título, escritura	CL	universidad-andres-bello	Ingeniería en Negocios Internacionales	Sede Viña del Mar	presencial	Ingeniero (A) en Negocios Internacionales	Ingeniero/a en Negocios Internacionales
+título, escritura	CL	universidad-andres-bello	Computer Science Engineering	Sede Las Condes	presencial	Ingeniero(A) en Computer Science	Ingeniero/a en Computer Science
+título, escritura	CL	universidad-andres-bello	International Business	Sede Las Condes	presencial	Ingeniero (A) en Internacional Business	Ingeniero/a en Internacional Business
+título, escritura	CL	universidad-andres-bello	Ingeniero en Marina Mercante	Sede Concepción	presencial	Ingeniero (A) en Marina Mercante Mención Cubierta o Mención Puente	Ingeniero/a en Marina Mercante Mención Cubierta o Mención Puente
+título, escritura	CL	universidad-andres-bello	Ingeniero en Marina Mercante	Sede Viña del Mar	presencial	Ingeniero (A) en Marina Mercante Mención Cubierta o Mención Puente	Ingeniero/a en Marina Mercante Mención Cubierta o Mención Puente
+título, escritura	CL	universidad-arturo-prat	Pedagogía en Educación Diferencial Mención Dificultades de Aprendizaje	Sede Iquique	presencial	Profesor(A) de Educación Diferencial con Mención en Dificultades de Aprendizaje	Profesor/a de Educación Diferencial con Mención en Dificultades de Aprendizaje
+título, escritura	CL	universidad-arturo-prat	Derecho	Sede Iquique	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-arturo-prat	Derecho	Sede Victoria	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-austral-de-chile	Pedagogía en Lenguaje y Comunicación	Sede Valdivia	presencial	Profesor (A) de Lenguaje y Comunicación	Profesor/a de Lenguaje y Comunicación
+título, escritura	CL	universidad-austral-de-chile	Auditoría	Sede Valdivia	presencial	Contador (A) Auditor (A)	Contador/a Auditor/a
+título, escritura	CL	universidad-austral-de-chile	Química y Farmacia	Sede Valdivia	presencial	Químico (A) Farmacéutico (A)	Químico/a Farmacéutico/a
+título, escritura	CL	universidad-austral-de-chile	Tecnología Médica	Sede Valdivia	presencial	Tecnólogo(A) Médico(A) con Mención En: Laboratorio Clínico, Hematología y Banco de Sangre o Imagenologia y Física Médica	Tecnólogo/a Médico/a con Mención En: Laboratorio Clínico, Hematología y Banco de Sangre o Imagenologia y Física Médica
+título, escritura	CL	universidad-austral-de-chile	Ingeniería Civil Acústica	Sede Valdivia	presencial	Ingeniero (A) Civil Acustico	Ingeniero/a Civil Acustico
+título, escritura	CL	universidad-austral-de-chile	Ingeniería Civil Industrial	Sede Valdivia	presencial	Ingeniero (A) Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-austral-de-chile	Pedagogía en Comunicación en Lengua Inglesa	Sede Valdivia	presencial	Profesor (A) en Comunicación en Lengua Inglesa	Profesor/a en Comunicación en Lengua Inglesa
+título, escritura	CL	universidad-austral-de-chile	Derecho	Sede Puerto Montt	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-austral-de-chile	Derecho	Sede Valdivia	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-austral-de-chile	Psicología	Sede Valdivia	presencial	Psicologo (A)	Psicologo/a
+título, escritura	CL	universidad-austral-de-chile	Odontología	Sede Valdivia	presencial	Cirujano (A) Dentista	Cirujano/a Dentista
+título, escritura	CL	universidad-austral-de-chile	Ingeniería Civil Electrónica	Sede Valdivia	presencial	Ingeniero (A) Civil Electrónico (A)	Ingeniero/a Civil Electrónico/a
+título, escritura	CL	universidad-austral-de-chile	Pedagogía en Educación Física Deportes y Recreación	Sede Valdivia	presencial	Profesor (A) de Educación Física, Deporte y Recreación	Profesor/a de Educación Física, Deporte y Recreación
+título, escritura	CL	universidad-austral-de-chile	Kinesiología	Sede Valdivia	presencial	Kinesiologo (A)	Kinesiologo/a
+título, escritura	CL	universidad-austral-de-chile	Pedagogía en Historia y Ciencias Sociales	Sede Valdivia	presencial	Profesor (A) de Historia y Ciencias Sociales	Profesor/a de Historia y Ciencias Sociales
+título, escritura	CL	universidad-austral-de-chile	Ingeniería Civil Mecánica	Sede Valdivia	presencial	Ingeniero (A) Civil Mecánico (A)	Ingeniero/a Civil Mecánico/a
+título, escritura	CL	universidad-austral-de-chile	Administración de Empresas de Turismo	Sede Valdivia	presencial	Administrador (A) de Empresas de Turismo	Administrador/a de Empresas de Turismo
+título, escritura	CL	universidad-austral-de-chile	Enfermería	Sede Puerto Montt	presencial	Enfermero(A)	Enfermero/a
+título, escritura	CL	universidad-austral-de-chile	Enfermería	Sede Valdivia	presencial	Enfermero(A)	Enfermero/a
+título, escritura	CL	universidad-austral-de-chile	Ingeniería Civil en Informática	Sede Valdivia	presencial	Ingeniero(A) Civil en Informática	Ingeniero/a Civil en Informática
+título, escritura	CL	universidad-austral-de-chile	Ingeniería Civil en Obras Civiles	Sede Valdivia	presencial	Ingeniero(A) Civil en Obras Civiles	Ingeniero/a Civil en Obras Civiles
+título, escritura	CL	universidad-austral-de-chile	Ingeniería Comercial	Sede Puerto Montt	presencial	Ingeniero(A) Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-austral-de-chile	Ingeniería Comercial	Sede Valdivia	presencial	Ingeniero(A) Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-austral-de-chile	Agronomía	Sede Valdivia	presencial	Ingeniero(A) Agronomo(A)	Ingeniero/a Agronomo/a
+título, escritura	CL	universidad-austral-de-chile	Ingeniería en Alimentos	Sede Valdivia	presencial	Ingeniero(A) en Alimentos	Ingeniero/a en Alimentos
+título, escritura	CL	universidad-austral-de-chile	Ingeniería en Construcción	Sede Valdivia	presencial	Ingeniero(A) Constructor(A)	Ingeniero/a Constructor/a
+título, escritura	CL	universidad-austral-de-chile	Geografía	Sede Valdivia	presencial	Geografo(A)	Geografo/a
+título, escritura	CL	universidad-austral-de-chile	Antropología	Sede Valdivia	presencial	Antropologo(A)	Antropologo/a
+título, escritura	CL	universidad-austral-de-chile	Ingeniería Naval	Sede Valdivia	presencial	Ingeniero(A) Naval	Ingeniero/a Naval
+título, escritura	CL	universidad-austral-de-chile	Programa de Formación de Profesores para la Educación Técnico Profesional	Sede Valdivia	presencial	Profesor(A) de Educación Técnico Profesional Mención	Profesor/a de Educación Técnico Profesional Mención
+título, escritura	CL	universidad-austral-de-chile	Geología	Sede Valdivia	presencial	Geologo(A)	Geologo/a
+título, escritura	CL	universidad-austral-de-chile	Ingeniería en Conservación de Recursos Naturales - Ingeniería Forestal	Sede Valdivia	presencial	Ingeniero(A) Forestal o Ingeniero(A) en Conservación de Recursos Naturales	Ingeniero/a Forestal o Ingeniero/a en Conservación de Recursos Naturales
+título, escritura	CL	universidad-austral-de-chile	Creación Audiovisual	Sede Valdivia	presencial	Realizador (A) Audiovisual	Realizador/a Audiovisual
+título, escritura	CL	universidad-austral-de-chile	Arquitectura	Sede Valdivia	presencial	Arquitecto(A)	Arquitecto/a
+título, escritura	CL	universidad-austral-de-chile	Diseño	Sede Valdivia	presencial	Diseñador (A)	Diseñador/a
+título, escritura	CL	universidad-austral-de-chile	Programa de Formación de Profesores para Enseñanza Media	Sede Valdivia	presencial	Profesor (A) de Biología y Ciencias Naturales y Profesor (A) de Artes Visuales	Profesor/a de Biología y Ciencias Naturales y Profesor/a de Artes Visuales
+título, escritura	CL	universidad-austral-de-chile	Biología	Sede Valdivia	presencial	Biologo(A)	Biologo/a
+título, escritura	CL	universidad-austral-de-chile	Química	Sede Valdivia	presencial	Químico(A)	Químico/a
+título, escritura	CL	universidad-austral-de-chile	Biología Marina	Sede Valdivia	presencial	Biologo(A) Marino(A)	Biologo/a Marino/a
+título, escritura	CL	universidad-austral-de-chile	Bioquímica	Sede Valdivia	presencial	Bioquimico(A)	Bioquimico/a
+título, escritura	CL	universidad-austral-de-chile	Medicina Veterinaria	Sede Valdivia	presencial	Médico Veterinario(A)	Médico Veterinario/a
+título, escritura	CL	universidad-austral-de-chile	Medicina	Sede Valdivia	presencial	Médico Cirujano(A)	Médico Cirujano/a
+título, escritura	CL	universidad-austral-de-chile	Obstetricia y Puericultura	Sede Valdivia	presencial	Matrón(A)	Matrón/a
+título, escritura	CL	universidad-austral-de-chile	Pedagogía en Educación Parvularia	Sede Puerto Montt	presencial	Profesor (A) de Educación Parvularia	Profesor/a de Educación Parvularia
+título, escritura	CL	universidad-austral-de-chile	Pedagogía en Educación Parvularia	Sede Valdivia	presencial	Profesor (A) de Educación Parvularia	Profesor/a de Educación Parvularia
+título, escritura	CL	universidad-austral-de-chile	Tecnología Médica	Sede Puerto Montt	presencial	Tecnólogo(A) Médico(A) con Mención En: Oftalmología y Optometría u Otorrinolaringologia	Tecnólogo/a Médico/a con Mención En: Oftalmología y Optometría u Otorrinolaringologia
+título, escritura	CL	universidad-austral-de-chile	Ingeniería Civil Industrial	Sede Puerto Montt	presencial	Ingeniero(A) Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-austral-de-chile	Fonoaudiología	Sede Puerto Montt	presencial	Fonoaudiologo(A)	Fonoaudiologo/a
+título, escritura	CL	universidad-austral-de-chile	Psicología	Sede Puerto Montt	presencial	Psicologo(A)	Psicologo/a
+título, escritura	CL	universidad-austral-de-chile	Pedagogía en Matemáticas	Sede Puerto Montt	presencial	Profesor(A) de Matemáticas	Profesor/a de Matemáticas
+título, escritura	CL	universidad-austral-de-chile	Ingeniería en Información y Control de Gestión	Sede Puerto Montt	presencial	Ingeniero(A) en Información y Control de Gestión	Ingeniero/a en Información y Control de Gestión
+título, escritura	CL	universidad-austral-de-chile	Pedagogía en Educación Básica con Menciones	Sede Puerto Montt	presencial	Profesor(A) de Educación Básica Mención Lenguaje y Comunicación e Inglés o Profesor(A) de Educación Básica Mención en Matemáticas y Ciencias Naturales	Profesor/a de Educación Básica Mención Lenguaje y Comunicación e Inglés o Profesor/a de Educación Básica Mención en Matemáticas y Ciencias Naturales
+título, escritura	CL	universidad-austral-de-chile	Arqueología	Sede Puerto Montt	presencial	Arqueologo (A)	Arqueologo/a
+título, escritura	CL	universidad-austral-de-chile	Ingeniería Ambiental	Sede Puerto Montt	presencial	Ingeniero(A) Ambiental	Ingeniero/a Ambiental
+título, escritura	CL	universidad-austral-de-chile	Trabajo Social	Sede Puerto Montt	presencial	Trabajador (A) Social	Trabajador/a Social
+título, escritura	CL	universidad-austral-de-chile	Pedagogía en Educación Diferencial con Mención	Sede Puerto Montt	presencial	Profesor(A) de Educación Diferencial Mención Discapacidad Intelectual o Profesor(A) de Educación Diferencial Mención Audición y Lenguaje	Profesor/a de Educación Diferencial Mención Discapacidad Intelectual o Profesor/a de Educación Diferencial Mención Audición y Lenguaje
+título, escritura	CL	universidad-autonoma-de-chile	Administración Pública	Sede Talca	presencial	Administrador(A) Público(A)	Administrador/a Público/a
+título, escritura	CL	universidad-autonoma-de-chile	Administración Pública	Sede Temuco	presencial	Administrador(A) Público(A)	Administrador/a Público/a
+título, escritura	CL	universidad-autonoma-de-chile	Ingeniería en Administración	Sede Temuco	distancia	Ingeniero(A) en Administración	Ingeniero/a en Administración
+título, escritura	CL	universidad-autonoma-de-chile	Ingeniería en Administración	Sede Temuco	presencial	Ingeniero(A) en Administración	Ingeniero/a en Administración
+título, escritura	CL	universidad-autonoma-de-chile	Ingeniería en Informática	Sede Temuco	distancia	Ingeniero(A) Informático	Ingeniero/a Informático
+título, escritura	CL	universidad-autonoma-de-chile	Pedagogía en Educación Básica con Mención	Sede San Miguel	presencial	Profesor(A) de Educación Básica Mención en Educación Lenguaje y Comunicación o en Educación Matemática	Profesor/a de Educación Básica Mención en Educación Lenguaje y Comunicación o en Educación Matemática
+título, escritura	CL	universidad-autonoma-de-chile	Pedagogía en Educación Básica con Mención	Sede Talca	presencial	Profesor(A) de Educación Básica Mención en Educación Lenguaje y Comunicación o en Educación Matemática	Profesor/a de Educación Básica Mención en Educación Lenguaje y Comunicación o en Educación Matemática
+título, escritura	CL	universidad-autonoma-de-chile	Pedagogía en Educación Básica con Mención	Sede Temuco	presencial	Profesor(A) de Educación Básica Mención en Educación Lenguaje y Comunicación o en Educación Matemática	Profesor/a de Educación Básica Mención en Educación Lenguaje y Comunicación o en Educación Matemática
+título, escritura	CL	universidad-autonoma-de-chile	Pedagogía en Educación Física	Sede San Miguel	presencial	Profesor(A) de Educación Física	Profesor/a de Educación Física
+título, escritura	CL	universidad-autonoma-de-chile	Pedagogía en Educación Física	Sede Talca	presencial	Profesor(A) de Educación Física	Profesor/a de Educación Física
+título, escritura	CL	universidad-autonoma-de-chile	Pedagogía en Educación Física	Sede Temuco	presencial	Profesor(A) de Educación Física	Profesor/a de Educación Física
+título, escritura	CL	universidad-autonoma-de-chile	Pedagogía en Educación Diferencial con Mención	Sede Talca	presencial	Profesor(A) de Educación Diferencial con Mención en Accesibilidad al Aprendizaje y la Participacion	Profesor/a de Educación Diferencial con Mención en Accesibilidad al Aprendizaje y la Participacion
+título, escritura	CL	universidad-autonoma-de-chile	Pedagogía en Educación Diferencial con Mención	Sede Temuco	presencial	Profesor(A) de Educación Diferencial con Mención en Accesibilidad al Aprendizaje y la Participacion	Profesor/a de Educación Diferencial con Mención en Accesibilidad al Aprendizaje y la Participacion
+título, escritura	CL	universidad-autonoma-de-chile	Pedagogía en Inglés	Sede San Miguel	presencial	Profesor(A) de Inglés	Profesor/a de Inglés
+título, escritura	CL	universidad-autonoma-de-chile	Pedagogía en Inglés	Sede Talca	presencial	Profesor(A) de Inglés	Profesor/a de Inglés
+título, escritura	CL	universidad-autonoma-de-chile	Pedagogía en Inglés	Sede Temuco	presencial	Profesor(A) de Inglés	Profesor/a de Inglés
+título, escritura	CL	universidad-autonoma-de-chile	Derecho	Sede Providencia	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-autonoma-de-chile	Derecho	Sede San Miguel	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-autonoma-de-chile	Derecho	Sede Talca	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-autonoma-de-chile	Derecho	Sede Temuco	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-autonoma-de-chile	Ingeniería Industrial	Sede Temuco	distancia	Ingeniero(A) Industrial	Ingeniero/a Industrial
+título, escritura	CL	universidad-autonoma-de-chile	Ingeniería en Control de Gestión	Sede Temuco	distancia	Contador(A) Auditor(A) e Ingeniero(A) en Control de Gestión	Contador/a Auditor/a e Ingeniero/a en Control de Gestión
+título, escritura	CL	universidad-autonoma-de-chile	Psicopedagogía	Sede Temuco	presencial	Psicopedagogo(A)	Psicopedagogo/a
+título, escritura	CL	universidad-autonoma-de-chile	Trabajo Social	Sede Temuco	distancia	Trabajador(A) Social Mención en Gestión de Políticas Públicas	Trabajador/a Social Mención en Gestión de Políticas Públicas
+título, escritura	CL	universidad-autonoma-de-chile	Ciencias Políticas y Relaciones Internacionales	Sede Temuco	distancia	Cientista Político(A) y de Relaciones Internacionales	Cientista Político/a y de Relaciones Internacionales
+título, escritura	CL	universidad-autonoma-de-chile	Ingeniería en Data Science	Sede Temuco	distancia	Ingeniero(A) en Data Science	Ingeniero/a en Data Science
+título, escritura	CL	universidad-autonoma-de-chile	Pedagogía en Lengua Castellana y Comunicación	Sede Talca	presencial	Profesor(A) de Lengua Castellana y Comunicación	Profesor/a de Lengua Castellana y Comunicación
+título, escritura	CL	universidad-autonoma-de-chile	Pedagogía en Historia, Geografía y Ciencias Sociales	Sede Talca	presencial	Profesor(A) de Historia, Geografía y Ciencias Sociales	Profesor/a de Historia, Geografía y Ciencias Sociales
+título, escritura	CL	universidad-autonoma-de-chile	Ingeniería Civil Química	Sede Providencia	presencial	Ingeniero(A) Civil Químico(A)	Ingeniero/a Civil Químico/a
+título, escritura	CL	universidad-bernardo-o-higgins	Enfermería	Sede Santiago	presencial	Enfermero(A)	Enfermero/a
+título, escritura	CL	universidad-catolica-cardenal-raul-silva-henriquez	Ingeniería Comercial	Sede Santiago	presencial	Ingeniero(A) Comercial con Mención en Administración	Ingeniero/a Comercial con Mención en Administración
+título, escritura	CL	universidad-catolica-cardenal-raul-silva-henriquez	Trabajo Social	Sede Santiago	presencial	Trabajador(A) Social	Trabajador/a Social
+título, escritura	CL	universidad-catolica-cardenal-raul-silva-henriquez	Sociología	Sede Santiago	presencial	Sociologo(A)	Sociologo/a
+título, escritura	CL	universidad-catolica-cardenal-raul-silva-henriquez	Psicología	Sede Santiago	presencial	Psicologo(A)	Psicologo/a
+título, escritura	CL	universidad-catolica-cardenal-raul-silva-henriquez	Pedagogía en Educación Artística	Sede Santiago	presencial	Profesor(A) de Educación Artística en Enseñanza Básica y Media con Mención en Artes Visuales o Mención en Artes Musicales	Profesor/a de Educación Artística en Enseñanza Básica y Media con Mención en Artes Visuales o Mención en Artes Musicales
+título, escritura	CL	universidad-catolica-cardenal-raul-silva-henriquez	Kinesiología	Sede Santiago	presencial	Kinesiologo(A)	Kinesiologo/a
+título, escritura	CL	universidad-catolica-cardenal-raul-silva-henriquez	Fonoaudiología	Sede Santiago	presencial	Fonoaudiologo(A)	Fonoaudiologo/a
+título, escritura	CL	universidad-catolica-cardenal-raul-silva-henriquez	Enfermería	Sede Santiago	presencial	Enfermera(O)	Enfermera/o
+título, escritura	CL	universidad-catolica-cardenal-raul-silva-henriquez	Pedagogía Educación Básica	Sede Santiago	presencial	Profesor(A) de Educación Básica con Mención en Lenguaje y Comunicación o Educación Matemática o Ciencias Naturales o Ciencias Sociales	Profesor/a de Educación Básica con Mención en Lenguaje y Comunicación o Educación Matemática o Ciencias Naturales o Ciencias Sociales
+título, escritura	CL	universidad-catolica-cardenal-raul-silva-henriquez	Derecho	Sede Santiago	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-catolica-cardenal-raul-silva-henriquez	Pedagogía en Matemáticas	Sede Santiago	presencial	Profesor(A) de Educación Media en Matemáticas	Profesor/a de Educación Media en Matemáticas
+título, escritura	CL	universidad-catolica-cardenal-raul-silva-henriquez	Administración Pública	Sede Santiago	presencial	Administrador(A) Público(A)	Administrador/a Público/a
+título, escritura	CL	universidad-catolica-cardenal-raul-silva-henriquez	Entrenador Deportivo	Sede Santiago	presencial	Entrenador(A) Deportivo(A)	Entrenador/a Deportivo/a
+título, escritura	CL	universidad-catolica-cardenal-raul-silva-henriquez	Educación Parvularia	Sede Santiago	presencial	Educador(A) de Párvulos	Educador/a de Párvulos
+título, escritura	CL	universidad-catolica-cardenal-raul-silva-henriquez	Pedagogía en Educación Diferencial	Sede Santiago	presencial	Profesor(A) de Educación Diferencial con Mención en Discapacidad Intelectual o Dificultades de Aprendizaje	Profesor/a de Educación Diferencial con Mención en Discapacidad Intelectual o Dificultades de Aprendizaje
+título, escritura	CL	universidad-catolica-cardenal-raul-silva-henriquez	Pedagogía en Castellano	Sede Santiago	presencial	Profesor(A) de Castellano	Profesor/a de Castellano
+título, escritura	CL	universidad-catolica-cardenal-raul-silva-henriquez	Pedagogía en Historia y Geografía	Sede Santiago	presencial	Profesor(A) de Educación Media en Historia y Geografía	Profesor/a de Educación Media en Historia y Geografía
+título, escritura	CL	universidad-catolica-cardenal-raul-silva-henriquez	Pedagogía en Educación Física	Sede Santiago	presencial	Profesor(A) de Educación Media en Educación Física	Profesor/a de Educación Media en Educación Física
+título, escritura	CL	universidad-catolica-de-la-santisima-concepcion	Licenciatura en Derecho	Sede Concepción	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-catolica-de-temuco	Antropología	Sede Temuco	presencial	Antropologo/A	Antropologo/a
+título, escritura	CL	universidad-catolica-de-temuco	Contador Auditor	Sede Temuco	presencial	Contador/A Auditor/A	Contador/a Auditor/a
+título, escritura	CL	universidad-catolica-de-temuco	Medicina Veterinaria	Sede Temuco	presencial	Médico/A Veterinario/A	Médico/a Veterinario/a
+título, escritura	CL	universidad-catolica-de-temuco	Fonoaudiología	Sede Temuco	presencial	Fonoaudiologo/A	Fonoaudiologo/a
+título, escritura	CL	universidad-catolica-de-temuco	Kinesiología	Sede Temuco	presencial	Kinesiologo/A	Kinesiologo/a
+título, escritura	CL	universidad-catolica-de-temuco	Psicología	Sede Temuco	presencial	Psicologo/A	Psicologo/a
+título, escritura	CL	universidad-catolica-de-temuco	Tecnología Médica	Sede Temuco	presencial	Tecnólogo/A Médico/A con Mención en Laboratorio Clínico, Hematología y Banco de Sangre	Tecnólogo/a Médico/a con Mención en Laboratorio Clínico, Hematología y Banco de Sangre
+título, escritura	CL	universidad-catolica-de-temuco	Pedagogía en Educación Básica con Mención	Sede Temuco	presencial	Profesor/A de Educación Básica con Mención En: Lenguaje y Comunicación/Matemática/Ciencias Naturales/Historia, Geografía y Ciencias Sociales	Profesor/a de Educación Básica con Mención En: Lenguaje y Comunicación/Matemática/Ciencias Naturales/Historia, Geografía y Ciencias Sociales
+título, escritura	CL	universidad-catolica-de-temuco	Agronomía	Sede Temuco	presencial	Ingeniero/A Agronomo/A	Ingeniero/a Agronomo/a
+título, escritura	CL	universidad-catolica-de-temuco	Geología	Sede Temuco	presencial	Geologo/A	Geologo/a
+título, escritura	CL	universidad-catolica-de-temuco	Ingeniería Civil en Obras Civiles	Sede Temuco	presencial	Ingeniero/A Civil en Obras Civiles	Ingeniero/a Civil en Obras Civiles
+título, escritura	CL	universidad-catolica-de-temuco	Ingeniería Civil Geológica	Sede Temuco	presencial	Ingeniero/A Civil Geologo/A	Ingeniero/a Civil Geologo/a
+título, escritura	CL	universidad-catolica-de-temuco	Pedagogía en Inglés	Sede Temuco	presencial	Profesor/A de Inglés	Profesor/a de Inglés
+título, escritura	CL	universidad-catolica-de-temuco	Pedagogía Media en Matemática	Sede Temuco	presencial	Profesor/A de Educación Media en Matemática	Profesor/a de Educación Media en Matemática
+título, escritura	CL	universidad-catolica-de-temuco	Administración Pública	Sede Temuco	presencial	Administrador/A Público/A	Administrador/a Público/a
+título, escritura	CL	universidad-catolica-de-temuco	Arqueología	Sede Temuco	presencial	Arqueologo/A	Arqueologo/a
+título, escritura	CL	universidad-catolica-de-temuco	Arquitectura	Sede Temuco	presencial	Arquitecto/A	Arquitecto/a
+título, escritura	CL	universidad-catolica-de-temuco	Trabajo Social	Sede Temuco	presencial	Trabajador/A Social	Trabajador/a Social
+título, escritura	CL	universidad-catolica-de-temuco	Traducción Inglés-Español	Sede Temuco	presencial	Traductor/A Inglés-Español	Traductor/a Inglés-Español
+título, escritura	CL	universidad-catolica-de-temuco	Derecho	Sede Temuco	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-catolica-de-temuco	Ingeniería Civil en Informática	Sede Temuco	presencial	Ingeniero/A Civil en Informática	Ingeniero/a Civil en Informática
+título, escritura	CL	universidad-catolica-de-temuco	Ingeniería Civil Ambiental	Sede Temuco	presencial	Ingeniero/A Civil Ambiental	Ingeniero/a Civil Ambiental
+título, escritura	CL	universidad-catolica-de-temuco	Ingeniería en Construcción	Sede Temuco	presencial	Ingeniero/A Constructor/A	Ingeniero/a Constructor/a
+título, escritura	CL	universidad-catolica-de-temuco	Pedagogía en Educación Diferencial con Especialidad en N.E.E.T. y Discapacidad Intelectual	Sede Temuco	presencial	Profesor/A de Educación Diferencial con Especialidad en Necesidades Educativas Especiales Transitorias y Discapacidad Intelectual	Profesor/a de Educación Diferencial con Especialidad en Necesidades Educativas Especiales Transitorias y Discapacidad Intelectual
+título, escritura	CL	universidad-catolica-de-temuco	Diseño	Sede Temuco	presencial	Diseñador/A	Diseñador/a
+título, escritura	CL	universidad-catolica-de-temuco	Ingeniería Eléctrica	Sede Temuco	presencial	Ingeniero/A Eléctrico/A	Ingeniero/a Eléctrico/a
+título, escritura	CL	universidad-catolica-de-temuco	Química y Farmacia	Sede Temuco	presencial	Químico/A Farmacéutico/A	Químico/a Farmacéutico/a
+título, escritura	CL	universidad-catolica-de-temuco	Pedagogía en Lengua y Cultura Mapuche	Sede Temuco	presencial	Profesor/A de Lengua y Cultura Mapuche	Profesor/a de Lengua y Cultura Mapuche
+título, escritura	CL	universidad-catolica-de-temuco	Ingeniería Comercial	Sede Temuco	presencial	Ingeniero/A Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-catolica-de-temuco	Medicina	Sede Temuco	presencial	Médico/A Cirujano/A	Médico/a Cirujano/a
+título, escritura	CL	universidad-catolica-de-temuco	Técnico Universitario en Educación Parvularia y Nb1	Sede Temuco	presencial	Técnico/A Universitario/A en Educación Parvularia y Nivel Básico 1 (Nb1)	Técnico/a Universitario/a en Educación Parvularia y Nivel Básico 1 (Nb1)
+título, escritura	CL	universidad-catolica-de-temuco	Sociología	Sede Temuco	presencial	Sociologo/A	Sociologo/a
+título, escritura	CL	universidad-catolica-de-temuco	Técnico Universitario en Electricidad y Eficiencia Energetica	Sede Temuco	presencial	Técnico/A Universitario/A en Electricidad y Eficiencia Energetica	Técnico/a Universitario/a en Electricidad y Eficiencia Energética
+título, escritura	CL	universidad-catolica-de-temuco	Técnico Universitario en Gestión y Administración de Empresas	Sede Temuco	presencial	Técnico/A Universitario/A en Gestión y Administración de Empresas	Técnico/a Universitario/a en Gestión y Administración de Empresas
+título, escritura	CL	universidad-catolica-de-temuco	Técnico Universitario en Informática	Sede Temuco	presencial	Técnico/A Universitario/A en Informática	Técnico/a Universitario/a en Informática
+título, escritura	CL	universidad-catolica-de-temuco	Técnico Universitario en Producción Agropecuaria Sostenible	Sede Temuco	presencial	Técnico/A Universitario/A en Producción Agropecuaria Sostenible	Técnico/a Universitario/a en Producción Agropecuaria Sostenible
+título, escritura	CL	universidad-catolica-de-temuco	Ingeniería Civil Industrial	Sede Temuco	presencial	Ingeniero/A Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-catolica-de-temuco	Técnico Universitario en Educación Diferencial	Sede Temuco	presencial	Técnico/A Universitario/A en Educación Diferencial	Técnico/a Universitario/a en Educación Diferencial
+título, escritura	CL	universidad-catolica-de-temuco	Pedagogía en Lengua Castellana y Comunicación	Sede Temuco	presencial	Profesor/A de Lengua Castellana y Comunicación	Profesor/a de Lengua Castellana y Comunicación
+título, escritura	CL	universidad-catolica-de-temuco	Ciencia Política	Sede Temuco	presencial	Cientista Político/A	Cientista Político/a
+título, escritura	CL	universidad-catolica-de-temuco	Técnico Universitario en Construcción	Sede Temuco	presencial	Técnico/A Universitario/A en Construcción	Técnico/a Universitario/a en Construcción
+título, escritura	CL	universidad-catolica-de-temuco	Educación de Párvulos	Sede Temuco	presencial	Educador/A de Párvulos con Mención En: Interculturalidad y Vinculación Familiar Comunitaria	Educador/a de Párvulos con Mención En: Interculturalidad y Vinculación Familiar Comunitaria
+título, escritura	CL	universidad-catolica-de-temuco	Ingeniería en Recursos Naturales Renovables	Sede Temuco	presencial	Ingeniero/A en Recursos Naturales Renovables	Ingeniero/a en Recursos Naturales Renovables
+título, escritura	CL	universidad-catolica-de-temuco	Pedagogía en Educación Física	Sede Temuco	presencial	Profesor/A de Educación Física	Profesor/a de Educación Física
+título, escritura	CL	universidad-catolica-de-temuco	Pedagogía en Historia, Geografía y Ciencias Sociales	Sede Temuco	presencial	Profesor/A de Historia, Geografía y Ciencias Sociales	Profesor/a de Historia, Geografía y Ciencias Sociales
+título, escritura	CL	universidad-catolica-del-maule	Kinesiología	Sede Talca	presencial	Kinesiologo (A)	Kinesiologo/a
+título, escritura	CL	universidad-catolica-del-maule	Pedagogía en Educación Física	Sede Talca	presencial	Profesor (A) de Educación Física	Profesor/a de Educación Física
+título, escritura	CL	universidad-catolica-del-maule	Derecho	Sede Talca	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-catolica-del-maule	Pedagogía en Religión y Filosofía	Sede Talca	presencial	Profesor (A) de Religión y Filosofía	Profesor/a de Religión y Filosofía
+título, escritura	CL	universidad-catolica-del-maule	Trabajo Social	Sede Curicó	presencial	Trabajador (A) Social	Trabajador/a Social
+título, escritura	CL	universidad-catolica-del-maule	Trabajo Social	Sede Talca	presencial	Trabajador (A) Social	Trabajador/a Social
+título, escritura	CL	universidad-catolica-del-maule	Ingeniería en Estadística	Sede Talca	presencial	Ingeniero (A) en Estadística	Ingeniero/a en Estadística
+título, escritura	CL	universidad-catolica-del-maule	Tecnología Médica	Sede Talca	presencial	Tecnólogo (A) Médico Mención Oftalmología y Optometría o Imagenologia y Física	Tecnólogo/a Médico Mención Oftalmología y Optometría o Imagenologia y Física
+título, escritura	CL	universidad-catolica-del-maule	Geología	Sede Talca	presencial	Geologo (A)	Geologo/a
+título, escritura	CL	universidad-catolica-del-maule	Bioingeniería Médica	Sede Talca	presencial	Bioingeniero (A) Médico	Bioingeniero/a Médico
+título, escritura	CL	universidad-catolica-del-maule	Psicología	Sede Curicó	presencial	Psicologo (A)	Psicologo/a
+título, escritura	CL	universidad-catolica-del-maule	Psicología	Sede Talca	presencial	Psicologo (A)	Psicologo/a
+título, escritura	CL	universidad-catolica-del-maule	Ingeniería Ejecución en Geomensura	Sede Talca	presencial	Ingeniero (A) Ejecución en Geomensura	Ingeniero/a Ejecución en Geomensura
+título, escritura	CL	universidad-catolica-del-maule	Ingeniería Matemática	Sede Talca	presencial	Ingeniero (A) en Matemática	Ingeniero/a en Matemática
+título, escritura	CL	universidad-catolica-del-maule	Pedagogía en Ciencias Mención en Biología, Física, Química	Sede Talca	presencial	Profesor (A) de Ciencias con Mención en Biología o Física o Química	Profesor/a de Ciencias con Mención en Biología o Física o Química
+título, escritura	CL	universidad-catolica-del-maule	Pedagogía en Matemática y Computación	Sede Talca	presencial	Profesor (A) de Matemáticas y Computación	Profesor/a de Matemáticas y Computación
+título, escritura	CL	universidad-catolica-del-maule	Pedagogía en Historia, Geografía y Ciencias Sociales	Sede Talca	presencial	Profesor (A) de Historia, Geografía y Ciencias Sociales	Profesor/a de Historia, Geografía y Ciencias Sociales
+título, escritura	CL	universidad-catolica-del-maule	Ingeniería en Ejecución Industrial (Vespertina)	Sede Talca	presencial	Ingeniero (A) en Ejecución Industrial	Ingeniero/a en Ejecución Industrial
+título, escritura	CL	universidad-catolica-del-maule	Ingeniería de Ejecución en Administración de Empresas	Sede Talca	presencial	Ingeniero (A) de Ejecución en Administración de Empresas	Ingeniero/a de Ejecución en Administración de Empresas
+título, escritura	CL	universidad-catolica-del-maule	Pedagogía en Inglés	Sede Talca	presencial	Profesor (A) de Inglés	Profesor/a de Inglés
+título, escritura	CL	universidad-catolica-del-maule	Pedagogía en Educación Especial con Mención	Sede Curicó	presencial	Profesor (A) de Educación Especial con Mención en Trastornos de Lenguaje y Mención en Discapacidad Intelectual o en Dificultad de Aprendizaje	Profesor/a de Educación Especial con Mención en Trastornos de Lenguaje y Mención en Discapacidad Intelectual o en Dificultad de Aprendizaje
+título, escritura	CL	universidad-catolica-del-maule	Pedagogía en Educación Especial con Mención	Sede Talca	presencial	Profesor (A) de Educación Especial con Mención en Trastornos de Lenguaje y Mención en Discapacidad Intelectual o en Dificultad de Aprendizaje	Profesor/a de Educación Especial con Mención en Trastornos de Lenguaje y Mención en Discapacidad Intelectual o en Dificultad de Aprendizaje
+título, escritura	CL	universidad-catolica-del-maule	Enfermería	Sede Curicó	presencial	Enfermero (A)	Enfermero/a
+título, escritura	CL	universidad-catolica-del-maule	Enfermería	Sede Talca	presencial	Enfermero (A)	Enfermero/a
+título, escritura	CL	universidad-catolica-del-maule	Medicina Veterinaria	Sede Curicó	presencial	Médico Veterinario (A)	Médico Veterinario/a
+título, escritura	CL	universidad-catolica-del-norte	Pedagogía en Educación Diferencial con Mención en Desarrollo Emocional y Cognitivo	Sede Antofagasta	presencial	Profesor/A de Educación Diferencial con Mención en Desarrollo Emocional y Cognitivo	Profesor/a de Educación Diferencial con Mención en Desarrollo Emocional y Cognitivo
+título, escritura	CL	universidad-catolica-del-norte	Pedagogía en Educación Diferencial con Mención en Desarrollo Emocional y Cognitivo	Sede Coquimbo	presencial	Profesor/A de Educación Diferencial con Mención en Desarrollo Emocional y Cognitivo	Profesor/a de Educación Diferencial con Mención en Desarrollo Emocional y Cognitivo
+título, escritura	CL	universidad-catolica-del-norte	Pedagogía en Educación Parvularia con Mención en Desarrollo Emocional y Cognitivo	Sede Antofagasta	presencial	Profesor/A de Educación Parvularia con Mención en Desarrollo Emocional y Cognitivo	Profesor/a de Educación Parvularia con Mención en Desarrollo Emocional y Cognitivo
+título, escritura	CL	universidad-catolica-del-norte	Ingeniería Civil Electrónica	Sede Antofagasta	presencial	Ingeniera/O Civil Electrónico	Ingeniera/o Civil Electrónico
+título, escritura	CL	universidad-catolica-del-norte	Ingeniería Civil en Energía	Sede Antofagasta	presencial	Ingeniera/O Civil en Energía	Ingeniera/o Civil en Energía
+título, escritura	CL	universidad-catolica-del-norte	Ingeniería Civil en Construcción	Sede Antofagasta	presencial	Ingeniero/A Civil en Construcción	Ingeniero/a Civil en Construcción
+título, escritura	CL	universidad-catolica-del-norte	Programa de Pedagogía en Religión para Educación Media	Sede Antofagasta	presencial	Profesor/A de Religión para Educación Media	Profesor/a de Religión para Educación Media
+título, escritura	CL	universidad-catolica-del-norte	Derecho	Sede Antofagasta	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-catolica-del-norte	Derecho	Sede Coquimbo	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-central-de-chile	Medicina	Sede Santiago	presencial	Médica(O) Cirujana(O)	Médica/o Cirujana/o
+título, escritura	CL	universidad-central-de-chile	Ingeniería en Control de Gestión y Ciencia de Datos	Sede Santiago	distancia	Ingeniero(A) en Control de Gestión y Ciencia de Datos	Ingeniero/a en Control de Gestión y Ciencia de Datos
+título, escritura	CL	universidad-central-de-chile	Ingeniería en Informática y Sistemas Inteligentes	Sede Santiago	distancia	Ingeniero(A) en Informática y Sistemas Inteligentes	Ingeniero/a en Informática y Sistemas Inteligentes
+título, escritura	CL	universidad-central-de-chile	Ingeniería Civil en Gestión de Operaciones Mineras	Sede Santiago	distancia	Ingeniero(A) Civil en Gestión de Operaciones Mineras	Ingeniero/a Civil en Gestión de Operaciones Mineras
+título, escritura	CL	universidad-central-de-chile	Pedagogía en Educación General Básica	Sede Santiago	presencial	Profesor(A) de Educación General Básica, Mención Lenguaje y Comunicación y Matemática	Profesor/a de Educación General Básica, Mención Lenguaje y Comunicación y Matemática
+título, escritura	CL	universidad-central-de-chile	Ingeniería en Construcción	Sede Santiago	presencial	Ingeniero(A) en Construcción	Ingeniero/a en Construcción
+título, escritura	CL	universidad-central-de-chile	Arquitectura	Sede La Serena	presencial	Arquitecto(A)	Arquitecto/a
+título, escritura	CL	universidad-central-de-chile	Arquitectura	Sede Santiago	presencial	Arquitecto(A)	Arquitecto/a
+título, escritura	CL	universidad-central-de-chile	Pedagogía en Educación Diferencial	Sede La Serena	presencial	Profesor(A) de Educación Diferencial con Mención en Discapacidad Intelectual	Profesor/a de Educación Diferencial con Mención en Discapacidad Intelectual
+título, escritura	CL	universidad-central-de-chile	Pedagogía en Educación Diferencial	Sede Santiago	presencial	Profesor(A) de Educación Diferencial con Mención en Discapacidad Intelectual	Profesor/a de Educación Diferencial con Mención en Discapacidad Intelectual
+título, escritura	CL	universidad-central-de-chile	Ciencia Política	Sede Santiago	presencial	Cientista Político(A)	Cientista Político/a
+título, escritura	CL	universidad-central-de-chile	Contador Auditor	Sede Santiago	presencial	Contador(A) Auditor, Mención Tributaria o Informática	Contador/a Auditor, Mención Tributaria o Informática
+título, escritura	CL	universidad-central-de-chile	Pedagogía en Educación Física	Sede La Serena	presencial	Profesor(A) en Educación Física	Profesor/a en Educación Física
+título, escritura	CL	universidad-central-de-chile	Pedagogía en Educación Física	Sede Santiago	presencial	Profesor(A) en Educación Física	Profesor/a en Educación Física
+título, escritura	CL	universidad-central-de-chile	Pedagogía en Matemática y Estadística	Sede Santiago	presencial	Profesor(A) en Matemática y Estadística	Profesor/a en Matemática y Estadística
+título, escritura	CL	universidad-central-de-chile	Psicología	Sede La Serena	presencial	Psicologo(A)	Psicologo/a
+título, escritura	CL	universidad-central-de-chile	Psicología	Sede Santiago	presencial	Psicologo(A)	Psicologo/a
+título, escritura	CL	universidad-central-de-chile	Educación Parvularia	Sede Santiago	presencial	Educador(A) de Párvulos	Educador/a de Párvulos
+título, escritura	CL	universidad-central-de-chile	Kinesiología	Sede La Serena	presencial	Kinesiologo (A)	Kinesiologo/a
+título, escritura	CL	universidad-central-de-chile	Kinesiología	Sede Santiago	presencial	Kinesiologo (A)	Kinesiologo/a
+título, escritura	CL	universidad-central-de-chile	Ingeniería en Información y Control de Gestión	Sede Santiago	presencial	Ingeniero(A) en Información y Control de Gestión	Ingeniero/a en Información y Control de Gestión
+título, escritura	CL	universidad-central-de-chile	Trabajo Social	Sede La Serena	presencial	Trabajador(A) Social	Trabajador/a Social
+título, escritura	CL	universidad-central-de-chile	Trabajo Social	Sede Santiago	presencial	Trabajador(A) Social	Trabajador/a Social
+título, escritura	CL	universidad-central-de-chile	Derecho	Sede La Serena	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-central-de-chile	Derecho	Sede Santiago	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-central-de-chile	Enfermería	Sede La Serena	presencial	Enfermero(A)	Enfermero/a
+título, escritura	CL	universidad-central-de-chile	Enfermería	Sede Santiago	presencial	Enfermero(A)	Enfermero/a
+título, escritura	CL	universidad-central-de-chile	Geología	Sede La Serena	presencial	Geologo(A)	Geologo/a
+título, escritura	CL	universidad-central-de-chile	Obstetricia y Puericultura	Sede La Serena	presencial	Matrón (A)	Matrón/a
+título, escritura	CL	universidad-de-aconcagua	Kinesiología	Sede Calama	presencial	Kinesiologo(A)	Kinesiologo/a
+título, escritura	CL	universidad-de-aconcagua	Kinesiología	Sede Machali	presencial	Kinesiologo(A)	Kinesiologo/a
+título, escritura	CL	universidad-de-aconcagua	Kinesiología	Sede San Felipe	presencial	Kinesiologo(A)	Kinesiologo/a
+título, escritura	CL	universidad-de-aconcagua	Psicología	Sede Calama	presencial	Psicologo(A)	Psicologo/a
+título, escritura	CL	universidad-de-aconcagua	Psicología	Sede Machali	presencial	Psicologo(A)	Psicologo/a
+título, escritura	CL	universidad-de-aconcagua	Psicología	Sede San Felipe	presencial	Psicologo(A)	Psicologo/a
+título, escritura	CL	universidad-de-aconcagua	Enfermería	Sede Ancud	presencial	Enfermero(A)	Enfermero/a
+título, escritura	CL	universidad-de-aconcagua	Enfermería	Sede Calama	presencial	Enfermero(A)	Enfermero/a
+título, escritura	CL	universidad-de-aconcagua	Enfermería	Sede Machali	presencial	Enfermero(A)	Enfermero/a
+título, escritura	CL	universidad-de-aconcagua	Enfermería	Sede San Felipe	presencial	Enfermero(A)	Enfermero/a
+título, escritura	CL	universidad-de-antofagasta	Trabajo Social	Sede Antofagasta	presencial	Trabajador(A) Social	Trabajador/a Social
+título, escritura	CL	universidad-de-antofagasta	Pedagogía en Educación Parvularia Mención Necesidades Educativas Especiales	Sede Antofagasta	presencial	Educador(A) de Párvulos Mención Necesidades Educativas Especiales	Educador/a de Párvulos Mención Necesidades Educativas Especiales
+título, escritura	CL	universidad-de-antofagasta	Kinesiología	Sede Antofagasta	presencial	Kinesiologo (A)	Kinesiologo/a
+título, escritura	CL	universidad-de-antofagasta	Obstetricia y Puericultura	Sede Antofagasta	presencial	Matrón (A)	Matrón/a
+título, escritura	CL	universidad-de-antofagasta	Pedagogía en Educación Física	Sede Antofagasta	presencial	Profesor(A) en Educación Física	Profesor/a en Educación Física
+título, escritura	CL	universidad-de-antofagasta	Pedagogía en Inglés para Educación Básica y Media	Sede Antofagasta	presencial	Profesor/A de Inglés para Educación Básica y Media	Profesor/a de Inglés para Educación Básica y Media
+título, escritura	CL	universidad-de-antofagasta	Química y Farmacia	Sede Antofagasta	presencial	Químico(A) Farmacéutico(A)	Químico/a Farmacéutico/a
+título, escritura	CL	universidad-de-antofagasta	Pedagogía en Lenguaje y Comunicación	Sede Antofagasta	presencial	Profesor (A) de Lenguaje y Comunicación	Profesor/a de Lenguaje y Comunicación
+título, escritura	CL	universidad-de-antofagasta	Derecho	Sede Antofagasta	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-de-antofagasta	Enfermería	Sede Antofagasta	presencial	Enfermero(A)	Enfermero/a
+título, escritura	CL	universidad-de-atacama	Técnico Universitario Auditor Contable y Tributario	Sede Copiapó	presencial	Técnico/A Universitario/A Auditor/A Contable y Tributario	Técnico/a Universitario/a Auditor/a Contable y Tributario
+título, escritura	CL	universidad-de-atacama	Técnico en Enfermería de Nivel Superior	Sede Copiapó	presencial	Técnico/A en Enfermería de Nivel Superior	Técnico/a en Enfermería de Nivel Superior
+título, escritura	CL	universidad-de-atacama	Técnico en Enfermería de Nivel Superior	Sede Vallenar	presencial	Técnico/A en Enfermería de Nivel Superior	Técnico/a en Enfermería de Nivel Superior
+título, escritura	CL	universidad-de-atacama	Técnico Universitario en Gestión de Personas	Sede Copiapó	presencial	Técnico/A Universitario/A en Gestión de Personas	Técnico/a Universitario/a en Gestión de Personas
+título, escritura	CL	universidad-de-atacama	Pedagogía en Educación Diferencial	Sede Copiapó	presencial	Profesor/A de Eduacion Diferencial	Profesor/a de Eduacion Diferencial
+título, escritura	CL	universidad-de-atacama	Pedagogía en Historia, Geografía y Ciencias Sociales	Sede Copiapó	presencial	Profesor/A de Historia Geografía y Ciencias Sociales	Profesor/a de Historia Geografía y Ciencias Sociales
+título, escritura	CL	universidad-de-atacama	Pedagogía en Matemáticas	Sede Copiapó	presencial	Profesor/A de Matemática	Profesor/a de Matemática
+título, escritura	CL	universidad-de-atacama	Ingeniería Civil en Computación e Informática	Sede Copiapó	presencial	Ingeniero/A Civil en Computación e Informática	Ingeniero/a Civil en Computación e Informática
+título, escritura	CL	universidad-de-atacama	Enfermería y Licenciatura en Enfermería	Sede Copiapó	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-de-atacama	Ingeniería Civil de Minas	Sede Copiapó	presencial	Ingeniero/A Civil en Minas	Ingeniero/a Civil en Minas
+título, escritura	CL	universidad-de-atacama	Ingeniería Civil Industrial	Sede Copiapó	presencial	Ingeniero/A Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-de-atacama	Ingeniería Civil en Metalurgia	Sede Copiapó	presencial	Ingeniero/A Civil en Metalurgia	Ingeniero/a Civil en Metalurgia
+título, escritura	CL	universidad-de-atacama	Técnico Universitario en Automatización Industrial	Sede Vallenar	presencial	Técnico/A Universitario/A en Automatización Industrial	Técnico/a Universitario/a en Automatización Industrial
+título, escritura	CL	universidad-de-atacama	Técnico Universitario en Asistente de Geología	Sede Vallenar	presencial	Técnico/A Universitario/A en Asistente de Geología	Técnico/a Universitario/a en Asistente de Geología
+título, escritura	CL	universidad-de-aysen	Ingeniería Civil en Informática	Sede Coyhaique	presencial	Ingeniero(A) Civil Informático(A)	Ingeniero/a Civil Informático/a
+título, escritura	CL	universidad-de-aysen	Ingeniería Civil Industrial	Sede Coyhaique	presencial	Ingeniero/A Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-de-aysen	Ingeniería Comercial	Sede Coyhaique	presencial	Ingeniero(A) Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-de-aysen	Ingeniería Forestal	Sede Coyhaique	presencial	Ingeniero/A Forestal	Ingeniero/a Forestal
+título, escritura	CL	universidad-de-aysen	Administración Pública	Sede Coyhaique	presencial	Administrador/A Público/A	Administrador/a Público/a
+título, escritura	CL	universidad-de-aysen	Derecho	Sede Coyhaique	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-de-aysen	Ingeniería Civil en Energías Renovables	Sede Coyhaique	presencial	Ingeniero/A Civil en Energías Renovables	Ingeniero/a Civil en Energías Renovables
+título, escritura	CL	universidad-de-aysen	Agronomía	Sede Coyhaique	presencial	Ingeniero/A Agronomo	Ingeniero/a Agronomo
+título, escritura	CL	universidad-de-aysen	Enfermería	Sede Coyhaique	presencial	Enfermero/A	Enfermero/a
+título, escritura	CL	universidad-de-aysen	Trabajo Social	Sede Coyhaique	presencial	Trabajador/A Social	Trabajador/a Social
+título, escritura	CL	universidad-de-chile	Pedagogía en Educación Física	Sede Santiago	presencial	Profesor/A en Educación Física	Profesor/a en Educación Física
+título, escritura	CL	universidad-de-chile	Pedagogía en Educación Especial	Sede Santiago	presencial	Profesor/A en Educación Especial	Profesor/a en Educación Especial
+título, escritura	CL	universidad-de-chile	Medicina Veterinaria	Sede Santiago	presencial	Médico/A Veterinario/A	Médico/a Veterinario/a
+título, escritura	CL	universidad-de-chile	Medicina	Sede Santiago	presencial	Médico/A Cirujano/A	Médico/a Cirujano/a
+título, escritura	CL	universidad-de-chile	Odontología	Sede Santiago	presencial	Cirujano/A Dentista	Cirujano/a Dentista
+título, escritura	CL	universidad-de-chile	Psicología	Sede Santiago	presencial	Psicologo/A	Psicologo/a
+título, escritura	CL	universidad-de-chile	Química	Sede Santiago	presencial	Químico/A	Químico/a
+título, escritura	CL	universidad-de-chile	Química Ambiental	Sede Santiago	presencial	Químico/A Ambiental	Químico/a Ambiental
+título, escritura	CL	universidad-de-chile	Química y Farmacia	Sede Santiago	presencial	Químico/A Farmacéutico/A	Químico/a Farmacéutico/a
+título, escritura	CL	universidad-de-chile	Sociología	Sede Santiago	presencial	Sociologo/A	Sociologo/a
+título, escritura	CL	universidad-de-chile	Tecnología Médica	Sede Santiago	presencial	Tecnólogo/A Médico/A con Mención En: Bioanalisis Clínico Hematología y Med. Transf. Imagenologia Radioterapia y Física Med. Morfofisiopatologia y Citodiagnos. Otorrinolaringologia Oftalmo. y Optom.	Tecnólogo/a Médico/a con Mención En: Bioanalisis Clínico Hematología y Med. Transf. Imagenologia Radioterapia y Física Med. Morfofisiopatologia y Citodiagnos. Otorrinolaringologia Oftalmo. y Optom.
+título, escritura	CL	universidad-de-chile	Administración Pública	Sede Santiago	presencial	Administrador/A Público/A	Administrador/a Público/a
+título, escritura	CL	universidad-de-chile	Derecho	Sede Santiago	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-de-chile	Diseño	Sede Santiago	presencial	Diseñador/A, Diseñador/A con Mención en Visualidad y Medios, Diseñador/A con Mención Industrial y Servicios	Diseñador/a, Diseñador/a con Mención en Visualidad y Medios, Diseñador/a con Mención Industrial y Servicios
+título, escritura	CL	universidad-de-chile	Antropología-Arqueología	Sede Santiago	presencial	Antropologo/A Social, Antropologo/A Físico/A, Arqueologo/A	Antropologo/a Social, Antropologo/a Físico/a, Arqueologo/a
+título, escritura	CL	universidad-de-chile	Arquitectura	Sede Santiago	presencial	Arquitecto/A	Arquitecto/a
+título, escritura	CL	universidad-de-chile	Enfermería	Sede Santiago	presencial	Enfermero/A	Enfermero/a
+título, escritura	CL	universidad-de-chile	Fonoaudiología	Sede Santiago	presencial	Fonoaudiologo/A	Fonoaudiologo/a
+título, escritura	CL	universidad-de-chile	Geografía	Sede Santiago	presencial	Geografo/A	Geografo/a
+título, escritura	CL	universidad-de-chile	Pedagogía en Educación Media en Matemáticas y Física	Sede Santiago	presencial	Profesor/A de Educación Media en Matemáticas y Física	Profesor/a de Educación Media en Matemáticas y Física
+título, escritura	CL	universidad-de-chile	Geología	Sede Santiago	presencial	Geologo/A	Geologo/a
+título, escritura	CL	universidad-de-chile	Cine y Televisión	Sede Santiago	presencial	Realizador/A en Cine y Televisión	Realizador/a en Cine y Televisión
+título, escritura	CL	universidad-de-chile	Ingeniería Forestal	Sede Santiago	presencial	Ingeniero/A Forestal	Ingeniero/a Forestal
+título, escritura	CL	universidad-de-chile	Ingeniería Agronómica	Sede Santiago	presencial	Ingeniero/A Agronomo/A	Ingeniero/a Agronomo/a
+título, escritura	CL	universidad-de-chile	Ingeniería Civil	Sede Santiago	presencial	Ingeniero/A Civil	Ingeniero/a Civil
+título, escritura	CL	universidad-de-chile	Ingeniería Civil Eléctrica	Sede Santiago	presencial	Ingeniero/A Civil Eléctrico/A	Ingeniero/a Civil Eléctrico/a
+título, escritura	CL	universidad-de-chile	Ingeniería Civil en Biotecnología	Sede Santiago	presencial	Ingeniero/A Civil en Biotecnología	Ingeniero/a Civil en Biotecnología
+título, escritura	CL	universidad-de-chile	Ingeniería Civil en Computación	Sede Santiago	presencial	Ingeniero/A Civil en Computación	Ingeniero/a Civil en Computación
+título, escritura	CL	universidad-de-chile	Ingeniería Civil de Minas	Sede Santiago	presencial	Ingeniero/A Civil de Minas	Ingeniero/a Civil de Minas
+título, escritura	CL	universidad-de-chile	Ingeniería Civil Industrial	Sede Santiago	presencial	Ingeniero/A Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-de-chile	Ingeniería Civil Matemática	Sede Santiago	presencial	Ingeniero/A Civil Matemático/A	Ingeniero/a Civil Matemático/a
+título, escritura	CL	universidad-de-chile	Ingeniería Civil Mecánica	Sede Santiago	presencial	Ingeniero/A Civil Mecánico/A	Ingeniero/a Civil Mecánico/a
+título, escritura	CL	universidad-de-chile	Ingeniería Civil Química	Sede Santiago	presencial	Ingeniero/A Civil Químico/A	Ingeniero/a Civil Químico/a
+título, escritura	CL	universidad-de-chile	Ingeniería Comercial	Sede Santiago	presencial	Ingeniero/A Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-de-chile	Biología con Mención en Medio Ambiente	Sede Santiago	presencial	Biologo/A con Mención en Medio Ambiente	Biologo/a con Mención en Medio Ambiente
+título, escritura	CL	universidad-de-chile	Ingeniería en Alimentos	Sede Santiago	presencial	Ingeniero/A en Alimentos	Ingeniero/a en Alimentos
+título, escritura	CL	universidad-de-chile	Ingeniería en Biotecnología Molecular	Sede Santiago	presencial	Ingeniero/A en Biotecnología Molecular	Ingeniero/a en Biotecnología Molecular
+título, escritura	CL	universidad-de-chile	Ingeniería en Recursos Naturales Renovables	Sede Santiago	presencial	Ingeniero/A en Recursos Naturales Renovables	Ingeniero/a en Recursos Naturales Renovables
+título, escritura	CL	universidad-de-chile	Ingeniería y Ciencias - Plan Comun	Sede Santiago	presencial	Conducente a los Titulos De: Geologo/A, Ing. Civil, Ing. Civil en Biotecnología, Ing. Civil en Computación, Ing. Civil Eléctrico/A, Ing. Civil Industrial, Ing. Civil Mecánico/A, Ing. Civil de Minas, Ingeniero/A o Civil Químico/A	Conducente a los Titulos De: Geologo/a, Ing. Civil, Ing. Civil en Biotecnología, Ing. Civil en Computación, Ing. Civil Eléctrico/a, Ing. Civil Industrial, Ing. Civil Mecánico/a, Ing. Civil de Minas, Ingeniero/a o Civil Químico/a
+título, escritura	CL	universidad-de-chile	Kinesiología	Sede Santiago	presencial	Kinesiologo/A	Kinesiologo/a
+título, escritura	CL	universidad-de-chile	Danza	Sede Santiago	presencial	Intérprete con Mención en Danza Y/O Artista de la Danza Especializado/A en Procesos Formativos	Intérprete con Mención en Danza Y/O Artista de la Danza Especializado/a en Procesos Formativos
+título, escritura	CL	universidad-de-chile	Bioquímica	Sede Santiago	presencial	Bioquimico/A	Bioquimico/a
+título, escritura	CL	universidad-de-chile	Diseño Teatral	Sede Santiago	presencial	Diseñador/A Teatral	Diseñador/a Teatral
+título, escritura	CL	universidad-de-chile	Teoría de la Música	Sede Santiago	presencial	Musico/A Especialista en Teoría Musical o Director/A de Coros	Musico/a Especialista en Teoría Musical o Director/a de Coros
+título, escritura	CL	universidad-de-chile	Contador Auditor	Sede Santiago	presencial	Contador/A Auditor/A	Contador/a Auditor/a
+título, escritura	CL	universidad-de-chile	Ingeniería en Información y Control de Gestión	Sede Santiago	presencial	Ingeniero/A en Información y Control de Gestión	Ingeniero/a en Información y Control de Gestión
+título, escritura	CL	universidad-de-chile	Pedagogía Educación Básica	Sede Santiago	presencial	Profesor/A de Educación Básica con Menciones en Lenguaje y Comunicación, Matemática, Ciencias Naturales, Ciencias Sociales y Artes Integradas (El Estudiante Opta a Dos Menciones)	Profesor/a de Educación Básica con Menciones en Lenguaje y Comunicación, Matemática, Ciencias Naturales, Ciencias Sociales y Artes Integradas (El Estudiante Opta a Dos Menciones)
+título, escritura	CL	universidad-de-chile	Pedagogía en Educación Parvularia	Sede Santiago	presencial	Educador/A de Párvulos	Educador/a de Párvulos
+título, escritura	CL	universidad-de-chile	Pedagogía en Educación Media en Biología y Química	Sede Santiago	presencial	Profesor/A de Educación Media en Biología y Química	Profesor/a de Educación Media en Biología y Química
+título, escritura	CL	universidad-de-chile	Trabajo Social	Sede Santiago	presencial	Trabajador/A Social	Trabajador/a Social
+título, escritura	CL	universidad-de-chile	Ingeniería de Sonido	Sede Santiago	presencial	Ingeniero/A en Sonido, Ingeniero/A en Sonido con Mención en Señales y Sistemas Sonoros, o con Mención en Diseño y Producción Sonora	Ingeniero/a en Sonido, Ingeniero/a en Sonido con Mención en Señales y Sistemas Sonoros, o con Mención en Diseño y Producción Sonora
+título, escritura	CL	universidad-de-chile	Ciencia Política	Sede Santiago	presencial	Cientista Político/A	Cientista Político/a
+título, escritura	CL	universidad-de-chile	Ingeniería en Recursos Hídricos	Sede Santiago	presencial	Ingeniero/A en Recursos Hídricos	Ingeniero/a en Recursos Hídricos
+título, escritura	CL	universidad-de-chile	Geofísica	Sede Santiago	presencial	Geofisico/A con Mención en Tierra Solida o Atmósfera	Geofisico/a con Mención en Tierra Solida o Atmósfera
+título, escritura	CL	universidad-de-concepcion	Derecho	Sede Chillán	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-de-concepcion	Derecho	Sede Concepción	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-de-concepcion	Enfermería	Sede Chillán	presencial	Enfermera/O	Enfermera/o
+título, escritura	CL	universidad-de-concepcion	Enfermería	Sede Concepción	presencial	Enfermera/O	Enfermera/o
+título, escritura	CL	universidad-de-concepcion	Enfermería	Sede Los Ángeles	presencial	Enfermera/O	Enfermera/o
+título, escritura	CL	universidad-de-la-frontera	Kinesiología	Sede Temuco	presencial	Kinesiologo (A)	Kinesiologo/a
+título, escritura	CL	universidad-de-la-frontera	Obstetricia y Puericultura	Sede Temuco	presencial	Matrón(A)	Matrón/a
+título, escritura	CL	universidad-de-la-frontera	Bioquímica	Sede Temuco	presencial	Bioquimico (A)	Bioquimico/a
+título, escritura	CL	universidad-de-la-frontera	Derecho	Sede Temuco	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-de-la-frontera	Enfermería	Sede Temuco	presencial	Enfermera(O)	Enfermera/o
+título, escritura	CL	universidad-de-la-serena	Pedagogía en Educación Diferencial	Sede La Serena	presencial	Profesor/A de Estado en Educación Diferencial, Especialista en Aprendizaje y Desarrollo	Profesor/a de Estado en Educación Diferencial, Especialista en Aprendizaje y Desarrollo
+título, escritura	CL	universidad-de-la-serena	Pedagogía en Educación Parvularia	Sede La Serena	presencial	Educador(A) de Párvulos	Educador/a de Párvulos
+título, escritura	CL	universidad-de-la-serena	Enfermería	Sede La Serena	presencial	Enfermero(A)	Enfermero/a
+título, escritura	CL	universidad-de-la-serena	Derecho	Sede La Serena	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-de-la-serena	Odontología	Sede La Serena	presencial	Cirujano(A) Dentista	Cirujano/a Dentista
+título, escritura	CL	universidad-de-la-serena	Ingeniería Civil	Sede La Serena	presencial	Ingeniero(A) Civil	Ingeniero/a Civil
+título, escritura	CL	universidad-de-la-serena	Ingeniería Civil Ambiental	Sede La Serena	presencial	Ingeniero(A) Civil Ambiental	Ingeniero/a Civil Ambiental
+título, escritura	CL	universidad-de-la-serena	Ingeniería Civil de Minas	Sede La Serena	presencial	Ingeniero(A) Civil de Minas	Ingeniero/a Civil de Minas
+título, escritura	CL	universidad-de-la-serena	Ingeniería Civil Industrial	Sede La Serena	presencial	Ingeniero(A) Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-de-la-serena	Ingeniería Civil Mecánica	Sede La Serena	presencial	Ingeniero(A) Civil Mecánico(A)	Ingeniero/a Civil Mecánico/a
+título, escritura	CL	universidad-de-la-serena	Ingeniería Civil en Computación e Informática	Sede La Serena	presencial	Ingeniero(A) Civil en Computación e Informática	Ingeniero/a Civil en Computación e Informática
+título, escritura	CL	universidad-de-la-serena	Administración Pública	Sede La Serena	presencial	Administrador(A) Público(A)	Administrador/a Público/a
+título, escritura	CL	universidad-de-la-serena	Ingeniería en Biotecnología Mención en Alimentos o Procesos Sustentables	Sede La Serena	presencial	Ingeniero(A) en Biotecnología Mención en Alimentos o Procesos Sustentables	Ingeniero/a en Biotecnología Mención en Alimentos o Procesos Sustentables
+título, escritura	CL	universidad-de-la-serena	Medicina	Sede La Serena	presencial	Médico(A) Cirujano(A)	Médico/a Cirujano/a
+título, escritura	CL	universidad-de-la-serena	Química y Farmacia	Sede La Serena	presencial	Químico(A) Farmacéutico(A)	Químico/a Farmacéutico/a
+título, escritura	CL	universidad-de-la-serena	Pedagogía en Biología y Ciencias Naturales	Sede La Serena	presencial	Profesor(A) de Estado en Biología y Cs. Naturales	Profesor/a de Estado en Biología y Cs. Naturales
+título, escritura	CL	universidad-de-la-serena	Pedagogía en Educación General Básica	Sede La Serena	presencial	Profesor(A) de Estado en Educación General Básica	Profesor/a de Estado en Educación General Básica
+título, escritura	CL	universidad-de-la-serena	Pedagogía en Educación General Básica	Sede Ovalle	presencial	Profesor(A) de Estado en Educación General Básica	Profesor/a de Estado en Educación General Básica
+título, escritura	CL	universidad-de-la-serena	Pedagogía en Historia y Geografía	Sede La Serena	presencial	Profesor(A) de Estado en Historia y Geografía	Profesor/a de Estado en Historia y Geografía
+título, escritura	CL	universidad-de-la-serena	Auditoría	Sede La Serena	presencial	Contador(A) Público Auditor	Contador/a Público Auditor
+título, escritura	CL	universidad-de-la-serena	Pedagogía en Inglés	Sede La Serena	presencial	Profesor(A) de Estado en Inglés	Profesor/a de Estado en Inglés
+título, escritura	CL	universidad-de-la-serena	Pedagogía en Matemáticas y Física	Sede La Serena	presencial	Profesor(A) de Estado en Matemáticas y Física	Profesor/a de Estado en Matemáticas y Física
+título, escritura	CL	universidad-de-la-serena	Psicología	Sede La Serena	presencial	Psicologo(A)	Psicologo/a
+título, escritura	CL	universidad-de-los-andes	Obstetricia y Puericultura	Sede Las Condes	presencial	Matrón (A)	Matrón/a
+título, escritura	CL	universidad-de-los-andes	Derecho	Sede Las Condes	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-de-los-lagos	Educación Parvularia	Sede Osorno	presencial	Educador (A) de Párvulos	Educador/a de Párvulos
+título, escritura	CL	universidad-de-los-lagos	Ingeniería Comercial	Sede Osorno	presencial	Ingeniero (A) Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-de-los-lagos	Ingeniería en Alimentos	Sede Osorno	presencial	Ingeniero (A) en Alimentos	Ingeniero/a en Alimentos
+título, escritura	CL	universidad-de-los-lagos	Pedagogía en Educación Media Mención Educación Física	Sede Osorno	presencial	Profesor(A) en Educación Media con Mención en Educación Física	Profesor/a en Educación Media con Mención en Educación Física
+título, escritura	CL	universidad-de-los-lagos	Pedagogía en Educación Media Mención Educación Física	Sede Puerto Montt	presencial	Profesor(A) en Educación Media con Mención en Educación Física	Profesor/a en Educación Media con Mención en Educación Física
+título, escritura	CL	universidad-de-los-lagos	Enfermería	Sede Osorno	presencial	Enfermero (A)	Enfermero/a
+título, escritura	CL	universidad-de-los-lagos	Enfermería	Sede Puerto Montt	presencial	Enfermero (A)	Enfermero/a
+título, escritura	CL	universidad-de-los-lagos	Pedagogía en Educación Media en Historia y Geografía	Sede Osorno	presencial	Profesor(A) de Educación Media con Mención en Historia y Geografía	Profesor/a de Educación Media con Mención en Historia y Geografía
+título, escritura	CL	universidad-de-los-lagos	Kinesiología	Sede Osorno	presencial	Kinesiologo (A)	Kinesiologo/a
+título, escritura	CL	universidad-de-los-lagos	Kinesiología	Sede Puerto Montt	presencial	Kinesiologo (A)	Kinesiologo/a
+título, escritura	CL	universidad-de-los-lagos	Ingeniería Civil en Informática	Sede Castro	presencial	Ingeniero (A) Civil en Informática	Ingeniero/a Civil en Informática
+título, escritura	CL	universidad-de-los-lagos	Ingeniería Civil en Informática	Sede Osorno	presencial	Ingeniero (A) Civil en Informática	Ingeniero/a Civil en Informática
+título, escritura	CL	universidad-de-los-lagos	Ingeniería Civil en Informática	Sede Puerto Montt	presencial	Ingeniero (A) Civil en Informática	Ingeniero/a Civil en Informática
+título, escritura	CL	universidad-de-los-lagos	Pedagogía en Educación Media en Matemática y Computación	Sede Osorno	presencial	Profesor(A) de Educación Media con Mención en Matemática y Computación	Profesor/a de Educación Media con Mención en Matemática y Computación
+título, escritura	CL	universidad-de-los-lagos	Biología Marina	Sede Osorno	presencial	Biologo (A) Marino	Biologo/a Marino
+título, escritura	CL	universidad-de-los-lagos	Pedagogía en Educación Media en Inglés	Sede Osorno	presencial	Profesor(A) de Educación Media con Mención en Inglés	Profesor/a de Educación Media con Mención en Inglés
+título, escritura	CL	universidad-de-los-lagos	Antropología	Sede Osorno	presencial	Antropologo(A)	Antropologo/a
+título, escritura	CL	universidad-de-los-lagos	Derecho	Sede Osorno	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-de-los-lagos	Derecho	Sede Puerto Montt	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-de-los-lagos	Agronomía	Sede Osorno	presencial	Ingeniero(A) Agronomo(A)	Ingeniero/a Agronomo/a
+título, escritura	CL	universidad-de-los-lagos	Pedagogía en Educación Media Mención Lengua Castellana y Comunicaciones	Sede Osorno	presencial	Profesor(A) de Educación Media Mención Castellano y Comunicaciones	Profesor/a de Educación Media Mención Castellano y Comunicaciones
+título, escritura	CL	universidad-de-los-lagos	Trabajo Social	Sede Osorno	presencial	Trabajador (A) Social con Mención	Trabajador/a Social con Mención
+título, escritura	CL	universidad-de-los-lagos	Educación Diferencial con Especialidad en Problemas de Aprendizaje	Sede Osorno	presencial	Profesor(A) de Educación Diferencial Especialista en Problemas de Aprendizaje	Profesor/a de Educación Diferencial Especialista en Problemas de Aprendizaje
+título, escritura	CL	universidad-de-los-lagos	Ingeniería en Acuicultura Sostenible	Sede Osorno	presencial	Ingeniero (A) en Acuicultura Sostenible	Ingeniero/a en Acuicultura Sostenible
+título, escritura	CL	universidad-de-los-lagos	Química y Farmacia	Sede Osorno	presencial	Químico/A Farmacéutico/A	Químico/a Farmacéutico/a
+título, escritura	CL	universidad-de-los-lagos	Química y Farmacia	Sede Puerto Montt	presencial	Químico/A Farmacéutico/A	Químico/a Farmacéutico/a
+título, escritura	CL	universidad-de-los-lagos	Tecnología Médica	Sede Osorno	presencial	Tecnólogo/A Médico/A con Mención	Tecnólogo/a Médico/a con Mención
+título, escritura	CL	universidad-de-los-lagos	Ingeniería Civil en Obras Civiles	Sede Osorno	presencial	Ingeniero(A) Civil	Ingeniero/a Civil
+título, escritura	CL	universidad-de-los-lagos	Ingeniería Civil en Obras Civiles	Sede Puerto Montt	presencial	Ingeniero(A) Civil	Ingeniero/a Civil
+título, escritura	CL	universidad-de-los-lagos	Medicina	Sede Osorno	presencial	Médico(A) Cirujano(A)	Médico/a Cirujano/a
+título, escritura	CL	universidad-de-los-lagos	Medicina Veterinaria	Sede Osorno	presencial	Médico(A) Veterinario(A)	Médico/a Veterinario/a
+título, escritura	CL	universidad-de-los-lagos	Contador Público Auditor	Sede Osorno	presencial	Contador (A) Público y Auditor	Contador/a Público y Auditor
+título, escritura	CL	universidad-de-los-lagos	Ingeniería Civil Industrial	Sede Castro	presencial	Ingeniero (A) Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-de-los-lagos	Ingeniería Civil Industrial	Sede Puerto Montt	presencial	Ingeniero (A) Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-de-los-lagos	Arquitectura	Sede Puerto Montt	presencial	Arquitecto (A)	Arquitecto/a
+título, escritura	CL	universidad-de-los-lagos	Ingeniería Civil Eléctrica	Sede Puerto Montt	presencial	Ingeniero(A) Civil Electricista	Ingeniero/a Civil Electricista
+título, escritura	CL	universidad-de-los-lagos	Pedagogía en Artes Visuales	Sede Puerto Montt	presencial	Profesor (A) de Artes Visuales	Profesor/a de Artes Visuales
+título, escritura	CL	universidad-de-los-lagos	Pedagogía en Música	Sede Puerto Montt	presencial	Profesor (A) de Música	Profesor/a de Música
+título, escritura	CL	universidad-de-los-lagos	Administración Pública	Sede Puerto Montt	presencial	Administrador (A) Público	Administrador/a Público
+título, escritura	CL	universidad-de-los-lagos	Ingeniería Ambiental	Sede Puerto Montt	presencial	Ingeniero (A) Ambiental	Ingeniero/a Ambiental
+título, escritura	CL	universidad-de-magallanes	Fonoaudiología	Sede Punta Arenas	presencial	Fonoaudiologo (A)	Fonoaudiologo/a
+título, escritura	CL	universidad-de-magallanes	Pedagogía en Educación Diferencial	Sede Punta Arenas	presencial	Profesor (A) de Educación Diferencial	Profesor/a de Educación Diferencial
+título, escritura	CL	universidad-de-magallanes	Técnico de Nivel Superior en Eficiencia Energetica y Energías No Convencionales	Sede Punta Arenas	presencial	Técnico de Nivel Superior en Eficiencia Energetica y Energías No Convencionales	Técnico de Nivel Superior en Eficiencia Energética y Energías No Convencionales
+título, escritura	CL	universidad-de-magallanes	Pedagogía en Educación Básica Mención Lenguaje y Matemática	Sede Punta Arenas	presencial	Profesor (A) de Educación Básica con Mención en Lenguaje y Matemática	Profesor/a de Educación Básica con Mención en Lenguaje y Matemática
+título, escritura	CL	universidad-de-magallanes	Pedagogía en Educación Física para Enseñanza Básica y Media	Sede Punta Arenas	presencial	Profesor (A) de Educ. Física para Enseñ. Básica y Media M/ Act. Física y Salud o Act. Física en la Naturaleza y Tiempo Libre o Entren. Físico y Deport. o en Gestión y Org. de la Act. Física y Deport.	Profesor/a de Educ. Física para Enseñ. Básica y Media M/ Act. Física y Salud o Act. Física en la Naturaleza y Tiempo Libre o Entren. Físico y Deport. o en Gestión y Org. de la Act. Física y Deport.
+título, escritura	CL	universidad-de-magallanes	Pedagogía en Inglés para la Enseñanza Básica y Media	Sede Punta Arenas	presencial	Profesor (A) de Inglés para Enseñanza Básica y Media	Profesor/a de Inglés para Enseñanza Básica y Media
+título, escritura	CL	universidad-de-magallanes	Pedagogía en Música para Educación Inicial Básica y Media	Sede Punta Arenas	presencial	Profesor(A) de Música para Educación Inicial, Básica y Media	Profesor/a de Música para Educación Inicial, Básica y Media
+título, escritura	CL	universidad-de-magallanes	Trabajo Social	Sede Punta Arenas	presencial	Trabajador (A) Social	Trabajador/a Social
+título, escritura	CL	universidad-de-magallanes	Derecho	Sede Punta Arenas	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-de-magallanes	Kinesiología	Sede Punta Arenas	presencial	Kinesiologo (A)	Kinesiologo/a
+título, escritura	CL	universidad-de-magallanes	Pedagogía en Educación Parvularia	Sede Punta Arenas	presencial	Educador (A) de Párvulos	Educador/a de Párvulos
+título, escritura	CL	universidad-de-magallanes	Pedagogía en Historia y Ciencias Sociales para Enseñanza Media	Sede Punta Arenas	presencial	Profesor (A) de Historia y Ciencias Sociales para Enseñanza Media, Mención en Historia y Geografía Regional	Profesor/a de Historia y Ciencias Sociales para Enseñanza Media, Mención en Historia y Geografía Regional
+título, escritura	CL	universidad-de-magallanes	Pedagogía en Castellano y Comunicación para Enseñanza Media	Sede Punta Arenas	presencial	Profesor (A) de Castellano y Comunicación, para Enseñanza Media, Mención Literatura Regional o Ciencias del Lenguaje	Profesor/a de Castellano y Comunicación, para Enseñanza Media, Mención Literatura Regional o Ciencias del Lenguaje
+título, escritura	CL	universidad-de-magallanes	Enfermería	Sede Punta Arenas	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-de-magallanes	Pedagogía en Matemática para Enseñanza Media	Sede Punta Arenas	presencial	Profesor(A) de Matemática, para Enseñanza Media	Profesor/a de Matemática, para Enseñanza Media
+título, escritura	CL	universidad-de-o-higgins	Ingeniería Agronómica	Sede San Fernando	presencial	Ingeniero(A) Agronomo(A)	Ingeniero/a Agronomo/a
+título, escritura	CL	universidad-de-o-higgins	Pedagogía en Educación Especial con Menciones	Sede Rancagua	presencial	Profesor(A) de Educación Especial con Mención en Discapacidad Cognitiva o con Mención en Dificultades del Aprendizaje	Profesor/a de Educación Especial con Mención en Discapacidad Cognitiva o con Mención en Dificultades del Aprendizaje
+título, escritura	CL	universidad-de-o-higgins	Administración Pública	Sede Rancagua	presencial	Administrador(A) Público(A)	Administrador/a Público/a
+título, escritura	CL	universidad-de-o-higgins	Derecho	Sede Rancagua	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-de-o-higgins	Ingeniería Comercial	Sede Rancagua	presencial	Ingeniero(A) Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-de-o-higgins	Psicología	Sede Rancagua	presencial	Psicologo(A)	Psicologo/a
+título, escritura	CL	universidad-de-o-higgins	Ingeniería Civil con Especialidad	Sede Rancagua	presencial	Ingeniero(A) Civil Eléctrico(A) o en Computación o en Modelamiento Matemático de Datos o Geologico(A) o Industrial o Mecánico(A)	Ingeniero/a Civil Eléctrico/a o en Computación o en Modelamiento Matemático de Datos o Geologico/a o Industrial o Mecánico/a
+título, escritura	CL	universidad-de-o-higgins	Enfermería	Sede Rancagua	presencial	Enfermero(A)	Enfermero/a
+título, escritura	CL	universidad-de-o-higgins	Pedagogía en Ciencias Naturales con Menciones	Sede Rancagua	presencial	Profesor(A) de Ciencias Naturales con Mención en Biología y Física o con Mención en Biología y Química o con Mención en Física y Química	Profesor/a de Ciencias Naturales con Mención en Biología y Física o con Mención en Biología y Química o con Mención en Física y Química
+título, escritura	CL	universidad-de-o-higgins	Medicina	Sede Rancagua	presencial	Médico(A) Cirujano(A)	Médico/a Cirujano/a
+título, escritura	CL	universidad-de-o-higgins	Kinesiología	Sede Rancagua	presencial	Kinesiologo (A)	Kinesiologo/a
+título, escritura	CL	universidad-de-o-higgins	Tecnología Médica	Sede Rancagua	presencial	Tecnologa/O Médica/O con Mención en Bioanalisis Clínico, Hematología y Medicina Transfusional - Tecnologa/O Médica/O con Mención en Otorrinolaringologia - Tecnologa/O Médica/O con Mención en Oftalmología y Optometría	Tecnologa/o Médica/o con Mención en Bioanalisis Clínico, Hematología y Medicina Transfusional - Tecnologa/o Médica/o con Mención en Otorrinolaringologia - Tecnologa/o Médica/o con Mención en Oftalmología y Optometría
+título, escritura	CL	universidad-de-o-higgins	Contabilidad y Auditoría	Sede Rancagua	presencial	Contador (A) Auditor (A)	Contador/a Auditor/a
+título, escritura	CL	universidad-de-o-higgins	Pedagogía en Educación Parvularia	Sede Rancagua	presencial	Educador(A) de Párvulos	Educador/a de Párvulos
+título, escritura	CL	universidad-de-o-higgins	Pedagogía Educación Básica	Sede Rancagua	presencial	Profesor(A) de Educación Básica con Mención en Lenguaje y Comunicación y Matemática	Profesor/a de Educación Básica con Mención en Lenguaje y Comunicación y Matemática
+título, escritura	CL	universidad-de-o-higgins	Pedagogía en Inglés para la Enseñanza Básica y Media	Sede Rancagua	presencial	Profesor(A) de Inglés para Enseñanza Básica y Media	Profesor/a de Inglés para Enseñanza Básica y Media
+título, escritura	CL	universidad-de-o-higgins	Pedagogía en Lenguaje y Comunicación	Sede Rancagua	presencial	Profesor(A) de Lenguaje y Comunicación para Enseñanza Media	Profesor/a de Lenguaje y Comunicación para Enseñanza Media
+título, escritura	CL	universidad-de-o-higgins	Pedagogía en Matemática	Sede Rancagua	presencial	Profesor(A) de Matemática para Enseñanza Media	Profesor/a de Matemática para Enseñanza Media
+título, escritura	CL	universidad-de-o-higgins	Medicina Veterinaria	Sede San Fernando	presencial	Médico(A) Veterinario(A)	Médico/a Veterinario/a
+título, escritura	CL	universidad-de-o-higgins	Ingeniería Ambiental	Sede San Fernando	presencial	Ingeniero(A) Ambiental	Ingeniero/a Ambiental
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Educación Parvularia	Sede Valparaíso	presencial	Educador(A) de Párvulos	Educador/a de Párvulos
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Kinesiología	Sede Valparaíso	presencial	Kinesiologo/A	Kinesiologo/a
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Administración Turística Multilingüe	Sede Valparaíso	presencial	Administrador/A Turístico Multilingüe	Administrador/a Turístico Multilingüe
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Enfermería y Licenciatura en Enfermería	Sede Valparaíso	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Técnico en Administración de Recursos Humanos	Sede Valparaíso	presencial	Técnico(A) de Nivel Superior en Administración de Recursos Humanos	Técnico/a de Nivel Superior en Administración de Recursos Humanos
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Fonoaudiología	Sede Valparaíso	presencial	Fonoaudiologo/A	Fonoaudiologo/a
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Derecho Licenciatura en Ciencias Jurídicas y Sociales Bachillerato en Ciencias Sociales	Sede Valparaíso	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Ingeniería Civil Informática Licenciatura en Ciencias de la Ingeniería Bachillerato en Ingeniería	Sede Valparaíso	presencial	Ingeniero (A) Civil Informática	Ingeniero/a Civil Informática
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Ingeniería Comercial Licenciatura en Ciencias de la Administración Bachillerato en Administración	Sede Valparaíso	presencial	Ingeniero (A) Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Técnico en Educación Parvularia	Sede Valparaíso	presencial	Técnico/A de Nivel Superior en Educación Parvularia	Técnico/a de Nivel Superior en Educación Parvularia
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Técnico en Interpretación de Lengua de Señas	Sede Valparaíso	distancia	Técnico/A de Nivel Superior en Interpretación de Lengua de Señas	Técnico/a de Nivel Superior en Interpretación de Lengua de Señas
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Técnico en Interpretación de Lengua de Señas	Sede San Felipe	presencial	Técnico/A de Nivel Superior en Interpretación de Lengua de Señas	Técnico/a de Nivel Superior en Interpretación de Lengua de Señas
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Técnico en Contabilidad General	Sede San Felipe	presencial	Técnico/A de Nivel Superior en Contabilidad General	Técnico/a de Nivel Superior en Contabilidad General
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Técnico en Contabilidad General	Sede Valparaíso	presencial	Técnico/A de Nivel Superior en Contabilidad General	Técnico/a de Nivel Superior en Contabilidad General
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Técnico en Soporte Tecnológico	Sede Valparaíso	presencial	Técnico/A de Nivel Superior en Soporte Tecnológico	Técnico/a de Nivel Superior en Soporte Tecnológico
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Pedagogía en Castellano	Sede Valparaíso	presencial	Profesor/A de Castellano	Profesor/a de Castellano
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Pedagogía en Artes Visuales con Mención en Patrimonio	Sede Valparaíso	presencial	Profesor(A) en Artes Visuales con Mención en Patrimonio	Profesor/a en Artes Visuales con Mención en Patrimonio
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Pedagogía en Filosofía	Sede Valparaíso	presencial	Profesor/A de Filosofía	Profesor/a de Filosofía
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Pedagogía en Historia y Geografía	Sede Valparaíso	presencial	Profesor/A de Historia y Geografía	Profesor/a de Historia y Geografía
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Pedagogía en Inglés	Sede Valparaíso	presencial	Profesor/A de Inglés	Profesor/a de Inglés
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Tecnología en Deporte y Recreación	Sede Valparaíso	presencial	Tecnólogo/A en Deportes y Recreación	Tecnólogo/a en Deportes y Recreación
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Traducción e Interpretación Inglés-Español	Sede Valparaíso	presencial	Traductor/A e Intérprete Inglés-Español	Traductor/a e Intérprete Inglés-Español
+título, escritura	CL	universidad-de-playa-ancha-de-ciencias-de-la-educacion	Técnico en Minería	Sede San Felipe	presencial	Técnico (A) en Minería	Técnico/a en Minería
+título, escritura	CL	universidad-de-santiago-de-chile	Ingeniería Matemática	Sede Estación Central	presencial	Ingeniero(A) Matemático	Ingeniero/a Matemático
+título, escritura	CL	universidad-de-santiago-de-chile	Pedagogía en Química y Biología /Licenciatura en Educación en Química y Biología	Sede Estación Central	presencial	Profesor(A) de Estado en Química y Biología	Profesor/a de Estado en Química y Biología
+título, escritura	CL	universidad-de-santiago-de-chile	Pedagogía en Educación General Básica / Licenciatura en Educación	Sede Estación Central	presencial	Profesor(A) de Educación General Básica	Profesor/a de Educación General Básica
+título, escritura	CL	universidad-de-santiago-de-chile	Ingeniería Civil en Electricidad	Sede Estación Central	presencial	Ingeniero(A) Civil en Electricidad	Ingeniero/a Civil en Electricidad
+título, escritura	CL	universidad-de-santiago-de-chile	Ingeniería Civil en Informática	Sede Estación Central	presencial	Ingeniero(A) Civil en Informática	Ingeniero/a Civil en Informática
+título, escritura	CL	universidad-de-santiago-de-chile	Ingeniería Civil de Minas	Sede Estación Central	presencial	Ingeniero(A) Civil en Minas	Ingeniero/a Civil en Minas
+título, escritura	CL	universidad-de-santiago-de-chile	Ingeniería Civil en Obras Civiles	Sede Estación Central	presencial	Ingeniero(A) Civil en Obras Civiles	Ingeniero/a Civil en Obras Civiles
+título, escritura	CL	universidad-de-santiago-de-chile	Ingeniería Civil Industrial	Sede Estación Central	presencial	Ingeniero(A) Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-de-santiago-de-chile	Ingeniería Civil Mecánica	Sede Estación Central	presencial	Ingeniero(A) Civil en Mecánica	Ingeniero/a Civil en Mecánica
+título, escritura	CL	universidad-de-santiago-de-chile	Ingeniería Civil en Metalurgia	Sede Estación Central	presencial	Ingeniero(A) Civil en Metalurgia	Ingeniero/a Civil en Metalurgia
+título, escritura	CL	universidad-de-santiago-de-chile	Ingeniería Civil Química	Sede Estación Central	presencial	Ingeniero(A) Civil en Química	Ingeniero/a Civil en Química
+título, escritura	CL	universidad-de-santiago-de-chile	Arquitectura	Sede Estación Central	presencial	Arquitecto(A)	Arquitecto/a
+título, escritura	CL	universidad-de-santiago-de-chile	Derecho	Sede Estación Central	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-de-santiago-de-chile	Diseño en Comunicación Visual	Sede Estación Central	presencial	Diseñador(A) en Comunicación Visual	Diseñador/a en Comunicación Visual
+título, escritura	CL	universidad-de-santiago-de-chile	Ingeniería Civil en Ambiente	Sede Estación Central	presencial	Ingeniero(A) Civil en Ambiente	Ingeniero/a Civil en Ambiente
+título, escritura	CL	universidad-de-santiago-de-chile	Ingeniería Civil Biomédica	Sede Estación Central	presencial	Ingeniero(A) Civil Biomédico(A)	Ingeniero/a Civil Biomédico/a
+título, escritura	CL	universidad-de-santiago-de-chile	Ingeniería Civil en Biotecnología	Sede Estación Central	presencial	Ingeniero(A) Civil en Biotecnología	Ingeniero/a Civil en Biotecnología
+título, escritura	CL	universidad-de-santiago-de-chile	Ingeniería Civil Mecatrónica	Sede Estación Central	presencial	Ingeniero(A) Civil Mecatronico(A)	Ingeniero/a Civil Mecatronico/a
+título, escritura	CL	universidad-de-santiago-de-chile	Ingeniería Civil Telematica	Sede Estación Central	presencial	Ingeniero(A) Civil en Telemática	Ingeniero/a Civil en Telemática
+título, escritura	CL	universidad-de-santiago-de-chile	Astrofisica con Mención en Ciencia de Datos	Sede Estación Central	presencial	Astrofisico(A) con Mención en Ciencia de Datos	Astrofisico/a con Mención en Ciencia de Datos
+título, escritura	CL	universidad-de-santiago-de-chile	Diseño Industrial	Sede Estación Central	presencial	Diseñador(A) Industrial	Diseñador/a Industrial
+título, escritura	CL	universidad-de-santiago-de-chile	Ingeniería Civil en Geomensura y Geomática	Sede Estación Central	presencial	Ingeniero(A) Civil en Geomensura y Geomática	Ingeniero/a Civil en Geomensura y Geomática
+título, escritura	CL	universidad-de-santiago-de-chile	Ingeniería Civil en Territorio y Medioambiente	Sede Estación Central	presencial	Ingeniero(A) Civil en Territorio y Medioambiente	Ingeniero/a Civil en Territorio y Medioambiente
+título, escritura	CL	universidad-de-talca	Derecho	Sede Talca	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-de-tarapaca	Pedagogía en Historia, Geografía y Ciencias Sociales	Sede Arica	presencial	Profesor(A) de Historia, Geografía y Ciencias Sociales	Profesor/a de Historia, Geografía y Ciencias Sociales
+título, escritura	CL	universidad-de-tarapaca	Pedagogía en Educación Diferencial	Sede Arica	presencial	Profesor (A) de Educación Diferencial	Profesor/a de Educación Diferencial
+título, escritura	CL	universidad-de-tarapaca	Ingeniería Industrial	Sede Arica	presencial	Ingeniero(A) Industrial	Ingeniero/a Industrial
+título, escritura	CL	universidad-de-tarapaca	Administración Pública	Sede Arica	presencial	Administrador(A) Público(A)	Administrador/a Público/a
+título, escritura	CL	universidad-de-tarapaca	Ingeniería en Administración de Empresas	Sede Arica	presencial	Ingeniero(A) en Administración de Empresas	Ingeniero/a en Administración de Empresas
+título, escritura	CL	universidad-de-tarapaca	Tecnología Médica en Laboratorio Clínico y Medicina Transfusional	Sede Arica	presencial	Tecnólogo(A) Médico(A) en Laboratorio Clínico y Medicina Transfusional	Tecnólogo/a Médico/a en Laboratorio Clínico y Medicina Transfusional
+título, escritura	CL	universidad-de-tarapaca	Ingeniería en Información y Control de Gestión	Sede Arica	presencial	Ingeniero(A) en Información y Control de Gestión	Ingeniero/a en Información y Control de Gestión
+título, escritura	CL	universidad-de-tarapaca	Química y Farmacia	Sede Arica	presencial	Químico(A) Farmacéutico(A)	Químico/a Farmacéutico/a
+título, escritura	CL	universidad-de-tarapaca	Sociología	Sede Arica	presencial	Sociologo(A)	Sociologo/a
+título, escritura	CL	universidad-de-tarapaca	Derecho	Sede Arica	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-de-tarapaca	Derecho	Sede Iquique	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-de-tarapaca	Antropología	Sede Arica	presencial	Antropologo (A) Social o Arqueologo (A)	Antropologo/a Social o Arqueologo/a
+título, escritura	CL	universidad-de-tarapaca	Tecnología Médica en Imagenologia y Física Médica	Sede Arica	presencial	Tecnólogo(A) Médico(A) en Imagenologia y Física Médica	Tecnólogo/a Médico/a en Imagenologia y Física Médica
+título, escritura	CL	universidad-de-tarapaca	Tecnología Médica en Oftalmologia y Optometria	Sede Arica	presencial	Tecnólogo(A) Médico(A) en Oftalmología y Optometría	Tecnólogo/a Médico/a en Oftalmología y Optometría
+título, escritura	CL	universidad-de-tarapaca	Enfermería	Sede Arica	presencial	Enfermero (A)	Enfermero/a
+título, escritura	CL	universidad-de-tarapaca	Enfermería	Sede Iquique	presencial	Enfermero (A)	Enfermero/a
+título, escritura	CL	universidad-de-tarapaca	Ingeniería Civil en Informática	Sede Iquique	presencial	Ingeniero(A) Civil en Informática	Ingeniero/a Civil en Informática
+título, escritura	CL	universidad-de-valparaiso	Enfermería	Sede San Felipe	presencial	Enfermero (A)	Enfermero/a
+título, escritura	CL	universidad-de-valparaiso	Enfermería	Sede Valparaíso	presencial	Enfermero (A)	Enfermero/a
+título, escritura	CL	universidad-de-valparaiso	Ingeniería Civil Biomédica	Sede Valparaíso	presencial	Ingeniero/Ingeniera Civil Biomédico/A	Ingeniero/Ingeniera Civil Biomédico/a
+título, escritura	CL	universidad-de-valparaiso	Ingeniería en Construcción	Sede Valparaíso	presencial	Ingeniero/A Constructor/A	Ingeniero/a Constructor/a
+título, escritura	CL	universidad-de-valparaiso	Derecho	Sede Valparaíso	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-de-valparaiso	Pedagogía en Lengua y Literatura	Sede Valparaíso	presencial	Profesor/A de Enseñanza Media en Lengua y Literatura	Profesor/a de Enseñanza Media en Lengua y Literatura
+título, escritura	CL	universidad-de-valparaiso	Ingeniería en Finanzas	Sede Valparaíso	presencial	Ingeniero/A en Finanzas	Ingeniero/a en Finanzas
+título, escritura	CL	universidad-de-valparaiso	Ingeniería en Gestión Logística	Sede Valparaíso	presencial	Ingeniero/A en Gestión Logística	Ingeniero/a en Gestión Logística
+título, escritura	CL	universidad-de-valparaiso	Ingeniería Civil Oceanica	Sede Valparaíso	presencial	Ingeniero/Ingeniera Civil Oceanico/A	Ingeniero/Ingeniera Civil Oceanico/a
+título, escritura	CL	universidad-de-valparaiso	Ingeniería en Informática	Sede San Felipe	presencial	Ingeniero/A en Informática	Ingeniero/a en Informática
+título, escritura	CL	universidad-de-valparaiso	Ingeniería en Información y Control de Gestión	Sede Santiago	presencial	Ingeniero/A en Información y Control de Gestión	Ingeniero/a en Información y Control de Gestión
+título, escritura	CL	universidad-de-vina-del-mar	Enfermería	Sede Viña del Mar	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-de-vina-del-mar	Fonoaudiología	Sede Viña del Mar	semipresencial	Fonoaudiologo (A)	Fonoaudiologo/a
+título, escritura	CL	universidad-de-vina-del-mar	Odontología	Sede Viña del Mar	presencial	Cirujano(A) Dentista	Cirujano/a Dentista
+título, escritura	CL	universidad-de-vina-del-mar	Ingeniería Comercial	Sede Viña del Mar	distancia	Ingeniero(A) Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-de-vina-del-mar	Diseño	Sede Viña del Mar	presencial	Diseñador (A)	Diseñador/a
+título, escritura	CL	universidad-de-vina-del-mar	Administración Pública	Sede Viña del Mar	distancia	Administrador(A)Público	Administrador/aPúblico
+título, escritura	CL	universidad-de-vina-del-mar	Arquitectura	Sede Viña del Mar	presencial	Arquitecto(A)	Arquitecto/a
+título, escritura	CL	universidad-de-vina-del-mar	Obstetricia	Sede Viña del Mar	presencial	Matrón(A)	Matrón/a
+título, escritura	CL	universidad-de-vina-del-mar	Pedagogía de Educación Diferencial Mención Discapacidad Intelectual	Sede Viña del Mar	semipresencial	Profesor(A) de Educación Diferencial Mención Discapacidad Intelectual	Profesor/a de Educación Diferencial Mención Discapacidad Intelectual
+título, escritura	CL	universidad-de-vina-del-mar	Ingeniería en Prevención de Riesgos y Gestión Ambiental	Sede Viña del Mar	distancia	Ingeniero (A) en Prevención de Riesgo y Gestión Ambiental	Ingeniero/a en Prevención de Riesgo y Gestión Ambiental
+título, escritura	CL	universidad-de-vina-del-mar	Animación Digital	Sede Viña del Mar	presencial	Animador(A) Digital	Animador/a Digital
+título, escritura	CL	universidad-de-vina-del-mar	Bioquímica	Sede Viña del Mar	presencial	Bioquimico(A)	Bioquimico/a
+título, escritura	CL	universidad-de-vina-del-mar	Química y Farmacia	Sede Viña del Mar	presencial	Químico(A) Farmacéutico(A)	Químico/a Farmacéutico/a
+título, escritura	CL	universidad-de-vina-del-mar	Contador Auditor	Sede Viña del Mar	distancia	Contador(A) Auditor(A)	Contador/a Auditor/a
+título, escritura	CL	universidad-de-vina-del-mar	Ingeniería Civil Industrial	Sede Viña del Mar	distancia	Ingeniero (A) Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-del-alba	Advance Administración Pública	Sede Providencia	distancia	Administrador(A) Público/A	Administrador/a Público/a
+título, escritura	CL	universidad-del-alba	Advance Ingeniería Comercial	Sede Providencia	distancia	Ingeniero(A) Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-del-alba	Advance Trabajo Social	Sede Providencia	distancia	Trabajador(A) Social	Trabajador/a Social
+título, escritura	CL	universidad-del-bio-bio	Arquitectura	Sede Concepción	presencial	Arquitecto/A	Arquitecto/a
+título, escritura	CL	universidad-del-bio-bio	Trabajo Social	Sede Chillán	presencial	Trabajador/A Social	Trabajador/a Social
+título, escritura	CL	universidad-del-bio-bio	Trabajo Social	Sede Concepción	presencial	Trabajador/A Social	Trabajador/a Social
+título, escritura	CL	universidad-del-bio-bio	Ingeniería en Estadística	Sede Concepción	presencial	Ingeniero/A Estadistico	Ingeniero/a Estadistico
+título, escritura	CL	universidad-del-bio-bio	Derecho	Sede Concepción	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-del-bio-bio	Ingeniería Electrónica	Sede Concepción	presencial	Ingeniera/O Electrónica/O	Ingeniera/o Electrónica/o
+título, escritura	CL	universidad-del-bio-bio	Ingeniería Eléctrica	Sede Concepción	presencial	Ingeniera/O Eléctrica/O	Ingeniera/o Eléctrica/o
+título, escritura	CL	universidad-del-bio-bio	Ingeniería Mecánica	Sede Concepción	presencial	Ingeniera/O Mecánica/O	Ingeniera/o Mecánica/o
+título, escritura	CL	universidad-del-bio-bio	Pedagogía en Educación General Básica con Mención en Lenguaje y Comunicación o Educación Matemática	Sede Chillán	presencial	Profesor/A de Educación General Básica con Mención en Lenguaje y Comunicación o Educación Matemática	Profesor/a de Educación General Básica con Mención en Lenguaje y Comunicación o Educación Matemática
+título, escritura	CL	universidad-del-bio-bio	Pedagogía en Educación Parvularia Mención Didáctica en Primera Infancia	Sede Chillán	presencial	Educador/A de Párvulos Mención Didáctica en Primera Infancia	Educador/a de Párvulos Mención Didáctica en Primera Infancia
+título, escritura	CL	universidad-del-bio-bio	Pedagogía en Inglés	Sede Chillán	presencial	Profesor/A de Educación Media en Inglés	Profesor/a de Educación Media en Inglés
+título, escritura	CL	universidad-del-bio-bio	Química y Farmacia	Sede Chillán	presencial	Química/O Farmacéutico/A	Química/o Farmacéutico/a
+título, escritura	CL	universidad-del-bio-bio	Medicina	Sede Chillán	presencial	Médica/O Cirujana/O	Médica/o Cirujana/o
+título, escritura	CL	universidad-del-bio-bio	Fonoaudiología	Sede Chillán	presencial	Fonoaudiologo/A	Fonoaudiologo/a
+título, escritura	CL	universidad-del-bio-bio	Pedagogía en Educación Física	Sede Chillán	presencial	Profesor/A en Educación Física	Profesor/a en Educación Física
+título, escritura	CL	universidad-del-bio-bio	Enfermería	Sede Chillán	presencial	Enfermero(A)	Enfermero/a
+título, escritura	CL	universidad-del-desarrollo	Diseño	Sede Concepción	presencial	Diseñador/A con Mención (Diseño Gráfico, Diseño de Espacios y Objetos)	Diseñador/a con Mención (Diseño Gráfico, Diseño de Espacios y Objetos)
+título, escritura	CL	universidad-del-desarrollo	Psicología	Sede Concepción	presencial	Psicologo (A)	Psicologo/a
+título, escritura	CL	universidad-del-desarrollo	Enfermería	Sede Concepción	presencial	Enfermero(A) con Mención	Enfermero/a con Mención
+título, escritura	CL	universidad-del-desarrollo	Derecho	Sede Concepción	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-del-desarrollo	Derecho	Sede Las Condes	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-del-desarrollo	Kinesiología	Sede Concepción	presencial	Kinesiologo (A)	Kinesiologo/a
+título, escritura	CL	universidad-del-desarrollo	Diseño	Sede Las Condes	presencial	Diseñador/A con Mención (Diseño Gráfico, Diseño de Espacios y Objetos, Diseño de Interacción Digital, Diseño de Moda y Gestión)	Diseñador/a con Mención (Diseño Gráfico, Diseño de Espacios y Objetos, Diseño de Interacción Digital, Diseño de Moda y Gestión)
+título, escritura	CL	universidad-del-desarrollo	Enfermería	Sede Las Condes	presencial	Enfermero(A)	Enfermero/a
+título, escritura	CL	universidad-del-desarrollo	Pedagogía en Educación de Párvulos	Sede Las Condes	presencial	Educador (A) de Párvulos con Mención (Aprendizaje al Aire Libre, Inglés)	Educador/a de Párvulos con Mención (Aprendizaje al Aire Libre, Inglés)
+título, escritura	CL	universidad-del-desarrollo	Obstetricia	Sede Las Condes	presencial	Matrón(A)	Matrón/a
+título, escritura	CL	universidad-del-desarrollo	Pedagogía en Educación Básica con Menciones	Sede Las Condes	presencial	Profesor (A) de Educación Básica con Mención (Inglés, Educación Especial e Inclusión)	Profesor/a de Educación Básica con Mención (Inglés, Educación Especial e Inclusión)
+título, escritura	CL	universidad-diego-portales	Ingeniería Civil Industrial	Sede Santiago	presencial	Ingeniero(A) Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-diego-portales	Ingeniería Civil en Informática y Telecomunicaciones	Sede Santiago	presencial	Ingeniero(A) Civil en Informática y Telecomunicaciones	Ingeniero/a Civil en Informática y Telecomunicaciones
+título, escritura	CL	universidad-diego-portales	Ingeniería en Industria y Logística	Sede Santiago	presencial	Ingeniero(A) en Industria y Logística	Ingeniero/a en Industria y Logística
+título, escritura	CL	universidad-diego-portales	Psicología	Sede Santiago	presencial	Psicologo(A)	Psicologo/a
+título, escritura	CL	universidad-diego-portales	Ingeniería en Informática y Gestión	Sede Santiago	presencial	Ingeniero(A) en Informática y Gestión	Ingeniero/a en Informática y Gestión
+título, escritura	CL	universidad-diego-portales	Ingeniería en Control de Gestión	Sede Santiago	presencial	Ingeniero(A) en Información y Control de Gestión	Ingeniero/a en Información y Control de Gestión
+título, escritura	CL	universidad-diego-portales	Ingeniería en Administración de Empresas	Sede Santiago	presencial	Ingeniero(A) en Administración de Empresas con Mención en Gestión Empresarial, Gestión de Marketing o Gestión en Finanzas	Ingeniero/a en Administración de Empresas con Mención en Gestión Empresarial, Gestión de Marketing o Gestión en Finanzas
+título, escritura	CL	universidad-diego-portales	Derecho	Sede Santiago	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-diego-portales	Ingeniería Comercial	Sede Santiago	presencial	Ingeniero(A) Comercial con Menciones	Ingeniero/a Comercial con Menciones
+título, escritura	CL	universidad-diego-portales	Obstetricia y Neonatologia	Sede Santiago	presencial	Matrón (A)	Matrón/a
+título, escritura	CL	universidad-diego-portales	Kinesiología	Sede Santiago	presencial	Kinesiologo (A)	Kinesiologo/a
+título, escritura	CL	universidad-diego-portales	Pedagogía en Educación Diferencial con Mención en Desarrollo Cognitivo	Sede Santiago	presencial	Profesor(A) de Educación Diferencial con Mención en Desarrollo Cognitivo	Profesor/a de Educación Diferencial con Mención en Desarrollo Cognitivo
+título, escritura	CL	universidad-diego-portales	Pedagogía en Inglés	Sede Santiago	presencial	Profesor(A) de Inglés para Educación Básica y Media	Profesor/a de Inglés para Educación Básica y Media
+título, escritura	CL	universidad-diego-portales	Contador Auditor	Sede Santiago	presencial	Contador(A) Auditor(A)	Contador/a Auditor/a
+título, escritura	CL	universidad-diego-portales	Arquitectura	Sede Santiago	presencial	Arquitecto(A)	Arquitecto/a
+título, escritura	CL	universidad-diego-portales	Ciencia Política	Sede Santiago	presencial	Cientista Político(A)	Cientista Político/a
+título, escritura	CL	universidad-diego-portales	Enfermería	Sede Santiago	presencial	Enfermero/A	Enfermero/a
+título, escritura	CL	universidad-diego-portales	Ingeniería Civil en Obras Civiles	Sede Santiago	presencial	Ingeniero(A) Civil en Obras Civiles	Ingeniero/a Civil en Obras Civiles
+título, escritura	CL	universidad-diego-portales	Contador Auditor/Contador Público	Sede Santiago	presencial	Auditor(A) y Contador(A) Público(A)	Auditor/a y Contador/a Público/a
+título, escritura	CL	universidad-diego-portales	Administración Pública	Sede Santiago	presencial	Administrador(A) Público(A)	Administrador/a Público/a
+título, escritura	CL	universidad-diego-portales	Cine y Realización Audiovisual	Sede Santiago	presencial	Realizador(A) Audiovisual	Realizador/a Audiovisual
+título, escritura	CL	universidad-diego-portales	Antropología	Sede Santiago	presencial	Antropologo(A)	Antropologo/a
+título, escritura	CL	universidad-diego-portales	Medicina	Sede Santiago	presencial	Médico Cirujano(A)	Médico Cirujano/a
+título, escritura	CL	universidad-diego-portales	Odontología	Sede Santiago	presencial	Cirujano(A) Dentista	Cirujano/a Dentista
+título, escritura	CL	universidad-diego-portales	Pedagogía en Educación General Básica	Sede Santiago	presencial	Profesor(A) en Educación General Básica, Mención Lenguaje y Comunicación y Matemática	Profesor/a en Educación General Básica, Mención Lenguaje y Comunicación y Matemática
+título, escritura	CL	universidad-diego-portales	Pedagogía en Educación Parvularia	Sede Santiago	presencial	Educador(A) de Párvulos	Educador/a de Párvulos
+título, escritura	CL	universidad-diego-portales	Sociología	Sede Santiago	presencial	Sociologo(A)	Sociologo/a
+título, escritura	CL	universidad-diego-portales	Diseño	Sede Santiago	presencial	Diseñador(A)	Diseñador/a
+título, escritura	CL	universidad-diego-portales	Ingeniería Civil en Ciencia de Datos e Inteligencia Artificial	Sede Santiago	presencial	Ingeniero(A) Civil en Ciencia de Datos e Inteligencia Artificial	Ingeniero/a Civil en Ciencia de Datos e Inteligencia Artificial
+título, escritura	CL	universidad-finis-terrae	Pedagogía Educación Básica	Sede Providencia	presencial	Profesor/A de Educación General Básica con Mención en Lenguaje y Comunicación o Matemáticas o Ciencias Naturales o Ciencias Sociales o Inglés o Artes Visuales	Profesor/a de Educación General Básica con Mención en Lenguaje y Comunicación o Matemáticas o Ciencias Naturales o Ciencias Sociales o Inglés o Artes Visuales
+título, escritura	CL	universidad-finis-terrae	Pedagogía en Educación Parvularia	Sede Providencia	presencial	Profesor/A en Educación Parvularia con Mención en Creatividad e Innovación Curricular para la Inclusión Educativa o en Ciudadanía para la Sostenibilidad	Profesor/a en Educación Parvularia con Mención en Creatividad e Innovación Curricular para la Inclusión Educativa o en Ciudadanía para la Sostenibilidad
+título, escritura	CL	universidad-finis-terrae	Enfermería	Sede Providencia	presencial	Enfermero/A	Enfermero/a
+título, escritura	CL	universidad-finis-terrae	Odontología	Sede Providencia	presencial	Cirujano/A Dentista	Cirujano/a Dentista
+título, escritura	CL	universidad-finis-terrae	Kinesiología	Sede Providencia	presencial	Kinesiologo/A	Kinesiologo/a
+título, escritura	CL	universidad-finis-terrae	Ingeniería Comercial	Sede Providencia	presencial	Ingeniero/A Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-finis-terrae	Contador Auditor	Sede Providencia	presencial	Contador/A Auditor/A	Contador/a Auditor/a
+título, escritura	CL	universidad-finis-terrae	Ingeniería Civil Industrial	Sede Providencia	presencial	Ingeniero/A Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-finis-terrae	Ingeniería Civil en Informática y Telecomunicaciones	Sede Providencia	presencial	Ingeniero/A Civil en Informática y Telecomunicaciones	Ingeniero/a Civil en Informática y Telecomunicaciones
+título, escritura	CL	universidad-finis-terrae	Ingeniería en Información y Control de Gestión	Sede Providencia	presencial	Ingeniero/A en Información y Control de Gestión	Ingeniero/a en Información y Control de Gestión
+título, escritura	CL	universidad-finis-terrae	Derecho	Sede Providencia	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-finis-terrae	Psicología	Sede Providencia	presencial	Psicologo/A	Psicologo/a
+título, escritura	CL	universidad-finis-terrae	Arquitectura	Sede Providencia	presencial	Arquitecto/A	Arquitecto/a
+título, escritura	CL	universidad-finis-terrae	Diseño	Sede Providencia	presencial	Diseñador/A	Diseñador/a
+título, escritura	CL	universidad-finis-terrae	Ingeniería Civil en Inteligencia Artificial y Realidad Virtual	Sede Providencia	presencial	Ingeniero/A Civil en Inteligencia Artifical y Realidad Virtual	Ingeniero/a Civil en Inteligencia Artifical y Realidad Virtual
+título, escritura	CL	universidad-finis-terrae	Diseño de Moda y Management	Sede Providencia	presencial	Diseñador/A de Moda	Diseñador/a de Moda
+título, escritura	CL	universidad-finis-terrae	Ingeniería Civil Biomédica	Sede Providencia	presencial	Ingeniero/A Civil Biomédico/A	Ingeniero/a Civil Biomédico/a
+título, escritura	CL	universidad-finis-terrae	Ciencia Política	Sede Providencia	presencial	Cientista Político/A	Cientista Político/a
+título, escritura	CL	universidad-finis-terrae	Sociología	Sede Providencia	presencial	Sociologo/A	Sociologo/a
+título, escritura	CL	universidad-gabriela-mistral	Derecho	Sede Providencia	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-mayor	Psicología	Sede Providencia	presencial	Psicologo (A)	Psicologo/a
+título, escritura	CL	universidad-mayor	Psicología	Sede Providencia	semipresencial	Psicologo (A)	Psicologo/a
+título, escritura	CL	universidad-mayor	Psicología	Sede Temuco	presencial	Psicologo (A)	Psicologo/a
+título, escritura	CL	universidad-mayor	Derecho	Sede Providencia	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-mayor	Derecho	Sede Temuco	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-mayor	Agronomía	Sede Temuco	presencial	Ingeniero (A) Agronomo	Ingeniero/a Agronomo
+título, escritura	CL	universidad-mayor	Enfermería	Sede Huechuraba	presencial	Enfermero (A)	Enfermero/a
+título, escritura	CL	universidad-mayor	Enfermería	Sede Temuco	presencial	Enfermero (A)	Enfermero/a
+título, escritura	CL	universidad-mayor	Kinesiología	Sede Huechuraba	presencial	Kinesiologo (A)	Kinesiologo/a
+título, escritura	CL	universidad-mayor	Kinesiología	Sede Temuco	presencial	Kinesiologo (A)	Kinesiologo/a
+título, escritura	CL	universidad-mayor	Animación Digital	Sede Temuco	presencial	Realizador(A) en Cine-Animación	Realizador/a en Cine-Animación
+título, escritura	CL	universidad-mayor	Ingeniería en Construcción	Sede Santiago	presencial	Ingeniero(A) Constructor	Ingeniero/a Constructor
+título, escritura	CL	universidad-mayor	Diseño Mención Industrial/Gráfico/Ambientes	Sede Santiago	presencial	Diseñador(A)Con Mención :Gráfico o Industrial o de Ambientes	Diseñador/aCon Mención :Gráfico o Industrial o de Ambientes
+título, escritura	CL	universidad-mayor	Entrenador Deportivo	Sede Providencia	presencial	Entrenador(A) Deportivo(A)	Entrenador/a Deportivo/a
+título, escritura	CL	universidad-mayor	Entrenador Deportivo	Sede Providencia	semipresencial	Entrenador(A) Deportivo(A)	Entrenador/a Deportivo/a
+título, escritura	CL	universidad-mayor	Ingeniería Comercial	Sede Providencia	distancia	Ingeniero (A) Comercial	Ingeniero/a Comercial
+título, escritura	CL	universidad-mayor	Pedagogía en Educación Física, Deportes y Recreación para Educación Básica y Media	Sede Providencia	presencial	Profesor (A) de Educación Física, Deportes y Recreación para Educación Básica y Media	Profesor/a de Educación Física, Deportes y Recreación para Educación Básica y Media
+título, escritura	CL	universidad-mayor	Ingeniería Industrial	Sede Providencia	distancia	Ingeniero(A) Industrial	Ingeniero/a Industrial
+título, escritura	CL	universidad-mayor	Ingeniería en Informática	Sede Providencia	distancia	Ingeniero(A) en Informática	Ingeniero/a en Informática
+título, escritura	CL	universidad-mayor	Ingeniería en Administración	Sede Providencia	distancia	Ingeniero (A) en Administración	Ingeniero/a en Administración
+título, escritura	CL	universidad-mayor	Psicopedagogía	Sede Providencia	distancia	Psicopedagogo(A)	Psicopedagogo/a
+título, escritura	CL	universidad-mayor	Ingeniería en Ciencia de Datos	Sede Providencia	presencial	Ingeniero (A) en Ciencia de Datos	Ingeniero/a en Ciencia de Datos
+título, escritura	CL	universidad-mayor	Ingeniería Civil de Minas	Sede Providencia	presencial	Ingeniero (A) Civil en Minas	Ingeniero/a Civil en Minas
+título, escritura	CL	universidad-mayor	Ingeniería en Inteligencia de Negocios	Sede Providencia	distancia	Ingeniero (A) en Inteligencia de Negocios	Ingeniero/a en Inteligencia de Negocios
+título, escritura	CL	universidad-mayor	Ingeniería de Minas	Sede Providencia	distancia	Ingeniero (A) en Minas	Ingeniero/a en Minas
+título, escritura	CL	universidad-mayor	Ingeniería en Inteligencia Artificial	Sede Providencia	distancia	Ingeniero (A) en Inteligencia Artificial	Ingeniero/a en Inteligencia Artificial
+título, escritura	CL	universidad-metropolitana-de-ciencias-de-la-educacion	Pedagogía en Educación Especial con Especialidad Com. y Lenguaje, Educ. Pers. Sordas o Aprendizaje	Sede Ñuñoa	presencial	Profesor(A) de Educación Especial con Especialidad en Comunicación y Lenguaje, o Educación de las Personas Sordas, o en Aprendizaje	Profesor/a de Educación Especial con Especialidad en Comunicación y Lenguaje, o Educación de las Personas Sordas, o en Aprendizaje
+título, escritura	CL	universidad-metropolitana-de-ciencias-de-la-educacion	Pedagogía en Educación Especial con Especialidad en Personas Ciegas y Retos Multiples	Sede Ñuñoa	presencial	Profesor(A) de Educación Especial, Especialidad en Educación de Personas Ciegas y Retos Multiples	Profesor/a de Educación Especial, Especialidad en Educación de Personas Ciegas y Retos Multiples
+título, escritura	CL	universidad-metropolitana-de-ciencias-de-la-educacion	Pedagogía en Educación Básica con Mención	Sede Ñuñoa	presencial	Profesor(A) de Educación Básica con Mención Matemática, o con Mención en Lengua y Literatura , o con Mención Ciencias Naturales , o con Mención Ciencias Sociales	Profesor/a de Educación Básica con Mención Matemática, o con Mención en Lengua y Literatura , o con Mención Ciencias Naturales , o con Mención Ciencias Sociales
+título, escritura	CL	universidad-metropolitana-de-ciencias-de-la-educacion	Pedagogía en Educación Parvularia con Mención en Integración Curricular	Sede Ñuñoa	presencial	Educador(A) de Párvulos con Mención en Integración Curricular	Educador/a de Párvulos con Mención en Integración Curricular
+título, escritura	CL	universidad-metropolitana-de-ciencias-de-la-educacion	Pedagogía en Matemática con Mención	Sede Ñuñoa	presencial	Profesor(A) de Matemática Mención Estadística Educacional o Mención Informática Educativa	Profesor/a de Matemática Mención Estadística Educacional o Mención Informática Educativa
+título, escritura	CL	universidad-metropolitana-de-ciencias-de-la-educacion	Pedagogía en Química con Mención	Sede Ñuñoa	presencial	Profesor(A) de Química Mención En: Ciencias Naturales o Informática Educativa o Educación en Tecnología o Educación en Astronomía o Estadística Educacional.	Profesor/a de Química Mención En: Ciencias Naturales o Informática Educativa o Educación en Tecnología o Educación en Astronomía o Estadística Educacional.
+título, escritura	CL	universidad-metropolitana-de-ciencias-de-la-educacion	Pedagogía en Alemán	Sede Ñuñoa	presencial	Profesor(A) de Alemán	Profesor/a de Alemán
+título, escritura	CL	universidad-metropolitana-de-ciencias-de-la-educacion	Pedagogía en Castellano	Sede Ñuñoa	presencial	Profesor(A) de Castellano	Profesor/a de Castellano
+título, escritura	CL	universidad-metropolitana-de-ciencias-de-la-educacion	Pedagogía en Francés	Sede Ñuñoa	presencial	Profesor(A) de Francés	Profesor/a de Francés
+título, escritura	CL	universidad-metropolitana-de-ciencias-de-la-educacion	Pedagogía en Historia y Geografía	Sede Ñuñoa	presencial	Profesor(A) de Historia y Geografía	Profesor/a de Historia y Geografía
+título, escritura	CL	universidad-metropolitana-de-ciencias-de-la-educacion	Pedagogía en Inglés	Sede Ñuñoa	presencial	Profesor(A) de Inglés	Profesor/a de Inglés
+título, escritura	CL	universidad-metropolitana-de-ciencias-de-la-educacion	Psicología	Sede Ñuñoa	presencial	Psicologo (A)	Psicologo/a
+título, escritura	CL	universidad-metropolitana-de-ciencias-de-la-educacion	Pedagogía en Música	Sede Ñuñoa	presencial	Profesor(A) de Música	Profesor/a de Música
+título, escritura	CL	universidad-metropolitana-de-ciencias-de-la-educacion	Pedagogía en Filosofía	Sede Ñuñoa	presencial	Profesor(A) de Filosofía	Profesor/a de Filosofía
+título, escritura	CL	universidad-metropolitana-de-ciencias-de-la-educacion	Pedagogía en Artes Visuales	Sede Ñuñoa	presencial	Profesor (A) de Artes Visuales	Profesor/a de Artes Visuales
+título, escritura	CL	universidad-metropolitana-de-ciencias-de-la-educacion	Pedagogía en Educación Especial con Especialidad en Discapacidad Mental y Desarrollo Cognitivo	Sede Ñuñoa	presencial	Profesor(A) de Educación Especial, Especialidad Discapacidad Mental y Desarrollo Cognitivo	Profesor/a de Educación Especial, Especialidad Discapacidad Mental y Desarrollo Cognitivo
+título, escritura	CL	universidad-metropolitana-de-ciencias-de-la-educacion	Pedagogía en Biología con Mención	Sede Ñuñoa	presencial	Profesor(A) de Biología Mención En: Ciencias Naturales o Informática Educativa o Educación en Tecnología o Educación en Astronomía o Estadística Educacional.	Profesor/a de Biología Mención En: Ciencias Naturales o Informática Educativa o Educación en Tecnología o Educación en Astronomía o Estadística Educacional.
+título, escritura	CL	universidad-metropolitana-de-ciencias-de-la-educacion	Pedagogía en Física con Mención	Sede Ñuñoa	presencial	Profesor(A) de Física Mención En: Ciencias Naturales o Informática Educativa o Educación en Tecnología o Educación en Astronomía o Estadística Educacional.	Profesor/a de Física Mención En: Ciencias Naturales o Informática Educativa o Educación en Tecnología o Educación en Astronomía o Estadística Educacional.
+título, escritura	CL	universidad-san-sebastian	Derecho	Sede Concepción	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-san-sebastian	Derecho	Sede Puerto Montt	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-san-sebastian	Derecho	Sede Santiago	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-san-sebastian	Derecho	Sede Valdivia	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-san-sebastian	Ingeniería en Gestión Logística	Sede Santiago	distancia	Ingeniero/A en Gestión Logística	Ingeniero/a en Gestión Logística
+título, escritura	CL	universidad-san-sebastian	Administración de Ecoturismo	Sede Puerto Montt	presencial	Administrador/A en Ecoturismo	Administrador/a en Ecoturismo
+título, escritura	CL	universidad-san-sebastian	Administración de Ecoturismo	Sede Santiago	presencial	Administrador/A en Ecoturismo	Administrador/a en Ecoturismo
+título, escritura	CL	universidad-santo-tomas	Enfermería	Sede Antofagasta	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-santo-tomas	Enfermería	Sede Arica	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-santo-tomas	Enfermería	Sede Concepción	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-santo-tomas	Enfermería	Sede Iquique	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-santo-tomas	Enfermería	Sede La Serena	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-santo-tomas	Enfermería	Sede Los Ángeles	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-santo-tomas	Enfermería	Sede Puerto Montt	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-santo-tomas	Enfermería	Sede Santiago	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-santo-tomas	Enfermería	Sede Talca	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-santo-tomas	Enfermería	Sede Temuco	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-santo-tomas	Enfermería	Sede Valdivia	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-santo-tomas	Enfermería	Sede Viña del Mar	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-santo-tomas	Derecho	Sede Antofagasta	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-santo-tomas	Derecho	Sede Concepción	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-santo-tomas	Derecho	Sede Iquique	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-santo-tomas	Derecho	Sede La Serena	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-santo-tomas	Derecho	Sede Los Ángeles	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-santo-tomas	Derecho	Sede Santiago	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-santo-tomas	Derecho	Sede Talca	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-santo-tomas	Derecho	Sede Temuco	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-santo-tomas	Derecho	Sede Viña del Mar	presencial	Abogado/A (Otorgado por la Exma. Corte Suprema)	Abogado/a (Otorgado por la Exma. Corte Suprema)
+título, escritura	CL	universidad-santo-tomas	Pedagogía en Educación Parvularia	Sede Santiago	presencial	Educador(A) de Párvulos	Educador/a de Párvulos
+título, escritura	CL	universidad-sek	Obstetricia y Neonatologia	Sede Santiago	presencial	Matrón/A	Matrón/a
+título, escritura	CL	universidad-sek	Enfermería	Sede Santiago	presencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-sek	Enfermería	Sede Providencia	semipresencial	Enfermera (O)	Enfermera/o
+título, escritura	CL	universidad-sek	Psicología	Sede Providencia	presencial	Psicologo (A)	Psicologo/a
+título, escritura	CL	universidad-tecnica-federico-santa-maria	Ingeniería Civil	Sede San Joaquín	presencial	Ingeniero/A Civil	Ingeniero/a Civil
+título, escritura	CL	universidad-tecnica-federico-santa-maria	Ingeniería Civil	Sede Valparaíso	presencial	Ingeniero/A Civil	Ingeniero/a Civil
+título, escritura	CL	universidad-tecnica-federico-santa-maria	Ingeniería Civil Mecánica	Sede San Joaquín	presencial	Ingeniero/A Civil Mecánico/A	Ingeniero/a Civil Mecánico/a
+título, escritura	CL	universidad-tecnica-federico-santa-maria	Ingeniería Civil Mecánica	Sede Valparaíso	presencial	Ingeniero/A Civil Mecánico/A	Ingeniero/a Civil Mecánico/a
+título, escritura	CL	universidad-tecnica-federico-santa-maria	Arquitectura	Sede San Joaquín	presencial	Arquitecto/A	Arquitecto/a
+título, escritura	CL	universidad-tecnica-federico-santa-maria	Arquitectura	Sede Valparaíso	presencial	Arquitecto/A	Arquitecto/a
+título, escritura	CL	universidad-tecnologica-metropolitana	Ingeniería Civil en Obras Civiles	Sede Santiago	presencial	Ingeniero/A Civil en Obras Civiles	Ingeniero/a Civil en Obras Civiles
+título, escritura	CL	universidad-tecnologica-metropolitana	Derecho	Sede Santiago	presencial	Abogado/A	Abogado/a
+título, escritura	CL	universidad-tecnologica-metropolitana	Psicología	Sede Santiago	presencial	Psicologo/A	Psicologo/a
+título, escritura	CL	universidad-tecnologica-metropolitana	Ingeniería en Construcción	Sede Santiago	presencial	Ingeniero/A Constructor/A	Ingeniero/a Constructor/a
+título, escritura	CL	universidad-tecnologica-metropolitana	Ingeniería Civil en Computación Mención Informática	Sede Ñuñoa	presencial	Ingeniero/A Civil en Computación Mención Informática	Ingeniero/a Civil en Computación Mención Informática
+título, escritura	CL	universidad-tecnologica-metropolitana	Ingeniería Civil Electrónica	Sede Ñuñoa	presencial	Ingeniero/A Civil Electrónico/A	Ingeniero/a Civil Electrónico/a
+título, escritura	CL	universidad-tecnologica-metropolitana	Ingeniería Civil Industrial	Sede Ñuñoa	presencial	Ingeniero/A Civil Industrial	Ingeniero/a Civil Industrial
+título, escritura	CL	universidad-tecnologica-metropolitana	Ingeniería Civil Mecánica	Sede Ñuñoa	presencial	Ingeniero/A Civil en Mecánica	Ingeniero/a Civil en Mecánica
+título, escritura	CL	universidad-tecnologica-metropolitana	Ingeniería en Informática	Sede Ñuñoa	presencial	Ingeniero/A en Informática	Ingeniero/a en Informática
+título, escritura	CL	universidad-tecnologica-metropolitana	Ingeniería en Alimentos	Sede Ñuñoa	presencial	Ingeniero/A en Alimentos	Ingeniero/a en Alimentos
+título, escritura	CL	universidad-tecnologica-metropolitana	Ingeniería en Geomensura	Sede Ñuñoa	presencial	Ingeniero/A en Geomensura	Ingeniero/a en Geomensura
+título, escritura	CL	universidad-tecnologica-metropolitana	Ingeniería Industrial	Sede Ñuñoa	presencial	Ingeniero/A Industrial	Ingeniero/a Industrial
+título, escritura	CL	universidad-adventista-de-chile	Postitulo en Capellania Educativa	Sede Chillán	distancia	Postitulo en Capellania Educativa	Postitulo en Capellanía Educativa
+título, escritura	CL	universidad-catolica-de-la-santisima-concepcion	Especialidad en Enfermería	Sede Concepción	semipresencial	Enfermero(A) Especialista en Neurología, Nefrología, Salud Mental, Oncología o Cuidados Paliativos	Enfermero/a Especialista en Neurología, Nefrología, Salud Mental, Oncología o Cuidados Paliativos
+título, escritura	CL	universidad-catolica-del-maule	Especialidad en Cuidados Críticos del Adulto para Enfermeras/Os	Sede Talca	presencial	Especialista en Cuidados Críticos del Adulto para Enfermeras/Os	Especialista en Cuidados Críticos del Adulto para Enfermeras/os
+título, escritura	CL	universidad-catolica-del-maule	Postitulo Sub Especialidad Oncología Médica	Sede Talca	presencial	Oncologo (A)	Oncologo/a
+título, escritura	CL	universidad-catolica-del-norte	Programa de Especialidad Médica en Urología General	Sede Coquimbo	presencial	Urologo(A) / Especialista en Urología General	Urologo/a / Especialista en Urología General
+título, escritura	CL	universidad-de-valparaiso	Especialidad en Ginecología con Mención en Medicina Reproductiva o Mención Piso Pelvico o Mención Oncología Ginecologica	Sede Valparaíso	presencial	Especialista en Ginecología con Mención en Medicina Reproductiva o Mención Piso Pelvico o Mención Oncología Ginecologica	Especialista en Ginecología con Mención en Medicina Reproductiva o Mención Piso Pelvico o Mención Oncología Ginecológica
+título, escritura	CL	universidad-del-desarrollo	Postitulo de Cirugía Endoscopica Ginecologica	Sede Las Condes	presencial	Postitulo de Cirugía Endoscopica Ginecologica	Postitulo de Cirugía Endoscopica Ginecológica
+título, escritura	CL	ip-aiep	Ingeniería en Informática	Sede Conchalí	distancia	Ingeniero (A) en Informática	Ingeniero/a en Informática
+título, escritura	CL	ip-aiep	Ingeniería en Informática	Sede Conchalí	presencial	Ingeniero (A) en Informática	Ingeniero/a en Informática
+título, escritura	CL	ip-aiep	Ingeniería en Informática	Sede Curicó	presencial	Ingeniero (A) en Informática	Ingeniero/a en Informática
+título, escritura	CL	ip-aiep	Ingeniería en Informática	Sede La Serena	presencial	Ingeniero (A) en Informática	Ingeniero/a en Informática
+título, escritura	CL	ip-aiep	Ingeniería en Informática	Sede Los Ángeles	presencial	Ingeniero (A) en Informática	Ingeniero/a en Informática
+título, escritura	CL	ip-aiep	Ingeniería en Informática	Sede Puerto Montt	presencial	Ingeniero (A) en Informática	Ingeniero/a en Informática
+título, escritura	CL	ip-aiep	Ingeniería en Informática	Sede Rancagua	presencial	Ingeniero (A) en Informática	Ingeniero/a en Informática
+título, escritura	CL	ip-aiep	Ingeniería en Informática	Sede San Antonio	presencial	Ingeniero (A) en Informática	Ingeniero/a en Informática
+título, escritura	CL	ip-aiep	Ingeniería en Informática	Sede San Bernardo	presencial	Ingeniero (A) en Informática	Ingeniero/a en Informática
+título, escritura	CL	ip-aiep	Ingeniería en Informática	Sede San Felipe	presencial	Ingeniero (A) en Informática	Ingeniero/a en Informática
+título, escritura	CL	ip-aiep	Ingeniería en Informática	Sede San Fernando	presencial	Ingeniero (A) en Informática	Ingeniero/a en Informática
+título, escritura	CL	ip-aiep	Ingeniería en Informática	Sede Santiago	presencial	Ingeniero (A) en Informática	Ingeniero/a en Informática
+título, escritura	CL	ip-aiep	Ingeniería en Informática	Sede Santiago	semipresencial	Ingeniero (A) en Informática	Ingeniero/a en Informática
+título, escritura	CL	ip-aiep	Ingeniería en Informática	Sede Talca	presencial	Ingeniero (A) en Informática	Ingeniero/a en Informática
+título, escritura	CL	ip-aiep	Ingeniería en Informática	Sede Temuco	presencial	Ingeniero (A) en Informática	Ingeniero/a en Informática
+título, escritura	CL	ip-aiep	Ingeniería en Informática	Sede Valparaíso	presencial	Ingeniero (A) en Informática	Ingeniero/a en Informática
+título, escritura	CL	ip-aiep	Ingeniería de Sonido	Sede Rancagua	presencial	Ingeniero (A) en Sonido	Ingeniero/a en Sonido
+título, escritura	CL	ip-aiep	Ingeniería de Sonido	Sede Santiago	presencial	Ingeniero (A) en Sonido	Ingeniero/a en Sonido
+título, escritura	CL	ip-aiep	Ingeniería de Sonido	Sede Viña del Mar	semipresencial	Ingeniero (A) en Sonido	Ingeniero/a en Sonido
+título, escritura	CL	ip-aiep	Ingeniería en Administración de Empresas Mención Marketing	Sede Conchalí	distancia	Ingeniero (A) en Administración de Empresas Mención Marketing	Ingeniero/a en Administración de Empresas Mención Marketing
+título, escritura	CL	ip-aiep	Ingeniería en Administración de Empresas Mención Marketing	Sede Santiago	presencial	Ingeniero (A) en Administración de Empresas Mención Marketing	Ingeniero/a en Administración de Empresas Mención Marketing
+título, escritura	CL	ip-aiep	Ingeniería en Administración de Empresas Mención Recursos Humanos	Sede Conchalí	distancia	Ingeniero (A) en Administración de Empresas Mención Recursos Humanos	Ingeniero/a en Administración de Empresas Mención Recursos Humanos
+título, escritura	CL	ip-aiep	Ingeniería en Administración de Empresas Mención Recursos Humanos	Sede Santiago	presencial	Ingeniero (A) en Administración de Empresas Mención Recursos Humanos	Ingeniero/a en Administración de Empresas Mención Recursos Humanos
+título, escritura	CL	ip-aiep	Ingeniería en Administración de Empresas Mención Finanzas	Sede Conchalí	distancia	Ingeniero (A) en Administración de Empresas Mención Finanzas	Ingeniero/a en Administración de Empresas Mención Finanzas
+título, escritura	CL	ip-aiep	Ingeniería en Administración de Empresas Mención Finanzas	Sede Santiago	presencial	Ingeniero (A) en Administración de Empresas Mención Finanzas	Ingeniero/a en Administración de Empresas Mención Finanzas
+título, escritura	CL	ip-aiep	Ingeniería de Sonido	Sede Viña del Mar	presencial	Ingeniero (A) en Sonido	Ingeniero de Ejecución en Sonido
+título, escritura	CL	ip-escuela-moderna-de-musica	Técnico/A en Composición de Música Popular	Sede Viña del Mar	presencial	Técnico/A en Composición de Música Popular	Técnico/a en Composición de Música Popular
+título, escritura	CL	ip-escuela-moderna-de-musica	Técnico/A en Intérprete Instrumental Mención (Instrumento Popular)	Sede Viña del Mar	presencial	Técnico/A en Intérprete Instrumental con Mención en (Instrumento Popular)	Técnico/a en Intérprete Instrumental con Mención en (Instrumento Popular)
+título, escritura	CL	ip-santo-tomas	Ingeniería en Automatización e Instrumentación Industrial	Sede San Joaquín	distancia	Ingeniero/A en Automatización e Instrumentación Industrial	Ingeniero/a en Automatización e Instrumentación Industrial
+título, escritura	CL	ip-santo-tomas	Ingeniería en Automatización e Instrumentación Industrial	Sede Antofagasta	presencial	Ingeniero/A en Automatización e Instrumentación Industrial	Ingeniero/a en Automatización e Instrumentación Industrial
+título, escritura	CL	ip-santo-tomas	Ingeniería en Administración de Empresas	Sede San Joaquín	distancia	Ingeniero/A en Administración de Empresas	Ingeniero/a en Administración de Empresas
+título, escritura	CL	ip-santo-tomas	Ingeniería en Administración de Empresas	Sede San Joaquín	presencial	Ingeniero/A en Administración de Empresas	Ingeniero/a en Administración de Empresas
+título, escritura	CL	ip-santo-tomas	Ingeniería en Administración de Empresas	Sede Antofagasta	presencial	Ingeniero/A en Administración de Empresas	Ingeniero/a en Administración de Empresas
+título, escritura	CL	ip-santo-tomas	Ingeniería en Administración de Empresas	Sede Arica	presencial	Ingeniero/A en Administración de Empresas	Ingeniero/a en Administración de Empresas
+título, escritura	CL	ip-santo-tomas	Ingeniería en Administración de Empresas	Sede Chillán	presencial	Ingeniero/A en Administración de Empresas	Ingeniero/a en Administración de Empresas
+título, escritura	CL	ip-santo-tomas	Ingeniería en Administración de Empresas	Sede Concepción	presencial	Ingeniero/A en Administración de Empresas	Ingeniero/a en Administración de Empresas
+título, escritura	CL	ip-santo-tomas	Ingeniería en Administración de Empresas	Sede Copiapó	presencial	Ingeniero/A en Administración de Empresas	Ingeniero/a en Administración de Empresas
+título, escritura	CL	ip-santo-tomas	Ingeniería en Administración de Empresas	Sede Curicó	presencial	Ingeniero/A en Administración de Empresas	Ingeniero/a en Administración de Empresas
+título, escritura	CL	ip-santo-tomas	Ingeniería en Administración de Empresas	Sede Iquique	presencial	Ingeniero/A en Administración de Empresas	Ingeniero/a en Administración de Empresas
+título, escritura	CL	ip-santo-tomas	Ingeniería en Administración de Empresas	Sede Los Ángeles	presencial	Ingeniero/A en Administración de Empresas	Ingeniero/a en Administración de Empresas
+título, escritura	CL	ip-santo-tomas	Ingeniería en Administración de Empresas	Sede Osorno	presencial	Ingeniero/A en Administración de Empresas	Ingeniero/a en Administración de Empresas
+título, escritura	CL	ip-santo-tomas	Ingeniería en Administración de Empresas	Sede Puerto Montt	presencial	Ingeniero/A en Administración de Empresas	Ingeniero/a en Administración de Empresas
+título, escritura	CL	ip-santo-tomas	Ingeniería en Administración de Empresas	Sede Punta Arenas	presencial	Ingeniero/A en Administración de Empresas	Ingeniero/a en Administración de Empresas
+título, escritura	CL	ip-santo-tomas	Ingeniería en Administración de Empresas	Sede Santiago	presencial	Ingeniero/A en Administración de Empresas	Ingeniero/a en Administración de Empresas
+título, escritura	CL	ip-santo-tomas	Ingeniería en Administración de Empresas	Sede Talca	presencial	Ingeniero/A en Administración de Empresas	Ingeniero/a en Administración de Empresas
+título, escritura	CL	ip-santo-tomas	Ingeniería en Administración de Empresas	Sede Temuco	presencial	Ingeniero/A en Administración de Empresas	Ingeniero/a en Administración de Empresas
+título, escritura	CL	ip-santo-tomas	Ingeniería en Administración de Empresas	Sede Valdivia	presencial	Ingeniero/A en Administración de Empresas	Ingeniero/a en Administración de Empresas
+título, escritura	CL	ip-santo-tomas	Psicopedagogía	Sede San Joaquín	distancia	Psicopedagogo/A	Psicopedagogo/a
+título, escritura	CL	ip-santo-tomas	Psicopedagogía	Sede San Joaquín	presencial	Psicopedagogo/A	Psicopedagogo/a
+título, escritura	CL	ip-santo-tomas	Psicopedagogía	Sede Arica	presencial	Psicopedagogo/A	Psicopedagogo/a
+título, escritura	CL	ip-santo-tomas	Psicopedagogía	Sede Chillán	presencial	Psicopedagogo/A	Psicopedagogo/a
+título, escritura	CL	ip-santo-tomas	Psicopedagogía	Sede Concepción	presencial	Psicopedagogo/A	Psicopedagogo/a
+título, escritura	CL	ip-santo-tomas	Psicopedagogía	Sede Copiapó	presencial	Psicopedagogo/A	Psicopedagogo/a
+título, escritura	CL	ip-santo-tomas	Psicopedagogía	Sede Iquique	presencial	Psicopedagogo/A	Psicopedagogo/a
+título, escritura	CL	ip-santo-tomas	Psicopedagogía	Sede La Serena	presencial	Psicopedagogo/A	Psicopedagogo/a
+título, escritura	CL	ip-santo-tomas	Psicopedagogía	Sede Los Ángeles	presencial	Psicopedagogo/A	Psicopedagogo/a
+título, escritura	CL	ip-santo-tomas	Psicopedagogía	Sede Osorno	presencial	Psicopedagogo/A	Psicopedagogo/a
+título, escritura	CL	ip-santo-tomas	Psicopedagogía	Sede Ovalle	presencial	Psicopedagogo/A	Psicopedagogo/a
+título, escritura	CL	ip-santo-tomas	Psicopedagogía	Sede Puerto Montt	presencial	Psicopedagogo/A	Psicopedagogo/a
+título, escritura	CL	ip-santo-tomas	Psicopedagogía	Sede Rancagua	presencial	Psicopedagogo/A	Psicopedagogo/a
+título, escritura	CL	ip-santo-tomas	Psicopedagogía	Sede Santiago	presencial	Psicopedagogo/A	Psicopedagogo/a
+título, escritura	CL	ip-santo-tomas	Psicopedagogía	Sede Talca	presencial	Psicopedagogo/A	Psicopedagogo/a
+título, escritura	CL	ip-santo-tomas	Psicopedagogía	Sede Viña del Mar	presencial	Psicopedagogo/A	Psicopedagogo/a
+título, escritura	CL	ip-santo-tomas	Técnico en Diseño Gráfico	Sede Copiapó	presencial	Técnico/A de Nivel Superior en Diseño Gráfico	Técnico/a de Nivel Superior en Diseño Gráfico
+título, escritura	CL	ip-santo-tomas	Técnico en Diseño Gráfico	Sede Temuco	presencial	Técnico/A de Nivel Superior en Diseño Gráfico	Técnico/a de Nivel Superior en Diseño Gráfico
+título, escritura	CL	ip-santo-tomas	Administración Pública	Sede San Joaquín	distancia	Administrador/A Público/A	Administrador/a Público/a
+título, escritura	CL	ip-santo-tomas	Administración Pública	Sede Ovalle	presencial	Administrador/A Público/A	Administrador/a Público/a
+título, escritura	CL	ip-santo-tomas	Administración Pública	Sede Talca	presencial	Administrador/A Público/A	Administrador/a Público/a
+título, escritura	CL	ip-santo-tomas	Administración Pública	Sede Valdivia	presencial	Administrador/A Público/A	Administrador/a Público/a
+título, escritura	CL	ip-santo-tomas	Ingeniería en Logística	Sede San Joaquín	distancia	Ingeniero en Logística	Ingeniero/a en Logística
+título, escritura	CL	ip-santo-tomas	Ingeniería en Marketing Digital	Sede San Joaquín	distancia	Ingeniero/A en Marketing Digital	Ingeniero/a en Marketing Digital
+título, escritura	CL	ip-santo-tomas	Ingeniería en Gestión de Medio Ambiente	Sede San Joaquín	distancia	Ingeniero/A en Gestión de Medio Ambiente	Ingeniero/a en Gestión de Medio Ambiente
+título, escritura	CL	ip-santo-tomas	Ingeniería Industrial	Sede San Joaquín	distancia	Ingeniero/A Industrial	Ingeniero/a Industrial
+título, escritura	CL	cft-ceduc-ucn	Electricidad y Eficiencia Energetica	Sede Castro	presencial	Técnico de Nivel Superior en Electricidad y Eficiencia Energetica	Técnico de Nivel Superior en Electricidad y Eficiencia Energética
+título, escritura	CL	cft-ceduc-ucn	Electricidad y Eficiencia Energetica	Sede Hualpen	presencial	Técnico de Nivel Superior en Electricidad y Eficiencia Energetica	Técnico de Nivel Superior en Electricidad y Eficiencia Energética
+título, escritura	CL	cft-ceduc-ucn	Electricidad y Eficiencia Energetica	Sede Los Vilos	presencial	Técnico de Nivel Superior en Electricidad y Eficiencia Energetica	Técnico de Nivel Superior en Electricidad y Eficiencia Energética
+título, escritura	CL	cft-de-la-region-de-coquimbo	Técnico de Nivel Superior en Energías Renovables y Eficiencia Energetica	Sede Ovalle	presencial	Técnico de Nivel Superior en Energías Renovables y Eficiencia Energetica	Técnico de Nivel Superior en Energías Renovables y Eficiencia Energética
+título, escritura	CL	cft-de-la-region-de-los-rios	Técnico de Nivel Superior en Construcción Mención Eficiencia Energetica	Sede La Unión	presencial	Técnico de Nivel Superior en Construcción Mención Eficiencia Energetica	Técnico de Nivel Superior en Construcción Mención Eficiencia Energética
+título, escritura	CL	cft-de-la-region-de-los-rios	Técnico de Nivel Superior en Construcción Mención Eficiencia Energetica	Sede Paillaco	presencial	Técnico de Nivel Superior en Construcción Mención Eficiencia Energetica	Técnico de Nivel Superior en Construcción Mención Eficiencia Energética
+título, escritura	CL	cft-de-la-region-de-los-rios	Técnico de Nivel Superior en Construcción Mención Eficiencia Energetica	Sede Panguipulli	presencial	Técnico de Nivel Superior en Construcción Mención Eficiencia Energetica	Técnico de Nivel Superior en Construcción Mención Eficiencia Energética
+título, escritura	CL	cft-de-la-region-de-los-rios	Técnico de Nivel Superior en Construcción Mención Eficiencia Energetica	Sede Valdivia	presencial	Técnico de Nivel Superior en Construcción Mención Eficiencia Energetica	Técnico de Nivel Superior en Construcción Mención Eficiencia Energética
+título, escritura	CL	cft-de-la-region-de-magallanes-y-antartica-chilena	Técnico en Energía Mención Eficiencia Energetica	Sede Porvenir	presencial	Técnico de Nivel Superior en Energía Mención Eficiencia Energetica	Técnico de Nivel Superior en Energía Mención Eficiencia Energética
+título, escritura	CL	cft-del-medio-ambiente	Técnico en Energías Renovables y Eficiencia Energetica	Sede Ñuñoa	semipresencial	Técnico en Nivel Superior en Energías Renovables y Eficiencia Energetica.	Técnico en Nivel Superior en Energías Renovables y Eficiencia Energética.
+título, escritura	CL	cft-pucv	Técnico de Nivel Superior en Electricidad con Especialidad en Eficiencia Energetica	Sede Quillota	presencial	Técnico de Nivel Superior en Electricidad con Especialidad en Eficiencia Energetica	Técnico de Nivel Superior en Electricidad con Especialidad en Eficiencia Energética
+título, escritura	CL	cft-pucv	Técnico de Nivel Superior en Electricidad con Especialidad en Eficiencia Energetica	Sede Viña del Mar	presencial	Técnico de Nivel Superior en Electricidad con Especialidad en Eficiencia Energetica	Técnico de Nivel Superior en Electricidad con Especialidad en Eficiencia Energética
+título, escritura	CL	cft-santo-tomas	Técnico en Administración Logística	Sede Santiago	distancia	Técnico/A de Nivel Superior en Administración Logística	Técnico/a de Nivel Superior en Administración Logística
+título, escritura	CL	cft-santo-tomas	Técnico en Administración Logística	Sede Iquique	presencial	Técnico/A de Nivel Superior en Administración Logística	Técnico/a de Nivel Superior en Administración Logística
+título, escritura	CL	cft-santo-tomas	Técnico en Administración Logística	Sede Punta Arenas	presencial	Técnico/A de Nivel Superior en Administración Logística	Técnico/a de Nivel Superior en Administración Logística
+título, escritura	CL	cft-santo-tomas	Técnico en Administración Logística	Sede San Joaquín	presencial	Técnico/A de Nivel Superior en Administración Logística	Técnico/a de Nivel Superior en Administración Logística
+título, escritura	CL	cft-santo-tomas	Técnico en Administración Logística	Sede Talca	presencial	Técnico/A de Nivel Superior en Administración Logística	Técnico/a de Nivel Superior en Administración Logística
+oferta nueva	BO	universidad-mayor-de-san-andres	Especialidad en Salud Pública Mención Epidemiología	Sede La Paz	presencial		2.0
+oferta nueva	BO	universidad-autonoma-juan-misael-saracho	Especialidad en Salud Pública con Mención en Gerencia y Economía de la Salud	Sede Tarija	semipresencial		1.0
+oferta nueva	BO	universidad-autonoma-juan-misael-saracho	Especialidad en Salud Pública con Mención en Epidemiología	Sede Tarija	semipresencial		1.0
+oferta nueva	BO	universidad-autonoma-juan-misael-saracho	Especialidad en Salud Pública con Mención en Salud Familiar y Comunitaria	Sede Tarija	semipresencial		1.0
+oferta nueva	BO	universidad-nacional-siglo-xx	Especialidad en Educación Superior	Sede Llallagua	presencial		0.8
+oferta nueva	BO	universidad-nur	Gerencia de Recursos Humanos	Sede La Paz	presencial		
+oferta nueva	BO	universidad-militar-mariscal-bernardino-bilbao-rioja	Maestría en Seguridad, Defensa y Desarrollo	Sede La Paz	presencial		2.0

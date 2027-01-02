@@ -1,0 +1,20 @@
+﻿universidad;carrera;posgrado_id;donde_buscar;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas
+UNT;Maestría en Ingeniería Estructural;1edcb734-ee30-463c-be0a-5042200582f3;https://www.facet.unt.edu.ar/posgrado/maestria-en-ingenieria-estructural/;https://www.facet.unt.edu.ar/posgrado/wp-content/uploads/sites/54/2021/03/Res-HCS-0033-2020.pdf;"Análisis Matricial de Estructuras
+Matemática para Ingenieros
+Cálculo Numérico
+Mecánica de los Sólidos I
+Mecánica de los Sólidos II
+Métodos Numérico-Computacionales I
+Dinámica Estructural I
+Dinámica Estructural II
+Modelación Constitutiva I
+Modelación Constitutiva II
+Mecánica Experimental
+Seguridad de las Estructuras
+Diseño de Experimentos y Análisis de Datos
+Temas Especiales de Hormigón Armado y Pretensado
+Dinámica Estructural III
+Inestabilidad
+Temas Especiales de Mecánica de los Suelos
+Temas Especiales de Tecnología de los Materiales
+Patología de Estructuras";IA (Claude, OCR de la resolución);;"Res. HCS 0033/2020, punto 10.1: 3 cursos instrumentales y 8 fundamentales obligatorios, y los cursos especializados electivos de la misma tabla; escaneo (imagen); afuera dos electivos cuyo número romano el OCR no lee (Métodos Numérico-Computacionales II, Modelación Constitutiva III)"

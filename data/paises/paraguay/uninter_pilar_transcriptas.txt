@@ -1,0 +1,39 @@
+# Universidad Internacional Tres Fronteras (plans 2022, PDF drawn) and Universidad Nacional de Pilar, copied by hand from their own sites.
+# "== institution | programme | address"; then the year and its subjects separated by ";". Left out: electives, internships, professional
+# practice and the degree-work workshop. In Medicina the sixth year repeats the clinics of the fifth: only Cirugía is new.
+== universidad-internacional-tres-fronteras | Ingeniería en Mecánica Automotriz | https://uninter.edu.py/wp-content/uploads/2022/11/Ing-Automotriz-Plan-de-Estudios-2022.pdf
+1: Física I; Álgebra I; Geometría I; Aritmética y Trigonometría; Idioma; Comunicación oral y escrita en lengua Castellana; Economía; Física II; Álgebra II; Geometría II; Cálculo I; Probabilidad y Estadística; Comunicación oral y escrita en lengua Guaraní; Ciencias Ambientales
+2: Física III; Cálculo II; Química general; Tecnología de la información y Comunicación; Contabilidad y Finanzas; Legislación; Física IV; Cálculo III; Dibujo Técnico I; Ciencias de los Materiales I; Circuitos eléctricos
+3: Cálculo IV; Dibujo Técnico II; Fenómeno de Transporte; Ciencias de los Materiales II; Circuitos electrónicos; Metodología e Instrumentación; Mecanismos y Vibraciones; Termodinámica; Electrónica I; Administración y Organización
+4: Mecánica de fluidos; Transferencia de calor; Sistemas eléctricos Automotriz; Diseño gestión y Dirección de talleres; Gestión de calidad; Ética y Axiología; Electrónica II; Autotrónica I; Hidráulica y Neumática; Seguridad e Higiene; Mecánica automotriz I
+5: Climatización automotriz; Autotrónica II; Mecánica automotriz II; Soldadura; Dinámica lateral vertical y Longitudinal; Metodología de la Investigación; Trucaje de motores; Autotrónica III; Proceso de manufactura Automotriz; Combustibles y Lubricantes
+== universidad-internacional-tres-fronteras | Ingeniería Civil | https://uninter.edu.py/wp-content/uploads/2022/11/Ing-Civil-Plan-de-Estudios-2022.pdf
+1: Física I; Álgebra I; Geometría I; Aritmética y Trigonometría; Idioma; Comunicación oral y escrita en lengua Castellana; Economía; Física II; Álgebra II; Geometría II; Cálculo I; Probabilidad y Estadística; Comunicación oral y escrita en lengua Guaraní; Ciencias Ambientales
+2: Física III; Cálculo II; Química general; Tecnología de la información y Comunicación; Contabilidad y Finanzas; Legislación; Física IV; Cálculo III; Dibujo Técnico I; Ciencias de los Materiales I; Circuitos eléctricos y Electrónicos
+3: Cálculo IV; Dibujo Técnico II; Fenómeno de Transporte; Ciencias de los Materiales II; Geotecnia I; Tecnologías de los Materiales; Estructuras I; Tecnología del Hº; Geotecnia II; Topografía; Administración y Organización
+4: Calor y Termodinámica; Vías de comunicación I; Estructura II; Construcciones I; Gestión de Calidad; Ética y Axiología; Vías de comunicación II; Hº Aº I; Construcciones II; Hidráulica I; Seguridad e Higiene
+5: Hidrotecnia; Hº Aº II; Estructura Metálicas y de Maderas; Hidráulica II; Metodología de Investigación; Puentes; Programación y control de Obras; Construcciones III; Saneamientos y Medio ambiente; Instalación de equipamientos y Edificios
+== universidad-internacional-tres-fronteras | Ingeniería Electromecánica | https://uninter.edu.py/wp-content/uploads/2022/11/Ing-Electromecanica-Plan-de-Estudios-2022.pdf
+1: Física I; Álgebra I; Geometría I; Aritmética y Trigonometría; Idioma; Comunicación oral y escrita en lengua Castellana; Economía; Física II; Álgebra II; Geometría II; Cálculo I; Probabilidad y Estadística; Comunicación oral y escrita en lengua Guaraní; Ciencias Ambientales
+2: Física III; Cálculo II; Química general; Tecnología de la información y Comunicación; Contabilidad y Finanzas; Legislación; Física IV; Cálculo III; Dibujo Técnico I; Ciencias de los Materiales I; Circuitos eléctricos I
+3: Cálculo IV; Dibujo Técnico II; Fenómeno de Transporte; Ciencias de los Materiales II; Circuitos electrónicos; Metodología e Instrumentación; Mecanismos y Vibraciones; Termodinámica; Circuitos eléctricos II; Administración y Organización
+4: Mecánica de fluidos; Transferencia de calor; Máquinas eléctricas I; Diseños de elementos de Máquinas; Gestión de calidad; Ética y Axiología; Máquinas hidráulicas; Instalaciones eléctricas; Máquinas eléctricas II; Máquinas térmicas; Seguridad e Higiene
+5: Organización y Mantenimiento industrial; Distribución de energía; Sub estaciones eléctricas; Soldadura y metalúrgica; Metodología de investigación; Refrigeración y aire acondicionado; Centrales eléctricas; Transición de Energía; Automatización y Control
+== universidad-internacional-tres-fronteras | Medicina | https://uninter.edu.py/wp-content/uploads/2022/11/Medicina-Plan-de-Estudios-2022-1.pdf
+1: Medicina de la comunidad; Informática; Biofísica; Inglés médico; Biología y Genética; Anatomía humana; Histología
+2: Parasitología clínica; Embriología; Bioestadística; Metodología de la Investigación I; Salud pública; Primeros auxilios; Guaraní; Fisiología humana; Bioquímica; Microbiología e Inmunología; Promoción de la Salud
+3: Medicina por Imágenes; Epidemiología; Metodología de la Investigación II; Anatomía patológica; Patología quirúrgica; Fisiopatología; Patología médica I; Patología médica II
+4: Técnica quirúrgica; Urología; Psiquiatría; Ética médica y Bioética; Traumatología y Ortopedía; Neumología; Oncología; Psicología médica; Semiología médica; Semiología quirúrgica; Farmacología
+5: Medicina legal; Oftalmología; Otorrinolaringología; Administración en Salud; Dermatología; Toxicología; Clínica médica; Clínica quirúrgica; Ginecología y Obstetricia; Pediatría
+6: Cirugía
+== universidad-nacional-de-pilar | Ingeniería Agropecuaria | http://agropecuarias.unp.edu.py/?page_id=39
+1: Botánica General; Química Biológica; Zoología; Matemática; Física; Informática; Anatomía Animal; Ecología General y Climatología; Dibujo Técnico y Construcciones Rurales; Metodología de Estudio y Trabajo Intelectual
+2: Genética; Botánica Sistemática; Economía; Estadística; Edafología; Fisiología Vegetal; Topografía; Microbiología; Fisiología Animal; Portugués
+3: Zootecnia General; Administración Rural; Fertilidad de Suelo; Fitotecnia I; Entomología; Fitopatología; Parasitología Animal; Farmacología y Terapéutica Animal; Olericultura
+4: Conservación de Suelo; Metodología Investigación I y II; Legislación Rural; Elab. y Eval. Proyecto; Análisis y Diseño Experimental; Silvicultura; Hidráulica y Manejo de Agua; Sociología y Extensión Rural
+5: Terapéutica Vegetal; Industrias Agrícolas; Fruticultura; Fitotecnia II; Metodología Investigación III; Nutrición Praderas y Forrajes; Economía de la Producción; Zootecnia II; Zootecnia Especial; Producción Láctea y derivados; Granja
+== universidad-nacional-de-pilar | Ciencias de la Educación | https://humanidades.unp.edu.py/wp-content/uploads/2024/06/PENSUM-CURRICULAR-DE-LA-LICENCIATURA-DE-CIENCIAS-DE-LA-EDUCACION.pdf
+1: Cultura Paraguaya; Antropología; Pedagogía; Biología de la Educación; Psicología Evolutiva; Lengua Española; Introducción a las ciencias de la Educación; Matemática; Lógica
+2: Psicología de la Educación; Proyectos Educativos I; Sociología de la Educación; Metodología de la Investigación Educativa; Filosofía de la Educación; Didáctica General y Especial; Evaluación del Aprendizaje; Ecología Cultural y Regional; Guaraní
+3: Metodología de la Investigación; Historia de la Educación; Ética; Orientación Educacional y Vocacional; Estadística Aplicada a la Educación I; Proyectos Educativos II; Administración y Gestión Educacional; Curriculum Educacional; Didáctica de la Educación Superior
+4: Educación permanente y de adulto; Proyectos Educativos III; Evaluación Institucional; Estadística Aplicada a la Educación II

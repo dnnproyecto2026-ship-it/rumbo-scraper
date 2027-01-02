@@ -1,0 +1,74 @@
+universidad;carrera;posgrado_id;donde_buscar;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas
+UCES;Maestría en Gobierno y Gestión de la Educación;2d9edfc3-dd55-4ae7-a16f-652fda0482e8;https://www.uces.edu.ar/carreras-posgrados/ciencias-de-la-educacion/maestria-gobierno-gestion-educacion;https://w.uces.edu.ar/wp-content/uploads/2019/02/Maestria_en_Gobierno_y_Gestion_de_la_Educacion_07-26.pdf;"1 | Políticas Públicas y Estado
+1 | Gestión de la Educación y Gobierno
+1 | Economía y financiamiento de la Educación
+1 | Política y Legislación de la Educación Argentina
+1 | Historia de la Educación Argentina
+1 | Investigación educativa
+2 | Taller Específico para la Tesis
+2 | Seminario de Profundización para la Tesis
+2 | Sistemas Educativos Comparados
+2 | Carrera y Políticas Docentes
+2 | Legislación Educativa
+2 | Gestión de los sistemas de Información
+2 | Investigación y estadística Educativa
+2 | Elaboración de Indicadores de Calidad
+2 | Diseño curricular por competencias y Gestión del Aprendizaje
+2 | Innovación en Evaluación de los Aprendizajes
+2 | Tecnologías de la información y Comunicación
+2 | Problemática Actual del Nivel Superior no Universitario
+2 | Prospectiva de la Gestión de la Educación Superior
+2 | Aseguramiento interno y externo de la Calidad";lector plan de la carrera UCES (Claude);;"Folleto oficial enlazado en Descargar PDF de la ficha: 6 asignaturas obligatorias de primer año, taller y seminario de tesis y las 12 asignaturas presenciales optativas que lista para los seminarios taller de segundo año; plan semiestructurado de 20 meses."
+UCES;Maestría en Negocios Internacionales-Binacional;641b4f0b-76a1-441d-8724-a2f3b732f519;https://www.uces.edu.ar/carreras-posgrados/ciencias-de-la-administracion-comunicacion-y-negocios/maestria-binacional;https://w.uces.edu.ar/wp-content/uploads/2013/08/Maestria_en_Negocios_Internacionales_Binacional_08-26.pdf;"1 | Operatoria del Comercio Internacional
+1 | Marketing Internacional
+1 | Comercio Internacional
+1 | Gestión Estratégica de RR. HH.
+1 | Derecho de los Negocios Internacionales
+1 | Economía Internacional Monetaria
+1 | Evaluación de Inversiones
+2 | Alianzas, Fusiones y adquisiciones
+2 | Finanzas Corporativas e internacionales
+2 | Introducción a la negociación
+2 | Negociación Estratégica
+2 | Taller de Tesis anual
+2 | Principles of Accounting and ‘Controlling’
+2 | World Economics: Current Issues
+2 | Financial Reporting
+2 | Quantitative Analytical Methods
+2 | Business Research
+2 | Strategic Management";lector plan de la carrera UCES (Claude);;"Folleto oficial enlazado en la ficha: asignaturas 1.1 a 1.8 y 2.1 a 2.13 (Argentina y Hochschule Mainz); sin el taller 1.5 de producciones escritas (nombre partido en la tabla), nivelaciones, cursos de idioma, talleres de docentes de Mainz sin nombre, programa de desarrollo profesional ni trabajo final."
+UCES;Doctorado en Salud Pública;96336510-ec15-4f4d-834e-4811817b2260;https://www.uces.edu.ar/carreras-posgrados/ciencias-de-la-salud/doctorado-salud-publica;https://w.uces.edu.ar/wp-content/uploads/2016/07/Doctorado_en_Salud_Publica_04-26.pdf;"1 | Bioestadística
+1 | Economía de la Salud
+1 | Epidemiología
+1 | Epistemología
+1 | Filosofía y Bioética
+1 | Metodología de la Investigación
+1 | Sistemas de salud
+2 | Cultura y Salud
+2 | Determinantes sociales de la Salud
+2 | Sistemas de información en epidemiología
+2 | Epidemiología de la Salud Mental
+2 | Salud internacional
+2 | Administración y gestión en salud
+2 | Debates y dilemas éticos actuales en el ámbito de la salud
+2 | Modelos de financiamiento de los sistemas de salud
+2 | Políticas comparadas en salud
+2 | Derecho de la Salud
+2 | Derecho de los pacientes
+2 | El derecho del trabajo y los profesionales de la salud";lector plan de la carrera UCES (Claude);;"Folleto oficial enlazado en la ficha: 7 materias obligatorias para ambas orientaciones y las optativas de segundo año que nombra para Epidemiología (5) y Sistemas y servicios de salud (7); plan semiestructurado."
+USAL;Maestría en Corrección de Textos;a91bafe6-59e6-413b-82bc-d8616260de1c;https://www.usal.edu.ar/fhleo/propuesta/maestria-en-correccion-de-textos-a-distancia/;https://www.usal.edu.ar/fhleo/propuesta/maestria-en-correccion-de-textos-a-distancia/;"Normativa del Español
+Gramática de la Lengua Española
+Corrección de Textos Académicos
+Escritura Académica
+Correctología
+Análisis del Discurso
+Corrección Ortotipográfica
+Herramientas Digitales en la Corrección de Textos
+Corrección de Textos Literarios
+Corrección de Textos Periodísticos y Publicitarios en la Era Digital
+Corrección de Textos Jurídicos y Administrativos
+Seminario de Actualización I
+Seminario de Actualización II
+Taller de TFM
+Actividades de Investigación
+Seminario Filosófico-Teológico";lector plan de la carrera USAL (Claude);;"Tabla Plan de estudios de la ficha (actividad curricular, horas y créditos), sin el Trabajo Final de la Maestría ni los totales; la tabla no da año."

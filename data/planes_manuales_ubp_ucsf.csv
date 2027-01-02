@@ -1,0 +1,36 @@
+universidad;carrera;posgrado_id;donde_buscar;link_del_plan_usado;materias (una por renglón: año | nombre);cargado_por;revisado_por;notas
+UBP;Maestría en Dirección y Gestión de Recursos Humanos;7f2e64f7-af4f-4767-9af0-bfccf228d30e;https://www.ubp.edu.ar/carreras/maestria-en-recursos-humanos;https://www.ubp.edu.ar/carreras/maestria-en-recursos-humanos;"Gestión del conocimiento y aprendizaje organizacional
+Liderazgo y negociación
+Sostenibilidad
+Gestión de las comunicaciones
+Comportamiento organizacional
+Gestión de empleos
+Gestión de la innovación y emprendedorismo
+Administración estratégica
+Gestión de la diversidad, equidad e inclusión
+Compensaciones y beneficios
+Gestión del talento
+Gestión del clima y compromiso
+Gestión por competencias
+Gestión del desempeño
+Analíticas de recursos humanos
+Dirección estratégica de RRHH
+Análisis organizacional y gestión del cambio
+Metodología y trabajo final";lector plan de la carrera UBP (Claude);;"Sección CONTENIDOS de la ficha: Módulos 1 a 18 con sus temas; se cargan los nombres de los módulos (en mayúsculas en la fuente), no los temas. La ficha no reparte los módulos por año."
+UCSF;Especialización en Gestión Integral del Hábitat;1a6352cf-376d-43a7-9f19-b0d199594d6e;https://www.ucsf.edu.ar/posgrados/especializacion-en-gestion-integral-del-habitat/;https://www.ucsf.edu.ar/wp-content/uploads/2026/11/Esp.-en-gestion-del-habitat.pdf;"Desarrollo, sociedad y hábitat
+Fundamentos y visión integral de la problemática del hábitat
+Problemática habitacional, derecho a la ciudad y políticas habitacionales
+Procesos de urbanización y estructuración del territorio
+Gestión local del hábitat
+Derecho urbanístico en Argentina
+Marco legal vigente para políticas locales de hábitat
+Hábitat y financiamiento urbano
+Sustentatibilidad ambiental y derechos difusos
+Estadísticas e indicadores de la situación habitacional
+Herramientas y métodos de información
+Herramientas para políticas locales de suelo
+Tecnologías constructivas y modalidades productivas para vivienda
+Cogestión y producción participativa del hábitat
+Estrategias económico financieras para proyectos de hábitat
+Formulación de proyectos de hábitat
+Taller de práctica integradora";lector plan de la carrera UCSF (Claude);;"Folleto oficial (2026/11) enlazado en Descargá el folleto de la ficha: Módulo de Formación Básica (I a IX) y de Formación Específica (X a XVII), sin los números romanos; cursado de 16 meses, sin reparto por año. La ficha HTML da tres nombres algo distintos (Marco legal ... del hábitat, Sustentabilidad ambiental y derechos humanos, Herramientas y métodos de información territorial) y el verificador no la lee bien (pega el romano 'I- ' a la palabra): se usa el folleto, literal (Sustentatibilidad)."

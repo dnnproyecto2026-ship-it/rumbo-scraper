@@ -1,6 +1,8 @@
 import unittest
+from unittest import mock
 
 from rumbo_scraper import verificacion as v
+from rumbo_scraper.database import planes_manuales
 from rumbo_scraper.database.planes_manuales import materias_de, revisar
 
 
@@ -55,6 +57,16 @@ class Revisar(unittest.TestCase):
                                "Curricular"), self.UNIVERSIDAD, set(), _Fuentes("\n".join(self.MATERIAS[:-1])))
         self.assertIn("Materia Numero 13", motivo)
 
+
+    def test_only_the_accepted_name_of_that_career_and_document_may_be_missing(self):
+        carrera = self.carrera("Licenciatura en Criminología – Ciclo de Complementación Curricular")
+        aceptados = {("c", self.FILA["link_del_plan_usado"]): frozenset({"Materia Numero 13"})}
+        with mock.patch.object(planes_manuales, "ACEPTADOS_SIN_LEER", aceptados):
+            def motivo(carrera, leidas):
+                return revisar(self.FILA, carrera, self.UNIVERSIDAD, set(), _Fuentes("\n".join(leidas)))[0]
+            self.assertEqual(motivo(carrera, self.MATERIAS[:-1]), "")
+            self.assertIn("Materia Numero 12", motivo(carrera, self.MATERIAS[:-2]))
+            self.assertIn("Materia Numero 13", motivo({**carrera, "id": "otra"}, self.MATERIAS[:-1]))
 
     def test_a_document_that_says_it_is_a_completion_cycle_is_judged_as_one(self):
         fila = {**self.FILA, "link_del_plan_usado": "https://www.usal.edu.ar/plan.pdf"}
