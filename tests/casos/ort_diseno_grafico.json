@@ -1,0 +1,13 @@
+{
+ "clave": "UY:ort:grado:diseno-grafico",
+ "sitio": "ort.edu.uy",
+ "url": "https://fd.ort.edu.uy/licenciatura-en-diseno-grafico",
+ "programa": "Licenciatura en Diseño Gráfico",
+ "nivel": "grado",
+ "esperado": {
+  "modalidad": "Presencial"
+ },
+ "callados": [],
+ "pendiente": [],
+ "html": "<html><head><title>Licenciatura en Diseño Gráfico</title></head><body><main><h1>Licenciatura en Diseño Gráfico</h1><p>Modalidad de cursado</p><p>La carrera se dicta de forma presencial. Las instancias de evaluación obligatorias podrán realizarse mediante entrega digital y/o presencial.</p></main></body></html>"
+}

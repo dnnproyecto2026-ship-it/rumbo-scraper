@@ -9,9 +9,9 @@ No lleva claves, correos, direcciones de servidores ni rutas. De las páginas le
 - **Versión:** `version` es 1. Si es otra, mostrá "esta página necesita actualizarse" y no adivines.
 - **Andando o sin señal:** compará la hora de ahora con `senal.ultima_senal`. Si pasaron más de `senal.sin_senal_despues_de_seg` segundos, es "Sin señal desde…", diga lo que diga el resto. Si no, `senal.en_pausa` dice "En pausa", y si tampoco, "Andando". Nunca lo deduzcas de que el archivo exista.
 - **Horas:** todas en UTC (terminan en `Z`). Mostralas en hora argentina.
-- **Texto:** todo va como texto, nunca como HTML. `porque`, `nota`, `que_lee`, `resultado` y `evidencia` los escribió un modelo o una página ajena.
+- **Texto:** todo va como texto, nunca como HTML. `porque`, `nota`, `espera`, `que_lee`, `resultado` y `evidencia` los escribió un modelo o una página ajena.
 - **Enlaces:** solo `https://` o `http://`, con `rel="noopener noreferrer nofollow"`.
-- **Vacíos:** cualquier lista puede venir vacía; `turno`, `medido`, `nota`, `haciendo`, `cobertura` y los porcentajes pueden ser `null` ("sin medir").
+- **Vacíos:** cualquier lista puede venir vacía; `turno`, `medido`, `nota`, `espera`, `haciendo`, `cobertura` y los porcentajes pueden ser `null` ("sin medir").
 
 ## Qué trae
 
@@ -25,7 +25,7 @@ No lleva claves, correos, direcciones de servidores ni rutas. De las páginas le
 | `umbrales` | lo que hace falta para aprobar un país |
 | `rondas` | todas las cerradas, de la más vieja a la más nueva, para el gráfico de las dos medidas |
 | `causas` | por qué no salió lo que no salió, con sitios y páginas de ejemplo |
-| `paises` | los seis, con su estado, sus lecturas y cuántos programas ya tienen cada dato |
+| `paises` | los seis, con su estado, sus lecturas y cuántos programas ya tienen cada dato. `espera` dice qué necesita el que está frenado (una persona, o el líder sin sesión o sin cuota), o `null` |
 | `agentes` | los 34: `haciendo` es lo que hace ahora, o `null` si está libre |
 | `aprobados` | el total y los últimos 60 datos, cada uno con su página oficial y su evidencia. Están aprobados por el auditor y **no publicados** |
 | `lectores` | los que escribió el modelo: `a_prueba`, `adoptado`, `deshecho` o `propuesto` |

@@ -84,10 +84,12 @@ class Despachador:
         cerrar: tuple[str, dict | None, str] | None = None
         try:
             try:
+                if tarea["tipo"] in ("leer", "revisar", "vigilar") and (porque := cola.bloqueada(tarea["datos"].get("url") or "")):
+                    raise Bloqueado(porque, sitio=False)   # (it already said no: it is not asked to say it twice)
                 cerrar = getattr(self, f"_{tarea['tipo']}" if tarea["estado"] != c.EN_AUDITORIA else "_auditar")(cola, tarea, lector)
             except Bloqueado as no:
                 if no.sitio:
-                    cola.bloquear(tarea["dominio"], self.cfg["cortesia"]["bloqueo_dias"], str(no))
+                    cola.bloquear(tarea["datos"].get("url") or "https://" + (tarea["datos"].get("sitio") or tarea["dominio"]), self.cfg["cortesia"]["bloqueo_dias"], str(no))
                 cerrar = (c.BLOQUEADA, None, str(no))
             except NoEsta as no:
                 cerrar = (c.SIN_DATO, None, str(no))
@@ -100,13 +102,13 @@ class Despachador:
                 motivo = str(error) if isinstance(error, Pasajero) else f"{type(error).__name__}: {error}"[:300]
                 if cola.reintentar(tarea, motivo, self.cfg["cola"]["espera_base_seg"]) == c.FALLIDA:
                     if tarea["tipo"] == "leer":
-                        self._frenar(cola, tarea["dominio"])
+                        self._frenar(cola, tarea["datos"]["url"])
                     elif self.por_rondas and tarea["tipo"] in ("lector", "decidir"):
                         rondas.no_salio(cola, tarea, motivo)
                 return
             cola.cerrar_tarea(tarea, *cerrar)
             if tarea["tipo"] == "leer" and cerrar[0] in (c.SIN_DATO, c.BLOQUEADA):
-                self._frenar(cola, tarea["dominio"])
+                self._frenar(cola, tarea["datos"]["url"])
         except c.LeasePerdido:
             cola.evento(tarea["agente"], "llegó tarde: la tarea ya era de otro", tarea["id"])
         finally:
@@ -114,10 +116,13 @@ class Despachador:
             lector.cerrar()
             cola.cerrar()
 
-    def _frenar(self, cola: c.Cola, sitio: str) -> None:
+    def _frenar(self, cola: c.Cola, url: str) -> None:
         """A site that forbids, does not answer or gives nothing keeps no more readers: what was left of it is put away, and a later plan asks again."""
-        if sitio and (porque := planes.apartados(cola, self.cfg, self.version).get(sitio)):
-            n = len(cola.db.execute("update tareas set estado = 'guardada', motivo = ?, actualizada = ? where dominio = ? and estado = 'pendiente' and tipo = 'leer' returning id",
+        fuera = planes.apartados(cola, self.cfg, self.version)
+        if porque := planes.apartado(fuera, url):
+            # (Its house, or every house of its domain.)
+            sitio, suyas = (c.casa(url), "casa(json_extract(datos, '$.url'))") if c.casa(url) in fuera else (planes.dominio(url), "dominio")
+            n = len(cola.db.execute("update tareas set estado = 'guardada', motivo = ?, actualizada = ? where " + suyas + " = ? and estado = 'pendiente' and tipo = 'leer' returning id",
                                     (f"sitio apartado: {porque}"[:300], cola.reloj(), sitio)).fetchall())
             if n:
                 cola.evento("GES", "sitio apartado", detalle=f"{sitio}: {porque}; {n} páginas quedan para después")
@@ -494,8 +499,10 @@ class Despachador:
         except OSError as error:
             raise SystemExit("ya hay un despachador corriendo") from error
         self.cola.recuperar(todas=True)
+        self.cola.bloqueos_por_casa()
         if self.por_rondas:
             rondas.preparar(self.cola)
+            rondas.destrabar(self.cola, self.cfg)
             rondas.cambio_el_codigo(self.cola, self.cfg, self.carpeta)
         self.cola.evento("GES", "despachador en marcha")
         lugares = {k: self.cfg["concurrencia"][k] for k in ("auditores", "lectores", "ia")}

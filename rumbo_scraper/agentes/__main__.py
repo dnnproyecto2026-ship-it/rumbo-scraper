@@ -122,6 +122,8 @@ def main(argv: list[str] | None = None) -> int:
         print("COLA" + (f", última señal hace {max(0, int(cola.reloj() - latido))} segundos" if latido else ", sin señal todavía") + f". IA {'prendida' if cfg['ia']['activa'] else 'apagada'}"
               f", lectores {'a prueba solos' if cfg['ia']['adoptar_lectores'] else 'los revisa una persona'}, producción {'prendida' if cfg['produccion']['habilitada'] else 'apagada'}")
         print(" · ".join(f"{e} {cuentas[e]}" for e in c.ESTADOS if e in cuentas) or "la cola está vacía")
+        if cfg["ia"]["activa"] and (cola.ajuste("sin_cuota_hasta") or 0) > cola.reloj():
+            print(f"EL LÍDER NO PUEDE TRABAJAR: {cola.ajuste('sin_ia_porque') or 'sin cuota'}. Se prueba de nuevo en {int((cola.ajuste('sin_cuota_hasta') - cola.reloj()) // 60) + 1} minutos")
         print(f"tokens usados: {cola.gastado()['tokens']} en {cola.gastado()['llamadas']} llamadas" + ("   EN PAUSA" if (a.carpeta / "PAUSA").exists() else ""))
     elif a.orden == "ver":
         print(json.dumps(cola.leer(a.tarea), ensure_ascii=False, indent=2))

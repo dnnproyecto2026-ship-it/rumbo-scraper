@@ -66,15 +66,20 @@ def _la_nombra(p: Programa) -> bool:
 
 
 def apartados(cola: c.Cola, cfg: dict[str, Any], version: str) -> dict[str, str]:
-    """Site -> why it is not asked now: a person or the lead dropped it, it forbids it, it does not answer, or it has given nothing in several reads."""
+    """Site -> why it is not asked now: a person or the lead dropped it, it forbids it, it does not answer, or it has given nothing in several reads.
+
+    Each house (``c.casa``) answers for itself: one faculty that refuses says nothing of the other twelve of its university. Three houses of one
+    domain set apart, and none that gave anything, and the whole domain is: a platform with a hundred schools is not asked a hundred times."""
     ahora, f = cola.reloj(), cfg["freno"]
     salida = {d: f"descartado: {porque}" for d, porque in (cola.ajuste("descartados") or {}).items()}
     for x in cola.db.execute("select dominio, motivo from dominios where bloqueado_hasta > ?", (ahora,)):
         salida.setdefault(x["dominio"], x["motivo"] or "el sitio no deja leer")
     datos: dict[str, Counter] = {}
-    for x in cola.db.execute("select dominio, estado, actualizada, json_extract(datos, '$.version') v, " + " or ".join(["motivo like ?"] * len(AJENA)) + " ajena, count(*) n "
-                             "from tareas where tipo = 'leer' and dominio <> '' group by dominio, estado, v, ajena, actualizada > ?", (*AJENA, ahora - f["sitio_caido_horas"] * 3600)):
-        n = datos.setdefault(x["dominio"], Counter())
+    de: dict[str, str] = {}
+    for x in cola.db.execute("select casa(json_extract(datos, '$.url')) casa, dominio, estado, actualizada, json_extract(datos, '$.version') v, " + " or ".join(["motivo like ?"] * len(AJENA)) + " ajena, count(*) n "
+                             "from tareas where tipo = 'leer' and dominio <> '' group by casa, dominio, estado, v, ajena, actualizada > ?", (*AJENA, ahora - f["sitio_caido_horas"] * 3600)):
+        de[x["casa"]] = x["dominio"]
+        n = datos.setdefault(x["casa"], Counter())
         if x["estado"] in (c.APROBADA, c.EN_STAGING, c.PUBLICADA, c.RECHAZADA):
             n["con"] += x["n"]
         elif x["estado"] == c.BLOQUEADA:
@@ -94,7 +99,16 @@ def apartados(cola: c.Cola, cfg: dict[str, Any], version: str) -> dict[str, str]
             salida[d] = f"{n['sin']} lecturas y ningún dato"
         elif n["ajenas"] >= f["lecturas_ajenas"]:
             salida[d] = f"{n['ajenas']} páginas y ninguna era la de la carrera"
+    dan, cerradas = {de[d] for d, n in datos.items() if n["con"]}, Counter(dominio("https://" + d) for d in salida)
+    for d, n in cerradas.items():
+        if n >= f["casas_de_un_dominio"] and d not in dan:
+            salida.setdefault(d, f"{n} sitios de ese dominio apartados y ninguno dio un dato")
     return salida
+
+
+def apartado(fuera: dict[str, str], url: str) -> str | None:
+    """Why that address is not asked now: its house is set apart, or its whole domain is."""
+    return fuera.get(c.casa(url)) or fuera.get(dominio(url))
 
 
 def candidatos(cola: c.Cola, pais: str, programas: list[Programa], fuentes: Fuentes, cfg: dict[str, Any], reserva: dict[str, float], version: str) -> tuple[list[Programa], list[Programa]]:
@@ -133,11 +147,11 @@ def candidatos(cola: c.Cola, pais: str, programas: list[Programa], fuentes: Fuen
                     or any(x in url for x in evitar.get(d, []))):
             url = ""
         if url and fuentes.sitio_de(p.codigo, url):
-            if reserva.get(d, 0) <= ahora and d not in fuera:
+            if reserva.get(d, 0) <= ahora and not apartado(fuera, url):
                 con.append(replace(p, url=url))
         elif p.codigo in fuentes.sitio and p.clave not in buscadas:
             d = dominio("https://" + fuentes.sitio[p.codigo])
-            if reserva.get(fuentes.sitio[p.codigo], 0) <= ahora and d not in fuera and not (d.rsplit(".", 1)[-1] in _TLD and d.rsplit(".", 1)[-1] != pais.lower()):
+            if reserva.get(fuentes.sitio[p.codigo], 0) <= ahora and not apartado(fuera, "https://" + fuentes.sitio[p.codigo]) and not (d.rsplit(".", 1)[-1] in _TLD and d.rsplit(".", 1)[-1] != pais.lower()):
                 sin.append(replace(p, url=""))
     return con, sin
 

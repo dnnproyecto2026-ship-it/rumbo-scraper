@@ -69,7 +69,7 @@ _ROTULO_TITULO = re.compile(r"\btitul(?:o|os|acion)\b|\bgrado academico\b|\begre
 _UN_GRADO = re.compile(r"\b(?:licenciad|ingenier[oa]|profesor|tecnic[oa]|contador|abogad|arquitect[oa]|medic[oa]|odontolog[oa]|psicolog[oa]|farmaceutic|bioquimic[oa]|enfermer[oa]|"
                        r"veterinari[oa]|notari[oa]|escriban|traductor|analista|disenador|nutricionista|kinesiolog[oa]|fisioterapeuta|obstetr|economista|administrador)")
 _UN_POSGRADO = re.compile(r"\b(?:magister|master|maestr[oa]\b|doctor|especialista|diplomad)")
-_ROTULO_MODALIDAD = re.compile(r"\bmodalidad(?:es)?\b|\bcursad[ao]\b|\bdictado\b")
+_ROTULO_MODALIDAD = re.compile(r"\bmodalidad(?:es)?\b|\bcursad[ao]\b|\bdictado\b|\bse (?:dicta|cursa|imparte)\b")
 
 
 def _duraciones(t: str) -> list[tuple[float, str]]:

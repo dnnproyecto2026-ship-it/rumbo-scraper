@@ -195,6 +195,7 @@
    "aprobadas": 31,
    "rechazadas": 3,
    "sin_dato": 47,
+   "espera": null,
    "bloqueadas": 29,
    "fallidas": 14,
    "cobertura": {
@@ -214,6 +215,7 @@
    "aprobadas": 0,
    "rechazadas": 0,
    "sin_dato": 0,
+   "espera": null,
    "bloqueadas": 0,
    "fallidas": 0,
    "cobertura": {
@@ -233,6 +235,7 @@
    "aprobadas": 59,
    "rechazadas": 0,
    "sin_dato": 182,
+   "espera": null,
    "bloqueadas": 4,
    "fallidas": 0,
    "cobertura": {
@@ -252,6 +255,7 @@
    "aprobadas": 23,
    "rechazadas": 15,
    "sin_dato": 88,
+   "espera": null,
    "bloqueadas": 0,
    "fallidas": 28,
    "cobertura": {
@@ -271,6 +275,7 @@
    "aprobadas": 1,
    "rechazadas": 0,
    "sin_dato": 9,
+   "espera": null,
    "bloqueadas": 0,
    "fallidas": 0,
    "cobertura": {
@@ -290,6 +295,7 @@
    "aprobadas": 9,
    "rechazadas": 3,
    "sin_dato": 76,
+   "espera": null,
    "bloqueadas": 0,
    "fallidas": 2,
    "cobertura": {

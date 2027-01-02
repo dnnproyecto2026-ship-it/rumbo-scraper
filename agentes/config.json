@@ -12,7 +12,7 @@
     "umbrales": {"correccion": 95, "rendimiento": 80, "paginas_utiles": 70, "muestra_min": 15},
     "max_sin_muestra": 4, "max_sin_mejora": 3, "casos_por_sitio": 3, "casos_por_pais": 300
   },
-  "freno": {"lecturas_sin_dato": 5, "lecturas_ajenas": 8, "lecturas_bloqueadas": 2, "lecturas_fallidas": 1, "sitio_caido_horas": 24},
+  "freno": {"lecturas_sin_dato": 5, "lecturas_ajenas": 8, "lecturas_bloqueadas": 2, "lecturas_fallidas": 1, "sitio_caido_horas": 24, "casas_de_un_dominio": 3},
   "expectativas": {"leidas_con_dato_pct": 50, "aprobadas_pct": 85, "errores_pct_max": 15, "tokens_max": 0},
   "vigilancia": {"cada_dias": 14, "descanso_seg": 300},
   "reserva": {"dias": 2, "traer_main_horas": 1},
@@ -22,7 +22,8 @@
     "tokens_por_dia": 300000,
     "llamadas_por_dia": {"capaz": 4, "barato": 40},
     "turnos_max": {"capaz": 6, "barato": 20},
-    "pausa_sin_cuota_seg": 1800
+    "pausa_sin_cuota_seg": 1800,
+    "pausa_sin_sesion_seg": 300
   },
   "lineas_existentes": {"activas": false, "maximo": 1},
   "lotes": {"max_instituciones": 8, "min_datos": 1, "max_pisados_pct": 0},

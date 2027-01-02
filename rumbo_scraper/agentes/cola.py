@@ -18,8 +18,12 @@ import sqlite3
 import time
 import uuid
 from contextlib import contextmanager
+from functools import lru_cache
 from pathlib import Path
 from typing import Any, Iterable, Iterator
+from urllib.parse import urlsplit
+
+from rumbo_scraper.verificacion import dominio as dominio_de
 
 CARPETA = Path(__file__).resolve().parents[2] / "maquina_fija" / "agentes"
 
@@ -69,6 +73,14 @@ create table if not exists lectores (
 """
 
 
+@lru_cache(maxsize=20000)
+def casa(url: str | None) -> str:
+    """Who answers at an address: ``fi.uba.ar`` and ``derecho.uba.ar`` are two houses of uba.ar, each with its own robots.txt and its own yes or no.
+    The bare domain is its "www", so that it is never mistaken for all of them."""
+    host = (urlsplit(url or "").hostname or "").lower().removeprefix("www.")
+    return f"www.{host}" if host and host == dominio_de(url) else host
+
+
 class LeasePerdido(RuntimeError):
     """The task is no longer this worker's: its lease ended and someone else may have it."""
 
@@ -80,6 +92,7 @@ class Cola:
         self.reloj = reloj
         self.db = sqlite3.connect(self.ruta, timeout=30, isolation_level=None)
         self.db.row_factory = sqlite3.Row
+        self.db.create_function("casa", 1, casa, deterministic=True)
         self.db.execute("pragma busy_timeout = 30000")
         self.db.execute("pragma journal_mode = wal")
         self.db.execute("pragma synchronous = full")  # (the VPS may lose power: a closed task stays closed)
@@ -211,12 +224,38 @@ class Cola:
             self.db.execute("insert into dominios (dominio, proximo) values (?, ?) on conflict (dominio) do update set proximo = max(proximo, excluded.proximo)",
                             (dominio, self.reloj() + segundos))
 
-    def bloquear(self, dominio: str, dias: float, motivo: str) -> None:
-        """A site that said no is left alone: nobody looks for another way in."""
+    def bloquear(self, url: str, dias: float, motivo: str) -> None:
+        """The house that said no is left alone: nobody looks for another way in. Its neighbours under the same domain are asked on their own."""
+        suya = casa(url)
         self.db.execute("insert into dominios (dominio, bloqueado_hasta, motivo) values (?, ?, ?) on conflict (dominio) do update "
-                        "set bloqueado_hasta = excluded.bloqueado_hasta, motivo = excluded.motivo", (dominio, self.reloj() + dias * 86400, motivo))
-        self.db.execute("update tareas set estado = 'bloqueada', motivo = ?, actualizada = ? where dominio = ? and estado = 'pendiente'",
-                        (motivo, self.reloj(), dominio))
+                        "set bloqueado_hasta = excluded.bloqueado_hasta, motivo = excluded.motivo", (suya, self.reloj() + dias * 86400, motivo))
+        self.db.execute("update tareas set estado = 'bloqueada', motivo = ?, actualizada = ? where estado = 'pendiente' and casa(json_extract(datos, '$.url')) = ?",
+                        (motivo, self.reloj(), suya))
+
+    def bloqueada(self, url: str) -> str | None:
+        """Why that house is not asked now, if it is not."""
+        fila = self.db.execute("select motivo from dominios where dominio = ? and bloqueado_hasta > ?", (casa(url), self.reloj())).fetchone()
+        return (fila["motivo"] or "el sitio no deja leer") if fila else None
+
+    def bloqueos_por_casa(self) -> int:
+        """Once: a "no" used to close the whole domain. Where one house had been asked it stays its own; where several had, nobody knows whose
+        it was, so each is asked one more time and answers for itself."""
+        if self.ajuste("bloqueos_por_casa"):
+            return 0
+        n = 0
+        with self.transaccion() as db:
+            for d in db.execute("select * from dominios where bloqueado_hasta > ?", (self.reloj(),)).fetchall():
+                casas = [f["h"] for f in db.execute("select distinct casa(json_extract(datos, '$.url')) h from tareas where dominio = ? and estado = 'bloqueada' and "
+                                                    "json_extract(datos, '$.url') is not null", (d["dominio"],))]
+                db.execute("update dominios set bloqueado_hasta = 0, motivo = null where dominio = ?", (d["dominio"],))
+                if len(casas) > 1:
+                    n += len(db.execute("update tareas set estado = 'guardada', motivo = 'cada sitio de ese dominio contesta por su cuenta', actualizada = ? where dominio = ? and "
+                                        "estado = 'bloqueada' and tipo = 'leer' returning id", (self.reloj(), d["dominio"])).fetchall())
+                else:
+                    db.execute("insert or replace into dominios (dominio, bloqueado_hasta, motivo) values (?, ?, ?)",
+                               (casas[0] if casas else casa("https://" + d["dominio"]), d["bloqueado_hasta"], d["motivo"]))
+        self.ajuste("bloqueos_por_casa", self.reloj())
+        return n
 
     # ------------------------------------------------------------------ log, settings, tokens
     def _evento(self, agente: str, que: str, tarea_id: str | None = None, detalle: str | None = "") -> None:

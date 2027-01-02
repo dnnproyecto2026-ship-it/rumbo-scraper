@@ -22,7 +22,7 @@ from pathlib import Path
 from typing import Any, Callable
 
 from rumbo_scraper.agentes import cola as c
-from rumbo_scraper.agentes import lectores, planes, segunda
+from rumbo_scraper.agentes import ia, lectores, planes, segunda
 from rumbo_scraper.agentes.organigrama import PAISES, POR_CODIGO
 
 CODIGO = Path(__file__).resolve().parents[2]
@@ -36,11 +36,21 @@ _RIGE = ("agentes/lectura.py", "agentes/segunda.py", "agentes/auditoria.py", "ag
 
 def version(carpeta: Path) -> str:
     """What decides how a page is chosen and read. When it changes, what failed is worth asking once more."""
-    base = CODIGO / "rumbo_scraper"
-    h = hashlib.sha256()
-    for x in [*(base / r for r in _RIGE), *sorted((base / "parsers").glob("*.py")), *sorted((Path(carpeta) / "lectores").glob("*.py"))]:
+    h = hashlib.sha256(_CODIGO_DE_ESTE_PROCESO)
+    for x in sorted((Path(carpeta) / "lectores").glob("*.py")):
         h.update(x.name.encode() + b"\0" + x.read_bytes())
     return h.hexdigest()[:12]
+
+
+def _huella_del_codigo(base: Path) -> bytes:
+    h = hashlib.sha256()
+    for x in [*(base / r for r in _RIGE), *sorted((base / "parsers").glob("*.py"))]:
+        h.update(x.name.encode() + b"\0" + x.read_bytes())
+    return h.digest()
+
+
+# Read once: between a ``git pull`` and the restart, the process that is running still reads pages with the code it started with.
+_CODIGO_DE_ESTE_PROCESO = _huella_del_codigo(CODIGO / "rumbo_scraper")
 
 
 def _fila(f: Any) -> dict[str, Any] | None:
@@ -58,14 +68,14 @@ def historia(cola: c.Cola, pais: str | None = None, cuantas: int = 50) -> list[d
 
 def en_turno(cola: c.Cola, cfg: dict[str, Any], version_: str = "") -> str | None:
     """The one country that is being put right: the one with an open round; or the first, in the order of the configuration, that has not had its turn;
-    or, when all have, the one that waited longest, if it is time to look at it again. One that waits for a person holds nobody else back: it does
-    not run in full, and its turn returns when the code changes or the person says so."""
+    or, when all have, the one that waited longest, if it is time to look at it again. One that waits for a person, or for a lead that is on and cannot
+    be asked now, holds nobody else back: it does not run in full, and its turn returns when the code changes, the person says so or the lead is there."""
     ultimas = {p: ultima(cola, p) for p in cfg["paises"]}
     for p, r in ultimas.items():
         if r and r["estado"] == "leyendo":
             return p
     for p, r in ultimas.items():
-        if r is None or r["estado"] not in PASADO and (r["estado"] != "persona" or r["version"] != version_):
+        if r is None or r["estado"] not in PASADO and (r["version"] != version_ or r["estado"] != "persona" and not (cfg["ia"]["activa"] and espera_al_lider(cola, cfg, r))):
             return p
     hora = lambda p: ultimas[p]["cerrada"] or 0
     for p in sorted(ultimas, key=hora):
@@ -73,6 +83,50 @@ def en_turno(cola: c.Cola, cfg: dict[str, Any], version_: str = "") -> str | Non
             return p
     vencidas = [p for p in ultimas if ultimas[p]["estado"] != "persona" and cola.reloj() - hora(p) > cfg["vigilancia"]["cada_dias"] * 86400]
     return min(vencidas, key=hora, default=None)
+
+
+def espera_al_lider(cola: c.Cola, cfg: dict[str, Any], r: dict[str, Any] | None) -> str | None:
+    """Why the model that round needs cannot be asked now (off, no session, no quota, the day's limit), or None if it can or is not needed."""
+    if r is None or r["estado"] != "no_llega":
+        return None
+    t = cola.db.execute("select tipo from tareas where pais = ? and plan_id = ? and tipo in ('decidir', 'ubicar_ia', 'lector') and estado = 'espera_ia' order by prioridad limit 1",
+                        (r["pais"], r["plan_id"])).fetchone()
+    try:
+        if t:
+            ia.disponible(cola, cfg, ia.motor_de(t["tipo"]))
+    except ia.SinIA as porque:
+        return str(porque)
+    return None
+
+
+def destrabar(cola: c.Cola, cfg: dict[str, Any]) -> list[str]:
+    """A country sent to a person because Claude Code failed without spending a token goes back to wait for the lead: there was nothing for
+    the person to decide. (Until January 2 two calls with no session were taken for two bad answers.)"""
+    vueltos = []
+    for pais in cfg["paises"]:
+        r = ultima(cola, pais)
+        if r is None or r["estado"] != "persona" or not (r["nota"] or "").startswith("el líder no dio una decisión válida: RuntimeError: Claude Code falló"):
+            continue
+        t = cola.db.execute("select id from tareas where clave = ? and estado = 'fallida'", (f"decidir:ronda:{r['id']}",)).fetchone()
+        if t is None or cola.db.execute("select coalesce(sum(entrada + salida + cache), 0) n from consumo where tarea_id = ?", (t["id"],)).fetchone()["n"]:
+            continue
+        with cola.transaccion() as db:
+            db.execute("update tareas set estado = 'espera_ia', intentos = 0, disponible_en = 0, motivo = null where id = ?", (t["id"],))
+            db.execute("update rondas set estado = 'no_llega', nota = ? where id = ?", ("; ".join(falta_para(r["medido"], cfg)) if r["medido"] else None, r["id"]))
+        cola.evento("GES", "vuelve a esperar al líder", t["id"], PAISES[pais][1])
+        vueltos.append(pais)
+    return vueltos
+
+
+def que_espera(cola: c.Cola, cfg: dict[str, Any], r: dict[str, Any] | None) -> str | None:
+    """What a stopped country is waiting for, in words for a person."""
+    if r is None:
+        return None
+    if r["estado"] == "persona":
+        return f"{r['nota'] or 'no quedó escrito por qué'}. Con `seguir {r['pais']}` se prueba otra ronda y con `saltear {r['pais']}` se deja para después"
+    if porque := espera_al_lider(cola, cfg, r):
+        return f"al líder: {porque}"
+    return None
 
 
 def completos(cola: c.Cola, cfg: dict[str, Any]) -> list[str]:
@@ -455,7 +509,8 @@ def informe(cola: c.Cola, cfg: dict[str, Any], carpeta: Path, ejemplos: int = 2)
     pais, lineas = en_turno(cola, cfg, v), []
     p = lambda x: "sin medir" if x is None else f"{x:g}%"
     if pais is None:
-        lineas.append("Todos los países tuvieron su ronda. Se vuelve a empezar cuando toque revisar cambios.")
+        lineas.append("Ningún país está en ronda ahora. Abajo dice qué espera cada uno." if any(que_espera(cola, cfg, ultima(cola, q)) for q in cfg["paises"]) else
+                      "Todos los países tuvieron su ronda. Se vuelve a empezar cuando toque revisar cambios.")
     else:
         r = ultima(cola, pais)
         lineas.append(f"EN TURNO: {PAISES[pais][1]}" + (f", ronda {r['numero']} ({NOMBRES[r['estado']]})" if r else ", todavía sin rondas"))
@@ -483,6 +538,8 @@ def informe(cola: c.Cola, cfg: dict[str, Any], carpeta: Path, ejemplos: int = 2)
         r, n = ultima(cola, q), {f["estado"]: f["n"] for f in cola.contar("estado", donde="tipo = 'leer' and pais = ?", valores=(q,))}
         lineas.append(f"  {PAISES[q][1]:10} {NOMBRES[r['estado']] if r else 'espera su turno':48} aprobadas {n.get(c.EN_STAGING, 0) + n.get(c.APROBADA, 0) + n.get(c.PUBLICADA, 0)}, sin dato {n.get(c.SIN_DATO, 0)}, "
                       f"rechazadas {n.get(c.RECHAZADA, 0)}, bloqueadas {n.get(c.BLOQUEADA, 0)}, fallidas {n.get(c.FALLIDA, 0)}, guardadas {n.get(c.GUARDADA, 0)}")
+        if espera := que_espera(cola, cfg, r):
+            lineas.append(f"             espera {espera}")
     if intentos := cola.db.execute("select * from intentos order by id desc limit 6").fetchall():
         lineas.append("LO QUE PROBÓ EL LÍDER")
         lineas += [f"  {PAISES[i['pais']][1]}: {i['decision'].replace('_', ' ')} {i['sitio']} | {i['porque']} | {i['resultado'] or 'en prueba'}" for i in intentos]

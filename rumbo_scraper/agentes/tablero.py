@@ -20,7 +20,7 @@ from typing import Any
 import httpx
 
 from rumbo_scraper.agentes import cola as c
-from rumbo_scraper.agentes import planes, rondas
+from rumbo_scraper.agentes import ia, planes, rondas
 from rumbo_scraper.agentes.organigrama import AGENTES, PAISES
 from rumbo_scraper.agentes.staging import Staging
 
@@ -33,6 +33,14 @@ _HACE = {"leer": "Lee una página", "ubicar": "Busca páginas en el mapa del sit
          "decidir": "Decide qué probar", "ubicar_ia": "Busca páginas con el modelo barato", "lector": "Escribe un lector", "linea": "Corre una línea del scraper"}
 _ESCONDER = re.compile(r"(?:file://)?(?<![\w:/.])/(?:home|root|Users|tmp|var|opt|etc|srv|mnt)/[^\s'\",;)]*|[\w.+-]+@[\w-]+\.[\w.-]+|\b(?:\d{1,3}\.){3}\d{1,3}(?::\d+)?\b|"
                        r"(?:postgres(?:ql)?|redis)://\S+|\b(?:eyJ|sk-|ghp_|sbp_)[\w.-]{10,}")
+
+
+def _sin_ia(cola: c.Cola, cfg: dict[str, Any]) -> str:
+    try:
+        ia.disponible(cola, cfg, ia.motor_de("decidir"))
+    except ia.SinIA as porque:
+        return str(porque)
+    return ""
 
 
 def limpio(x: Any, tope: int = 300) -> str:
@@ -73,7 +81,7 @@ def datos(cola: c.Cola, staging: Staging, cfg: dict[str, Any], cobertura: dict[s
         suma = lambda campo: sum(f[campo] for f in cob)
         paises.append({"codigo": p, "nombre": PAISES[p][1], "en_turno": p == turno, "estado": ult["estado"] if ult else "espera_turno", "estado_texto": rondas.NOMBRES[ult["estado"]] if ult else "espera su turno",
                        "rondas": ult["numero"] if ult else 0, "aprobadas": n.get(c.EN_STAGING, 0) + n.get(c.APROBADA, 0) + n.get(c.PUBLICADA, 0), "rechazadas": n.get(c.RECHAZADA, 0),
-                       "sin_dato": n.get(c.SIN_DATO, 0), "bloqueadas": n.get(c.BLOQUEADA, 0), "fallidas": n.get(c.FALLIDA, 0),
+                       "sin_dato": n.get(c.SIN_DATO, 0), "espera": limpio(rondas.que_espera(cola, cfg, ult)) or None, "bloqueadas": n.get(c.BLOQUEADA, 0), "fallidas": n.get(c.FALLIDA, 0),
                        "cobertura": {"programas": suma("programas"), **{x: suma(x) for x in CAMPOS}} if cob else None})
     agentes = []
     for a in AGENTES:
@@ -92,7 +100,7 @@ def datos(cola: c.Cola, staging: Staging, cfg: dict[str, Any], cobertura: dict[s
         "interruptores": {"ia": bool(cfg["ia"]["activa"]), "adopta_lectores": bool(cfg["ia"]["adoptar_lectores"]), "publica": bool(cfg["produccion"]["habilitada"])},
         "tokens": {"hoy": gasto["tokens"], "tope_por_dia": cfg["ia"]["tokens_por_dia"], "total": total["tokens"],
                    "llamadas_hoy": {k: usadas.get(m, 0) for k, m in cfg["ia"]["modelos"].items()}, "tope_de_llamadas": dict(cfg["ia"]["llamadas_por_dia"])},
-        "lider": {"esperando": None if not decide else ("está decidiendo ahora" if decide["estado"] == c.EN_IA else "tiene una decisión pendiente" + ("" if cfg["ia"]["activa"] else ": la IA está apagada")),
+        "lider": {"esperando": None if not decide else ("está decidiendo ahora" if decide["estado"] == c.EN_IA else "tiene una decisión pendiente" + (f": {porque}" if (porque := limpio(_sin_ia(cola, cfg))) else "")),
                   "decisiones": [{"momento": _hora(i["momento"]), "pais": i["pais"], "ronda": i["numero"], "decision": i["decision"], "decision_texto": DECISIONES.get(i["decision"], i["decision"]),
                                   "sitio": i["sitio"] or None, "porque": limpio(i["porque"]), "resultado": limpio(i["resultado"]) or "en prueba"}
                                  for i in cola.db.execute("select i.*, r.numero from intentos i left join rondas r on r.id = i.ronda_id order by i.id desc limit 20")]},
@@ -112,7 +120,7 @@ def datos(cola: c.Cola, staging: Staging, cfg: dict[str, Any], cobertura: dict[s
                                   for f in staging.db.execute("select * from observaciones order by auditado_en desc limit 60")]},
         "lectores": [{"sitio": f["sitio"], "pais": f["pais"], "estado": f["estado"], "que_lee": limpio(f["que_lee"]) or None, "nota": limpio(f["nota"]) or None, "momento": _hora(f["momento"])}
                      for f in cola.db.execute("select * from lectores order by momento desc limit 20")],
-        "sitios_apartados": [{"sitio": d, "porque": limpio(x, 160)} for d, x in sorted(planes.apartados(cola, cfg, v).items())[:40]],
+        "sitios_apartados": [{"sitio": d.removeprefix("www."), "porque": limpio(x, 160)} for d, x in sorted(planes.apartados(cola, cfg, v).items())[:40]],
         "para_una_persona": [{"momento": _hora(f["momento"]), "texto": limpio(f["detalle"])} for f in cola.db.execute("select * from eventos where que = 'necesita una persona' order by id desc limit 10")],
     }
 

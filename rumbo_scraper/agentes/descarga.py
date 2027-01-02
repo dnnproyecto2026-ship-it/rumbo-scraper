@@ -16,10 +16,18 @@ from urllib.parse import urlsplit
 
 import httpx
 
+from rumbo_scraper.agentes import segunda
+
 USER_AGENT = "RumboScraper/0.5 (+catalogo educativo publico)"
 # (Only the check's own page: Cloudflare puts its "challenge-platform" script in ordinary pages too, and a contact form may carry a reCAPTCHA.)
-_DESAFIO = re.compile(r"(?i)cf-chl-|<title>\s*just a moment|making sure you&#39;re not a bot|within\.website/x/cmd/anubis|_Incapsula_Resource|"
-                      r"<title>\s*attention required! \| cloudflare")
+_DESAFIO = re.compile(r"(?i)<title>\s*just a moment|making sure you(?:&#39;|')re not a bot|within\.website/x/cmd/anubis|<title>\s*attention required! \| cloudflare")
+# These two also travel in ordinary pages, served whole: the check's own page has next to nothing to read.
+_TAMBIEN_EN_PAGINAS = re.compile(r"(?i)cf-chl-|_Incapsula_Resource")
+
+
+def es_un_desafio(html: str) -> bool:
+    """Whether what came is the site's "are you a person?" and not the page. It is a no, and it is taken as one."""
+    return bool(_DESAFIO.search(html[:20000]) or _TAMBIEN_EN_PAGINAS.search(html) and len(segunda.texto(html)) < 600)
 
 
 class Bloqueado(Exception):
@@ -96,7 +104,7 @@ class Lector:
             r = self.http.get(url)
         except httpx.HTTPError as error:
             raise Pasajero(f"no contestó: {type(error).__name__}") from error
-        if r.status_code in (401, 403) or (r.status_code in (200, 503) and _DESAFIO.search(r.text[:20000])):
+        if r.status_code in (401, 403) or (r.status_code in (200, 503) and es_un_desafio(r.text)):
             raise Bloqueado(f"el sitio no deja leer la página ({r.status_code})")
         if r.status_code == 429 or r.status_code >= 500:
             raise Pasajero(f"contesta {r.status_code}")

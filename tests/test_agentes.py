@@ -196,6 +196,46 @@ class CircuitoTest(Base):
         web = sitio({"https://a.edu.bo/x": pagina("X") + "<textarea name=g-recaptcha-response></textarea><script src=/cdn-cgi/challenge-platform/scripts/jsd/main.js>"})
         self.assertIn("X", Lector(5, 0, web).leer("https://a.edu.bo/x").html)
 
+    def test_lo_que_ponen_los_guardianes_en_una_pagina_de_verdad_no_es_un_bloqueo(self):
+        """Their script also comes in pages served whole; the check's own page has nothing else in it, and that one is a no."""
+        guion = '<script src="/_Incapsula_Resource?SWJIYLWA=1"></script><div class="cf-chl-widget"></div>'
+        largo = "<p>" + "El plan de la carrera tiene materias de todos los campos. " * 20 + "</p>"
+        web = sitio({"https://a.edu.bo/x": guion + pagina("X") + largo, "https://a.edu.bo/no": f"<html><body>{guion}Request unsuccessful.</body></html>",
+                     "https://a.edu.bo/anubis": "<html><title>Making sure you&#39;re not a bot!</title>" + largo + "</html>"})
+        self.assertIn("X", Lector(5, 0, web).leer("https://a.edu.bo/x").html)
+        for no in ("no", "anubis"):
+            with self.assertRaises(Bloqueado):
+                Lector(5, 0, web).leer(f"https://a.edu.bo/{no}")
+
+    def test_una_facultad_que_no_deja_no_cierra_las_otras(self):
+        pags = [("A", n, f"https://{'no' if i < 3 else 'si'}.uni.edu.bo/{i}") for i, n in enumerate(CARRERAS)]
+        web = {u: (403 if "//no." in u else pagina(n, f"Licenciado en {n}", "", "Virtual")) for _, n, u in pags}
+        pedidos = []
+        d = self.circuito(sitio(web, pedidos=pedidos), [("A", n, "grado") for n in CARRERAS], pags)
+        d.correr(hasta_vaciar=True)
+        self.assertEqual(sum("//no." in p and "robots" not in p for p in pedidos), 1)
+        self.assertEqual(sum("//si." in p and "robots" not in p for p in pedidos) >= 3, True)
+        self.assertEqual(len({f["programa"] for f in d.staging.db.execute("select programa from observaciones")}), len(CARRERAS) - 3)
+        self.assertEqual({k for k, x in planes.apartados(d.cola, d.cfg, d.version).items() if "403" in x}, {"no.uni.edu.bo"})
+
+    def test_un_dominio_donde_nadie_deja_se_aparta_entero(self):
+        pags = [("A", n, f"https://f{i}.uni.edu.bo/x") for i, n in enumerate(CARRERAS)]
+        pedidos = []
+        d = self.circuito(sitio({u: 403 for _, _, u in pags}, pedidos=pedidos), [("A", n, "grado") for n in CARRERAS], pags)
+        d.correr(hasta_vaciar=True)
+        self.assertIn("uni.edu.bo", planes.apartados(d.cola, d.cfg, d.version))
+
+    def test_los_bloqueos_de_antes_pasan_a_cada_sitio_una_sola_vez(self):
+        cola = c.Cola(self.tmp / "vieja.sqlite")
+        for i, url in enumerate(("https://fa.uba.ar/1", "https://fb.uba.ar/2", "https://www.sola.edu.ar/3")):
+            cola.agregar(f"leer:{i}", "leer", "AR-GRA", "AR", {"url": url}, dominio=".".join(url.split("/")[2].split(".")[-(3 if "sola" in url else 2):]), estado="bloqueada")
+        for d in ("uba.ar", "sola.edu.ar"):
+            cola.db.execute("insert into dominios (dominio, bloqueado_hasta, motivo) values (?, ?, 'no deja')", (d, cola.reloj() + 9e5))
+        self.assertEqual((cola.bloqueos_por_casa(), cola.bloqueos_por_casa()), (2, 0))
+        self.assertEqual([cola.bloqueada(u) for u in ("https://fa.uba.ar/1", "https://sola.edu.ar/9")], [None, "no deja"])
+        self.assertEqual([t["estado"] for t in cola.listar()], ["guardada", "guardada", "bloqueada"])
+        cola.cerrar()
+
     def test_encuentra_la_pagina_por_el_mapa_del_sitio(self):
         web = {"https://a.edu.bo/sitemap.xml": "<urlset>" + "".join(f"<url><loc>https://a.edu.bo/carreras/{s}</loc></url>" for s in ("derecho", "medicina", "noticia-derecho")) + "</urlset>",
                "https://a.edu.bo/carreras/medicina": pagina("Medicina", "Médico Cirujano", "", "Presencial")}
@@ -367,6 +407,30 @@ class LiderTest(Base):
         d.correr(hasta_vaciar=True)
         self.assertEqual(len(correr.ordenes), 1)
         self.assertEqual(len(d.cola.listar("tipo = 'decidir' and estado = 'espera_ia'")), 1)
+
+    def test_sin_sesion_espera_con_cualquier_texto_y_no_gasta_intentos(self):
+        """Claude Code words it differently in each version: what says it is that no token was spent."""
+        for texto in ("Not logged in · Please run /login", "Authentication error · x", "Something nobody foresaw", ""):
+            with self.subTest(texto):
+                correr = _claude(texto, 0, 0, error=True)
+                with mock.patch.object(ia, "sesion", return_value=False):
+                    d = self.malo(correr, activa=True)
+                    d.correr(hasta_vaciar=True)
+                t = d.cola.listar("tipo = 'decidir'")[0]
+                self.assertEqual((len(correr.ordenes), t["estado"], t["intentos"]), (1, "espera_ia", 0))
+                self.assertIn("sesión iniciada", t["motivo"])
+                self.assertEqual(d.cola.gastado()["llamadas"], 0)
+                self.tearDown(), self.doCleanups(), self.setUp()
+
+    def test_una_falla_sin_tokens_dice_lo_que_dijo_claude(self):
+        with mock.patch.object(ia, "sesion", return_value=True):
+            d = self.malo(_claude("model not found", 0, 0, error=True), activa=True)
+            d.correr(hasta_vaciar=True)
+        self.assertIn("model not found", d.cola.listar("tipo = 'decidir'")[0]["motivo"])
+
+    def test_la_sesion_la_dice_claude_y_si_no_contesta_no_se_supone(self):
+        r = lambda x: lambda *a, **k: subprocess.CompletedProcess(a, 1, x, "")
+        self.assertEqual([ia.sesion(r(x)) for x in ('{"loggedIn": false}', '{"loggedIn": true}', "error", "[]", "{}")], [False, True, None, None, None])
 
     def test_sin_claude_code_espera_y_no_cuenta_como_falla(self):
         d = self.malo(mock.Mock(side_effect=FileNotFoundError("claude")), activa=True)

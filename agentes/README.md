@@ -20,7 +20,7 @@ Se pone a punto **un país por vez**, en el orden de `paises`, con Argentina pri
 1. Una ronda lee unas 40 páginas de muchos sitios, 3 por sitio como mucho, y para.
 2. El código mide. **Corrección:** de lo que tomó el lector, cuánto confirmó el auditor, con una segunda lectura que no comparte nada con la primera (`segunda.py`). **Rendimiento:** de lo que las páginas sí dicen, cuánto leímos. Lo que una página no dice se cuenta aparte.
 3. Si llega a los umbrales, el país corre completo y empieza el siguiente. Después del último se vuelve a Argentina cada 14 días, a buscar cambios y retrocesos.
-4. Si no llega, no lee más: el líder elige qué probar de una lista cerrada. Con la IA apagada, espera a que cambie el código.
+4. Si no llega, no lee más: el líder elige qué probar de una lista cerrada. Con la IA apagada, espera a que cambie el código. Con la IA prendida pero sin sesión, sin cuota o con el tope del día gastado, ese país espera al líder, los demás siguen, y nadie cuenta eso como una decisión fallida: `estado` dice qué falta.
 5. Después de un cambio se releen **las mismas páginas**, para comparar lo mismo con lo mismo, y el país aprueba recién con páginas nuevas.
 6. Tres rondas seguidas sin mejorar y pregunta. Ese país espera y los demás siguen.
 
@@ -73,6 +73,7 @@ Un archivo SQLite en `maquina_fija/agentes/` (no va al repositorio).
 - Tres intentos, cada vez más espaciados, y después queda con su motivo.
 - El mismo hueco encontrado dos veces es la misma tarea.
 - Un 401, un 403, un CAPTCHA o un `robots.txt` que dice no deja el sitio quieto por 30 días. No se esquiva.
+- Si un sitio dice que no (401, 403, robots.txt o una prueba de "¿sos una persona?"), se lo deja 30 días. Vale para ese sitio y no para todo el dominio: cada facultad de la UBA contesta por la suya. Con tres sitios apartados de un mismo dominio y ninguno que dé un dato, se aparta el dominio entero.
 - Los sitios de los datos que otra sesión subió a GitHub en los últimos 2 días se dejan para después. Lo que no se subió, no se ve.
 
 ## Qué rechaza el auditor

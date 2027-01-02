@@ -38,6 +38,9 @@ _OTRAS_FORMAS = (
     (re.compile(r"(?i)\b(?:el\s+)?t[íi]tulo\s+(?:que\s+)?otorga(?:do)?\b[^.:\n]{0,70}?\s(?:es|ser[áa])\s+(?:el\s+)?(?:de\s+|:\s*)"), "\nTítulo otorgado: "),
     # "La duración de la carrera de Doctorado en Ciencias Ambientales es de tres años." (Ciencias, Udelar)
     (re.compile(r"(?i)\bduraci[oó]n\s+(?:total\s+)?de(?:l|\s+la|\s+el)\s+(?:carrera|programa|plan|maestr[íi]a|doctorado|especializaci[oó]n|diploma)\b[^.:\n\d]{0,110}?\s+es\s+de\s+"), "Duración: "),
+    # "Modalidad de cursado" / "La carrera se dicta de forma presencial." (ORT). Not "presencial o virtual", which is a choice, nor "no presencial".
+    (re.compile(r"(?i)\b(?:la|el|esta|este)\s+(?:carrera|programa|licenciatura|tecnicatura|maestr[íi]a|doctorado|especializaci[oó]n|diplomado?|posgrado)\s+se\s+(?:dicta|cursa|imparte)\s+"
+                r"(?:de\s+(?:forma|manera)|en\s+(?:forma|modalidad|formato)|bajo\s+(?:la\s+)?modalidad)\s+(?![^.;\n]*\b(?:o|u|no|opci[oó]n|opcional)\b)(?=[^.;\n]{5,60}(?:[.;]|$))", re.M), "\nModalidad: "),
 )
 
 

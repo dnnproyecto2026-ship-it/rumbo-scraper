@@ -7,8 +7,9 @@ import tempfile
 import unittest
 from collections import Counter
 from pathlib import Path
+from unittest import mock
 
-from rumbo_scraper.agentes import argentina, lectores, rondas, segunda
+from rumbo_scraper.agentes import argentina, ia, lectores, rondas, segunda
 from rumbo_scraper.agentes import cola as c
 from rumbo_scraper.agentes.descarga import Lector
 from rumbo_scraper.agentes.huecos import padron
@@ -18,6 +19,14 @@ from tests.test_agentes_argentina import institucion
 
 
 class SegundaLecturaTest(unittest.TestCase):
+    def test_la_modalidad_dicha_en_una_oracion(self):
+        leida = lambda x, mas="": {o["campo"]: o["valor"] for o in self.leer(f"<p>{x}</p>{mas}", ("modalidad",))["observaciones"]}.get("modalidad")
+        for texto, valor in (("La carrera se dicta de forma presencial.", "Presencial"), ("El programa se cursa en modalidad virtual, con encuentros.", "Virtual"),
+                             ("Esta licenciatura se dicta de manera semipresencial", "Semipresencial")):
+            self.assertEqual(leida(texto), valor, texto)
+        for texto in ("La carrera se dicta de forma presencial o virtual.", "La carrera se dicta de forma no presencial.", "El curso de ingreso se dicta de forma virtual.", "La carrera se dicta de forma intensiva."):
+            self.assertIsNone(leida(texto), texto)
+
     def test_las_paginas_guardadas_se_leen_igual(self):
         casos = lectores.casos(RAIZ / "tests" / "casos")
         self.assertGreaterEqual(len(casos), 8)
@@ -250,6 +259,34 @@ class LiderTest(Rondas):
         git("init", "-q"), git("add", "-A"), git("commit", "-qm", "x")
         d.correr(hasta_vaciar=True)
         return d
+
+    def sin_sesion(self, paises):
+        claude = lambda orden, **k: subprocess.CompletedProcess(orden, 1, json.dumps({"is_error": True, "result": "algo que nadie previó", "usage": {"input_tokens": 0, "output_tokens": 0}}), "")
+        with mock.patch.object(ia, "sesion", return_value=False):
+            d = self.armar(self.RARA, paises=paises, argentinas=8 if "AR" in paises else 0, correr_ia=claude, cambios={"reserva": {"dias": 0}, "ia": {"activa": True}})
+            d.correr(hasta_vaciar=True)
+        return d
+
+    def test_sin_sesion_el_pais_espera_al_lider_y_el_siguiente_sigue(self):
+        d = self.sin_sesion(("BO", "AR"))
+        self.assertEqual(rondas.ultima(d.cola, "BO")["estado"], "no_llega")
+        self.assertIn(("nueva", "aprobada"), self.estados(d, "AR"))
+        self.assertIn("espera al líder: Claude Code no tiene la sesión iniciada", rondas.informe(d.cola, d.cfg, d.carpeta))
+        d.cola.ajuste("sin_cuota_hasta", 0)   # (the pause ended)
+        self.assertEqual(rondas.en_turno(d.cola, d.cfg, d.version), "BO")
+        self.assertEqual(d._tomar("ia")["tipo"], "decidir")
+
+    def test_lo_que_quedo_en_una_persona_por_la_sesion_vuelve_al_lider(self):
+        d = self.sin_sesion(("BO",))
+        r = rondas.ultima(d.cola, "BO")
+        d.cola.db.execute("update tareas set estado = 'fallida', intentos = 2 where clave = ?", (f"decidir:ronda:{r['id']}",))
+        dejar = lambda nota: d.cola.db.execute("update rondas set estado = 'persona', nota = ? where id = ?", (nota, r["id"]))
+        dejar("3 rondas seguidas sin mejorar")
+        self.assertEqual(rondas.destrabar(d.cola, d.cfg), [])
+        self.assertIn("espera 3 rondas seguidas sin mejorar. Con `seguir BO`", rondas.informe(d.cola, d.cfg, d.carpeta))
+        dejar("el líder no dio una decisión válida: RuntimeError: Claude Code falló: x")
+        self.assertEqual((rondas.destrabar(d.cola, d.cfg), rondas.destrabar(d.cola, d.cfg)), (["BO"], []))
+        self.assertEqual((rondas.ultima(d.cola, "BO")["estado"], d.cola.listar("tipo = 'decidir'")[0]["estado"]), ("no_llega", "espera_ia"))
 
     BUENO = "import re\n\n\ndef leer(html, programa, nivel):\n    m = re.search(r'est[áa]ndar del cursado: (\\d) años', html)\n    return {'duracion_anios': float(m[1]) if m else None}\n"
 
