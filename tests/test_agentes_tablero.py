@@ -69,10 +69,11 @@ class TableroTest(Rondas):
             recibidos.clear()
             with mock.patch.dict(os.environ, entorno):
                 e = tablero.Envio(cola, http=web(302))
-            e.mandar(archivo)
-            if e.hilo:
-                e.hilo.join()
-            e.mandar(archivo)   # (within the minute: not again)
+            with mock.patch.object(tablero.time, "monotonic", return_value=5.0):   # a machine that has just started
+                e.mandar(archivo)
+                if e.hilo:
+                    e.hilo.join()
+                e.mandar(archivo)   # (within the minute: not again)
             self.assertEqual(len(recibidos), manda, entorno)
         self.assertEqual((recibidos[0].headers["authorization"], recibidos[0].content), (f"Bearer {'x' * 30}", b'{"version": 1}'))
         self.assertEqual(cola.db.execute("select detalle from eventos").fetchone()["detalle"], "contesta 302")

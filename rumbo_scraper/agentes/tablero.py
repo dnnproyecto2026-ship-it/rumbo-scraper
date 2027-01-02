@@ -132,7 +132,7 @@ class Envio:
         self.url, self.secreto = os.environ.get("RUMBO_ESTADO_URL", ""), os.environ.get("RUMBO_ESTADO_SECRETO", "")
         self.activo = self.url.startswith("https://") and len(self.secreto) >= 24
         self.cola, self.cada_seg, self.http = cola, cada_seg, http or httpx.Client(timeout=15)
-        self.ultimo, self.hilo, self.error = 0.0, None, ""
+        self.ultimo, self.hilo, self.error = float("-inf"), None, ""   # (monotonic counts from boot: 0 would hold back a machine's first minute)
 
     def mandar(self, archivo: Path) -> None:
         if self.error:   # (written here, because the queue's connection is the loop's)
