@@ -34,6 +34,8 @@ def main(argv: list[str] | None = None) -> int:
     l.add_argument("pais")
     i = sub.add_parser("ia", help="prende o apaga los modelos en esta máquina")
     i.add_argument("valor", choices=("prender", "apagar"))
+    pa = sub.add_parser("paises", help="en qué países trabaja esta máquina")
+    pa.add_argument("lista", nargs="+", type=str.upper, choices=("AR", "CL", "UY", "PY", "PE", "BO"))
     for nombre, ayuda in (("aprobar", "el sí de una persona para llevar un lote a producción"), ("ensayar", "importa el lote y vuelve atrás, y dice qué cambiaría"), ("aplicar", "escribe un lote ya ensayado"), ("deshacer", "vuelve atrás un lote")):
         x = sub.add_parser(nombre, help=ayuda)
         x.add_argument("lote")
@@ -42,12 +44,13 @@ def main(argv: list[str] | None = None) -> int:
     from rumbo_scraper.agentes.despachador import Despachador, configuracion
 
     cfg = configuracion(local=a.carpeta / "config.local.json")
-    if a.orden == "ia":
+    if a.orden in ("ia", "paises"):
         local = a.carpeta / "config.local.json"
         a.carpeta.mkdir(parents=True, exist_ok=True)
         actual = json.loads(local.read_text(encoding="utf-8")) if local.exists() else {}
-        local.write_text(json.dumps({**actual, "ia": {**actual.get("ia", {}), "activa": a.valor == "prender"}}, indent=2), encoding="utf-8")
-        print(f"IA {'prendida' if a.valor == 'prender' else 'apagada'} en esta máquina. Se aplica al reiniciar el despachador.")
+        nuevo = {"ia": {**actual.get("ia", {}), "activa": a.valor == "prender"}} if a.orden == "ia" else {"paises": a.lista}
+        local.write_text(json.dumps({**actual, **nuevo}, indent=2), encoding="utf-8")
+        print((f"IA {'prendida' if a.valor == 'prender' else 'apagada'}" if a.orden == "ia" else f"Países: {', '.join(a.lista)}") + ". Se aplica al reiniciar el despachador.")
         return 0
     if a.orden == "organigrama":
         for x in AGENTES:

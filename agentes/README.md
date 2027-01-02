@@ -63,7 +63,7 @@ Con `PYTHONPATH=.` y el Python de `.venv`, siempre `python -m rumbo_scraper.agen
 | `despachar` | el proceso permanente (`--una-vez` termina al vaciar la cola) |
 | `estado`, `cobertura`, `panel`, `ver TAREA` | mirar |
 | `pausar`, `reanudar` | termina lo que tiene y no toma más |
-| `ia prender`, `ia apagar` | los modelos, en esta máquina |
+| `ia prender`, `ia apagar`, `paises BO UY …` | los modelos y los países, en esta máquina |
 | `lotear PAÍS`, `ensayar LOTE` | armar un lote y probarlo sin dejar nada escrito |
 | `aprobar`, `aplicar`, `deshacer LOTE` | los corre una persona |
 
@@ -83,13 +83,15 @@ Eso no toca ningún archivo de `~/rumbo-scraper`. La rama ya incluye `traspaso/s
 
 ## Prenderlo en el VPS
 
-En una carpeta aparte de la del operador, con `.venv` instalado:
+En una carpeta aparte de la del operador. Conviene empezar por Bolivia: es donde más falta (1.882 programas sin título) y donde menos trabajan hoy las otras sesiones.
 
 ```bash
-bash entregables/vps/activar_agentes.sh
+git clone -b agentes-latam https://github.com/dnnproyecto2026-ship-it/rumbo-scraper.git ~/rumbo-agentes
+cd ~/rumbo-agentes
+bash entregables/vps/activar_agentes.sh BO
 ```
 
-Corre las pruebas de los agentes, instala el servicio y lo arranca **sin IA y sin publicar**. Lee, audita y deja lo aprobado en staging. Después de mirar unos días el panel:
+Para sumar países: `python -m rumbo_scraper.agentes paises BO UY CL` y reiniciar el servicio. El script prepara el entorno de Python, corre las pruebas de los agentes, instala el servicio y lo arranca **sin IA y sin publicar**. Lee, audita y deja lo aprobado en staging. Después de mirar unos días el panel:
 
 1. **IA:** `ia prender` y reiniciar el servicio. Usa la sesión de Claude Code de esa máquina, nunca una API paga: las claves de API se quitan del proceso. Tope de fábrica: 300.000 tokens, 4 llamadas al líder y 40 al modelo barato por día. Comparte la cuota del plan con las demás sesiones.
 2. **Ensayo de lotes:** hace falta una copia local de la base de rumboi en `RUMBO_STAGING_DATABASE_URL` (solo acepta `localhost`), el repositorio de la app en `RUMBO_APP` y `psql`. Sin eso, lo aprobado espera en staging.

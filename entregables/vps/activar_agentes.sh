@@ -1,11 +1,12 @@
 #!/bin/bash
 # Deja corriendo el despachador de los agentes en el VPS. Se corre a mano, como el usuario dueño del repo:
-#   bash entregables/vps/activar_agentes.sh
+#   bash entregables/vps/activar_agentes.sh BO        (solo esos países; sin nada, los de agentes/config.json)
 # No toca el operador ni sus líneas, no prende la IA y no publica nada. Se puede volver a correr.
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 REPO="$(pwd)"
-[ -x .venv/bin/python ] || { echo "Falta .venv: corré antes entregables/vps/instalar.sh" >&2; exit 1; }
+[ -x .venv/bin/python ] || { python3 -m venv .venv && .venv/bin/pip install -q -r requirements.txt; }
+if [ $# -gt 0 ]; then PYTHONPATH=. .venv/bin/python -m rumbo_scraper.agentes paises "$@"; fi
 
 echo "== pruebas de los agentes"
 PYTHONPATH=. .venv/bin/python -m unittest discover -s tests -p 'test_agentes*.py' -q
